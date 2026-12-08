@@ -418,11 +418,13 @@ body.is-card { overflow: hidden; }
 .pwa-body { font-size: 12px; color: var(--muted); margin: 1px 0 0; line-height: 1.4; }
 .pwa-act { margin-left: auto; display: flex; gap: 6px; flex: none; }
 @media (max-width: 560px) { .pwa-in { flex-wrap: wrap; } .pwa-act { margin-left: 47px; width: 100%; } }
-.ios-sheet { position: fixed; inset: 0; z-index: 90; background: rgba(11,18,32,.5); display: grid; place-items: end center; padding: 16px; }
-.ios-sheet[hidden] { display: none; }
-.ios-card { width: min(500px, 100%); background: #fff; border-radius: var(--radius); padding: 20px; }
-.ios-title { font-weight: 700; margin: 0 0 4px; }
-.ios-body { color: var(--muted); font-size: 14px; }
+.add-sheet { position: fixed; inset: 0; z-index: 90; background: rgba(11,18,32,.5); display: grid; place-items: end center; padding: 16px; }
+.add-sheet[hidden] { display: none; }
+.add-card { width: min(520px, 100%); background: #fff; border-radius: var(--radius); padding: 20px; }
+.add-title { font-weight: 700; margin: 0 0 6px; font-size: 1.02rem; }
+.add-body { color: var(--body); font-size: 14.5px; margin: 0 0 8px; }
+.add-note { color: var(--accent-ink); font-size: 13px; margin: 0 0 10px; }
+.add-actions { display: flex; justify-content: flex-end; margin-top: 6px; }
 .toast { position: fixed; left: 50%; bottom: 22px; transform: translate(-50%, 12px); background: var(--ink); color: #fff; padding: 10px 14px; border-radius: var(--radius-sm); font-size: 13px; z-index: 95; opacity: 0; pointer-events: none; transition: opacity .18s ease, transform .18s ease; }
 .toast.is-on { opacity: 1; transform: translate(-50%, 0); }
 
@@ -471,7 +473,7 @@ body.is-card { overflow: hidden; }
 
 /* print: the diet card only */
 @media print {
-  .site-head, .site-foot, .pwa-banner, .ios-sheet, .card-actions, .tldr, .crumbs { display: none !important; }
+  .site-head, .site-foot, .pwa-banner, .add-sheet, .card-actions, .tldr, .crumbs { display: none !important; }
   body { background: #fff; color: #000; }
   .card-overlay { position: static; background: #fff; color: #000; padding: 0; }
   .card-list b, .card-list span, .card-list em, .card-sub, .card-kicker, .card-foot { color: #000; }

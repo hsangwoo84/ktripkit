@@ -54,7 +54,7 @@
       <a href="/en/about/">About</a>
     </nav>
     <div class="head-act">
-      <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>Install app</button>
+      <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>Save to home screen</button>
       <details class="lang" id="lang-menu">
         <summary aria-label="Language"><span class="lang-cur">EN</span><span class="caret" aria-hidden="true">▾</span></summary>
         <ul class="lang-list">
@@ -137,22 +137,26 @@
   <div class="pwa-in">
     <div class="pwa-icon" aria-hidden="true">K</div>
     <div class="pwa-copy">
-      <p class="pwa-title">Keep the tools on your home screen</p>
-      <p class="pwa-body">Install K-TripKit once and the ticket clock, cards and calculators open without a browser bar — even on a weak signal at the venue.</p>
+      <p class="pwa-title">Save K-TripKit to your home screen</p>
+      <p class="pwa-body">One tap from your home screen, without the browser bar. This is a shortcut, not an app-store install.</p>
     </div>
     <div class="pwa-act">
-      <button class="btn btn-primary btn-sm" type="button" id="pwa-banner-install">Install app</button>
+      <button class="btn btn-primary btn-sm" type="button" id="pwa-banner-install">Save to home screen</button>
       <button class="btn btn-ghost btn-sm" type="button" id="pwa-banner-later">Not now</button>
     </div>
   </div>
 </div>
-<div class="ios-sheet" id="ios-sheet" hidden>
-  <div class="ios-card" role="dialog" aria-modal="true" aria-labelledby="ios-title">
-    <p id="ios-title" class="ios-title">Keep the tools on your home screen</p>
-    <p class="ios-body">On iPhone: tap Share, then “Add to Home Screen”.</p>
-    <button class="btn btn-primary" type="button" id="ios-close">Not now</button>
+<div class="add-sheet" id="add-sheet" hidden>
+  <div class="add-card" role="dialog" aria-modal="true" aria-labelledby="add-title">
+    <p id="add-title" class="add-title">Save K-TripKit to your home screen</p>
+    <p class="add-body" id="add-steps">On iPhone: tap Share, then “Add to Home Screen”.</p>
+    <p class="add-note" id="add-inapp" hidden></p>
+    <div class="add-actions">
+      <button class="btn btn-primary" type="button" id="add-close">Not now</button>
+    </div>
   </div>
 </div>
+<script type="application/json" id="pwa-i18n">{"title": "Save K-TripKit to your home screen", "ios": "On iPhone: tap Share, then “Add to Home Screen”.", "android": "On Android Chrome: tap the ⋮ menu, then “Add to Home screen”.", "inapp": "You are in an in-app browser. Tap ⋯ and choose “Open in browser”, then add the shortcut.", "later": "Not now"}</script>
 <script src="/assets/js/app.js" defer></script>
 <script src="/assets/js/feedback.js?v=e77b1c1d" defer></script>
 </body>

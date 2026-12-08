@@ -108,12 +108,19 @@
     });
   });
 
-  /* PWA */
+  /* Save-to-home-screen guidance (a shortcut, not a store install) */
   var banner = document.getElementById('pwa-banner');
   var headBtn = document.getElementById('pwa-install-btn');
-  var deferred = null;
+  var sheet = document.getElementById('add-sheet');
+  var stepsEl = document.getElementById('add-steps');
+  var inappEl = document.getElementById('add-inapp');
+  var PWA = {};
+  try { PWA = JSON.parse((document.getElementById('pwa-i18n') || {}).textContent || '{}'); } catch (e) { PWA = {}; }
   var standalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
-  var isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
+  var ua = navigator.userAgent || '';
+  var isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/i.test(ua);
+  var inApp = /KAKAOTALK|Instagram|FBAN|FBAV|NAVER\(|DaumApps|\bLine\//i.test(ua);
   var KEY = 'ktk.pwa.dismissed';
 
   function dismissedRecently() {
@@ -122,57 +129,55 @@
       return Date.now() - t < 14 * 24 * 3600 * 1000;
     } catch (e) { return false; }
   }
-  function hideInstall() {
+  function hideShortcut() {
     if (banner) banner.hidden = true;
     if (headBtn) headBtn.hidden = true;
   }
-  function showInstall() {
+  function showShortcut() {
     if (standalone) return;
     if (headBtn) headBtn.hidden = false;
     if (banner && !dismissedRecently()) banner.hidden = false;
   }
-  function promptInstall() {
-    if (deferred) {
-      deferred.prompt();
-      deferred.userChoice.then(function () { deferred = null; hideInstall(); });
-      return;
+  function openSheet() {
+    if (!sheet) return;
+    if (stepsEl) stepsEl.textContent = isIOS ? (PWA.ios || '') : (isAndroid ? (PWA.android || '') : (PWA.ios || ''));
+    if (inappEl) {
+      inappEl.textContent = inApp ? (PWA.inapp || '') : '';
+      inappEl.hidden = !inApp;
     }
-    if (isIOS) {
-      var sheet = document.getElementById('ios-sheet');
-      if (sheet) sheet.hidden = false;
-      return;
-    }
-    showInstall();
+    sheet.hidden = false;
+    var close = document.getElementById('add-close');
+    if (close) close.focus();
+  }
+  function closeSheet() {
+    if (sheet) sheet.hidden = true;
+    if (headBtn) headBtn.focus();
   }
 
-  window.addEventListener('beforeinstallprompt', function (ev) {
-    ev.preventDefault();
-    deferred = ev;
-    setTimeout(showInstall, 1200);
-  });
-  window.addEventListener('appinstalled', function () { hideInstall(); });
+  /* Never trigger the WebAPK install prompt; only explain the shortcut. */
+  window.addEventListener('beforeinstallprompt', function (ev) { ev.preventDefault(); });
+  window.addEventListener('appinstalled', function () { hideShortcut(); });
 
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function () {
       navigator.serviceWorker.register('/sw.js').catch(function () {});
     });
   }
-  if (standalone) hideInstall();
-  else if (isIOS) setTimeout(showInstall, 4000);
+  if (standalone) hideShortcut();
+  else setTimeout(showShortcut, 4500);
 
-  var installBtn = document.getElementById('pwa-banner-install');
-  if (installBtn) installBtn.addEventListener('click', promptInstall);
-  if (headBtn) headBtn.addEventListener('click', promptInstall);
+  var bannerBtn = document.getElementById('pwa-banner-install');
+  if (bannerBtn) bannerBtn.addEventListener('click', openSheet);
+  if (headBtn) headBtn.addEventListener('click', openSheet);
   var later = document.getElementById('pwa-banner-later');
   if (later) later.addEventListener('click', function () {
     if (banner) banner.hidden = true;
     try { localStorage.setItem(KEY, String(Date.now())); } catch (e) {}
   });
-  var iosClose = document.getElementById('ios-close');
-  if (iosClose) iosClose.addEventListener('click', function () {
-    var sheet = document.getElementById('ios-sheet');
-    if (sheet) sheet.hidden = true;
-  });
+  var addClose = document.getElementById('add-close');
+  if (addClose) addClose.addEventListener('click', closeSheet);
+  if (sheet) sheet.addEventListener('click', function (ev) { if (ev.target === sheet) closeSheet(); });
+  document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && sheet && !sheet.hidden) closeSheet(); });
 
   /* expose helpers used by tool scripts */
   window.KTK.getI18N = function () { return I18N; };

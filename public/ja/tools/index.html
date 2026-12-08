@@ -54,7 +54,7 @@
       <a href="/ja/about/">このサイト</a>
     </nav>
     <div class="head-act">
-      <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>アプリをインストール</button>
+      <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>ホーム画面に保存</button>
       <details class="lang" id="lang-menu">
         <summary aria-label="言語"><span class="lang-cur">JA</span><span class="caret" aria-hidden="true">▾</span></summary>
         <ul class="lang-list">
@@ -113,22 +113,26 @@
   <div class="pwa-in">
     <div class="pwa-icon" aria-hidden="true">K</div>
     <div class="pwa-copy">
-      <p class="pwa-title">ホーム画面に追加</p>
-      <p class="pwa-body">一度インストールすれば、ブラウザバーなしでチケット時計やカードを開けます。会場の弱い電波でも安心です。</p>
+      <p class="pwa-title">ホーム画面にショートカットを保存</p>
+      <p class="pwa-body">ホーム画面からワンタップで開けます。アプリストアのインストールではなく、ショートカットです。</p>
     </div>
     <div class="pwa-act">
-      <button class="btn btn-primary btn-sm" type="button" id="pwa-banner-install">アプリをインストール</button>
+      <button class="btn btn-primary btn-sm" type="button" id="pwa-banner-install">ホーム画面に保存</button>
       <button class="btn btn-ghost btn-sm" type="button" id="pwa-banner-later">あとで</button>
     </div>
   </div>
 </div>
-<div class="ios-sheet" id="ios-sheet" hidden>
-  <div class="ios-card" role="dialog" aria-modal="true" aria-labelledby="ios-title">
-    <p id="ios-title" class="ios-title">ホーム画面に追加</p>
-    <p class="ios-body">iPhone: 共有ボタン →「ホーム画面に追加」</p>
-    <button class="btn btn-primary" type="button" id="ios-close">あとで</button>
+<div class="add-sheet" id="add-sheet" hidden>
+  <div class="add-card" role="dialog" aria-modal="true" aria-labelledby="add-title">
+    <p id="add-title" class="add-title">ホーム画面にショートカットを保存</p>
+    <p class="add-body" id="add-steps">iPhone: 共有ボタン →「ホーム画面に追加」。</p>
+    <p class="add-note" id="add-inapp" hidden></p>
+    <div class="add-actions">
+      <button class="btn btn-primary" type="button" id="add-close">あとで</button>
+    </div>
   </div>
 </div>
+<script type="application/json" id="pwa-i18n">{"title": "ホーム画面にショートカットを保存", "ios": "iPhone: 共有ボタン →「ホーム画面に追加」。", "android": "Android Chrome: ⋮ メニュー →「ホーム画面に追加」。", "inapp": "アプリ内ブラウザです。⋯ →「ブラウザで開く」を選んでから追加してください。", "later": "あとで"}</script>
 <script src="/assets/js/app.js" defer></script>
 
 </body>

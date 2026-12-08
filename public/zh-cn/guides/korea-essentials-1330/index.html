@@ -54,7 +54,7 @@
       <a href="/zh-cn/about/">关于</a>
     </nav>
     <div class="head-act">
-      <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>安装 App</button>
+      <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>存到主屏幕</button>
       <details class="lang" id="lang-menu">
         <summary aria-label="语言"><span class="lang-cur">简</span><span class="caret" aria-hidden="true">▾</span></summary>
         <ul class="lang-list">
@@ -179,22 +179,26 @@
   <div class="pwa-in">
     <div class="pwa-icon" aria-hidden="true">K</div>
     <div class="pwa-copy">
-      <p class="pwa-title">把工具添加到主屏幕</p>
-      <p class="pwa-body">安装一次，售票时钟、卡片和计算器就能全屏打开，在会场信号弱时也能用。</p>
+      <p class="pwa-title">把 K-TripKit 存到主屏幕</p>
+      <p class="pwa-body">从主屏幕一点就开，没有浏览器地址栏。这是快捷方式，不是从应用商店安装。</p>
     </div>
     <div class="pwa-act">
-      <button class="btn btn-primary btn-sm" type="button" id="pwa-banner-install">安装 App</button>
+      <button class="btn btn-primary btn-sm" type="button" id="pwa-banner-install">存到主屏幕</button>
       <button class="btn btn-ghost btn-sm" type="button" id="pwa-banner-later">稍后</button>
     </div>
   </div>
 </div>
-<div class="ios-sheet" id="ios-sheet" hidden>
-  <div class="ios-card" role="dialog" aria-modal="true" aria-labelledby="ios-title">
-    <p id="ios-title" class="ios-title">把工具添加到主屏幕</p>
-    <p class="ios-body">iPhone：点“分享”→“添加到主屏幕”。</p>
-    <button class="btn btn-primary" type="button" id="ios-close">稍后</button>
+<div class="add-sheet" id="add-sheet" hidden>
+  <div class="add-card" role="dialog" aria-modal="true" aria-labelledby="add-title">
+    <p id="add-title" class="add-title">把 K-TripKit 存到主屏幕</p>
+    <p class="add-body" id="add-steps">iPhone：点“分享”→“添加到主屏幕”。</p>
+    <p class="add-note" id="add-inapp" hidden></p>
+    <div class="add-actions">
+      <button class="btn btn-primary" type="button" id="add-close">稍后</button>
+    </div>
   </div>
 </div>
+<script type="application/json" id="pwa-i18n">{"title": "把 K-TripKit 存到主屏幕", "ios": "iPhone：点“分享”→“添加到主屏幕”。", "android": "Android Chrome：点 ⋮ 菜单 →“添加到主屏幕”。", "inapp": "目前在应用内浏览器。点 ⋯ →“在浏览器打开”，再添加快捷方式。", "later": "稍后"}</script>
 <script src="/assets/js/app.js" defer></script>
 
 </body>

@@ -54,7 +54,7 @@
       <a href="/ko/about/">소개</a>
     </nav>
     <div class="head-act">
-      <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>앱 설치</button>
+      <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>홈 화면에 저장</button>
       <details class="lang" id="lang-menu">
         <summary aria-label="언어"><span class="lang-cur">KO</span><span class="caret" aria-hidden="true">▾</span></summary>
         <ul class="lang-list">
@@ -175,22 +175,26 @@
   <div class="pwa-in">
     <div class="pwa-icon" aria-hidden="true">K</div>
     <div class="pwa-copy">
-      <p class="pwa-title">홈 화면에 추가</p>
-      <p class="pwa-body">한 번 설치하면 브라우저 주소창 없이 티켓 시계와 카드를 열 수 있습니다. 공연장의 약한 신호에서도 좋습니다.</p>
+      <p class="pwa-title">K-TripKit을 홈 화면에 바로가기로 저장</p>
+      <p class="pwa-body">홈 화면에서 한 번에 열립니다. 주소창이 없고, 앱스토어 설치가 아닌 바로가기입니다.</p>
     </div>
     <div class="pwa-act">
-      <button class="btn btn-primary btn-sm" type="button" id="pwa-banner-install">앱 설치</button>
+      <button class="btn btn-primary btn-sm" type="button" id="pwa-banner-install">홈 화면에 저장</button>
       <button class="btn btn-ghost btn-sm" type="button" id="pwa-banner-later">나중에</button>
     </div>
   </div>
 </div>
-<div class="ios-sheet" id="ios-sheet" hidden>
-  <div class="ios-card" role="dialog" aria-modal="true" aria-labelledby="ios-title">
-    <p id="ios-title" class="ios-title">홈 화면에 추가</p>
-    <p class="ios-body">iPhone: 공유 버튼 → ‘홈 화면에 추가’.</p>
-    <button class="btn btn-primary" type="button" id="ios-close">나중에</button>
+<div class="add-sheet" id="add-sheet" hidden>
+  <div class="add-card" role="dialog" aria-modal="true" aria-labelledby="add-title">
+    <p id="add-title" class="add-title">K-TripKit을 홈 화면에 바로가기로 저장</p>
+    <p class="add-body" id="add-steps">iPhone: 공유 버튼 → ‘홈 화면에 추가’.</p>
+    <p class="add-note" id="add-inapp" hidden></p>
+    <div class="add-actions">
+      <button class="btn btn-primary" type="button" id="add-close">나중에</button>
+    </div>
   </div>
 </div>
+<script type="application/json" id="pwa-i18n">{"title": "K-TripKit을 홈 화면에 바로가기로 저장", "ios": "iPhone: 공유 버튼 → ‘홈 화면에 추가’.", "android": "Android Chrome: ⋮ 메뉴 → ‘홈 화면에 추가’.", "inapp": "인앱 브라우저입니다. ⋯ → ‘브라우저에서 열기’를 고른 뒤 바로가기를 추가하세요.", "later": "나중에"}</script>
 <script src="/assets/js/app.js" defer></script>
 
 </body>

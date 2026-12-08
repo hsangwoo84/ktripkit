@@ -48,7 +48,7 @@ $jsonld
       <a href="/$lang/about/"$about_cur>$nav_about</a>
     </nav>
     <div class="head-act">
-      <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>$pwa_install</button>
+      <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>$pwa_save</button>
       <details class="lang" id="lang-menu">
         <summary aria-label="$lang_switch"><span class="lang-cur">$lang_short</span><span class="caret" aria-hidden="true">▾</span></summary>
         <ul class="lang-list">
@@ -96,18 +96,22 @@ $body
       <p class="pwa-body">$pwa_body</p>
     </div>
     <div class="pwa-act">
-      <button class="btn btn-primary btn-sm" type="button" id="pwa-banner-install">$pwa_install</button>
+      <button class="btn btn-primary btn-sm" type="button" id="pwa-banner-install">$pwa_save</button>
       <button class="btn btn-ghost btn-sm" type="button" id="pwa-banner-later">$pwa_later</button>
     </div>
   </div>
 </div>
-<div class="ios-sheet" id="ios-sheet" hidden>
-  <div class="ios-card" role="dialog" aria-modal="true" aria-labelledby="ios-title">
-    <p id="ios-title" class="ios-title">$pwa_title</p>
-    <p class="ios-body">$pwa_ios</p>
-    <button class="btn btn-primary" type="button" id="ios-close">$pwa_later</button>
+<div class="add-sheet" id="add-sheet" hidden>
+  <div class="add-card" role="dialog" aria-modal="true" aria-labelledby="add-title">
+    <p id="add-title" class="add-title">$pwa_title</p>
+    <p class="add-body" id="add-steps">$pwa_ios</p>
+    <p class="add-note" id="add-inapp" hidden></p>
+    <div class="add-actions">
+      <button class="btn btn-primary" type="button" id="add-close">$pwa_later</button>
+    </div>
   </div>
 </div>
+<script type="application/json" id="pwa-i18n">$pwa_json</script>
 <script src="/assets/js/app.js" defer></script>
 $scripts
 </body>
