@@ -31,6 +31,7 @@ from content import en, ja, zh_tw, zh_cn, ko  # noqa: E402
 from content.additions import ADD  # noqa: E402
 from content.additions_zh import ADD_ZH  # noqa: E402
 from content.newtools import NT  # noqa: E402
+from content.slim import SLIM  # noqa: E402
 from content.trim import TRIM  # noqa: E402
 import widgets  # noqa: E402
 
@@ -48,7 +49,7 @@ def deep_merge(base: dict, extra: dict) -> dict:
 
 
 ADD_ALL = {"en": ADD["en"], "ja": ADD["ja"], "zh-tw": ADD_ZH["zh-tw"], "zh-cn": ADD_ZH["zh-cn"], "ko": {}}
-CONTENT = {code: deep_merge(deep_merge(deep_merge(RAW[code], ADD_ALL[code]), NT[code]), TRIM[code]) for code in RAW}
+CONTENT = {code: deep_merge(deep_merge(deep_merge(deep_merge(RAW[code], ADD_ALL[code]), NT[code]), TRIM[code]), {"slim": SLIM[code]}) for code in RAW}
 LANGS = [l[0] for l in data.LANGS]
 LANG_META = {l[0]: {"html": l[1], "native": l[2], "short": l[3], "og": l[4]} for l in data.LANGS}
 BASE = data.BASE_URL
@@ -152,6 +153,15 @@ ICONS = {
     "shop": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>',
     "star": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.7l5.9-.8z"/></svg>',
 }
+# Bottom tab bar icons (24 px stroke glyphs, currentColor via CSS)
+TAB_ICONS = {
+    "home": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.8 10.6 12 3.8l8.2 6.8"/><path d="M6.3 9.6V20h11.4V9.6"/><path d="M10 20v-5.2h4V20"/></svg>',
+    "tools": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.7"/><rect x="13" y="4" width="7" height="7" rx="1.7"/><rect x="4" y="13" width="7" height="7" rx="1.7"/><rect x="13" y="13" width="7" height="7" rx="1.7"/></svg>',
+    "courses": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5.5v9a3 3 0 0 0 3 3h8"/><circle cx="6.4" cy="4.6" r="2"/><path d="M15.6 15.1 18.8 17.5 15.6 19.9"/></svg>',
+    "guides": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.6C10.4 5.1 8.4 4.6 4.8 4.6v13.2c3.6 0 5.6.5 7.2 2 1.6-1.5 3.6-2 7.2-2V4.6c-3.6 0-5.6.5-7.2 2z"/><path d="M12 6.6v13.2"/></svg>',
+    "more": '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.6" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="18.4" cy="12" r="1.5"/></svg>',
+}
+
 TOOL_ICON = {"ticketing-clock": "clock", "concert-venues": "pin", "diet-card": "fork",
              "tax-refund": "receipt", "transit-card": "bus", "airport-transfer": "plane",
              "taxi-card": "taxi", "live-korea": "sun"}
@@ -195,6 +205,72 @@ def guide_card(C: dict, lang: str, slug: str) -> str:
             f'<span class="card-name">{e(g["name"])}</span>'
             f'<span class="card-line">{e(g["oneline"])}</span>'
             f'<span class="card-go" aria-hidden="true">→</span></a>')
+
+
+def bottom_nav(C: dict, lang: str, suffix: str, page: str) -> str:
+    """Mobile bottom tab bar plus its "more" sheet, in the page's language.
+
+    Rendered on every /{lang}/ page; the active tab follows the section so a
+    visitor always knows where they are. Root chooser and 404 pass "".
+    """
+    s = C["slim"]
+    n = C["nav"]
+    c = C["common"]
+    more_cur = page in ("about", "privacy", "feedback")
+
+    def tab(key: str, href: str, label: str, cur: bool) -> str:
+        ac = ' aria-current="page"' if cur else ""
+        return (f'<a class="tab{" is-cur" if cur else ""}" href="{href}"{ac}>'
+                f'<span class="tab-ico" aria-hidden="true">{TAB_ICONS[key]}</span>'
+                f'<span class="tab-label">{e(label)}</span></a>')
+
+    tabs = "".join([
+        tab("home", path(lang, "/"), n["home"], suffix == "/"),
+        tab("tools", path(lang, "/tools/"), n["tools"], suffix.startswith("/tools")),
+        tab("courses", path(lang, "/courses/"), n["courses"], suffix.startswith("/courses")),
+        tab("guides", path(lang, "/guides/"), n["guides"], suffix.startswith("/guides")),
+        f'<button class="tab{" is-cur" if more_cur else ""}" type="button" id="more-tab" '
+        f'aria-haspopup="dialog" aria-expanded="false" aria-controls="more-sheet">'
+        f'<span class="tab-ico" aria-hidden="true">{TAB_ICONS["more"]}</span>'
+        f'<span class="tab-label">{e(s["tab_more"])}</span></button>',
+    ])
+
+    lang_links = ""
+    for code in LANGS:
+        m = LANG_META[code]
+        cur = ' aria-current="true"' if code == lang else ""
+        lang_links += (f'<a href="{path(code, "/")}" hreflang="{m["html"]}" lang="{m["html"]}"{cur}>'
+                       f'{e(m["native"])}<span class="more-lang-code">{e(m["short"])}</span></a>')
+
+    return f"""
+<nav class="tabbar" id="tabbar" aria-label="{e(s['tabbar_label'])}">
+  {tabs}
+</nav>
+<div class="more-sheet" id="more-sheet" hidden>
+  <div class="more-scrim" data-more-close></div>
+  <div class="more-panel" role="dialog" aria-modal="true" aria-labelledby="more-title">
+    <div class="more-head"><b id="more-title">{e(s['more_title'])}</b><button type="button" class="more-close" data-more-close aria-label="{e(c['menu'])}">×</button></div>
+    <button class="more-row" type="button" id="more-install">
+      <span class="more-ico" aria-hidden="true">{TAB_ICONS['home']}</span>
+      <span class="more-body"><b>{e(c['pwa']['add'])}</b><span>{e(s['more_install_note'])}</span></span>
+    </button>
+    <a class="more-row" href="{path(lang, '/feedback/')}">
+      <span class="more-ico" aria-hidden="true">{ICONS['phone']}</span>
+      <span class="more-body"><b>{e(c['feedback'])}</b></span>
+    </a>
+    <a class="more-row" href="{path(lang, '/about/')}">
+      <span class="more-ico" aria-hidden="true">{ICONS['star']}</span>
+      <span class="more-body"><b>{e(n['about'])}</b></span>
+    </a>
+    <a class="more-row" href="{path(lang, '/privacy/')}">
+      <span class="more-ico" aria-hidden="true">{ICONS['card']}</span>
+      <span class="more-body"><b>{e(c['privacy'])}</b></span>
+    </a>
+    <p class="more-h">{e(c['lang_switch'])}</p>
+    <div class="more-langs">{lang_links}</div>
+  </div>
+</div>
+"""
 
 
 def tldr(C: dict, lines) -> str:
@@ -285,6 +361,7 @@ def layout(C: dict, lang: str, *, title: str, desc: str, body: str, suffix: str,
         footer_note=e(C["common"]["footer_note"]), updated=e(C["common"]["updated"]),
         privacy=e(C["common"]["privacy"]), disclaimer=e(C["common"]["disclaimer"]),
         foot_tools=foot_tools, foot_guides=foot_guides, body=body, scripts=script_tag,
+        bottom_nav=bottom_nav(C, lang, suffix, page),
     )
 
 
@@ -358,112 +435,67 @@ def render_sponsor(C: dict, sp: dict, mid: bool = False) -> str:
             f'{e(title)} ↗</a><p class="tiny muted">{e(label["note"])}</p></aside>')
 
 
-def course_teaser(C: dict, lang: str) -> str:
-    picks = ["seoul-kpop-day", "seoul-palace-half", "busan-food-2d"]
-    cards = "".join(course_card(C, lang, next(c for c in data.COURSES if c["id"] == pid)) for pid in picks)
-    h = C["home"]
-    return f"""
-<section class="sec sec-alt">
-  <div class="wrap">
-    <header class="sec-head"><h2>{e(h['courses_title'])}</h2><p>{e(h['courses_sub'])}</p></header>
-    <div class="course-list course-list-teaser">{cards}</div>
-    <div class="btnrow"><a class="btn btn-primary" href="{path(lang, "/courses/")}">{e(h['courses_cta'])}</a></div>
-  </div>
-</section>
-"""
+def course_mini_card(C: dict, lang: str, cid: str) -> str:
+    """One compact route row for the slim home. Links to the course page anchor."""
+    c = next(x for x in data.COURSES if x["id"] == cid)
+    co = C["courses"]
+    item = co["items"][cid]
+    mins = sum(st[4] for st in c["stops"])
+    meta = " · ".join([co["duration"][c["days"]], co["region"][c["region"]],
+                       co["total"].replace("{h}", f"{mins / 60:.1f}")])
+    thumb = COURSE_IMAGE.get(c["theme"], "course-food")
+    return (f'<a class="mini-course" href="{path(lang, "/courses/")}#{cid}">'
+            f'<img src="/assets/img/{thumb}.webp" width="48" height="48" alt="" aria-hidden="true" '
+            f'loading="lazy" decoding="async">'
+            f'<span class="mini-course-body"><b>{e(item["title"])}</b><span>{e(meta)}</span></span>'
+            f'<span class="card-go" aria-hidden="true">→</span></a>')
 
 
 def home_page(C: dict, lang: str) -> str:
     h = C["home"]
-    tiles = "".join(quick_tile(C, lang, s) for s in TOOLS)
-    cats = ""
-    for cat in CATEGORIES:
-        info = C["categories"][cat["id"]]
-        cards = "".join(tool_card(C, lang, s) for s in cat["tools"])
-        cats += (f'<div class="cat-block"><div class="cat-head"><h3>{e(info["name"])}</h3>'
-                 f'<p>{e(info["desc"])}</p></div><div class="grid grid-2">{cards}</div></div>')
-    guides = "".join(guide_card(C, lang, s) for s in GUIDES)
+    s = C["slim"]
+    tiles = "".join(quick_tile(C, lang, slug) for slug in TOOLS)
+    minis = "".join(course_mini_card(C, lang, cid)
+                    for cid in ("seoul-kpop-day", "seoul-palace-half", "busan-food-2d"))
     body = f"""
-<section class="intro">
-  <div class="wrap intro-grid">
-    <div class="intro-copy">
-      <p class="kicker">{e(h.get('kicker') or 'Korea travel toolkit')} <span class="kicker-sep">·</span> <span class="kicker-date">{e(C['common']['updated'])}</span></p>
-      <h1 class="display">{e(h['h1'])}</h1>
-      <p class="intro-sub"><b>{e(h['h1_local'])}</b> {e(h['lede'])}</p>
-      <div class="intro-actions">
-        <a class="btn btn-primary" href="{path(lang, "/tools/ticketing-clock/")}">{e(h['cta_primary'])}</a>
-        <a class="btn btn-link" href="{path(lang, "/courses/")}">{e(h['cta_courses'])} <span aria-hidden="true">→</span></a>
-      </div>
-      <p class="meta-line">{e(h['meta_line'])}</p>
+<section class="intro intro-slim">
+  <div class="wrap">
+    <p class="kicker">{e(h.get('kicker') or 'Korea travel toolkit')} <span class="kicker-sep">·</span> <span class="kicker-date">{e(C['common']['updated'])}</span></p>
+    <h1 class="display">{e(h['h1'])}</h1>
+    <p class="intro-sub"><b>{e(h['h1_local'])}</b> {e(h['lede'])}</p>
+    <div class="intro-actions">
+      <a class="btn btn-primary" href="{path(lang, "/tools/ticketing-clock/")}">{e(h['cta_primary'])}</a>
+      <a class="btn btn-link" href="#tools">{e(h['cta_secondary'])} <span aria-hidden="true">↓</span></a>
     </div>
-    <aside class="start-aside" aria-label="{e(h['start_title'])}">
-      <p class="aside-head">{e(h['start_title'])}</p>
-      <a class="aside-row" href="{path(lang, "/tools/ticketing-clock/")}">
-        <span class="aside-num">01</span>
-        <span class="aside-body"><b>{e(h['start_1_title'])}</b><em>{e(h['start_1_body'])}</em></span>
-      </a>
-      <a class="aside-row" href="{path(lang, "/tools/concert-venues/")}">
-        <span class="aside-num">02</span>
-        <span class="aside-body"><b>{e(h['start_2_title'])}</b><em>{e(h['start_2_body'])}</em></span>
-      </a>
-      <a class="aside-row" href="{path(lang, "/tools/tax-refund/")}">
-        <span class="aside-num">03</span>
-        <span class="aside-body"><b>{e(h['start_3_title'])}</b><em>{e(h['start_3_body'])}</em></span>
-      </a>
-      <a class="aside-row" href="{path(lang, "/tools/taxi-card/")}">
-        <span class="aside-num">04</span>
-        <span class="aside-body"><b>{e(h['start_4_title'])}</b><em>{e(h['start_4_body'])}</em></span>
-      </a>
-    </aside>
-  </div>
-  <div class="wrap facts-wrap">
-    <ul class="facts">
-      <li><b>{e(h['stat2'])}</b><span>{e(h['stat2_sub'])}</span></li>
-      <li><b>₩15,000</b><span>{e(h['fact_refund_label'])}</span></li>
-      <li><b>{e(h['stat3'])}</b><span>{e(h['stat3_sub'])}</span></li>
-    </ul>
   </div>
 </section>
 
-<section class="sec quick-sec">
+<section class="sec quick-sec" id="tools">
   <div class="wrap">
     <header class="sec-head sec-head-sm"><h2>{e(h['quick_title'])}</h2><p>{e(h['quick_sub'])}</p></header>
     <div class="quick-grid">{tiles}</div>
+    <p class="home-more-row"><a class="btn btn-link" href="{path(lang, "/tools/")}">{e(C['common']['all_tools'])} <span aria-hidden="true">→</span></a></p>
   </div>
 </section>
 
-<section class="sec">
+<section class="sec sec-alt home-sec">
   <div class="wrap">
-    <header class="sec-head"><h2>{e(h['tools_title'])}</h2><p>{e(h['tools_sub'])}</p></header>
-    <div class="cat-list">{cats}</div>
-  </div>
-</section>
-
-{course_teaser(C, lang)}
-
-<section class="sec">
-  <div class="wrap">
-    <header class="sec-head"><h2>{e(h['guides_title'])}</h2><p>{e(h['guides_sub'])}</p></header>
-    <div class="grid grid-2">{guides}</div>
-    <div class="btnrow"><a class="btn btn-ghost" href="{path(lang, "/guides/")}">{e(C['common']['all_guides'])}</a></div>
-  </div>
-</section>
-
-<section class="sec sec-alt">
-  <div class="wrap why">
-    <header class="sec-head"><h2>{e(h['why_title'])}</h2><p>{e(h['why_body'])}</p></header>
-    <div class="grid grid-3">
-      <div class="why-item"><h3>{e(h['why_1_title'])}</h3><p>{e(h['why_1_body'])}</p></div>
-      <div class="why-item"><h3>{e(h['why_2_title'])}</h3><p>{e(h['why_2_body'])}</p></div>
-      <div class="why-item"><h3>{e(h['why_3_title'])}</h3><p>{e(h['why_3_body'])}</p></div>
+    <div class="home-block">
+      <header class="sec-head sec-head-sm"><h2>{e(s['courses_slim_h'])}</h2><p>{e(h['courses_sub'])}</p></header>
+      <div class="mini-course-list">{minis}</div>
+      <p class="home-more-row"><a class="btn btn-link" href="{path(lang, "/courses/")}">{e(s['courses_all'])} <span aria-hidden="true">→</span></a></p>
     </div>
-  </div>
-</section>
-
-<section class="sec feedback-band">
-  <div class="wrap fb-band">
-    <div><h2>{e(C['feedback']['cta_home'])}</h2><p>{e(C['feedback']['lede'])}</p></div>
-    <a class="btn btn-primary" href="{path(lang, "/feedback/")}">{e(C['common']['feedback'])}</a>
+    <div class="home-side">
+      <a class="home-linkcard" href="{path(lang, "/guides/")}">
+        <span class="card-icon tint-blue" aria-hidden="true">{ICONS['star']}</span>
+        <span class="home-linkcard-body"><b>{e(h['guides_title'])}</b><span>{e(h['guides_sub'])}</span><em>{e(s['guides_card_cta'])} <span aria-hidden="true">→</span></em></span>
+      </a>
+      <aside class="home-feedback">
+        <p class="home-feedback-h">{e(s['feedback_card_title'])}</p>
+        <p class="home-feedback-body">{e(s['feedback_card_body'])}</p>
+        <a class="btn btn-ghost btn-sm" href="{path(lang, "/feedback/")}">{e(C['common']['feedback'])} <span aria-hidden="true">→</span></a>
+      </aside>
+    </div>
   </div>
 </section>
 """
@@ -800,7 +832,7 @@ def root_page() -> str:
         footer_note=e(C["common"]["footer_note"]), updated=e(C["common"]["updated"]),
         privacy=e(C["common"]["privacy"]), disclaimer=e(C["common"]["disclaimer"]),
         foot_tools=foot_tools, foot_guides=foot_guides, body=body,
-        scripts="",
+        scripts="", bottom_nav="",
     )
 
 
@@ -1077,7 +1109,7 @@ def write_404():
         pwa_json=json.dumps(pwa, ensure_ascii=False).replace("</", "<\\/"),
         footer_note=e(C["common"]["footer_note"]), updated=e(C["common"]["updated"]),
         privacy="Privacy", disclaimer=e(C["common"]["disclaimer"]),
-        foot_tools="", foot_guides="", body=body, scripts=""))
+        foot_tools="", foot_guides="", body=body, scripts="", bottom_nav=""))
 
 
 def write_ads_txt():

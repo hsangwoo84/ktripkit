@@ -368,13 +368,63 @@ def main() -> int:
         if token not in lk:
             err(f"live-korea: {token} missing")
 
-    # home: eight quick tiles and five categories in every language
+    # home: eight quick tiles, the compact link blocks, and nothing that is
+    # already a page of its own (tool groups, guide list, why cards)
     for lang in LANGS:
         home = (PUBLIC / lang / "index.html").read_text(encoding="utf-8")
         if home.count('class="tile"') != len(TOOLS):
             err(f"{lang}: {home.count('class=\"tile\"')} quick tiles (want {len(TOOLS)})")
-        if home.count('class="cat-block"') != 5:
-            err(f"{lang}: {home.count('class=\"cat-block\"')} categories (want 5)")
+        if 'class="cat-block"' in home:
+            err(f"{lang}: home still lists the tool category blocks")
+        if 'class="start-aside"' in home:
+            err(f"{lang}: home still carries the four-row start aside")
+        if 'class="why-item"' in home:
+            err(f"{lang}: home still carries the why cards")
+        if 'class="guide-card"' in home:
+            err(f"{lang}: home still lists every guide card")
+        if 'class="facts"' in home:
+            err(f"{lang}: home still carries the three-number strip")
+        for token in ('class="mini-course"', 'class="home-linkcard"', 'class="home-feedback"'):
+            if token not in home:
+                err(f"{lang}: slim home part {token} missing")
+        for target in (f'href="/{lang}/tools/"', f'href="/{lang}/courses/"',
+                       f'href="/{lang}/guides/"', f'href="/{lang}/feedback/"'):
+            if target not in home:
+                err(f"{lang}: home misses the compact link to {target}")
+
+    # bottom tab bar: five tabs, one active tab, the more sheet with its rows
+    for lang in LANGS:
+        home = (PUBLIC / lang / "index.html").read_text(encoding="utf-8")
+        if 'class="tabbar" id="tabbar"' not in home:
+            err(f"{lang}: bottom tab bar missing")
+        if home.count('class="tab-ico"') != 5:
+            err(f"{lang}: {home.count('class=\"tab-ico\"')} tabs (want 5)")
+        if home.count('class="tab is-cur"') != 1:
+            err(f"{lang}: {home.count('class=\"tab is-cur\"')} active tabs on home (want 1)")
+        if f'<a class="tab is-cur" href="/{lang}/" aria-current="page"' not in home:
+            err(f"{lang}: home tab not marked aria-current")
+        for token in ('id="more-tab"', 'id="more-sheet"', 'id="more-install"', 'class="more-langs"'):
+            if token not in home:
+                err(f"{lang}: bottom bar part {token} missing")
+        if home.count('class="more-langs"') and home.count("more-lang-code") != len(LANGS):
+            err(f"{lang}: {home.count('more-lang-code')} language links in the sheet (want 5)")
+
+    # every other language page carries the bar too, with the tab of its section
+    for lang in LANGS:
+        for suffix, want_tab in (("/tools/", "tools"), ("/courses/", "courses"), ("/guides/", "guides"),
+                                 ("/about/", "more"), ("/feedback/", "more"),
+                                 ("/tools/tax-refund/", "tools"), ("/guides/money-payments-korea/", "guides")):
+            page = (PUBLIC / lang / suffix.strip("/") / "index.html").read_text(encoding="utf-8")
+            if 'class="tabbar" id="tabbar"' not in page:
+                err(f"{lang}{suffix}: bottom tab bar missing")
+            active = re.findall(r'class="tab is-cur"[^>]*?(?:href="([^"]*)"|id="more-tab")', page)
+            if len(active) != 1:
+                err(f"{lang}{suffix}: {len(active)} active tabs (want 1)")
+            elif want_tab == "more":
+                if 'class="tab is-cur"' in page and 'id="more-tab"' not in re.search(r'class="tab is-cur"[^>]*', page).group(0):
+                    err(f"{lang}{suffix}: the more tab is not the active one")
+            elif not active[0].endswith("/" + want_tab + "/"):
+                err(f"{lang}{suffix}: active tab {active[0]!r} (want /{lang}/{want_tab}/)")
 
     # root language routing middleware
     mw = ROOT / "functions" / "_middleware.js"

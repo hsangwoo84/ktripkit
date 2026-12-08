@@ -148,6 +148,36 @@
     });
   }
 
+  /* ---------------- bottom tab bar: "more" sheet ---------------- */
+  var moreTab = document.getElementById('more-tab');
+  var moreSheet = document.getElementById('more-sheet');
+  function closeMore() {
+    if (!moreSheet || moreSheet.hidden) return;
+    moreSheet.hidden = true;
+    document.body.classList.remove('is-more');
+    if (moreTab) moreTab.setAttribute('aria-expanded', 'false');
+  }
+  function openMore() {
+    if (!moreSheet) return;
+    moreSheet.hidden = false;
+    document.body.classList.add('is-more');
+    if (moreTab) moreTab.setAttribute('aria-expanded', 'true');
+  }
+  if (moreTab && moreSheet) {
+    moreTab.addEventListener('click', function () {
+      if (moreSheet.hidden) openMore(); else closeMore();
+    });
+    moreSheet.addEventListener('click', function (ev) {
+      if (ev.target === moreSheet || ev.target.hasAttribute('data-more-close') || ev.target.closest('a')) closeMore();
+    });
+    document.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape') closeMore();
+    });
+    window.addEventListener('resize', function () {
+      if (window.innerWidth > 768) closeMore();
+    });
+  }
+
   /* ---------------- home-screen shortcut ----------------
    * Hybrid: when the browser offers its own install prompt (Chrome, Edge,
    * Samsung Internet 21+), one tap on any shortcut button opens that prompt and
@@ -321,6 +351,11 @@
   if (menuAdd) menuAdd.addEventListener('click', function () {
     closeMenu();
     fireShortcut('menu', menuAdd);
+  });
+  var moreInstall = document.getElementById('more-install');
+  if (moreInstall) moreInstall.addEventListener('click', function () {
+    closeMore();
+    fireShortcut('more', moreInstall);
   });
   var later = document.getElementById('pwa-banner-later');
   if (later) later.addEventListener('click', function () {

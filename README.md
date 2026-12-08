@@ -9,11 +9,18 @@ Free, source-linked tools and guides for visitors to Korea, in five languages
 
 | Area | Path | Notes |
 | --- | --- | --- |
-| Home | `/{lang}/` | short intro, 8-tile app launcher, five categories |
+| Home | `/{lang}/` | slim hero, 8-tile launcher, compact course/guide links |
 | Tools | `/{lang}/tools/` | eight tools grouped into Money, Transit, Daily, K-pop, Food |
 | Courses | `/{lang}/courses/` | 9 routes, filter by length / region / theme / text |
 | Guides | `/{lang}/guides/` | six long-form guides |
 | Feedback | `/{lang}/feedback/` | private 1:1 form (Pages Function) |
+
+On phones (≤768 px) every language page carries a fixed bottom tab bar —
+Home · Tools · Courses · Guides · More — where More opens a sheet with the
+home-screen shortcut, feedback, about, privacy and the language switch. The
+header hamburger stays for the 769–900 px band; the bar hides in print.
+Home-to-page links (`/{lang}/tools/`, `/{lang}/courses/`, `/{lang}/guides/`)
+are the only full lists, so the home stays under half its old scroll length.
 
 Tools:
 1. `tax-refund` — Global Tax Free 2026 brackets, instant-refund limits

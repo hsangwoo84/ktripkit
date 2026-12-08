@@ -15,6 +15,7 @@ from content import en, ja, zh_tw, zh_cn, ko  # noqa: E402
 from content.additions import ADD  # noqa: E402
 from content.additions_zh import ADD_ZH  # noqa: E402
 from content.newtools import NT  # noqa: E402
+from content.slim import SLIM  # noqa: E402
 from content.trim import TRIM  # noqa: E402
 
 fails: list[str] = []
@@ -137,6 +138,8 @@ MERGED = {
     "zh-cn": deep_merge(deep_merge(deep_merge(zh_cn.C, ADD_ZH["zh-cn"]), NT["zh-cn"]), TRIM["zh-cn"]),
     "ko": deep_merge(deep_merge(ko.C, NT["ko"]), TRIM["ko"]),
 }
+for _code, _merged in MERGED.items():
+    _merged["slim"] = SLIM[_code]
 for code in ("ja", "zh-tw", "zh-cn", "ko"):
     missing = diff_keys(MERGED["en"], MERGED[code])
     check(not missing, f"{code}: {len(missing)} missing keys, first: {missing[:5]}")
@@ -166,6 +169,12 @@ for code, C in MERGED.items():
         line = C["guides"][g]["oneline"]
         check(len(line) <= limit, f"{code}/{g}: oneline {len(line)} chars > {limit}: {line!r}")
     check(len(C["home"]["lede"]) <= (60 if code == "en" else 40), f"{code}: hero lede too long")
+
+# the bottom tab bar and slim home read from these keys in every language
+for code, C in MERGED.items():
+    for key in ("tabbar_label", "tab_more", "more_title", "more_install_note", "courses_slim_h",
+                "courses_all", "guides_card_cta", "feedback_card_title", "feedback_card_body"):
+        check(bool(C["slim"].get(key)), f"{code}: slim.{key} missing")
 
 # sponsor slots stay disabled and empty
 check(all(not s["enabled"] for s in data.SPONSORS), "sponsor enabled unexpectedly")

@@ -32,7 +32,7 @@
 <link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/img/icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/icon-180.png">
-<link rel="stylesheet" href="/assets/css/style.css?v=0a87d80e">
+<link rel="stylesheet" href="/assets/css/style.css?v=5bc9eee6">
 <!-- Google tag (gtag.js) — GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T8WM301EVT"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-T8WM301EVT');</script>
@@ -191,6 +191,35 @@
     <p class="foot-copy">© 2026 K-TripKit · ktripkit.com</p>
   </div>
 </footer>
+
+<nav class="tabbar" id="tabbar" aria-label="Bottom navigation">
+  <a class="tab" href="/en/"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.8 10.6 12 3.8l8.2 6.8"/><path d="M6.3 9.6V20h11.4V9.6"/><path d="M10 20v-5.2h4V20"/></svg></span><span class="tab-label">Home</span></a><a class="tab" href="/en/tools/"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.7"/><rect x="13" y="4" width="7" height="7" rx="1.7"/><rect x="4" y="13" width="7" height="7" rx="1.7"/><rect x="13" y="13" width="7" height="7" rx="1.7"/></svg></span><span class="tab-label">Tools</span></a><a class="tab" href="/en/courses/"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5.5v9a3 3 0 0 0 3 3h8"/><circle cx="6.4" cy="4.6" r="2"/><path d="M15.6 15.1 18.8 17.5 15.6 19.9"/></svg></span><span class="tab-label">Courses</span></a><a class="tab is-cur" href="/en/guides/" aria-current="page"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.6C10.4 5.1 8.4 4.6 4.8 4.6v13.2c3.6 0 5.6.5 7.2 2 1.6-1.5 3.6-2 7.2-2V4.6c-3.6 0-5.6.5-7.2 2z"/><path d="M12 6.6v13.2"/></svg></span><span class="tab-label">Guides</span></a><button class="tab" type="button" id="more-tab" aria-haspopup="dialog" aria-expanded="false" aria-controls="more-sheet"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.6" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="18.4" cy="12" r="1.5"/></svg></span><span class="tab-label">More</span></button>
+</nav>
+<div class="more-sheet" id="more-sheet" hidden>
+  <div class="more-scrim" data-more-close></div>
+  <div class="more-panel" role="dialog" aria-modal="true" aria-labelledby="more-title">
+    <div class="more-head"><b id="more-title">All pages</b><button type="button" class="more-close" data-more-close aria-label="Menu">×</button></div>
+    <button class="more-row" type="button" id="more-install">
+      <span class="more-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.8 10.6 12 3.8l8.2 6.8"/><path d="M6.3 9.6V20h11.4V9.6"/><path d="M10 20v-5.2h4V20"/></svg></span>
+      <span class="more-body"><b>Add to home screen</b><span>Open it without the browser bar</span></span>
+    </button>
+    <a class="more-row" href="/en/feedback/">
+      <span class="more-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h4l2 5-2.5 1.5a12 12 0 0 0 5 5L16 12l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2z"/></svg></span>
+      <span class="more-body"><b>Feedback</b></span>
+    </a>
+    <a class="more-row" href="/en/about/">
+      <span class="more-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.7l5.9-.8z"/></svg></span>
+      <span class="more-body"><b>About</b></span>
+    </a>
+    <a class="more-row" href="/en/privacy/">
+      <span class="more-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 10h18"/><path d="M7 15h4"/></svg></span>
+      <span class="more-body"><b>Privacy</b></span>
+    </a>
+    <p class="more-h">Language</p>
+    <div class="more-langs"><a href="/en/" hreflang="en" lang="en" aria-current="true">English<span class="more-lang-code">EN</span></a><a href="/ja/" hreflang="ja" lang="ja">日本語<span class="more-lang-code">JA</span></a><a href="/zh-tw/" hreflang="zh-Hant" lang="zh-Hant">繁體中文<span class="more-lang-code">繁</span></a><a href="/zh-cn/" hreflang="zh-Hans" lang="zh-Hans">简体中文<span class="more-lang-code">简</span></a><a href="/ko/" hreflang="ko" lang="ko">한국어<span class="more-lang-code">KO</span></a></div>
+  </div>
+</div>
+
 <div class="pwa-banner" id="pwa-banner" hidden>
   <div class="pwa-in">
     <div class="pwa-icon" aria-hidden="true">K</div>
@@ -218,7 +247,7 @@
   </div>
 </div>
 <script type="application/json" id="pwa-i18n">{"title": "Save K-TripKit to your home screen", "body": "One tap from your home screen, without the browser bar. This is a shortcut, not an app-store install.", "body_prompt": "Tap the button and your browser adds it. No app store, no account.", "save": "Add to home screen", "add": "Add to home screen", "how": "Show me how", "later": "Not now", "sheet_title": "Add the shortcut to your home screen", "confirm": "Got it", "menu": "Add to home screen", "devices": {"samsung": {"label": "Samsung Internet", "kicker": "Samsung Internet · Android", "steps": ["Tap <b>≡<\/b> (or <b>⋮<\/b>) at the top right and choose <b>Add page to<\/b>.", "Choose <b>Home screen<\/b>, check the name and tap <b>Add<\/b>."], "note": "Samsung Internet only creates an icon. Nothing is installed on the phone."}, "android": {"label": "Android", "kicker": "Android · Chrome", "steps": ["Tap <b>⋮<\/b> at the right of the address bar and choose <b>Add to Home screen<\/b>.", "Check the name and tap <b>Add<\/b>."], "note": "“Add to Home screen” makes a shortcut icon, not an app install."}, "ios": {"label": "iPhone · iPad", "kicker": "iPhone · iPad · Safari", "steps": ["Tap <b>Share<\/b> at the bottom of the screen (or beside the address bar).", "Choose <b>Add to Home Screen<\/b>, then tap <b>Add<\/b>."], "note": "Safari must be used — the option is missing inside KakaoTalk or Naver."}, "inapp": {"label": "In-app", "kicker": "KakaoTalk · Naver · Instagram", "steps": ["Tap <b>⋮<\/b> or <b>⋯<\/b> at the top right and choose <b>Open in browser<\/b>.", "In the browser that opens, follow the steps for that device."], "note": "In-app browsers have no “Add to Home screen” menu."}, "desktop": {"label": "Computer", "kicker": "Chrome · Edge on a computer", "steps": ["Click <b>⋮<\/b> at the right of the address bar, then <b>Cast, save and share<\/b> → <b>Create shortcut<\/b>.", "Check the name and click <b>Create<\/b>."], "note": "This puts a shortcut on your desktop or taskbar."}}}</script>
-<script src="/assets/js/app.js?v=423d2eac" defer></script>
+<script src="/assets/js/app.js?v=32fa7c2b" defer></script>
 <script src="/assets/js/ga.js?v=4f99555a" defer></script>
 
 </body>

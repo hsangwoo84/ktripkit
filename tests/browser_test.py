@@ -244,7 +244,13 @@ def main() -> int:
             if [(e["params"].get("placement"), e["params"].get("method")) for e in ga] != [("banner", "sheet")]:
                 fail(f"GA shortcut_save_click events {ga}")
 
-        # ---------- mobile menu
+        # ---------- tablet: the header hamburger stays for the 769-900 px band
+        tab = browser.new_context(viewport={"width": 820, "height": 1180}, locale="ko-KR")
+        page = tab.new_page()
+        page.add_init_script(TRACK_CTX)
+        page.goto(f"http://127.0.0.1:{PORT}/ko/", wait_until="networkidle")
+        if page.is_visible(".tabbar"):
+            fail("tab bar shown on a tablet, where the header menu takes over")
         page.click("#nav-toggle")
         page.wait_for_timeout(250)
         if not page.is_visible("#mnav"):
@@ -275,7 +281,86 @@ def main() -> int:
         ga = [e for e in page.evaluate(GA_EVENTS) if e["name"] == "shortcut_save_click"]
         if [(e["params"].get("placement"), e["params"].get("method")) for e in ga] != [("menu", "sheet")]:
             fail(f"GA fallback menu shortcut_save_click {ga}")
-        sam.close()
+        tab.close()
+
+        # ---------- phone: bottom tab bar, active tab, more sheet
+        ph = browser.new_context(viewport={"width": 390, "height": 844}, device_scale_factor=2,
+                                 is_mobile=True, has_touch=True, locale="ko-KR")
+        page = ph.new_page()
+        page.add_init_script(TRACK_CTX)
+        page.goto(f"http://127.0.0.1:{PORT}/ko/", wait_until="networkidle")
+        page.wait_for_timeout(400)
+        if not page.is_visible(".tabbar"):
+            fail("bottom tab bar not visible on a phone")
+        labels = page.eval_on_selector_all(".tabbar .tab-label", "e => e.map(x => x.textContent.trim())")
+        if labels != ["홈", "도구", "코스", "가이드", "더보기"]:
+            fail(f"tab labels {labels}")
+        if page.get_attribute(".tabbar a[aria-current=page]", "href") != "/ko/":
+            fail("home tab is not the current tab on the home page")
+        if page.is_visible("#nav-toggle"):
+            fail("header hamburger still shown on a phone with the tab bar")
+        overlap = page.evaluate("""() => {
+          window.scrollTo(0, document.documentElement.scrollHeight);
+          const bar = document.querySelector('.tabbar').getBoundingClientRect();
+          const foot = document.querySelector('.foot-base').getBoundingClientRect();
+          return {gap: bar.top - foot.bottom, pad: parseFloat(getComputedStyle(document.body).paddingBottom), bar: bar.height};
+        }""")
+        if overlap["gap"] < 0:
+            fail(f"footer runs under the tab bar: {overlap}")
+        if overlap["pad"] < overlap["bar"] - 1:
+            fail(f"body padding {overlap['pad']} < tab bar height {overlap['bar']:.1f}")
+
+        page.click(".tabbar a[href='/ko/tools/']")
+        page.wait_for_load_state("networkidle")
+        if "/ko/tools/" not in page.url:
+            fail(f"tools tab navigation -> {page.url}")
+        if page.get_attribute(".tabbar a[aria-current=page]", "href") != "/ko/tools/":
+            fail("tools tab is not current on /ko/tools/")
+        page.goto(f"http://127.0.0.1:{PORT}/ko/guides/korea-essentials-1330/", wait_until="networkidle")
+        if page.get_attribute(".tabbar a[aria-current=page]", "href") != "/ko/guides/":
+            fail("guides tab is not current inside a guide")
+        page.goto(f"http://127.0.0.1:{PORT}/ko/about/", wait_until="networkidle")
+        if not page.eval_on_selector("#more-tab", "e => e.classList.contains('is-cur')"):
+            fail("more tab is not marked current on /ko/about/")
+
+        page.goto(f"http://127.0.0.1:{PORT}/ko/", wait_until="networkidle")
+        page.click("#more-tab")
+        page.wait_for_timeout(300)
+        if not page.is_visible("#more-sheet"):
+            fail("more sheet did not open")
+        if page.get_attribute("#more-tab", "aria-expanded") != "true":
+            fail("more tab aria-expanded not true while the sheet is open")
+        rows = page.eval_on_selector_all("#more-sheet .more-row", "e => e.length")
+        if rows != 4:
+            fail(f"more sheet rows {rows} (want shortcut, feedback, about, privacy)")
+        if page.eval_on_selector_all("#more-sheet .more-langs a", "e => e.length") != 5:
+            fail("more sheet language links missing")
+        page.keyboard.press("Escape")
+        page.wait_for_timeout(250)
+        if page.is_visible("#more-sheet"):
+            fail("Escape did not close the more sheet")
+        page.click("#more-tab")
+        page.wait_for_timeout(250)
+        page.click("#more-sheet .more-langs a[href='/ja/']")
+        page.wait_for_load_state("networkidle")
+        if "/ja/" not in page.url:
+            fail(f"language switch from the more sheet -> {page.url}")
+
+        # the sheet's shortcut row is the same hybrid path as the other two
+        page.goto(f"http://127.0.0.1:{PORT}/ko/", wait_until="networkidle")
+        page.click("#more-tab")
+        page.wait_for_timeout(250)
+        page.click("#more-install")
+        page.wait_for_timeout(350)
+        if not page.is_visible("#add-sheet"):
+            fail("more sheet install row did not open the device guide without a prompt")
+        if page.is_visible("#more-sheet"):
+            fail("more sheet stayed open behind the device guide")
+        page.click("#add-close")
+        sc = page.evaluate(SHORTCUT_EVENTS)
+        if [(d.get("placement"), d.get("mode")) for d in sc] != [("more", "sheet")]:
+            fail(f"more sheet shortcut tap {sc}")
+        ph.close()
 
         # a desktop browser without a prompt: the header button is the entry and
         # it opens the same guide
@@ -328,25 +413,30 @@ def main() -> int:
             fail("banner stayed after its prompt was shown")
         page.screenshot(path=str(DOWN / "ktripkit-shortcut-prompt-banner.png"))
 
-        # menu button: same one tap, and the prompt is used only once per capture
+        # menu button on a tablet: same one tap, and the prompt is used only once
+        one_tab = browser.new_context(viewport={"width": 820, "height": 1180}, user_agent=CHROME_UA,
+                                      locale="ko-KR")
+        page = one_tab.new_page()
+        page.add_init_script(TRACK_CTX)
+        page.goto(f"http://127.0.0.1:{PORT}/ko/", wait_until="networkidle")
         page.evaluate(FAKE_PROMPT, "accepted")
         page.click("#nav-toggle")
         page.wait_for_timeout(200)
         page.click("#mnav-add")
         page.wait_for_timeout(500)
-        if page.evaluate("window.__prompts.map(p => p.called)") != [1, 1]:
+        if page.evaluate("window.__prompts.map(p => p.called)") != [1]:
             fail(f"menu tap did not call prompt(): {page.evaluate('window.__prompts.map(p => p.called)')}")
         if page.is_visible("#add-sheet"):
             fail("menu tap opened the guide although a prompt existed")
         if page.is_visible("#mnav"):
             fail("mobile menu stayed open after tapping its add button")
         sc = page.evaluate(SHORTCUT_EVENTS)
-        if [(d.get("placement"), d.get("mode")) for d in sc] != [("banner", "prompt"), ("menu", "prompt")]:
-            fail(f"one-tap shortcut taps {sc}")
+        if [(d.get("placement"), d.get("mode")) for d in sc] != [("menu", "prompt")]:
+            fail(f"one-tap menu tap {sc}")
         ga = [e for e in page.evaluate(GA_EVENTS) if e["name"] == "shortcut_save_click"]
-        if [(e["params"].get("placement"), e["params"].get("method")) for e in ga] != [
-                ("banner", "prompt"), ("menu", "prompt")]:
+        if [(e["params"].get("placement"), e["params"].get("method")) for e in ga] != [("menu", "prompt")]:
             fail(f"GA one-tap shortcut_save_click events {ga}")
+        one_tab.close()
         one.close()
 
         # ---------- one-tap half, desktop: the header button goes straight to the
@@ -403,6 +493,7 @@ def main() -> int:
         page.goto(f"http://127.0.0.1:{PORT}/en/", wait_until="networkidle")
         page.wait_for_timeout(600)
         page.screenshot(path=str(DOWN / "ktripkit-home-desktop.png"), full_page=True)
+        page.screenshot(path=str(DOWN / "ktripkit-slim-home-desktop.png"), full_page=True)
         page.goto(f"http://127.0.0.1:{PORT}/en/tools/tax-refund/", wait_until="networkidle")
         page.fill("#tr-amount", "120000")
         page.wait_for_timeout(400)
@@ -528,6 +619,17 @@ def main() -> int:
         page.goto(f"http://127.0.0.1:{PORT}/en/", wait_until="networkidle")
         page.wait_for_timeout(600)
         page.screenshot(path=str(DOWN / "ktripkit-home-mobile-visual.png"), full_page=True)
+
+        # the slim home: under half the previous scroll length on a phone
+        for lang in ("en", "ja", "zh-tw", "zh-cn", "ko"):
+            page.goto(f"http://127.0.0.1:{PORT}/{lang}/", wait_until="networkidle")
+            page.wait_for_timeout(350)
+            height = page.evaluate("document.documentElement.scrollHeight")
+            if height > 3800:
+                fail(f"{lang}: mobile home still {height}px tall (want < 3800 = half of 7.9k)")
+        page.goto(f"http://127.0.0.1:{PORT}/en/", wait_until="networkidle")
+        page.wait_for_timeout(400)
+        page.screenshot(path=str(DOWN / "ktripkit-slim-home-mobile.png"), full_page=True)
         page.goto(f"http://127.0.0.1:{PORT}/en/tools/", wait_until="networkidle")
         page.wait_for_timeout(500)
         page.screenshot(path=str(DOWN / "ktripkit-tools-mobile.png"), full_page=True)
