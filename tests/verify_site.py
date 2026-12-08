@@ -37,6 +37,12 @@ def warn(msg: str) -> None:
     warnings.append(msg)
 
 
+BLOG_POSTS = ["incheon-airport-to-seoul-late-night-2026",
+              "olive-young-tax-refund-instant-vs-airport-2026",
+              "kspo-dome-gocheok-last-train-after-concert-2026",
+              "korea-daily-budget-cafe-convenience-taxi-2026"]
+
+
 def expected_paths() -> set[str]:
     out = set()
     for lang in LANGS:
@@ -47,6 +53,9 @@ def expected_paths() -> set[str]:
         out.add(f"/{lang}/feedback/")
         out.add(f"/{lang}/about/")
         out.add(f"/{lang}/privacy/")
+        out.add(f"/{lang}/blog/")
+        for slug in BLOG_POSTS:
+            out.add(f"/{lang}/blog/{slug}/")
         for s in TOOLS:
             out.add(f"/{lang}/tools/{s}/")
         for s in GUIDES:
@@ -166,7 +175,20 @@ def check_page(path: str, lang: str) -> None:
         err(f"{where}: missing og title/description/url")
     if p.metas.get("og:url") != canonical:
         err(f"{where}: og:url mismatch")
-    if p.metas.get("og:image") != BASE + "/assets/img/og.png":
+    og_image = p.metas.get("og:image", "")
+    if "/blog/" in path and path.strip("/").count("/") >= 2:
+        # an article uses its own cover-og.jpg; the file must actually exist
+        slug = path.strip("/").split("/")[-1]
+        want_og = f"{BASE}/assets/blog/{slug}-cover-og.jpg"
+        if og_image != want_og:
+            err(f"{where}: og:image {og_image!r} != {want_og!r}")
+        if not (PUBLIC / "assets" / "blog" / f"{slug}-cover-og.jpg").exists():
+            err(f"{where}: cover-og.jpg missing")
+        if not (PUBLIC / "assets" / "blog" / f"{slug}-cover.webp").exists():
+            err(f"{where}: cover.webp missing")
+        if p.metas.get("og:type") != "article":
+            err(f"{where}: og:type {p.metas.get('og:type')!r} != 'article'")
+    elif og_image != BASE + "/assets/img/og.png":
         err(f"{where}: og:image mismatch")
     if p.metas.get("og:locale") not in ("en_US", "ja_JP", "zh_TW", "zh_CN", "ko_KR"):
         err(f"{where}: og:locale {p.metas.get('og:locale')!r}")

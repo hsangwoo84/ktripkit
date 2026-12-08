@@ -592,3 +592,83 @@ Stops: 불국사 (불국사, 100 min); 대릉원 (대릉원, 60 min); 첨성대 
 Palaces, K-pop, shopping and the river — one city, four days, no wasted transfers.
 Stops: 1일차 · 경복궁 · 북촌 (경복궁역, 240 min); 2일차 · 케이팝 코스 (삼성역, 300 min); 3일차 · 명동 · 성수 (명동역, 240 min); 4일차 · 한강 · 야시장 (여의나루역, 180 min)
 
+## Blog: Incheon Airport to Seoul after midnight: the last train, the night bus and the 40% taxi
+The last AREX train leaves T1 at 23:38 and T2 at 23:32. After that: ₩17,000–18,000 night buses to 04:50, or a ₩55,000–95,000 taxi with a 40% surcharge from 23:00. Fares, timetables and a decision table, checked 8 Dec 2026.
+
+Answer:
+- The last Seoul-bound AREX all-stop train leaves T1 at 23:38 and T2 at 23:32, so you need to be through arrivals about 15 minutes earlier — the express train is gone by 22:48.
+- After that, four night buses run until 04:50 for ₩17,000–18,000: N6000 to Gangnam, N6002 to Hongdae and Cheongnyangni, N6701 to Seoul Station and Dongdaemun, N6703 to COEX, Jamsil and Gwangnaru.
+- A taxi to Seoul costs ₩55,000–95,000 by area and the Seoul meter adds 40% between 23:00 and 02:00 — for two people going to Hongdae, the ₩34,000 bus pair is still cheaper.
+
+FAQ:
+Q: My flight lands at 23:00 at T1. Can I still catch the train?
+A: Only if you clear arrivals and reach the station by 23:38. Immigration and baggage are outside your control, so treat 23:20 in the arrivals hall as the realistic cut-off. If you miss it, N6002 leaves T1 at 00:00 for Hongdae, or N6701 at 23:50 for Seoul Station.
+Q: Do the night buses go to Myeongdong?
+A: There is no night bus stop in Myeongdong itself. Take N6701 to Seoul Station (80 minutes) or Euljiro 1-ga (85 minutes) and walk about 12 minutes, or take a short taxi from there. N6002 stops at Hongdae, which is a ₩10,000–15,000 taxi ride from Myeongdong at night.
+Q: How much is a taxi from Incheon Airport to Seoul at 2 a.m.?
+A: Budget ₩55,000–65,000 to Hongdae, ₩65,000–75,000 to Seoul Station or Myeongdong, ₩75,000–90,000 to Gangnam and ₩80,000–95,000 to Jamsil, tolls included. Between 23:00 and 02:00 the Seoul meter adds a 40% surcharge, which is why a 23:30 arrival feels more expensive than a 02:30 one.
+Q: Can I pay the night bus by card?
+A: Buy a ticket first: N6000 and N6002 from the booth or the self-service machine, N6701 and N6703 also through the T-money GO app. Boarding with a tapped card is not the system on these routes — the driver checks the ticket.
+Q: Is a taxi worth it for three people?
+A: Often yes. Three adult night-bus tickets to Gangnam are ₩51,000; a taxi is ₩75,000–90,000 and drops you at the door 15 minutes earlier. For two people the bus is still roughly half the price.
+
+## Blog: Olive Young instant tax refund vs the airport: which one actually pays you more in 2026
+Korea's refund table pays 5.0–7.5% back. Instant refunds at Olive Young work under ₩1,000,000 per receipt and ₩5,000,000 per trip; the airport needs a customs stamp from ₩75,000. The effective rate at every basket size.
+
+Answer:
+- The refund amount is the same table wherever you claim it: ₩3,000 on a ₩50,000 basket (6.0%), ₩7,000 on ₩100,000 (7.0%), ₩75,000 on ₩1,000,000 (7.5%). Minimum receipt is ₩15,000.
+- Instant refund at the store wins on almost everything below the caps: under ₩1,000,000 per receipt and ₩5,000,000 per trip you pay the net price at the till and skip both airport queues.
+- At ₩1,000,000 or more on one receipt, instant stops — that is exactly where the refund hits ₩75,000, the threshold that sends you to the customs desk before check-in.
+
+FAQ:
+Q: Is the refund bigger if I claim it at the airport?
+A: No. The amount comes from the same published refund table, so a ₩100,000 receipt pays ₩7,000 either way. What changes is the cap, where you queue, and whether you get cash in hand or a smaller card charge.
+Q: Do I need my passport for an instant refund at Olive Young?
+A: Yes. The refund is only for foreign visitors and the receipt is issued against your passport. The same passport must be shown at the airport if you claim there instead.
+Q: Can I get an instant refund on a purchase over ₩1,000,000?
+A: No. Instant refund is for receipts under ₩1,000,000 and up to ₩5,000,000 per trip across all stores. Split the basket across two receipts only if the shop agrees — most will not split one purchase.
+Q: Why did my refund come out below 7%?
+A: The table steps up in bands, so the rate depends on where your receipt lands. Some goods are also excluded at certain branches (sanitary products, shopping bags, dried fruit), and store coupons are applied before the refund is calculated.
+Q: How much do I have to spend for a refund at all?
+A: ₩15,000 per receipt. Below that there is no refund on any route, so a ₩12,000 purchase is simply tax-paid.
+
+## Blog: KSPO DOME and Gocheok Sky Dome: how not to miss the last train after a concert
+KSPO DOME's last Line 5 train is 00:38 on weekdays but 23:49 at weekends; Gocheok Sky Dome runs 23:07–00:27 by direction. A show timeline, the routes to Myeongdong, Hongdae and Gangnam, and where to walk for a taxi.
+
+Answer:
+- Olympic Park station, the stop for KSPO DOME, has its last Line 5 train at 00:38 on weekdays and 23:49 on Saturdays and Sundays — the same show is a different night depending on the day.
+- Gocheok Sky Dome's Guil station (Line 1, Exit 2, 3-minute walk) has last trains between 23:07 and 00:27 that depend on direction, and express trains skip Guil entirely.
+- A 19:00 show ends around 21:30–22:00; the danger is the encore, the merchandise queue and the 10-minute walk. Be at the station 15 minutes before the last departure and you never need the 40% night taxi.
+
+FAQ:
+Q: What time do K-pop concerts end in Seoul?
+A: Most arena shows run 2.5–3 hours from the announced start, so a 19:00 show ends around 21:30–22:00. Encores, the goodbye ment and the merchandise queue add 10–30 minutes — which is exactly the margin the last train leaves you.
+Q: Can I catch the subway after a KSPO DOME show?
+A: Yes if the show ends by about 23:00. Olympic Park station (Line 5 and 9, Exit 3) has its last Line 5 train at 00:38 on weekdays but 23:49 at weekends, and the walk from the arena is 10 minutes.
+Q: Which station is Gocheok Sky Dome?
+A: Guil station on Line 1, Exit 2, a 3-minute walk. The catch is that express trains skip Guil, so check the train's destination board and take the all-stop service.
+Q: Is there a taxi at the venue after the show?
+A: There is a rank, and it jams for 30–40 minutes after a sold-out show. At KSPO DOME walk toward Olympic Park station or Bangi-dong; at Gocheok walk 15 minutes to Gaebong station, where the queue is shorter than at Guil.
+Q: How much more is a taxi after midnight?
+A: Seoul's meter adds 40% between 23:00 and 02:00, on top of the ₩4,800 base fare for the first 1.6 km. A ride that costs ₩20,000 at 22:30 costs about ₩28,000 at 00:30.
+
+## Blog: What a day in Seoul actually costs: coffee, convenience stores, taxis and the no-tip reality
+Subway ₩1,550, bus ₩1,500, coffee ₩5,000, convenience lunch ₩6,500, taxi base ₩4,800 with a 40% night surcharge. Three sample days and how tipping, VAT and the 10% service charge actually work in Korea. Checked 8 Dec 2026.
+
+Answer:
+- A day in Seoul on public transport, convenience food and one coffee lands around ₩18,000–₩26,000; the budget breakers are taxis and sit-down dinners, not tips.
+- There is no tipping in Korea and menu prices already include VAT — the extra 10% you may see is a service charge at some upscale restaurants and hotels, printed on the menu.
+- The taxi meter starts at ₩4,800 for 1.6 km and adds ₩100 every 131 m, with 40% more between 23:00 and 02:00 — which is why three people sharing a short ride is often cheaper than three subway fares.
+
+FAQ:
+Q: Do I have to tip in Korea?
+A: No. Restaurants, cafés, taxis and convenience stores do not expect a tip, and leaving one can cause confusion. A few upscale restaurants and hotel restaurants add a 10% service charge, which appears on the menu and on the bill.
+Q: Are menu prices tax-inclusive?
+A: Yes. The price you see on a menu or a shelf includes VAT. Nothing is added at the till except a service charge where one is printed.
+Q: How much is a day in Seoul for one person?
+A: On public transport, convenience food and one café coffee, about ₩18,000–₩26,000 excluding accommodation. A sit-down dinner and two taxi rides can double that in an evening.
+Q: Is the Climate Card worth it for one day?
+A: A one-day pass is ₩5,000 and a single subway ride is ₩1,550, so it pays from the fourth ride. Add ₩3,000 once if you do not already have a card. It covers Seoul only since 1 October 2026.
+Q: Can I pay by card everywhere?
+A: Almost everywhere: shops, cafés, taxis, convenience stores and most market stalls. Carry ₩10,000–20,000 in cash for the few small stalls that are cash-only.
+

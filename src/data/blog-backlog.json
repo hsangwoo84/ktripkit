@@ -1,0 +1,336 @@
+{
+  "_doc": "K-TripKit blog topic queue. tools/blog.py renders only posts whose JSON exists in src/data/blog/; this file is the editorial queue the daily action picks from. Order: priority ascending (1 = write next). Every entry names the tool it links to, so a post is never written without a landing page.",
+  "_rules": [
+    "One entry per article. Article language: author English first, then ja / zh-tw / zh-cn / ko in the same JSON (5 languages, never fewer).",
+    "Use only numbers that exist in src/data.py, src/data_places.py or the operator source you cite in the entry. No invented survey figures.",
+    "Rotate categories: never three posts in the same category in a row.",
+    "Every schema field below is required: slug, category, priority, intent, query, tool, angle."
+  ],
+  "updated": "2026-12-08",
+  "queue": [
+    {
+      "slug": "gimpo-airport-to-seoul-arrival-guide-2026",
+      "category": "transit",
+      "priority": 1,
+      "intent": "Airport arrival, comparison",
+      "query": "gimpo airport to seoul how to get there",
+      "tool": "airport-transfer",
+      "angle": "Gimpo is 20 minutes from Seoul by Line 5/9/AREX; compare the three routes with fares from data.py and the 23:00 cutoff."
+    },
+    {
+      "slug": "climate-card-1-3-7-day-breakeven-2026",
+      "category": "money",
+      "priority": 2,
+      "intent": "Money saving, comparison",
+      "query": "climate card vs t-money how many rides",
+      "tool": "transit-card",
+      "angle": "Break-even rides per pass length (5,000/10,000/20,000 won) against 1,550 per ride; include the 1 Oct 2026 Seoul-only change."
+    },
+    {
+      "slug": "seoul-subway-last-train-by-line-2026",
+      "category": "transit",
+      "priority": 3,
+      "intent": "Practical planning",
+      "query": "seoul subway last train time friday saturday",
+      "tool": "concert-venues",
+      "angle": "Weekday vs weekend last trains, using the venue table as the worked example; explain why Friday often follows the weekday timetable."
+    },
+    {
+      "slug": "korea-tax-refund-gimpo-vs-incheon-2026",
+      "category": "money",
+      "priority": 4,
+      "intent": "Refund logistics",
+      "query": "tax refund at gimpo airport korea",
+      "tool": "tax-refund",
+      "angle": "Which airports and downtown counters handle which receipt sizes; the 6,000,000 downtown cap and the 75,000 customs threshold."
+    },
+    {
+      "slug": "olive-young-vs-lotte-duty-free-prices-2026",
+      "category": "food",
+      "priority": 5,
+      "intent": "Shopping, price comparison",
+      "query": "olive young vs duty free korea cheaper",
+      "tool": "tax-refund",
+      "angle": "Compare net price after refund for a basket of the same items, using the published refund table; no brand claims beyond price."
+    },
+    {
+      "slug": "seoul-cafe-study-spots-seongsu-2026",
+      "category": "course",
+      "priority": 6,
+      "intent": "Neighbourhood guide",
+      "query": "seongsu cafe street seoul guide",
+      "tool": "live-korea",
+      "angle": "A route through Seongsu with the day's cost in coffee and subway fares; link to the food course."
+    },
+    {
+      "slug": "korea-convenience-store-breakfast-2026",
+      "category": "food",
+      "priority": 7,
+      "intent": "Budget eating",
+      "query": "korea convenience store breakfast what to buy",
+      "tool": "diet-card",
+      "angle": "Six breakfasts under 6,500 won with the allergen label reading, tied to the diet card."
+    },
+    {
+      "slug": "jamsil-indoor-stadium-concert-guide-2026",
+      "category": "kpop",
+      "priority": 8,
+      "intent": "Venue guide",
+      "query": "jamsil indoor stadium concert last train",
+      "tool": "concert-venues",
+      "angle": "Line 2 circle line last trains (00:50/00:54 weekday vs 23:50/23:54 weekend) and the Lotte World Mall locker backup."
+    },
+    {
+      "slug": "inspire-arena-incheon-concert-transfer-2026",
+      "category": "kpop",
+      "priority": 9,
+      "intent": "Venue guide",
+      "query": "inspire arena how to get there from seoul",
+      "tool": "concert-venues",
+      "angle": "AREX Cargo Terminal shuttle, the 23:32 last Seoul-bound train from T2 and the 70,000–90,000 won taxi fallback."
+    },
+    {
+      "slug": "korea-t-money-card-where-to-buy-2026",
+      "category": "transit",
+      "priority": 10,
+      "intent": "First-hour logistics",
+      "query": "where to buy t-money card seoul airport",
+      "tool": "transit-card",
+      "angle": "Card price (3,000), where to top up, and what happens if you only have a foreign card."
+    },
+    {
+      "slug": "seoul-taxi-app-foreign-card-2026",
+      "category": "transit",
+      "priority": 11,
+      "intent": "Payment friction",
+      "query": "kakao taxi foreign card seoul",
+      "tool": "taxi-card",
+      "angle": "What the meter does when the app fails: street hail, the Korean address card, and the night surcharge windows."
+    },
+    {
+      "slug": "korea-hanbok-palace-free-entry-2026",
+      "category": "course",
+      "priority": 12,
+      "intent": "Free things to do",
+      "query": "gyeongbokgung hanbok free entry",
+      "tool": "live-korea",
+      "angle": "The palace half-day route from data.COURSES with the transport cost and opening-hours source."
+    },
+    {
+      "slug": "seoul-airport-bus-6015-vs-arex-2026",
+      "category": "transit",
+      "priority": 13,
+      "intent": "Airport comparison",
+      "query": "airport bus 6015 myeongdong vs arex",
+      "tool": "airport-transfer",
+      "angle": "17,000 bus vs 4,750 train, door-to-door times from AIRPORT_AREAS, and luggage trade-offs."
+    },
+    {
+      "slug": "korea-vegan-restaurant-card-phrases-2026",
+      "category": "food",
+      "priority": 14,
+      "intent": "Dietary needs",
+      "query": "vegan in korea restaurant phrases",
+      "tool": "diet-card",
+      "angle": "The card sentences that actually work, plus the three dishes that hide fish sauce."
+    },
+    {
+      "slug": "seoul-kpop-ticket-drop-kst-2026",
+      "category": "kpop",
+      "priority": 15,
+      "intent": "Ticketing",
+      "query": "kpop ticket global interpark time kst",
+      "tool": "ticketing-clock",
+      "angle": "Convert the drop time to your timezone, the countdown checklist, and what to have open at 20:00 KST."
+    },
+    {
+      "slug": "korea-cash-vs-card-2026",
+      "category": "money",
+      "priority": 16,
+      "intent": "Payment logistics",
+      "query": "do i need cash in korea",
+      "tool": "live-korea",
+      "angle": "Where cards fail (markets, some taxis) and how much cash to carry, with the exchange-rate source."
+    },
+    {
+      "slug": "seoul-night-market-gwangjang-budget-2026",
+      "category": "food",
+      "priority": 17,
+      "intent": "Budget eating",
+      "query": "gwangjang market food prices",
+      "tool": "live-korea",
+      "angle": "A 15,000 won dinner crawl and the subway fares to get there and back."
+    },
+    {
+      "slug": "korea-allergy-card-restaurant-2026",
+      "category": "food",
+      "priority": 18,
+      "intent": "Safety",
+      "query": "korea allergy card restaurant staff",
+      "tool": "diet-card",
+      "angle": "What to show, what to say, and which dishes are the usual trap (shared fryer, anchovy stock)."
+    },
+    {
+      "slug": "seoul-world-cup-stadium-concert-2026",
+      "category": "kpop",
+      "priority": 19,
+      "intent": "Venue guide",
+      "query": "seoul world cup stadium concert line 6 last train",
+      "tool": "concert-venues",
+      "angle": "Line 6 only — the 00:45/00:49 weekday last train and the 23:49 weekend one; taxi to Hongdae as the exit plan."
+    },
+    {
+      "slug": "busan-taxi-fare-vs-seoul-2026",
+      "category": "transit",
+      "priority": 20,
+      "intent": "City comparison",
+      "query": "busan taxi fare night surcharge",
+      "tool": "taxi-card",
+      "angle": "Busan's 4,800/2 km meter, 20–30% night bands and why the same ride is cheaper than Seoul."
+    },
+    {
+      "slug": "jeju-taxi-fare-airport-2026",
+      "category": "transit",
+      "priority": 21,
+      "intent": "City comparison",
+      "query": "jeju airport taxi fare",
+      "tool": "taxi-card",
+      "angle": "Jeju's 4,300/2 km meter, 20% night band 23:00–04:00, and the rental-car alternative."
+    },
+    {
+      "slug": "korea-train-korail-vs-ktx-booking-2026",
+      "category": "course",
+      "priority": 22,
+      "intent": "Intercity",
+      "query": "seoul to busan train how to book",
+      "tool": "airport-transfer",
+      "angle": "Why this is a route article, not a booking guide: times and stations, with the tool links that stay in scope."
+    },
+    {
+      "slug": "seoul-rainy-day-indoor-route-2026",
+      "category": "course",
+      "priority": 23,
+      "intent": "Weather-dependent",
+      "query": "seoul rainy day indoor itinerary",
+      "tool": "live-korea",
+      "angle": "A rain route built on the same course data, plus the PM2.5 reading that changes the plan."
+    },
+    {
+      "slug": "korea-vat-refund-cosmetics-vs-fashion-2026",
+      "category": "money",
+      "priority": 24,
+      "intent": "Refund mechanics",
+      "query": "tax refund korea clothing cosmetics difference",
+      "tool": "tax-refund",
+      "angle": "The excluded-goods list by store type and how the refundable total shrinks."
+    },
+    {
+      "slug": "myeongdong-vs-hongdae-where-to-stay-2026",
+      "category": "course",
+      "priority": 25,
+      "intent": "Planning",
+      "query": "myeongdong or hongdae where to stay",
+      "tool": "airport-transfer",
+      "angle": "Decide by the last-train and airport numbers, not by vibe: times from AIRPORT_AREAS and the venue routes."
+    },
+    {
+      "slug": "seoul-subway-transfer-rules-2026",
+      "category": "transit",
+      "priority": 26,
+      "intent": "Rules",
+      "query": "seoul subway free transfer 30 minutes",
+      "tool": "transit-card",
+      "angle": "The 30-minute transfer rule, when it resets, and why a 1,550 fare often covers two rides."
+    },
+    {
+      "slug": "korea-late-night-food-seoul-2026",
+      "category": "food",
+      "priority": 27,
+      "intent": "Late night",
+      "query": "where to eat after midnight seoul",
+      "tool": "live-korea",
+      "angle": "Convenience-store hot food, 24-hour gukbap, and the taxi surcharge that decides whether you go."
+    },
+    {
+      "slug": "kspo-dome-seating-view-guide-2026",
+      "category": "kpop",
+      "priority": 28,
+      "intent": "Venue guide",
+      "query": "kspo dome seat view",
+      "tool": "concert-venues",
+      "angle": "Access and exit per gate rather than seat opinions: which exit shortens the walk to Olympic Park station."
+    },
+    {
+      "slug": "korea-transit-card-for-kids-2026",
+      "category": "transit",
+      "priority": 29,
+      "intent": "Family travel",
+      "query": "korea subway child fare age",
+      "tool": "transit-card",
+      "angle": "Child fares and the free-entry age bands, with the operator source; keep numbers to what is published."
+    },
+    {
+      "slug": "seoul-airport-arrival-first-hour-2026",
+      "category": "transit",
+      "priority": 30,
+      "intent": "First hour",
+      "query": "what to do first after landing incheon airport",
+      "tool": "airport-transfer",
+      "angle": "SIM, transit card, cash, train — the order that saves the most time, using only the site's own prices."
+    },
+    {
+      "slug": "korea-service-charge-vat-menu-2026",
+      "category": "food",
+      "priority": 31,
+      "intent": "Payment reality",
+      "query": "korea service charge 10% restaurants",
+      "tool": "live-korea",
+      "angle": "Where the 10% appears, where it does not, and how to read a Korean receipt."
+    },
+    {
+      "slug": "hongdae-late-night-bus-to-airport-2026",
+      "category": "transit",
+      "priority": 32,
+      "intent": "Return trip",
+      "query": "hongdae to incheon airport early morning",
+      "tool": "airport-transfer",
+      "angle": "The reverse direction of the night bus timetable, with the last N6002 departure from Cheongnyangni."
+    },
+    {
+      "slug": "korea-instant-refund-store-list-2026",
+      "category": "money",
+      "priority": 33,
+      "intent": "Refund mechanics",
+      "query": "which stores do instant tax refund korea",
+      "tool": "tax-refund",
+      "angle": "How to tell an instant-refund branch from an airport-voucher branch (the 택스리펀드 (즉시환급) label) and what to do when the branch cannot settle."
+    },
+    {
+      "slug": "korea-refund-card-vs-cash-2026",
+      "category": "money",
+      "priority": 34,
+      "intent": "Refund payout",
+      "query": "tax refund korea cash or card",
+      "tool": "tax-refund",
+      "angle": "Where the refund arrives as cash and where it returns to the card, and why that changes what you do with the last 20 minutes at the airport."
+    },
+    {
+      "slug": "seoul-palace-village-walking-route-2026",
+      "category": "course",
+      "priority": 35,
+      "intent": "Neighbourhood guide",
+      "query": "gyeongbokgung bukchon insadong walking route",
+      "tool": "live-korea",
+      "angle": "The palace half-day course from data.COURSES stop by stop, with the subway fares and the one-hour café stop that keeps it realistic."
+    },
+    {
+      "slug": "gocheok-dome-baseball-to-concert-2026",
+      "category": "kpop",
+      "priority": 36,
+      "intent": "Venue guide",
+      "query": "gocheok sky dome baseball concert same venue",
+      "tool": "concert-venues",
+      "angle": "The same stadium for baseball and concerts: exit 2 vs the crowd routes, express trains skipping Guil, and the Gaebong walk."
+    }
+  ]
+}

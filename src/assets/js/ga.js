@@ -11,12 +11,19 @@
   var body = document.body;
   var lang = body.getAttribute('data-lang') || 'en';
   var page = body.getAttribute('data-page') || '';
+  var articleTitle = body.getAttribute('data-article-title') || '';
+  var articleCategory = body.getAttribute('data-article-category') || '';
+  var articleSlug = body.getAttribute('data-article-slug') || '';
   var path = location.pathname;
   var LANGS = { en: 1, ja: 1, 'zh-tw': 1, 'zh-cn': 1, ko: 1 };
 
   function track(name, params) {
     if (typeof window.gtag !== 'function') return;
-    try { window.gtag('event', name, params || {}); } catch (e) {}
+    var p = params || {};
+    /* On a blog post every event carries the article's identity so GA4 can
+     * group by article_title / article_category (event-scope dimensions). */
+    if (articleTitle) { p.article_title = articleTitle; p.article_category = articleCategory; }
+    try { window.gtag('event', name, p); } catch (e) {}
   }
 
   window.KTK = window.KTK || {};
@@ -45,6 +52,9 @@
       }
     }
   } catch (e) {}
+
+  /* 1c. Blog post view — article_title / article_category dimensions. */
+  if (articleSlug) track('blog_view', { article_slug: articleSlug });
 
   /* 2. Tool pages — which tool, in which language. */
   var tm = path.match(/^\/(en|ja|zh-tw|zh-cn|ko)\/tools\/([a-z0-9-]+)\//);

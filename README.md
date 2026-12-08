@@ -13,6 +13,7 @@ Free, source-linked tools and guides for visitors to Korea, in five languages
 | Tools | `/{lang}/tools/` | eight tools grouped into Money, Transit, Daily, K-pop, Food |
 | Courses | `/{lang}/courses/` | 9 routes, filter by length / region / theme / text |
 | Guides | `/{lang}/guides/` | six long-form guides |
+| Blog | `/{lang}/blog/` | hub + articles: fares, timetables and refund tables, 5 languages |
 | Feedback | `/{lang}/feedback/` | private 1:1 form (Pages Function) |
 
 On phones (≤768 px) every language page carries a fixed bottom tab bar —
@@ -36,14 +37,19 @@ Tools:
 
 ```bash
 python3 tools/make_assets.py   # icons + og.png (only when changing artwork)
+python3 tools/make_blog_covers.py  # blog covers (only when adding a post)
 python3 tools/build.py         # writes public/
 python3 tests/test_tools.py    # data + Python unit tests
-python3 tests/verify_site.py   # 107 pages: SEO, hreflang, links, JSON-LD
+python3 tests/verify_site.py   # 132 pages: SEO, hreflang, links, JSON-LD
 python3 tests/browser_test.py  # Playwright: 1280/390, console 0, CLS, tools
 ```
 
 `public/` is the deployable output. `functions/` holds Cloudflare Pages
 Functions (root language routing, www→apex redirect, feedback API, live data API).
+
+Blog: posts are one JSON per article in `src/data/blog/`, topic queue in
+`src/data/blog-backlog.json`, rules in `docs/blog-editorial-guide.md`, renderer
+in `tools/blog.py`. Feeds at `/rss.xml` and `/{lang}/rss.xml`.
 
 Analytics, ads and indexing identifiers live at the top of `tools/build.py`
 (`GA_ID`, `ADSENSE_CLIENT`); the IndexNow key is `src/indexnow.txt`. See

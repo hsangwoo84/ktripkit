@@ -29,10 +29,11 @@
 <meta name="twitter:image" content="https://ktripkit.com/assets/img/og.png">
 <meta name="theme-color" content="#0f172a">
 <link rel="manifest" href="/ja/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="K-TripKit Blog" href="/ja/rss.xml">
 <link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/img/icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/icon-180.png">
-<link rel="stylesheet" href="/assets/css/style.css?v=13a2d7a0">
+<link rel="stylesheet" href="/assets/css/style.css?v=c29a28b7">
 <!-- Google tag (gtag.js) — GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T8WM301EVT"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-T8WM301EVT');</script>
@@ -56,6 +57,7 @@
       <a href="/ja/tools/">ツール</a>
       <a href="/ja/courses/">コース</a>
       <a href="/ja/guides/" class="is-cur" aria-current="page">ガイド</a>
+      <a href="/ja/blog/">ブログ</a>
       <a href="/ja/about/">このサイト</a>
     </nav>
     <div class="head-act">
@@ -79,6 +81,7 @@
     <a href="/ja/tools/">ツール</a>
     <a href="/ja/courses/">コース</a>
     <a href="/ja/guides/" class="is-cur" aria-current="page">ガイド</a>
+    <a href="/ja/blog/">ブログ</a>
     <a href="/ja/about/">このサイト</a>
     <a href="/ja/feedback/">ご意見</a>
     <button class="mnav-add" type="button" id="mnav-add">ホーム画面に追加</button>
@@ -190,6 +193,7 @@
     </div>
     <div class="foot-col">
       <p class="foot-h">このサイト</p>
+      <a href="/ja/blog/">ブログ</a>
       <a href="/ja/about/">このサイト</a>
       <a href="/ja/feedback/">ご意見</a>
       <a href="/ja/privacy/">プライバシー</a>
@@ -208,6 +212,10 @@
   <div class="more-scrim" data-more-close></div>
   <div class="more-panel" role="dialog" aria-modal="true" aria-labelledby="more-title">
     <div class="more-head"><b id="more-title">すべてのページ</b><button type="button" class="more-close" data-more-close aria-label="メニュー">×</button></div>
+    <a class="more-row more-row-blog" href="/ja/blog/">
+      <span class="more-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h10.5A2.5 2.5 0 0 1 18 6.5V20H7.5A2.5 2.5 0 0 1 5 17.5V4z"/><path d="M8 8h7"/><path d="M8 12h7"/><path d="M8 16h4"/></svg></span>
+      <span class="more-body"><b>ブログ</b><span>運賃・時刻表・還付表を確認日つきで</span></span>
+    </a>
     <button class="more-row" type="button" id="more-install">
       <span class="more-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.8 10.6 12 3.8l8.2 6.8"/><path d="M6.3 9.6V20h11.4V9.6"/><path d="M10 20v-5.2h4V20"/></svg></span>
       <span class="more-body"><b>ホーム画面に追加</b><span>アドレスバーなしで開く</span></span>
@@ -257,7 +265,7 @@
 </div>
 <script type="application/json" id="pwa-i18n">{"title": "ホーム画面にショートカットを保存", "body": "ホーム画面からワンタップで開けます。アプリストアのインストールではなく、ショートカットです。", "body_prompt": "ボタンを押すと、ブラウザがホーム画面に追加します。アプリストアもアカウントも不要です。", "save": "ホーム画面に追加", "add": "ホーム画面に追加", "how": "追加方法を見る", "later": "あとで", "sheet_title": "ホーム画面にショートカットを追加", "confirm": "わかりました", "menu": "ホーム画面に追加", "devices": {"samsung": {"label": "Samsung Internet", "kicker": "Samsung Internet・Android", "steps": ["右上の <b>≡<\/b>（または <b>⋮<\/b>）→ <b>現在のページを追加<\/b> を選びます。", "<b>ホーム画面<\/b> を選び、名前を確認して <b>追加<\/b> を押します。"], "note": "アプリのインストールではなく、アイコンの追加です。"}, "android": {"label": "Android", "kicker": "Android・Chrome", "steps": ["アドレスバー右の <b>⋮<\/b> → <b>ホーム画面に追加<\/b> を選びます。", "名前を確認して <b>追加<\/b> を押します。"], "note": "「ホーム画面に追加」はアイコンを作るだけで、アプリはインストールされません。"}, "ios": {"label": "iPhone・iPad", "kicker": "iPhone・iPad・Safari", "steps": ["画面下（またはアドレスバー横）の <b>共有<\/b> ボタンを押します。", "<b>ホーム画面に追加<\/b> を選び、右上の <b>追加<\/b> を押します。"], "note": "Safari で開く必要があります。カカオトークや Naver アプリ内では表示されません。"}, "inapp": {"label": "アプリ内", "kicker": "カカオトーク・Naver・Instagram", "steps": ["右上の <b>⋮<\/b> または <b>⋯<\/b> → <b>ブラウザで開く<\/b> を選びます。", "開いたブラウザで、その端末の手順どおりに追加します。"], "note": "アプリ内ブラウザには「ホーム画面に追加」メニューがありません。"}, "desktop": {"label": "パソコン", "kicker": "パソコンの Chrome・Edge", "steps": ["アドレスバー右の <b>⋮<\/b> → <b>キャスト、保存、共有<\/b> → <b>ショートカットを作成<\/b> を選びます。", "名前を確認して <b>作成<\/b> を押します。"], "note": "パソコンのデスクトップやタスクバーにショートカットを作ります。"}}}</script>
 <script src="/assets/js/app.js?v=32fa7c2b" defer></script>
-<script src="/assets/js/ga.js?v=4f99555a" defer></script>
+<script src="/assets/js/ga.js?v=3c72a100" defer></script>
 
 </body>
 </html>

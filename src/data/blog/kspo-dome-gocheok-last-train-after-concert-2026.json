@@ -1,0 +1,553 @@
+{
+  "slug": "kspo-dome-gocheok-last-train-after-concert-2026",
+  "category": "kpop",
+  "publish": "2026-12-08",
+  "updated": "2026-12-08",
+  "order": 20,
+  "cta": [
+    "concert-venues",
+    "taxi-card"
+  ],
+  "langs": {
+    "en": {
+      "short": "KSPO DOME & Gocheok after the show",
+      "kicker": "K-TripKit Blog · K-pop & shows",
+      "h1": "KSPO DOME and Gocheok Sky Dome: how not to miss the last train after a concert",
+      "lead": "The show time is not the number that decides your night — the last departure is. At KSPO DOME the Line 5 train leaves Olympic Park at 00:38 on a weekday but 23:49 at the weekend. At Gocheok it is 23:07–00:27 depending on direction. Here is the timeline, the 49-minute trap, and where to walk when the taxi rank jams.",
+      "title": "KSPO DOME & Gocheok: the last train after a K-pop concert",
+      "headline": "KSPO DOME and Gocheok: last trains and taxi tips after a show",
+      "description": "KSPO DOME's last Line 5 train is 00:38 on weekdays but 23:49 at weekends; Gocheok Sky Dome runs 23:07–00:27 by direction. A show timeline, the routes to Myeongdong, Hongdae and Gangnam, and where to walk for a taxi.",
+      "summary": [
+        "Olympic Park station, the stop for KSPO DOME, has its last Line 5 train at 00:38 on weekdays and 23:49 on Saturdays and Sundays — the same show is a different night depending on the day.",
+        "Gocheok Sky Dome's Guil station (Line 1, Exit 2, 3-minute walk) has last trains between 23:07 and 00:27 that depend on direction, and express trains skip Guil entirely.",
+        "A 19:00 show ends around 21:30–22:00; the danger is the encore, the merchandise queue and the 10-minute walk. Be at the station 15 minutes before the last departure and you never need the 40% night taxi."
+      ],
+      "keywords": [
+        "KSPO DOME last train",
+        "Gocheok Sky Dome subway",
+        "seoul concert last train",
+        "olympic park station last train",
+        "kpop concert taxi seoul"
+      ],
+      "cover_alt": "Fans walking out of a large domed arena lit red at night toward a subway station entrance, city skyline behind",
+      "figure_alt": "Bar chart of journey time to three Seoul bases from KSPO DOME and Gocheok Sky Dome: 35 to 50 minutes",
+      "figure_caption": "Door-to-door time with one transfer buffer. KSPO DOME is 10 minutes from its station; Gocheok is 3 — but Guil is served by Line 1 only.",
+      "figure": {
+        "unit": "min",
+        "bars": [
+          {
+            "label": "KSPO → Gangnam",
+            "text": "40 min",
+            "value": 40,
+            "note": "1 transfer"
+          },
+          {
+            "label": "KSPO → Myeongdong",
+            "text": "50 min",
+            "value": 50,
+            "note": "2 transfers"
+          },
+          {
+            "label": "KSPO → Hongdae",
+            "text": "50 min",
+            "value": 50,
+            "note": "1 transfer"
+          },
+          {
+            "label": "Gocheok → Gangnam",
+            "text": "45 min",
+            "value": 45,
+            "note": "1 transfer"
+          },
+          {
+            "label": "Gocheok → Myeongdong",
+            "text": "45 min",
+            "value": 45,
+            "note": "1 transfer"
+          },
+          {
+            "label": "Gocheok → Hongdae",
+            "text": "35 min",
+            "value": 35,
+            "note": "1 transfer, fastest base",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 7,
+      "faq": [
+        [
+          "What time do K-pop concerts end in Seoul?",
+          "Most arena shows run 2.5–3 hours from the announced start, so a 19:00 show ends around 21:30–22:00. Encores, the goodbye ment and the merchandise queue add 10–30 minutes — which is exactly the margin the last train leaves you."
+        ],
+        [
+          "Can I catch the subway after a KSPO DOME show?",
+          "Yes if the show ends by about 23:00. Olympic Park station (Line 5 and 9, Exit 3) has its last Line 5 train at 00:38 on weekdays but 23:49 at weekends, and the walk from the arena is 10 minutes."
+        ],
+        [
+          "Which station is Gocheok Sky Dome?",
+          "Guil station on Line 1, Exit 2, a 3-minute walk. The catch is that express trains skip Guil, so check the train's destination board and take the all-stop service."
+        ],
+        [
+          "Is there a taxi at the venue after the show?",
+          "There is a rank, and it jams for 30–40 minutes after a sold-out show. At KSPO DOME walk toward Olympic Park station or Bangi-dong; at Gocheok walk 15 minutes to Gaebong station, where the queue is shorter than at Guil."
+        ],
+        [
+          "How much more is a taxi after midnight?",
+          "Seoul's meter adds 40% between 23:00 and 02:00, on top of the ₩4,800 base fare for the first 1.6 km. A ride that costs ₩20,000 at 22:30 costs about ₩28,000 at 00:30."
+        ]
+      ],
+      "sources": [
+        [
+          "Seoul Metropolitan Government — taxi fare system and night surcharge",
+          "https://www.seoul.go.kr/"
+        ],
+        [
+          "Seoul Metro — Line 5 timetable and last trains",
+          "https://www.seoulmetro.co.kr/"
+        ],
+        [
+          "KSPO DOME — venue access information",
+          "https://www.kspo.or.kr/"
+        ],
+        [
+          "Gocheok Sky Dome — venue access information",
+          "https://www.gocheokdom.com/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer: the last departure, not the show time</h2>\n<p><strong>KSPO DOME</strong> (Olympic Park station, Line 5 and 9, Exit 3, 10-minute walk): last Line 5 train at <strong>00:38</strong> on a weekday and <strong>23:49</strong> on Saturday or Sunday.</p>\n<p><strong>Gocheok Sky Dome</strong> (Guil station, Line 1, Exit 2, 3-minute walk): last trains between <strong>23:07 and 00:27</strong>, and the exact time depends on the direction you are travelling.</p>\n<p>A 19:00 show ends around 21:30–22:00. That leaves you roughly two hours of slack on a weekday and about an hour at the weekend — enough, unless the encore runs long and you join the merchandise queue.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='venues'>Last trains, by venue and day</h2>\n<p>Weekend last trains in Seoul run 45–60 minutes earlier than weekday ones on most lines. That single fact turns a comfortable Saturday plan into a missed train.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Last departures from the station serving each venue, checked 8 Dec 2026</caption>\n<thead><tr><th scope='col'>Venue</th><th scope='col'>Station · exit · walk</th><th scope='col' class='num'>Weekday last</th><th scope='col' class='num'>Sat–Sun last</th><th scope='col'>Watch out</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME</td><td>Olympic Park · Exit 3 · 10 min</td><td class='num'>00:38</td><td class='num'>23:49</td><td>Line 5 toward Wangsimni; 49 minutes earlier at weekends</td></tr>\n<tr><td>Gocheok Sky Dome</td><td>Guil · Exit 2 · 3 min</td><td class='num'>23:07–00:27</td><td class='num'>23:10–00:19</td><td>Direction matters; express trains skip Guil</td></tr>\n<tr><td>Jamsil Indoor Stadium</td><td>Jamsil · Exit 7 · 8 min</td><td class='num'>00:50 / 00:54</td><td class='num'>23:50 / 23:54</td><td>Line 2 circle line; about an hour earlier at weekends</td></tr>\n<tr><td>Seoul World Cup Stadium</td><td>World Cup Stadium · Exit 1 · 10 min</td><td class='num'>00:45 / 00:49</td><td class='num'>23:49 / 23:57</td><td>Line 6 only — no nearby alternative line at night</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>These are departure times from the station, not arrivals at your hotel. Allow the walk plus 3–5 minutes to get through the gate and down to the platform.</p>\n<p>The <a href='/en/tools/concert-venues/'>venue tool</a> holds the same figures with the route from Myeongdong, Hongdae and Gangnam for each venue.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='timeline'>A 19:00 show, hour by hour</h2>\n<p>This is the part tour listings never tell you: the clock that matters starts at the encore, not at the ticket time.</p>\n<div class='table-wrap'><table class='data'>\n<caption>KSPO DOME, Saturday, show starts 19:00</caption>\n<thead><tr><th scope='col' class='num'>Time</th><th scope='col'>What is happening</th><th scope='col'>Your move</th></tr></thead>\n<tbody>\n<tr><td class='num'>16:30</td><td>Merchandise queue opens</td><td>Buy now, not after the show — the post-show queue is 40 minutes</td></tr>\n<tr><td class='num'>18:30</td><td>Doors close soon</td><td>Use the station locker for shopping bags; you cannot take them to the seat</td></tr>\n<tr><td class='num'>21:45</td><td>Main set ends</td><td>Nothing yet — the encore is coming</td></tr>\n<tr><td class='num'>22:10</td><td>Encore ends</td><td>Leave immediately; do not join any queue</td></tr>\n<tr><td class='num'>22:22</td><td>Out of the arena</td><td>Walk to Exit 3, do not stop for photos at the gate</td></tr>\n<tr><td class='num'>22:35</td><td>Olympic Park station</td><td>You have 74 minutes before the 23:49 train</td></tr>\n</tbody></table></div>\n<p>On a weekday the same show leaves you two hours. That is the whole difference between a relaxed exit and a ₩30,000 taxi.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='gap'>The 49-minute trap</h2>\n<p>Line 5 at Olympic Park is the only line at the venue, so there is no second chance. The 49-minute weekend gap catches people who checked the timetable on a Thursday and flew home believing it applied to Saturday.</p>\n<ul>\n<li><strong>Check the day, not just the line.</strong> Friday nights mostly follow the weekday timetable; Saturday and Sunday do not.</li>\n<li><strong>Check the direction.</strong> A train toward Wangsimni is not the same as a train toward Banghwa; the last times differ.</li>\n<li><strong>Know your transfer's last train too.</strong> Arriving at your transfer station at 00:30 is useless if your connecting line stopped at 23:50.</li>\n</ul>\n<p>The safest way to plan: take the last departure at your transfer station, subtract the ride, and work back to the time you must be on the platform at the venue. Do that once, and the same calculation holds for every show at that venue.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='routes'>Getting to Myeongdong, Hongdae and Gangnam</h2>\n<p>Most visitors stay in one of three areas. These are door-to-door times with one transfer buffer, from the venue's own station.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>Venue to base, with the number of transfers</caption>\n<thead><tr><th scope='col'>Base</th><th scope='col'>From KSPO DOME</th><th scope='col'>From Gocheok</th></tr></thead>\n<tbody>\n<tr><td>Gangnam</td><td>40 min · 1 transfer</td><td>45 min · 1 transfer</td></tr>\n<tr><td>Myeongdong</td><td>50 min · 2 transfers</td><td>45 min · 1 transfer</td></tr>\n<tr><td>Hongdae</td><td>50 min · 1 transfer</td><td>35 min · 1 transfer</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Times include the walk from the arena and a transfer buffer. They are typical journey times, not timetables — the last-train constraint matters more than the average.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>When you do miss it: the taxi</h2>\n<p>Both venues have a rank, and both ranks are the worst place to be for 30–40 minutes after a sold-out show. The locals' move is to walk out of the crowd.</p>\n<ul>\n<li><strong>KSPO DOME:</strong> walk toward Olympic Park station or Bangi-dong and hail a passing taxi on the main road.</li>\n<li><strong>Gocheok:</strong> walk 15 minutes to Gaebong station; the queue there is shorter than the one at Guil.</li>\n<li><strong>Surcharge:</strong> 40% between 23:00 and 02:00 on the Seoul meter, 20% from 22:00–23:00 and 02:00–04:00. A ₩20,000 ride becomes about ₩28,000.</li>\n<li><strong>Address in Korean:</strong> show the driver the <a href='/en/tools/taxi-card/'>address card</a> rather than saying the hotel name in English.</li>\n</ul>\n<p>The one-night-late decision: a taxi from Olympic Park to Gangnam is one of the cheaper long rides in the city. If the alternative is standing on a platform at 00:10 watching the board, take the taxi.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>Concert-night checklist</h2>\n<ul>\n<li><strong>Before the show:</strong> look up the last train from your transfer station, not just the venue station.</li>\n<li><strong>Luggage:</strong> use the station lockers at Olympic Park or Mongchontoseong; arenas rarely have enough.</li>\n<li><strong>Battery:</strong> maps and ticket apps drain a phone in a queue; carry a cable, not just a power bank.</li>\n<li><strong>Exit:</strong> agree a meeting point outside before the encore, because the mobile network collapses when 15,000 people leave at once.</li>\n<li><strong>Weather:</strong> the walk from KSPO DOME is 10 minutes in the open; in rain, that is the difference between 22:35 and 22:50 at the station.</li>\n</ul>\n</section>"
+    },
+    "ja": {
+      "short": "KSPO DOME・高尺ドーム 終演後",
+      "kicker": "K-TripKit ブログ・K-POP・公演",
+      "h1": "KSPO DOMEと高尺スカイドーム、公演後に終電を逃さない方法",
+      "lead": "公演の開始時刻ではなく、終電の時刻が夜を決めます。KSPO DOMEは平日00:38、週末23:49にオリンピック公園駅の5号線が終わります。高尺は方向によって23:07〜00:27。タイムライン、49分の罠、タクシー乗り場が詰まったときの歩き方をまとめました。",
+      "title": "KSPO DOME・高尺ドーム：K-POP公演後の終電とタクシー",
+      "headline": "KSPO DOMEと高尺：公演後の終電とタクシーの実際",
+      "description": "KSPO DOMEの5号線終電は平日00:38、週末23:49。高尺スカイドームは方向により23:07〜00:27です。公演のタイムライン、明洞・弘大・江南への経路、タクシーが詰まったときの歩き方、2026年12月8日確認。",
+      "summary": [
+        "KSPO DOMEの最寄りオリンピック公園駅の5号線終電は平日00:38、土日23:49。同じ公演でも曜日で夜が変わります。",
+        "高尺スカイドームの九一站（1号線2番出口、徒歩3分）は方向によって23:07〜00:27。急行は九一に停まりません。",
+        "19:00開演は21:30〜22:00に終演。危ないのはアンコール、物販の列、徒歩10分です。終電の15分前に駅にいれば、40%の深夜タクシーは不要です。"
+      ],
+      "keywords": [
+        "KSPO DOME 終電",
+        "高尺スカイドーム 地下鉄",
+        "ソウル 公演 終電",
+        "オリンピック公園駅 終電",
+        "K-POP 公演 タクシー"
+      ],
+      "cover_alt": "夜に赤く光る大きなドームから地下鉄駅の階段へ向かって歩く観客と、後ろの都市の夜景",
+      "figure_alt": "KSPO DOMEと高尺スカイドームからソウルの3拠点までの所要時間の棒グラフ：35〜50分",
+      "figure_caption": "乗り換え1回分の余裕を含むドアツードア時間。KSPOは駅まで徒歩10分、高尺は3分ですが九一は1号線だけです。",
+      "figure": {
+        "unit": "min",
+        "bars": [
+          {
+            "label": "KSPO → 江南",
+            "text": "40分",
+            "value": 40,
+            "note": "乗換1回"
+          },
+          {
+            "label": "KSPO → 明洞",
+            "text": "50分",
+            "value": 50,
+            "note": "乗換2回"
+          },
+          {
+            "label": "KSPO → 弘大",
+            "text": "50分",
+            "value": 50,
+            "note": "乗換1回"
+          },
+          {
+            "label": "高尺 → 江南",
+            "text": "45分",
+            "value": 45,
+            "note": "乗換1回"
+          },
+          {
+            "label": "高尺 → 明洞",
+            "text": "45分",
+            "value": 45,
+            "note": "乗換1回"
+          },
+          {
+            "label": "高尺 → 弘大",
+            "text": "35分",
+            "value": 35,
+            "note": "乗換1回・最短",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 7,
+      "faq": [
+        [
+          "ソウルのK-POP公演は何時に終わりますか？",
+          "アリーナ公演は開始から2.5〜3時間が一般的で、19:00開演なら21:30〜22:00に終演します。アンコールと挨拶、物販の列で10〜30分伸びます。それが終電との余裕そのものです。"
+        ],
+        [
+          "KSPO DOMEの公演後でも地下鉄に間に合いますか？",
+          "23:00ごろまでに終演すれば間に合います。オリンピック公園駅（5号線・9号線、3番出口）の5号線終電は平日00:38、週末23:49で、ドームから徒歩10分です。"
+        ],
+        [
+          "高尺スカイドームの最寄り駅は？",
+          "1号線の九一站、2番出口から徒歩3分です。急行が九一を通過するので、行き先表示を確認して各駅停車に乗ってください。"
+        ],
+        [
+          "公演後に会場でタクシーはつかまりますか？",
+          "乗り場はありますが、完売公演の後は30〜40分詰まります。KSPOではオリンピック公園駅か盤浦洞（パンポドン）方向へ、高尺では15分歩いて開峰駅へ。九一より列が短いです。"
+        ],
+        [
+          "深夜のタクシーはどれくらい高くなりますか？",
+          "ソウルのメーターは23:00〜02:00に40%増しです。初乗り1.6km 4,800ウォンに加えてかかり、22:30に20,000ウォンの距離が00:30には約28,000ウォンになります。"
+        ]
+      ],
+      "sources": [
+        [
+          "서울특별시 — 택시 요금체계·심야 할증",
+          "https://www.seoul.go.kr/"
+        ],
+        [
+          "서울교통공사 — 5호선 시각표·막차",
+          "https://www.seoulmetro.co.kr/"
+        ],
+        [
+          "KSPO DOME — 오시는 길",
+          "https://www.kspo.or.kr/"
+        ],
+        [
+          "고척스카이돔 — 오시는 길",
+          "https://www.gocheokdom.com/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>結論：公演時刻ではなく終電</h2>\n<p><strong>KSPO DOME</strong>（オリンピック公園駅、5号線・9号線、3番出口、徒歩10分）：5号線の終電は平日<strong>00:38</strong>、土日<strong>23:49</strong>。</p>\n<p><strong>高尺スカイドーム</strong>（九一站、1号線、2番出口、徒歩3分）：終電は<strong>23:07〜00:27</strong>で、行く方向によって変わります。</p>\n<p>19:00開演なら21:30〜22:00に終演。平日は約2時間、週末は約1時間の余裕があります。アンコールが伸びて物販の列に並ばなければ足ります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='venues'>会場別・曜日別の終電</h2>\n<p>ソウルの週末の終電は多くの路線で平日より45〜60分早い。この一点が、余裕のある土曜の予定を乗り遅れに変えます。</p>\n<div class='table-wrap'><table class='data'>\n<caption>各会場の最寄り駅の終電（2026年12月8日確認）</caption>\n<thead><tr><th scope='col'>会場</th><th scope='col'>駅・出口・徒歩</th><th scope='col' class='num'>平日</th><th scope='col' class='num'>土日</th><th scope='col'>注意</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME</td><td>オリンピック公園・3番・10分</td><td class='num'>00:38</td><td class='num'>23:49</td><td>5号線・往十里方面。週末は49分早い</td></tr>\n<tr><td>高尺スカイドーム</td><td>九一・2番・3分</td><td class='num'>23:07〜00:27</td><td class='num'>23:10〜00:19</td><td>方向で変わる。急行は九一通過</td></tr>\n<tr><td>蚕室室内体育館</td><td>蚕室・7番・8分</td><td class='num'>00:50 / 00:54</td><td class='num'>23:50 / 23:54</td><td>2号線環状線。週末は約1時間早い</td></tr>\n<tr><td>ソウルワールドカップ競技場</td><td>ワールドカップ競技場・1番・10分</td><td class='num'>00:45 / 00:49</td><td class='num'>23:49 / 23:57</td><td>6号線のみ。夜の代替路線なし</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>駅の出発時刻で、ホテル到着時刻ではありません。徒歩に加え、改札を通ってホームに下りる3〜5分も見てください。</p>\n<p><a href='/ja/tools/concert-venues/'>会場ツール</a>には同じ数字と、明洞・弘大・江南からの経路が入っています。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='timeline'>19:00開演の一日の流れ</h2>\n<p>公演案内が教えてくれない部分です。効いてくる時計はチケットの時刻ではなくアンコールから始まります。</p>\n<div class='table-wrap'><table class='data'>\n<caption>KSPO DOME・土曜・19:00開演</caption>\n<thead><tr><th scope='col' class='num'>時刻</th><th scope='col'>できごと</th><th scope='col'>あなたの動き</th></tr></thead>\n<tbody>\n<tr><td class='num'>16:30</td><td>物販の列ができる</td><td>終演後ではなく今買う。終演後の列は40分</td></tr>\n<tr><td class='num'>18:30</td><td>まもなく入場締切</td><td>駅ロッカーに買い物袋を預ける。客席には持ち込めない</td></tr>\n<tr><td class='num'>21:45</td><td>本編終了</td><td>まだ動かない。アンコールが来る</td></tr>\n<tr><td class='num'>22:10</td><td>アンコール終了</td><td>すぐ出る。列には並ばない</td></tr>\n<tr><td class='num'>22:22</td><td>会場の外</td><td>3番出口へ。出口で写真を撮らない</td></tr>\n<tr><td class='num'>22:35</td><td>オリンピック公園駅</td><td>23:49まで74分ある</td></tr>\n</tbody></table></div>\n<p>平日なら同じ公演で2時間あります。余裕のある退出と30,000ウォンのタクシーの差はそれだけです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='gap'>49分の罠</h2>\n<p>オリンピック公園は5号線しかないので、二度目のチャンスがありません。週末の49分差は、木曜に時刻表を見て土曜も同じだと思った人を捕まえます。</p>\n<ul>\n<li><strong>曜日を見る。</strong>金曜はおおむね平日ダイヤ、土日は違います。</li>\n<li><strong>方向を見る。</strong>往十里方面と傍花方面で終電が異なります。</li>\n<li><strong>乗り換え先の終電も見る。</strong>乗換駅に00:30に着いても、接続路線が23:50に終わっていれば意味がありません。</li>\n</ul>\n<p>安全な計画は、乗換駅の終電から乗車時間を引き、会場のホームにいるべき時刻まで逆算することです。一度やっておけば、その会場のどの公演にも同じ計算が使えます。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='routes'>明洞・弘大・江南への行き方</h2>\n<p>多くの旅行者はこの3エリアに泊まります。乗り換え1回分の余裕を含むドアツードアの時間です。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>会場から拠点まで（乗り換え回数）</caption>\n<thead><tr><th scope='col'>拠点</th><th scope='col'>KSPO DOMEから</th><th scope='col'>高尺から</th></tr></thead>\n<tbody>\n<tr><td>江南</td><td>40分・乗換1回</td><td>45分・乗換1回</td></tr>\n<tr><td>明洞</td><td>50分・乗換2回</td><td>45分・乗換1回</td></tr>\n<tr><td>弘大</td><td>50分・乗換1回</td><td>35分・乗換1回</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>時間には会場からの徒歩と乗り換えの余裕を含みます。平均的な所要時間で、時刻表ではありません。平均より終電の制約の方が重要です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>乗り遅れたときのタクシー</h2>\n<p>どちらの会場にも乗り場がありますが、完売公演の後30〜40分は最悪の場所になります。地元の人の動きは群れから歩いて離れることです。</p>\n<ul>\n<li><strong>KSPO DOME：</strong>オリンピック公園駅か盤浦洞（パンポドン）方向へ歩き、大通りで流しのタクシーをつかまえます。</li>\n<li><strong>高尺：</strong>15分歩いて開峰駅へ。九一より列が短いです。</li>\n<li><strong>割増：</strong>23:00〜02:00は40%、22:00〜23:00と02:00〜04:00は20%。20,000ウォンの距離が約28,000ウォーンになります。</li>\n<li><strong>住所は韓国語で：</strong>ホテル名を英語で言わず<a href='/ja/tools/taxi-card/'>住所カード</a>を見せてください。</li>\n</ul>\n<p>一夜を左右する判断として、オリンピック公園から江南へのタクシーは市内でも安い長距離の部類です。00:10にホームで電光掲示板を見ているくらいなら、タクシーに乗ってください。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>公演日のチェックリスト</h2>\n<ul>\n<li><strong>開演前に：</strong>会場駅ではなく乗換駅の終電を調べる。</li>\n<li><strong>荷物：</strong>オリンピック公園か夢村土城駅のロッカーを使う。アリーナのロッカーは足りません。</li>\n<li><strong>電池：</strong>地図とチケットアプリで列の間に電池が減ります。モバイルバッテリーだけでなくケーブルも。</li>\n<li><strong>出口：</strong>アンコール前に外での待ち合わせ場所を決める。15,000人が一斉に出ると通信が詰まります。</li>\n<li><strong>天気：</strong>KSPOからの徒歩10分は屋外です。雨なら駅到着が22:35から22:50に変わります。</li>\n</ul>\n</section>"
+    },
+    "zh-tw": {
+      "short": "KSPO DOME・高尺 散場後",
+      "kicker": "K-TripKit 部落格・K-POP・演出",
+      "h1": "KSPO DOME 與高尺天空巨蛋：演唱會結束後不錯過末班車的方法",
+      "lead": "決定你這一晚的不是開演時間，而是末班車。KSPO DOME 的奧林匹克公園站 5 號線平日 00:38、週末 23:49 收班；高尺依方向是 23:07～00:27。時間軸、49 分鐘的陷阱，以及計程車排班塞住時該往哪走。",
+      "title": "KSPO DOME・高尺天空巨蛋：演唱會後的末班車與計程車",
+      "headline": "KSPO DOME 與高尺：散場後的末班車與計程車",
+      "description": "KSPO DOME 的 5 號線末班車平日 00:38、週末 23:49；高尺天空巨蛋依方向為 23:07～00:27。散場時間軸、往明洞・弘大・江南的路線、計程車塞住時的走法，2026 年 12 月 8 日查核。",
+      "summary": [
+        "KSPO DOME 最近的奧林匹克公園站，5 號線末班車平日 00:38、週六日 23:49，同一場演出在不同日子是兩個晚上。",
+        "高尺天空巨蛋的九一站（1 號線 2 號出口，步行 3 分）末班車依方向在 23:07～00:27，且急行列車不停九一。",
+        "19:00 開演約 21:30～22:00 結束；真正的風險是安可、周邊商品排隊與步行 10 分鐘。提前 15 分鐘到月台，就不必搭 40% 加成的夜間計程車。"
+      ],
+      "keywords": [
+        "KSPO DOME 末班車",
+        "高尺天空巨蛋 地鐵",
+        "首爾 演唱會 末班車",
+        "奧林匹克公園站 末班車",
+        "K-POP 演唱會 計程車"
+      ],
+      "cover_alt": "夜晚從紅色燈光的大型巨蛋走出來，觀眾走向地鐵站入口，背後是城市天際線",
+      "figure_alt": "從 KSPO DOME 與高尺天空巨蛋到首爾三個住宿區所需時間的長條圖：35～50 分鐘",
+      "figure_caption": "含一次轉乘緩衝的門到門時間。KSPO 到車站步行 10 分鐘，高尺 3 分鐘，但九一只有 1 號線。",
+      "figure": {
+        "unit": "min",
+        "bars": [
+          {
+            "label": "KSPO → 江南",
+            "text": "40 分",
+            "value": 40,
+            "note": "轉乘 1 次"
+          },
+          {
+            "label": "KSPO → 明洞",
+            "text": "50 分",
+            "value": 50,
+            "note": "轉乘 2 次"
+          },
+          {
+            "label": "KSPO → 弘大",
+            "text": "50 分",
+            "value": 50,
+            "note": "轉乘 1 次"
+          },
+          {
+            "label": "高尺 → 江南",
+            "text": "45 分",
+            "value": 45,
+            "note": "轉乘 1 次"
+          },
+          {
+            "label": "高尺 → 明洞",
+            "text": "45 分",
+            "value": 45,
+            "note": "轉乘 1 次"
+          },
+          {
+            "label": "高尺 → 弘大",
+            "text": "35 分",
+            "value": 35,
+            "note": "轉乘 1 次・最快",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 7,
+      "faq": [
+        [
+          "首爾的 K-POP 演唱會幾點結束？",
+          "體育館演出通常從開演起 2.5～3 小時，19:00 開演約 21:30～22:00 結束。安可、謝幕與周邊排隊再加 10～30 分鐘，那正好是末班車留給你的餘裕。"
+        ],
+        [
+          "KSPO DOME 散場後還搭得到地鐵嗎？",
+          "演出在 23:00 左右結束就搭得到。奧林匹克公園站（5 號線・9 號線，3 號出口）5 號線末班車平日 00:38、週末 23:49，從場館步行 10 分鐘。"
+        ],
+        [
+          "高尺天空巨蛋最近的車站是？",
+          "1 號線九一站，2 號出口步行 3 分鐘。要注意急行列車不停九一，請確認終點顯示並搭各站停車。"
+        ],
+        [
+          "散場後場館叫得到計程車嗎？",
+          "有排班站，但完售演出後會堵 30～40 分鐘。KSPO 建議往奧林匹克公園站或盤浦洞方向走；高尺走 15 分鐘到開峰站，隊伍比九一短。"
+        ],
+        [
+          "午夜後計程車會貴多少？",
+          "首爾跳表 23:00～02:00 加成 40%，起跳 1.6 公里 4,800 韓元之外再加。22:30 要 20,000 韓元的距離，00:30 約 28,000 韓元。"
+        ]
+      ],
+      "sources": [
+        [
+          "서울특별시 — 택시 요금체계·심야 할증",
+          "https://www.seoul.go.kr/"
+        ],
+        [
+          "서울교통공사 — 5호선 시각표·막차",
+          "https://www.seoulmetro.co.kr/"
+        ],
+        [
+          "KSPO DOME — 오시는 길",
+          "https://www.kspo.or.kr/"
+        ],
+        [
+          "고척스카이돔 — 오시는 길",
+          "https://www.gocheokdom.com/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>結論：看末班車，不看開演時間</h2>\n<p><strong>KSPO DOME</strong>（奧林匹克公園站，5 號線・9 號線，3 號出口，步行 10 分）：5 號線末班車平日 <strong>00:38</strong>、週六日 <strong>23:49</strong>。</p>\n<p><strong>高尺天空巨蛋</strong>（九一站，1 號線，2 號出口，步行 3 分）：末班車在 <strong>23:07～00:27</strong> 之間，依你要去的方向而定。</p>\n<p>19:00 開演約 21:30～22:00 結束，平日約有兩小時、週末約一小時的餘裕。只要安可不太長、不去排周邊，就搭得上。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='venues'>依場館與日期的末班車</h2>\n<p>首爾週末多數路線的末班車比平日早 45～60 分鐘。光是這一點，就會把從容的週六計畫變成錯過末班車。</p>\n<div class='table-wrap'><table class='data'>\n<caption>各場館最近車站的末班車（2026 年 12 月 8 日查核）</caption>\n<thead><tr><th scope='col'>場館</th><th scope='col'>車站・出口・步行</th><th scope='col' class='num'>平日</th><th scope='col' class='num'>週六日</th><th scope='col'>注意</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME</td><td>奧林匹克公園・3 號・10 分</td><td class='num'>00:38</td><td class='num'>23:49</td><td>5 號線往往十里；週末早 49 分鐘</td></tr>\n<tr><td>高尺天空巨蛋</td><td>九一・2 號・3 分</td><td class='num'>23:07～00:27</td><td class='num'>23:10～00:19</td><td>依方向不同；急行不停九一</td></tr>\n<tr><td>蠶室室內體育館</td><td>蠶室・7 號・8 分</td><td class='num'>00:50 / 00:54</td><td class='num'>23:50 / 23:54</td><td>2 號線環狀；週末早約一小時</td></tr>\n<tr><td>首爾世界盃競技場</td><td>世界盃競技場・1 號・10 分</td><td class='num'>00:45 / 00:49</td><td class='num'>23:49 / 23:57</td><td>只有 6 號線，夜間無替代路線</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>是車站的發車時刻，不是飯店抵達時刻。步行之外還要留 3～5 分鐘過閘門下月台。</p>\n<p><a href='/zh-tw/tools/concert-venues/'>場館工具</a>裡有同樣的數字，以及從明洞、弘大、江南出發的路線。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='timeline'>19:00 開演的整晚時間軸</h2>\n<p>這是節目表不會告訴你的部分：真正要盯的時鐘從安可開始，而不是從票上的時間。</p>\n<div class='table-wrap'><table class='data'>\n<caption>KSPO DOME・週六・19:00 開演</caption>\n<thead><tr><th scope='col' class='num'>時間</th><th scope='col'>發生什麼</th><th scope='col'>你該做什麼</th></tr></thead>\n<tbody>\n<tr><td class='num'>16:30</td><td>周邊商品開始排隊</td><td>現在就買，散場後的隊伍要 40 分鐘</td></tr>\n<tr><td class='num'>18:30</td><td>即將停止入場</td><td>把購物袋放進車站置物櫃，帶不進座位區</td></tr>\n<tr><td class='num'>21:45</td><td>本番結束</td><td>先別動，安可還沒來</td></tr>\n<tr><td class='num'>22:10</td><td>安可結束</td><td>立刻離場，不要排任何隊</td></tr>\n<tr><td class='num'>22:22</td><td>走出場館</td><td>往 3 號出口，不要在出口拍照</td></tr>\n<tr><td class='num'>22:35</td><td>抵達奧林匹克公園站</td><td>距離 23:49 還有 74 分鐘</td></tr>\n</tbody></table></div>\n<p>平日的同一場演出有兩小時。從容離場與 30,000 韓元計程車之間的差別，就是這些分鐘。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='gap'>49 分鐘的陷阱</h2>\n<p>奧林匹克公園只有 5 號線，沒有第二次機會。週末的 49 分鐘差距，專門抓住那些星期四查了時刻表、以為星期六也一樣的人。</p>\n<ul>\n<li><strong>看星期，不只看路線。</strong>週五多半照平日班表，週六日不是。</li>\n<li><strong>看方向。</strong>往往十里與往傍花的末班車不同。</li>\n<li><strong>也查轉乘站的末班車。</strong>00:30 抵達轉乘站，但接駁線 23:50 就收班，一樣沒用。</li>\n</ul>\n<p>最安全的算法：從轉乘站的末班車往回扣掉車程，得到你必須在場館月台的時間。算一次，這個場館的每一場演出都適用。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='routes'>往明洞、弘大、江南</h2>\n<p>多數旅客住在這三區。以下是含一次轉乘緩衝的門到門時間。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>場館到住宿區（轉乘次數）</caption>\n<thead><tr><th scope='col'>住宿區</th><th scope='col'>從 KSPO DOME</th><th scope='col'>從高尺</th></tr></thead>\n<tbody>\n<tr><td>江南</td><td>40 分・轉乘 1 次</td><td>45 分・轉乘 1 次</td></tr>\n<tr><td>明洞</td><td>50 分・轉乘 2 次</td><td>45 分・轉乘 1 次</td></tr>\n<tr><td>弘大</td><td>50 分・轉乘 1 次</td><td>35 分・轉乘 1 次</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>時間含場館步行與轉乘緩衝，是一般車程而非時刻表。末班車的限制比平均值更重要。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>真的錯過時：計程車</h2>\n<p>兩個場館都有排班站，而完售演出後的 30～40 分鐘，那裡是最糟的位置。當地人的做法是走出人群。</p>\n<ul>\n<li><strong>KSPO DOME：</strong>往奧林匹克公園站或盤浦洞方向走，在大馬路上攔車。</li>\n<li><strong>高尺：</strong>走 15 分鐘到開峰站，隊伍比九一短。</li>\n<li><strong>加成：</strong>23:00～02:00 為 40%，22:00～23:00 與 02:00～04:00 為 20%。20,000 韓元的車資約變 28,000。</li>\n<li><strong>地址用韓文：</strong>別用英文說飯店名，出示<a href='/zh-tw/tools/taxi-card/'>地址卡</a>。</li>\n</ul>\n<p>如果要在月台看著 00:10 的看板發呆，不如搭計程車。從奧林匹克公園到江南，是首爾相對便宜的長程車資之一。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>演唱會當天檢查清單</h2>\n<ul>\n<li><strong>開演前：</strong>查轉乘站的末班車，不只查場館站。</li>\n<li><strong>行李：</strong>用奧林匹克公園或夢村土城站的置物櫃，場館置物櫃不夠。</li>\n<li><strong>電力：</strong>地圖與票券 App 在排隊時很耗電，帶線而不只帶行動電源。</li>\n<li><strong>出口：</strong>安可前先約好館外集合點，15,000 人同時離場時網路會塞。</li>\n<li><strong>天氣：</strong>從 KSPO 走 10 分鐘是露天，下雨會讓 22:35 變成 22:50。</li>\n</ul>\n</section>"
+    },
+    "zh-cn": {
+      "short": "KSPO DOME・高尺 散场后",
+      "kicker": "K-TripKit 博客・K-POP·演出",
+      "h1": "KSPO DOME 与高尺天空巨蛋：演唱会结束后不错过末班车的方法",
+      "lead": "决定你这一晚的不是开演时间，而是末班车。KSPO DOME 的奥林匹克公园站 5 号线平日 00:38、周末 23:49 收班；高尺按方向是 23:07～00:27。时间轴、49 分钟的陷阱，以及出租车排队堵住时该往哪走。",
+      "title": "KSPO DOME・高尺天空巨蛋：演唱会后的末班车与出租车",
+      "headline": "KSPO DOME 与高尺：散场后的末班车与出租车",
+      "description": "KSPO DOME 的 5 号线末班车平日 00:38、周末 23:49；高尺天空巨蛋按方向为 23:07～00:27。散场时间轴、往明洞・弘大・江南的路线、出租车堵住时的走法，2026 年 12 月 8 日核查。",
+      "summary": [
+        "KSPO DOME 最近的奥林匹克公园站，5 号线末班车平日 00:38、周六日 23:49，同一场演出在不同日子是两个夜晚。",
+        "高尺天空巨蛋的九一站（1 号线 2 号出口，步行 3 分）末班车按方向在 23:07～00:27，且急行列车不停九一。",
+        "19:00 开演约 21:30～22:00 结束；真正的风险是安可、周边排队与步行 10 分钟。提前 15 分钟到站台，就不必坐 40% 加成的夜间出租车。"
+      ],
+      "keywords": [
+        "KSPO DOME 末班车",
+        "高尺天空巨蛋 地铁",
+        "首尔 演唱会 末班车",
+        "奥林匹克公园站 末班车",
+        "K-POP 演唱会 出租车"
+      ],
+      "cover_alt": "夜晚从红色灯光的大型巨蛋走出来，观众走向地铁站入口，背后是城市天际线",
+      "figure_alt": "从 KSPO DOME 与高尺天空巨蛋到首尔三个住宿区所需时间的条形图：35～50 分钟",
+      "figure_caption": "含一次换乘缓冲的门到门时间。KSPO 到车站步行 10 分钟，高尺 3 分钟，但九一只有 1 号线。",
+      "figure": {
+        "unit": "min",
+        "bars": [
+          {
+            "label": "KSPO → 江南",
+            "text": "40 分",
+            "value": 40,
+            "note": "换乘 1 次"
+          },
+          {
+            "label": "KSPO → 明洞",
+            "text": "50 分",
+            "value": 50,
+            "note": "换乘 2 次"
+          },
+          {
+            "label": "KSPO → 弘大",
+            "text": "50 分",
+            "value": 50,
+            "note": "换乘 1 次"
+          },
+          {
+            "label": "高尺 → 江南",
+            "text": "45 分",
+            "value": 45,
+            "note": "换乘 1 次"
+          },
+          {
+            "label": "高尺 → 明洞",
+            "text": "45 分",
+            "value": 45,
+            "note": "换乘 1 次"
+          },
+          {
+            "label": "高尺 → 弘大",
+            "text": "35 分",
+            "value": 35,
+            "note": "换乘 1 次・最快",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 7,
+      "faq": [
+        [
+          "首尔的 K-POP 演唱会几点结束？",
+          "体育馆演出通常从开演起 2.5～3 小时，19:00 开演约 21:30～22:00 结束。安可、谢幕与周边排队再加 10～30 分钟，那正好是末班车留给你的余量。"
+        ],
+        [
+          "KSPO DOME 散场后还坐得到地铁吗？",
+          "演出在 23:00 左右结束就坐得到。奥林匹克公园站（5 号线・9 号线，3 号出口）5 号线末班车平日 00:38、周末 23:49，从场馆步行 10 分钟。"
+        ],
+        [
+          "高尺天空巨蛋最近的车站是？",
+          "1 号线九一站，2 号出口步行 3 分钟。要注意急行列车不停九一，请确认终点显示并乘坐各站停车。"
+        ],
+        [
+          "散场后场馆叫得到出租车吗？",
+          "有排队站，但完售演出后会堵 30～40 分钟。KSPO 建议往奥林匹克公园站或盘浦洞方向走；高尺走 15 分钟到开峰站，队伍比九一短。"
+        ],
+        [
+          "午夜后出租车会贵多少？",
+          "首尔跳表 23:00～02:00 加成 40%，起步 1.6 公里 4,800 韩元之外再加。22:30 要 20,000 韩元的距离，00:30 约 28,000 韩元。"
+        ]
+      ],
+      "sources": [
+        [
+          "서울특별시 — 택시 요금체계·심야 할증",
+          "https://www.seoul.go.kr/"
+        ],
+        [
+          "서울교통공사 — 5호선 시각표·막차",
+          "https://www.seoulmetro.co.kr/"
+        ],
+        [
+          "KSPO DOME — 오시는 길",
+          "https://www.kspo.or.kr/"
+        ],
+        [
+          "고척스카이돔 — 오시는 길",
+          "https://www.gocheokdom.com/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>结论：看末班车，不看开演时间</h2>\n<p><strong>KSPO DOME</strong>（奥林匹克公园站，5 号线・9 号线，3 号出口，步行 10 分）：5 号线末班车平日 <strong>00:38</strong>、周六日 <strong>23:49</strong>。</p>\n<p><strong>高尺天空巨蛋</strong>（九一站，1 号线，2 号出口，步行 3 分）：末班车在 <strong>23:07～00:27</strong> 之间，取决于你要去的方向。</p>\n<p>19:00 开演约 21:30～22:00 结束，平日约有两小时、周末约一小时的余量。只要安可不太长、不去排周边，就坐得上。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='venues'>按场馆与日期的末班车</h2>\n<p>首尔周末多数线路的末班车比平日早 45～60 分钟。仅这一点，就会把从容的周六计划变成错过末班车。</p>\n<div class='table-wrap'><table class='data'>\n<caption>各场馆最近车站的末班车（2026 年 12 月 8 日核查）</caption>\n<thead><tr><th scope='col'>场馆</th><th scope='col'>车站・出口・步行</th><th scope='col' class='num'>平日</th><th scope='col' class='num'>周六日</th><th scope='col'>注意</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME</td><td>奥林匹克公园・3 号・10 分</td><td class='num'>00:38</td><td class='num'>23:49</td><td>5 号线往往十里；周末早 49 分钟</td></tr>\n<tr><td>高尺天空巨蛋</td><td>九一・2 号・3 分</td><td class='num'>23:07～00:27</td><td class='num'>23:10～00:19</td><td>按方向不同；急行不停九一</td></tr>\n<tr><td>蚕室室内体育馆</td><td>蚕室・7 号・8 分</td><td class='num'>00:50 / 00:54</td><td class='num'>23:50 / 23:54</td><td>2 号线环线；周末早约一小时</td></tr>\n<tr><td>首尔世界杯竞技场</td><td>世界杯竞技场・1 号・10 分</td><td class='num'>00:45 / 00:49</td><td class='num'>23:49 / 23:57</td><td>只有 6 号线，夜间无替代线路</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>是车站发车时刻，不是酒店到达时刻。步行之外还要留 3～5 分钟过闸机下站台。</p>\n<p><a href='/zh-cn/tools/concert-venues/'>场馆工具</a>里有同样的数字，以及从明洞、弘大、江南出发的路线。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='timeline'>19:00 开演的整晚时间轴</h2>\n<p>这是节目单不会告诉你的部分：真正要盯的时钟从安可开始，而不是票上的时间。</p>\n<div class='table-wrap'><table class='data'>\n<caption>KSPO DOME・周六・19:00 开演</caption>\n<thead><tr><th scope='col' class='num'>时间</th><th scope='col'>发生什么</th><th scope='col'>你该做什么</th></tr></thead>\n<tbody>\n<tr><td class='num'>16:30</td><td>周边商品开始排队</td><td>现在就买，散场后的队伍要 40 分钟</td></tr>\n<tr><td class='num'>18:30</td><td>即将停止入场</td><td>把购物袋放进车站寄存柜，带不进座位区</td></tr>\n<tr><td class='num'>21:45</td><td>正篇结束</td><td>先别动，安可还没来</td></tr>\n<tr><td class='num'>22:10</td><td>安可结束</td><td>立刻离场，不要排任何队</td></tr>\n<tr><td class='num'>22:22</td><td>走出场馆</td><td>往 3 号出口，不要在出口拍照</td></tr>\n<tr><td class='num'>22:35</td><td>抵达奥林匹克公园站</td><td>距离 23:49 还有 74 分钟</td></tr>\n</tbody></table></div>\n<p>平日的同一场演出有两小时。从容离场与 30,000 韩元出租车之间的差别，就是这些分钟。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='gap'>49 分钟的陷阱</h2>\n<p>奥林匹克公园只有 5 号线，没有第二次机会。周末的 49 分钟差距，专门抓住那些星期四查了时刻表、以为星期六也一样的人。</p>\n<ul>\n<li><strong>看星期，不只看线路。</strong>周五多半照平日班表，周六日不是。</li>\n<li><strong>看方向。</strong>往往十里与往傍花的末班车不同。</li>\n<li><strong>也查换乘站的末班车。</strong>00:30 到达换乘站，但接驳线 23:50 就收班，一样没用。</li>\n</ul>\n<p>最安全的算法：从换乘站的末班车往回扣掉车程，得到你必须在场馆站台的时间。算一次，这个场馆的每场演出都适用。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='routes'>往明洞、弘大、江南</h2>\n<p>多数旅客住在这三区。以下是含一次换乘缓冲的门到门时间。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>场馆到住宿区（换乘次数）</caption>\n<thead><tr><th scope='col'>住宿区</th><th scope='col'>从 KSPO DOME</th><th scope='col'>从高尺</th></tr></thead>\n<tbody>\n<tr><td>江南</td><td>40 分・换乘 1 次</td><td>45 分・换乘 1 次</td></tr>\n<tr><td>明洞</td><td>50 分・换乘 2 次</td><td>45 分・换乘 1 次</td></tr>\n<tr><td>弘大</td><td>50 分・换乘 1 次</td><td>35 分・换乘 1 次</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>时间含场馆步行与换乘缓冲，是一般车程而非时刻表。末班车的限制比平均值更重要。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>真的错过时：出租车</h2>\n<p>两个场馆都有排队站，而完售演出后的 30～40 分钟，那里是最糟的位置。当地人的做法是走出人群。</p>\n<ul>\n<li><strong>KSPO DOME：</strong>往奥林匹克公园站或盘浦洞方向走，在大路上拦车。</li>\n<li><strong>高尺：</strong>走 15 分钟到开峰站，队伍比九一短。</li>\n<li><strong>加成：</strong>23:00～02:00 为 40%，22:00～23:00 与 02:00～04:00 为 20%。20,000 韩元的车费约变 28,000。</li>\n<li><strong>地址用韩文：</strong>别用英文说酒店名，出示<a href='/zh-cn/tools/taxi-card/'>地址卡</a>。</li>\n</ul>\n<p>如果要在站台看着 00:10 的看板发呆，不如坐出租车。从奥林匹克公园到江南，是首尔相对便宜的长途车费之一。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>演唱会当天检查清单</h2>\n<ul>\n<li><strong>开演前：</strong>查换乘站的末班车，不只查场馆站。</li>\n<li><strong>行李：</strong>用奥林匹克公园或梦村土城站的寄存柜，场馆寄存柜不够。</li>\n<li><strong>电力：</strong>地图与票券 App 在排队时很耗电，带线而不只带充电宝。</li>\n<li><strong>出口：</strong>安可前先约好馆外集合点，15,000 人同时离场时网络会堵。</li>\n<li><strong>天气：</strong>从 KSPO 走 10 分钟是露天，下雨会让 22:35 变成 22:50。</li>\n</ul>\n</section>"
+    },
+    "ko": {
+      "short": "KSPO DOME·고척 공연 끝나고",
+      "kicker": "K-TripKit 블로그 · K-POP·공연",
+      "h1": "KSPO DOME과 고척스카이돔, 공연 끝나고 막차 안 놓치는 법",
+      "lead": "공연 시작 시간이 아니라 막차 시간이 밤을 결정합니다. KSPO DOME은 평일 00:38, 주말 23:49에 올림픽공원역 5호선이 끊깁니다. 고척은 방향에 따라 23:07~00:27. 시간표, 49분의 함정, 택시 승차장이 막혔을 때 걸어갈 곳을 정리했습니다.",
+      "title": "KSPO DOME·고척스카이돔: K-POP 공연 뒤 막차와 택시",
+      "headline": "KSPO DOME과 고척: 공연 뒤 막차와 택시의 실제",
+      "description": "KSPO DOME 5호선 막차는 평일 00:38, 주말 23:49. 고척스카이돔은 방향에 따라 23:07~00:27입니다. 공연 타임라인, 명동·홍대·강남 경로, 택시가 막혔을 때 걸어갈 곳, 2026년 12월 8일 확인.",
+      "summary": [
+        "KSPO DOME 최근접역인 올림픽공원역 5호선 막차는 평일 00:38, 토·일 23:49입니다. 같은 공연도 요일에 따라 밤이 달라집니다.",
+        "고척스카이돔 구일역(1호선 2번 출구, 도보 3분) 막차는 방향에 따라 23:07~00:27이고, 급행은 구일역을 지나칩니다.",
+        "19:00 공연은 21:30~22:00에 끝납니다. 위험한 것은 앙코르, 굿즈 줄, 도보 10분입니다. 막차 15분 전에 역에 있으면 40% 심야 택시는 필요 없습니다."
+      ],
+      "keywords": [
+        "KSPO DOME 막차",
+        "고척스카이돔 지하철",
+        "서울 공연 막차",
+        "올림픽공원역 막차",
+        "K-POP 공연 택시"
+      ],
+      "cover_alt": "밤에 붉게 빛나는 큰 돔에서 지하철역 계단으로 걸어 나가는 관객들과 뒤편 도시 야경",
+      "figure_alt": "KSPO DOME과 고척스카이돔에서 서울 3개 거점까지 걸리는 시간 막대그래프: 35~50분",
+      "figure_caption": "환승 한 번의 여유를 포함한 문 앞에서 문 앞까지 시간. KSPO는 역까지 도보 10분, 고척은 3분이지만 구일은 1호선뿐입니다.",
+      "figure": {
+        "unit": "min",
+        "bars": [
+          {
+            "label": "KSPO → 강남",
+            "text": "40분",
+            "value": 40,
+            "note": "환승 1회"
+          },
+          {
+            "label": "KSPO → 명동",
+            "text": "50분",
+            "value": 50,
+            "note": "환승 2회"
+          },
+          {
+            "label": "KSPO → 홍대",
+            "text": "50분",
+            "value": 50,
+            "note": "환승 1회"
+          },
+          {
+            "label": "고척 → 강남",
+            "text": "45분",
+            "value": 45,
+            "note": "환승 1회"
+          },
+          {
+            "label": "고척 → 명동",
+            "text": "45분",
+            "value": 45,
+            "note": "환승 1회"
+          },
+          {
+            "label": "고척 → 홍대",
+            "text": "35분",
+            "value": 35,
+            "note": "환승 1회 · 가장 빠름",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 7,
+      "faq": [
+        [
+          "서울 K-POP 공연은 몇 시에 끝나나요?",
+          "아레나 공연은 시작부터 2.5~3시간이 보통이라 19:00 공연은 21:30~22:00에 끝납니다. 앙코르와 인사, 굿즈 줄이 10~30분을 더합니다. 그게 막차가 주는 여유 그 자체입니다."
+        ],
+        [
+          "KSPO DOME 공연 뒤에도 지하철을 탈 수 있나요?",
+          "23:00쯤 끝나면 탈 수 있습니다. 올림픽공원역(5호선·9호선, 3번 출구) 5호선 막차는 평일 00:38, 주말 23:49이고 돔에서 도보 10분입니다."
+        ],
+        [
+          "고척스카이돔은 어느 역인가요?",
+          "1호선 구일역, 2번 출구에서 도보 3분입니다. 급행이 구일역을 통과하니 행선 표시를 확인하고 일반열차를 타세요."
+        ],
+        [
+          "공연 뒤에 공연장에서 택시를 잡을 수 있나요?",
+          "승차장은 있지만 매진 공연 뒤에는 30~40분 막힙니다. KSPO에서는 올림픽공원역이나 방이동 방향으로, 고척에서는 15분 걸어 개봉역으로 가면 구일보다 줄이 짧습니다."
+        ],
+        [
+          "자정 넘으면 택시가 얼마나 비싸지나요?",
+          "서울 미터기는 23:00~02:00에 40%가 붙습니다. 처음 1.6km 4,800원에 더해지므로 22:30에 20,000원이던 거리가 00:30에는 약 28,000원이 됩니다."
+        ]
+      ],
+      "sources": [
+        [
+          "서울특별시 — 택시 요금체계·심야 할증",
+          "https://www.seoul.go.kr/"
+        ],
+        [
+          "서울교통공사 — 5호선 시각표·막차",
+          "https://www.seoulmetro.co.kr/"
+        ],
+        [
+          "KSPO DOME — 오시는 길",
+          "https://www.kspo.or.kr/"
+        ],
+        [
+          "고척스카이돔 — 오시는 길",
+          "https://www.gocheokdom.com/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>결론: 공연 시각이 아니라 막차</h2>\n<p><strong>KSPO DOME</strong>(올림픽공원역, 5호선·9호선, 3번 출구, 도보 10분): 5호선 막차는 평일 <strong>00:38</strong>, 토·일 <strong>23:49</strong>입니다.</p>\n<p><strong>고척스카이돔</strong>(구일역, 1호선, 2번 출구, 도보 3분): 막차는 <strong>23:07~00:27</strong>이고 가는 방향에 따라 달라집니다.</p>\n<p>19:00 공연은 21:30~22:00에 끝납니다. 평일에는 두 시간, 주말에는 한 시간가량 여유가 있습니다. 앙코르가 길어지고 굿즈 줄에 서지 않는다면 충분합니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='venues'>공연장·요일별 막차</h2>\n<p>서울 주말 막차는 대부분 노선에서 평일보다 45~60분 이릅니다. 이 한 가지가 여유 있던 토요일 계획을 막차 놓침으로 바꿉니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>공연장별 최근접역 막차 (2026년 12월 8일 확인)</caption>\n<thead><tr><th scope='col'>공연장</th><th scope='col'>역·출구·도보</th><th scope='col' class='num'>평일</th><th scope='col' class='num'>토·일</th><th scope='col'>주의</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME</td><td>올림픽공원·3번·10분</td><td class='num'>00:38</td><td class='num'>23:49</td><td>5호선 왕십리 방면, 주말은 49분 이릅니다</td></tr>\n<tr><td>고척스카이돔</td><td>구일·2번·3분</td><td class='num'>23:07~00:27</td><td class='num'>23:10~00:19</td><td>방향에 따라 다름, 급행은 구일 통과</td></tr>\n<tr><td>잠실실내체육관</td><td>잠실·7번·8분</td><td class='num'>00:50 / 00:54</td><td class='num'>23:50 / 23:54</td><td>2호선 순환선, 주말은 약 1시간 이릅니다</td></tr>\n<tr><td>서울월드컵경기장</td><td>월드컵경기장·1번·10분</td><td class='num'>00:45 / 00:49</td><td class='num'>23:49 / 23:57</td><td>6호선뿐, 야간 대체 노선 없음</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>역 출발 시각이고 호텔 도착 시각이 아닙니다. 도보에 개찰구를 지나 승강장까지 3~5분을 더 보세요.</p>\n<p><a href='/ko/tools/concert-venues/'>공연장 도구</a>에 같은 숫자와 명동·홍대·강남에서 오는 경로가 들어 있습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='timeline'>19:00 공연, 시간대별로</h2>\n<p>공연 안내가 알려 주지 않는 부분입니다. 실제로 신경 써야 할 시계는 티켓 시각이 아니라 앙코르부터 시작됩니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>KSPO DOME·토요일·19:00 공연</caption>\n<thead><tr><th scope='col' class='num'>시각</th><th scope='col'>무슨 일이</th><th scope='col'>내가 할 일</th></tr></thead>\n<tbody>\n<tr><td class='num'>16:30</td><td>굿즈 줄이 열림</td><td>공연 뒤가 아니라 지금 산다. 끝나고 줄은 40분</td></tr>\n<tr><td class='num'>18:30</td><td>곧 입장 마감</td><td>쇼핑백은 역 물품보관함에. 객석에는 못 가져간다</td></tr>\n<tr><td class='num'>21:45</td><td>본 공연 종료</td><td>아직 움직이지 않는다. 앙코르가 온다</td></tr>\n<tr><td class='num'>22:10</td><td>앙코르 종료</td><td>바로 나간다. 어떤 줄에도 서지 않는다</td></tr>\n<tr><td class='num'>22:22</td><td>공연장 밖</td><td>3번 출구로. 출구에서 사진 찍지 않기</td></tr>\n<tr><td class='num'>22:35</td><td>올림픽공원역 도착</td><td>23:49까지 74분 남았다</td></tr>\n</tbody></table></div>\n<p>평일이면 같은 공연에 두 시간이 있습니다. 여유 있는 퇴장과 30,000원 택시의 차이가 그 시간입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='gap'>49분의 함정</h2>\n<p>올림픽공원은 5호선 하나뿐이라 두 번째 기회가 없습니다. 주말의 49분 차이는 목요일에 시간표를 보고 토요일도 같다고 믿은 사람을 잡습니다.</p>\n<ul>\n<li><strong>요일을 보세요.</strong> 금요일은 대체로 평일 시각표, 토·일은 다릅니다.</li>\n<li><strong>방향을 보세요.</strong> 왕십리 방면과 방화 방면의 막차가 다릅니다.</li>\n<li><strong>환승역 막차도 보세요.</strong> 환승역에 00:30에 닿아도 연결 노선이 23:50에 끊겼으면 소용없습니다.</li>\n</ul>\n<p>안전한 계산은 환승역 막차에서 승차 시간을 빼고, 공연장 승강장에 있어야 할 시각까지 거꾸로 세는 것입니다. 한 번 해 두면 그 공연장의 모든 공연에 같은 계산이 통합니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='routes'>명동·홍대·강남으로</h2>\n<p>대부분 세 곳 중 한 곳에 묵습니다. 환승 한 번의 여유를 포함한 문 앞에서 문 앞까지 시간입니다.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>공연장에서 거점까지 (환승 횟수)</caption>\n<thead><tr><th scope='col'>거점</th><th scope='col'>KSPO DOME에서</th><th scope='col'>고척에서</th></tr></thead>\n<tbody>\n<tr><td>강남</td><td>40분 · 환승 1회</td><td>45분 · 환승 1회</td></tr>\n<tr><td>명동</td><td>50분 · 환승 2회</td><td>45분 · 환승 1회</td></tr>\n<tr><td>홍대</td><td>50분 · 환승 1회</td><td>35분 · 환승 1회</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>시간에는 공연장 도보와 환승 여유가 포함됩니다. 평균 소요 시간이고 시각표가 아닙니다. 평균보다 막차 제약이 중요합니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>정말 놓쳤을 때: 택시</h2>\n<p>두 공연장 모두 승차장이 있고, 매진 공연 뒤 30~40분은 그곳이 가장 나쁜 자리입니다. 현지인의 방법은 인파에서 걸어 나오는 것입니다.</p>\n<ul>\n<li><strong>KSPO DOME:</strong> 올림픽공원역이나 방이동 방향으로 걸어 나와 큰길에서 지나가는 택시를 잡습니다.</li>\n<li><strong>고척:</strong> 15분 걸어 개봉역으로. 구일보다 줄이 짧습니다.</li>\n<li><strong>할증:</strong> 23:00~02:00 40%, 22:00~23:00과 02:00~04:00 20%. 20,000원 거리가 약 28,000원이 됩니다.</li>\n<li><strong>주소는 한국어로:</strong> 호텔 이름을 영어로 말하지 말고 <a href='/ko/tools/taxi-card/'>주소 카드</a>를 보여 주세요.</li>\n</ul>\n<p>하룻밤을 가르는 판단으로, 올림픽공원에서 강남까지 택시는 서울에서 비교적 싼 장거리입니다. 00:10에 승강장에서 안내판을 보는 것보다는 택시가 낫습니다.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>공연 당일 확인 목록</h2>\n<ul>\n<li><strong>공연 전:</strong> 공연장역이 아니라 환승역의 막차를 확인.</li>\n<li><strong>짐:</strong> 올림픽공원역이나 몽촌토성역 물품보관함을 쓰세요. 공연장 보관함은 부족합니다.</li>\n<li><strong>배터리:</strong> 지도와 티켓 앱이 줄 서는 동안 배터리를 먹습니다. 보조배터리만 아니라 케이블도.</li>\n<li><strong>출구:</strong> 앙코르 전에 밖에서 만날 지점을 정하세요. 15,000명이 한꺼번에 나오면 통신이 막힙니다.</li>\n<li><strong>날씨:</strong> KSPO에서 10분은 노천입니다. 비가 오면 22:35가 22:50이 됩니다.</li>\n</ul>\n</section>"
+    }
+  }
+}

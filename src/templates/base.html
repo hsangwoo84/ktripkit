@@ -14,16 +14,17 @@ $hreflang
 <meta property="og:description" content="$desc">
 <meta property="og:url" content="$canonical">
 <meta property="og:locale" content="$og_locale">
-<meta property="og:image" content="$base/assets/img/og.png">
+<meta property="og:image" content="$og_image">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="K-TripKit — Korea, Unlocked.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="$og_title">
 <meta name="twitter:description" content="$desc">
-<meta name="twitter:image" content="$base/assets/img/og.png">
+<meta name="twitter:image" content="$og_image">
 <meta name="theme-color" content="#0f172a">
 <link rel="manifest" href="/$lang/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="K-TripKit Blog" href="/$lang/rss.xml">
 <link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/img/icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/icon-180.png">
@@ -31,7 +32,7 @@ $hreflang
 $head_extra
 $jsonld
 </head>
-<body data-lang="$lang" data-page="$page">
+<body data-lang="$lang" data-page="$page"$body_attr>
 <a class="skip" href="#main">$skip</a>
 <header class="site-head">
   <div class="head-in">
@@ -46,6 +47,7 @@ $jsonld
       <a href="/$lang/tools/"$tools_cur>$nav_tools</a>
       <a href="/$lang/courses/"$courses_cur>$nav_courses</a>
       <a href="/$lang/guides/"$guides_cur>$nav_guides</a>
+      <a href="/$lang/blog/"$blog_cur>$nav_blog</a>
       <a href="/$lang/about/"$about_cur>$nav_about</a>
     </nav>
     <div class="head-act">
@@ -65,6 +67,7 @@ $jsonld
     <a href="/$lang/tools/"$tools_cur>$nav_tools</a>
     <a href="/$lang/courses/"$courses_cur>$nav_courses</a>
     <a href="/$lang/guides/"$guides_cur>$nav_guides</a>
+    <a href="/$lang/blog/"$blog_cur>$nav_blog</a>
     <a href="/$lang/about/"$about_cur>$nav_about</a>
     <a href="/$lang/feedback/">$nav_feedback</a>
     <button class="mnav-add" type="button" id="mnav-add">$pwa_add</button>
@@ -90,6 +93,7 @@ $body
     </div>
     <div class="foot-col">
       <p class="foot-h">$nav_about</p>
+      <a href="/$lang/blog/">$nav_blog</a>
       <a href="/$lang/about/">$nav_about</a>
       <a href="/$lang/feedback/">$nav_feedback</a>
       <a href="/$lang/privacy/">$privacy</a>

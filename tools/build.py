@@ -34,6 +34,8 @@ from content.newtools import NT  # noqa: E402
 from content.slim import SLIM  # noqa: E402
 from content.trim import TRIM  # noqa: E402
 import widgets  # noqa: E402
+import blog  # noqa: E402
+from content.blogcopy import BLOG as BLOG_COPY  # noqa: E402
 
 RAW = {"en": en.C, "ja": ja.C, "zh-tw": zh_tw.C, "zh-cn": zh_cn.C, "ko": ko.C}
 
@@ -250,6 +252,10 @@ def bottom_nav(C: dict, lang: str, suffix: str, page: str) -> str:
   <div class="more-scrim" data-more-close></div>
   <div class="more-panel" role="dialog" aria-modal="true" aria-labelledby="more-title">
     <div class="more-head"><b id="more-title">{e(s['more_title'])}</b><button type="button" class="more-close" data-more-close aria-label="{e(c['menu'])}">×</button></div>
+    <a class="more-row more-row-blog" href="{path(lang, '/blog/')}">
+      <span class="more-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h10.5A2.5 2.5 0 0 1 18 6.5V20H7.5A2.5 2.5 0 0 1 5 17.5V4z"/><path d="M8 8h7"/><path d="M8 12h7"/><path d="M8 16h4"/></svg></span>
+      <span class="more-body"><b>{e(BLOG_COPY[lang]['nav'])}</b><span>{e(BLOG_COPY[lang]['more_note'])}</span></span>
+    </a>
     <button class="more-row" type="button" id="more-install">
       <span class="more-ico" aria-hidden="true">{TAB_ICONS['home']}</span>
       <span class="more-body"><b>{e(c['pwa']['add'])}</b><span>{e(s['more_install_note'])}</span></span>
@@ -324,12 +330,13 @@ HEAD_EXTRA = head_extra_html()
 
 
 def layout(C: dict, lang: str, *, title: str, desc: str, body: str, suffix: str,
-           page: str, script: str | None = None, jsonld_objs=None, og_type: str = "website") -> str:
+           page: str, script: str | None = None, jsonld_objs=None, og_type: str = "website",
+           og_image: str | None = None, body_attr: str = "") -> str:
     m = LANG_META[lang]
     nav = C["nav"]
     foot_tools = "".join(f'<a href="{path(lang, "/tools/" + s + "/")}">{e(C["tools"][s]["name"])}</a>' for s in TOOLS)
     foot_guides = "".join(f'<a href="{path(lang, "/guides/" + s + "/")}">{e(C["guides"][s]["name"])}</a>' for s in GUIDES)
-    cur = {"tools": "", "courses": "", "guides": "", "about": ""}
+    cur = {"tools": "", "courses": "", "guides": "", "about": "", "blog": ""}
     if page.startswith("tool") or page == "tools":
         cur["tools"] = ' class="is-cur" aria-current="page"'
     elif page == "courses":
@@ -338,6 +345,8 @@ def layout(C: dict, lang: str, *, title: str, desc: str, body: str, suffix: str,
         cur["guides"] = ' class="is-cur" aria-current="page"'
     elif page in ("about", "privacy"):
         cur["about"] = ' class="is-cur" aria-current="page"'
+    elif page == "blog":
+        cur["blog"] = ' class="is-cur" aria-current="page"'
     script_tag = ""
     if script:
         script_tag = f'<script src="/assets/js/{script}?v={asset_v("js/" + script)}" defer></script>'
@@ -347,6 +356,9 @@ def layout(C: dict, lang: str, *, title: str, desc: str, body: str, suffix: str,
         title=e(title), desc=e(desc), canonical=url(lang, suffix),
         hreflang=hreflang_block(suffix, lang),
         og_type=og_type, og_title=e(title), base=BASE, head_extra=HEAD_EXTRA,
+        og_image=BASE + (og_image or "/assets/img/og.png"), body_attr=body_attr,
+        nav_blog=e(BLOG_COPY[lang]["nav"]), blog_cur=cur["blog"],
+        blog_more_note=e(BLOG_COPY[lang]["more_note"]),
         css_v=asset_v("css/style.css"), app_v=asset_v("js/app.js"), ga_v=asset_v("js/ga.js"),
         jsonld=jsonld(jsonld_objs),
         skip=e(C["common"]["skip"]),
@@ -817,6 +829,8 @@ def root_page() -> str:
         html_lang="en", lang="en", lang_short="EN", og_locale="en_US", page="root",
         title=e(C["root"]["title"]), desc=e(C["root"]["desc"]), canonical=BASE + "/",
         hreflang=alts, og_type="website", og_title=e(C["root"]["title"]), base=BASE,
+        og_image=BASE + "/assets/img/og.png", body_attr="",
+        nav_blog=e(BLOG_COPY["en"]["nav"]), blog_cur="", blog_more_note=e(BLOG_COPY["en"]["more_note"]),
         head_extra=HEAD_EXTRA, css_v=asset_v("css/style.css"), app_v=asset_v("js/app.js"), ga_v=asset_v("js/ga.js"),
         jsonld=jsonld([{"@context": "https://schema.org", "@type": "WebSite", "name": "K-TripKit",
                         "alternateName": "Korea, Unlocked.", "url": BASE + "/",
@@ -838,31 +852,37 @@ def root_page() -> str:
 
 # ------------------------------------------------------------------ outputs
 def page_list():
+    """(lang, suffix, kind, lastmod) for every built page, sitemap order."""
     out = []
     for lang in LANGS:
-        out.append((lang, "/", "home"))
-        out.append((lang, "/tools/", "tools"))
-        out.append((lang, "/courses/", "courses"))
-        out.append((lang, "/guides/", "guides"))
+        out.append((lang, "/", "home", CHECKED))
+        out.append((lang, "/tools/", "tools", CHECKED))
+        out.append((lang, "/courses/", "courses", CHECKED))
+        out.append((lang, "/guides/", "guides", CHECKED))
         for s in TOOLS:
-            out.append((lang, f"/tools/{s}/", "tool"))
+            out.append((lang, f"/tools/{s}/", "tool", CHECKED))
         for s in GUIDES:
-            out.append((lang, f"/guides/{s}/", "guide"))
-        out.append((lang, "/feedback/", "feedback"))
-        out.append((lang, "/about/", "about"))
-        out.append((lang, "/privacy/", "privacy"))
+            out.append((lang, f"/guides/{s}/", "guide", CHECKED))
+        out.append((lang, "/feedback/", "feedback", CHECKED))
+        out.append((lang, "/about/", "about", CHECKED))
+        out.append((lang, "/privacy/", "privacy", CHECKED))
+        for p in blog.published():
+            out.append((lang, f"/blog/{p['slug']}/", "blogpost", p.get("updated") or p["publish"]))
+        out.append((lang, "/blog/", "blog", blog.published()[0]["publish"] if blog.published() else CHECKED))
     return out
 
 
 def write_sitemap():
     rows = []
-    for lang, suffix, kind in page_list():
+    PRI = {"home": "1.0", "tool": "0.9", "guide": "0.9", "blog": "0.9", "blogpost": "0.8"}
+    FREQ = {"home": "monthly", "blog": "daily", "blogpost": "monthly"}
+    for lang, suffix, kind, lastmod in page_list():
         loc = url(lang, suffix)
         links = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{LANG_META[c]["html"]}" href="{url(c, suffix)}"/>' for c in LANGS)
         links += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{url("en", suffix)}"/>'
-        pri = "1.0" if suffix == "/" else ("0.9" if kind in ("tool", "guide") else "0.7")
-        rows.append(f'  <url>\n    <loc>{loc}</loc>\n    <lastmod>{CHECKED}</lastmod>'
-                    f'\n    <changefreq>monthly</changefreq>\n    <priority>{pri}</priority>{links}\n  </url>')
+        pri = PRI.get(kind, "0.7")
+        rows.append(f'  <url>\n    <loc>{loc}</loc>\n    <lastmod>{lastmod}</lastmod>'
+                    f'\n    <changefreq>{FREQ.get(kind, "monthly")}</changefreq>\n    <priority>{pri}</priority>{links}\n  </url>')
     root_links = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{LANG_META[c]["html"]}" href="{BASE}/{c}/"/>' for c in LANGS)
     root_links += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{BASE}/"/>' 
     rows.insert(0, f'  <url>\n    <loc>{BASE}/</loc>\n    <lastmod>{CHECKED}</lastmod>\n    <changefreq>monthly</changefreq>'
@@ -901,6 +921,8 @@ def write_llms():
     for c in data.COURSES:
         item = CONTENT["en"]["courses"]["items"][c["id"]]
         lines.append(f"- [{item['title']}]({BASE}/en/courses/#{c['id']}): {item['summary']}")
+    for line in blog.llms_lines(BASE):
+        lines.append(line)
     lines += ["", "## Key facts used",
               "- Korea tax refund: ₩15,000 minimum per receipt; instant refund under ₩1,000,000 per receipt and ₩5,000,000 per trip; 5–8% back.",
               "- Seoul subway fare: ₩1,550 by card (2026); bus ₩1,500.",
@@ -935,6 +957,7 @@ def write_llms():
         item = CONTENT["en"]["courses"]["items"][c["id"]]
         stops = "; ".join(f"{st[1]} ({st[2]}, {st[4]} min)" for st in c["stops"])
         full += [f"### {item['title']}", item["summary"], f"Stops: {stops}", ""]
+    full += blog.llms_full_sections(BASE)
     (PUBLIC / "llms-full.txt").write_text("\n".join(full) + "\n")
 
 
@@ -1098,6 +1121,8 @@ def write_404():
         html_lang="en", lang="en", lang_short="EN", og_locale="en_US", page="404",
         title="404 — K-TripKit", desc="Page not found.", canonical=BASE + "/404.html",
         hreflang="", og_type="website", og_title="404 — K-TripKit", base=BASE,
+        og_image=BASE + "/assets/img/og.png", body_attr="",
+        nav_blog="Blog", blog_cur="", blog_more_note="",
         head_extra=HEAD_EXTRA, css_v=asset_v("css/style.css"), app_v=asset_v("js/app.js"), ga_v=asset_v("js/ga.js"), jsonld="",
         skip=e(C["common"]["skip"]), tools_cur="", courses_cur="", guides_cur="", about_cur="",
         nav_tools="Tools", nav_courses="Courses", nav_guides="Guides", nav_about="About",
@@ -1116,6 +1141,14 @@ def write_ads_txt():
     """AdSense ads.txt — declares the publisher that is allowed to sell this inventory."""
     (PUBLIC / "ads.txt").write_text(
         f"google.com, {ADSENSE_PUB}, DIRECT, f08c47fec0942fa0\n", encoding="utf-8")
+
+
+def write_blog_feeds():
+    """RSS for every language plus the English feed at /rss.xml."""
+    for lang in LANGS:
+        (PUBLIC / lang).mkdir(parents=True, exist_ok=True)
+        (PUBLIC / lang / "rss.xml").write_text(blog.rss_xml(lang, BASE), encoding="utf-8")
+    (PUBLIC / "rss.xml").write_text(blog.rss_xml("en", BASE), encoding="utf-8")
 
 
 def write_indexnow_key():
@@ -1171,8 +1204,23 @@ def main(check: bool = False) -> int:
             out = PUBLIC / lang / "guides" / s
             out.mkdir(parents=True, exist_ok=True)
             (out / "index.html").write_text(guide_page(C, lang, s), encoding="utf-8")
+        for item in blog.render_all(lang):
+            out = PUBLIC / lang / item["suffix"].strip("/")
+            out.mkdir(parents=True, exist_ok=True)
+            attr = ""
+            if item.get("article"):
+                a = item["article"]
+                attr = (f' data-article-title="{e(a["title"])}" data-article-category="{e(a["category"])}"'
+                        f' data-article-slug="{e(a["slug"])}" data-content-group="blog"')
+            filled = json.loads(json.dumps(item["jsonld"]).replace("{{BASE}}", BASE))
+            (out / "index.html").write_text(
+                layout(C, lang, title=item["title"], desc=item["desc"], body=item["body"],
+                       suffix=item["suffix"], page="blog", jsonld_objs=filled,
+                       og_type=item["og_type"], og_image=item["og_image"], body_attr=attr),
+                encoding="utf-8")
     (PUBLIC / "index.html").write_text(root_page(), encoding="utf-8")
     write_sitemap()
+    write_blog_feeds()
     write_robots()
     write_ads_txt()
     write_indexnow_key()

@@ -29,10 +29,11 @@
 <meta name="twitter:image" content="https://ktripkit.com/assets/img/og.png">
 <meta name="theme-color" content="#0f172a">
 <link rel="manifest" href="/zh-tw/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="K-TripKit Blog" href="/zh-tw/rss.xml">
 <link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/img/icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/icon-180.png">
-<link rel="stylesheet" href="/assets/css/style.css?v=13a2d7a0">
+<link rel="stylesheet" href="/assets/css/style.css?v=c29a28b7">
 <!-- Google tag (gtag.js) — GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T8WM301EVT"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-T8WM301EVT');</script>
@@ -56,6 +57,7 @@
       <a href="/zh-tw/tools/">工具</a>
       <a href="/zh-tw/courses/">行程</a>
       <a href="/zh-tw/guides/" class="is-cur" aria-current="page">指南</a>
+      <a href="/zh-tw/blog/">部落格</a>
       <a href="/zh-tw/about/">關於</a>
     </nav>
     <div class="head-act">
@@ -79,6 +81,7 @@
     <a href="/zh-tw/tools/">工具</a>
     <a href="/zh-tw/courses/">行程</a>
     <a href="/zh-tw/guides/" class="is-cur" aria-current="page">指南</a>
+    <a href="/zh-tw/blog/">部落格</a>
     <a href="/zh-tw/about/">關於</a>
     <a href="/zh-tw/feedback/">意見回饋</a>
     <button class="mnav-add" type="button" id="mnav-add">加到主畫面</button>
@@ -114,6 +117,7 @@
     </div>
     <div class="foot-col">
       <p class="foot-h">關於</p>
+      <a href="/zh-tw/blog/">部落格</a>
       <a href="/zh-tw/about/">關於</a>
       <a href="/zh-tw/feedback/">意見回饋</a>
       <a href="/zh-tw/privacy/">隱私</a>
@@ -132,6 +136,10 @@
   <div class="more-scrim" data-more-close></div>
   <div class="more-panel" role="dialog" aria-modal="true" aria-labelledby="more-title">
     <div class="more-head"><b id="more-title">所有頁面</b><button type="button" class="more-close" data-more-close aria-label="選單">×</button></div>
+    <a class="more-row more-row-blog" href="/zh-tw/blog/">
+      <span class="more-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h10.5A2.5 2.5 0 0 1 18 6.5V20H7.5A2.5 2.5 0 0 1 5 17.5V4z"/><path d="M8 8h7"/><path d="M8 12h7"/><path d="M8 16h4"/></svg></span>
+      <span class="more-body"><b>部落格</b><span>票價、時刻表、退稅表都附查核日期</span></span>
+    </a>
     <button class="more-row" type="button" id="more-install">
       <span class="more-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.8 10.6 12 3.8l8.2 6.8"/><path d="M6.3 9.6V20h11.4V9.6"/><path d="M10 20v-5.2h4V20"/></svg></span>
       <span class="more-body"><b>加到主畫面</b><span>沒有網址列，一點就開</span></span>
@@ -181,7 +189,7 @@
 </div>
 <script type="application/json" id="pwa-i18n">{"title": "把 K-TripKit 存到主畫面", "body": "從主畫面一點就開，沒有瀏覽器網址列。這是捷徑，不是從應用商店安裝。", "body_prompt": "按一下，瀏覽器就會加到主畫面。不用應用程式商店，也不用帳號。", "save": "加到主畫面", "add": "加到主畫面", "how": "看加入方法", "later": "稍後", "sheet_title": "把捷徑加到主畫面", "confirm": "知道了", "menu": "加到主畫面", "devices": {"samsung": {"label": "Samsung Internet", "kicker": "Samsung Internet・Android", "steps": ["點右上角 <b>≡<\/b>（或 <b>⋮<\/b>）→ <b>新增目前頁面<\/b>。", "選 <b>主畫面<\/b>，確認名稱後點 <b>新增<\/b>。"], "note": "只是建立捷徑圖示，不會安裝應用程式。"}, "android": {"label": "Android", "kicker": "Android・Chrome", "steps": ["點網址列右側 <b>⋮<\/b> → <b>加到主畫面<\/b>。", "確認名稱後點 <b>新增<\/b>。"], "note": "「加到主畫面」只會建立圖示，不會安裝應用程式。"}, "ios": {"label": "iPhone・iPad", "kicker": "iPhone・iPad・Safari", "steps": ["點畫面下方（或網址列旁）的 <b>分享<\/b>。", "選 <b>加入主畫面<\/b>，再點右上角 <b>加入<\/b>。"], "note": "必須用 Safari 開啟；在 KakaoTalk、Naver 應用程式內不會出現。"}, "inapp": {"label": "App 內", "kicker": "KakaoTalk・Naver・Instagram", "steps": ["點右上角 <b>⋮<\/b> 或 <b>⋯<\/b> → <b>在瀏覽器開啟<\/b>。", "在開啟的瀏覽器依該裝置步驟加入。"], "note": "應用程式內建瀏覽器沒有「加入主畫面」選單。"}, "desktop": {"label": "電腦", "kicker": "電腦的 Chrome・Edge", "steps": ["點網址列右側 <b>⋮<\/b> → <b>投放、儲存及分享<\/b> → <b>建立捷徑<\/b>。", "確認名稱後點 <b>建立<\/b>。"], "note": "會在電腦桌面或工作列建立捷徑。"}}}</script>
 <script src="/assets/js/app.js?v=32fa7c2b" defer></script>
-<script src="/assets/js/ga.js?v=4f99555a" defer></script>
+<script src="/assets/js/ga.js?v=3c72a100" defer></script>
 
 </body>
 </html>

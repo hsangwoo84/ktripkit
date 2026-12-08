@@ -175,7 +175,13 @@ def main() -> int:
              "/zh-tw/guides/olive-young-tax-refund/", "/en/guides/money-payments-korea/",
              "/ja/guides/korea-essentials-1330/", "/ko/tools/tax-refund/", "/ko/courses/",
              "/ko/guides/korea-essentials-1330/", "/en/feedback/", "/ja/feedback/",
-             "/zh-tw/feedback/", "/zh-cn/feedback/", "/ko/feedback/", "/en/about/", "/en/privacy/"]
+             "/zh-tw/feedback/", "/zh-cn/feedback/", "/ko/feedback/", "/en/about/", "/en/privacy/",
+             "/en/blog/", "/ko/blog/", "/ja/blog/", "/zh-tw/blog/", "/zh-cn/blog/",
+             "/en/blog/incheon-airport-to-seoul-late-night-2026/",
+             "/ko/blog/incheon-airport-to-seoul-late-night-2026/",
+             "/ja/blog/olive-young-tax-refund-instant-vs-airport-2026/",
+             "/zh-tw/blog/kspo-dome-gocheok-last-train-after-concert-2026/",
+             "/zh-cn/blog/korea-daily-budget-cafe-convenience-taxi-2026/"]
     with sync_playwright() as p:
         browser = p.chromium.launch(args=["--no-sandbox"])
         for width, height in ((1280, 900), (390, 844)):
@@ -256,7 +262,7 @@ def main() -> int:
         if not page.is_visible("#mnav"):
             fail("mobile menu did not open")
         links = page.eval_on_selector_all("#mnav a", "e => e.filter(a => a.getBoundingClientRect().height > 0).length")
-        if links != 5:
+        if links != 6:
             fail(f"mobile menu links {links}")
         page.click("#mnav a[href='/ko/guides/']")
         page.wait_for_load_state("networkidle")
@@ -331,8 +337,12 @@ def main() -> int:
         if page.get_attribute("#more-tab", "aria-expanded") != "true":
             fail("more tab aria-expanded not true while the sheet is open")
         rows = page.eval_on_selector_all("#more-sheet .more-row", "e => e.length")
-        if rows != 4:
-            fail(f"more sheet rows {rows} (want shortcut, feedback, about, privacy)")
+        if rows != 5:
+            fail(f"more sheet rows {rows} (want blog, shortcut, feedback, about, privacy)")
+        # the blog row sits first in the sheet and is the highlighted one
+        first_row = page.eval_on_selector_all("#more-sheet .more-row", "e => e[0].getAttribute('href')")
+        if not str(first_row).endswith("/blog/"):
+            fail(f"more sheet first row {first_row} (want the blog)")
         if page.eval_on_selector_all("#more-sheet .more-langs a", "e => e.length") != 5:
             fail("more sheet language links missing")
         page.keyboard.press("Escape")
@@ -486,6 +496,62 @@ def main() -> int:
         page.screenshot(path=str(DOWN / "ktripkit-shortcut-ios-sheet.png"))
         page.click("#add-close")
         ios.close()
+
+        # ---------- blog: hub filter, ?cat= deep link, article CTA measurement
+        bl = browser.new_context(viewport={"width": 1280, "height": 950}, locale="en-US")
+        page = bl.new_page()
+        page.goto(f"http://127.0.0.1:{PORT}/en/blog/", wait_until="networkidle")
+        cards = page.eval_on_selector_all("#blogList [data-cat]", "e => e.filter(a => !a.hidden).length")
+        if cards != 3:
+            fail(f"blog hub shows {cards} grid cards (want 3 beside the featured one)")
+        if not page.is_visible(".blog-featured"):
+            fail("blog hub featured card missing")
+        page.click('[data-blog-filter="money"]')
+        page.wait_for_timeout(250)
+        shown = page.eval_on_selector_all("#blogList [data-cat]", "e => e.filter(a => !a.hidden).length")
+        if shown != 1:
+            fail(f"money filter shows {shown} cards")
+        if page.is_visible(".blog-featured"):
+            fail("featured card stayed while a filter was active")
+        if "cat=money" not in page.url:
+            fail(f"filter did not write ?cat= into the URL: {page.url}")
+        ga = [e for e in page.evaluate(GA_EVENTS) if e["name"] == "blog_filter"]
+        if not ga or ga[-1]["params"].get("filter_value") != "money":
+            fail(f"blog_filter GA event {ga}")
+        page.goto(f"http://127.0.0.1:{PORT}/en/blog/?cat=kpop", wait_until="networkidle")
+        page.wait_for_timeout(200)
+        deep = page.eval_on_selector_all("#blogList [data-cat]", "e => e.filter(a => !a.hidden).map(a => a.getAttribute('data-cat'))")
+        if deep != ["kpop"]:
+            fail(f"?cat=kpop deep link shows {deep}")
+
+        page.goto(f"http://127.0.0.1:{PORT}/en/blog/incheon-airport-to-seoul-late-night-2026/",
+                  wait_until="networkidle")
+        meta = page.evaluate("() => [document.body.getAttribute('data-article-title'),"
+                             " document.body.getAttribute('data-article-category')]")
+        if not meta[0] or meta[1] != "Airport & transit":
+            fail(f"article body attributes {meta}")
+        gotos = page.eval_on_selector_all(".article-toc a", "e => e.map(a => a.getAttribute('href'))")
+        if not gotos:
+            fail("desktop table of contents missing")
+        for href in gotos:
+            if page.query_selector(href) is None:
+                fail(f"table of contents points at a missing heading {href}")
+        href = page.get_attribute(".blog-landing .bl-btn", "href") or ""
+        if "/en/tools/airport-transfer/" not in href:
+            fail(f"landing CTA href {href!r}")
+        # keep the page in place so the GA push can be read back from dataLayer
+        page.evaluate("() => document.addEventListener('click', e => {"
+                      " if (e.target.closest('[data-blog-cta]')) e.preventDefault(); }, true)")
+        page.click(".blog-landing .bl-btn")
+        page.wait_for_timeout(250)
+        ga = [e for e in page.evaluate(GA_EVENTS) if e["name"] == "blog_cta_click"]
+        if not ga or ga[-1]["params"].get("cta_position") != "landing":
+            fail(f"blog_cta_click on the landing button {ga}")
+        elif ga[-1]["params"].get("from_post") != "incheon-airport-to-seoul-late-night-2026":
+            fail(f"blog_cta_click from_post {ga[-1]['params'].get('from_post')!r}")
+        elif ga[-1]["params"].get("article_title") is None:
+            fail("blog_cta_click did not carry article_title")
+        bl.close()
 
         # ---------- screenshots
         ctx = browser.new_context(viewport={"width": 1280, "height": 900}, locale="en-US")

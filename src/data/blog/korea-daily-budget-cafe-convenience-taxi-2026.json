@@ -1,0 +1,230 @@
+{
+  "slug": "korea-daily-budget-cafe-convenience-taxi-2026",
+  "category": "food",
+  "publish": "2026-12-08",
+  "updated": "2026-12-08",
+  "order": 10,
+  "cta": ["live-korea", "diet-card"],
+  "langs": {
+    "en": {
+      "short": "What a day in Seoul costs",
+      "kicker": "K-TripKit Blog · Food & daily life",
+      "h1": "What a day in Seoul actually costs: coffee, convenience stores, taxis and the no-tip reality",
+      "lead": "Not the hotel and not the shopping — the small money: ₩1,550 a subway ride, ₩5,000 a coffee, ₩6,500 a convenience-store lunch, ₩4,800 to sit in a taxi. Add the 40% meter at night and you have a real day. Here are the unit prices, three sample days and the one bill tourists overpay because they assume an American tip.",
+      "title": "A day in Seoul: coffee, convenience store, taxi prices and no tipping",
+      "headline": "What a day in Seoul costs: real prices, no tips",
+      "description": "Subway ₩1,550, bus ₩1,500, coffee ₩5,000, convenience lunch ₩6,500, taxi base ₩4,800 with a 40% night surcharge. Three sample days and how tipping, VAT and the 10% service charge actually work in Korea. Checked 8 Dec 2026.",
+      "summary": [
+        "A day in Seoul on public transport, convenience food and one coffee lands around ₩18,000–₩26,000; the budget breakers are taxis and sit-down dinners, not tips.",
+        "There is no tipping in Korea and menu prices already include VAT — the extra 10% you may see is a service charge at some upscale restaurants and hotels, printed on the menu.",
+        "The taxi meter starts at ₩4,800 for 1.6 km and adds ₩100 every 131 m, with 40% more between 23:00 and 02:00 — which is why three people sharing a short ride is often cheaper than three subway fares."
+      ],
+      "keywords": ["seoul daily budget", "korea tipping", "seoul coffee price", "korea convenience store prices", "seoul taxi fare"],
+      "cover_alt": "Top-down flat lay of a day in Seoul on a cream desk: transit card, paper coffee cup, receipt, coins, folded subway map and a toy taxi",
+      "figure_alt": "Bar chart of unit prices in Seoul: subway ride ₩1,550, bus ₩1,500, coffee ₩5,000, convenience lunch ₩6,500, taxi base ₩4,800, AREX ₩4,750",
+      "figure_caption": "The six prices that set a day's budget. Everything else is a multiple of these.",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {"label": "Subway ride", "text": "₩1,550", "value": 1550, "note": "card fare, one zone"},
+          {"label": "Bus ride", "text": "₩1,500", "value": 1500, "note": "card fare"},
+          {"label": "Coffee", "text": "₩5,000", "value": 5000, "note": "chain café americano"},
+          {"label": "Convenience lunch", "text": "₩6,500", "value": 6500, "note": "kimbap + drink + side"},
+          {"label": "Taxi, first 1.6 km", "text": "₩4,800", "value": 4800, "note": "+40% 23:00–02:00", "tone": "accent"},
+          {"label": "AREX to Seoul Stn", "text": "₩4,750", "value": 4750, "note": "from T1, all-stop"}
+        ]
+      },
+      "read_minutes": 7,
+      "faq": [
+        ["Do I have to tip in Korea?", "No. Restaurants, cafés, taxis and convenience stores do not expect a tip, and leaving one can cause confusion. A few upscale restaurants and hotel restaurants add a 10% service charge, which appears on the menu and on the bill."],
+        ["Are menu prices tax-inclusive?", "Yes. The price you see on a menu or a shelf includes VAT. Nothing is added at the till except a service charge where one is printed."],
+        ["How much is a day in Seoul for one person?", "On public transport, convenience food and one café coffee, about ₩18,000–₩26,000 excluding accommodation. A sit-down dinner and two taxi rides can double that in an evening."],
+        ["Is the Climate Card worth it for one day?", "A one-day pass is ₩5,000 and a single subway ride is ₩1,550, so it pays from the fourth ride. Add ₩3,000 once if you do not already have a card. It covers Seoul only since 1 October 2026."],
+        ["Can I pay by card everywhere?", "Almost everywhere: shops, cafés, taxis, convenience stores and most market stalls. Carry ₩10,000–20,000 in cash for the few small stalls that are cash-only."]
+      ],
+      "sources": [
+        ["Seoul Metropolitan Government — subway and bus fares, Climate Card", "https://www.seoul.go.kr/"],
+        ["Seoul Metropolitan Government — taxi fare system and night surcharge", "https://www.seoul.go.kr/"],
+        ["Airport Railroad (AREX) — fares", "https://www.airportrailroad.com/train/normal/fare"],
+        ["Korea Tourism Organization — practical information for visitors", "https://english.visitkorea.or.kr/"]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer</h2>\n<p>A day of moving around Seoul, eating at convenience stores and drinking one proper coffee costs about <strong>₩18,000–₩26,000</strong> per person. The number does not move much between neighbourhoods; what moves it is how many times you take a taxi.</p>\n<p>There is <strong>no tipping</strong>, and menu prices already include tax. The extra 10% you might see on a bill is a service charge at some upscale restaurants and hotels, printed on the menu before you order.</p>\n<p>The one line item tourists consistently misjudge is the taxi: the meter starts at ₩4,800 and adds 40% between 23:00 and 02:00.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='prices'>The six prices that set the day</h2>\n<p>Seoul's small money is stable and easy to memorise. Once you know these six, you can price any day in your head.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>Unit prices used in this article, checked 8 Dec 2026</caption>\n<thead><tr><th scope='col'>Item</th><th scope='col' class='num'>Price</th><th scope='col'>Note</th></tr></thead>\n<tbody>\n<tr><td>Subway ride</td><td class='num'>₩1,550</td><td>Card fare, one zone; a transfer within 30 minutes is free</td></tr>\n<tr><td>Bus ride</td><td class='num'>₩1,500</td><td>Card fare; transfers to the subway are discounted</td></tr>\n<tr><td>Climate Card, 1 day</td><td class='num'>₩5,000</td><td>+₩3,000 for the card; Seoul only since 1 Oct 2026</td></tr>\n<tr><td>Café americano</td><td class='num'>₩5,000</td><td>Chain price; ₩1,500–2,500 at a convenience store</td></tr>\n<tr><td>Convenience-store lunch</td><td class='num'>₩6,500</td><td>Kimbap, a drink and a side</td></tr>\n<tr><td>Taxi, first 1.6 km</td><td class='num'>₩4,800</td><td>Then ₩100 per 131 m; +40% 23:00–02:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>The live prices page pulls the current exchange rate, the same shop prices and the weather, so you can convert these to your currency on the day.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='coffee'>Coffee: ₩5,000 is the line</h2>\n<p>A chain café americano sits at about ₩5,000 and has for a while. Two a day is a ₩10,000 habit — more than your transport for the day, which is why coffee is the first place a budget quietly breaks.</p>\n<ul>\n<li><strong>Convenience-store coffee:</strong> ₩1,500–2,500 for an americano from the machine, and every store has a hot-water tap for instant sachets.</li>\n<li><strong>Local cafés</strong> in Seongsu, Yeonnam and Euljiro often charge the same ₩5,000 but give you a place to sit for an hour — the value is the seat, not the bean.</li>\n<li><strong>Free water</strong> is on the counter in most cafés and restaurants; ask for 물 (mul).</li>\n</ul>\n<p>A day with two convenience coffees and one café stop is about ₩8,000, not ₩15,000, and nobody in Seoul will look at you strangely for it.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='convenience'>The convenience store is a kitchen</h2>\n<p>Korea's convenience stores are not a last resort; they are where a large share of the city eats lunch. A kimbap roll, a drink and a side come to about ₩6,500, and every store has a microwave, hot water and a table by the window.</p>\n<div class='table-wrap'><table class='data'>\n<caption>A ₩6,500 convenience-store lunch, itemised</caption>\n<thead><tr><th scope='col'>Item</th><th scope='col' class='num'>Typical price</th></tr></thead>\n<tbody>\n<tr><td>Kimbap roll</td><td class='num'>₩3,500</td></tr>\n<tr><td>Bottled drink or coffee</td><td class='num'>₩1,500–2,000</td></tr>\n<tr><td>Side (egg, sausage, salad)</td><td class='num'>₩1,000–1,500</td></tr>\n<tr><td><b>Total</b></td><td class='num'><b>about ₩6,500</b></td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Prices vary by brand (CU, GS25, 7-Eleven, Emart24) and by neighbourhood; airport branches are higher.</p>\n<p>For a traveller with an allergy or a plant-based diet, this is also the easiest place to read a label: every package carries the allergen list in Korean, and the <a href='/en/tools/diet-card/'>Korean diet card</a> covers the phrases you need at a counter.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>The taxi, honestly</h2>\n<p>₩4,800 buys the first 1.6 km, then ₩100 every 131 m. A 5 km ride in light traffic is roughly ₩8,000–9,000; the same ride at 00:30 is about 40% more.</p>\n<ul>\n<li><strong>Three people beat the subway</strong> on a short hop: three fares are ₩4,650, and a taxi is ₩4,800–6,000 with a door-to-door drop.</li>\n<li><strong>Four people beat it almost always</strong> after 23:00, even with the surcharge.</li>\n<li><strong>Traffic is the other meter:</strong> the same 131 m clicks while you stand still, so a 20-minute crawl in Gangnam can double the estimate.</li>\n<li><strong>Pay by card</strong> — the terminal is on the back of the front seat, and the receipt prints VAT separately.</li>\n</ul>\n<p>The <a href='/en/tools/taxi-card/'>taxi card tool</a> estimates the meter for a Korean address and shows the address full-screen for the driver.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='tipping'>Tipping, VAT and the 10%</h2>\n<p>Korea has no tipping culture. Nobody expects 15%, nobody chases you down the street, and in a taxi the fare on the meter is the fare.</p>\n<ul>\n<li><strong>VAT is included.</strong> A ₩6,500 lunch is ₩6,500 at the till; the tax is inside the price.</li>\n<li><strong>Service charge is the exception.</strong> Some hotel restaurants and upscale places add 10%, printed on the menu. If it is not printed, it is not charged.</li>\n<li><strong>Rounding is not a tip.</strong> Paying ₩10,000 for a ₩9,500 bill is fine and the change comes back.</li>\n<li><strong>Delivery apps</strong> add a small fee, not a tip line.</li>\n</ul>\n<p>The tourist tax that actually exists is the one you can claim back: VAT refunds on shopping, which are covered in a separate article with the real refund table.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='days'>Three sample days</h2>\n<p>All three use the prices above and nothing invented. They are arithmetic, not averages from a survey.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Three ways to spend a day in Seoul, per person</caption>\n<thead><tr><th scope='col'>Day</th><th scope='col'>What is in it</th><th scope='col' class='num'>Total</th></tr></thead>\n<tbody>\n<tr><td>Frugal sightseeing day</td><td>4 subway rides (₩6,200) + convenience lunch (₩6,500) + one café coffee (₩5,000)</td><td class='num'>₩17,700</td></tr>\n<tr><td>Comfortable day</td><td>1-day Climate Card (₩5,000) + lunch (₩6,500) + two coffees (₩10,000) + one short taxi (₩4,800)</td><td class='num'>₩26,300</td></tr>\n<tr><td>Arrival day</td><td>AREX to Seoul Station (₩4,750) + 2 subway rides (₩3,100) + lunch (₩6,500) + coffee (₩5,000)</td><td class='num'>₩19,350</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Excludes accommodation, shopping and museum or palace tickets. Add ₩3,000 once for a physical transit card on your first day.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>Ways to keep the day cheap</h2>\n<ul>\n<li><strong>Buy a transit card on day one</strong> (₩3,000) — cash fares are higher and slower.</li>\n<li><strong>Count your rides before buying a pass:</strong> the 1-day Climate Card pays from the fourth ride.</li>\n<li><strong>Eat lunch at 11:30.</strong> The same restaurant is quieter and the set menu is the same price.</li>\n<li><strong>Carry ₩10,000 in cash</strong> for the market stalls that do not take cards.</li>\n<li><strong>Check the exchange rate on the live page</strong> rather than at the airport counter.</li>\n</ul>\n</section>"
+    },
+    "ja": {
+      "short": "ソウルの1日の実費",
+      "kicker": "K-TripKit ブログ・グルメ・生活",
+      "h1": "ソウルの1日は実際いくらか：コーヒー・コンビニ・タクシーとチップなしの現実",
+      "lead": "ホテルでも買い物でもなく、小さなお金の話です。地下鉄1回1,550ウォン、コーヒー5,000ウォン、コンビニ昼食6,500ウォン、タクシー初乗り4,800ウォン。夜は40%増し。単価、3つのモデル一日、そしてアメリカ式チップだと思って余計に払う1項目をまとめました。",
+      "title": "ソウルの1日：コーヒー・コンビニ・タクシーの実費とチップなし",
+      "headline": "ソウルの1日の実費：実際の価格とチップの話",
+      "description": "地下鉄1,550ウォン、バス1,500ウォン、コーヒー5,000ウォン、コンビニ昼食6,500ウォン、タクシー初乗り4,800ウォンに夜間40%増し。3つのモデル一日と、韓国のチップ・付加価値税・10%サービス料の実際。2026年12月8日確認。",
+      "summary": [
+        "公共交通とコンビニ食、コーヒー1杯でソウルの1日は約18,000〜26,000ウォン。予算を壊すのはチップではなくタクシーと座って食べる夕食です。",
+        "韓国にチップはなく、表示価格に付加価値税が含まれています。見かける10%は高級レストランやホテルがメニューに明記するサービス料です。",
+        "タクシーは1.6kmまで4,800ウォン、以降131mごとに100ウォン、23:00〜02:00は40%増し。3人で短距離なら地下鉄3枚より安くつくことが多い理由です。"
+      ],
+      "keywords": ["ソウル 1日 予算", "韓国 チップ", "ソウル コーヒー 価格", "韓国 コンビニ 価格", "ソウル タクシー 運賃"],
+      "cover_alt": "クリーム色の机に並んだソウルの一日：交通カード、紙コーヒーカップ、レシート、硬貨、折りたたんだ地下鉄路線図、おもちゃのタクシー",
+      "figure_alt": "ソウルの単価の棒グラフ：地下鉄1,550、バス1,500、コーヒー5,000、コンビニ昼食6,500、タクシー初乗り4,800、AREX 4,750ウォン",
+      "figure_caption": "一日の予算を決める6つの価格。ほかはすべてこの倍数です。",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {"label": "地下鉄1回", "text": "₩1,550", "value": 1550, "note": "カード運賃・1区間"},
+          {"label": "バス1回", "text": "₩1,500", "value": 1500, "note": "カード運賃"},
+          {"label": "コーヒー", "text": "₩5,000", "value": 5000, "note": "チェーン店のアメリカーノ"},
+          {"label": "コンビニ昼食", "text": "₩6,500", "value": 6500, "note": "キンパ＋飲み物＋おかず"},
+          {"label": "タクシー初乗り", "text": "₩4,800", "value": 4800, "note": "23:00〜02:00は+40%", "tone": "accent"},
+          {"label": "AREX ソウル駅", "text": "₩4,750", "value": 4750, "note": "T1から各駅停車"}
+        ]
+      },
+      "read_minutes": 7,
+      "faq": [
+        ["韓国でチップは必要ですか？", "不要です。レストラン、カフェ、タクシー、コンビニでチップは期待されておらず、置くと戸惑われます。高級レストランやホテルのレストランが10%のサービス料をメニューと会計に明記する場合だけ別です。"],
+        ["メニュー価格は税込みですか？", "税込みです。メニューや棚の価格に付加価値税が含まれ、サービス料が明記されている場所以外はレジで何も足されません。"],
+        ["ソウルで1人1日いくらかかりますか？", "公共交通とコンビニ食、カフェ1杯で宿泊を除き約18,000〜26,000ウォンです。座っての夕食とタクシー2回で夜だけで倍になります。"],
+        ["気候同行カードは1日でも得ですか？", "1日券5,000ウォン、地下鉄1回1,550ウォンなので4回乗れば元が取れます。カードを持っていなければ3,000ウォンを一度だけ。2026年10月1日からソウル限定です。"],
+        ["カードはどこでも使えますか？", "ほぼすべてです。店、カフェ、タクシー、コンビニ、多くの市場の屋台。現金のみの小さな屋台のために10,000〜20,000ウォンを持っておくと安心です。"]
+      ],
+      "sources": [
+        ["서울특별시 — 지하철·버스 요금, 기후동행카드", "https://www.seoul.go.kr/"],
+        ["서울특별시 — 택시 요금체계·심야 할증", "https://www.seoul.go.kr/"],
+        ["공항철도(AREX) — 운임", "https://www.airportrailroad.com/train/normal/fare"],
+        ["한국관광공사 — 여행 실무 정보", "https://english.visitkorea.or.kr/"]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>ソウルを移動し、コンビニで食べ、ちゃんとしたコーヒーを1杯飲む一日は、1人あたり約<strong>18,000〜26,000ウォン</strong>です。地域でほとんど変わりません。変えるのはタクシーに何回乗ったかです。</p>\n<p><strong>チップはありません</strong>。メニュー価格には税金が含まれています。会計で見かける10%は、高級レストランやホテルが注文前にメニューへ明記するサービス料です。</p>\n<p>旅行者が一貫して読み違えるのがタクシーです。初乗り4,800ウォン、23:00〜02:00は40%増し。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='prices'>一日を決める6つの価格</h2>\n<p>ソウルの小銭は安定していて覚えやすい。この6つを知れば、どんな一日も頭の中で見積もれます。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>本記事で使う単価（2026年12月8日確認）</caption>\n<thead><tr><th scope='col'>項目</th><th scope='col' class='num'>価格</th><th scope='col'>備考</th></tr></thead>\n<tbody>\n<tr><td>地下鉄1回</td><td class='num'>₩1,550</td><td>カード運賃・1区間。30分以内の乗り換えは無料</td></tr>\n<tr><td>バス1回</td><td class='num'>₩1,500</td><td>カード運賃。地下鉄への乗り換えは割引</td></tr>\n<tr><td>気候同行カード 1日</td><td class='num'>₩5,000</td><td>カード代₩3,000が別。2026年10月1日からソウル限定</td></tr>\n<tr><td>カフェアメリカーノ</td><td class='num'>₩5,000</td><td>チェーン価格。コンビニなら₩1,500〜2,500</td></tr>\n<tr><td>コンビニ昼食</td><td class='num'>₩6,500</td><td>キンパ＋飲み物＋おかず</td></tr>\n<tr><td>タクシー初乗り1.6km</td><td class='num'>₩4,800</td><td>以降131mごと₩100。23:00〜02:00は+40%</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>為替・同じ物価・天気はライブ価格ページが当日の値で出します。通貨に換算して使ってください。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='coffee'>コーヒー：5,000ウォンが境界線</h2>\n<p>チェーンカフェのアメリカーノは約5,000ウォンで、しばらく動いていません。1日2杯なら10,000ウォンの習慣で、その日の交通費より高くつきます。予算が静かに壊れる最初の場所です。</p>\n<ul>\n<li><strong>コンビニコーヒー：</strong>機械のアメリカーノで1,500〜2,500ウォン。インスタント用のお湯もどの店にもあります。</li>\n<li><strong>個人カフェ</strong>は聖水・延南・乙支路でも5,000ウォン前後。価値は豆ではなく1時間座れることです。</li>\n<li><strong>水は無料</strong>。多くのカフェと食堂のカウンターにあり、물（ムル）と頼めばもらえます。</li>\n</ul>\n<p>コンビニコーヒー2杯とカフェ1軒なら約8,000ウォンで、15,000ウォンにはなりません。誰も変な目で見ません。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='convenience'>コンビニは台所</h2>\n<p>韓国のコンビニは最後の手段ではなく、街の昼食のかなりの割合がここで済みます。キンパ1本、飲み物、おかずで約6,500ウォン。電子レンジ、お湯、窓際の席がどの店にもあります。</p>\n<div class='table-wrap'><table class='data'>\n<caption>6,500ウォンのコンビニ昼食の内訳</caption>\n<thead><tr><th scope='col'>品目</th><th scope='col' class='num'>目安</th></tr></thead>\n<tbody>\n<tr><td>キンパ1本</td><td class='num'>₩3,500</td></tr>\n<tr><td>飲み物またはコーヒー</td><td class='num'>₩1,500〜2,000</td></tr>\n<tr><td>おかず（卵・ソーセージ・サラダ）</td><td class='num'>₩1,000〜1,500</td></tr>\n<tr><td><b>合計</b></td><td class='num'><b>約₩6,500</b></td></tr>\n</tbody></table></div>\n<p class='tbl-note'>価格はブランド（CU・GS25・セブンイレブン・Emart24）と地域で変わります。空港店は高めです。</p>\n<p>アレルギーやプラントベースの人にもここが一番楽です。すべてのパッケージに韓国語のアレルゲン表示があり、<a href='/ja/tools/diet-card/'>韓国語ダイエットカード</a>がカウンターで必要な文言をカバーします。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>タクシーの正直な話</h2>\n<p>4,800ウォンで最初の1.6km、以降131mごとに100ウォン。5kmを空いた道で走れば約8,000〜9,000ウォン、00:30なら約40%増しです。</p>\n<ul>\n<li><strong>3人なら地下鉄に勝つ</strong>ことが短距離であります。3枚4,650ウォンに対しタクシーは4,800〜6,000ウォンで door to door。</li>\n<li><strong>4人ならほぼ常に勝つ</strong>。23:00以降の割増を含めても。</li>\n<li><strong>もう一つのメーターは渋滞。</strong>止まっていても131mごとに上がるので、江南の20分渋滞で見積もりは倍になり得ます。</li>\n<li><strong>支払いはカードで</strong>。端末は助手席の背にあり、レシートに付加価値税が別行で出ます。</li>\n</ul>\n<p><a href='/ja/tools/taxi-card/'>タクシーカードツール</a>が韓国語住所のメーターを推定し、運転手に見せる住所を全画面で表示します。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='tipping'>チップ・付加価値税・10%</h2>\n<p>韓国にチップ文化はありません。15%を期待する人も、追いかけてくる人もおらず、タクシーはメーターの額がすべてです。</p>\n<ul>\n<li><strong>付加価値税は込み。</strong>6,500ウォンの昼食はレジでも6,500ウォン。税は価格の中にあります。</li>\n<li><strong>サービス料は例外。</strong>ホテルのレストランや高級店が10%をメニューに明記して加えます。書いていなければ請求されません。</li>\n<li><strong>端数はチップではありません。</strong>9,500ウォンの会計に10,000ウォンを出せば、お釣りが返ります。</li>\n<li><strong>配達アプリ</strong>は小さな手数料で、チップ欄はありません。</li>\n</ul>\n<p>実際にある旅行者の税金は、取り戻せる税金です。買い物の付加価値税還付は、実際の還付表とあわせて別記事で扱っています。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='days'>3つのモデル一日</h2>\n<p>どれも上の単価だけを使った計算で、調査の平均値ではありません。</p>\n<div class='table-wrap'><table class='data'>\n<caption>ソウルの一日の使い方3通り（1人）</caption>\n<thead><tr><th scope='col'>一日</th><th scope='col'>中身</th><th scope='col' class='num'>合計</th></tr></thead>\n<tbody>\n<tr><td>節約観光の日</td><td>地下鉄4回（₩6,200）＋コンビニ昼食（₩6,500）＋カフェコーヒー1杯（₩5,000）</td><td class='num'>₩17,700</td></tr>\n<tr><td>ゆったりした日</td><td>1日気候同行カード（₩5,000）＋昼食（₩6,500）＋コーヒー2杯（₩10,000）＋短距離タクシー（₩4,800）</td><td class='num'>₩26,300</td></tr>\n<tr><td>到着日</td><td>AREXでソウル駅（₩4,750）＋地下鉄2回（₩3,100）＋昼食（₩6,500）＋コーヒー（₩5,000）</td><td class='num'>₩19,350</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>宿泊・買い物・宮殿や博物館の入場料は含みません。初日に交通カード代₩3,000を一度だけ足してください。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>安く回すコツ</h2>\n<ul>\n<li><strong>初日に交通カード（₩3,000）</strong>を買う。現金運賃は高く、遅い。</li>\n<li><strong>パスは乗る回数を数えてから。</strong>気候同行カード1日券は4回から元が取れます。</li>\n<li><strong>昼は11:30に。</strong>同じ店が空いていて、セットの値段は同じです。</li>\n<li><strong>現金10,000ウォン</strong>を、カード不可の屋台のために。</li>\n<li><strong>為替はライブページで。</strong>空港の両替所より条件がいいことが多い。</li>\n</ul>\n</section>"
+    },
+    "zh-tw": {
+      "short": "首爾一天要花多少",
+      "kicker": "K-TripKit 部落格・美食・生活",
+      "h1": "首爾一天到底花多少：咖啡、便利商店、計程車與「不用給小費」的現實",
+      "lead": "不是飯店也不是購物，而是小錢：地鐵一趟 1,550 韓元、咖啡 5,000、便利商店午餐 6,500、計程車起跳 4,800。晚上還要加 40%。單價、三種示範一日，以及旅客因為以為要給美式小費而多付的那一筆。",
+      "title": "首爾一天：咖啡・便利商店・計程車價格與不用小費",
+      "headline": "首爾一天的真實花費：價格與小費的真相",
+      "description": "地鐵 1,550、公車 1,500、咖啡 5,000、便利商店午餐 6,500 韓元，計程車起跳 4,800 韓元、夜間加 40%。三種示範一日，以及韓國小費、加值稅與 10% 服務費的實際運作，2026 年 12 月 8 日查核。",
+      "summary": [
+        "用大眾運輸、便利商店食物加一杯咖啡，首爾一天約 18,000～26,000 韓元；真正吃掉預算的是計程車與坐下來吃的晚餐，不是小費。",
+        "韓國沒有小費文化，菜單價格已含加值稅；你偶爾看到的 10% 是高級餐廳與飯店在菜單上明列的服務費。",
+        "計程車起跳 4,800 韓元含 1.6 公里，之後每 131 公尺 100 韓元，23:00～02:00 加 40%——所以三個人短程搭計程車常比三張地鐵票便宜。"
+      ],
+      "keywords": ["首爾 一日 預算", "韓國 小費", "首爾 咖啡 價格", "韓國 便利商店 價格", "首爾 計程車 車資"],
+      "cover_alt": "奶油色桌面上俯拍的首爾一日：交通卡、紙咖啡杯、收據、硬幣、摺起的地鐵路線圖與玩具計程車",
+      "figure_alt": "首爾單價長條圖：地鐵 1,550、公車 1,500、咖啡 5,000、便利商店午餐 6,500、計程車起跳 4,800、AREX 4,750 韓元",
+      "figure_caption": "決定一天預算的六個價格，其他都是它們的倍數。",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {"label": "地鐵一趟", "text": "₩1,550", "value": 1550, "note": "卡片票價・一段"},
+          {"label": "公車一趟", "text": "₩1,500", "value": 1500, "note": "卡片票價"},
+          {"label": "咖啡", "text": "₩5,000", "value": 5000, "note": "連鎖店美式"},
+          {"label": "便利商店午餐", "text": "₩6,500", "value": 6500, "note": "飯捲＋飲料＋小菜"},
+          {"label": "計程車起跳", "text": "₩4,800", "value": 4800, "note": "23:00～02:00 加 40%", "tone": "accent"},
+          {"label": "AREX 到首爾站", "text": "₩4,750", "value": 4750, "note": "T1 出發・各站停車"}
+        ]
+      },
+      "read_minutes": 7,
+      "faq": [
+        ["韓國需要給小費嗎？", "不需要。餐廳、咖啡店、計程車、便利商店都不期待小費，給了反而讓人困惑。只有少數高級餐廳與飯店餐廳會在菜單與帳單上明列 10% 服務費。"],
+        ["菜單價格含稅嗎？", "含稅。菜單與貨架上的價格已包含加值稅，除非有明列的服務費，結帳不會再加任何費用。"],
+        ["一個人在首爾一天花多少？", "用大眾運輸、便利商店食物與一杯咖啡，不含住宿約 18,000～26,000 韓元。一頓坐下來吃的晚餐加兩趟計程車，一個晚上就能翻倍。"],
+        ["氣候同行卡買一天划算嗎？", "一日券 5,000 韓元、地鐵一趟 1,550 韓元，第四趟就回本。沒有卡片時另加 3,000 韓元卡片費。2026 年 10 月 1 日起僅限首爾。"],
+        ["到處都能刷卡嗎？", "幾乎都可以：商店、咖啡店、計程車、便利商店與多數市場攤位。帶 10,000～20,000 韓元現金，給少數只收現金的小攤。"]
+      ],
+      "sources": [
+        ["서울특별시 — 지하철·버스 요금, 기후동행카드", "https://www.seoul.go.kr/"],
+        ["서울특별시 — 택시 요금체계·심야 할증", "https://www.seoul.go.kr/"],
+        ["공항철도(AREX) — 운임", "https://www.airportrailroad.com/train/normal/fare"],
+        ["한국관광공사 — 여행 실무 정보", "https://english.visitkorea.or.kr/"]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>在首爾移動、在便利商店吃飯、喝一杯像樣的咖啡，一天約 <strong>18,000～26,000 韓元</strong>。這個數字在不同區差不多，差別在於你搭了幾趟計程車。</p>\n<p><strong>沒有小費</strong>，菜單價格已含稅。你偶爾在帳單上看到的 10%，是高級餐廳與飯店在點餐前就印在菜單上的服務費。</p>\n<p>旅客最常誤判的是計程車：起跳 4,800 韓元，23:00～02:00 再加 40%。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='prices'>決定一天的六個價格</h2>\n<p>首爾的小錢很穩定也好記。知道這六個，你就能在腦中算出任何一天。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>本文使用的單價（2026 年 12 月 8 日查核）</caption>\n<thead><tr><th scope='col'>項目</th><th scope='col' class='num'>價格</th><th scope='col'>備註</th></tr></thead>\n<tbody>\n<tr><td>地鐵一趟</td><td class='num'>₩1,550</td><td>卡片票價・一段；30 分鐘內轉乘免費</td></tr>\n<tr><td>公車一趟</td><td class='num'>₩1,500</td><td>卡片票價；轉乘地鐵有折扣</td></tr>\n<tr><td>氣候同行卡 1 日</td><td class='num'>₩5,000</td><td>另加卡片 3,000；2026 年 10 月 1 日起僅首爾</td></tr>\n<tr><td>咖啡店美式</td><td class='num'>₩5,000</td><td>連鎖價；便利商店 1,500～2,500</td></tr>\n<tr><td>便利商店午餐</td><td class='num'>₩6,500</td><td>飯捲＋飲料＋小菜</td></tr>\n<tr><td>計程車前 1.6 公里</td><td class='num'>₩4,800</td><td>之後每 131 公尺 100；23:00～02:00 加 40%</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>即時匯率、同樣的物價與天氣都在即時價格頁，當天可換算成你的貨幣。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='coffee'>咖啡：5,000 韓元是分界</h2>\n<p>連鎖咖啡店的美式大約 5,000 韓元，很久沒動。一天兩杯就是 10,000 韓元的習慣，比當天交通費還高，這也是預算悄悄破口的第一個地方。</p>\n<ul>\n<li><strong>便利商店咖啡：</strong>機器美式 1,500～2,500 韓元，每間店都有熱水可用。</li>\n<li><strong>獨立咖啡店</strong>在聖水、延南、乙支路多半也是 5,000 韓元上下，價值在於能坐一小時，不在豆子。</li>\n<li><strong>水是免費的</strong>，多數咖啡店與餐廳櫃台都有，說 물（mul）就好。</li>\n</ul>\n<p>兩杯便利商店咖啡加一間咖啡店，大約 8,000 韓元，而不是 15,000，也沒有人會覺得奇怪。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='convenience'>便利商店就是廚房</h2>\n<p>韓國的便利商店不是最後手段，而是城市裡很大一部分人的午餐地點。一條飯捲、飲料、小菜約 6,500 韓元，每間店都有微波爐、熱水與窗邊座位。</p>\n<div class='table-wrap'><table class='data'>\n<caption>6,500 韓元便利商店午餐的組成</caption>\n<thead><tr><th scope='col'>品項</th><th scope='col' class='num'>參考價</th></tr></thead>\n<tbody>\n<tr><td>飯捲一條</td><td class='num'>₩3,500</td></tr>\n<tr><td>飲料或咖啡</td><td class='num'>₩1,500～2,000</td></tr>\n<tr><td>小菜（蛋、香腸、沙拉）</td><td class='num'>₩1,000～1,500</td></tr>\n<tr><td><b>合計</b></td><td class='num'><b>約 ₩6,500</b></td></tr>\n</tbody></table></div>\n<p class='tbl-note'>價格依品牌（CU、GS25、7-Eleven、Emart24）與地區不同，機場門市較貴。</p>\n<p>對有過敏或植物性飲食的人，這裡也最好讀標示：每個包裝都有韓文過敏原，<a href='/zh-tw/tools/diet-card/'>韓文飲食卡</a>則涵蓋櫃台要用的句子。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>計程車的誠實算法</h2>\n<p>4,800 韓元買前 1.6 公里，之後每 131 公尺 100 韓元。5 公里在順暢路段約 8,000～9,000 韓元，00:30 則約多 40%。</p>\n<ul>\n<li><strong>三個人短程比地鐵便宜</strong>：三張票 4,650 韓元，計程車 4,800～6,000 韓元還送到門口。</li>\n<li><strong>四個人幾乎總是便宜</strong>，即使 23:00 之後加價。</li>\n<li><strong>另一個跳表是塞車</strong>：停著也在跳 131 公尺，江南塞 20 分鐘估價可能翻倍。</li>\n<li><strong>刷卡付費</strong>，機器在前座椅背，收據會另列加值稅。</li>\n</ul>\n<p><a href='/zh-tw/tools/taxi-card/'>計程車卡工具</a>會估算韓文地址的車資，並全螢幕顯示給司機看的地址。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='tipping'>小費、加值稅與 10%</h2>\n<p>韓國沒有小費文化。沒有人期待 15%，沒有人追出來，計程車跳表多少就是多少。</p>\n<ul>\n<li><strong>加值稅已含。</strong>6,500 韓元的午餐結帳也是 6,500，稅在價格裡。</li>\n<li><strong>服務費是例外。</strong>部分飯店餐廳與高級店加 10%，會印在菜單上；沒印就不收。</li>\n<li><strong>湊整不是小費。</strong>9,500 的帳單給 10,000，找零會回來。</li>\n<li><strong>外送 App</strong> 只收小額手續費，沒有小費欄位。</li>\n</ul>\n<p>旅客真正能拿回的稅是購物退稅，實際退稅表與上限寫在另一篇文章。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='days'>三種示範一日</h2>\n<p>三種都只用上面的單價計算，是算術，不是調查平均值。</p>\n<div class='table-wrap'><table class='data'>\n<caption>首爾一日三種花法（每人）</caption>\n<thead><tr><th scope='col'>一日</th><th scope='col'>內容</th><th scope='col' class='num'>合計</th></tr></thead>\n<tbody>\n<tr><td>節省觀光日</td><td>地鐵 4 趟（₩6,200）＋便利商店午餐（₩6,500）＋咖啡店一杯（₩5,000）</td><td class='num'>₩17,700</td></tr>\n<tr><td>舒適的一天</td><td>1 日氣候同行卡（₩5,000）＋午餐（₩6,500）＋兩杯咖啡（₩10,000）＋短程計程車（₩4,800）</td><td class='num'>₩26,300</td></tr>\n<tr><td>抵達日</td><td>AREX 到首爾站（₩4,750）＋地鐵 2 趟（₩3,100）＋午餐（₩6,500）＋咖啡（₩5,000）</td><td class='num'>₩19,350</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>不含住宿、購物與宮殿或博物館門票。第一天另加 3,000 韓元實體交通卡。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>省錢的幾個習慣</h2>\n<ul>\n<li><strong>第一天先買交通卡（₩3,000）</strong>，現金票價更貴也更慢。</li>\n<li><strong>先算搭乘次數再買票券</strong>：1 日氣候同行卡從第四趟回本。</li>\n<li><strong>11:30 吃午餐</strong>，同一家店更空，套餐價格一樣。</li>\n<li><strong>帶 10,000 韓元現金</strong>，給不收卡的市場攤位。</li>\n<li><strong>匯率看即時頁</strong>，通常比機場櫃台划算。</li>\n</ul>\n</section>"
+    },
+    "zh-cn": {
+      "short": "首尔一天要花多少",
+      "kicker": "K-TripKit 博客・美食·生活",
+      "h1": "首尔一天到底花多少：咖啡、便利店、出租车与「不用给小费」的现实",
+      "lead": "不是酒店也不是购物，而是小钱：地铁一趟 1,550 韩元、咖啡 5,000、便利店午餐 6,500、出租车起步 4,800。晚上还要加 40%。单价、三种示范一日，以及游客因为以为要给美式小费而多付的那笔钱。",
+      "title": "首尔一天：咖啡・便利店・出租车价格与不用小费",
+      "headline": "首尔一天的真实花费：价格与小费的真相",
+      "description": "地铁 1,550、公交 1,500、咖啡 5,000、便利店午餐 6,500 韩元，出租车起步 4,800 韩元、夜间加 40%。三种示范一日，以及韩国小费、增值税与 10% 服务费的实际运作，2026 年 12 月 8 日核查。",
+      "summary": [
+        "用公共交通、便利店食物加一杯咖啡，首尔一天约 18,000～26,000 韩元；真正吃掉预算的是出租车与坐下来吃的晚餐，不是小费。",
+        "韩国没有小费文化，菜单价格已含增值税；你偶尔看到的 10% 是高级餐厅与酒店在菜单上明列的服务费。",
+        "出租车起步 4,800 韩元含 1.6 公里，之后每 131 米 100 韩元，23:00～02:00 加 40%——所以三个人短程打车常比三张地铁票便宜。"
+      ],
+      "keywords": ["首尔 一日 预算", "韩国 小费", "首尔 咖啡 价格", "韩国 便利店 价格", "首尔 出租车 车费"],
+      "cover_alt": "奶油色桌面上俯拍的首尔一日：交通卡、纸咖啡杯、收据、硬币、折起的地铁线路图与玩具出租车",
+      "figure_alt": "首尔单价条形图：地铁 1,550、公交 1,500、咖啡 5,000、便利店午餐 6,500、出租车起步 4,800、AREX 4,750 韩元",
+      "figure_caption": "决定一天预算的六个价格，其他都是它们的倍数。",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {"label": "地铁一趟", "text": "₩1,550", "value": 1550, "note": "卡片票价・一段"},
+          {"label": "公交一趟", "text": "₩1,500", "value": 1500, "note": "卡片票价"},
+          {"label": "咖啡", "text": "₩5,000", "value": 5000, "note": "连锁店美式"},
+          {"label": "便利店午餐", "text": "₩6,500", "value": 6500, "note": "紫菜包饭＋饮料＋小菜"},
+          {"label": "出租车起步", "text": "₩4,800", "value": 4800, "note": "23:00～02:00 加 40%", "tone": "accent"},
+          {"label": "AREX 到首尔站", "text": "₩4,750", "value": 4750, "note": "T1 出发・各站停车"}
+        ]
+      },
+      "read_minutes": 7,
+      "faq": [
+        ["韩国需要给小费吗？", "不需要。餐厅、咖啡店、出租车、便利店都不期待小费，给了反而让人困惑。只有少数高级餐厅与酒店餐厅会在菜单与账单上明列 10% 服务费。"],
+        ["菜单价格含税吗？", "含税。菜单与货架上的价格已包含增值税，除非有明列的服务费，结账不会再加任何费用。"],
+        ["一个人在首尔一天花多少？", "用公共交通、便利店食物与一杯咖啡，不含住宿约 18,000～26,000 韩元。一顿坐下来吃的晚餐加两趟出租车，一个晚上就能翻倍。"],
+        ["气候同行卡买一天划算吗？", "一日券 5,000 韩元、地铁一趟 1,550 韩元，第四趟就回本。没有卡片时另加 3,000 韩元卡费。2026 年 10 月 1 日起仅限首尔。"],
+        ["到处都能刷卡吗？", "几乎都可以：商店、咖啡店、出租车、便利店与多数市场摊位。带 10,000～20,000 韩元现金，给少数只收现金的小摊。"]
+      ],
+      "sources": [
+        ["서울특별시 — 지하철·버스 요금, 기후동행카드", "https://www.seoul.go.kr/"],
+        ["서울특별시 — 택시 요금체계·심야 할증", "https://www.seoul.go.kr/"],
+        ["공항철도(AREX) — 운임", "https://www.airportrailroad.com/train/normal/fare"],
+        ["한국관광공사 — 여행 실무 정보", "https://english.visitkorea.or.kr/"]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>结论</h2>\n<p>在首尔移动、在便利店吃饭、喝一杯像样的咖啡，一天约 <strong>18,000～26,000 韩元</strong>。这个数字在不同区域差不多，差别在于你打了几趟车。</p>\n<p><strong>没有小费</strong>，菜单价格已含税。你偶尔在账单上看到的 10%，是高级餐厅与酒店在点餐前就印在菜单上的服务费。</p>\n<p>游客最常误判的是出租车：起步 4,800 韩元，23:00～02:00 再加 40%。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='prices'>决定一天的六个价格</h2>\n<p>首尔的小钱很稳定也好记。知道这六个，你就能在脑中算出任何一天。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>本文使用的单价（2026 年 12 月 8 日核查）</caption>\n<thead><tr><th scope='col'>项目</th><th scope='col' class='num'>价格</th><th scope='col'>备注</th></tr></thead>\n<tbody>\n<tr><td>地铁一趟</td><td class='num'>₩1,550</td><td>卡片票价・一段；30 分钟内换乘免费</td></tr>\n<tr><td>公交一趟</td><td class='num'>₩1,500</td><td>卡片票价；换乘地铁有折扣</td></tr>\n<tr><td>气候同行卡 1 日</td><td class='num'>₩5,000</td><td>另加卡费 3,000；2026 年 10 月 1 日起仅首尔</td></tr>\n<tr><td>咖啡店美式</td><td class='num'>₩5,000</td><td>连锁价；便利店 1,500～2,500</td></tr>\n<tr><td>便利店午餐</td><td class='num'>₩6,500</td><td>紫菜包饭＋饮料＋小菜</td></tr>\n<tr><td>出租车前 1.6 公里</td><td class='num'>₩4,800</td><td>之后每 131 米 100；23:00～02:00 加 40%</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>实时汇率、同样的物价与天气都在实时价格页，当天可换算成你的货币。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='coffee'>咖啡：5,000 韩元是分界</h2>\n<p>连锁咖啡店的美式大约 5,000 韩元，很久没动。一天两杯就是 10,000 韩元的习惯，比当天交通费还高，这也是预算悄悄破口的第一个地方。</p>\n<ul>\n<li><strong>便利店咖啡：</strong>机器美式 1,500～2,500 韩元，每间店都有热水可用。</li>\n<li><strong>独立咖啡店</strong>在圣水、延南、乙支路多半也是 5,000 韩元左右，价值在于能坐一小时，不在豆子。</li>\n<li><strong>水是免费的</strong>，多数咖啡店与餐厅柜台都有，说 물（mul）就好。</li>\n</ul>\n<p>两杯便利店咖啡加一间咖啡店，大约 8,000 韩元，而不是 15,000，也没有人会觉得奇怪。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='convenience'>便利店就是厨房</h2>\n<p>韩国的便利店不是最后手段，而是城市里很大一部分人的午餐地点。一条紫菜包饭、饮料、小菜约 6,500 韩元，每间店都有微波炉、热水与窗边座位。</p>\n<div class='table-wrap'><table class='data'>\n<caption>6,500 韩元便利店午餐的组成</caption>\n<thead><tr><th scope='col'>品项</th><th scope='col' class='num'>参考价</th></tr></thead>\n<tbody>\n<tr><td>紫菜包饭一条</td><td class='num'>₩3,500</td></tr>\n<tr><td>饮料或咖啡</td><td class='num'>₩1,500～2,000</td></tr>\n<tr><td>小菜（蛋、香肠、沙拉）</td><td class='num'>₩1,000～1,500</td></tr>\n<tr><td><b>合计</b></td><td class='num'><b>约 ₩6,500</b></td></tr>\n</tbody></table></div>\n<p class='tbl-note'>价格按品牌（CU、GS25、7-Eleven、Emart24）与地区不同，机场门店较贵。</p>\n<p>对过敏或植物性饮食的人，这里也最好读标示：每个包装都有韩文过敏原，<a href='/zh-cn/tools/diet-card/'>韩文饮食卡</a>则涵盖柜台要用的句子。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>出租车的诚实算法</h2>\n<p>4,800 韩元买前 1.6 公里，之后每 131 米 100 韩元。5 公里在顺畅路段约 8,000～9,000 韩元，00:30 则约多 40%。</p>\n<ul>\n<li><strong>三个人短程比地铁便宜</strong>：三张票 4,650 韩元，出租车 4,800～6,000 韩元还送到门口。</li>\n<li><strong>四个人几乎总是便宜</strong>，即使 23:00 之后加价。</li>\n<li><strong>另一个跳表是堵车</strong>：停着也在跳 131 米，江南堵 20 分钟估价可能翻倍。</li>\n<li><strong>刷卡付费</strong>，机器在前座椅背，收据会另列增值税。</li>\n</ul>\n<p><a href='/zh-cn/tools/taxi-card/'>出租车卡工具</a>会估算韩文地址的车费，并全屏显示给司机看的地址。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='tipping'>小费、增值税与 10%</h2>\n<p>韩国没有小费文化。没有人期待 15%，没有人追出来，出租车跳表多少就是多少。</p>\n<ul>\n<li><strong>增值税已含。</strong>6,500 韩元的午餐结账也是 6,500，税在价格里。</li>\n<li><strong>服务费是例外。</strong>部分酒店餐厅与高级店加 10%，会印在菜单上；没印就不收。</li>\n<li><strong>凑整不是小费。</strong>9,500 的账单给 10,000，找零会回来。</li>\n<li><strong>外卖 App</strong> 只收小额手续费，没有小费栏。</li>\n</ul>\n<p>游客真正能拿回的税是购物退税，实际退税表与上限写在另一篇文章。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='days'>三种示范一日</h2>\n<p>三种都只用上面的单价计算，是算术，不是调查平均值。</p>\n<div class='table-wrap'><table class='data'>\n<caption>首尔一日三种花法（每人）</caption>\n<thead><tr><th scope='col'>一日</th><th scope='col'>内容</th><th scope='col' class='num'>合计</th></tr></thead>\n<tbody>\n<tr><td>节省观光日</td><td>地铁 4 趟（₩6,200）＋便利店午餐（₩6,500）＋咖啡店一杯（₩5,000）</td><td class='num'>₩17,700</td></tr>\n<tr><td>舒适的一天</td><td>1 日气候同行卡（₩5,000）＋午餐（₩6,500）＋两杯咖啡（₩10,000）＋短程出租车（₩4,800）</td><td class='num'>₩26,300</td></tr>\n<tr><td>抵达日</td><td>AREX 到首尔站（₩4,750）＋地铁 2 趟（₩3,100）＋午餐（₩6,500）＋咖啡（₩5,000）</td><td class='num'>₩19,350</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>不含住宿、购物与宫殿或博物馆门票。第一天另加 3,000 韩元实体交通卡。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>省钱的几个习惯</h2>\n<ul>\n<li><strong>第一天先买交通卡（₩3,000）</strong>，现金票价更贵也更慢。</li>\n<li><strong>先算乘坐次数再买票券</strong>：1 日气候同行卡从第四趟回本。</li>\n<li><strong>11:30 吃午餐</strong>，同一家店更空，套餐价格一样。</li>\n<li><strong>带 10,000 韩元现金</strong>，给不收卡的市场摊位。</li>\n<li><strong>汇率看实时页</strong>，通常比机场柜台划算。</li>\n</ul>\n</section>"
+    },
+    "ko": {
+      "short": "서울 하루 실제 비용",
+      "kicker": "K-TripKit 블로그 · 맛집·생활",
+      "h1": "서울 하루에 실제로 드는 돈: 커피·편의점·택시와 팁이 없는 현실",
+      "lead": "호텔도 쇼핑도 아닌 작은 돈 이야기입니다. 지하철 한 번 1,550원, 커피 5,000원, 편의점 점심 6,500원, 택시 기본요금 4,800원. 밤에는 40% 할증. 단가와 세 가지 예시 하루, 그리고 미국식 팁인 줄 알고 더 내는 한 항목까지 정리했습니다.",
+      "title": "서울 하루: 커피·편의점·택시 실제 가격과 팁 없는 결제",
+      "headline": "서울 하루 실제 비용: 진짜 가격과 팁의 진실",
+      "description": "지하철 1,550원, 버스 1,500원, 커피 5,000원, 편의점 점심 6,500원, 택시 기본 4,800원에 야간 40% 할증. 세 가지 예시 하루와 한국의 팁·부가세·10% 서비스료의 실제, 2026년 12월 8일 확인.",
+      "summary": [
+        "대중교통과 편의점 식사, 커피 한 잔이면 서울 하루는 1인당 18,000~26,000원 선입니다. 예산을 깨는 것은 팁이 아니라 택시와 앉아서 먹는 저녁입니다.",
+        "한국에는 팁이 없고 메뉴 가격에 부가세가 포함되어 있습니다. 가끔 보이는 10%는 고급 식당과 호텔이 메뉴에 미리 적어 두는 서비스료입니다.",
+        "택시는 1.6km까지 4,800원, 이후 131m마다 100원, 23:00~02:00에는 40%가 붙습니다. 셋이 짧게 타면 지하철 세 장보다 싼 이유입니다."
+      ],
+      "keywords": ["서울 하루 예산", "한국 팁", "서울 커피 가격", "한국 편의점 가격", "서울 택시 요금"],
+      "cover_alt": "크림색 책상 위에 놓인 서울의 하루: 교통카드, 종이 커피잔, 영수증, 동전, 접힌 지하철 노선도, 장난감 택시",
+      "figure_alt": "서울 단가 막대그래프: 지하철 1,550원, 버스 1,500원, 커피 5,000원, 편의점 점심 6,500원, 택시 기본 4,800원, AREX 4,750원",
+      "figure_caption": "하루 예산을 정하는 여섯 가지 가격. 나머지는 모두 이 값의 배수입니다.",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {"label": "지하철 1회", "text": "₩1,550", "value": 1550, "note": "카드 요금·1구간"},
+          {"label": "버스 1회", "text": "₩1,500", "value": 1500, "note": "카드 요금"},
+          {"label": "커피", "text": "₩5,000", "value": 5000, "note": "체인 카페 아메리카노"},
+          {"label": "편의점 점심", "text": "₩6,500", "value": 6500, "note": "김밥＋음료＋반찬"},
+          {"label": "택시 기본요금", "text": "₩4,800", "value": 4800, "note": "23:00~02:00 +40%", "tone": "accent"},
+          {"label": "AREX 서울역", "text": "₩4,750", "value": 4750, "note": "T1에서 일반열차"}
+        ]
+      },
+      "read_minutes": 7,
+      "faq": [
+        ["한국에서 팁을 줘야 하나요?", "아니요. 식당·카페·택시·편의점 모두 팁을 기대하지 않고, 두면 오히려 당황합니다. 고급 식당이나 호텔 레스토랑이 메뉴와 계산서에 10% 서비스료를 적어 두는 경우만 다릅니다."],
+        ["메뉴 가격에 세금이 포함되어 있나요?", "포함되어 있습니다. 메뉴와 진열 가격에 부가세가 들어 있고, 서비스료가 적힌 곳이 아니면 계산대에서 더 붙지 않습니다."],
+        ["서울에서 1인 하루 얼마면 되나요?", "대중교통과 편의점 식사, 카페 커피 한 잔이면 숙박을 빼고 18,000~26,000원입니다. 앉아서 먹는 저녁과 택시 두 번이면 저녁만으로 두 배가 됩니다."],
+        ["기후동행카드는 하루만 써도 이득인가요?", "1일권 5,000원, 지하철 한 번 1,550원이니 네 번 타면 본전입니다. 카드가 없으면 3,000원을 한 번 더. 2026년 10월 1일부터 서울만 됩니다."],
+        ["카드는 어디서나 되나요?", "거의 다 됩니다. 가게, 카페, 택시, 편의점, 시장 노점 대부분. 현금만 받는 작은 노점을 위해 10,000~20,000원을 들고 다니면 충분합니다."]
+      ],
+      "sources": [
+        ["서울특별시 — 지하철·버스 요금, 기후동행카드", "https://www.seoul.go.kr/"],
+        ["서울특별시 — 택시 요금체계·심야 할증", "https://www.seoul.go.kr/"],
+        ["공항철도(AREX) — 운임", "https://www.airportrailroad.com/train/normal/fare"],
+        ["한국관광공사 — 여행 실무 정보", "https://english.visitkorea.or.kr/"]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>결론</h2>\n<p>서울에서 이동하고 편의점에서 먹고 커피 한 잔 제대로 마시면 1인당 하루 <strong>18,000~26,000원</strong>입니다. 동네가 달라도 숫자는 크게 다르지 않고, 택시를 몇 번 탔는지가 차이를 만듭니다.</p>\n<p><strong>팁은 없습니다</strong>. 메뉴 가격에 세금이 포함되어 있습니다. 계산서에서 가끔 보는 10%는 고급 식당과 호텔이 주문 전에 메뉴에 적어 두는 서비스료입니다.</p>\n<p>여행자가 한결같이 잘못 잡는 항목이 택시입니다. 기본요금 4,800원, 23:00~02:00에는 40%가 붙습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='prices'>하루를 정하는 여섯 가지 가격</h2>\n<p>서울의 작은 돈은 안정적이고 외우기 쉽습니다. 이 여섯 개를 알면 어떤 하루든 머릿속으로 계산됩니다.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>이 글에서 쓰는 단가 (2026년 12월 8일 확인)</caption>\n<thead><tr><th scope='col'>항목</th><th scope='col' class='num'>가격</th><th scope='col'>비고</th></tr></thead>\n<tbody>\n<tr><td>지하철 1회</td><td class='num'>₩1,550</td><td>카드 요금·1구간. 30분 내 환승 무료</td></tr>\n<tr><td>버스 1회</td><td class='num'>₩1,500</td><td>카드 요금. 지하철 환승은 할인</td></tr>\n<tr><td>기후동행카드 1일</td><td class='num'>₩5,000</td><td>카드값 3,000원 별도. 2026년 10월 1일부터 서울만</td></tr>\n<tr><td>카페 아메리카노</td><td class='num'>₩5,000</td><td>체인 가격. 편의점은 1,500~2,500원</td></tr>\n<tr><td>편의점 점심</td><td class='num'>₩6,500</td><td>김밥＋음료＋반찬</td></tr>\n<tr><td>택시 기본 1.6km</td><td class='num'>₩4,800</td><td>이후 131m마다 100원. 23:00~02:00 +40%</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>환율과 같은 물가, 날씨는 라이브 가격 페이지가 당일 값으로 보여 줍니다. 내 통화로 바꿔 쓰세요.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='coffee'>커피: 5,000원이 경계선</h2>\n<p>체인 카페 아메리카노는 5,000원 선에서 오래 움직이지 않았습니다. 하루 두 잔이면 10,000원 습관이고, 그날 교통비보다 큽니다. 예산이 조용히 깨지는 첫 자리입니다.</p>\n<ul>\n<li><strong>편의점 커피:</strong> 기계 아메리카노 1,500~2,500원. 어느 매장에나 뜨거운 물이 있습니다.</li>\n<li><strong>동네 카페</strong>는 성수·연남·을지로에서도 5,000원 안팎입니다. 값은 원두가 아니라 한 시간 앉을 자리입니다.</li>\n<li><strong>물은 무료</strong>입니다. 대부분 카페와 식당 카운터에 있고 ‘물’이라고 하면 됩니다.</li>\n</ul>\n<p>편의점 커피 두 잔에 카페 한 곳이면 8,000원이지 15,000원이 아닙니다. 누구도 이상하게 보지 않습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='convenience'>편의점이 부엌입니다</h2>\n<p>한국 편의점은 마지막 수단이 아니라 도시 점심의 상당 부분이 해결되는 곳입니다. 김밥 한 줄, 음료, 반찬이 6,500원쯤이고 전자레인지, 뜨거운 물, 창가 자리가 모든 매장에 있습니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>6,500원 편의점 점심의 구성</caption>\n<thead><tr><th scope='col'>품목</th><th scope='col' class='num'>보통 가격</th></tr></thead>\n<tbody>\n<tr><td>김밥 한 줄</td><td class='num'>₩3,500</td></tr>\n<tr><td>음료 또는 커피</td><td class='num'>₩1,500~2,000</td></tr>\n<tr><td>반찬(계란·소시지·샐러드)</td><td class='num'>₩1,000~1,500</td></tr>\n<tr><td><b>합계</b></td><td class='num'><b>약 ₩6,500</b></td></tr>\n</tbody></table></div>\n<p class='tbl-note'>브랜드(CU·GS25·세븐일레븐·이마트24)와 지역에 따라 다릅니다. 공항 매장은 더 비쌉니다.</p>\n<p>알레르기가 있거나 식물성 식단이라면 여기가 라벨 읽기도 가장 쉽습니다. 모든 포장에 한국어 알레르기 표시가 있고, <a href='/ko/tools/diet-card/'>한국어 식사 카드</a>가 계산대에서 쓸 문장을 담고 있습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>택시, 정직하게</h2>\n<p>4,800원으로 처음 1.6km, 이후 131m마다 100원입니다. 5km를 막히지 않고 가면 8,000~9,000원, 00:30에는 약 40% 더 붙습니다.</p>\n<ul>\n<li><strong>셋이면 짧은 거리에서 지하철을 이깁니다.</strong> 세 장이 4,650원, 택시는 4,800~6,000원이고 문 앞에 내려 줍니다.</li>\n<li><strong>넷이면 거의 항상 이깁니다.</strong> 23:00 이후 할증을 넣어도 그렇습니다.</li>\n<li><strong>또 하나의 미터기는 정체입니다.</strong> 서 있어도 131m마다 올라가 강남에서 20분 막히면 추정치가 두 배가 될 수 있습니다.</li>\n<li><strong>결제는 카드로.</strong> 단말기가 앞좌석 등받이에 있고 영수증에 부가세가 따로 찍힙니다.</li>\n</ul>\n<p><a href='/ko/tools/taxi-card/'>택시 카드 도구</a>가 한국어 주소의 미터기를 추정하고, 기사에게 보여 줄 주소를 전체 화면으로 띄웁니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='tipping'>팁·부가세·10%</h2>\n<p>한국에 팁 문화는 없습니다. 15%를 기대하는 사람도, 쫓아와 요구하는 사람도 없고, 택시는 미터기 금액이 전부입니다.</p>\n<ul>\n<li><strong>부가세 포함.</strong> 6,500원 점심은 계산대에서도 6,500원입니다. 세금은 가격 안에 있습니다.</li>\n<li><strong>서비스료는 예외.</strong> 호텔 레스토랑과 고급 식당이 10%를 메뉴에 적어 더합니다. 적혀 있지 않으면 받지 않습니다.</li>\n<li><strong>잔돈은 팁이 아닙니다.</strong> 9,500원 계산에 10,000원을 내면 거스름돈이 돌아옵니다.</li>\n<li><strong>배달 앱</strong>은 작은 수수료만 있고 팁 칸이 없습니다.</li>\n</ul>\n<p>여행자에게 실제로 있는 세금은 돌려받는 세금입니다. 쇼핑 부가세 환급은 실제 환급표와 함께 다른 글에서 다룹니다.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='days'>세 가지 예시 하루</h2>\n<p>셋 다 위 단가만 쓴 계산이고, 설문 평균이 아닙니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>서울 하루 세 가지 쓰기 (1인)</caption>\n<thead><tr><th scope='col'>하루</th><th scope='col'>내용</th><th scope='col' class='num'>합계</th></tr></thead>\n<tbody>\n<tr><td>알뜰 관광일</td><td>지하철 4회(₩6,200)＋편의점 점심(₩6,500)＋카페 커피 한 잔(₩5,000)</td><td class='num'>₩17,700</td></tr>\n<tr><td>여유 있는 하루</td><td>1일 기후동행카드(₩5,000)＋점심(₩6,500)＋커피 두 잔(₩10,000)＋짧은 택시(₩4,800)</td><td class='num'>₩26,300</td></tr>\n<tr><td>도착일</td><td>AREX로 서울역(₩4,750)＋지하철 2회(₩3,100)＋점심(₩6,500)＋커피(₩5,000)</td><td class='num'>₩19,350</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>숙박·쇼핑·궁궐이나 박물관 입장료는 빼고 계산했습니다. 첫날 실물 교통카드 3,000원을 한 번 더하세요.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>하루를 싸게 쓰는 습관</h2>\n<ul>\n<li><strong>첫날 교통카드(3,000원)</strong>를 사세요. 현금 요금은 더 비싸고 느립니다.</li>\n<li><strong>패스는 탈 횟수를 세고 나서.</strong> 기후동행카드 1일권은 네 번부터 본전입니다.</li>\n<li><strong>점심은 11:30에.</strong> 같은 식당이 한산하고 세트 가격은 같습니다.</li>\n<li><strong>현금 10,000원</strong>을 카드 안 되는 노점을 위해.</li>\n<li><strong>환율은 라이브 페이지에서.</strong> 공항 환전소보다 나은 경우가 많습니다.</li>\n</ul>\n</section>"
+    }
+  }
+}

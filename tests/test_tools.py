@@ -252,6 +252,62 @@ for code, C in MERGED.items():
     check("no ads" not in foot.lower() and "광고도 없" not in foot and "広告なし" not in foot
           and "無廣告" not in foot and "无广告" not in foot, f"{code}: footer still claims no ads")
 
+# ---------------------------------------------------------------- blog posts
+# Every published article must quote the same numbers the tools use. If a fare
+# or a timetable changes in src/data.py, this fails until the article is updated.
+import glob  # noqa: E402
+import json  # noqa: E402
+import re  # noqa: E402
+
+POSTS = {}
+for path in sorted(glob.glob(str(ROOT / "src" / "data" / "blog" / "*.json"))):
+    post = json.loads(Path(path).read_text(encoding="utf-8"))
+    POSTS[post["slug"]] = post
+check(len(POSTS) >= 4, f"blog: {len(POSTS)} posts (want 4+)")
+for slug, post in POSTS.items():
+    check(re.fullmatch(r"\d{4}-\d{2}-\d{2}", post["publish"]), f"blog {slug}: publish date")
+    check(set(post["langs"]) == {"en", "ja", "zh-tw", "zh-cn", "ko"}, f"blog {slug}: five languages")
+    urls = {tuple(u for _, u in post["langs"][code]["sources"]) for code in post["langs"]}
+    check(len(urls) == 1, f"blog {slug}: source URLs differ between languages")
+    for code, entry in post["langs"].items():
+        check(len(entry["summary"]) == 3, f"blog {slug} [{code}]: 3-line summary")
+        check(len(entry["faq"]) >= 3, f"blog {slug} [{code}]: FAQ count")
+        check("{{CTA}}" in entry["body"] and "{{FIGURE}}" in entry["body"], f"blog {slug} [{code}]: tokens")
+        heads = re.findall(r"<h2 id=['\"]([^'\"]+)", entry["body"])
+        check(len(set(heads)) == len(heads), f"blog {slug} [{code}]: duplicate heading ids")
+
+# numbers that must match src/data.py exactly, per published article
+AIR = POSTS["incheon-airport-to-seoul-late-night-2026"]["langs"]["en"]["body"]
+check(f"{data.AREX_LAST['T1']}" in AIR and f"{data.AREX_LAST['T2']}" in AIR,
+      "airport post: AREX last train times drifted from data.py")
+check(f"{data.AREX_EXPRESS_LAST}" in AIR, "airport post: express last train drifted")
+check(f"{data.AREX_T1_SEOUL:,}" in AIR, "airport post: AREX T1 fare drifted")
+check(f"{data.SUBWAY_FARE:,}" in AIR, "airport post: subway fare drifted")
+for bus_fare in ("17,000", "18,000"):
+    check(bus_fare in AIR, f"airport post: night bus fare {bus_fare} missing")
+REF = POSTS["olive-young-tax-refund-instant-vs-airport-2026"]["langs"]["en"]["body"]
+check(f"{data.INSTANT_MAX_RECEIPT:,}" in REF, "refund post: instant cap drifted")
+check(f"{data.INSTANT_MAX_TRIP:,}" in REF, "refund post: trip cap drifted")
+check(f"{data.REFUND_MIN:,}" in REF, "refund post: minimum receipt drifted")
+for amount, want in ((50_000, 3_000), (100_000, 7_000), (300_000, 19_000), (500_000, 35_000), (1_000_000, 75_000)):
+    check(refund_for(amount) == want, f"refund table: {amount} -> {refund_for(amount)} (article says {want})")
+    check(f"{want:,}" in REF, f"refund post: {amount:,} basket refund {want:,} missing")
+V = {v["id"]: v for v in data.VENUES}
+KPOP = POSTS["kspo-dome-gocheok-last-train-after-concert-2026"]["langs"]["en"]["body"]
+for vid in ("kspo", "gocheok"):
+    check(V[vid]["last_wd"] in KPOP, f"kpop post: {vid} weekday last train drifted")
+    check(V[vid]["last_we"] in KPOP, f"kpop post: {vid} weekend last train drifted")
+DAILY = POSTS["korea-daily-budget-cafe-convenience-taxi-2026"]["langs"]["en"]["body"]
+check(f"{data.SUBWAY_FARE:,}" in DAILY and f"{data.BUS_FARE:,}" in DAILY,
+      "daily post: transit fares drifted from data.py")
+check(f"{data.CLIMATE_PASS[1]:,}" in DAILY, "daily post: 1-day pass price drifted")
+check(f"{data.TAXI_CITIES['seoul']['base']:,}" in DAILY, "daily post: taxi base fare drifted")
+# the sample days must add up
+check(4 * data.SUBWAY_FARE + 6500 + 5000 == 17700, "daily post: frugal day arithmetic")
+check(data.CLIMATE_PASS[1] + 6500 + 10000 + data.TAXI_CITIES["seoul"]["base"] == 26300,
+      "daily post: comfortable day arithmetic")
+check(data.AREX_T1_SEOUL + 2 * data.SUBWAY_FARE + 6500 + 5000 == 19350, "daily post: arrival day arithmetic")
+
 print(f"checks failed: {len(fails)}")
 for f in fails:
     print("  FAIL", f)

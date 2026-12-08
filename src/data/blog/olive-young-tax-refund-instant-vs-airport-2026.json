@@ -1,0 +1,522 @@
+{
+  "slug": "olive-young-tax-refund-instant-vs-airport-2026",
+  "category": "money",
+  "publish": "2026-12-08",
+  "updated": "2026-12-08",
+  "order": 30,
+  "cta": [
+    "tax-refund"
+  ],
+  "langs": {
+    "en": {
+      "short": "Instant refund vs airport refund",
+      "kicker": "K-TripKit Blog · Money & refunds",
+      "h1": "Olive Young instant tax refund vs the airport: which one actually pays you more in 2026",
+      "lead": "Both routes use the same government refund table, so the rate is not the difference. The caps are: under ₩1,000,000 per receipt and ₩5,000,000 per trip for instant refunds, and a customs stamp at the airport once the refund reaches ₩75,000. Here is the table that decides it, with the effective rate at every basket size.",
+      "title": "Instant tax refund vs airport refund in Korea 2026: real rates and caps",
+      "headline": "Instant tax refund vs the airport in Korea: which pays more",
+      "description": "Korea's refund table pays 5.0–7.5% back. Instant refunds at Olive Young work under ₩1,000,000 per receipt and ₩5,000,000 per trip; the airport needs a customs stamp from ₩75,000. The effective rate at every basket size.",
+      "summary": [
+        "The refund amount is the same table wherever you claim it: ₩3,000 on a ₩50,000 basket (6.0%), ₩7,000 on ₩100,000 (7.0%), ₩75,000 on ₩1,000,000 (7.5%). Minimum receipt is ₩15,000.",
+        "Instant refund at the store wins on almost everything below the caps: under ₩1,000,000 per receipt and ₩5,000,000 per trip you pay the net price at the till and skip both airport queues.",
+        "At ₩1,000,000 or more on one receipt, instant stops — that is exactly where the refund hits ₩75,000, the threshold that sends you to the customs desk before check-in."
+      ],
+      "keywords": [
+        "olive young tax refund",
+        "korea instant tax refund 2026",
+        "tax refund airport vs store",
+        "korea vat refund minimum",
+        "tax refund customs 75000"
+      ],
+      "cover_alt": "A shopper holding a passport and a long receipt at a bright cosmetics store counter in Seoul, shopping bags beside her",
+      "figure_alt": "Bar chart of the refund amount by basket size: ₩3,000 on ₩50,000, ₩7,000 on ₩100,000, ₩19,000 on ₩300,000, ₩35,000 on ₩500,000 and ₩75,000 on ₩1,000,000",
+      "figure_caption": "Refund per receipt from the published table. The rate climbs from 5.0% to 7.5%, but not in a straight line — ₩300,000 pays a lower rate than ₩100,000.",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "Basket ₩50,000",
+            "text": "₩3,000",
+            "value": 3000,
+            "note": "6.0% back"
+          },
+          {
+            "label": "Basket ₩100,000",
+            "text": "₩7,000",
+            "value": 7000,
+            "note": "7.0% back"
+          },
+          {
+            "label": "Basket ₩300,000",
+            "text": "₩19,000",
+            "value": 19000,
+            "note": "6.3% back"
+          },
+          {
+            "label": "Basket ₩500,000",
+            "text": "₩35,000",
+            "value": 35000,
+            "note": "7.0% back"
+          },
+          {
+            "label": "Basket ₩1,000,000",
+            "text": "₩75,000",
+            "value": 75000,
+            "note": "7.5% · airport only",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 7,
+      "faq": [
+        [
+          "Is the refund bigger if I claim it at the airport?",
+          "No. The amount comes from the same published refund table, so a ₩100,000 receipt pays ₩7,000 either way. What changes is the cap, where you queue, and whether you get cash in hand or a smaller card charge."
+        ],
+        [
+          "Do I need my passport for an instant refund at Olive Young?",
+          "Yes. The refund is only for foreign visitors and the receipt is issued against your passport. The same passport must be shown at the airport if you claim there instead."
+        ],
+        [
+          "Can I get an instant refund on a purchase over ₩1,000,000?",
+          "No. Instant refund is for receipts under ₩1,000,000 and up to ₩5,000,000 per trip across all stores. Split the basket across two receipts only if the shop agrees — most will not split one purchase."
+        ],
+        [
+          "Why did my refund come out below 7%?",
+          "The table steps up in bands, so the rate depends on where your receipt lands. Some goods are also excluded at certain branches (sanitary products, shopping bags, dried fruit), and store coupons are applied before the refund is calculated."
+        ],
+        [
+          "How much do I have to spend for a refund at all?",
+          "₩15,000 per receipt. Below that there is no refund on any route, so a ₩12,000 purchase is simply tax-paid."
+        ]
+      ],
+      "sources": [
+        [
+          "Korea Customs Service — tourist tax refund guide (minimum, limits)",
+          "https://www.customs.go.kr/"
+        ],
+        [
+          "Global Tax Free — published refund table",
+          "https://www.global-taxfree.com/"
+        ],
+        [
+          "National Tax Service — VAT refund for foreign tourists",
+          "https://www.nts.go.kr/"
+        ],
+        [
+          "Olive Young — tax refund notice for foreign customers",
+          "https://www.oliveyoung.co.kr/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer</h2>\n<p>Claim it at the shop. Below <strong>₩1,000,000 per receipt</strong> and <strong>₩5,000,000 per trip</strong>, an instant refund at the counter pays the same table amount as the airport, takes the money off your bill and skips two queues.</p>\n<p>The airport route only becomes necessary at the edges: a single receipt at <strong>₩1,000,000 or more</strong>, a trip total above ₩5,000,000, or a shop that does not offer instant refund at all. And from <strong>₩75,000 of refund</strong> the airport adds a customs inspection before check-in.</p>\n<p>Below <strong>₩15,000</strong> per receipt there is no refund anywhere, so small souvenirs are simply tax-paid.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rates'>What the table actually pays</h2>\n<p>Korea publishes a stepped refund table, not a flat percentage. The rate rises with the basket, but with dips: a ₩300,000 receipt pays less as a percentage than a ₩100,000 one.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Refund per receipt, published table (2026)</caption>\n<thead><tr><th scope='col' class='num'>Basket</th><th scope='col' class='num'>Refund</th><th scope='col' class='num'>Effective rate</th><th scope='col'>Instant at the store</th><th scope='col'>Airport</th></tr></thead>\n<tbody>\n<tr><td class='num'>₩15,000</td><td class='num'>₩1,000</td><td class='num'>6.7%</td><td>Yes</td><td>Yes</td></tr>\n<tr><td class='num'>₩20,000</td><td class='num'>₩1,000</td><td class='num'>5.0%</td><td>Yes</td><td>Yes</td></tr>\n<tr><td class='num'>₩50,000</td><td class='num'>₩3,000</td><td class='num'>6.0%</td><td>Yes</td><td>Yes</td></tr>\n<tr><td class='num'>₩100,000</td><td class='num'>₩7,000</td><td class='num'>7.0%</td><td>Yes</td><td>Yes</td></tr>\n<tr><td class='num'>₩300,000</td><td class='num'>₩19,000</td><td class='num'>6.3%</td><td>Yes</td><td>Yes</td></tr>\n<tr><td class='num'>₩500,000</td><td class='num'>₩35,000</td><td class='num'>7.0%</td><td>Yes</td><td>Yes, customs stamp</td></tr>\n<tr><td class='num'>₩1,000,000</td><td class='num'>₩75,000</td><td class='num'>7.5%</td><td><b>No — over the cap</b></td><td>Yes, customs stamp</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Effective rate = refund ÷ basket. Other operators publish their own tables and can differ by a few thousand won on the same basket.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='instant'>Instant refund at the counter</h2>\n<p>At Olive Young and most tourist-facing cosmetics and fashion stores, you hand over your passport and the refund comes off the bill — you pay the net amount, and the store settles with the refund operator later. There is no airport step at all.</p>\n<ul>\n<li><strong>Minimum and caps:</strong> from ₩15,000 per receipt, under ₩1,000,000 per receipt, ₩5,000,000 in total per trip.</li>\n<li><strong>Where it exists:</strong> the tourist branches in Myeongdong, Gangnam, Hongdae and Incheon Airport T1 almost always have it; a neighbourhood branch may only be able to issue the airport voucher.</li>\n<li><strong>What is excluded:</strong> some branches exclude sanitary products, shopping bags and dried fruit, so the refundable total can be lower than the basket.</li>\n<li><strong>Coupons first:</strong> store coupons are applied before the refund is calculated, so a discounted basket pays the refund on what you actually paid.</li>\n</ul>\n<p>The look-out in the app: <strong>택스리펀드 (즉시환급)</strong> — tax refund, instant — rather than plain 택스리펀드.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='airport'>The airport route</h2>\n<p>The airport refund is for receipts the shop could not settle, or for a basket above the instant cap. The order matters, and it is the part people get wrong:</p>\n<ol>\n<li><strong>Customs before check-in</strong> if the refund on the receipt is ₩75,000 or more. Show the goods and the receipt; the stamp goes on the refund document.</li>\n<li><strong>Then check in and clear security.</strong></li>\n<li><strong>Refund counter after security</strong> — cash in KRW or to a card, depending on the operator.</li>\n</ol>\n<p>If you open the products before customs has seen them, the stamp can be refused. Keep the goods in the shopping bag until the desk is done with them.</p>\n<p>There is also a middle route: a <strong>downtown refund counter</strong>, which handles receipts up to ₩6,000,000 and lets you claim before you reach the airport. It is the right answer for a single large purchase from a shop without instant refund.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='breakeven'>The break-even that matters</h2>\n<p>People ask “how much do I have to spend for the airport to be worth it”. The honest answer is that the airport never pays more — it only becomes unavoidable. The decision table is about caps, not rates.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Which route to use, by basket</caption>\n<thead><tr><th scope='col'>Situation</th><th scope='col'>Route</th><th scope='col'>Why</th></tr></thead>\n<tbody>\n<tr><td>Under ₩15,000 per receipt</td><td>No route</td><td>No refund exists</td></tr>\n<tr><td>₩15,000–₩30,000</td><td>Instant, if the shop offers it</td><td>₩1,000 back; an airport queue is worth more than that</td></tr>\n<tr><td>₩30,000–₩999,999</td><td>Instant</td><td>Same amount, no queue, no customs step</td></tr>\n<tr><td>₩1,000,000 or more on one receipt</td><td>Downtown counter or airport</td><td>Instant cap; refund reaches the ₩75,000 customs threshold</td></tr>\n<tr><td>More than ₩5,000,000 on the trip</td><td>Airport</td><td>Instant cap per trip</td></tr>\n</tbody></table></div>\n<p>The one case where the airport still makes sense below the caps: a shop that only issues the airport voucher. Then you are trading a queue for a refund you cannot get any other way.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='math'>What the queue costs you</h2>\n<p>A ₩20,000 receipt pays ₩1,000. If the airport refund takes 30 minutes of your last morning — a conservative figure once you add the customs desk and the counter after security — you have sold an hour of your trip for ₩2,000. That is the real comparison, and it is why the small-basket airport route is a loss even though the maths on paper looks positive.</p>\n<p>The exception is a refund you are claiming anyway, on a large purchase: then the 30 minutes is buying ₩75,000, and the queue is the cheapest thing you will do all day.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>At the counter and at the airport</h2>\n<ul>\n<li><strong>Passport, every time.</strong> No passport, no refund — neither at the shop nor at the airport.</li>\n<li><strong>Check the receipt says the refund amount,</strong> not just “tax free”.</li>\n<li><strong>Photograph the receipt and the refund document</strong> before you pack the shopping in the suitcase.</li>\n<li><strong>Leave the goods accessible</strong> until customs has stamped; put them in the cabin bag, not the checked one.</li>\n<li><strong>Arrive three hours before an intercontinental flight</strong> if you have a refund over ₩75,000 to process.</li>\n</ul>\n</section>"
+    },
+    "ja": {
+      "short": "即時還付 vs 空港還付",
+      "kicker": "K-TripKit ブログ・支払い・免税",
+      "h1": "オリーブヤングの即時免税還付と空港還付、2026年に得なのはどちらか",
+      "lead": "還付額はどちらも同じ政府の還付表で決まるので、率は違いません。違うのは上限です。即時還付は1レシート100万ウォン未満・1旅行500万ウォンまで、空港は還付額75,000ウォンから税関確認が必要になります。買い物額ごとの実効率と判断表をまとめました。",
+      "title": "韓国 免税還付 2026：即時還付と空港還付の実際の率と上限",
+      "headline": "韓国 免税還付：即時と空港、どちらが得か",
+      "description": "韓国の還付表は5.0〜7.5%を戻します。オリーブヤングの即時還付は1レシート100万ウォン未満・1旅行500万ウォンまで、空港は還付75,000ウォンから税関確認が必要です。買い物額ごとの実効率、2026年12月8日確認。",
+      "summary": [
+        "還付額はどこで申請しても同じ表です。5万ウォンで3,000ウォン（6.0%）、10万ウォンで7,000ウォン（7.0%）、100万ウォンで75,000ウォン（7.5%）。最低レシート額は15,000ウォンです。",
+        "上限内なら店内の即時還付がほぼ常に有利です。1レシート100万ウォン未満・1旅行500万ウォンまでなら、レジで実額を払い、空港の2つの列を避けられます。",
+        "1レシート100万ウォン以上になると即時還付は使えません。そこはちょうど還付額が75,000ウォンに届き、チェックイン前の税関窓口が必要になる境界です。"
+      ],
+      "keywords": [
+        "オリーブヤング 免税還付",
+        "韓国 即時還付 2026",
+        "免税還付 空港 店内",
+        "韓国 付加価値税 還付 最低額",
+        "免税 税関 75000"
+      ],
+      "cover_alt": "ソウルの明るい化粧品店のカウンターで、パスポートと長いレシートを手にした買い物客と紙袋",
+      "figure_alt": "買い物額ごとの還付額の棒グラフ：5万ウォンで3,000、10万ウォンで7,000、30万ウォンで19,000、50万ウォンで35,000、100万ウォンで75,000ウォン",
+      "figure_caption": "公表還付表によるレシートあたりの還付額。率は5.0%から7.5%へ上がりますが一直線ではなく、30万ウォンは10万ウォンより率が低くなります。",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "買い物 5万",
+            "text": "₩3,000",
+            "value": 3000,
+            "note": "6.0%"
+          },
+          {
+            "label": "買い物 10万",
+            "text": "₩7,000",
+            "value": 7000,
+            "note": "7.0%"
+          },
+          {
+            "label": "買い物 30万",
+            "text": "₩19,000",
+            "value": 19000,
+            "note": "6.3%"
+          },
+          {
+            "label": "買い物 50万",
+            "text": "₩35,000",
+            "value": 35000,
+            "note": "7.0%"
+          },
+          {
+            "label": "買い物 100万",
+            "text": "₩75,000",
+            "value": 75000,
+            "note": "7.5%・空港のみ",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 7,
+      "faq": [
+        [
+          "空港で申請した方が還付額は増えますか？",
+          "いいえ。金額は同じ公表還付表から決まり、10万ウォンのレシートはどちらでも7,000ウォンです。変わるのは上限、並ぶ場所、現金かカード請求の減額かという受け取り方です。"
+        ],
+        [
+          "オリーブヤングの即時還付にパスポートは必要ですか？",
+          "必要です。外国人旅行者向けの制度で、レシートはパスポートで発行されます。空港で申請する場合も同じパスポートを見せます。"
+        ],
+        [
+          "100万ウォン以上の買い物でも即時還付できますか？",
+          "できません。即時還付は1レシート100万ウォン未満、1旅行で合計500万ウォンまでです。店が同意した場合を除き、1回の買い物を分割するのは現実的ではありません。"
+        ],
+        [
+          "還付が7%を下回ったのはなぜですか？",
+          "還付表が段階制のため、レシート額がどの帯に入るかで率が変わります。店舗によっては衛生用品・買い物袋・ドライフルーツが対象外で、クーポンは還付計算の前に適用されます。"
+        ],
+        [
+          "還付を受けるには最低いくら必要ですか？",
+          "1レシート15,000ウォンです。それ未満はどのルートでも還付はなく、12,000ウォンの買い物は税込みのままです。"
+        ]
+      ],
+      "sources": [
+        [
+          "관세청 — 외국인 관광객 환급 안내(최저액·한도)",
+          "https://www.customs.go.kr/"
+        ],
+        [
+          "글로벌텍스프리 — 공표 환급표",
+          "https://www.global-taxfree.com/"
+        ],
+        [
+          "국세청 — 외국인 관광객 부가가치세 환급",
+          "https://www.nts.go.kr/"
+        ],
+        [
+          "올리브영 — 외국인 고객 세금 환급 안내",
+          "https://www.oliveyoung.co.kr/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>店で申請してください。<strong>1レシート100万ウォン未満</strong>、<strong>1旅行500万ウォン</strong>までなら、カウンターの即時還付が空港と同じ表の金額を、レジで差し引いてくれます。列は2つとも避けられます。</p>\n<p>空港が必要になるのは端の場合だけです。<strong>1レシート100万ウォン以上</strong>、旅行合計500万ウォン超、または即時還付を扱わない店。しかも<strong>還付額75,000ウォン</strong>からは、チェックイン前の税関確認が加わります。</p>\n<p><strong>15,000ウォン</strong>未満のレシートはどこでも還付なし。小さなお土産は税込みのままです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rates'>表が実際に戻す額</h2>\n<p>韓国の還付表は一律の率ではなく段階制です。買い物額が増えると率も上がりますが、谷があります。30万ウォンのレシートは10万ウォンより率が低くなります。</p>\n<div class='table-wrap'><table class='data'>\n<caption>レシートあたりの還付額（2026年公表表）</caption>\n<thead><tr><th scope='col' class='num'>買い物額</th><th scope='col' class='num'>還付額</th><th scope='col' class='num'>実効率</th><th scope='col'>店内即時</th><th scope='col'>空港</th></tr></thead>\n<tbody>\n<tr><td class='num'>15,000</td><td class='num'>1,000</td><td class='num'>6.7%</td><td>可</td><td>可</td></tr>\n<tr><td class='num'>20,000</td><td class='num'>1,000</td><td class='num'>5.0%</td><td>可</td><td>可</td></tr>\n<tr><td class='num'>50,000</td><td class='num'>3,000</td><td class='num'>6.0%</td><td>可</td><td>可</td></tr>\n<tr><td class='num'>100,000</td><td class='num'>7,000</td><td class='num'>7.0%</td><td>可</td><td>可</td></tr>\n<tr><td class='num'>300,000</td><td class='num'>19,000</td><td class='num'>6.3%</td><td>可</td><td>可</td></tr>\n<tr><td class='num'>500,000</td><td class='num'>35,000</td><td class='num'>7.0%</td><td>可</td><td>可（税関確認）</td></tr>\n<tr><td class='num'>1,000,000</td><td class='num'>75,000</td><td class='num'>7.5%</td><td><b>不可（上限超）</b></td><td>可（税関確認）</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>実効率＝還付額÷買い物額。事業者ごとに独自の表を持ち、同じ買い物額でも数千ウォン差が出ることがあります。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='instant'>カウンターの即時還付</h2>\n<p>オリーブヤングや観光客の多い化粧品・ファッション店では、パスポートを出すと還付分が会計から引かれ、支払いは実額です。空港での手続きはありません。</p>\n<ul>\n<li><strong>最低額と上限：</strong>1レシート15,000ウォンから、1レシート100万ウォン未満、1旅行で合計500万ウォンまで。</li>\n<li><strong>使える店：</strong>明洞・江南・弘大・仁川空港T1の観光店はほぼ対応。地域の店舗は空港用の書類しか出せないことがあります。</li>\n<li><strong>対象外：</strong>店舗によっては衛生用品・買い物袋・ドライフルーツが除かれ、還付対象額が買い物額より小さくなります。</li>\n<li><strong>クーポンが先：</strong>店のクーポンは還付計算の前に適用されるため、実際に払った額に対して還付が計算されます。</li>\n</ul>\n<p>アプリで探す表示は<strong>택스리펀드 (즉시환급)</strong>、つまり即時還付です。単なる택스리펀드（空港用）とは別物です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='airport'>空港ルート</h2>\n<p>空港還付は、店で精算できなかったレシートや即時上限を超えた買い物のためです。順番が決まっていて、ここでつまずく人が多いところです。</p>\n<ol>\n<li><strong>チェックイン前に税関へ。</strong>レシートの還付額が75,000ウォン以上の場合。商品とレシートを見せ、還付書類にスタンプを受けます。</li>\n<li><strong>その後にチェックインと保安検査。</strong></li>\n<li><strong>保安検査後の還付カウンター</strong>で、事業者によりウォン現金またはカードへ。</li>\n</ol>\n<p>税関が見る前に商品を開封すると、スタンプをもらえないことがあります。窓口が終わるまで買い物袋に入れたままにしてください。</p>\n<p>中間の選択肢もあります。<strong>市内還付カウンター</strong>は1レシート600万ウォンまで扱い、空港に行く前に申請できます。即時還付のない店で大きな買い物をした場合の正解です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='breakeven'>本当の分岐点</h2>\n<p>「いくら買えば空港が得か」とよく聞かれますが、正直に言えば空港が多く払うことはありません。避けられない場面があるだけです。判断は率ではなく上限で決まります。</p>\n<div class='table-wrap'><table class='data'>\n<caption>買い物額別のルート</caption>\n<thead><tr><th scope='col'>状況</th><th scope='col'>ルート</th><th scope='col'>理由</th></tr></thead>\n<tbody>\n<tr><td>1レシート15,000ウォン未満</td><td>なし</td><td>還付制度がない</td></tr>\n<tr><td>15,000〜30,000ウォン</td><td>店内即時（対応店なら）</td><td>戻るのは1,000ウォン。空港の列の方が高くつく</td></tr>\n<tr><td>30,000〜999,999ウォン</td><td>店内即時</td><td>同額で列も税関もなし</td></tr>\n<tr><td>1レシート100万ウォン以上</td><td>市内カウンターか空港</td><td>即時上限。還付は税関が必要な75,000ウォンに届く</td></tr>\n<tr><td>旅行合計500万ウォン超</td><td>空港</td><td>旅行あたりの即時上限</td></tr>\n</tbody></table></div>\n<p>上限内で空港が合理的なのは、空港用書類しか出せない店で買った場合だけです。それ以外の手段がない還付と引き換えに列に並ぶことになります。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='math'>列が奪うもの</h2>\n<p>2万ウォンのレシートの還付は1,000ウォン。空港還付に最後の朝の30分を使うなら（税関と保安検査後の窓口を足せば控えめな数字です）、旅の1時間を2,000ウォンで売った計算になります。これが本当の比較で、少額を空港に持ち込むのが損な理由です。</p>\n<p>例外は、大きな買い物でどのみち申請する還付です。その30分は75,000ウォンを買う時間になり、その日の最も安い買い物になります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>カウンターと空港で</h2>\n<ul>\n<li><strong>パスポートは毎回。</strong>なければ店でも空港でも還付はありません。</li>\n<li><strong>レシートに還付額が書かれているか確認。</strong>「免税」の文字だけでは足りません。</li>\n<li><strong>レシートと還付書類を撮影</strong>してからスーツケースに詰めてください。</li>\n<li><strong>商品は取り出せる場所へ。</strong>税関のスタンプまでは機内持ち込み側に。</li>\n<li><strong>還付額75,000ウォン超なら3時間前到着。</strong>長距離便では特に。</li>\n</ul>\n</section>"
+    },
+    "zh-tw": {
+      "short": "即時退稅 vs 機場退稅",
+      "kicker": "K-TripKit 部落格・付款・退稅",
+      "h1": "Olive Young 即時退稅與機場退稅，2026 年哪一種實際拿得多",
+      "lead": "兩條路的退稅金額都來自同一張政府退稅表，差別不在稅率，而在上限：即時退稅是每張收據 100 萬韓元以下、每次行程 500 萬韓元；機場則從退稅額 75,000 韓元起需要海關查驗。以下用每個購物金額的實質稅率與判斷表說明。",
+      "title": "韓國退稅 2026：即時退稅與機場退稅的實際稅率與上限",
+      "headline": "韓國退稅：即時與機場，哪一種拿得多",
+      "description": "韓國退稅表退回 5.0～7.5%。Olive Young 即時退稅每張收據 100 萬韓元以下、每趟 500 萬韓元；機場從退稅額 75,000 韓元起要海關查驗。各購物金額的實質稅率，2026 年 12 月 8 日查核。",
+      "summary": [
+        "不論在哪裡申請，退稅金額都來自同一張表：5 萬韓元退 3,000（6.0%）、10 萬退 7,000（7.0%）、100 萬退 75,000（7.5%）。最低收據金額 15,000 韓元。",
+        "在上限內，店內即時退稅幾乎總是更好：每張收據 100 萬韓元以下、每趟 500 萬韓元以下，結帳直接付淨額，兩道機場隊伍都免了。",
+        "單張收據 100 萬韓元以上時即時退稅不能用，而那裡正好是退稅額達到 75,000 韓元、需要登機前海關蓋章的門檻。"
+      ],
+      "keywords": [
+        "Olive Young 退稅",
+        "韓國 即時退稅 2026",
+        "退稅 機場 店面",
+        "韓國 增值稅 退稅 最低",
+        "退稅 海關 75000"
+      ],
+      "cover_alt": "首爾明亮化妝品店的櫃台前，購物者一手拿護照與長收據，旁邊放著購物袋",
+      "figure_alt": "各購物金額退稅額長條圖：5 萬退 3,000、10 萬退 7,000、30 萬退 19,000、50 萬退 35,000、100 萬退 75,000 韓元",
+      "figure_caption": "依公告退稅表的每張收據退稅額。稅率從 5.0% 升到 7.5%，但並非直線：30 萬韓元的稅率比 10 萬韓元低。",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "消費 5 萬",
+            "text": "₩3,000",
+            "value": 3000,
+            "note": "退 6.0%"
+          },
+          {
+            "label": "消費 10 萬",
+            "text": "₩7,000",
+            "value": 7000,
+            "note": "退 7.0%"
+          },
+          {
+            "label": "消費 30 萬",
+            "text": "₩19,000",
+            "value": 19000,
+            "note": "退 6.3%"
+          },
+          {
+            "label": "消費 50 萬",
+            "text": "₩35,000",
+            "value": 35000,
+            "note": "退 7.0%"
+          },
+          {
+            "label": "消費 100 萬",
+            "text": "₩75,000",
+            "value": 75000,
+            "note": "7.5%・僅機場",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 7,
+      "faq": [
+        [
+          "在機場申請會退得比較多嗎？",
+          "不會。金額來自同一張公告退稅表，10 萬韓元的收據兩邊都是 7,000 韓元。不同的是上限、排隊位置，以及拿到現金還是刷卡金額直接減少。"
+        ],
+        [
+          "Olive Young 即時退稅需要護照嗎？",
+          "需要。這是給外國旅客的制度，收據以護照開立。改在機場申請時也要出示同一本護照。"
+        ],
+        [
+          "超過 100 萬韓元也能即時退稅嗎？",
+          "不行。即時退稅限每張收據 100 萬韓元以下、每趟合計 500 萬韓元。除非店家同意，把一次購物拆成兩張收據並不現實。"
+        ],
+        [
+          "為什麼我的退稅不到 7%？",
+          "退稅表是級距制，收據金額落在哪一級決定稅率。有些店還排除衛生用品、購物袋、果乾，且商店折價券會在計算退稅前先折抵。"
+        ],
+        [
+          "要買到多少才有退稅？",
+          "每張收據 15,000 韓元。低於此金額任何管道都不退，12,000 韓元的購物就是含稅價。"
+        ]
+      ],
+      "sources": [
+        [
+          "관세청 — 외국인 관광객 환급 안내(최저액·한도)",
+          "https://www.customs.go.kr/"
+        ],
+        [
+          "글로벌텍스프리 — 공표 환급표",
+          "https://www.global-taxfree.com/"
+        ],
+        [
+          "국세청 — 외국인 관광객 부가가치세 환급",
+          "https://www.nts.go.kr/"
+        ],
+        [
+          "올리브영 — 외국인 고객 세금 환급 안내",
+          "https://www.oliveyoung.co.kr/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>在店裡申請。<strong>每張收據 100 萬韓元以下</strong>、<strong>每趟 500 萬韓元以下</strong>時，櫃台即時退稅與機場退同一張表、同一筆金額，還直接從帳單扣除，兩道隊伍都省了。</p>\n<p>機場只有邊界情況才必要：單張收據 <strong>100 萬韓元以上</strong>、行程合計超過 500 萬、或店家不提供即時退稅。而且退稅額從 <strong>75,000 韓元</strong>起，機場會多一道登機前的海關查驗。</p>\n<p>每張收據低於 <strong>15,000 韓元</strong>任何地方都不退，小紀念品就是含稅價。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rates'>退稅表實際退多少</h2>\n<p>韓國的退稅表是級距制，不是單一百分比。金額越高稅率越高，但中間有凹陷：30 萬韓元的收據稅率比 10 萬韓元低。</p>\n<div class='table-wrap'><table class='data'>\n<caption>每張收據退稅額（2026 年公告表）</caption>\n<thead><tr><th scope='col' class='num'>消費金額</th><th scope='col' class='num'>退稅額</th><th scope='col' class='num'>實質稅率</th><th scope='col'>店內即時</th><th scope='col'>機場</th></tr></thead>\n<tbody>\n<tr><td class='num'>15,000</td><td class='num'>1,000</td><td class='num'>6.7%</td><td>可</td><td>可</td></tr>\n<tr><td class='num'>20,000</td><td class='num'>1,000</td><td class='num'>5.0%</td><td>可</td><td>可</td></tr>\n<tr><td class='num'>50,000</td><td class='num'>3,000</td><td class='num'>6.0%</td><td>可</td><td>可</td></tr>\n<tr><td class='num'>100,000</td><td class='num'>7,000</td><td class='num'>7.0%</td><td>可</td><td>可</td></tr>\n<tr><td class='num'>300,000</td><td class='num'>19,000</td><td class='num'>6.3%</td><td>可</td><td>可</td></tr>\n<tr><td class='num'>500,000</td><td class='num'>35,000</td><td class='num'>7.0%</td><td>可</td><td>可（海關查驗）</td></tr>\n<tr><td class='num'>1,000,000</td><td class='num'>75,000</td><td class='num'>7.5%</td><td><b>不可（超過上限）</b></td><td>可（海關查驗）</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>實質稅率＝退稅額÷消費金額。各營運商有自己的表，同一筆消費可能差幾千韓元。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='instant'>櫃台即時退稅</h2>\n<p>在 Olive Young 與多數面向觀光客的化妝品、服飾店，出示護照後退稅額直接從結帳金額扣除，你付的是淨額，店家事後與退稅業者結算。完全不需要到機場辦手續。</p>\n<ul>\n<li><strong>最低與上限：</strong>每張收據 15,000 韓元起、100 萬韓元以下，每趟合計 500 萬韓元。</li>\n<li><strong>哪裡有：</strong>明洞、江南、弘大與仁川機場 T1 的觀光門市幾乎都有；社區門市可能只能開機場用的單據。</li>\n<li><strong>排除項目：</strong>部分門市排除衛生用品、購物袋與果乾，可退金額會比消費金額低。</li>\n<li><strong>折價券先算：</strong>商店折價券在計算退稅前先折抵，退稅以你實際支付的金額計算。</li>\n</ul>\n<p>在 App 裡找的標示是 <strong>택스리펀드 (즉시환급)</strong>，即時退稅；不是單純的 택스리펀드（機場用）。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='airport'>機場路線</h2>\n<p>機場退稅是給店家無法結算的收據，或超過即時上限的購物。順序很重要，也是最多人做錯的地方：</p>\n<ol>\n<li><strong>登機前先到海關</strong>（收據退稅額 75,000 韓元以上）。出示商品與收據，在退稅單上蓋章。</li>\n<li><strong>再辦登機與安全檢查。</strong></li>\n<li><strong>安全檢查後的退稅櫃台</strong>領取，依業者給韓元現金或退回卡片。</li>\n</ol>\n<p>海關看過之前就拆封商品，可能拿不到章。櫃台辦完前請把商品留在購物袋裡。</p>\n<p>還有折衷方案：<strong>市區退稅櫃台</strong>可處理單張 600 萬韓元以下，讓你在到機場前申請。在不提供即時退稅的店做大額購物時，這是正解。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='breakeven'>真正的分界點</h2>\n<p>大家常問「買到多少才值得跑機場」。誠實的答案是：機場從來不會退得更多，只是有時無法避免。判斷靠上限，不是稅率。</p>\n<div class='table-wrap'><table class='data'>\n<caption>依消費金額選路線</caption>\n<thead><tr><th scope='col'>情況</th><th scope='col'>路線</th><th scope='col'>原因</th></tr></thead>\n<tbody>\n<tr><td>單張收據低於 15,000</td><td>無</td><td>沒有退稅制度</td></tr>\n<tr><td>15,000～30,000</td><td>店內即時（願意辦理的話）</td><td>只退 1,000 韓元，機場排隊更貴</td></tr>\n<tr><td>30,000～999,999</td><td>店內即時</td><td>同金額、免排隊、免海關</td></tr>\n<tr><td>單張 100 萬以上</td><td>市區櫃台或機場</td><td>即時上限；退稅額達到需海關的 75,000</td></tr>\n<tr><td>整趟超過 500 萬</td><td>機場</td><td>即時退稅的行程上限</td></tr>\n</tbody></table></div>\n<p>上限內唯一還該跑機場的情況：店家只能開機場單據。那時你是在用排隊換一筆沒有其他管道的退稅。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='math'>排隊真正花掉什麼</h2>\n<p>2 萬韓元的收據退 1,000 韓元。如果機場退稅佔掉最後一個早上的 30 分鐘（把海關與安檢後櫃台都算進去，這還是保守估計），等於用一小時的旅行換 2,000 韓元。這才是真正的比較，也是小額購物跑機場會虧的原因。</p>\n<p>例外是大額購物：那 30 分鐘換的是 75,000 韓元，會是你當天最划算的一件事。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>在櫃台與機場</h2>\n<ul>\n<li><strong>每次都要護照。</strong>沒有護照，店裡與機場都不退。</li>\n<li><strong>確認收據上有退稅金額</strong>，不只寫「免稅」。</li>\n<li><strong>先把收據與退稅單拍照</strong>，再把戰利品收進行李箱。</li>\n<li><strong>商品要拿得出來。</strong>海關蓋章前放在手提行李，不要託運。</li>\n<li><strong>退稅額超過 75,000 韓元，長程航班請三小時前到。</strong></li>\n</ul>\n</section>"
+    },
+    "zh-cn": {
+      "short": "即时退税 vs 机场退税",
+      "kicker": "K-TripKit 博客・支付·退税",
+      "h1": "Olive Young 即时退税与机场退税，2026 年哪种实际拿得多",
+      "lead": "两条路的退税金额都来自同一张政府退税表，差别不在税率，而在上限：即时退税是每张收据 100 万韩元以下、每次行程 500 万韩元；机场则从退税额 75,000 韩元起需要海关查验。以下用每个购物金额的实质税率与判断表说明。",
+      "title": "韩国退税 2026：即时退税与机场退税的实际税率与上限",
+      "headline": "韩国退税：即时与机场，哪种拿得多",
+      "description": "韩国退税表退回 5.0～7.5%。Olive Young 即时退税每张收据 100 万韩元以下、每趟 500 万韩元；机场从退税额 75,000 韩元起要海关查验。各购物金额的实质税率，2026 年 12 月 8 日核查。",
+      "summary": [
+        "不论在哪里申请，退税金额都来自同一张表：5 万韩元退 3,000（6.0%）、10 万退 7,000（7.0%）、100 万退 75,000（7.5%）。最低收据金额 15,000 韩元。",
+        "在上限内，店内即时退税几乎总是更好：每张收据 100 万韩元以下、每趟 500 万韩元以下，结账直接付净额，两道机场队伍都免了。",
+        "单张收据 100 万韩元以上时即时退税不能用，而那里正好是退税额达到 75,000 韩元、需要登机前海关盖章的门槛。"
+      ],
+      "keywords": [
+        "Olive Young 退税",
+        "韩国 即时退税 2026",
+        "退税 机场 门店",
+        "韩国 增值税 退税 最低",
+        "退税 海关 75000"
+      ],
+      "cover_alt": "首尔明亮化妆品店的柜台前，购物者一手拿护照与长收据，旁边放着购物袋",
+      "figure_alt": "各购物金额退税额条形图：5 万退 3,000、10 万退 7,000、30 万退 19,000、50 万退 35,000、100 万退 75,000 韩元",
+      "figure_caption": "按公告退税表的每张收据退税额。税率从 5.0% 升到 7.5%，但不是直线：30 万韩元的税率比 10 万韩元低。",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "消费 5 万",
+            "text": "₩3,000",
+            "value": 3000,
+            "note": "退 6.0%"
+          },
+          {
+            "label": "消费 10 万",
+            "text": "₩7,000",
+            "value": 7000,
+            "note": "退 7.0%"
+          },
+          {
+            "label": "消费 30 万",
+            "text": "₩19,000",
+            "value": 19000,
+            "note": "退 6.3%"
+          },
+          {
+            "label": "消费 50 万",
+            "text": "₩35,000",
+            "value": 35000,
+            "note": "退 7.0%"
+          },
+          {
+            "label": "消费 100 万",
+            "text": "₩75,000",
+            "value": 75000,
+            "note": "7.5%・仅机场",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 7,
+      "faq": [
+        [
+          "在机场申请会退得更多吗？",
+          "不会。金额来自同一张公告退税表，10 万韩元的收据两边都是 7,000 韩元。不同的是上限、排队位置，以及拿到现金还是刷卡金额直接减少。"
+        ],
+        [
+          "Olive Young 即时退税需要护照吗？",
+          "需要。这是给外国旅客的制度，收据按护照开立。改在机场申请时也要出示同一本护照。"
+        ],
+        [
+          "超过 100 万韩元也能即时退税吗？",
+          "不行。即时退税限每张收据 100 万韩元以下、每趟合计 500 万韩元。除非店家同意，把一次购物拆成两张收据并不现实。"
+        ],
+        [
+          "为什么我的退税不到 7%？",
+          "退税表是级距制，收据金额落在哪一级决定税率。有些店还排除卫生用品、购物袋、果干，且商店优惠券会在计算退税前先抵扣。"
+        ],
+        [
+          "要买到多少才有退税？",
+          "每张收据 15,000 韩元。低于此金额任何渠道都不退，12,000 韩元的购物就是含税价。"
+        ]
+      ],
+      "sources": [
+        [
+          "관세청 — 외국인 관광객 환급 안내(최저액·한도)",
+          "https://www.customs.go.kr/"
+        ],
+        [
+          "글로벌텍스프리 — 공표 환급표",
+          "https://www.global-taxfree.com/"
+        ],
+        [
+          "국세청 — 외국인 관광객 부가가치세 환급",
+          "https://www.nts.go.kr/"
+        ],
+        [
+          "올리브영 — 외국인 고객 세금 환급 안내",
+          "https://www.oliveyoung.co.kr/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>结论</h2>\n<p>在店里申请。<strong>每张收据 100 万韩元以下</strong>、<strong>每趟 500 万韩元以下</strong>时，柜台即时退税与机场退同一张表、同一笔金额，还直接从账单扣除，两道队伍都省了。</p>\n<p>机场只有边界情况才必要：单张收据 <strong>100 万韩元以上</strong>、行程合计超过 500 万、或门店不提供即时退税。而且退税额从 <strong>75,000 韩元</strong>起，机场会多一道登机前的海关查验。</p>\n<p>每张收据低于 <strong>15,000 韩元</strong>任何地方都不退，小纪念品就是含税价。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rates'>退税表实际退多少</h2>\n<p>韩国的退税表是级距制，不是单一百分比。金额越高税率越高，但中间有凹陷：30 万韩元的收据税率比 10 万韩元低。</p>\n<div class='table-wrap'><table class='data'>\n<caption>每张收据退税额（2026 年公告表）</caption>\n<thead><tr><th scope='col' class='num'>消费金额</th><th scope='col' class='num'>退税额</th><th scope='col' class='num'>实质税率</th><th scope='col'>店内即时</th><th scope='col'>机场</th></tr></thead>\n<tbody>\n<tr><td class='num'>15,000</td><td class='num'>1,000</td><td class='num'>6.7%</td><td>可</td><td>可</td></tr>\n<tr><td class='num'>20,000</td><td class='num'>1,000</td><td class='num'>5.0%</td><td>可</td><td>可</td></tr>\n<tr><td class='num'>50,000</td><td class='num'>3,000</td><td class='num'>6.0%</td><td>可</td><td>可</td></tr>\n<tr><td class='num'>100,000</td><td class='num'>7,000</td><td class='num'>7.0%</td><td>可</td><td>可</td></tr>\n<tr><td class='num'>300,000</td><td class='num'>19,000</td><td class='num'>6.3%</td><td>可</td><td>可</td></tr>\n<tr><td class='num'>500,000</td><td class='num'>35,000</td><td class='num'>7.0%</td><td>可</td><td>可（海关查验）</td></tr>\n<tr><td class='num'>1,000,000</td><td class='num'>75,000</td><td class='num'>7.5%</td><td><b>不可（超上限）</b></td><td>可（海关查验）</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>实质税率＝退税额÷消费金额。各运营方有自己的表，同一笔消费可能差几千韩元。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='instant'>柜台即时退税</h2>\n<p>在 Olive Young 与多数面向游客的化妆品、服饰店，出示护照后退税额直接从结账金额扣除，你付的是净额，店家事后与退税业者结算。完全不需要到机场办手续。</p>\n<ul>\n<li><strong>最低与上限：</strong>每张收据 15,000 韩元起、100 万韩元以下，每趟合计 500 万韩元。</li>\n<li><strong>哪里有：</strong>明洞、江南、弘大与仁川机场 T1 的观光门店几乎都有；社区门店可能只能开机场用的单据。</li>\n<li><strong>排除项目：</strong>部分门店排除卫生用品、购物袋与果干，可退金额会比消费金额低。</li>\n<li><strong>优惠券先算：</strong>商店优惠券在计算退税前先抵扣，退税按你实际支付的金额计算。</li>\n</ul>\n<p>在 App 里找的标示是 <strong>택스리펀드 (즉시환급)</strong>，即时退税；不是单纯的 택스리펀드（机场用）。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='airport'>机场路线</h2>\n<p>机场退税是给门店无法结算的收据，或超过即时上限的购物。顺序很重要，也是最多人做错的地方：</p>\n<ol>\n<li><strong>登机前先到海关</strong>（收据退税额 75,000 韩元以上）。出示商品与收据，在退税单上盖章。</li>\n<li><strong>再办登机与安全检查。</strong></li>\n<li><strong>安全检查后的退税柜台</strong>领取，按业者给韩元现金或退回卡片。</li>\n</ol>\n<p>海关看过之前就拆封商品，可能拿不到章。柜台办完前请把商品留在购物袋里。</p>\n<p>还有折中方案：<strong>市区退税柜台</strong>可处理单张 600 万韩元以下，让你在到机场前申请。在不提供即时退税的店做大额购物时，这是正解。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='breakeven'>真正的分界点</h2>\n<p>大家常问「买到多少才值得跑机场」。诚实的答案是：机场从来不会退得更多，只是有时无法避免。判断靠上限，不是税率。</p>\n<div class='table-wrap'><table class='data'>\n<caption>按消费金额选路线</caption>\n<thead><tr><th scope='col'>情况</th><th scope='col'>路线</th><th scope='col'>原因</th></tr></thead>\n<tbody>\n<tr><td>单张收据低于 15,000</td><td>无</td><td>没有退税制度</td></tr>\n<tr><td>15,000～30,000</td><td>店内即时（愿意办理的话）</td><td>只退 1,000 韩元，机场排队更贵</td></tr>\n<tr><td>30,000～999,999</td><td>店内即时</td><td>同金额、免排队、免海关</td></tr>\n<tr><td>单张 100 万以上</td><td>市区柜台或机场</td><td>即时上限；退税额达到需海关的 75,000</td></tr>\n<tr><td>整趟超过 500 万</td><td>机场</td><td>即时退税的行程上限</td></tr>\n</tbody></table></div>\n<p>上限内唯一还该跑机场的情况：门店只能开机场单据。那时你是在用排队换一笔没有其他渠道的退税。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='math'>排队真正花掉什么</h2>\n<p>2 万韩元的收据退 1,000 韩元。如果机场退税占掉最后一个早上的 30 分钟（把海关与安检后柜台都算进去，这还是保守估计），等于用一小时的旅行换 2,000 韩元。这才是真正的比较，也是小额购物跑机场会亏的原因。</p>\n<p>例外是大额购物：那 30 分钟换的是 75,000 韩元，会是你当天最划算的一件事。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>在柜台与机场</h2>\n<ul>\n<li><strong>每次都要护照。</strong>没有护照，店里与机场都不退。</li>\n<li><strong>确认收据上有退税金额</strong>，不只写「免税」。</li>\n<li><strong>先把收据与退税单拍照</strong>，再把战利品收进行李箱。</li>\n<li><strong>商品要拿得出来。</strong>海关盖章前放在手提行李，不要托运。</li>\n<li><strong>退税额超过 75,000 韩元，长途航班请三小时前到。</strong></li>\n</ul>\n</section>"
+    },
+    "ko": {
+      "short": "즉시환급 vs 공항 환급",
+      "kicker": "K-TripKit 블로그 · 결제·환급",
+      "h1": "올리브영 즉시환급과 공항 환급, 2026년에 실제로 더 남는 쪽",
+      "lead": "두 경로 모두 같은 정부 환급표를 쓰기 때문에 환급률은 차이가 아닙니다. 다른 것은 한도입니다. 즉시환급은 영수증당 100만 원 미만·여행당 500만 원까지, 공항은 환급액 75,000원부터 세관 확인이 붙습니다. 장바구니 금액별 실효 환급률과 판단표로 정리했습니다.",
+      "title": "한국 택스리펀드 2026: 즉시환급과 공항 환급, 실제 환급률과 한도",
+      "headline": "한국 택스리펀드: 즉시환급과 공항, 어디서 더 받나",
+      "description": "한국 환급표는 5.0~7.5%를 돌려줍니다. 올리브영 즉시환급은 영수증당 100만 원 미만·여행당 500만 원까지, 공항은 환급액 75,000원부터 세관 확인이 필요합니다. 금액별 실효 환급률, 2026년 12월 8일 확인.",
+      "summary": [
+        "환급액은 어디서 신청하든 같은 표입니다. 5만 원이면 3,000원(6.0%), 10만 원이면 7,000원(7.0%), 100만 원이면 75,000원(7.5%)이고 최저 영수증 금액은 15,000원입니다.",
+        "한도 안에서는 매장 즉시환급이 거의 항상 낫습니다. 영수증당 100만 원 미만, 여행당 500만 원까지면 계산대에서 실결제액만 내고 공항의 두 줄을 모두 건너뜁니다.",
+        "영수증 한 장이 100만 원 이상이면 즉시환급은 막힙니다. 그 지점이 환급액 75,000원, 즉 체크인 전 세관 도장이 필요한 경계와 정확히 겹칩니다."
+      ],
+      "keywords": [
+        "올리브영 택스리펀드",
+        "한국 즉시환급 2026",
+        "택스리펀드 공항 매장 비교",
+        "부가세 환급 최저 금액",
+        "세관 환급 75000"
+      ],
+      "cover_alt": "서울의 밝은 화장품 매장 계산대에서 여권과 긴 영수증을 든 손님과 옆에 놓인 쇼핑백",
+      "figure_alt": "구매 금액별 환급액 막대그래프: 5만 원 3,000원, 10만 원 7,000원, 30만 원 19,000원, 50만 원 35,000원, 100만 원 75,000원",
+      "figure_caption": "공표 환급표 기준 영수증당 환급액. 환급률은 5.0%에서 7.5%로 올라가지만 곧게 오르지 않습니다. 30만 원은 10만 원보다 환급률이 낮습니다.",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "구매 5만 원",
+            "text": "₩3,000",
+            "value": 3000,
+            "note": "6.0% 환급"
+          },
+          {
+            "label": "구매 10만 원",
+            "text": "₩7,000",
+            "value": 7000,
+            "note": "7.0% 환급"
+          },
+          {
+            "label": "구매 30만 원",
+            "text": "₩19,000",
+            "value": 19000,
+            "note": "6.3% 환급"
+          },
+          {
+            "label": "구매 50만 원",
+            "text": "₩35,000",
+            "value": 35000,
+            "note": "7.0% 환급"
+          },
+          {
+            "label": "구매 100만 원",
+            "text": "₩75,000",
+            "value": 75000,
+            "note": "7.5% · 공항만",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 7,
+      "faq": [
+        [
+          "공항에서 신청하면 환급액이 더 큰가요?",
+          "아닙니다. 금액은 같은 공표 환급표에서 나오므로 10만 원 영수증은 어디서든 7,000원입니다. 달라지는 것은 한도, 줄 서는 곳, 현금인지 카드 청구액 차감인지입니다."
+        ],
+        [
+          "올리브영 즉시환급에 여권이 필요한가요?",
+          "필요합니다. 외국인 방문객 대상 제도이고 영수증이 여권으로 발급됩니다. 공항에서 신청할 때도 같은 여권을 보여 줘야 합니다."
+        ],
+        [
+          "100만 원이 넘는 구매도 즉시환급이 되나요?",
+          "안 됩니다. 즉시환급은 영수증당 100만 원 미만, 여행당 합계 500만 원까지입니다. 매장이 동의하지 않는 한 한 번의 구매를 두 장으로 나누는 것도 현실적이지 않습니다."
+        ],
+        [
+          "환급률이 7%보다 낮게 나온 이유는 무엇인가요?",
+          "환급표가 구간제라 영수증 금액이 어느 구간에 들어가는지가 환급률을 정합니다. 매장에 따라 위생용품·쇼핑백·건과일이 빠지고, 매장 쿠폰은 환급 계산 전에 적용됩니다."
+        ],
+        [
+          "환급을 받으려면 얼마 이상 사야 하나요?",
+          "영수증당 15,000원입니다. 그 아래는 어느 경로로도 환급이 없어 12,000원짜리 구매는 세금 포함 가격 그대로입니다."
+        ]
+      ],
+      "sources": [
+        [
+          "관세청 — 외국인 관광객 환급 안내(최저액·한도)",
+          "https://www.customs.go.kr/"
+        ],
+        [
+          "글로벌텍스프리 — 공표 환급표",
+          "https://www.global-taxfree.com/"
+        ],
+        [
+          "국세청 — 외국인 관광객 부가가치세 환급",
+          "https://www.nts.go.kr/"
+        ],
+        [
+          "올리브영 — 외국인 고객 세금 환급 안내",
+          "https://www.oliveyoung.co.kr/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>결론</h2>\n<p>매장에서 받으세요. <strong>영수증당 100만 원 미만</strong>, <strong>여행당 500만 원</strong>까지는 계산대 즉시환급이 공항과 같은 표의 같은 금액을, 결제에서 바로 빼 줍니다. 두 줄 모두 필요 없습니다.</p>\n<p>공항이 필요해지는 것은 경계입니다. <strong>영수증 한 장 100만 원 이상</strong>, 여행 합계 500만 원 초과, 또는 즉시환급을 하지 않는 매장. 게다가 <strong>환급액 75,000원</strong>부터는 체크인 전 세관 확인이 더해집니다.</p>\n<p><strong>15,000원</strong> 미만 영수증은 어디서도 환급이 없습니다. 작은 기념품은 세금 포함 가격 그대로입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rates'>표가 실제로 돌려주는 금액</h2>\n<p>한국 환급표는 일정 비율이 아니라 구간제입니다. 금액이 커지면 환급률도 오르지만 골이 있습니다. 30만 원 영수증은 10만 원보다 환급률이 낮습니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>영수증당 환급액 (2026년 공표표)</caption>\n<thead><tr><th scope='col' class='num'>구매 금액</th><th scope='col' class='num'>환급액</th><th scope='col' class='num'>실효 환급률</th><th scope='col'>매장 즉시</th><th scope='col'>공항</th></tr></thead>\n<tbody>\n<tr><td class='num'>15,000원</td><td class='num'>1,000원</td><td class='num'>6.7%</td><td>가능</td><td>가능</td></tr>\n<tr><td class='num'>20,000원</td><td class='num'>1,000원</td><td class='num'>5.0%</td><td>가능</td><td>가능</td></tr>\n<tr><td class='num'>50,000원</td><td class='num'>3,000원</td><td class='num'>6.0%</td><td>가능</td><td>가능</td></tr>\n<tr><td class='num'>100,000원</td><td class='num'>7,000원</td><td class='num'>7.0%</td><td>가능</td><td>가능</td></tr>\n<tr><td class='num'>300,000원</td><td class='num'>19,000원</td><td class='num'>6.3%</td><td>가능</td><td>가능</td></tr>\n<tr><td class='num'>500,000원</td><td class='num'>35,000원</td><td class='num'>7.0%</td><td>가능</td><td>가능(세관 확인)</td></tr>\n<tr><td class='num'>1,000,000원</td><td class='num'>75,000원</td><td class='num'>7.5%</td><td><b>불가(한도 초과)</b></td><td>가능(세관 확인)</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>실효 환급률＝환급액÷구매 금액. 운영사마다 자체 표가 있어 같은 금액에서도 몇천 원 차이가 날 수 있습니다.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='instant'>매장 즉시환급</h2>\n<p>올리브영과 관광객이 많이 가는 화장품·패션 매장에서는 여권을 내면 환급액이 계산서에서 빠지고 실결제액만 냅니다. 공항에서 할 일이 없습니다.</p>\n<ul>\n<li><strong>최저·한도:</strong> 영수증당 15,000원부터, 영수증당 100만 원 미만, 여행당 합계 500만 원.</li>\n<li><strong>되는 곳:</strong> 명동·강남·홍대·인천공항 T1의 관광 매장은 거의 다 됩니다. 동네 매장은 공항용 서류만 발급될 수 있습니다.</li>\n<li><strong>빠지는 것:</strong> 매장에 따라 위생용품·쇼핑백·건과일이 제외되어 환급 대상 금액이 장바구니보다 작아집니다.</li>\n<li><strong>쿠폰 먼저:</strong> 매장 쿠폰은 환급 계산 전에 적용되므로 실제로 낸 금액에 대해 환급이 계산됩니다.</li>\n</ul>\n<p>앱에서 찾을 표기는 <strong>택스리펀드 (즉시환급)</strong>입니다. 공항용인 택스리펀드와 다릅니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='airport'>공항 경로</h2>\n<p>공항 환급은 매장에서 정산하지 못한 영수증이나 즉시 한도를 넘은 구매를 위한 것입니다. 순서가 정해져 있고, 여기서 많이 틀립니다.</p>\n<ol>\n<li><strong>체크인 전 세관.</strong> 영수증 환급액이 75,000원 이상일 때. 물품과 영수증을 보여 주고 환급 서류에 도장을 받습니다.</li>\n<li><strong>그다음 체크인과 보안검색.</strong></li>\n<li><strong>보안검색 뒤 환급 카운터</strong>에서 운영사에 따라 원화 현금 또는 카드로 받습니다.</li>\n</ol>\n<p>세관이 보기 전에 물건을 뜯으면 도장이 거절될 수 있습니다. 창구가 끝날 때까지 쇼핑백에 그대로 두세요.</p>\n<p>중간 경로도 있습니다. <strong>시내 환급 카운터</strong>는 영수증당 600만 원까지 처리하고 공항에 가기 전에 신청할 수 있습니다. 즉시환급이 없는 매장에서 큰 구매를 했을 때의 정답입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='breakeven'>진짜 손익분기</h2>\n<p>“얼마 이상 사야 공항이 이득인가”를 많이 묻습니다. 정직하게 말하면 공항이 더 주는 일은 없고, 피할 수 없게 되는 순간만 있습니다. 판단은 환급률이 아니라 한도로 합니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>구매 금액별 경로</caption>\n<thead><tr><th scope='col'>상황</th><th scope='col'>경로</th><th scope='col'>이유</th></tr></thead>\n<tbody>\n<tr><td>영수증당 15,000원 미만</td><td>없음</td><td>환급 제도가 없음</td></tr>\n<tr><td>15,000~30,000원</td><td>매장 즉시(되는 매장이면)</td><td>돌려받는 1,000원보다 공항 줄이 비쌈</td></tr>\n<tr><td>30,000~999,999원</td><td>매장 즉시</td><td>같은 금액, 줄도 세관도 없음</td></tr>\n<tr><td>영수증 한 장 100만 원 이상</td><td>시내 카운터 또는 공항</td><td>즉시 한도. 환급액이 세관이 필요한 75,000원에 도달</td></tr>\n<tr><td>여행 합계 500만 원 초과</td><td>공항</td><td>여행당 즉시 한도</td></tr>\n</tbody></table></div>\n<p>한도 안에서도 공항이 합리적인 경우는 하나뿐입니다. 공항용 서류만 발급하는 매장에서 산 경우. 그때는 다른 방법이 없는 환급과 줄을 맞바꾸는 것입니다.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='math'>줄이 가져가는 것</h2>\n<p>2만 원 영수증의 환급은 1,000원입니다. 공항 환급에 마지막 아침 30분을 쓴다면(세관과 보안검색 뒤 창구를 더하면 보수적인 숫자입니다) 여행 한 시간을 2,000원에 판 셈입니다. 이것이 진짜 비교이고, 소액을 공항으로 들고 가는 게 손해인 이유입니다.</p>\n<p>예외는 큰 구매로 어차피 신청하는 환급입니다. 그 30분은 75,000원을 사는 시간이 되어 그날 가장 싼 일이 됩니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>계산대와 공항에서</h2>\n<ul>\n<li><strong>여권은 매번.</strong> 없으면 매장에서도 공항에서도 환급이 없습니다.</li>\n<li><strong>영수증에 환급액이 찍혔는지 확인.</strong> ‘면세’라는 글자만으로는 부족합니다.</li>\n<li><strong>영수증과 환급 서류를 사진으로 남기고</strong> 짐을 싸세요.</li>\n<li><strong>물건은 꺼낼 수 있게.</strong> 세관 도장 전까지 기내 수하물 쪽에 두세요.</li>\n<li><strong>환급액 75,000원이 넘으면 장거리편은 3시간 전 도착.</strong></li>\n</ul>\n</section>"
+    }
+  }
+}
