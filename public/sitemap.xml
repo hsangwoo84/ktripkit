@@ -10,6 +10,7 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/"/>
   </url>
   <url>
     <loc>https://ktripkit.com/en/</loc>

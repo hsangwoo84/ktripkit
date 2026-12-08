@@ -755,6 +755,7 @@ def write_sitemap():
         rows.append(f'  <url>\n    <loc>{loc}</loc>\n    <lastmod>{CHECKED}</lastmod>'
                     f'\n    <changefreq>monthly</changefreq>\n    <priority>{pri}</priority>{links}\n  </url>')
     root_links = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{LANG_META[c]["html"]}" href="{BASE}/{c}/"/>' for c in LANGS)
+    root_links += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{BASE}/"/>' 
     rows.insert(0, f'  <url>\n    <loc>{BASE}/</loc>\n    <lastmod>{CHECKED}</lastmod>\n    <changefreq>monthly</changefreq>'
                    f'\n    <priority>1.0</priority>{root_links}\n  </url>')
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
