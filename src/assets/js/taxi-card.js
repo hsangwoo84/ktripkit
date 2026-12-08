@@ -97,13 +97,13 @@
 
     if (dest.custom) {
       rangeEl.textContent = '–';
-      detailEl.innerHTML = '<dt>' + esc(ui.fare_title || 'Fare') + '</dt><dd>' + esc(ui.custom_no_fare || '') + '</dd>';
+      detailEl.innerHTML = '<span>' + esc(ui.custom_no_fare || '') + '</span>';
       return;
     }
     var f = byId[fromEl.value], t = byId[toEl.value];
     if (!f || !t || f.id === t.id) {
       rangeEl.textContent = '–';
-      detailEl.innerHTML = '<dt>' + esc(ui.distance || 'Distance') + '</dt><dd>' + esc(ui.same || '') + '</dd>';
+      detailEl.innerHTML = '<span>' + esc(ui.same || '') + '</span>';
       return;
     }
     var km = kmBetween(f, t) * 1.3;   /* road factor for city driving */
@@ -112,9 +112,9 @@
     var nightTxt = r.rate ? (ui.night_line || 'Night {pct}').replace('{pct}', Math.round(r.rate * 100) + '%')
       : (ui.night_off || 'Day rate');
     detailEl.innerHTML =
-      '<dt>' + esc(ui.distance || 'Distance') + '</dt><dd>' + num(r.km, 1) + ' km</dd>' +
-      '<dt>' + esc((ui.city_tariff || '{city}').replace('{city}', (D.names && D.names[f.area]) || f.area)) + '</dt>' +
-      '<dd>' + esc(nightTxt) + '</dd>';
+      '<span>' + esc(ui.distance || 'Distance') + ' ' + num(r.km, 1) + ' km</span>' +
+      '<span>' + esc((ui.city_tariff || '{city}').replace('{city}', (D.names && D.names[f.area]) || f.area)) + '</span>' +
+      '<span>' + esc(nightTxt) + '</span>';
     if (K.setQuery) K.setQuery({ f: f.id, t: t.id, at: timeEl.value || '', q: '' });
   }
 

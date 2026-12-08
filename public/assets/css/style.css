@@ -532,6 +532,8 @@ body.is-sheet { overflow: hidden; }
 .tx-card-row .btn { flex: 1 1 220px; }
 .tx-fare { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--border); }
 .tx-range { margin: 0; font-family: var(--mono); font-size: clamp(1.25rem, 4.4vw, 1.75rem); font-weight: 600; letter-spacing: -.02em; color: var(--ink); min-height: 40px; font-variant-numeric: tabular-nums; }
+.tx-meta { display: flex; flex-wrap: wrap; gap: 6px 8px; margin: 12px 0 0; font-size: 12.5px; color: var(--body); min-height: 26px; }
+.tx-meta span { background: var(--alt); border: 1px solid var(--border); border-radius: 999px; padding: 4px 10px; }
 .tx-custom { margin-top: 16px; }
 .tx-phrase { font-size: clamp(1.02rem, 2.8vw, 1.3rem); font-weight: 650; color: #f3b3ac; margin: 0; }
 .tx-ko { font-size: clamp(2.1rem, 8.6vw, 4rem); font-weight: 800; line-height: 1.12; letter-spacing: -.02em; margin: 8px 0 2px; word-break: keep-all; }

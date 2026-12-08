@@ -370,7 +370,7 @@ def taxi_card(C: dict) -> str:
         <p class="tx-range" id="tx-range" aria-live="polite">–</p>
       </div>
     </div>
-    <dl class="kv" id="tx-detail"></dl>
+    <p class="tx-meta" id="tx-detail"></p>
   </div>
   <label class="field tx-custom">
     <span class="flabel">{escape(ui['custom_label'])}</span>
