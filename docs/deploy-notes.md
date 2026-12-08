@@ -101,6 +101,34 @@ python3 tools/ping_indexnow.py --url /en/ --url /ko/ # only changed paths
 ```
 
 
+## Blog (`/{lang}/blog/`) — live 2026-12-08
+
+- Hub + four articles in five languages (25 URLs). Renderer `tools/blog.py`,
+  posts `src/data/blog/<slug>.json`, queue `src/data/blog-backlog.json`,
+  rules `docs/blog-editorial-guide.md`.
+- Covers: `design/blog-covers/<slug>.png` (git-ignored originals) →
+  `src/assets/blog/<slug>-cover.webp` (under 80 KB) + `-cover-og.jpg` (1200×630).
+- Feeds: `/rss.xml` (English) and `/{lang}/rss.xml`; `sitemap.xml` now lists 131
+  URLs; `llms.txt` / `llms-full.txt` carry the blog section.
+- GA4: `article_title` / `article_category` ride on every event of a post;
+  events `blog_view`, `blog_filter`, `blog_cta_click`, `blog_faq_open`.
+  **Custom dimensions `article_title` and `article_category` still need
+  registering** (Admin → Custom definitions, event scope).
+
+### Indexing state (2026-12-08, after deploy)
+
+| Channel | Result |
+| --- | --- |
+| IndexNow (Bing) | 13 URLs pinged → **200** |
+| IndexNow (Naver) | same payload → **200** |
+| Search Console sitemap | resubmitted `https://ktripkit.com/sitemap.xml`; discovered went **96 → 131** |
+| Search Console indexing | requested for `/en/blog/`, `/en/blog/incheon-airport-to-seoul-late-night-2026/`, `/en/blog/olive-young-tax-refund-instant-vs-airport-2026/` → all “우선순위 크롤링 대기열에 추가” |
+| Quota | the day's limit was reached on the 4th request; `/en/blog/kspo-dome-…/`, `/en/blog/korea-daily-budget-…/` and the `/ko/blog/` hub are queued for the next day's run |
+
+`tools/ping_indexnow.py --check-key` used to answer 403 because Cloudflare's bot
+rules refuse the bare urllib user agent; it now sends the same
+`K-TripKit-indexnow/1.0` string as the pings.
+
 ## Functions
 
 - `functions/_middleware.js` — redirects `/` by `request.cf.country` unless the
