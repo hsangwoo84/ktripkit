@@ -149,12 +149,17 @@
   }
 
   /* ---------------- home-screen shortcut ----------------
-   * A shortcut icon, never a store install: we cancel beforeinstallprompt and
-   * explain the browser menu path for the device the visitor is actually on
-   * (Samsung Internet included), with tabs when the guess is wrong.
+   * Hybrid: when the browser offers its own install prompt (Chrome, Edge,
+   * Samsung Internet 21+), one tap on any shortcut button opens that prompt and
+   * nothing has to be read. Where no prompt exists (iOS Safari, in-app
+   * browsers, older or locked-down browsers) the same button opens the 2-step
+   * guide for the device the visitor is actually on.
    */
   var banner = document.getElementById('pwa-banner');
+  var bannerBtn = document.getElementById('pwa-banner-install');
+  var bannerBody = document.getElementById('pwa-banner-body');
   var headBtn = document.getElementById('pwa-install-btn');
+  var menuAdd = document.getElementById('mnav-add');
   var sheet = document.getElementById('add-sheet');
   var PWA = {};
   try { PWA = JSON.parse((document.getElementById('pwa-i18n') || {}).textContent || '{}'); } catch (e) { PWA = {}; }
@@ -167,6 +172,24 @@
   var isSamsung = /SamsungBrowser/i.test(ua);
   var inApp = /KAKAOTALK|Instagram|FBAN|FBAV|NAVER\(|DaumApps|\bLine\//i.test(ua);
   var KEY = 'ktk.pwa.dismissed';
+  var deferredPrompt = null;
+
+  /* The browser's own install prompt, once captured. A captured event can be
+   * used only once, and iOS Safari / in-app browsers never fire it — a stray
+   * event there (emulation, a wrapper browser) is not a one-tap we can trust. */
+  function canPrompt() {
+    return !!deferredPrompt && !isIOS && !inApp;
+  }
+
+  function syncShortcutLabels() {
+    var oneTap = canPrompt();
+    if (bannerBtn) {
+      bannerBtn.textContent = oneTap ? (PWA.add || 'Add to home screen') : (PWA.how || 'Show me how');
+    }
+    if (bannerBody) {
+      bannerBody.textContent = oneTap ? (PWA.body_prompt || PWA.body || '') : (PWA.body || '');
+    }
+  }
 
   function detectDevice() {
     if (inApp) return 'inapp';
@@ -188,6 +211,7 @@
   }
   function showShortcut() {
     if (standalone) return;
+    syncShortcutLabels();
     if (headBtn) headBtn.hidden = false;
     if (banner && !dismissedRecently()) banner.hidden = false;
   }
@@ -241,9 +265,48 @@
     if (sheetTrigger && sheetTrigger.focus) sheetTrigger.focus();
   }
 
-  /* Never trigger the WebAPK install prompt; only explain the shortcut. */
-  window.addEventListener('beforeinstallprompt', function (ev) { ev.preventDefault(); });
-  window.addEventListener('appinstalled', function () { hideShortcut(); });
+  /* Keep the browser's prompt instead of letting it pop over the page, so it
+   * appears exactly when the visitor taps a shortcut button. */
+  window.addEventListener('beforeinstallprompt', function (ev) {
+    ev.preventDefault();
+    if (isIOS || inApp) return;
+    deferredPrompt = ev;
+    syncShortcutLabels();
+  });
+  window.addEventListener('appinstalled', function () {
+    deferredPrompt = null;
+    hideShortcut();
+  });
+
+  /* Where the tap goes: the one-tap prompt when the browser has one, the
+   * device guide otherwise. ga.js turns the event into shortcut_save_click. */
+  function noteShortcut(placement, mode) {
+    try {
+      document.dispatchEvent(new CustomEvent('ktk:shortcut', {
+        detail: { placement: placement, mode: mode }
+      }));
+    } catch (e) {}
+  }
+
+  function fireShortcut(placement, trigger) {
+    if (!canPrompt()) {
+      noteShortcut(placement, 'sheet');
+      openSheet(trigger);
+      return;
+    }
+    var prompt = deferredPrompt;
+    deferredPrompt = null;
+    noteShortcut(placement, 'prompt');
+    syncShortcutLabels();
+    try { prompt.prompt(); } catch (e) { openSheet(trigger); return; }
+    Promise.resolve(prompt.userChoice).then(function (choice) {
+      if ((choice && choice.outcome) === 'accepted') {
+        hideShortcut();
+      } else if (banner) {
+        banner.hidden = true;
+      }
+    }).catch(function () {});
+  }
 
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function () {
@@ -253,11 +316,12 @@
   if (standalone) hideShortcut();
   else setTimeout(showShortcut, 4500);
 
-  var bannerBtn = document.getElementById('pwa-banner-install');
-  if (bannerBtn) bannerBtn.addEventListener('click', function () { openSheet(bannerBtn); });
-  if (headBtn) headBtn.addEventListener('click', function () { openSheet(headBtn); });
-  var menuAdd = document.getElementById('mnav-add');
-  if (menuAdd) menuAdd.addEventListener('click', function () { closeMenu(); openSheet(menuAdd); });
+  if (bannerBtn) bannerBtn.addEventListener('click', function () { fireShortcut('banner', bannerBtn); });
+  if (headBtn) headBtn.addEventListener('click', function () { fireShortcut('head', headBtn); });
+  if (menuAdd) menuAdd.addEventListener('click', function () {
+    closeMenu();
+    fireShortcut('menu', menuAdd);
+  });
   var later = document.getElementById('pwa-banner-later');
   if (later) later.addEventListener('click', function () {
     if (banner) banner.hidden = true;

@@ -3,7 +3,8 @@
  * Events: lang, tool_view, tool_open, course_filter, shortcut_save_click,
  * feedback_submit, share_click, outbound_click.
  * Custom dimensions (register in GA4 Admin > Custom definitions):
- *   tool_name, from_lang, to_lang, filter_type, filter_value, feedback_type, placement
+ *   tool_name, from_lang, to_lang, filter_type, filter_value, feedback_type,
+ *   placement (head | banner | menu), method (prompt | sheet)
  */
 (function () {
   'use strict';
@@ -83,12 +84,12 @@
     });
   }
 
-  /* 5. Add-to-home-screen (shortcut) buttons. */
-  ['pwa-install-btn', 'pwa-banner-install'].forEach(function (id) {
-    var el = document.getElementById(id);
-    if (el) el.addEventListener('click', function () {
-      track('shortcut_save_click', { placement: id.replace('-install', '').replace('pwa-', '') || 'head' });
-    });
+  /* 5. Add-to-home-screen (shortcut) buttons. app.js dispatches ktk:shortcut
+   *    with where the tap was and whether it reached the browser's one-tap
+   *    prompt or the device guide. */
+  document.addEventListener('ktk:shortcut', function (ev) {
+    var d = ev.detail || {};
+    track('shortcut_save_click', { placement: d.placement || 'banner', method: d.mode || 'sheet' });
   });
 
   /* 6. Feedback form — feedback.js dispatches ktk:feedback after a saved POST. */

@@ -401,7 +401,8 @@ def main() -> int:
         home = (PUBLIC / lang / "index.html").read_text(encoding="utf-8")
         if 'id="nav-toggle"' not in home or 'id="mnav"' not in home:
             err(f"{lang}: mobile menu (hamburger) missing")
-        for token in ('id="add-sheet"', 'id="add-tabs"', 'id="add-steps"', 'id="add-note"', 'id="add-close"'):
+        for token in ('id="add-sheet"', 'id="add-tabs"', 'id="add-steps"', 'id="add-note"', 'id="add-close"',
+                      'id="pwa-banner-body"', 'id="mnav-add"'):
             if token not in home:
                 err(f"{lang}: shortcut sheet part {token} missing")
         m = re.search(r'<script type="application/json" id="pwa-i18n">(.*?)</script>', home, re.S)
@@ -413,7 +414,7 @@ def main() -> int:
             except Exception as ex:  # noqa: BLE001
                 err(f"{lang}: pwa-i18n not valid JSON ({ex})")
                 pwa = {}
-            for key in ("title", "add", "how", "later", "sheet_title", "confirm"):
+            for key in ("title", "add", "how", "later", "sheet_title", "confirm", "body_prompt"):
                 if not pwa.get(key):
                     err(f"{lang}: pwa.{key} missing")
             devices = pwa.get("devices") or {}
@@ -428,6 +429,30 @@ def main() -> int:
                 err(f"{lang}: Samsung Internet guide missing")
         if "$pwa_" in home:
             err(f"{lang}: leftover pwa placeholder")
+        bm = re.search(r'id="pwa-banner-install"[^>]*>(.*?)</button>', home, re.S)
+        if not bm:
+            err(f"{lang}: banner shortcut action missing")
+        elif pwa and bm.group(1).strip() != pwa.get("how", ""):
+            err(f"{lang}: banner action starts as {bm.group(1).strip()!r} "
+                f"(want pwa.how {pwa.get('how')!r} until a prompt arrives)")
+        mm = re.search(r'id="mnav-add"[^>]*>(.*?)</button>', home, re.S)
+        if mm and pwa and mm.group(1).strip() != pwa.get("add", ""):
+            err(f"{lang}: mobile menu add label {mm.group(1).strip()!r}")
+
+    # home-screen shortcut behaviour: the browser's own one-tap prompt is
+    # captured and used when it exists, the device guide sheet is the fallback
+    appjs = (PUBLIC / "assets" / "js" / "app.js").read_text(encoding="utf-8")
+    for token in ("beforeinstallprompt", "deferredPrompt", "canPrompt", "syncShortcutLabels",
+                  "prompt.prompt()", "userChoice", "ktk:shortcut", "body_prompt", "PWA.add", "PWA.how"):
+        if token not in appjs:
+            err(f"app.js: hybrid shortcut piece {token!r} missing")
+    if "Never trigger the WebAPK install prompt" in appjs:
+        err("app.js: still cancels the install prompt instead of capturing it")
+    gajs = (PUBLIC / "assets" / "js" / "ga.js").read_text(encoding="utf-8")
+    if "ktk:shortcut" not in gajs or "shortcut_save_click" not in gajs:
+        err("ga.js: shortcut_save_click does not follow the hybrid tap")
+    if "pwa-banner-install" in gajs or "pwa-install-btn" in gajs:
+        err("ga.js: button-level shortcut listener left in (event would fire twice)")
 
     # assets/_headers marks /assets/* immutable for a year: every HTML page must
     # therefore load the stylesheet with a content hash, or returning visitors

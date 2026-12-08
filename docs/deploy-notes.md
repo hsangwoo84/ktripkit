@@ -62,7 +62,7 @@ before `ads.txt` existed — `https://ktripkit.com/ads.txt` now answers 200
 
 Registered in GA4 Admin → Custom definitions:
 `tool_name`, `from_lang`, `to_lang`, `filter_type`, `filter_value`,
-`feedback_type`, `placement`.
+`feedback_type`, `placement`, `method`.
 
 ### Events (`src/assets/js/ga.js`)
 
@@ -73,7 +73,7 @@ Registered in GA4 Admin → Custom definitions:
 | `tool_view` | any `/tools/<slug>/` page view | `tool_name`, `tool_lang` |
 | `tool_open` | click on a link to a tool | `tool_name`, `source` |
 | `course_filter` | course finder filter button or search | `filter_type`, `filter_value`, `results` |
-| `shortcut_save_click` | add-to-home-screen button | `placement` |
+| `shortcut_save_click` | add-to-home-screen button (banner, header, menu) | `placement`, `method` (`prompt` = one-tap browser prompt, `sheet` = device guide) |
 | `feedback_submit` | feedback POST stored by the Pages Function | `feedback_type`, `feedback_result` |
 | `share_click` | share/copy result (`ktk:share`) | `tool_name`, `method` |
 | `outbound_click` | click to another domain | `link_domain`, `source` |

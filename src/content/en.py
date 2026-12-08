@@ -38,6 +38,7 @@ C = {
         "pwa": {
             "title": "Save K-TripKit to your home screen",
             "body": "One tap from your home screen, without the browser bar. This is a shortcut, not an app-store install.",
+            "body_prompt": "Tap the button and your browser adds it. No app store, no account.",
             "save": "Add to home screen",
             "add": "Add to home screen",
             "how": "Show me how",

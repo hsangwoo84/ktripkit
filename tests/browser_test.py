@@ -119,6 +119,29 @@ new PerformanceObserver((list) => {
 }).observe({type: 'layout-shift', buffered: true});
 """
 
+# The page's own beforeinstallprompt never fires in a test browser (no real
+# install flow), so hand it the same event shape Chrome sends: prompt() and a
+# resolving userChoice. Each dispatch records whether prompt() was called.
+FAKE_PROMPT = """(outcome) => {
+  window.__prompts = window.__prompts || [];
+  const rec = {outcome: outcome, called: 0};
+  const ev = new Event('beforeinstallprompt');
+  ev.prompt = () => { rec.called++; };
+  ev.userChoice = Promise.resolve({outcome: outcome});
+  window.__prompts.push(rec);
+  window.dispatchEvent(ev);
+  return window.__prompts.length;
+}"""
+
+GA_EVENTS = """() => (window.dataLayer || [])
+  .filter(a => a[0] === 'event')
+  .map(a => ({name: a[1], params: a[2] || {}}))"""
+
+SHORTCUT_EVENTS = ("() => window.__sc || []")
+
+TRACK_CTX = """window.__sc = [];
+document.addEventListener('ktk:shortcut', e => window.__sc.push(e.detail));"""
+
 
 def visit(page, path: str, width: int):
     errors: list[str] = []
@@ -166,12 +189,15 @@ def main() -> int:
                 visit(page, path, width)
             ctx.close()
 
-        # ---------- home-screen shortcut on Samsung Internet (reported bug)
+        # ---------- home-screen shortcut, fallback half: a browser with no
+        # install prompt (Samsung Internet here, iOS Safari, in-app browsers)
+        # keeps the 5-device 2-step guide sheet (reported bug).
         SAM_UA = ("Mozilla/5.0 (Linux; Android 14; SM-S918B) AppleWebKit/537.36 (KHTML, like Gecko) "
                   "SamsungBrowser/23.0 Chrome/116.0.0.0 Mobile Safari/537.36")
         sam = browser.new_context(viewport={"width": 390, "height": 844}, device_scale_factor=2,
                                   is_mobile=True, has_touch=True, user_agent=SAM_UA, locale="ko-KR")
         page = sam.new_page()
+        page.add_init_script(TRACK_CTX)
         page.goto(f"http://127.0.0.1:{PORT}/ko/", wait_until="networkidle")
         page.wait_for_timeout(5200)
         if not page.is_visible("#pwa-banner"):
@@ -179,7 +205,9 @@ def main() -> int:
         else:
             label = page.inner_text("#pwa-banner-install")
             if label.strip() != "방법 보기":
-                fail(f"banner action label {label!r} (want 방법 보기)")
+                fail(f"banner action label {label!r} (want 방법 보기 without a prompt)")
+            if "버튼을 누르면" in page.inner_text("#pwa-banner-body"):
+                fail("one-tap body copy shown although no install prompt exists")
             page.click("#pwa-banner-install")
             page.wait_for_timeout(400)
             if not page.is_visible("#add-sheet"):
@@ -205,8 +233,16 @@ def main() -> int:
             page.wait_for_timeout(250)
             if page.is_visible("#add-sheet"):
                 fail("confirm did not close the shortcut sheet")
-            page.wait_for_timeout(3000)
+            page.wait_for_timeout(1200)
             page.screenshot(path=str(DOWN / "ktripkit-shortcut-banner-mobile.png"))
+
+            # the fallback tap is reported to GA4 with its placement
+            sc = page.evaluate(SHORTCUT_EVENTS)
+            if [(d.get("placement"), d.get("mode")) for d in sc] != [("banner", "sheet")]:
+                fail(f"fallback banner tap {sc}")
+            ga = [e for e in page.evaluate(GA_EVENTS) if e["name"] == "shortcut_save_click"]
+            if [(e["params"].get("placement"), e["params"].get("method")) for e in ga] != [("banner", "sheet")]:
+                fail(f"GA shortcut_save_click events {ga}")
 
         # ---------- mobile menu
         page.click("#nav-toggle")
@@ -220,7 +256,146 @@ def main() -> int:
         page.wait_for_load_state("networkidle")
         if "/ko/guides/" not in page.url:
             fail(f"mobile menu navigation -> {page.url}")
+
+        # the menu's add button is the third way into the same fallback guide
+        page.goto(f"http://127.0.0.1:{PORT}/ko/", wait_until="networkidle")
+        page.wait_for_timeout(300)
+        page.click("#nav-toggle")
+        page.wait_for_timeout(200)
+        page.click("#mnav-add")
+        page.wait_for_timeout(350)
+        if not page.is_visible("#add-sheet"):
+            fail("menu shortcut button did not open the guide without a prompt")
+        if page.is_visible("#mnav"):
+            fail("mobile menu stayed open behind the guide")
+        page.click("#add-close")
+        sc = page.evaluate(SHORTCUT_EVENTS)
+        if [(d.get("placement"), d.get("mode")) for d in sc] != [("menu", "sheet")]:
+            fail(f"fallback menu tap {sc}")
+        ga = [e for e in page.evaluate(GA_EVENTS) if e["name"] == "shortcut_save_click"]
+        if [(e["params"].get("placement"), e["params"].get("method")) for e in ga] != [("menu", "sheet")]:
+            fail(f"GA fallback menu shortcut_save_click {ga}")
         sam.close()
+
+        # a desktop browser without a prompt: the header button is the entry and
+        # it opens the same guide
+        dk = browser.new_context(viewport={"width": 1280, "height": 900}, locale="en-US")
+        page = dk.new_page()
+        page.add_init_script(TRACK_CTX)
+        page.goto(f"http://127.0.0.1:{PORT}/en/", wait_until="networkidle")
+        page.wait_for_timeout(5200)
+        if not page.is_visible("#pwa-install-btn"):
+            fail("header shortcut button did not appear on desktop")
+        if page.inner_text("#pwa-banner-install").strip() != "Show me how":
+            fail(f"desktop banner label {page.inner_text('#pwa-banner-install')!r}")
+        page.click("#pwa-install-btn")
+        page.wait_for_timeout(350)
+        if not page.is_visible("#add-sheet"):
+            fail("header shortcut button did not open the guide without a prompt")
+        if page.get_attribute("#add-tabs [data-device=desktop]", "aria-selected") != "true":
+            fail("computer tab not preselected on a desktop UA")
+        page.click("#add-close")
+        page.wait_for_timeout(200)
+        sc = page.evaluate(SHORTCUT_EVENTS)
+        if [(d.get("placement"), d.get("mode")) for d in sc] != [("head", "sheet")]:
+            fail(f"desktop fallback tap {sc}")
+        dk.close()
+
+        # ---------- home-screen shortcut, one-tap half, phone: when the browser
+        # offers beforeinstallprompt, a shortcut tap opens that prompt at once
+        CHROME_UA = ("Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) "
+                     "Chrome/126.0.0.0 Mobile Safari/537.36")
+        one = browser.new_context(viewport={"width": 390, "height": 844}, device_scale_factor=2,
+                                  is_mobile=True, has_touch=True, user_agent=CHROME_UA, locale="ko-KR")
+        page = one.new_page()
+        page.add_init_script(TRACK_CTX)
+        page.goto(f"http://127.0.0.1:{PORT}/ko/", wait_until="networkidle")
+        page.evaluate(FAKE_PROMPT, "dismissed")
+        page.wait_for_timeout(5200)
+        if not page.is_visible("#pwa-banner"):
+            fail("banner did not appear although the browser offers a prompt")
+        if page.inner_text("#pwa-banner-install").strip() != "홈 화면에 추가":
+            fail(f"one-tap banner label {page.inner_text('#pwa-banner-install')!r}")
+        if "버튼을 누르면" not in page.inner_text("#pwa-banner-body"):
+            fail(f"one-tap banner copy {page.inner_text('#pwa-banner-body')!r}")
+        page.click("#pwa-banner-install")
+        page.wait_for_timeout(500)
+        if page.evaluate("window.__prompts.map(p => p.called)") != [1]:
+            fail(f"banner tap did not call prompt(): {page.evaluate('window.__prompts.map(p => p.called)')}")
+        if page.is_visible("#add-sheet"):
+            fail("banner tap opened the guide although a prompt existed")
+        if page.is_visible("#pwa-banner"):
+            fail("banner stayed after its prompt was shown")
+        page.screenshot(path=str(DOWN / "ktripkit-shortcut-prompt-banner.png"))
+
+        # menu button: same one tap, and the prompt is used only once per capture
+        page.evaluate(FAKE_PROMPT, "accepted")
+        page.click("#nav-toggle")
+        page.wait_for_timeout(200)
+        page.click("#mnav-add")
+        page.wait_for_timeout(500)
+        if page.evaluate("window.__prompts.map(p => p.called)") != [1, 1]:
+            fail(f"menu tap did not call prompt(): {page.evaluate('window.__prompts.map(p => p.called)')}")
+        if page.is_visible("#add-sheet"):
+            fail("menu tap opened the guide although a prompt existed")
+        if page.is_visible("#mnav"):
+            fail("mobile menu stayed open after tapping its add button")
+        sc = page.evaluate(SHORTCUT_EVENTS)
+        if [(d.get("placement"), d.get("mode")) for d in sc] != [("banner", "prompt"), ("menu", "prompt")]:
+            fail(f"one-tap shortcut taps {sc}")
+        ga = [e for e in page.evaluate(GA_EVENTS) if e["name"] == "shortcut_save_click"]
+        if [(e["params"].get("placement"), e["params"].get("method")) for e in ga] != [
+                ("banner", "prompt"), ("menu", "prompt")]:
+            fail(f"GA one-tap shortcut_save_click events {ga}")
+        one.close()
+
+        # ---------- one-tap half, desktop: the header button goes straight to the
+        # prompt and retires once the install is accepted
+        one_dk = browser.new_context(viewport={"width": 1280, "height": 900}, user_agent=CHROME_UA,
+                                     locale="en-US")
+        page = one_dk.new_page()
+        page.add_init_script(TRACK_CTX)
+        page.goto(f"http://127.0.0.1:{PORT}/en/", wait_until="networkidle")
+        page.evaluate(FAKE_PROMPT, "accepted")
+        page.wait_for_timeout(5200)
+        if not page.is_visible("#pwa-install-btn"):
+            fail("header shortcut button did not appear although a prompt exists")
+        if page.inner_text("#pwa-banner-install").strip() != "Add to home screen":
+            fail(f"desktop one-tap banner label {page.inner_text('#pwa-banner-install')!r}")
+        page.click("#pwa-install-btn")
+        page.wait_for_timeout(500)
+        if page.evaluate("window.__prompts.map(p => p.called)") != [1]:
+            fail(f"desktop header tap did not call prompt(): {page.evaluate('window.__prompts.map(p => p.called)')}")
+        if page.is_visible("#add-sheet"):
+            fail("desktop header tap opened the guide although a prompt existed")
+        if page.is_visible("#pwa-install-btn") or page.is_visible("#pwa-banner"):
+            fail("shortcut buttons stayed after the install was accepted")
+        one_dk.close()
+
+        # ---------- iOS Safari never gets the prompt: a stray event is not
+        # trusted and the guide opens instead
+        IOS_UA = ("Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 "
+                  "(KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1")
+        ios = browser.new_context(viewport={"width": 390, "height": 844}, device_scale_factor=2,
+                                  is_mobile=True, has_touch=True, user_agent=IOS_UA, locale="en-US")
+        page = ios.new_page()
+        page.add_init_script(TRACK_CTX)
+        page.goto(f"http://127.0.0.1:{PORT}/en/", wait_until="networkidle")
+        page.evaluate(FAKE_PROMPT, "accepted")
+        page.wait_for_timeout(5200)
+        if page.inner_text("#pwa-banner-install").strip() != "Show me how":
+            fail(f"iOS banner label {page.inner_text('#pwa-banner-install')!r} (want Show me how)")
+        page.click("#pwa-banner-install")
+        page.wait_for_timeout(400)
+        if not page.is_visible("#add-sheet"):
+            fail("iOS tap did not open the guide")
+        if page.evaluate("window.__prompts.map(p => p.called)") != [0]:
+            fail("iOS tap used a prompt event it cannot have")
+        if page.get_attribute("#add-tabs [data-device=ios]", "aria-selected") != "true":
+            fail("iPhone tab not preselected on an iPhone UA")
+        page.screenshot(path=str(DOWN / "ktripkit-shortcut-ios-sheet.png"))
+        page.click("#add-close")
+        ios.close()
 
         # ---------- screenshots
         ctx = browser.new_context(viewport={"width": 1280, "height": 900}, locale="en-US")
