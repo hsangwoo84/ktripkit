@@ -745,8 +745,10 @@ C = {
 <p>K-TripKit is a static site. There is no login, no account and no server-side database of visitors.</p>
 <h2>What stays on your device</h2>
 <p>The ticket clock, tax refund calculator, transit calculator and diet card run entirely in your browser. Values you enter are kept in the page's own memory and, when you share, encoded into the URL. They are not sent to us.</p>
-<h2>What is collected</h2>
-<p>Standard web-server logs (IP address, page requested, time) are kept by the hosting provider for security and reliability. No advertising or cross-site tracking scripts are used in the tools.</p>
+<h2>Analytics and ads</h2>
+<p>Every page loads Google Analytics 4 (G-T8WM301EVT), which sets first-party cookies to count visits and to see which pages and tools are used. Values you type into a tool are not sent. Pages also load Google AdSense (ca-pub-2105760660800495), which may set cookies or device identifiers to serve and measure ads; Google and its partners may use them to personalise ads from your activity on other sites. You can switch off personalised ads in <a href="https://adssettings.google.com/" rel="noopener">Google Ad settings</a>, and the tools keep working when scripts are blocked.</p>
+<h2>Server logs</h2>
+<p>Standard web-server logs (IP address, page requested, time) are kept by the hosting provider for security and reliability.</p>
 <h2>Share links</h2>
 <p>A share link contains the values needed to restore a calculation — for example a date, a timezone and a receipt amount. Anyone with the link can see those values. Do not put personal information in the event name field.</p>
 <h2>External links</h2>

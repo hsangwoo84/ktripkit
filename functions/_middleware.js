@@ -20,6 +20,13 @@ export async function onRequest(context) {
   const { request, next } = context;
   const url = new URL(request.url);
 
+  // Canonical host: www.ktripkit.com answers with a 301 to the apex domain.
+  if (url.hostname.startsWith('www.')) {
+    const dest = new URL(url.toString());
+    dest.hostname = url.hostname.slice(4);
+    return Response.redirect(dest.toString(), 301);
+  }
+
   if (url.pathname !== '/') return next();
   if (request.method !== 'GET' && request.method !== 'HEAD') return next();
 

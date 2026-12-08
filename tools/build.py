@@ -50,6 +50,16 @@ CONTENT = {code: deep_merge(RAW[code], ADD_ALL[code]) for code in RAW}
 LANGS = [l[0] for l in data.LANGS]
 LANG_META = {l[0]: {"html": l[1], "native": l[2], "short": l[3], "og": l[4]} for l in data.LANGS}
 BASE = data.BASE_URL
+
+# --- Analytics / ads / indexing identifiers ---------------------------------
+# GA4 web stream "K-TripKit web" (property K-TripKit, https://ktripkit.com)
+GA_ID = "G-T8WM301EVT"
+# Google AdSense publisher (same account as moneycodi.com)
+ADSENSE_CLIENT = "ca-pub-2105760660800495"
+ADSENSE_PUB = "pub-2105760660800495"
+# IndexNow key (32 lowercase hex). src/indexnow.txt is copied to public/<key>.txt
+INDEXNOW_KEY_FILE = SRC / "indexnow.txt"
+
 TOOLS = data.ALL_TOOLS
 GUIDES = data.ALL_GUIDES
 CATEGORIES = data.CATEGORIES
@@ -181,6 +191,28 @@ def breadcrumb_ld(C: dict, lang: str, items) -> dict:
 BASE_T = Template((SRC / "templates" / "base.html").read_text())
 
 
+def head_extra_html() -> str:
+    """GA4 tag plus the AdSense verification script for every page."""
+    parts = []
+    if GA_ID:
+        parts.append(
+            "<!-- Google tag (gtag.js) — GA4 -->\n"
+            f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>\n'
+            "<script>window.dataLayer=window.dataLayer||[];"
+            "function gtag(){dataLayer.push(arguments);}"
+            "gtag('js',new Date());"
+            f"gtag('config','{GA_ID}');</script>")
+    if ADSENSE_CLIENT:
+        parts.append(
+            f'<meta name="google-adsense-account" content="{ADSENSE_CLIENT}">\n'
+            '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
+            f'?client={ADSENSE_CLIENT}" crossorigin="anonymous"></script>')
+    return "\n".join(parts)
+
+
+HEAD_EXTRA = head_extra_html()
+
+
 def layout(C: dict, lang: str, *, title: str, desc: str, body: str, suffix: str,
            page: str, script: str | None = None, jsonld_objs=None, og_type: str = "website") -> str:
     m = LANG_META[lang]
@@ -204,7 +236,7 @@ def layout(C: dict, lang: str, *, title: str, desc: str, body: str, suffix: str,
         html_lang=m["html"], lang=lang, lang_short=m["short"], og_locale=m["og"], page=page,
         title=e(title), desc=e(desc), canonical=url(lang, suffix),
         hreflang=hreflang_block(suffix, lang),
-        og_type=og_type, og_title=e(title), base=BASE,
+        og_type=og_type, og_title=e(title), base=BASE, head_extra=HEAD_EXTRA,
         jsonld=jsonld(jsonld_objs),
         skip=e(C["common"]["skip"]),
         tools_cur=cur["tools"], courses_cur=cur["courses"], guides_cur=cur["guides"], about_cur=cur["about"],
@@ -710,6 +742,7 @@ def root_page() -> str:
         html_lang="en", lang="en", lang_short="EN", og_locale="en_US", page="root",
         title=e(C["root"]["title"]), desc=e(C["root"]["desc"]), canonical=BASE + "/",
         hreflang=alts, og_type="website", og_title=e(C["root"]["title"]), base=BASE,
+        head_extra=HEAD_EXTRA,
         jsonld=jsonld([{"@context": "https://schema.org", "@type": "WebSite", "name": "K-TripKit",
                         "alternateName": "Korea, Unlocked.", "url": BASE + "/",
                         "inLanguage": ["en", "ja", "zh-Hant", "zh-Hans"]}]),
@@ -776,7 +809,7 @@ def write_robots():
 def write_llms():
     lines = ["# K-TripKit", "",
              "> Korea, Unlocked. Free, source-linked tools and guides for visitors to Korea, in English, Japanese,",
-             "> Traditional Chinese, Simplified Chinese and Korean. No login, no ads in the tools, calculations run in the browser.",
+             "> Traditional Chinese, Simplified Chinese and Korean. No login; calculations run in the browser.",
              "", f"Site: {BASE}/", f"Checked: {CHECKED}", "", "## Languages"]
     for code in LANGS:
         lines.append(f"- {LANG_META[code]['native']}: {BASE}/{code}/")
@@ -975,7 +1008,8 @@ def write_404():
     (PUBLIC / "404.html").write_text(BASE_T.substitute(
         html_lang="en", lang="en", lang_short="EN", og_locale="en_US", page="404",
         title="404 — K-TripKit", desc="Page not found.", canonical=BASE + "/404.html",
-        hreflang="", og_type="website", og_title="404 — K-TripKit", base=BASE, jsonld="",
+        hreflang="", og_type="website", og_title="404 — K-TripKit", base=BASE,
+        head_extra=HEAD_EXTRA, jsonld="",
         skip=e(C["common"]["skip"]), tools_cur="", courses_cur="", guides_cur="", about_cur="",
         nav_tools="Tools", nav_courses="Courses", nav_guides="Guides", nav_about="About",
         lang_switch="Language", lang_items=lang_items("/", "en"),
@@ -986,6 +1020,22 @@ def write_404():
         privacy="Privacy", disclaimer=e(C["common"]["disclaimer"]),
         nav_feedback=e(C["common"]["feedback"]),
         foot_tools="", foot_guides="", body=body, scripts=""))
+
+
+def write_ads_txt():
+    """AdSense ads.txt — declares the publisher that is allowed to sell this inventory."""
+    (PUBLIC / "ads.txt").write_text(
+        f"google.com, {ADSENSE_PUB}, DIRECT, f08c47fec0942fa0\n", encoding="utf-8")
+
+
+def write_indexnow_key():
+    """Copy the IndexNow key to /<key>.txt so engines can verify ownership."""
+    if not INDEXNOW_KEY_FILE.exists():
+        raise SystemExit(f"missing IndexNow key file: {INDEXNOW_KEY_FILE}")
+    key = INDEXNOW_KEY_FILE.read_text(encoding="utf-8").strip()
+    if not re.fullmatch(r"[a-f0-9]{32}", key):
+        raise SystemExit(f"IndexNow key must be 32 lowercase hex chars: {key!r}")
+    (PUBLIC / f"{key}.txt").write_text(key + "\n", encoding="utf-8")
 
 
 def copy_assets():
@@ -1034,6 +1084,8 @@ def main(check: bool = False) -> int:
     (PUBLIC / "index.html").write_text(root_page(), encoding="utf-8")
     write_sitemap()
     write_robots()
+    write_ads_txt()
+    write_indexnow_key()
     write_llms()
     write_courses_json()
     write_manifests()

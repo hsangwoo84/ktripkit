@@ -62,6 +62,9 @@
       if (r.ok && r.data && r.data.ok) {
         form.reset();
         statusText(ui.success || 'Thank you.', 'ok');
+        document.dispatchEvent(new CustomEvent('ktk:feedback', {
+          detail: { type: type, result: 'stored' }
+        }));
         return;
       }
       throw r.data || {};
