@@ -53,6 +53,11 @@ Until then the site is fully live on `ktripkit.pages.dev`.
 GA4 property settings: time zone (GMT+09:00) Korea, currency KRW, industry
 Travel, size 1–10, objectives traffic + engagement.
 
+AdSense: the site shows ownership confirmed and **review requested**; the
+Ads.txt column still read "찾을 수 없음" at 17:29 KST because the crawler ran
+before `ads.txt` existed — `https://ktripkit.com/ads.txt` now answers 200
+`text/plain` with the publisher line and is picked up on the next crawl.
+
 ### Custom dimensions (event scope)
 
 Registered in GA4 Admin → Custom definitions:
@@ -83,8 +88,8 @@ analytics layer listens for it. No message text is ever sent to GA.
 | Google Search Console | domain property `sc-domain:ktripkit.com`, verified with the Cloudflare DNS TXT `google-site-verification=yPUBJ4pmC7kWcICIoaNILvCd9-zeABkPf3j7CZVCux4`; `sitemap.xml` submitted (96 URLs); indexing requested for `/en/`, `/ja/`, `/zh-tw/`, `/zh-cn/`, `/ko/` |
 | Bing Webmaster Tools | site `https://ktripkit.com/` imported from Search Console; `sitemap.xml` submitted 2026-12-08 |
 | IndexNow | key **`ecc0b1fc12224cbaf89d3084dabe9228`**, served at `https://ktripkit.com/ecc0b1fc12224cbaf89d3084dabe9228.txt`; 96 URLs pinged 2026-12-08 → Bing `202`, Naver `200` |
-| Naver Search Advisor | not registered — Naver sign-in stopped at the image security check (`보안을 위해 추가 확인을 해주세요`); needs the account holder |
-| Daum 검색등록 | not registered — needs a Kakao/Daum account sign-in |
+| Naver Search Advisor | **not registered** — Naver sign-in stops at the image security check (`보안을 위해 추가 확인을 해주세요` → “구매한 물건은 총 몇 종류입니까?”); needs the account holder, page left open in the browser |
+| Daum 검색등록 | **submitted 2026-12-08** — `K-TripKit`, `http://ktripkit.com`, category 여행, 세계정보 > 여행포털, applicant 한상우 / hsangwoo84@gmail.com; result arrives by email |
 
 IndexNow key lives in `src/indexnow.txt`; `tools/build.py` copies it to
 `public/<key>.txt`. Re-ping after a content change:
