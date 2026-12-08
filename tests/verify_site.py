@@ -463,6 +463,21 @@ def main() -> int:
             err(f"{f.relative_to(PUBLIC)}: stylesheet without cache-busting version")
         if "/assets/js/app.js" in raw and "app.js?v=" not in raw:
             err(f"{f.relative_to(PUBLIC)}: app.js without cache-busting version")
+        if "/assets/js/ga.js" in raw and "ga.js?v=" not in raw:
+            err(f"{f.relative_to(PUBLIC)}: ga.js without cache-busting version")
+
+    # the shipped script URLs must carry the hash of the file that shipped, or
+    # an edge cache keeps serving the old JS after a deploy
+    import hashlib
+    for name in ("app.js", "ga.js"):
+        want_v = hashlib.md5((PUBLIC / "assets" / "js" / name).read_bytes()).hexdigest()[:8]
+        for f in PUBLIC.rglob("*.html"):
+            raw = f.read_text(encoding="utf-8")
+            got = re.findall(rf"/assets/js/{re.escape(name)}\?v=([a-z0-9]+)", raw)
+            if not got:
+                err(f"{f.relative_to(PUBLIC)}: {name} not loaded")
+            elif any(v != want_v for v in got):
+                err(f"{f.relative_to(PUBLIC)}: {name} version {sorted(set(got))} != content hash {want_v}")
 
     # service worker + icons
     sw = (PUBLIC / "sw.js").read_text(encoding="utf-8")
