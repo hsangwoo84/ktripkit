@@ -1,0 +1,59 @@
+{
+  "name": "K-TripKit — Korea, Unlocked.",
+  "short_name": "K-TripKit",
+  "description": "Free tools for Korea: KST ticket countdown, concert venue routes and last trains, Korean allergy cards, tax refund calculator and Climate Card vs T-money.",
+  "lang": "en",
+  "start_url": "/en/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbfaf7",
+  "theme_color": "#0f172a",
+  "categories": [
+    "travel",
+    "utilities",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/assets/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Tax refund calculator",
+      "url": "/en/tools/tax-refund/"
+    },
+    {
+      "name": "Allergy & diet card",
+      "url": "/en/tools/diet-card/"
+    },
+    {
+      "name": "Climate Card vs T-money",
+      "url": "/en/tools/transit-card/"
+    },
+    {
+      "name": "Courses",
+      "url": "/en/courses/"
+    },
+    {
+      "name": "K-POP ticket clock",
+      "url": "/en/tools/ticketing-clock/"
+    }
+  ]
+}

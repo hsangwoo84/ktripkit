@@ -1,0 +1,59 @@
+{
+  "name": "K-TripKit — Korea, Unlocked.",
+  "short_name": "K-TripKit",
+  "description": "韓國旅遊免費工具：KST 售票倒數、場館與末班車、韓文過敏卡、退稅計算、氣候同行卡 vs T-money。",
+  "lang": "zh-Hant",
+  "start_url": "/zh-tw/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbfaf7",
+  "theme_color": "#0f172a",
+  "categories": [
+    "travel",
+    "utilities",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/assets/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "退稅計算",
+      "url": "/zh-tw/tools/tax-refund/"
+    },
+    {
+      "name": "過敏與飲食卡",
+      "url": "/zh-tw/tools/diet-card/"
+    },
+    {
+      "name": "氣候同行卡 vs T-money",
+      "url": "/zh-tw/tools/transit-card/"
+    },
+    {
+      "name": "行程",
+      "url": "/zh-tw/courses/"
+    },
+    {
+      "name": "K-POP 售票時鐘",
+      "url": "/zh-tw/tools/ticketing-clock/"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "ktripkit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "K-TripKit — Korea, Unlocked. Free travel tools and guides in five languages.",
+  "scripts": {
+    "build": "python3 tools/build.py",
+    "test": "python3 tests/test_tools.py && python3 tests/verify_site.py",
+    "test:browser": "python3 tests/browser_test.py",
+    "assets": "python3 tools/make_assets.py",
+    "dev": "python3 -m http.server 8000 --directory public"
+  }
+}

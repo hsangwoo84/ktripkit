@@ -1,0 +1,50 @@
+# K-TripKit
+
+> Korea, Unlocked. Free, source-linked tools and guides for visitors to Korea, in English, Japanese,
+> Traditional Chinese and Simplified Chinese. No login, no ads in the tools, calculations run in the browser.
+
+Site: https://ktripkit.com/
+Checked: 2026-12-08
+
+## Languages
+- English: https://ktripkit.com/en/
+- 日本語: https://ktripkit.com/ja/
+- 繁體中文: https://ktripkit.com/zh-tw/
+- 简体中文: https://ktripkit.com/zh-cn/
+- 한국어: https://ktripkit.com/ko/
+
+## Tools
+- [Tax refund calculator](https://ktripkit.com/en/tools/tax-refund/): Calculate the actual VAT refund for a Korean receipt using Global Tax Free's 2026 bracket table. Minimum ₩15,000, instant-refund limits, and the top-up that pays.
+- [Climate Card vs T-money](https://ktripkit.com/en/tools/transit-card/): Compare Seoul's 2026 Climate Card short-term pass with T-money for 1–7 days. Real fares, the 1 October 2026 scope change, card cost and airport trips included.
+- [Airport transfer](https://ktripkit.com/en/tools/airport-transfer/): Compare AREX train, airport limousine and taxi from Incheon T1/T2 or Gimpo to Myeongdong, Hongdae, Gangnam, Jamsil or Seoul Station — cost, time and last train.
+- [K-POP ticket clock](https://ktripkit.com/en/tools/ticketing-clock/): Convert a Korean ticket open time (KST) to your local time and count down to it live. Checklist for Interpark/NOL, Melon and Yes24 global sales.
+- [Venue & last train](https://ktripkit.com/en/tools/concert-venues/): KSPO DOME, Gocheok Sky Dome, Inspire Arena, Jamsil Indoor Stadium and Seoul World Cup Stadium: nearest station, route from Myeongdong/Hongdae/Gangnam, lockers and last-train times.
+- [Allergy & diet card](https://ktripkit.com/en/tools/diet-card/): Make a full-screen Korean card for shellfish, peanut, pork, beef, dairy, egg or gluten allergies, vegan and halal diets. Copy the Korean text or show it at the restaurant.
+
+## Guides
+- [Olive Young tax refund: the 5-minute version](https://ktripkit.com/en/guides/olive-young-tax-refund/): How to get an instant tax refund at Olive Young in 2026: passport, ₩15,000 minimum, the ₩1,000,000 limit, real refund amounts and the bracket trick.
+- [Money in Korea: the five-minute version](https://ktripkit.com/en/guides/money-payments-korea/): How money works in Korea: cards accepted almost everywhere, no tipping, cash for markets, ATM fees, Kakao Pay limits and the tax-refund difference.
+- [Climate Card vs T-money in 2026](https://ktripkit.com/en/guides/climate-card-vs-tmoney/): Seoul's Climate Card changed on 1 October 2026: the 30-day pass ended and the tourist pass now covers Seoul only. Prices, break-even math and which card to buy.
+- [Why Google Maps fails in Korea](https://ktripkit.com/en/guides/google-maps-korea/): Google Maps still cannot give walking or driving directions in Korea in 2026. Set up Naver Map and Kakao T instead: language settings, taxi payment and the exit-number habit.
+- [Seoul K-POP concert survival guide](https://ktripkit.com/en/guides/seoul-kpop-concert-survival/): How to buy tickets on Korean sites, survive the show day at KSPO DOME or Gocheok, and get home after the encore. Timings, venues and last trains.
+- [When something goes wrong in Korea](https://ktripkit.com/en/guides/korea-essentials-1330/): Korea travel emergencies: 1330 travel hotline, 112 police, 119 ambulance, 1345 immigration, lost items, pharmacies and the five apps to install before you fly.
+
+## Courses
+- [Seoul K-POP day: HYBE to Hongdae to Jamsil](https://ktripkit.com/en/courses/#seoul-kpop-day): Agency HQ, COEX, busking streets, merch and a concert venue at the end — one day across Seoul's K-pop geography.
+- [Half-day palaces: Gyeongbokgung to Cheonggyecheon](https://ktripkit.com/en/courses/#seoul-palace-half): Four hours, one hanok village and a stream walk — the classic first-morning route, no backtracking.
+- [Seoul food day: markets, alleys and Seongsu](https://ktripkit.com/en/courses/#seoul-food-day): Gwangjang for breakfast, Ikseon-dong for lunch, Seongsu cafés, Noryangjin for dinner.
+- [Seoul beauty day: Myeongdong to Seongsu](https://ktripkit.com/en/courses/#seoul-beauty-day): Skincare haul, DDP design, concept stores and a mall finish — with a tax-refund stop built in.
+- [Seoul after dark: Hongdae, Mangwon, Hangang](https://ktripkit.com/en/courses/#seoul-night-half): Street food, a local market and a river park — four hours without palace crowds.
+- [Busan in two days: villages, markets and beaches](https://ktripkit.com/en/courses/#busan-food-2d): Gamcheon, Jagalchi, Gwangalli and Haeundae, with the sky capsule as the finish.
+- [Jeju in three days: beaches, peaks and seafood](https://ktripkit.com/en/courses/#jeju-3d): Hamdeok, Seongsan, Seogwipo market and a tea field — a car or bus loop around the island.
+- [Gyeongju day trip: temples, tombs and Hwangnidan](https://ktripkit.com/en/courses/#gyeongju-palace-day): KTX from Seoul, Bulguksa in the morning, the old capital's tombs at sunset.
+- [Seoul in four days: the first-timer route](https://ktripkit.com/en/courses/#seoul-4day-first): Palaces, K-pop, shopping and the river — one city, four days, no wasted transfers.
+
+## Key facts used
+- Korea tax refund: ₩15,000 minimum per receipt; instant refund under ₩1,000,000 per receipt and ₩5,000,000 per trip; 5–8% back.
+- Seoul subway fare: ₩1,550 by card (2026); bus ₩1,500.
+- Climate Card short-term pass (1/2/3/5/7 days): ₩5,000/8,000/10,000/15,000/20,000; Seoul-only since 1 October 2026.
+- Google Maps has no walking or driving directions in Korea as of December 2026; use Naver Map.
+
+## Contact
+Independent site. No accounts or newsletter.

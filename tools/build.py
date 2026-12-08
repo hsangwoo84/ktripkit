@@ -1,0 +1,1045 @@
+#!/usr/bin/env python3
+"""K-TripKit static site builder.
+
+Four languages, five tools, four guides. Standard library only.
+
+    python3 tools/build.py          # writes public/
+    python3 tools/build.py --check  # parse only
+"""
+from __future__ import annotations
+
+import hashlib
+import html
+import json
+import re
+import shutil
+import sys
+from datetime import datetime, timezone, timedelta
+from pathlib import Path
+from string import Template
+from urllib.parse import quote
+from xml.sax.saxutils import escape as xml_escape
+
+ROOT = Path(__file__).resolve().parent.parent
+SRC = ROOT / "src"
+PUBLIC = ROOT / "public"
+sys.path.insert(0, str(SRC))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import data  # noqa: E402
+from content import en, ja, zh_tw, zh_cn, ko  # noqa: E402
+from content.additions import ADD  # noqa: E402
+from content.additions_zh import ADD_ZH  # noqa: E402
+import widgets  # noqa: E402
+
+RAW = {"en": en.C, "ja": ja.C, "zh-tw": zh_tw.C, "zh-cn": zh_cn.C, "ko": ko.C}
+
+
+def deep_merge(base: dict, extra: dict) -> dict:
+    out = dict(base)
+    for k, v in extra.items():
+        if isinstance(v, dict) and isinstance(out.get(k), dict):
+            out[k] = deep_merge(out[k], v)
+        else:
+            out[k] = v
+    return out
+
+
+ADD_ALL = {"en": ADD["en"], "ja": ADD["ja"], "zh-tw": ADD_ZH["zh-tw"], "zh-cn": ADD_ZH["zh-cn"], "ko": {}}
+CONTENT = {code: deep_merge(RAW[code], ADD_ALL[code]) for code in RAW}
+LANGS = [l[0] for l in data.LANGS]
+LANG_META = {l[0]: {"html": l[1], "native": l[2], "short": l[3], "og": l[4]} for l in data.LANGS}
+BASE = data.BASE_URL
+TOOLS = data.ALL_TOOLS
+GUIDES = data.ALL_GUIDES
+CATEGORIES = data.CATEGORIES
+TOOL_SCRIPT = {
+    "ticketing-clock": "ticketing-clock.js",
+    "concert-venues": "concert-venues.js",
+    "diet-card": "diet-card.js",
+    "tax-refund": "tax-refund.js",
+    "transit-card": "transit-card.js",
+    "airport-transfer": "airport-transfer.js",
+}
+CHECKED = data.CHECKED
+NOW = datetime(2026, 12, 8, 9, 0, tzinfo=timezone(timedelta(hours=9)))
+
+
+# ------------------------------------------------------------------ helpers
+def url(lang: str, suffix: str = "") -> str:
+    return f"{BASE}/{lang}{suffix}"
+
+
+def path(lang: str, suffix: str = "") -> str:
+    return f"/{lang}{suffix}"
+
+
+def e(text: str) -> str:
+    return html.escape(str(text), quote=True)
+
+
+def read_minutes(body: str) -> int:
+    text = re.sub(r"<[^>]+>", " ", body)
+    return max(2, round(len(text) / 480))
+
+
+def asset_v(rel: str) -> str:
+    p = SRC / "assets" / rel
+    return hashlib.md5(p.read_bytes()).hexdigest()[:8] if p.exists() else "0"
+
+
+def hreflang_block(suffix: str, current: str) -> str:
+    out = []
+    for code in LANGS:
+        out.append(f'<link rel="alternate" hreflang="{LANG_META[code]["html"]}" href="{url(code, suffix)}">')
+    out.append(f'<link rel="alternate" hreflang="x-default" href="{url("en", suffix)}">')
+    return "\n".join(out)
+
+
+def lang_items(suffix: str, current: str) -> str:
+    out = []
+    for code in LANGS:
+        m = LANG_META[code]
+        cur = ' aria-current="true"' if code == current else ""
+        out.append(f'<li><a href="{path(code, suffix)}" hreflang="{m["html"]}" lang="{m["html"]}"{cur}>'
+                   f'<span>{m["native"]}</span><span class="lang-code">{m["short"]}</span></a></li>')
+    return "\n          ".join(out)
+
+
+def jsonld(objs) -> str:
+    if not objs:
+        return ""
+    tags = []
+    for o in objs:
+        tags.append('<script type="application/ld+json">' +
+                    json.dumps(o, ensure_ascii=False, separators=(",", ":")) + "</script>")
+    return "\n".join(tags)
+
+
+def crumbs(C: dict, lang: str, section: str, section_label: str, name: str) -> str:
+    return (f'<nav class="crumbs" aria-label="Breadcrumb"><a href="{path(lang)}">{e(C["common"]["home"])}</a>'
+            f'<span aria-hidden="true">/</span><a href="{path(lang, "/" + section + "/")}">{e(section_label)}</a>'
+            f'<span aria-hidden="true">/</span><span aria-current="page">{e(name)}</span></nav>')
+
+
+ICONS = {
+    "clock": '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2"/><path d="M9 2h6"/><path d="M12 2v3"/></svg>',
+    "pin": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>',
+    "card": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 10h18"/><path d="M7 15h4"/></svg>',
+    "receipt": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6"/><path d="M9 12h6"/></svg>',
+    "bus": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="13" rx="2"/><path d="M4 11h16"/><path d="M8 20v-2"/><path d="M16 20v-2"/><circle cx="8.5" cy="14" r=".8"/><circle cx="15.5" cy="14" r=".8"/></svg>',
+    "plane": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l18-7-6 17-3.5-6.5L3 11z"/><path d="M11.5 14.5L21 4"/></svg>',
+}
+TOOL_ICON = {"ticketing-clock": "clock", "concert-venues": "pin", "diet-card": "card",
+             "tax-refund": "receipt", "transit-card": "bus", "airport-transfer": "plane"}
+
+
+def tool_card(C: dict, lang: str, slug: str) -> str:
+    t = C["tools"][slug]
+    return (f'<a class="card tool-card" href="{path(lang, "/tools/" + slug + "/")}">'
+            f'<span class="card-icon icon-{slug}">{ICONS[TOOL_ICON[slug]]}</span>'
+            f'<span class="card-body"><span class="card-name">{e(t["name"])}</span>'
+            f'<span class="card-line">{e(t["oneline"])}</span></span>'
+            f'<span class="card-go" aria-hidden="true">→</span></a>')
+
+
+def guide_card(C: dict, lang: str, slug: str) -> str:
+    g = C["guides"][slug]
+    mins = read_minutes(g["body"])
+    return (f'<a class="card guide-card" href="{path(lang, "/guides/" + slug + "/")}">'
+            f'<span class="card-tag">{e(C["nav"]["guides"])} · {mins} {e(C["common"]["min"])}</span>'
+            f'<span class="card-name">{e(g["name"])}</span>'
+            f'<span class="card-line">{e(g["oneline"])}</span>'
+            f'<span class="card-go" aria-hidden="true">→</span></a>')
+
+
+def tldr(C: dict, lines) -> str:
+    return (f'<aside class="tldr" aria-label="{e(C["common"]["summary_label"])}">'
+            f'<p class="tldr-h"><span class="tldr-dot" aria-hidden="true"></span>{e(C["common"]["summary_label"])}</p>'
+            f'<ol>' + "".join(f"<li>{e(x)}</li>" for x in lines) + "</ol></aside>")
+
+
+def source_list(C: dict, sources) -> str:
+    items = "".join(f'<li><a href="{e(u)}" rel="noopener nofollow" target="_blank">{e(t)}<span class="ext" aria-hidden="true">↗</span></a></li>'
+                    for t, u in sources)
+    return (f'<section class="sources-block"><h2>{e(C["common"]["sources"])}</h2><ul>{items}</ul>'
+            f'<p class="tiny muted">{e(C["common"]["updated"])}</p></section>')
+
+
+def related_block(C: dict, lang: str, slugs) -> str:
+    cards = "".join(tool_card(C, lang, s) if s in TOOLS else guide_card(C, lang, s) for s in slugs if s in C["tools"] or s in C["guides"])
+    return f'<section class="related"><h2>{e(C["common"]["related"])}</h2><div class="grid grid-2">{cards}</div></section>'
+
+
+def breadcrumb_ld(C: dict, lang: str, items) -> dict:
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList",
+            "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u}
+                                for i, (n, u) in enumerate(items)]}
+
+
+# ------------------------------------------------------------------ layout
+BASE_T = Template((SRC / "templates" / "base.html").read_text())
+
+
+def layout(C: dict, lang: str, *, title: str, desc: str, body: str, suffix: str,
+           page: str, script: str | None = None, jsonld_objs=None, og_type: str = "website") -> str:
+    m = LANG_META[lang]
+    nav = C["nav"]
+    foot_tools = "".join(f'<a href="{path(lang, "/tools/" + s + "/")}">{e(C["tools"][s]["name"])}</a>' for s in TOOLS)
+    foot_guides = "".join(f'<a href="{path(lang, "/guides/" + s + "/")}">{e(C["guides"][s]["name"])}</a>' for s in GUIDES)
+    cur = {"tools": "", "courses": "", "guides": "", "about": ""}
+    if page.startswith("tool") or page == "tools":
+        cur["tools"] = ' class="is-cur" aria-current="page"'
+    elif page == "courses":
+        cur["courses"] = ' class="is-cur" aria-current="page"'
+    elif page.startswith("guide") or page == "guides":
+        cur["guides"] = ' class="is-cur" aria-current="page"'
+    elif page in ("about", "privacy"):
+        cur["about"] = ' class="is-cur" aria-current="page"'
+    script_tag = ""
+    if script:
+        script_tag = f'<script src="/assets/js/{script}?v={asset_v("js/" + script)}" defer></script>'
+    pwa = C["common"]["pwa"]
+    return BASE_T.substitute(
+        html_lang=m["html"], lang=lang, lang_short=m["short"], og_locale=m["og"], page=page,
+        title=e(title), desc=e(desc), canonical=url(lang, suffix),
+        hreflang=hreflang_block(suffix, lang),
+        og_type=og_type, og_title=e(title), base=BASE,
+        jsonld=jsonld(jsonld_objs),
+        skip=e(C["common"]["skip"]),
+        tools_cur=cur["tools"], courses_cur=cur["courses"], guides_cur=cur["guides"], about_cur=cur["about"],
+        nav_tools=e(nav["tools"]), nav_courses=e(nav["courses"]), nav_guides=e(nav["guides"]), nav_about=e(nav["about"]),
+        lang_switch=e(C["common"]["lang_switch"]), lang_items=lang_items(suffix, lang),
+        pwa_install=e(pwa["install"]), pwa_title=e(pwa["title"]), pwa_body=e(pwa["body"]),
+        pwa_later=e(pwa["later"]), pwa_ios=e(pwa["ios"]),
+        footer_note=e(C["common"]["footer_note"]), updated=e(C["common"]["updated"]),
+        privacy=e(C["common"]["privacy"]), disclaimer=e(C["common"]["disclaimer"]),
+        nav_feedback=e(C["common"]["feedback"]),
+        foot_tools=foot_tools, foot_guides=foot_guides, body=body, scripts=script_tag,
+    )
+
+
+# ------------------------------------------------------------------ pages
+def quick_tile(C: dict, lang: str, slug: str) -> str:
+    t = C["tools"][slug]
+    return (f'<a class="tile" href="{path(lang, "/tools/" + slug + "/")}">'
+            f'<span class="tile-icon icon-{slug}">{ICONS[TOOL_ICON[slug]]}</span>'
+            f'<b>{e(t["name"])}</b><span class="tile-line">{e(t["oneline"])}</span></a>')
+
+
+def course_meta(C: dict, c: dict) -> list[str]:
+    co = C["courses"]
+    mins = sum(st[4] for st in c["stops"])
+    return [co["duration"][c["days"]], co["region"][c["region"]], co["theme"][c["theme"]],
+            co["stops"].replace("{n}", str(len(c["stops"]))),
+            co["total"].replace("{h}", f"{mins / 60:.1f}")]
+
+
+def course_card(C: dict, lang: str, c: dict) -> str:
+    co = C["courses"]
+    item = co["items"][c["id"]]
+    hay = " ".join([item["title"], item["summary"], co["region"][c["region"]], co["theme"][c["theme"]]] +
+                   [st[0] + " " + st[1] + " " + st[2] for st in c["stops"]]).lower()
+    stops = ""
+    for i, (en, ko, st, line, mins) in enumerate(c["stops"], 1):
+        LINE_LABEL = {"SB": "Suin–Bundang", "AREX": "AREX"}
+        line_txt = co["line"].replace("{n}", line) if line.isdigit() else LINE_LABEL.get(line, line)
+        meta = e(st) + (" · " + e(line_txt) if line_txt else "") + " · " + str(mins) + " " + e(co["min"])
+        stops += (f'<li><span class="stop-n" aria-hidden="true">{i}</span>'
+                  f'<div class="stop-body"><b>{e(ko)}</b><span class="stop-en">{e(en)}</span>'
+                  f'<span class="stop-meta">{meta}</span></div>'
+                  f'<a class="stop-map" href="https://map.naver.com/p/search/{quote(ko)}" target="_blank" '
+                  f'rel="noopener" aria-label="Naver Map: {e(ko)}">↗</a></li>')
+    meta = "".join(f'<span>{e(x)}</span>' for x in course_meta(C, c))
+    sponsor = data.sponsors_for(c["region"], c["theme"], "mid")
+    sp = ""
+    if sponsor:
+        sp = render_sponsor(C, sponsor[0], mid=True)
+    return f'''<article class="course-card" data-course="{c["id"]}" data-days="{c["days"]}"
+  data-region="{c["region"]}" data-theme="{c["theme"]}" data-search="{e(hay)}">
+  <div class="course-top">
+    <div>
+      <h3>{e(item["title"])}</h3>
+      <p class="course-sum">{e(item["summary"])}</p>
+    </div>
+    <div class="course-meta">{meta}</div>
+  </div>
+  <details class="course-route">
+    <summary class="course-toggle"><span class="when-closed">{e(co["view"])}</span><span class="when-open">{e(co["hide"])}</span></summary>
+    <ol class="stop-list">{stops}</ol>
+    <p class="course-tip">{e(co["map_tip"])}</p>
+  </details>
+</article>'''
+
+
+def render_sponsor(C: dict, sp: dict, mid: bool = False) -> str:
+    """Only called when an enabled sponsor matches. Never renders a placeholder."""
+    lang = C["lang"]
+    title = sp.get("title", {}).get(lang) or sp.get("title", {}).get("en", "")
+    benefit = sp.get("benefit", {}).get(lang) or sp.get("benefit", {}).get("en", "")
+    label = C["common"]["sponsor"]
+    return (f'<aside class="sponsor-card{" sponsor-mid" if mid else ""}" aria-label="{e(label["sponsored"])}">'
+            f'<p class="sponsor-badge">{e(sp.get("badge", "Partner Pick"))} · <span>{e(label["sponsored"])}</span></p>'
+            f'<p class="sponsor-title">{e(title)}</p><p class="sponsor-benefit">{e(benefit)}</p>'
+            f'<a class="btn btn-ghost btn-sm" href="{e(sp.get("url", "#"))}" target="_blank" rel="sponsored noopener">'
+            f'{e(title)} ↗</a><p class="tiny muted">{e(label["note"])}</p></aside>')
+
+
+def course_teaser(C: dict, lang: str) -> str:
+    picks = ["seoul-kpop-day", "seoul-palace-half", "busan-food-2d"]
+    cards = "".join(course_card(C, lang, next(c for c in data.COURSES if c["id"] == pid)) for pid in picks)
+    h = C["home"]
+    return f"""
+<section class="sec sec-alt">
+  <div class="wrap">
+    <header class="sec-head"><h2>{e(h['courses_title'])}</h2><p>{e(h['courses_sub'])}</p></header>
+    <div class="course-list course-list-teaser">{cards}</div>
+    <div class="btnrow"><a class="btn btn-primary" href="{path(lang, "/courses/")}">{e(h['courses_cta'])}</a></div>
+  </div>
+</section>
+"""
+
+
+def home_page(C: dict, lang: str) -> str:
+    h = C["home"]
+    tiles = "".join(quick_tile(C, lang, s) for s in TOOLS)
+    cats = ""
+    for cat in CATEGORIES:
+        info = C["categories"][cat["id"]]
+        cards = "".join(tool_card(C, lang, s) for s in cat["tools"])
+        cards += "".join(guide_card(C, lang, s) for s in cat["guides"])
+        cats += (f'<div class="cat-block"><div class="cat-head"><h3>{e(info["name"])}</h3>'
+                 f'<p>{e(info["desc"])}</p></div><div class="grid grid-2">{cards}</div></div>')
+    guides = "".join(guide_card(C, lang, s) for s in GUIDES)
+    body = f"""
+<section class="intro">
+  <div class="wrap intro-grid">
+    <div class="intro-copy">
+      <p class="kicker">Korea travel toolkit <span class="kicker-sep">·</span> <span class="kicker-date">{e(C['common']['updated'])}</span></p>
+      <h1 class="display">{e(h['h1'])}</h1>
+      <p class="intro-sub"><b>{e(h['h1_local'])}</b> {e(h['lede'])}</p>
+      <div class="intro-actions">
+        <a class="btn btn-primary" href="{path(lang, "/tools/ticketing-clock/")}">{e(h['cta_primary'])}</a>
+        <a class="btn btn-link" href="{path(lang, "/courses/")}">{e(h['cta_courses'])} <span aria-hidden="true">→</span></a>
+      </div>
+      <p class="meta-line">{e(h['meta_line'])}</p>
+    </div>
+    <aside class="start-aside" aria-label="{e(h['start_title'])}">
+      <p class="aside-head">{e(h['start_title'])}</p>
+      <a class="aside-row" href="{path(lang, "/tools/ticketing-clock/")}">
+        <span class="aside-num">01</span>
+        <span class="aside-body"><b>{e(h['start_1_title'])}</b><em>{e(h['start_1_body'])}</em></span>
+      </a>
+      <a class="aside-row" href="{path(lang, "/tools/concert-venues/")}">
+        <span class="aside-num">02</span>
+        <span class="aside-body"><b>{e(h['start_2_title'])}</b><em>{e(h['start_2_body'])}</em></span>
+      </a>
+      <a class="aside-row" href="{path(lang, "/tools/tax-refund/")}">
+        <span class="aside-num">03</span>
+        <span class="aside-body"><b>{e(h['start_3_title'])}</b><em>{e(h['start_3_body'])}</em></span>
+      </a>
+    </aside>
+  </div>
+  <div class="wrap facts-wrap">
+    <ul class="facts">
+      <li><b>{e(h['stat2'])}</b><span>{e(h['stat2_sub'])}</span></li>
+      <li><b>₩15,000</b><span>{e(h['fact_refund_label'])}</span></li>
+      <li><b>{e(h['stat3'])}</b><span>{e(h['stat3_sub'])}</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec quick-sec">
+  <div class="wrap">
+    <header class="sec-head sec-head-sm"><h2>{e(h['quick_title'])}</h2><p>{e(h['quick_sub'])}</p></header>
+    <div class="quick-grid">{tiles}</div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <header class="sec-head"><h2>{e(h['tools_title'])}</h2><p>{e(h['tools_sub'])}</p></header>
+    <div class="cat-list">{cats}</div>
+  </div>
+</section>
+
+{course_teaser(C, lang)}
+
+<section class="sec">
+  <div class="wrap">
+    <header class="sec-head"><h2>{e(h['guides_title'])}</h2><p>{e(h['guides_sub'])}</p></header>
+    <div class="grid grid-2">{guides}</div>
+    <div class="btnrow"><a class="btn btn-ghost" href="{path(lang, "/guides/")}">{e(C['common']['all_guides'])}</a></div>
+  </div>
+</section>
+
+<section class="sec sec-alt">
+  <div class="wrap why">
+    <header class="sec-head"><h2>{e(h['why_title'])}</h2><p>{e(h['why_body'])}</p></header>
+    <div class="grid grid-3">
+      <div class="why-item"><h3>{e(h['why_1_title'])}</h3><p>{e(h['why_1_body'])}</p></div>
+      <div class="why-item"><h3>{e(h['why_2_title'])}</h3><p>{e(h['why_2_body'])}</p></div>
+      <div class="why-item"><h3>{e(h['why_3_title'])}</h3><p>{e(h['why_3_body'])}</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec feedback-band">
+  <div class="wrap fb-band">
+    <div><h2>{e(C['feedback']['cta_home'])}</h2><p>{e(C['feedback']['lede'])}</p></div>
+    <a class="btn btn-primary" href="{path(lang, "/feedback/")}">{e(C['common']['feedback'])}</a>
+  </div>
+</section>
+"""
+    ld = [
+        {"@context": "https://schema.org", "@type": "WebSite", "name": "K-TripKit",
+         "alternateName": "Korea, Unlocked.", "url": BASE + "/", "inLanguage": LANG_META[lang]["html"],
+         "description": h["desc"]},
+        {"@context": "https://schema.org", "@type": "Organization", "name": "K-TripKit",
+         "url": BASE + "/", "logo": BASE + "/assets/img/icon-512.png",
+         "slogan": "Korea, Unlocked."},
+    ]
+    return layout(C, lang, title=h["title"], desc=h["desc"], body=body, suffix="/", page="home",
+                  script="courses.js", jsonld_objs=ld)
+
+
+def tools_index(C: dict, lang: str) -> str:
+    t = C["tools_index"]
+    blocks = ""
+    for cat in CATEGORIES:
+        info = C["categories"][cat["id"]]
+        cards = "".join(tool_card(C, lang, s) for s in cat["tools"])
+        cards += "".join(guide_card(C, lang, s) for s in cat["guides"])
+        blocks += (f'<section class="cat-block"><div class="cat-head"><h2>{e(info["name"])}</h2>'
+                   f'<p>{e(info["desc"])}</p></div><div class="grid grid-2">{cards}</div></section>')
+    body = f"""
+<div class="wrap page">
+  {crumbs(C, lang, "tools", C['nav']['tools'], t['h1'])}
+  <header class="page-head">
+    <p class="kicker">K-TripKit · {e(C['nav']['tools'])}</p>
+    <h1>{e(t['h1'])}</h1>
+    <p class="lede">{e(t['lede'])}</p>
+    {tldr(C, C['home']['categories_summary'])}
+  </header>
+  <div class="cat-list">{blocks}</div>
+</div>
+"""
+    ld = [breadcrumb_ld(C, lang, [(C["common"]["home"], url(lang, "/")),
+                                  (C["nav"]["tools"], url(lang, "/tools/"))]),
+          {"@context": "https://schema.org", "@type": "CollectionPage", "name": t["h1"], "url": url(lang, "/tools/"),
+           "inLanguage": LANG_META[lang]["html"], "description": t["desc"]}]
+    return layout(C, lang, title=t["title"], desc=t["desc"], body=body, suffix="/tools/", page="tools", jsonld_objs=ld)
+
+
+def guides_index(C: dict, lang: str) -> str:
+    t = C["guides_index"]
+    cards = "".join(guide_card(C, lang, s) for s in GUIDES)
+    body = f"""
+<div class="wrap page">
+  {crumbs(C, lang, "guides", C['nav']['guides'], t['h1'])}
+  <header class="page-head">
+    <p class="kicker">K-TripKit · {e(C['nav']['guides'])}</p>
+    <h1>{e(t['h1'])}</h1>
+    <p class="lede">{e(t['lede'])}</p>
+  </header>
+  <div class="grid grid-2">{cards}</div>
+</div>
+"""
+    ld = [breadcrumb_ld(C, lang, [(C["common"]["home"], url(lang, "/")),
+                                  (C["nav"]["guides"], url(lang, "/guides/"))]),
+          {"@context": "https://schema.org", "@type": "CollectionPage", "name": t["h1"], "url": url(lang, "/guides/"),
+           "inLanguage": LANG_META[lang]["html"], "description": t["desc"]}]
+    return layout(C, lang, title=t["title"], desc=t["desc"], body=body, suffix="/guides/", page="guides", jsonld_objs=ld)
+
+
+def courses_page(C: dict, lang: str) -> str:
+    co = C["courses"]
+    cards = "".join(course_card(C, lang, c) for c in data.COURSES)
+    def chips(group, options):
+        out = [f'<button class="chip" type="button" data-filter="{group}" data-value="">{e(co["filters"]["all"])}</button>']
+        for key, label in options.items():
+            out.append(f'<button class="chip" type="button" data-filter="{group}" data-value="{key}">{e(label)}</button>')
+        return "".join(out)
+    body = f"""
+<div class="wrap page">
+  {crumbs(C, lang, "courses", C['nav']['courses'], co['h1'])}
+  <header class="page-head">
+    <p class="kicker">K-TripKit · {e(C['nav']['courses'])}</p>
+    <h1>{e(co['h1'])}</h1>
+    <p class="lede">{e(co['lede'])}</p>
+  </header>
+  <div class="course-finder">
+    <div class="filter-row">
+      <span class="flabel">{e(co['filters']['duration'])}</span>
+      <div class="chips" data-group="days">{chips('days', co['duration'])}</div>
+    </div>
+    <div class="filter-row">
+      <span class="flabel">{e(co['filters']['region'])}</span>
+      <div class="chips" data-group="region">{chips('region', co['region'])}</div>
+    </div>
+    <div class="filter-row">
+      <span class="flabel">{e(co['filters']['theme'])}</span>
+      <div class="chips" data-group="theme">{chips('theme', co['theme'])}</div>
+    </div>
+    <div class="search-row">
+      <label class="field"><span class="flabel">{e(co['filters']['search'])}</span>
+        <input id="course-search" type="search" placeholder="{e(co['filters']['search_ph'])}" autocomplete="off"></label>
+      <button class="btn btn-ghost btn-sm" type="button" id="course-reset">{e(co['filters']['reset'])}</button>
+    </div>
+    <p class="course-count" id="course-count" aria-live="polite">{e(co['results'].replace('{n}', str(len(data.COURSES))))}</p>
+  </div>
+  <div class="course-list" id="course-list">{cards}</div>
+  <p class="empty-note" id="course-empty" hidden>{e(co['no_results'])}</p>
+  <p class="tiny muted course-url-note">{e(co['saved'])}</p>
+</div>
+<script type="application/json" id="page-i18n">{json.dumps({"lang": lang, "common": {"share_copied": C["common"]["share_copied"]}, "ui": co}, ensure_ascii=False).replace('</', '<\\/')}</script>
+"""
+    ld = [breadcrumb_ld(C, lang, [(C["common"]["home"], url(lang, "/")),
+                                  (C["nav"]["courses"], url(lang, "/courses/"))]),
+          {"@context": "https://schema.org", "@type": "CollectionPage", "name": co["h1"], "url": url(lang, "/courses/"),
+           "inLanguage": LANG_META[lang]["html"], "description": co["desc"],
+           "mainEntity": {"@type": "ItemList", "numberOfItems": len(data.COURSES),
+                          "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": co["items"][c["id"]]["title"],
+                                               "url": url(lang, "/courses/") + "#" + c["id"]}
+                                              for i, c in enumerate(data.COURSES)]}}]
+    return layout(C, lang, title=co["title"], desc=co["desc"], body=body, suffix="/courses/", page="courses",
+                  script="courses.js", jsonld_objs=ld)
+
+
+def tool_page(C: dict, lang: str, slug: str) -> str:
+    t = C["tools"][slug]
+    ui = t["ui"]
+    how = "".join(f'<li><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b in t["how"])
+    faq = "".join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in t["faq"])
+    widget = widgets.build_widget(slug, C, lang)
+    i18n = {"lang": lang, "common": {"share": C["common"]["share"], "copy": C["common"]["copy"],
+                                     "copied": C["common"]["copied"], "share_copied": C["common"]["share_copied"]},
+            "ui": ui}
+    body = f"""
+<div class="wrap page page-tool">
+  {crumbs(C, lang, "tools", C['nav']['tools'], t['name'])}
+  <header class="page-head">
+    <p class="kicker">K-TripKit · {e(C['nav']['tools'])}</p>
+    <h1>{e(t['h1'])}</h1>
+    <p class="lede">{e(t['lede'])}</p>
+    {tldr(C, t['summary'])}
+  </header>
+  <div class="tool-slot">{widget}</div>
+  <section class="prose">
+    <h2>{e(C['common']['how_to'])}</h2>
+    <ol class="steps">{how}</ol>
+  </section>
+  <section class="prose faq-block">
+    <h2>{e(C['common']['faq'])}</h2>
+    {faq}
+  </section>
+  {related_block(C, lang, t['related'])}
+  {source_list(C, t['sources'])}
+  <p class="disclaimer">{e(C['common']['disclaimer'])}</p>
+</div>
+<script type="application/json" id="page-i18n">{json.dumps(i18n, ensure_ascii=False).replace('</', '<\\/')}</script>
+"""
+    ld = [breadcrumb_ld(C, lang, [(C["common"]["home"], url(lang, "/")), (C["nav"]["tools"], url(lang, "/tools/")),
+                                  (t["name"], url(lang, "/tools/" + slug + "/"))]),
+          {"@context": "https://schema.org", "@type": "WebApplication",
+           "name": t["name"], "url": url(lang, "/tools/" + slug + "/"),
+           "description": t["desc"], "applicationCategory": "TravelApplication",
+           "operatingSystem": "Any (web browser)", "browserRequirements": "Requires JavaScript",
+           "inLanguage": LANG_META[lang]["html"],
+           "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
+           "isPartOf": {"@type": "WebSite", "name": "K-TripKit", "url": BASE + "/"}},
+          {"@context": "https://schema.org", "@type": "FAQPage",
+           "mainEntity": [{"@type": "Question", "name": q,
+                           "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in t["faq"]]}]
+    return layout(C, lang, title=t["title"], desc=t["desc"], body=body,
+                  suffix=f"/tools/{slug}/", page="tool", script=TOOL_SCRIPT[slug], jsonld_objs=ld)
+
+
+def guide_page(C: dict, lang: str, slug: str) -> str:
+    g = C["guides"][slug]
+    # each guide links back to the tool that does the work
+    GUIDE_TOOLS = {
+        "olive-young-tax-refund": ["tax-refund"],
+        "google-maps-korea": ["concert-venues"],
+        "climate-card-vs-tmoney": ["transit-card"],
+        "seoul-kpop-concert-survival": ["ticketing-clock", "concert-venues"],
+    }
+    cta = "".join(
+        (tool_card(C, lang, s) if s in TOOLS else guide_card(C, lang, s))
+        for s in GUIDE_TOOLS.get(slug, []))
+    i18n = {"lang": lang, "common": {"share": C["common"]["share"], "copy": C["common"]["copy"],
+                                     "copied": C["common"]["copied"], "share_copied": C["common"]["share_copied"]}}
+    body = f"""
+<div class="wrap page page-guide">
+  {crumbs(C, lang, "guides", C['nav']['guides'], g['name'])}
+  <article>
+    <header class="page-head">
+      <p class="kicker">K-TripKit · {e(C['nav']['guides'])} · {read_minutes(g['body'])} {e(C['common']['min'])}</p>
+      <h1>{e(g['h1'])}</h1>
+      <p class="lede">{e(g['lede'])}</p>
+      {tldr(C, g['summary'])}
+    </header>
+    <div class="prose article">
+      {g['body']}
+    </div>
+    <div class="share-row">
+      <button class="btn btn-ghost btn-sm" type="button" data-copy-url>{e(C['common']['share'])}</button>
+      <span class="tiny muted" id="copy-note" role="status"></span>
+    </div>
+    <section class="tool-cta">
+      <h2>{e(C['common']['tool_cta'])}</h2>
+      <div class="grid grid-2">{cta}</div>
+    </section>
+    {source_list(C, g['sources'])}
+    <p class="disclaimer">{e(C['common']['disclaimer'])}</p>
+  </article>
+</div>
+<script type="application/json" id="page-i18n">{json.dumps(i18n, ensure_ascii=False).replace('</', '<\\/')}</script>
+"""
+    ld = [breadcrumb_ld(C, lang, [(C["common"]["home"], url(lang, "/")), (C["nav"]["guides"], url(lang, "/guides/")),
+                                  (g["name"], url(lang, "/guides/" + slug + "/"))]),
+          {"@context": "https://schema.org", "@type": "Article",
+           "headline": g["h1"], "description": g["desc"],
+           "inLanguage": LANG_META[lang]["html"],
+           "datePublished": "2026-12-08", "dateModified": "2026-12-08",
+           "mainEntityOfPage": {"@type": "WebPage", "@id": url(lang, "/guides/" + slug + "/")},
+           "author": {"@type": "Organization", "name": "K-TripKit", "url": BASE + "/"},
+           "publisher": {"@type": "Organization", "name": "K-TripKit", "logo": {"@type": "ImageObject", "url": BASE + "/assets/img/icon-512.png"}}}]
+    return layout(C, lang, title=g["title"], desc=g["desc"], body=body,
+                  suffix=f"/guides/{slug}/", page="guide", jsonld_objs=ld)
+
+
+def feedback_page(C: dict, lang: str) -> str:
+    f = C["feedback"]
+    native = LANG_META[lang]["native"]
+    types = "".join(
+        f'<label class="chk chk-radio"><input type="radio" name="fb-type" value="{k}"{" checked" if k == "tool" else ""}>'
+        f'<span class="chk-box" aria-hidden="true"></span><span class="chk-text"><b>{e(v)}</b></span></label>'
+        for k, v in f["types"].items())
+    body = f"""
+<div class="wrap page page-narrow">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{path(lang)}">{e(C['common']['home'])}</a><span aria-hidden="true">/</span><span aria-current="page">{e(C['common']['feedback'])}</span></nav>
+  <header class="page-head">
+    <p class="kicker">K-TripKit · {e(C['common']['feedback'])}</p>
+    <h1>{e(f['h1'])}</h1>
+    <p class="lede">{e(f['lede'])}</p>
+  </header>
+  <form class="feedback-form" id="feedback-form" novalidate>
+    <fieldset class="fb-fieldset">
+      <legend class="flabel">{e(f['type'])}</legend>
+      <div class="chk-grid chk-grid-4">{types}</div>
+    </fieldset>
+    <label class="field">
+      <span class="flabel">{e(f['message'])}</span>
+      <textarea id="fb-message" name="message" rows="7" minlength="10" maxlength="4000" required placeholder="{e(f['message_ph'])}"></textarea>
+    </label>
+    <label class="field">
+      <span class="flabel">{e(f['email'])}</span>
+      <input id="fb-email" name="email" type="email" autocomplete="email" maxlength="120" placeholder="you@example.com">
+      <span class="tiny muted">{e(f['email_hint'])}</span>
+    </label>
+    <div class="fb-hp" aria-hidden="true">
+      <label>Website<input id="fb-website" name="website" type="text" tabindex="-1" autocomplete="off"></label>
+    </div>
+    <input type="hidden" id="fb-lang" name="lang" value="{lang}">
+    <div class="btnrow">
+      <button class="btn btn-primary" type="submit" id="fb-submit">{e(f['submit'])}</button>
+    </div>
+    <p class="form-status" id="fb-status" role="status" aria-live="polite"></p>
+    <p class="tiny muted">{e(f['email_alt'])} <a href="mailto:hsangwoo84@gmail.com">hsangwoo84@gmail.com</a></p>
+    <p class="tiny muted">{e(f['privacy'])}</p>
+  </form>
+</div>
+<script type="application/json" id="page-i18n">{json.dumps({"lang": lang, "common": {"share_copied": C["common"]["share_copied"]}, "ui": f}, ensure_ascii=False).replace('</', '<\\/')}</script>
+"""
+    ld = [breadcrumb_ld(C, lang, [(C["common"]["home"], url(lang, "/")),
+                                  (C["common"]["feedback"], url(lang, "/feedback/"))]),
+          {"@context": "https://schema.org", "@type": "ContactPage", "name": f["h1"], "url": url(lang, "/feedback/"),
+           "inLanguage": LANG_META[lang]["html"], "description": f["desc"]}]
+    return layout(C, lang, title=f["title"], desc=f["desc"], body=body, suffix="/feedback/", page="feedback",
+                  script="feedback.js", jsonld_objs=ld)
+
+
+def plain_page(C: dict, lang: str, key: str) -> str:
+    p = C[key]
+    body = f"""
+<div class="wrap page">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{path(lang)}">{e(C['common']['home'])}</a><span aria-hidden="true">/</span><span aria-current="page">{e(p['h1'])}</span></nav>
+  <header class="page-head"><h1>{e(p['h1'])}</h1></header>
+  <div class="prose article">{p['body']}</div>
+</div>
+"""
+    ld = [breadcrumb_ld(C, lang, [(C["common"]["home"], url(lang, "/")), (p["h1"], url(lang, "/" + key + "/"))]),
+          {"@context": "https://schema.org", "@type": "WebPage", "name": p["h1"], "url": url(lang, "/" + key + "/"),
+           "inLanguage": LANG_META[lang]["html"], "description": p["desc"]}]
+    return layout(C, lang, title=p["title"], desc=p["desc"], body=body, suffix=f"/{key}/", page=key, jsonld_objs=ld)
+
+
+def root_page() -> str:
+    C = CONTENT["en"]
+    cards = ""
+    for code in LANGS:
+        m = LANG_META[code]
+        c = CONTENT[code]
+        cards += (f'<a class="lang-card" href="/{code}/" hreflang="{m["html"]}" lang="{m["html"]}">'
+                  f'<span class="lang-native">{e(m["native"])}</span>'
+                  f'<span class="lang-line">{e(c["root"]["lede"])}</span>'
+                  f'<span class="card-go" aria-hidden="true">→</span></a>')
+    body = f"""
+<section class="intro root-intro">
+  <div class="wrap">
+    <p class="kicker">K-TripKit · Korea, Unlocked.</p>
+    <h1 class="display">Korea, Unlocked.</h1>
+    <p class="intro-sub">Korea travel tools and guides, in your language.</p>
+    <p class="lede">{e(C['root']['lede'])}</p>
+    <div class="grid grid-2 lang-grid">{cards}</div>
+    <p class="meta-line">{e(C['root']['note'])}</p>
+  </div>
+</section>
+"""
+    # Root uses the English chrome but its own hreflang set.
+    body = body
+    nav = C["nav"]
+    foot_tools = "".join(f'<a href="/en/tools/{s}/">{e(C["tools"][s]["name"])}</a>' for s in TOOLS)
+    foot_guides = "".join(f'<a href="/en/guides/{s}/">{e(C["guides"][s]["name"])}</a>' for s in GUIDES)
+    alts = "\n".join(f'<link rel="alternate" hreflang="{LANG_META[c]["html"]}" href="{BASE}/{c}/">' for c in LANGS)
+    alts += f'\n<link rel="alternate" hreflang="x-default" href="{BASE}/">'
+    pwa = C["common"]["pwa"]
+    return BASE_T.substitute(
+        html_lang="en", lang="en", lang_short="EN", og_locale="en_US", page="root",
+        title=e(C["root"]["title"]), desc=e(C["root"]["desc"]), canonical=BASE + "/",
+        hreflang=alts, og_type="website", og_title=e(C["root"]["title"]), base=BASE,
+        jsonld=jsonld([{"@context": "https://schema.org", "@type": "WebSite", "name": "K-TripKit",
+                        "alternateName": "Korea, Unlocked.", "url": BASE + "/",
+                        "inLanguage": ["en", "ja", "zh-Hant", "zh-Hans"]}]),
+        skip=e(C["common"]["skip"]), tools_cur="", courses_cur="", guides_cur="", about_cur="",
+        nav_tools=e(nav["tools"]), nav_courses=e(nav["courses"]), nav_guides=e(nav["guides"]), nav_about=e(nav["about"]),
+        lang_switch=e(C["common"]["lang_switch"]), lang_items=lang_items("/", "en"),
+        pwa_install=e(pwa["install"]), pwa_title=e(pwa["title"]), pwa_body=e(pwa["body"]),
+        pwa_later=e(pwa["later"]), pwa_ios=e(pwa["ios"]),
+        footer_note=e(C["common"]["footer_note"]), updated=e(C["common"]["updated"]),
+        privacy=e(C["common"]["privacy"]), disclaimer=e(C["common"]["disclaimer"]),
+        nav_feedback=e(C["common"]["feedback"]),
+        foot_tools=foot_tools, foot_guides=foot_guides, body=body,
+        scripts="",
+    )
+
+
+# ------------------------------------------------------------------ outputs
+def page_list():
+    out = []
+    for lang in LANGS:
+        out.append((lang, "/", "home"))
+        out.append((lang, "/tools/", "tools"))
+        out.append((lang, "/courses/", "courses"))
+        out.append((lang, "/guides/", "guides"))
+        for s in TOOLS:
+            out.append((lang, f"/tools/{s}/", "tool"))
+        for s in GUIDES:
+            out.append((lang, f"/guides/{s}/", "guide"))
+        out.append((lang, "/feedback/", "feedback"))
+        out.append((lang, "/about/", "about"))
+        out.append((lang, "/privacy/", "privacy"))
+    return out
+
+
+def write_sitemap():
+    rows = []
+    for lang, suffix, kind in page_list():
+        loc = url(lang, suffix)
+        links = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{LANG_META[c]["html"]}" href="{url(c, suffix)}"/>' for c in LANGS)
+        links += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{url("en", suffix)}"/>'
+        pri = "1.0" if suffix == "/" else ("0.9" if kind in ("tool", "guide") else "0.7")
+        rows.append(f'  <url>\n    <loc>{loc}</loc>\n    <lastmod>{CHECKED}</lastmod>'
+                    f'\n    <changefreq>monthly</changefreq>\n    <priority>{pri}</priority>{links}\n  </url>')
+    root_links = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{LANG_META[c]["html"]}" href="{BASE}/{c}/"/>' for c in LANGS)
+    rows.insert(0, f'  <url>\n    <loc>{BASE}/</loc>\n    <lastmod>{CHECKED}</lastmod>\n    <changefreq>monthly</changefreq>'
+                   f'\n    <priority>1.0</priority>{root_links}\n  </url>')
+    xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+           'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(rows) + "\n</urlset>\n")
+    (PUBLIC / "sitemap.xml").write_text(xml)
+
+
+def write_robots():
+    (PUBLIC / "robots.txt").write_text(
+        "User-agent: *\nAllow: /\n\n"
+        "User-agent: GPTBot\nAllow: /\n\n"
+        "User-agent: OAI-SearchBot\nAllow: /\n\n"
+        "User-agent: PerplexityBot\nAllow: /\n\n"
+        f"Sitemap: {BASE}/sitemap.xml\n")
+
+
+def write_llms():
+    lines = ["# K-TripKit", "",
+             "> Korea, Unlocked. Free, source-linked tools and guides for visitors to Korea, in English, Japanese,",
+             "> Traditional Chinese and Simplified Chinese. No login, no ads in the tools, calculations run in the browser.",
+             "", f"Site: {BASE}/", f"Checked: {CHECKED}", "", "## Languages"]
+    for code in LANGS:
+        lines.append(f"- {LANG_META[code]['native']}: {BASE}/{code}/")
+    lines += ["", "## Tools"]
+    for s in TOOLS:
+        t = CONTENT["en"]["tools"][s]
+        lines.append(f"- [{t['name']}]({BASE}/en/tools/{s}/): {t['desc']}")
+    lines += ["", "## Guides"]
+    for s in GUIDES:
+        g = CONTENT["en"]["guides"][s]
+        lines.append(f"- [{g['h1']}]({BASE}/en/guides/{s}/): {g['desc']}")
+    lines += ["", "## Courses"]
+    for c in data.COURSES:
+        item = CONTENT["en"]["courses"]["items"][c["id"]]
+        lines.append(f"- [{item['title']}]({BASE}/en/courses/#{c['id']}): {item['summary']}")
+    lines += ["", "## Key facts used",
+              "- Korea tax refund: ₩15,000 minimum per receipt; instant refund under ₩1,000,000 per receipt and ₩5,000,000 per trip; 5–8% back.",
+              "- Seoul subway fare: ₩1,550 by card (2026); bus ₩1,500.",
+              "- Climate Card short-term pass (1/2/3/5/7 days): ₩5,000/8,000/10,000/15,000/20,000; Seoul-only since 1 October 2026.",
+              "- Google Maps has no walking or driving directions in Korea as of December 2026; use Naver Map.",
+              "", "## Contact", "Independent site. No accounts or newsletter."]
+    (PUBLIC / "llms.txt").write_text("\n".join(lines) + "\n")
+
+    def strip(h):
+        txt = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", h, flags=re.S)
+        txt = re.sub(r"<br\s*/?>", "\n", txt)
+        txt = re.sub(r"</(p|li|tr|h2|h3|div|ol|ul|table)>", "\n", txt)
+        txt = re.sub(r"<[^>]+>", " ", txt)
+        txt = html.unescape(txt)
+        txt = re.sub(r"[ \t]+", " ", txt)
+        txt = re.sub(r"\n\s*\n+", "\n\n", txt)
+        return txt.strip()
+
+    full = ["# K-TripKit — Korea, Unlocked.", "", "Full text of the site's tools, guides and courses (English).", ""]
+    for s in TOOLS:
+        t = CONTENT["en"]["tools"][s]
+        full += [f"## Tool: {t['name']}", t["desc"], "", "Summary:", *[f"- {x}" for x in t["summary"]], "",
+                 "FAQ:", *[f"Q: {q}\nA: {a}" for q, a in t["faq"]], ""]
+    for s in GUIDES:
+        g = CONTENT["en"]["guides"][s]
+        full += [f"## Guide: {g['h1']}", g["desc"], "", strip(g["body"]), ""]
+    full += ["## Courses", ""]
+    for c in data.COURSES:
+        item = CONTENT["en"]["courses"]["items"][c["id"]]
+        stops = "; ".join(f"{st[1]} ({st[2]}, {st[4]} min)" for st in c["stops"])
+        full += [f"### {item['title']}", item["summary"], f"Stops: {stops}", ""]
+    (PUBLIC / "llms-full.txt").write_text("\n".join(full) + "\n")
+
+
+def write_courses_json():
+    """Public data for the course finder and for future partners.
+
+    Disabled sponsor drafts are filtered out so nothing unused ships.
+    """
+    regions = CONTENT["en"]["courses"]["region"]
+    themes = CONTENT["en"]["courses"]["theme"]
+    payload = {
+        "site": "K-TripKit",
+        "checked": CHECKED,
+        "language": "en",
+        "languages": LANGS,
+        "courses": [
+            {
+                "id": c["id"],
+                "title": CONTENT["en"]["courses"]["items"][c["id"]]["title"],
+                "summary": CONTENT["en"]["courses"]["items"][c["id"]]["summary"],
+                "days": c["days"],
+                "region": c["region"],
+                "regionName": regions[c["region"]],
+                "theme": c["theme"],
+                "themeName": themes[c["theme"]],
+                "stops": [
+                    {"name_en": st[0], "name_ko": st[1], "station": st[2], "line": st[3], "minutes": st[4]}
+                    for st in c["stops"]
+                ],
+                "sponsors": [
+                    {"id": sp["id"], "badge": sp.get("badge", ""), "title": sp.get("title", {}).get("en", ""),
+                     "benefit": sp.get("benefit", {}).get("en", ""), "url": sp.get("url", ""),
+                     "placement": sp.get("placement", "end")}
+                    for sp in data.SPONSORS
+                    if sp.get("enabled") and sp.get("region") == c["region"] and sp.get("theme") == c["theme"]
+                ],
+            }
+            for c in data.COURSES
+        ],
+    }
+    (PUBLIC / "data").mkdir(exist_ok=True)
+    (PUBLIC / "data" / "courses.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2))
+
+
+def write_manifests():
+    icon = lambda n: f"/assets/img/icon-{n}.png"
+    for lang in LANGS:
+        C = CONTENT[lang]
+        m = {
+            "name": "K-TripKit — Korea, Unlocked.",
+            "short_name": "K-TripKit",
+            "description": C["home"]["desc"],
+            "lang": LANG_META[lang]["html"],
+            "start_url": f"/{lang}/",
+            "scope": "/",
+            "display": "standalone",
+            "orientation": "portrait",
+            "background_color": "#fbfaf7",
+            "theme_color": "#0f172a",
+            "categories": ["travel", "utilities", "productivity"],
+            "icons": [
+                {"src": icon(192), "sizes": "192x192", "type": "image/png", "purpose": "any"},
+                {"src": icon(512), "sizes": "512x512", "type": "image/png", "purpose": "any"},
+                {"src": icon(512), "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+            ],
+            "shortcuts": [
+                {"name": C["tools"]["tax-refund"]["name"], "url": f"/{lang}/tools/tax-refund/"},
+                {"name": C["tools"]["diet-card"]["name"], "url": f"/{lang}/tools/diet-card/"},
+                {"name": C["tools"]["transit-card"]["name"], "url": f"/{lang}/tools/transit-card/"},
+                {"name": C["nav"]["courses"], "url": f"/{lang}/courses/"},
+                {"name": C["tools"]["ticketing-clock"]["name"], "url": f"/{lang}/tools/ticketing-clock/"},
+            ],
+        }
+        (PUBLIC / lang).mkdir(parents=True, exist_ok=True)
+        (PUBLIC / lang / "manifest.webmanifest").write_text(json.dumps(m, ensure_ascii=False, indent=2))
+
+
+def write_sw():
+    core = ["/", "/en/", "/assets/css/style.css",
+            "/assets/js/app.js", "/assets/js/ticketing-clock.js", "/assets/js/concert-venues.js",
+            "/assets/js/diet-card.js", "/assets/js/tax-refund.js", "/assets/js/transit-card.js",
+            "/assets/img/icon-192.png", "/assets/img/icon.svg", "/en/manifest.webmanifest"]
+    version = hashlib.md5(("".join(sorted(core)) + CHECKED).encode()).hexdigest()[:10]
+    js = f"""/* K-TripKit service worker — offline shell for the tools. */
+const V = 'ktk-{version}';
+const CORE = {json.dumps(core)};
+self.addEventListener('install', (e) => {{
+  e.waitUntil(caches.open(V).then((c) => c.addAll(CORE)).catch(() => null).then(() => self.skipWaiting()));
+}});
+self.addEventListener('activate', (e) => {{
+  e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== V).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
+}});
+self.addEventListener('fetch', (e) => {{
+  const req = e.request;
+  if (req.method !== 'GET') return;
+  const u = new URL(req.url);
+  if (u.origin !== location.origin) return;
+  if (req.mode === 'navigate') {{
+    e.respondWith(fetch(req).then((r) => {{
+      const copy = r.clone();
+      caches.open(V).then((c) => c.put(req, copy));
+      return r;
+    }}).catch(() => caches.match(req).then((r) => r || caches.match('/en/'))));
+    return;
+  }}
+  e.respondWith(caches.match(req).then((hit) => hit || fetch(req).then((r) => {{
+    if (r.ok && (u.pathname.startsWith('/assets/'))) {{
+      const copy = r.clone();
+      caches.open(V).then((c) => c.put(req, copy));
+    }}
+    return r;
+  }})));
+}});
+"""
+    (PUBLIC / "sw.js").write_text(js)
+
+
+def write_headers():
+    (PUBLIC / "_headers").write_text(
+        "/*\n"
+        "  X-Content-Type-Options: nosniff\n"
+        "  Referrer-Policy: strict-origin-when-cross-origin\n"
+        "  X-Frame-Options: SAMEORIGIN\n"
+        "  Permissions-Policy: geolocation=(), microphone=(), camera=()\n"
+        "\n"
+        "/assets/*\n"
+        "  Cache-Control: public, max-age=31536000, immutable\n"
+        "\n"
+        "/sw.js\n"
+        "  Cache-Control: no-cache\n"
+        "\n"
+        "/*.xml\n"
+        "  Cache-Control: public, max-age=3600\n"
+        "\n"
+        "/*.txt\n"
+        "  Cache-Control: public, max-age=3600\n")
+
+
+def write_404():
+    C = CONTENT["en"]
+    body = """
+<div class="wrap page">
+  <header class="page-head"><p class="kicker">404</p><h1>This page took a wrong exit.</h1>
+  <p class="lede">The link may be old. Try the tools or pick your language.</p>
+  <div class="btnrow btn-wrap"><a class="btn btn-primary" href="/en/tools/">All tools</a>
+  <a class="btn btn-ghost" href="/">Languages</a></div></header>
+</div>
+"""
+    pwa = C["common"]["pwa"]
+    (PUBLIC / "404.html").write_text(BASE_T.substitute(
+        html_lang="en", lang="en", lang_short="EN", og_locale="en_US", page="404",
+        title="404 — K-TripKit", desc="Page not found.", canonical=BASE + "/404.html",
+        hreflang="", og_type="website", og_title="404 — K-TripKit", base=BASE, jsonld="",
+        skip=e(C["common"]["skip"]), tools_cur="", courses_cur="", guides_cur="", about_cur="",
+        nav_tools="Tools", nav_courses="Courses", nav_guides="Guides", nav_about="About",
+        lang_switch="Language", lang_items=lang_items("/", "en"),
+        pwa_install=e(pwa["install"]), pwa_title=e(pwa["title"]), pwa_body=e(pwa["body"]),
+        pwa_later=e(pwa["later"]), pwa_ios=e(pwa["ios"]),
+        footer_note=e(C["common"]["footer_note"]), updated=e(C["common"]["updated"]),
+        privacy="Privacy", disclaimer=e(C["common"]["disclaimer"]),
+        nav_feedback=e(C["common"]["feedback"]),
+        foot_tools="", foot_guides="", body=body, scripts=""))
+
+
+def copy_assets():
+    dst = PUBLIC / "assets"
+    if dst.exists():
+        shutil.rmtree(dst)
+    shutil.copytree(SRC / "assets", dst)
+
+
+def main(check: bool = False) -> int:
+    if check:
+        print("parse ok:", len(CONTENT), "languages,", len(TOOLS), "tools,", len(GUIDES), "guides")
+        return 0
+    if PUBLIC.exists():
+        shutil.rmtree(PUBLIC)
+    PUBLIC.mkdir(parents=True)
+    copy_assets()
+    for lang in LANGS:
+        C = CONTENT[lang]
+        for suffix, kind in (("/", "home"), ("/tools/", "tools"), ("/courses/", "courses"),
+                             ("/guides/", "guides"), ("/feedback/", "feedback"),
+                             ("/about/", "about"), ("/privacy/", "privacy")):
+            out = PUBLIC / lang / suffix.strip("/")
+            out.mkdir(parents=True, exist_ok=True)
+            if kind == "home":
+                page = home_page(C, lang)
+            elif kind == "tools":
+                page = tools_index(C, lang)
+            elif kind == "courses":
+                page = courses_page(C, lang)
+            elif kind == "guides":
+                page = guides_index(C, lang)
+            elif kind == "feedback":
+                page = feedback_page(C, lang)
+            else:
+                page = plain_page(C, lang, kind)
+            (out / "index.html").write_text(page, encoding="utf-8")
+        for s in TOOLS:
+            out = PUBLIC / lang / "tools" / s
+            out.mkdir(parents=True, exist_ok=True)
+            (out / "index.html").write_text(tool_page(C, lang, s), encoding="utf-8")
+        for s in GUIDES:
+            out = PUBLIC / lang / "guides" / s
+            out.mkdir(parents=True, exist_ok=True)
+            (out / "index.html").write_text(guide_page(C, lang, s), encoding="utf-8")
+    (PUBLIC / "index.html").write_text(root_page(), encoding="utf-8")
+    write_sitemap()
+    write_robots()
+    write_llms()
+    write_courses_json()
+    write_manifests()
+    write_sw()
+    write_headers()
+    write_404()
+    pages = len(list(PUBLIC.rglob("*.html")))
+    print(f"built {pages} html pages, {len(list(PUBLIC.rglob('*')))} files")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main("--check" in sys.argv))

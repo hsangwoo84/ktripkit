@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="$html_lang" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>$title</title>
+<meta name="description" content="$desc">
+<link rel="canonical" href="$canonical">
+$hreflang
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:site_name" content="K-TripKit">
+<meta property="og:type" content="$og_type">
+<meta property="og:title" content="$og_title">
+<meta property="og:description" content="$desc">
+<meta property="og:url" content="$canonical">
+<meta property="og:locale" content="$og_locale">
+<meta property="og:image" content="$base/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="K-TripKit — Korea, Unlocked.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="$og_title">
+<meta name="twitter:description" content="$desc">
+<meta name="twitter:image" content="$base/assets/img/og.png">
+<meta name="theme-color" content="#0f172a">
+<link rel="manifest" href="/$lang/manifest.webmanifest">
+<link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/icon-180.png">
+<link rel="stylesheet" href="/assets/css/style.css">
+$jsonld
+</head>
+<body data-lang="$lang" data-page="$page">
+<a class="skip" href="#main">$skip</a>
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="/$lang/" aria-label="K-TripKit">
+      <span class="brand-mark" aria-hidden="true"><span>K</span></span>
+      <span class="brand-text">
+        <span class="brand-name">K-TripKit</span>
+        <span class="brand-tag">Korea, Unlocked.</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="/$lang/tools/"$tools_cur>$nav_tools</a>
+      <a href="/$lang/courses/"$courses_cur>$nav_courses</a>
+      <a href="/$lang/guides/"$guides_cur>$nav_guides</a>
+      <a href="/$lang/about/"$about_cur>$nav_about</a>
+    </nav>
+    <div class="head-act">
+      <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>$pwa_install</button>
+      <details class="lang" id="lang-menu">
+        <summary aria-label="$lang_switch"><span class="lang-cur">$lang_short</span><span class="caret" aria-hidden="true">▾</span></summary>
+        <ul class="lang-list">
+          $lang_items
+        </ul>
+      </details>
+    </div>
+  </div>
+</header>
+<main id="main">
+$body
+</main>
+<footer class="site-foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <p class="foot-name">K-TripKit <span class="foot-slogan">Korea, Unlocked.</span></p>
+      <p class="foot-note">$footer_note</p>
+      <p class="foot-checked">$updated</p>
+    </div>
+    <div class="foot-col">
+      <p class="foot-h">$nav_tools</p>
+      $foot_tools
+    </div>
+    <div class="foot-col">
+      <p class="foot-h">$nav_guides</p>
+      $foot_guides
+    </div>
+    <div class="foot-col">
+      <p class="foot-h">$nav_about</p>
+      <a href="/$lang/about/">$nav_about</a>
+      <a href="/$lang/feedback/">$nav_feedback</a>
+      <a href="/$lang/privacy/">$privacy</a>
+    </div>
+  </div>
+  <div class="foot-base">
+    <p>$disclaimer</p>
+    <p class="foot-copy">© 2026 K-TripKit · ktripkit.com</p>
+  </div>
+</footer>
+<div class="pwa-banner" id="pwa-banner" hidden>
+  <div class="pwa-in">
+    <div class="pwa-icon" aria-hidden="true">K</div>
+    <div class="pwa-copy">
+      <p class="pwa-title">$pwa_title</p>
+      <p class="pwa-body">$pwa_body</p>
+    </div>
+    <div class="pwa-act">
+      <button class="btn btn-primary btn-sm" type="button" id="pwa-banner-install">$pwa_install</button>
+      <button class="btn btn-ghost btn-sm" type="button" id="pwa-banner-later">$pwa_later</button>
+    </div>
+  </div>
+</div>
+<div class="ios-sheet" id="ios-sheet" hidden>
+  <div class="ios-card" role="dialog" aria-modal="true" aria-labelledby="ios-title">
+    <p id="ios-title" class="ios-title">$pwa_title</p>
+    <p class="ios-body">$pwa_ios</p>
+    <button class="btn btn-primary" type="button" id="ios-close">$pwa_later</button>
+  </div>
+</div>
+<script src="/assets/js/app.js" defer></script>
+$scripts
+</body>
+</html>

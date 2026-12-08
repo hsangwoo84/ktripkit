@@ -1,0 +1,558 @@
+# K-TripKit — Korea, Unlocked.
+
+Full text of the site's tools, guides and courses (English).
+
+## Tool: Tax refund calculator
+Calculate the actual VAT refund for a Korean receipt using Global Tax Free's 2026 bracket table. Minimum ₩15,000, instant-refund limits, and the top-up that pays.
+
+Summary:
+- Minimum ₩15,000 per receipt; receipts cannot be combined.
+- Refunds are 3–8% in fixed brackets — ₩29,999 and ₩15,000 both return ₩1,000.
+- Instant refund: under ₩1,000,000 per receipt, ₩5,000,000 per trip.
+
+FAQ:
+Q: Why is the refund not 10%?
+A: The 10% VAT is already inside the price, so it is 9.1% of what you paid. The refund operator also keeps a fee.
+Q: Can I combine receipts?
+A: No. The minimum and the bracket apply per transaction. If you are buying several items in one store, pay once.
+Q: Do I need my passport?
+A: Yes, the physical passport. Instant refunds are reported to Korea Customs against your passport number.
+
+## Tool: Climate Card vs T-money
+Compare Seoul's 2026 Climate Card short-term pass with T-money for 1–7 days. Real fares, the 1 October 2026 scope change, card cost and airport trips included.
+
+Summary:
+- Climate Card passes: 1 day ₩5,000 to 7 days ₩20,000, plus ₩3,000 for the card.
+- It covers Seoul only since 1 October 2026 — not Gyeonggi, Incheon or the airport train.
+- Under 3 rides a day, T-money is usually cheaper.
+
+FAQ:
+Q: Did the 30-day Climate Card disappear?
+A: For new buyers, yes: the 30-day prepaid and postpaid cards ended on 1 October 2026. Residents moved to a refund-style pass; visitors use the 1/2/3/5/7-day passes.
+Q: Does it cover Gyeonggi or Incheon?
+A: No. Since 1 October 2026 it covers Seoul-licensed buses and Seoul subway sections only. You may get off at Incheon Airport T1/T2, but not board there.
+Q: Can I use it for the airport express?
+A: No. The direct AREX train and the all-stop train both charge separately. The Climate Card only lets you exit at the airport stations.
+
+## Tool: Airport transfer
+Compare AREX train, airport limousine and taxi from Incheon T1/T2 or Gimpo to Myeongdong, Hongdae, Gangnam, Jamsil or Seoul Station — cost, time and last train.
+
+Summary:
+- AREX all-stop to Seoul Station is ₩4,750 from T1 and ₩5,350 from T2, 59–66 minutes — the cheapest reliable option.
+- The last all-stop train leaves T1 at 23:38 and T2 at 23:32; after that it is a taxi or night bus.
+- A taxi to Gangnam is ₩75,000–90,000 and 75 minutes; the airport bus is ≈₩17,000 and slower but easier with bags.
+
+FAQ:
+Q: Is the airport express worth it?
+A: Only if you are going to Seoul Station and value 16 minutes: ₩13,000 versus ₩4,750. It does not stop at Hongdae or Gimpo Airport.
+Q: Can I use a Climate Card from the airport?
+A: No. You can only exit at Incheon Airport T1/T2 with it, not board. Pay the AREX fare separately.
+Q: How late do airport buses run?
+A: Most limousine routes stop around 22:00. After that, use the train if it is still running, then a taxi.
+Q: How much is a taxi to Seoul?
+A: ₩55,000–95,000 depending on the area, including tolls; a jumbo taxi for 5+ people costs more.
+
+## Tool: K-POP ticket clock
+Convert a Korean ticket open time (KST) to your local time and count down to it live. Checklist for Interpark/NOL, Melon and Yes24 global sales.
+
+Summary:
+- Korean sales open in KST — convert it before sale day, not during the queue.
+- Log in 10 minutes early; queue position is assigned when you join.
+- Keep two backup seat sections and a second card ready.
+
+FAQ:
+Q: Is the sale time really in KST?
+A: Yes for Korean ticketing sites — Interpark/NOL, Melon Ticket, Yes24 and Ticketlink all publish in KST. Global pages sometimes show your local time; check the label next to the clock.
+Q: What time should I log in?
+A: Ten minutes early. Queues usually open a few minutes before the hour and position is assigned the moment you join.
+Q: Does the countdown work offline?
+A: Once the page has loaded, yes. The timezone list comes from your browser, not a server.
+
+## Tool: Venue & last train
+KSPO DOME, Gocheok Sky Dome, Inspire Arena, Jamsil Indoor Stadium and Seoul World Cup Stadium: nearest station, route from Myeongdong/Hongdae/Gangnam, lockers and last-train times.
+
+Summary:
+- Weekend last trains leave 45–60 minutes earlier than weekday ones.
+- Inspire Arena is beside Incheon Airport, not Seoul; its last shuttle is 23:30.
+- Know your station exit before the show — that is the slowest 10 minutes.
+
+FAQ:
+Q: Which venue is hardest to leave?
+A: Inspire Arena. It is beside Incheon Airport, not Seoul, and the free shuttle goes only to Terminal 2 — whose last Seoul-bound train leaves at 23:32, before the last shuttle arrives.
+Q: Is there a subway after midnight?
+A: On weekdays some lines run past midnight; on weekends most stop before 00:00. The numbers above are the last departures, not the last arrivals.
+Q: Can I bring a bag?
+A: Bag rules depend on the promoter. Small bags are usually fine; large luggage and tripods are not. Use station lockers before the show.
+
+## Tool: Allergy & diet card
+Make a full-screen Korean card for shellfish, peanut, pork, beef, dairy, egg or gluten allergies, vegan and halal diets. Copy the Korean text or show it at the restaurant.
+
+Summary:
+- Tick the ingredient, then show the full-screen Korean card before ordering.
+- The card names the ingredient and asks for a clean utensil.
+- For a severe allergy, carry medication — no card can guarantee a kitchen.
+
+FAQ:
+Q: Will staff understand?
+A: The card is written in plain Korean used in restaurants. It asks whether the ingredient is present and whether a separate utensil can be used.
+Q: Is this safe for a severe allergy?
+A: No card can guarantee a kitchen. It reduces the risk; it does not remove it. For anaphylaxis, carry medication and eat where you can verify the kitchen.
+Q: Does it work for halal?
+A: It states halal-only, no pork and no alcohol, and that meat must be halal-certified. Korean BBQ places often cannot meet this; look for certified restaurants.
+
+## Guide: Olive Young tax refund: the 5-minute version
+How to get an instant tax refund at Olive Young in 2026: passport, ₩15,000 minimum, the ₩1,000,000 limit, real refund amounts and the bracket trick.
+
+The short answer
+
+ Minimum ₩15,000 per receipt , tax included. Two ₩9,000 receipts get nothing.
+
+ Under ₩1,000,000 per receipt for an instant refund at the till; ₩5,000,000 total per trip .
+
+ 5–8% back , not 10%. The exact figure comes from the operator's bracket table.
+
+ Bring the physical passport. A photo on your phone does not work.
+
+ Use a staffed till , not the self-checkout kiosk.
+
+ Olive Young is the easiest place in Korea to test the tax-refund system, because most tourist-area branches do it at the register. The rules are national; the refund table belongs to the operator printed on your slip — usually Global Tax Free or Global Blue.
+
+ What you actually get back
+
+ A ₩100,000 basket returns ₩7,000, which is 7.0%. A ₩120,000 basket also returns ₩7,000 — 5.8%. The table is a staircase, not a percentage, so the amount jumps at fixed points.
+
+ One receipt Refund Share of price 
+
+ ₩15,000–29,999 ₩1,000 3.3–6.7% 
+
+ ₩30,000–49,999 ₩2,000 4.0–6.7% 
+
+ ₩50,000–74,999 ₩3,000 4.0–6.0% 
+
+ ₩75,000–99,999 ₩5,000 5.0–6.7% 
+
+ ₩100,000–124,999 ₩7,000 5.6–7.0% 
+
+ ₩200,000–224,999 ₩12,000 5.3–6.0% 
+
+ ₩500,000–549,999 ₩35,000 6.4–7.0% 
+
+ ₩1,000,000 and up No instant refund — see the airport route below 
+
+ At the counter, in order
+
+ Choose a staffed till. Self-checkout kiosks cannot check a passport, and Olive Young's own global coupon is not valid there either.
+
+ Say "tax refund" and hand over your passport before the cashier scans anything. The store reports the sale to Korea Customs electronically.
+
+ Pay the reduced price. There is no airport step for an instant refund.
+
+ Keep the receipt until you leave Korea. Customs can ask for it.
+
+ Leave within three months with the goods — that is the condition of the refund.
+
+ The bracket trick that actually pays
+
+ Because the refund is fixed inside each band, the last won before a boundary is the worst deal. Spend ₩29,999 and you get ₩1,000; spend ₩30,000 and you get ₩2,000. The useful cliffs are ₩30,000, ₩75,000 and ₩100,000.
+
+ If you are already buying a ₩95,000 basket and there is a ₩5,000 sheet mask you would use anyway, adding it takes you to ₩100,000 and the refund from ₩5,000 to ₩7,000. That is a real ₩2,000 back. Do not invent purchases to cross a line — the gain is only a few thousand won.
+
+ If your basket is ₩1,000,000 or more
+
+ Exactly ₩1,000,000 does not qualify for an instant refund; the rule is under ₩1,000,000 per receipt. Pay in full, ask for the refund document, and claim it at a downtown refund desk or at the airport. At the airport the order is: check in and get the customs stamp first if the refund is ₩75,000 or more, then go to the refund counter after security. Goods may need to be shown.
+
+ Five ways people lose the refund
+
+ Self-checkout. No passport check, no refund.
+
+ A passport photo. The store must see the physical booklet.
+
+ Splitting items across receipts to stay under a limit. Each receipt is judged separately and stores can lose their licence for doing it deliberately.
+
+ Opening the products before customs has seen them, on the airport route.
+
+ Forgetting the ₩5,000,000 trip cap. It counts every store, not just Olive Young.
+
+ Olive Young-specific notes
+
+ Not every branch offers the service. On the store page in the Olive Young app, look for 택스리펀드 (즉시환급) — instant refund — as opposed to plain 택스리펀드. Tourist branches in Myeongdong, Gangnam, Hongdae and Incheon Airport T1 almost always have it; neighbourhood branches may only issue the airport voucher.
+
+ Sanitary goods, shopping bags and dried fruit are excluded at some branches, so the refundable total can be lower than your basket. Olive Young's own global coupons and the tax refund can usually be combined, but the coupon is applied first and the refund is calculated on what you actually pay.
+
+ Rules checked 8 December 2026 against VisitKorea and Korea Customs Service guidance. Refund operators publish their own tables; your slip is the final word.
+
+## Guide: Money in Korea: the five-minute version
+How money works in Korea: cards accepted almost everywhere, no tipping, cash for markets, ATM fees, Kakao Pay limits and the tax-refund difference.
+
+The short answer
+
+ Cards: foreign Visa and Mastercard work almost everywhere. Amex is less reliable.
+
+ Cash: keep ₩50,000–100,000 for markets, small restaurants and some taxis.
+
+ Tipping: not expected. A 10% service charge may already be on the bill.
+
+ Pay in KRW — never accept "pay in your home currency" at a terminal.
+
+ Cards, cash and where each fails
+
+ Seoul runs on cards: convenience stores, cafés, subway ticket machines and most taxis accept them. The exceptions are the places you most want cash: Gwangjang Market stalls, tiny noodle shops, some village buses and the odd taxi with a broken reader.
+
+ Foreign-issued cards sometimes fail on Korean online checkout pages, not in shops. If a ticket site rejects your card, try another card or PayPal; do not assume your bank blocked it.
+
+ Tipping and service charges
+
+ Nobody expects a tip in Korea. Restaurants, taxis and hotels do not add one. A few upscale restaurants add a 10% service charge to the bill, and some tourist-area places include it quietly — read the receipt. Rounding up a taxi fare is optional and unusual.
+
+ The currency trap at the terminal
+
+ Some card terminals offer to charge you in your home currency ("EUR 62.10" instead of "₩92,000"). That is dynamic currency conversion, and the rate is usually 3–5% worse. Choose KRW every time. The same applies at ATMs.
+
+ Getting cash and what it costs
+
+ ATMs at Incheon Airport and in convenience stores accept foreign cards; look for the "Global" or "Foreign card" label. Korean banks charge roughly ₩3,000–4,000 per withdrawal plus your own bank's fee, so take larger amounts less often. Money changers in Myeongdong and at the airport are competitive for USD, JPY and CNY; exchanging at your hotel is convenient but usually worse.
+
+ Payment apps
+
+ Kakao Pay and Naver Pay generally need a Korean bank account or Korean card, so most visitors cannot use them. Apple Pay works where the terminal supports it, but many small shops still swipe. Your physical card is the reliable option.
+
+ What things cost (2026)
+
+ Item Typical price 
+
+ Subway ride ₩1,550 
+
+ City bus ₩1,500 
+
+ Coffee ₩4,500–6,500 
+
+ Simple meal ₩9,000–15,000 
+
+ Convenience-store lunch ₩5,000–8,000 
+
+ Taxi base fare (Seoul) ₩4,800 
+
+ Airport train to Seoul Station ₩4,750 
+
+ Tax refund is not tax-free
+
+ Duty-free shops sell without the tax up front. Tax-refund shops charge the tax and give 5–8% back at the counter or airport, with a ₩15,000 minimum per receipt. They are different systems — do not expect both on the same purchase.
+
+ Three habits that save money
+
+ Use T-money or a Climate Card instead of single-ride tickets: ₩100 cheaper per ride and transfers are free.
+
+ Pay once per store when shopping for a tax refund: the ₩15,000 minimum is per receipt.
+
+ Check the taxi meter at the start. Night surcharge applies roughly 22:00–04:00.
+
+ Prices and card acceptance checked 8 December 2026 against operator and VisitKorea guidance. Bank fees vary — check your own card terms.
+
+## Guide: Climate Card vs T-money in 2026
+Seoul's Climate Card changed on 1 October 2026: the 30-day pass ended and the tourist pass now covers Seoul only. Prices, break-even math and which card to buy.
+
+The short answer
+
+ 1–2 days: T-money, unless you ride 4+ times a day.
+
+ 3 days: the ₩10,000 pass breaks even at about 6–7 rides total.
+
+ 5–7 days: the pass usually wins; the 7-day pass is ₩20,000 for unlimited rides.
+
+ Any trip to Gyeonggi, Incheon or the airport train: keep T-money too.
+
+ What changed on 1 October 2026
+
+ Seoul ended the 30-day prepaid and postpaid Climate Card on 30 September 2026. Residents moved to a new refund-style pass (기후동행패스) from 1 September. Visitors still have the short-term pass : 1, 2, 3, 5 and 7 days.
+
+ The bigger change is the map. Since 1 October 2026 the short-term pass covers Seoul-licensed buses and Seoul subway sections only . You can ride to Incheon Airport T1/T2 and exit there, but you cannot board there. Shinbundang Line, GTX, out-of-Seoul subway, wide-area and airport buses are excluded. If you ride past the boundary, staff charge the full fare from where you boarded.
+
+ Prices
+
+ Pass Price Break-even at ₩1,550/ride 
+
+ 1 day ₩5,000 4 rides 
+
+ 2 days ₩8,000 6 rides 
+
+ 3 days ₩10,000 7 rides 
+
+ 5 days ₩15,000 10 rides 
+
+ 7 days ₩20,000 13 rides 
+
+ Add ₩3,000 for the physical card if you do not have one. The pass starts on the day you load it — there is no advance loading — and runs until the last train of the final day (about 04:00 the next morning). Ttareungi bikes and the Hangang bus are not included.
+
+ The T-money side
+
+ Seoul subway is ₩1,550 by card (₩1,650 for a single-ride ticket, plus a ₩500 deposit you reclaim). City bus is ₩1,500 ; village bus ₩1,200. Transfers within 30 minutes are free, and a subway-to-bus trip counts as one ride. That is why "rides per day" is lower than most people expect.
+
+ A T-money card costs ₩2,500–4,000 and can be bought at any convenience store. You can also tap a contactless foreign card, but foreign-issued cards sometimes fail on Korean readers.
+
+ A worked example: 4 days, 4 rides a day
+
+ Sixteen paid rides at ₩1,550 is ₩24,800. A 3-day pass (₩10,000) plus one T-money day (₩6,200) is ₩16,200 — but you need a physical card (₩3,000), so ₩19,200. A 5-day pass at ₩15,000 plus the card is ₩18,000. Both beat T-money; the 5-day pass is simpler and slightly cheaper. The calculator runs this for your own numbers.
+
+ When T-money is the right answer
+
+ Short trips with few rides. Three rides a day for two days is ₩9,300; the 2-day pass is ₩8,000 plus a ₩3,000 card.
+
+ You are leaving Seoul. The pass stops at the boundary; T-money does not.
+
+ You want the airport express. Neither card covers the ₩13,000 direct train or the ₩4,750 all-stop train; you pay the AREX fare either way.
+
+ You already have a T-money card. Then the comparison is pass price against rides, with no card cost.
+
+ Where to buy and load
+
+ Physical Climate Cards are sold at new transit-card machines inside Seoul Metro Lines 1–8, and at convenience stores near Line 9, the Ui-Sinseol and Sillim lines. Load at station machines or through the T-money app. Android phones (OS 12+) can use a mobile card through Mobile T-money or Samsung Wallet; iPhone users need the physical card.
+
+ Seoul fare and Climate Card details checked 8 December 2026. A bus and subway fare increase is being discussed for summer 2027; nothing is confirmed.
+
+## Guide: Why Google Maps fails in Korea
+Google Maps still cannot give walking or driving directions in Korea in 2026. Set up Naver Map and Kakao T instead: language settings, taxi payment and the exit-number habit.
+
+The short answer
+
+ Google Maps has no walking or driving directions in Korea (checked December 2026). Place search, reviews and subway/bus routes work.
+
+ Use Naver Map for walking, transit and exit numbers; KakaoMap as backup.
+
+ Use Kakao T for taxis, with "pay the driver" as the fallback if your card fails.
+
+ Copy addresses in Korean. English addresses often resolve to the wrong branch.
+
+ Why it doesn't work
+
+ Korea restricts taking its 1:5,000-scale base map out of the country. Google routes on servers outside Korea, so for years it had no detailed map to route on. On 27 February 2026 the government conditionally approved the export; on 13 November 2026 it confirmed Google had met the security conditions, including blurring military sites and processing data on a Korean partner's servers. Google says it plans to launch full navigation, and Korean press expects it in 2027 — but as of December 2026 the walking and driving tabs still return no route.
+
+ Approval is not a launch. Until the feature appears on your phone, plan on Naver Map.
+
+ What Google still does well
+
+ Use Google for discovery: English reviews, photos, opening hours, and saving a list before you fly. Then move the places into Naver Map, which reads Korean map data and gives you the last 200 metres — the part that actually matters.
+
+ Set up Naver Map (10 minutes)
+
+ Install Naver Map (네이버 지도). It runs in English, Japanese, Traditional and Simplified Chinese — the only Korean map app with all four.
+
+ Switch the language in Settings → Language. Menus and place names follow.
+
+ Use the transit tab for subway and bus. It shows real-time arrivals, the cheapest route and which exit to take.
+
+ Save your hotel and the venue as favourites, with the Korean address. Long-press the map to drop a pin when search fails.
+
+ Turn on walking directions for the last segment; Google leaves you at the station exit.
+
+ Set up Kakao T for taxis
+
+ Kakao T needs a Kakao account, and sign-up needs a text-message code. A tourist SIM with calls and texts works better than a data-only eSIM. The app runs in English, Japanese and Korean.
+
+ Payment: foreign Visa, Mastercard, JCB and Amex are listed for taxis. Add the card under My Info → Payment management; the name must match the account.
+
+ If registration fails: choose "pay to the driver" and pay by card or cash in the car.
+
+ Fees: a standard call has no platform fee; Blue/Deluxe add ₩0–5,000 depending on demand, and cancelling more than a minute after a driver accepts costs ₩2,000.
+
+ The habits that save you
+
+ Exit numbers. "Exit 2" is more useful than a pin. Naver Map shows it; station signs are numbered.
+
+ Road-name addresses. Korean addresses look like "서울특별시 마포구 양화로 45". Copy the whole string, including the city and district.
+
+ Branch names. Chains have dozens of branches with the same name. Check the district in the listing before you walk.
+
+ Hills and underpasses. A 300 m straight line can be a 15-minute climb. Trust the walking route, not the pin.
+
+ Data. Download an offline map or buy a SIM at the airport; navigation without data is useless.
+
+ Arriving from Incheon Airport
+
+ Take the AREX all-stop train (₩4,750 to Seoul Station from T1, ₩5,350 from T2) rather than the ₩13,000 express unless you are in a hurry. Then switch to Naver Map for the subway and the walk. Google can show the airport rail line, but it will not guide you from the station exit to the hotel door.
+
+ Google's map-export approval was confirmed on 13 November 2026; no launch date for navigation has been announced. Checked 8 December 2026.
+
+## Guide: Seoul K-POP concert survival guide
+How to buy tickets on Korean sites, survive the show day at KSPO DOME or Gocheok, and get home after the encore. Timings, venues and last trains.
+
+The short answer
+
+ Buy on the global site (NOL World/Interpark Global, Melon Global, Yes24 Global) — Korean sites usually need a Korean phone number.
+
+ Arrive 3 hours before doors if you want merchandise; 90 minutes if you do not.
+
+ Check the last train before you buy the ticket , especially for Saturday shows.
+
+ Inspire Arena is not in Seoul. The last shuttle to the airport leaves at 23:30, and the last Seoul-bound airport train leaves before it arrives.
+
+ T-30 days: buying the ticket
+
+ Korean sales run on Interpark/NOL, Melon Ticket, Yes24 and Ticketlink. Each has a global English page; fan-club presales usually happen on Weverse or the artist's Korean fan café and give you a code and a time window.
+
+ Make the account first. The name must match your passport, because many shows check ID at collection.
+
+ Test your card. Foreign cards are refused more often than you expect. Have a second card and, where offered, PayPal.
+
+ Know the seat map. Floor standing, floor seated and tiered seats have very different sightlines. Pick two backup sections.
+
+ Presale codes are time-limited. Miss the window and you join the general sale with everyone else.
+
+ Save the booking confirmation as a screenshot and a PDF. The app may log you out.
+
+ T-7 days: the boring checks
+
+ Confirm the venue, the door time (not the show time), the bag policy and the ID rule. Book a hotel within two stations of the venue if the show ends late. Check whether the promoter runs a shuttle — for Inspire Arena, that shuttle is the difference between a 23:30 departure and a ₩80,000 taxi.
+
+ Show day, hour by hour (19:00 show)
+
+ 14:00 — merchandise. Official goods queues open hours early and sell out. Bring a light tote; bags are searched.
+
+ 16:00 — food and lockers. Eat before the venue area, use a station locker for shopping bags, and buy water.
+
+ 17:30 — doors. Wristbands, bag check, then find your section. Floor standing queues are separate.
+
+ 18:40 — in your seat. Lightstick on, power bank charged, filming rules checked.
+
+ 19:00 — show. Usually two hours plus a 20–30 minute encore.
+
+ 21:30–22:00 — exit. Leave during the last song if you are on a tight last train.
+
+ The venues, and how you get home
+
+ Venue Station Weekend last train 
+
+ KSPO DOME Olympic Park (Line 5/9), Exit 3 23:49 
+
+ Gocheok Sky Dome Guil (Line 1), Exit 2 23:10–00:19 
+
+ Jamsil Indoor Stadium Jamsil (Line 2/8), Exit 7 23:50–23:54 
+
+ Seoul World Cup Stadium World Cup Stadium (Line 6), Exit 1 23:49–23:57 
+
+ Inspire Arena AREX Cargo Terminal + shuttle Shuttle 23:30 to T2 
+
+ Weekday last trains run about an hour later — Olympic Park at 00:38, Jamsil at 00:54. Do not plan on that for a Saturday show.
+
+ If you miss the last train
+
+ Night buses. Seoul's N-series buses run all night on major corridors; Naver Map shows them after midnight.
+
+ Taxi. Use Kakao T and set the destination in Korean. Expect surge pricing and a 20–40 minute wait outside a sold-out venue.
+
+ Walk one station. At Gocheok, walking to Gaebong or Guro is often faster than the Guil queue; at Jamsil, walk to Samjeon or Songpa.
+
+ Stay nearby. For Inspire Arena, an airport hotel is cheaper than a Seoul taxi after midnight.
+
+ What to bring
+
+ Passport (for ID collection), booking confirmation, lightstick and spare batteries, a power bank, a small bag, water, and a card that works. Tripods, professional cameras and large bags are usually refused. Food rules vary by venue; Gocheok allows food and drinks under 1 litre for baseball, but concert rules can be stricter.
+
+ Inside the venue
+
+ Filming rules are set per show and are enforced. Standing zones are genuinely standing — wear shoes you can stand in for three hours. Fan chants are usually led from the floor; you do not need to know them, but the chorus is more fun if you do. Water is sold inside; queues are shortest before the show starts.
+
+ Venue and last-train details checked 8 December 2026 against public timetable data and venue notices. Shows can run late and timetables change — check the station board on the night.
+
+## Guide: When something goes wrong in Korea
+Korea travel emergencies: 1330 travel hotline, 112 police, 119 ambulance, 1345 immigration, lost items, pharmacies and the five apps to install before you fly.
+
+The short answer
+
+ 1330 — Korea Travel Hotline, 24 hours, free interpretation and travel help.
+
+ 112 police · 119 fire and ambulance · 1345 immigration.
+
+ Lost something? Police lost-property portal lost112.go.kr, or the station office for subway items.
+
+ Pharmacies are marked 약국 and close around 19:00; convenience stores sell basics all night.
+
+ The numbers to save now
+
+ Number What it is Languages 
+
+ 1330 Korea Travel Hotline — interpretation, transport, complaints EN, JA, ZH, RU, VI, TH 
+
+ 112 Police Interpretation on request 
+
+ 119 Fire, ambulance, rescue Interpretation on request 
+
+ 1345 Immigration Contact Center EN, JA, ZH and more 
+
+ 1339 Emergency medical information (Korean-led) Mostly Korean 
+
+ From a foreign phone, dial +82-2-1330 for the hotline. 112 and 119 work directly; if you cannot speak Korean, say "English" and wait — interpretation is available.
+
+ 1330 is the one people forget
+
+ The Korea Travel Hotline is run by the Korea Tourism Organization and answers 24 hours a day. They interpret for taxi drivers, call a restaurant for you, explain a bus route and take complaints about overcharging. It is free from most phones and is the fastest way to solve a language problem without a translation app.
+
+ Medical care
+
+ For a serious emergency call 119. For a walk-in clinic, look for a university hospital's "international clinic" — Seoul has several with English-speaking staff. Pharmacies (약국) handle minor problems; show the pharmacist a translated note or a photo of the medicine you need. Travel insurance that pays upfront and reimburses later is the norm; keep every receipt.
+
+ Lost passports, phones and bags
+
+ Passport: report to police, then your embassy or consulate for an emergency travel document.
+
+ Phone: report to police and your carrier; a police report is usually required for insurance.
+
+ Bag on the subway: contact the station office first; items are kept at the line's lost-property office.
+
+ Taxi: keep the receipt — it carries the car number. Paying by card makes the trip traceable.
+
+ Five apps to install before you fly
+
+ Naver Map — the only map with walking directions and English, Japanese and Chinese.
+
+ Kakao T — taxis; sign-up needs a text code, so do it before you rely on it.
+
+ Papago — camera translation of menus and signs; better than generic translators for Korean.
+
+ KakaoTalk — everyone uses it; also the login route for Kakao T.
+
+ T-money or Mobile T-money — check your balance and top up without a machine.
+
+ Small safety notes
+
+ Seoul is safe at night, but taxi fares are the most common dispute: insist on the meter, and use Kakao T so the route is recorded. Emergency alerts are sent by text in Korean — ignore the text, but check Naver Map for closures if a crowd is moving. Tipping is not expected, and nobody legitimate will ask for your card by phone.
+
+ Numbers and services checked 8 December 2026 against VisitKorea and Korean government guidance. Hours change; call 1330 to confirm.
+
+## Courses
+
+### Seoul K-POP day: HYBE to Hongdae to Jamsil
+Agency HQ, COEX, busking streets, merch and a concert venue at the end — one day across Seoul's K-pop geography.
+Stops: 하이브 사옥 (용산역, 20 min); K스타로드 압구정 (압구정로데오역, 45 min); 코엑스 · 별마당도서관 (삼성역, 70 min); 홍대 버스킹 거리 (홍대입구역, 90 min); 명동 케이팝 굿즈 (명동역, 60 min); 잠실 · 올림픽공원 공연장 (잠실역, 40 min)
+
+### Half-day palaces: Gyeongbokgung to Cheonggyecheon
+Four hours, one hanok village and a stream walk — the classic first-morning route, no backtracking.
+Stops: 경복궁 (경복궁역, 100 min); 북촌한옥마을 (안국역, 60 min); 인사동 찻길 (안국역, 60 min); 청계천 산책 (종각역, 30 min)
+
+### Seoul food day: markets, alleys and Seongsu
+Gwangjang for breakfast, Ikseon-dong for lunch, Seongsu cafés, Noryangjin for dinner.
+Stops: 광장시장 (종로5가역, 70 min); 익선동 골목 (종로3가역, 90 min); 성수동 카페거리 (성수역, 120 min); 노량진수산시장 (노량진역, 60 min)
+
+### Seoul beauty day: Myeongdong to Seongsu
+Skincare haul, DDP design, concept stores and a mall finish — with a tax-refund stop built in.
+Stops: 명동 화장품 거리 (명동역, 120 min); 동대문 DDP · 쇼핑몰 (동대문역사문화공원역, 90 min); 성수동 편집숍 (성수역, 90 min); 코엑스 스타필드몰 (삼성역, 60 min)
+
+### Seoul after dark: Hongdae, Mangwon, Hangang
+Street food, a local market and a river park — four hours without palace crowds.
+Stops: 홍대 길거리 음식 (홍대입구역, 90 min); 망원시장 (망원역, 60 min); 여의도 한강공원 (여의나루역, 45 min)
+
+### Busan in two days: villages, markets and beaches
+Gamcheon, Jagalchi, Gwangalli and Haeundae, with the sky capsule as the finish.
+Stops: 감천문화마을 (토성역, 100 min); 자갈치시장 (자갈치역, 90 min); 광안리해수욕장 (광안역, 120 min); 해운대해수욕장 (해운대역, 120 min); 블루라인파크 해변열차 (청사포, 120 min)
+
+### Jeju in three days: beaches, peaks and seafood
+Hamdeok, Seongsan, Seogwipo market and a tea field — a car or bus loop around the island.
+Stops: 함덕해수욕장 (함덕, 90 min); 성산일출봉 (성산, 120 min); 서귀포매일올레시장 (서귀포, 90 min); 천지연폭포 (서귀포, 60 min); 오설록茶园 (오설록, 70 min)
+
+### Gyeongju day trip: temples, tombs and Hwangnidan
+KTX from Seoul, Bulguksa in the morning, the old capital's tombs at sunset.
+Stops: 불국사 (불국사, 100 min); 대릉원 (대릉원, 60 min); 첨성대 (첨성대, 40 min); 황리단길 (황리단길, 90 min)
+
+### Seoul in four days: the first-timer route
+Palaces, K-pop, shopping and the river — one city, four days, no wasted transfers.
+Stops: 1일차 · 경복궁 · 북촌 (경복궁역, 240 min); 2일차 · 케이팝 코스 (삼성역, 300 min); 3일차 · 명동 · 성수 (명동역, 240 min); 4일차 · 한강 · 야시장 (여의나루역, 180 min)
+

@@ -1,0 +1,404 @@
+{
+  "site": "K-TripKit",
+  "checked": "2026-12-08",
+  "language": "en",
+  "languages": [
+    "en",
+    "ja",
+    "zh-tw",
+    "zh-cn",
+    "ko"
+  ],
+  "courses": [
+    {
+      "id": "seoul-kpop-day",
+      "title": "Seoul K-POP day: HYBE to Hongdae to Jamsil",
+      "summary": "Agency HQ, COEX, busking streets, merch and a concert venue at the end — one day across Seoul's K-pop geography.",
+      "days": "1d",
+      "region": "seoul",
+      "regionName": "Seoul",
+      "theme": "kpop",
+      "themeName": "K-POP",
+      "stops": [
+        {
+          "name_en": "HYBE headquarters (exterior)",
+          "name_ko": "하이브 사옥",
+          "station": "용산역",
+          "line": "1",
+          "minutes": 20
+        },
+        {
+          "name_en": "K-Star Road, Apgujeong",
+          "name_ko": "K스타로드 압구정",
+          "station": "압구정로데오역",
+          "line": "SB",
+          "minutes": 45
+        },
+        {
+          "name_en": "COEX & Starfield Library",
+          "name_ko": "코엑스 · 별마당도서관",
+          "station": "삼성역",
+          "line": "2",
+          "minutes": 70
+        },
+        {
+          "name_en": "Hongdae busking street",
+          "name_ko": "홍대 버스킹 거리",
+          "station": "홍대입구역",
+          "line": "2",
+          "minutes": 90
+        },
+        {
+          "name_en": "Myeongdong K-pop shops",
+          "name_ko": "명동 케이팝 굿즈",
+          "station": "명동역",
+          "line": "4",
+          "minutes": 60
+        },
+        {
+          "name_en": "Jamsil / Olympic Park venue",
+          "name_ko": "잠실 · 올림픽공원 공연장",
+          "station": "잠실역",
+          "line": "2",
+          "minutes": 40
+        }
+      ],
+      "sponsors": []
+    },
+    {
+      "id": "seoul-palace-half",
+      "title": "Half-day palaces: Gyeongbokgung to Cheonggyecheon",
+      "summary": "Four hours, one hanok village and a stream walk — the classic first-morning route, no backtracking.",
+      "days": "half",
+      "region": "seoul",
+      "regionName": "Seoul",
+      "theme": "palace",
+      "themeName": "Palaces & tradition",
+      "stops": [
+        {
+          "name_en": "Gyeongbokgung Palace",
+          "name_ko": "경복궁",
+          "station": "경복궁역",
+          "line": "3",
+          "minutes": 100
+        },
+        {
+          "name_en": "Bukchon Hanok Village",
+          "name_ko": "북촌한옥마을",
+          "station": "안국역",
+          "line": "3",
+          "minutes": 60
+        },
+        {
+          "name_en": "Insadong tea street",
+          "name_ko": "인사동 찻길",
+          "station": "안국역",
+          "line": "3",
+          "minutes": 60
+        },
+        {
+          "name_en": "Cheonggyecheon stream walk",
+          "name_ko": "청계천 산책",
+          "station": "종각역",
+          "line": "1",
+          "minutes": 30
+        }
+      ],
+      "sponsors": []
+    },
+    {
+      "id": "seoul-food-day",
+      "title": "Seoul food day: markets, alleys and Seongsu",
+      "summary": "Gwangjang for breakfast, Ikseon-dong for lunch, Seongsu cafés, Noryangjin for dinner.",
+      "days": "1d",
+      "region": "seoul",
+      "regionName": "Seoul",
+      "theme": "food",
+      "themeName": "Food & cafés",
+      "stops": [
+        {
+          "name_en": "Gwangjang Market",
+          "name_ko": "광장시장",
+          "station": "종로5가역",
+          "line": "1",
+          "minutes": 70
+        },
+        {
+          "name_en": "Ikseon-dong alleys",
+          "name_ko": "익선동 골목",
+          "station": "종로3가역",
+          "line": "1",
+          "minutes": 90
+        },
+        {
+          "name_en": "Seongsu-dong cafés",
+          "name_ko": "성수동 카페거리",
+          "station": "성수역",
+          "line": "2",
+          "minutes": 120
+        },
+        {
+          "name_en": "Noryangjin fish market",
+          "name_ko": "노량진수산시장",
+          "station": "노량진역",
+          "line": "1",
+          "minutes": 60
+        }
+      ],
+      "sponsors": []
+    },
+    {
+      "id": "seoul-beauty-day",
+      "title": "Seoul beauty day: Myeongdong to Seongsu",
+      "summary": "Skincare haul, DDP design, concept stores and a mall finish — with a tax-refund stop built in.",
+      "days": "1d",
+      "region": "seoul",
+      "regionName": "Seoul",
+      "theme": "shopping",
+      "themeName": "Shopping & K-beauty",
+      "stops": [
+        {
+          "name_en": "Myeongdong beauty stores",
+          "name_ko": "명동 화장품 거리",
+          "station": "명동역",
+          "line": "4",
+          "minutes": 120
+        },
+        {
+          "name_en": "Dongdaemun DDP & malls",
+          "name_ko": "동대문 DDP · 쇼핑몰",
+          "station": "동대문역사문화공원역",
+          "line": "2",
+          "minutes": 90
+        },
+        {
+          "name_en": "Seongsu-dong concept stores",
+          "name_ko": "성수동 편집숍",
+          "station": "성수역",
+          "line": "2",
+          "minutes": 90
+        },
+        {
+          "name_en": "COEX Starfield Mall",
+          "name_ko": "코엑스 스타필드몰",
+          "station": "삼성역",
+          "line": "2",
+          "minutes": 60
+        }
+      ],
+      "sponsors": []
+    },
+    {
+      "id": "seoul-night-half",
+      "title": "Seoul after dark: Hongdae, Mangwon, Hangang",
+      "summary": "Street food, a local market and a river park — four hours without palace crowds.",
+      "days": "half",
+      "region": "seoul",
+      "regionName": "Seoul",
+      "theme": "food",
+      "themeName": "Food & cafés",
+      "stops": [
+        {
+          "name_en": "Hongdae street food",
+          "name_ko": "홍대 길거리 음식",
+          "station": "홍대입구역",
+          "line": "2",
+          "minutes": 90
+        },
+        {
+          "name_en": "Mangwon Market",
+          "name_ko": "망원시장",
+          "station": "망원역",
+          "line": "6",
+          "minutes": 60
+        },
+        {
+          "name_en": "Hangang Park, Yeouido",
+          "name_ko": "여의도 한강공원",
+          "station": "여의나루역",
+          "line": "5",
+          "minutes": 45
+        }
+      ],
+      "sponsors": []
+    },
+    {
+      "id": "busan-food-2d",
+      "title": "Busan in two days: villages, markets and beaches",
+      "summary": "Gamcheon, Jagalchi, Gwangalli and Haeundae, with the sky capsule as the finish.",
+      "days": "2-3d",
+      "region": "busan",
+      "regionName": "Busan",
+      "theme": "food",
+      "themeName": "Food & cafés",
+      "stops": [
+        {
+          "name_en": "Gamcheon Culture Village",
+          "name_ko": "감천문화마을",
+          "station": "토성역",
+          "line": "1",
+          "minutes": 100
+        },
+        {
+          "name_en": "Jagalchi Market",
+          "name_ko": "자갈치시장",
+          "station": "자갈치역",
+          "line": "1",
+          "minutes": 90
+        },
+        {
+          "name_en": "Gwangalli Beach",
+          "name_ko": "광안리해수욕장",
+          "station": "광안역",
+          "line": "2",
+          "minutes": 120
+        },
+        {
+          "name_en": "Haeundae Beach",
+          "name_ko": "해운대해수욕장",
+          "station": "해운대역",
+          "line": "2",
+          "minutes": 120
+        },
+        {
+          "name_en": "Blueline Park sky capsule",
+          "name_ko": "블루라인파크 해변열차",
+          "station": "청사포",
+          "line": "",
+          "minutes": 120
+        }
+      ],
+      "sponsors": []
+    },
+    {
+      "id": "jeju-3d",
+      "title": "Jeju in three days: beaches, peaks and seafood",
+      "summary": "Hamdeok, Seongsan, Seogwipo market and a tea field — a car or bus loop around the island.",
+      "days": "2-3d",
+      "region": "jeju",
+      "regionName": "Jeju",
+      "theme": "food",
+      "themeName": "Food & cafés",
+      "stops": [
+        {
+          "name_en": "Hamdeok Beach",
+          "name_ko": "함덕해수욕장",
+          "station": "함덕",
+          "line": "",
+          "minutes": 90
+        },
+        {
+          "name_en": "Seongsan Ilchulbong",
+          "name_ko": "성산일출봉",
+          "station": "성산",
+          "line": "",
+          "minutes": 120
+        },
+        {
+          "name_en": "Seogwipo Maeil Olle Market",
+          "name_ko": "서귀포매일올레시장",
+          "station": "서귀포",
+          "line": "",
+          "minutes": 90
+        },
+        {
+          "name_en": "Cheonjiyeon Falls",
+          "name_ko": "천지연폭포",
+          "station": "서귀포",
+          "line": "",
+          "minutes": 60
+        },
+        {
+          "name_en": "Osulloc tea fields",
+          "name_ko": "오설록茶园",
+          "station": "오설록",
+          "line": "",
+          "minutes": 70
+        }
+      ],
+      "sponsors": []
+    },
+    {
+      "id": "gyeongju-palace-day",
+      "title": "Gyeongju day trip: temples, tombs and Hwangnidan",
+      "summary": "KTX from Seoul, Bulguksa in the morning, the old capital's tombs at sunset.",
+      "days": "1d",
+      "region": "gyeongju",
+      "regionName": "Gyeongju",
+      "theme": "palace",
+      "themeName": "Palaces & tradition",
+      "stops": [
+        {
+          "name_en": "Bulguksa Temple",
+          "name_ko": "불국사",
+          "station": "불국사",
+          "line": "",
+          "minutes": 100
+        },
+        {
+          "name_en": "Daereungwon tombs",
+          "name_ko": "대릉원",
+          "station": "대릉원",
+          "line": "",
+          "minutes": 60
+        },
+        {
+          "name_en": "Cheomseongdae observatory",
+          "name_ko": "첨성대",
+          "station": "첨성대",
+          "line": "",
+          "minutes": 40
+        },
+        {
+          "name_en": "Hwangnidan-gil",
+          "name_ko": "황리단길",
+          "station": "황리단길",
+          "line": "",
+          "minutes": 90
+        }
+      ],
+      "sponsors": []
+    },
+    {
+      "id": "seoul-4day-first",
+      "title": "Seoul in four days: the first-timer route",
+      "summary": "Palaces, K-pop, shopping and the river — one city, four days, no wasted transfers.",
+      "days": "4d",
+      "region": "seoul",
+      "regionName": "Seoul",
+      "theme": "kpop",
+      "themeName": "K-POP",
+      "stops": [
+        {
+          "name_en": "Day 1 · Gyeongbokgung & Bukchon",
+          "name_ko": "1일차 · 경복궁 · 북촌",
+          "station": "경복궁역",
+          "line": "3",
+          "minutes": 240
+        },
+        {
+          "name_en": "Day 2 · K-pop day",
+          "name_ko": "2일차 · 케이팝 코스",
+          "station": "삼성역",
+          "line": "2",
+          "minutes": 300
+        },
+        {
+          "name_en": "Day 3 · Myeongdong & Seongsu",
+          "name_ko": "3일차 · 명동 · 성수",
+          "station": "명동역",
+          "line": "4",
+          "minutes": 240
+        },
+        {
+          "name_en": "Day 4 · Hangang & night market",
+          "name_ko": "4일차 · 한강 · 야시장",
+          "station": "여의나루역",
+          "line": "5",
+          "minutes": 180
+        }
+      ],
+      "sponsors": []
+    }
+  ]
+}

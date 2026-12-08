@@ -1,0 +1,421 @@
+#!/usr/bin/env python3
+"""Static verification for the built K-TripKit site.
+
+Checks, per page: title/description, canonical, hreflang set, Open Graph,
+one h1, JSON-LD parsing, internal links, duplicate ids, leftover placeholders.
+Checks globally: language parity, sitemap coverage, robots, llms files,
+manifests, service worker, and English leakage on translated pages.
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urlparse
+
+ROOT = Path(__file__).resolve().parent.parent
+PUBLIC = ROOT / "public"
+BASE = "https://ktripkit.com"
+LANGS = ["en", "ja", "zh-tw", "zh-cn", "ko"]
+HTML_LANG = {"en": "en", "ja": "ja", "zh-tw": "zh-Hant", "zh-cn": "zh-Hans", "ko": "ko"}
+TOOLS = ["tax-refund", "transit-card", "airport-transfer", "ticketing-clock", "concert-venues", "diet-card"]
+GUIDES = ["olive-young-tax-refund", "money-payments-korea", "climate-card-vs-tmoney",
+          "google-maps-korea", "seoul-kpop-concert-survival", "korea-essentials-1330"]
+
+errors: list[str] = []
+warnings: list[str] = []
+
+
+def err(msg: str) -> None:
+    errors.append(msg)
+
+
+def warn(msg: str) -> None:
+    warnings.append(msg)
+
+
+def expected_paths() -> set[str]:
+    out = set()
+    for lang in LANGS:
+        out.add(f"/{lang}/")
+        out.add(f"/{lang}/tools/")
+        out.add(f"/{lang}/courses/")
+        out.add(f"/{lang}/guides/")
+        out.add(f"/{lang}/feedback/")
+        out.add(f"/{lang}/about/")
+        out.add(f"/{lang}/privacy/")
+        for s in TOOLS:
+            out.add(f"/{lang}/tools/{s}/")
+        for s in GUIDES:
+            out.add(f"/{lang}/guides/{s}/")
+    return out
+
+
+def file_for(url_path: str) -> Path | None:
+    p = url_path.split("#")[0].split("?")[0]
+    if p in ("", "/"):
+        return PUBLIC / "index.html"
+    rel = p.lstrip("/")
+    cand = PUBLIC / rel
+    if p.endswith("/"):
+        cand = cand / "index.html"
+    if cand.is_file():
+        return cand
+    if (cand / "index.html").is_file():
+        return cand / "index.html"
+    return None
+
+
+class Page(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.title = []
+        self.in_title = False
+        self.h1 = []
+        self.in_h1 = False
+        self.metas: dict[str, str] = {}
+        self.links: list[dict[str, str]] = []
+        self.anchors: list[str] = []
+        self.ids: list[str] = []
+        self.jsons: list[str] = []
+        self.in_script_json = False
+        self.script_buf: list[str] = []
+        self.html_lang = None
+        self.text: list[str] = []
+        self.skip_text = 0
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "html":
+            self.html_lang = a.get("lang")
+        if tag == "title":
+            self.in_title = True
+        if tag == "h1":
+            self.in_h1 = True
+        if tag == "meta":
+            if a.get("name"):
+                self.metas[a["name"].lower()] = a.get("content", "")
+            if a.get("property"):
+                self.metas[a["property"].lower()] = a.get("content", "")
+        if tag == "link":
+            self.links.append(a)
+        if tag == "a" and a.get("href"):
+            self.anchors.append(a["href"])
+        if a.get("id"):
+            self.ids.append(a["id"])
+        if tag == "script" and a.get("type") == "application/ld+json":
+            self.in_script_json = True
+            self.script_buf = []
+        if tag in ("script", "style"):
+            self.skip_text += 1
+
+    def handle_endtag(self, tag):
+        if tag == "title":
+            self.in_title = False
+        if tag == "h1":
+            self.in_h1 = False
+        if tag == "script" and self.in_script_json:
+            self.jsons.append("".join(self.script_buf))
+            self.in_script_json = False
+        if tag in ("script", "style") and self.skip_text:
+            self.skip_text -= 1
+
+    def handle_data(self, data):
+        if self.in_title:
+            self.title.append(data)
+        if self.in_h1:
+            self.h1.append(data)
+        if self.in_script_json:
+            self.script_buf.append(data)
+        if not self.skip_text:
+            self.text.append(data)
+
+
+def check_page(path: str, lang: str) -> None:
+    f = file_for(path)
+    if not f:
+        err(f"missing page {path}")
+        return
+    raw = f.read_text(encoding="utf-8")
+    p = Page()
+    p.feed(raw)
+    title = "".join(p.title).strip()
+    desc = p.metas.get("description", "").strip()
+    canonical = p.metas.get("canonical") or next((l.get("href") for l in p.links if l.get("rel") == "canonical"), "")
+    # canonical lives in a <link>, not meta
+    canonical = next((l.get("href", "") for l in p.links if l.get("rel") == "canonical"), canonical)
+    where = f"{path}"
+
+    if not raw.lstrip().lower().startswith("<!doctype html>"):
+        err(f"{where}: missing doctype")
+    if p.html_lang != HTML_LANG[lang]:
+        err(f"{where}: html lang {p.html_lang!r} != {HTML_LANG[lang]!r}")
+    if not (10 <= len(title) <= 90):
+        err(f"{where}: title length {len(title)} — {title!r}")
+    minlen = 50 if lang == "en" else 20
+    if not (minlen <= len(desc) <= 230):
+        err(f"{where}: description length {len(desc)}")
+    if canonical != BASE + path:
+        err(f"{where}: canonical {canonical!r} != {BASE + path!r}")
+    if len(p.h1) != 1:
+        err(f"{where}: {len(p.h1)} h1 tags")
+    if not p.metas.get("og:title") or not p.metas.get("og:description") or not p.metas.get("og:url"):
+        err(f"{where}: missing og title/description/url")
+    if p.metas.get("og:url") != canonical:
+        err(f"{where}: og:url mismatch")
+    if p.metas.get("og:image") != BASE + "/assets/img/og.png":
+        err(f"{where}: og:image mismatch")
+    if p.metas.get("og:locale") not in ("en_US", "ja_JP", "zh_TW", "zh_CN", "ko_KR"):
+        err(f"{where}: og:locale {p.metas.get('og:locale')!r}")
+
+    # hreflang
+    alts = [l for l in p.links if l.get("rel") == "alternate" and l.get("hreflang")]
+    codes = {l["hreflang"] for l in alts}
+    want = set(HTML_LANG.values()) | {"x-default"}
+    if codes != want:
+        err(f"{where}: hreflang set {sorted(codes)} != {sorted(want)}")
+    for l in alts:
+        hp = urlparse(l.get("href", ""))
+        if hp.netloc != "ktripkit.com":
+            err(f"{where}: hreflang to wrong host {l.get('href')}")
+        if not file_for(hp.path):
+            err(f"{where}: hreflang target missing {hp.path}")
+
+    # JSON-LD
+    for blob in p.jsons:
+        try:
+            obj = json.loads(blob)
+        except Exception as ex:  # noqa: BLE001
+            err(f"{where}: bad JSON-LD ({ex})")
+            continue
+        if isinstance(obj, dict) and obj.get("@context") != "https://schema.org":
+            err(f"{where}: JSON-LD missing schema.org context")
+
+    # ids
+    dup = {i for i in p.ids if p.ids.count(i) > 1}
+    if dup:
+        err(f"{where}: duplicate ids {sorted(dup)}")
+
+    # leftovers
+    for bad in ("$title", "$body", "None</", "&lt;script"):
+        if bad in raw:
+            err(f"{where}: leftover placeholder {bad!r}")
+
+    # internal links
+    for href in p.anchors:
+        if href.startswith(("mailto:", "tel:", "javascript:", "#")):
+            continue
+        u = urlparse(href)
+        if u.scheme in ("http", "https"):
+            if u.netloc == "ktripkit.com" and not file_for(u.path):
+                err(f"{where}: broken internal link {href}")
+            continue
+        if href.startswith("/"):
+            if not file_for(u.path):
+                err(f"{where}: broken link {href}")
+
+    # translated pages must not contain English UI leftovers
+    if lang != "en":
+        body_text = " ".join(p.text)
+        for phrase in ("The short answer", "How to use", "This is a severe allergy", "Your local time",
+                       "Receipt total", "The pass pays for itself"):
+            if phrase in body_text:
+                err(f"{where}: English leftover {phrase!r}")
+    return None
+
+
+def main() -> int:
+    if not PUBLIC.exists():
+        print("public/ missing — run tools/build.py first")
+        return 2
+    pages = expected_paths()
+    for path in sorted(pages):
+        lang = path.split("/")[1]
+        check_page(path, lang)
+
+    # language parity: every expected page exists in all four languages
+    for path in pages:
+        parts = path.split("/")
+        for lang in LANGS:
+            alt = "/" + lang + "/" + "/".join(parts[2:])
+            if not file_for(alt):
+                err(f"language parity: {alt} missing")
+
+    # root + 404
+    root = (PUBLIC / "index.html").read_text(encoding="utf-8")
+    if "Korea, Unlocked." not in root:
+        err("root: slogan missing")
+    if 'href="/en/"' not in root:
+        err("root: English entry missing")
+    for lang in LANGS:
+        if f'hreflang="{HTML_LANG[lang]}" href="{BASE}/{lang}/"' not in root:
+            err(f"root: hreflang {lang} missing")
+
+    # sitemap
+    sm = (PUBLIC / "sitemap.xml").read_text(encoding="utf-8")
+    locs = re.findall(r"<loc>([^<]+)</loc>", sm)
+    if len(locs) != len(set(locs)):
+        err("sitemap: duplicate loc")
+    want_locs = {BASE + p for p in pages} | {BASE + "/"}
+    missing = want_locs - set(locs)
+    if missing:
+        err(f"sitemap: missing {sorted(missing)[:5]}")
+    suffixes = {p.split("/", 2)[2] if p.count("/") >= 3 else "" for p in pages}
+    for suffix in suffixes:
+        tail = ("/" + suffix) if suffix else "/"
+        for lang in LANGS:
+            if f"<loc>{BASE}/{lang}{tail}</loc>" not in sm:
+                err(f"sitemap: missing {lang}{tail}")
+        if f'hreflang="x-default" href="{BASE}/en{tail}"' not in sm:
+            err(f"sitemap: no x-default for {suffix}")
+    if 'xmlns:xhtml="http://www.w3.org/1999/xhtml"' not in sm:
+        err("sitemap: xhtml namespace missing")
+
+    # robots
+    rb = (PUBLIC / "robots.txt").read_text(encoding="utf-8")
+    if f"Sitemap: {BASE}/sitemap.xml" not in rb:
+        err("robots: sitemap line missing")
+    if "Allow: /" not in rb:
+        err("robots: allow missing")
+
+    # llms
+    l1 = (PUBLIC / "llms.txt").read_text(encoding="utf-8")
+    l2 = (PUBLIC / "llms-full.txt").read_text(encoding="utf-8")
+    if "Korea, Unlocked." not in l1 or BASE not in l1:
+        err("llms.txt: brand/domain missing")
+    if len(l2) < 6000:
+        err(f"llms-full.txt too short ({len(l2)} chars)")
+    for s in TOOLS:
+        if f"/tools/{s}/" not in l1:
+            err(f"llms.txt: tool {s} missing")
+    if "/courses/" not in l1:
+        err("llms.txt: courses missing")
+    if len(l2) < 20000:
+        err(f"llms-full.txt too short ({len(l2)} chars)")
+
+    # courses data
+    cj = PUBLIC / "data" / "courses.json"
+    if not cj.exists():
+        err("data/courses.json missing")
+    else:
+        cd = json.loads(cj.read_text(encoding="utf-8"))
+        if len(cd.get("courses", [])) < 8:
+            err("courses.json: too few courses")
+        for c in cd["courses"]:
+            if not c.get("stops"):
+                err(f"courses.json: {c.get('id')} has no stops")
+            if c.get("sponsors"):
+                err(f"courses.json: disabled sponsor leaked for {c.get('id')}")
+
+    # sponsor placeholders must not appear while everything is disabled
+    for f in PUBLIC.rglob("*.html"):
+        raw = f.read_text(encoding="utf-8")
+        if "sponsor-card" in raw or "Partner Pick" in raw:
+            err(f"{f.relative_to(PUBLIC)}: sponsor markup rendered while disabled")
+
+    # manifests
+    for lang in LANGS:
+        mf = PUBLIC / lang / "manifest.webmanifest"
+        if not mf.exists():
+            err(f"manifest missing for {lang}")
+            continue
+        m = json.loads(mf.read_text(encoding="utf-8"))
+        for key in ("name", "short_name", "start_url", "scope", "display", "icons", "theme_color"):
+            if key not in m:
+                err(f"manifest {lang}: {key} missing")
+        if m.get("start_url") != f"/{lang}/":
+            err(f"manifest {lang}: start_url {m.get('start_url')}")
+        if "Korea, Unlocked." not in m.get("name", ""):
+            err(f"manifest {lang}: slogan missing")
+        sc = m.get("shortcuts", [])
+        if len(sc) != 5:
+            err(f"manifest {lang}: {len(sc)} shortcuts (want 5)")
+        urls = " ".join(x.get("url", "") for x in sc)
+        for want in ("tax-refund", "diet-card", "transit-card", "courses", "ticketing-clock"):
+            if want not in urls:
+                err(f"manifest {lang}: shortcut {want} missing")
+        for icon in m.get("icons", []):
+            if not (PUBLIC / icon["src"].lstrip("/")).exists():
+                err(f"manifest {lang}: icon file missing {icon['src']}")
+
+    # root language routing middleware
+    mw = ROOT / "functions" / "_middleware.js"
+    if not mw.exists():
+        err("functions/_middleware.js missing")
+    else:
+        mjs = mw.read_text(encoding="utf-8")
+        for token in ("ktk_lang", "request.cf", "JP", "TW", "CN", "KR", "BOT", "next()"):
+            if token not in mjs:
+                err(f"_middleware.js: {token} missing")
+
+    # feedback function exists and documents both bindings
+    fn = ROOT / "functions" / "api" / "feedback.js"
+    if not fn.exists():
+        err("functions/api/feedback.js missing")
+    else:
+        fjs = fn.read_text(encoding="utf-8")
+        for token in ("FEEDBACK_KV", "FEEDBACK_WEBHOOK_URL", "onRequestPost", "rel", "no-store"):
+            if token not in fjs and token not in ("rel",):
+                err(f"feedback.js: {token} missing")
+
+    # service worker + icons
+    sw = (PUBLIC / "sw.js").read_text(encoding="utf-8")
+    for token in ("install", "activate", "fetch", "caches.open"):
+        if token not in sw:
+            err(f"sw.js: {token} missing")
+    for icon in ("icon-192.png", "icon-512.png", "icon-180.png", "icon.svg", "og.png", "icon-maskable-512.png"):
+        if not (PUBLIC / "assets" / "img" / icon).exists():
+            err(f"asset missing: {icon}")
+
+    # tool scripts exist for every tool page
+    for s in TOOLS:
+        script = PUBLIC / "assets" / "js" / f"{s}.js"
+        if not script.exists():
+            err(f"tool script missing: {s}.js")
+        html = (PUBLIC / "en" / "tools" / s / "index.html").read_text(encoding="utf-8")
+        if f'/assets/js/{s}.js' not in html:
+            err(f"{s}: page does not load its script")
+
+    for lang in LANGS:
+        fh = (PUBLIC / lang / "feedback" / "index.html").read_text(encoding="utf-8")
+        if 'id="feedback-form"' not in fh or 'name="fb-type"' not in fh:
+            err(f"{lang}: feedback form missing")
+        if 'id="fb-email"' not in fh or 'id="fb-lang"' not in fh:
+            err(f"{lang}: feedback fields missing")
+        if "hsangwoo84@gmail.com" not in fh and "ui.mail" not in fh:
+            err(f"{lang}: feedback has no email fallback")
+        ch = (PUBLIC / lang / "courses" / "index.html").read_text(encoding="utf-8")
+        if 'id="course-list"' not in ch:
+            err(f"{lang}: courses list missing")
+        if ch.count('data-course=') < 8:
+            err(f"{lang}: fewer than 8 course cards")
+        if "ItemList" not in ch:
+            err(f"{lang}: courses ItemList JSON-LD missing")
+
+    # every tool page must have WebApplication + FAQPage JSON-LD; guides Article
+    for lang in LANGS:
+        for s in TOOLS:
+            html = (PUBLIC / lang / "tools" / s / "index.html").read_text(encoding="utf-8")
+            if '"WebApplication"' not in html or '"FAQPage"' not in html:
+                err(f"{lang}/{s}: JSON-LD types missing")
+            if "In 3 lines" in html and lang != "en":
+                err(f"{lang}/{s}: English summary label")
+        for s in GUIDES:
+            html = (PUBLIC / lang / "guides" / s / "index.html").read_text(encoding="utf-8")
+            if '"Article"' not in html:
+                err(f"{lang}/{s}: Article JSON-LD missing")
+
+    print(f"pages checked: {len(pages) + 2}")
+    print(f"errors: {len(errors)}")
+    for x in errors:
+        print("  ERR", x)
+    print(f"warnings: {len(warnings)}")
+    for x in warnings:
+        print("  WARN", x)
+    return 1 if errors else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
