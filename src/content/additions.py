@@ -45,7 +45,7 @@ ADD = {
    "food": {"name": "Food & Survival", "desc": "Eating safely, and who to call when something goes wrong."},
  },
  "common": {"feedback": "Feedback", "sponsor": {"badge": "Partner Pick", "sponsored": "Sponsored", "note": "Paid placement, marked as sponsored."}},
- "home": {"fact_refund_label": "Tax refund floor per receipt", "meta_line": "No sign-up · Official sources · Works offline once loaded", "cta_courses": "Browse courses", "courses_title": "Ready-made routes, by length and taste", "courses_sub": "Half a day or four, K-pop or palaces — each route is a station-by-station plan with times and map names.", "courses_cta": "Find a course", "categories_summary": ["Six tools in four groups: money, transit, K-pop, food.", "Each group keeps its guides next to the tool that does the work.", "Everything runs in the browser, in all four languages."], "quick_title": "Jump straight in", "quick_sub": "Six tools, one tap each. The things you need at the airport, the venue and the counter."},
+ "home": {"fact_refund_label": "Tax refund floor per receipt", "meta_line": "No sign-up · Official sources · Works offline once loaded", "cta_courses": "Browse courses", "courses_title": "Ready-made routes, by length and taste", "courses_sub": "Half a day or four, K-pop or palaces — each route is a station-by-station plan with times and map names.", "courses_cta": "Find a course", "categories_summary": ["Six tools in four groups: money, transit, K-pop, food.", "Each group keeps its guides next to the tool that does the work.", "Everything runs in the browser, in all five languages."], "quick_title": "Jump straight in", "quick_sub": "Six tools, one tap each. The things you need at the airport, the venue and the counter."},
  "courses": {
    "title": "Korea travel courses by length, region and theme | K-TripKit",
    "desc": "Find a Korea itinerary that fits: half-day to 4+ days, Seoul, Busan, Jeju or Gyeongju, K-pop, food, palaces or shopping. Each route lists stations, times and map tips.",
@@ -275,7 +275,7 @@ ADD = {
    "food": {"name": "食事・万一の備え", "desc": "安全に食べる。困ったときに誰へ連絡するか。"},
  },
  "common": {"feedback": "ご意見", "sponsor": {"badge": "Partner Pick", "sponsored": "広告", "note": "広告枠であることを明示しています。"}},
- "home": {"fact_refund_label": "1レシートの還付下限", "meta_line": "登録不要・公式出典・開けばオフラインでも", "cta_courses": "コースを見る", "courses_title": "日数と目的から選べるモデルコース", "courses_sub": "半日でも4日でも、K-POPでも宮殿でも。駅ごとの時間と地図用の韓国語名付き。", "courses_cta": "コースを探す", "categories_summary": ["ツール6つを4グループに：お金、交通、K-POP、食事。", "各グループに、その道具と関連ガイドを並べています。", "すべてブラウザで動き、4言語に対応。"], "quick_title": "すぐ使う", "quick_sub": "6つのツール、ワンタップ。空港・会場・レジで必要なもの。"},
+ "home": {"fact_refund_label": "1レシートの還付下限", "meta_line": "登録不要・公式出典・開けばオフラインでも", "cta_courses": "コースを見る", "courses_title": "日数と目的から選べるモデルコース", "courses_sub": "半日でも4日でも、K-POPでも宮殿でも。駅ごとの時間と地図用の韓国語名付き。", "courses_cta": "コースを探す", "categories_summary": ["ツール6つを4グループに：お金、交通、K-POP、食事。", "各グループに、その道具と関連ガイドを並べています。", "すべてブラウザで動き、5言語に対応。"], "quick_title": "すぐ使う", "quick_sub": "6つのツール、ワンタップ。空港・会場・レジで必要なもの。"},
  "courses": {
    "title": "韓国旅行コース — 日数・地域・テーマで探す | K-TripKit",
    "desc": "半日から4日以上、ソウル・釜山・済州・慶州、K-POP・グルメ・宮殿・ショッピング。駅・所要時間・地図のコツ付きのモデルコース。",

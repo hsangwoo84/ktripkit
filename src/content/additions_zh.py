@@ -41,7 +41,7 @@ ADD_ZH = {
    "food": {"name": "飲食與應急", "desc": "吃得安全，出事時該打給誰。"},
  },
  "common": {"feedback": "意見回饋", "sponsor": {"badge": "Partner Pick", "sponsored": "贊助", "note": "此為付費版位，已標示為贊助。"}},
- "home": {"fact_refund_label": "每張收據退稅門檻", "meta_line": "免註冊・官方來源・載入後可離線", "cta_courses": "看行程", "courses_title": "依天數與目的選好的現成路線", "courses_sub": "半日或四天、K-POP 或宮闕。每條路線都有逐站時間與可貼進地圖的韓文名。", "courses_cta": "找行程", "categories_summary": ["六個工具分成四組：金錢、交通、K-POP、飲食。", "每組都把相關指南放在工具旁邊。", "全部在瀏覽器執行，四種語言。"], "quick_title": "直接開始", "quick_sub": "6 個工具，一鍵直達。機場、場館、櫃檯真正用得到的東西。"},
+ "home": {"fact_refund_label": "每張收據退稅門檻", "meta_line": "免註冊・官方來源・載入後可離線", "cta_courses": "看行程", "courses_title": "依天數與目的選好的現成路線", "courses_sub": "半日或四天、K-POP 或宮闕。每條路線都有逐站時間與可貼進地圖的韓文名。", "courses_cta": "找行程", "categories_summary": ["六個工具分成四組：金錢、交通、K-POP、飲食。", "每組都把相關指南放在工具旁邊。", "全部在瀏覽器執行，五種語言。"], "quick_title": "直接開始", "quick_sub": "6 個工具，一鍵直達。機場、場館、櫃檯真正用得到的東西。"},
  "courses": {
    "title": "韓國旅遊行程 — 依天數、地區、主題搜尋 | K-TripKit",
    "desc": "半日到 4 天以上，首爾、釜山、濟州、慶州，K-POP、美食、宮闕、購物。每條路線都有車站、時間與地圖技巧。",
@@ -271,7 +271,7 @@ ADD_ZH = {
    "food": {"name": "饮食与应急", "desc": "吃得安全，出事时该打给谁。"},
  },
  "common": {"feedback": "意见反馈", "sponsor": {"badge": "Partner Pick", "sponsored": "赞助", "note": "此为付费版位，已标注为赞助。"}},
- "home": {"fact_refund_label": "每张收据退税门槛", "meta_line": "免注册・官方来源・加载后可离线", "cta_courses": "看行程", "courses_title": "按天数与目的选好的现成路线", "courses_sub": "半日或四天、K-POP 或宫殿。每条路线都有逐站时间与可粘进地图的韩文名。", "courses_cta": "找行程", "categories_summary": ["六个工具分成四组：金钱、交通、K-POP、饮食。", "每组都把相关指南放在工具旁边。", "全部在浏览器运行，四种语言。"], "quick_title": "直接开始", "quick_sub": "6 个工具，一键直达。机场、场馆、柜台真正用得到的东西。"},
+ "home": {"fact_refund_label": "每张收据退税门槛", "meta_line": "免注册・官方来源・加载后可离线", "cta_courses": "看行程", "courses_title": "按天数与目的选好的现成路线", "courses_sub": "半日或四天、K-POP 或宫殿。每条路线都有逐站时间与可粘进地图的韩文名。", "courses_cta": "找行程", "categories_summary": ["六个工具分成四组：金钱、交通、K-POP、饮食。", "每组都把相关指南放在工具旁边。", "全部在浏览器运行，五种语言。"], "quick_title": "直接开始", "quick_sub": "6 个工具，一键直达。机场、场馆、柜台真正用得到的东西。"},
  "courses": {
    "title": "韩国旅游行程 — 按天数、地区、主题搜索 | K-TripKit",
    "desc": "半日到 4 天以上，首尔、釜山、济州、庆州，K-POP、美食、宫殿、购物。每条路线都有车站、时间与地图技巧。",
