@@ -776,7 +776,7 @@ def write_robots():
 def write_llms():
     lines = ["# K-TripKit", "",
              "> Korea, Unlocked. Free, source-linked tools and guides for visitors to Korea, in English, Japanese,",
-             "> Traditional Chinese and Simplified Chinese. No login, no ads in the tools, calculations run in the browser.",
+             "> Traditional Chinese, Simplified Chinese and Korean. No login, no ads in the tools, calculations run in the browser.",
              "", f"Site: {BASE}/", f"Checked: {CHECKED}", "", "## Languages"]
     for code in LANGS:
         lines.append(f"- {LANG_META[code]['native']}: {BASE}/{code}/")
