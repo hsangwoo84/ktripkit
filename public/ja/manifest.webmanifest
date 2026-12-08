@@ -36,6 +36,14 @@
   ],
   "shortcuts": [
     {
+      "name": "タクシーカード・運賃",
+      "url": "/ja/tools/taxi-card/"
+    },
+    {
+      "name": "為替・天気",
+      "url": "/ja/tools/live-korea/"
+    },
+    {
       "name": "免税還付計算",
       "url": "/ja/tools/tax-refund/"
     },

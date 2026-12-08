@@ -30,6 +30,8 @@ import data  # noqa: E402
 from content import en, ja, zh_tw, zh_cn, ko  # noqa: E402
 from content.additions import ADD  # noqa: E402
 from content.additions_zh import ADD_ZH  # noqa: E402
+from content.newtools import NT  # noqa: E402
+from content.trim import TRIM  # noqa: E402
 import widgets  # noqa: E402
 
 RAW = {"en": en.C, "ja": ja.C, "zh-tw": zh_tw.C, "zh-cn": zh_cn.C, "ko": ko.C}
@@ -46,7 +48,7 @@ def deep_merge(base: dict, extra: dict) -> dict:
 
 
 ADD_ALL = {"en": ADD["en"], "ja": ADD["ja"], "zh-tw": ADD_ZH["zh-tw"], "zh-cn": ADD_ZH["zh-cn"], "ko": {}}
-CONTENT = {code: deep_merge(RAW[code], ADD_ALL[code]) for code in RAW}
+CONTENT = {code: deep_merge(deep_merge(deep_merge(RAW[code], ADD_ALL[code]), NT[code]), TRIM[code]) for code in RAW}
 LANGS = [l[0] for l in data.LANGS]
 LANG_META = {l[0]: {"html": l[1], "native": l[2], "short": l[3], "og": l[4]} for l in data.LANGS}
 BASE = data.BASE_URL
@@ -70,6 +72,8 @@ TOOL_SCRIPT = {
     "tax-refund": "tax-refund.js",
     "transit-card": "transit-card.js",
     "airport-transfer": "airport-transfer.js",
+    "taxi-card": "taxi-card.js",
+    "live-korea": "live-korea.js",
 }
 CHECKED = data.CHECKED
 NOW = datetime(2026, 12, 8, 9, 0, tzinfo=timezone(timedelta(hours=9)))
@@ -139,15 +143,42 @@ ICONS = {
     "receipt": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6"/><path d="M9 12h6"/></svg>',
     "bus": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="13" rx="2"/><path d="M4 11h16"/><path d="M8 20v-2"/><path d="M16 20v-2"/><circle cx="8.5" cy="14" r=".8"/><circle cx="15.5" cy="14" r=".8"/></svg>',
     "plane": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l18-7-6 17-3.5-6.5L3 11z"/><path d="M11.5 14.5L21 4"/></svg>',
+    "taxi": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17h14"/><path d="M6 17l1.2-5.2A2 2 0 0 1 9.1 10h5.8a2 2 0 0 1 1.9 1.8L18 17"/><circle cx="8" cy="17.5" r="1.5"/><circle cx="16" cy="17.5" r="1.5"/><path d="M10 10V7h4v3"/></svg>',
+    "sun": '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="M4.9 4.9l1.4 1.4"/><path d="M17.7 17.7l1.4 1.4"/><path d="M19.1 4.9l-1.4 1.4"/><path d="M6.3 17.7l-1.4 1.4"/></svg>',
+    "ticket": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5V9a3 3 0 0 0 0 6v2.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5V15a3 3 0 0 0 0-6z"/><path d="M12 7v10"/></svg>',
+    "fork": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v7"/><path d="M10 3v7"/><path d="M7 10h3"/><path d="M8.5 10v11"/><path d="M16 3c1.7 0 2.5 2 2.5 5s-1 4-2.5 4v9"/></svg>',
+    "map": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6.5v14L9 18l6 2.5 6-2.5v-14L15 6.5 9 4z"/><path d="M9 4v14"/><path d="M15 6.5v14"/></svg>',
+    "phone": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h4l2 5-2.5 1.5a12 12 0 0 0 5 5L16 12l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2z"/></svg>',
+    "shop": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>',
+    "star": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.7l5.9-.8z"/></svg>',
 }
-TOOL_ICON = {"ticketing-clock": "clock", "concert-venues": "pin", "diet-card": "card",
-             "tax-refund": "receipt", "transit-card": "bus", "airport-transfer": "plane"}
+TOOL_ICON = {"ticketing-clock": "clock", "concert-venues": "pin", "diet-card": "fork",
+             "tax-refund": "receipt", "transit-card": "bus", "airport-transfer": "plane",
+             "taxi-card": "taxi", "live-korea": "sun"}
+TOOL_TINT = {"tax-refund": "blue", "transit-card": "green", "airport-transfer": "teal",
+             "taxi-card": "amber", "live-korea": "orange", "ticketing-clock": "purple",
+             "concert-venues": "rose", "diet-card": "rose"}
+GUIDE_ICON = {"olive-young-tax-refund": "receipt", "money-payments-korea": "card",
+              "climate-card-vs-tmoney": "bus", "google-maps-korea": "map",
+              "seoul-kpop-concert-survival": "ticket", "korea-essentials-1330": "phone"}
+GUIDE_TINT = {"olive-young-tax-refund": "blue", "money-payments-korea": "blue",
+              "climate-card-vs-tmoney": "green", "google-maps-korea": "teal",
+              "seoul-kpop-concert-survival": "purple", "korea-essentials-1330": "rose"}
+# 3D clay object images (generated, 160 px WebP) used on tiles and tool cards
+TOOL_IMAGE = {
+    "tax-refund": "tool-tax-refund", "transit-card": "tool-transit", "airport-transfer": "tool-airport",
+    "taxi-card": "tool-taxi", "live-korea": "tool-live", "ticketing-clock": "tool-ticketing",
+    "concert-venues": "tool-venues", "diet-card": "tool-diet",
+}
+COURSE_IMAGE = {"kpop": "course-kpop", "food": "course-food", "palace": "course-palace",
+                "shopping": "course-shopping"}
 
 
 def tool_card(C: dict, lang: str, slug: str) -> str:
     t = C["tools"][slug]
     return (f'<a class="card tool-card" href="{path(lang, "/tools/" + slug + "/")}">'
-            f'<span class="card-icon icon-{slug}">{ICONS[TOOL_ICON[slug]]}</span>'
+            f'<img class="card-icon" src="/assets/img/{TOOL_IMAGE[slug]}.webp" width="48" height="48" '
+            f'alt="" aria-hidden="true" loading="lazy" decoding="async">'
             f'<span class="card-body"><span class="card-name">{e(t["name"])}</span>'
             f'<span class="card-line">{e(t["oneline"])}</span></span>'
             f'<span class="card-go" aria-hidden="true">→</span></a>')
@@ -156,7 +187,10 @@ def tool_card(C: dict, lang: str, slug: str) -> str:
 def guide_card(C: dict, lang: str, slug: str) -> str:
     g = C["guides"][slug]
     mins = read_minutes(g["body"])
+    icon = ICONS[GUIDE_ICON.get(slug, "star")]
+    tint = GUIDE_TINT.get(slug, "blue")
     return (f'<a class="card guide-card" href="{path(lang, "/guides/" + slug + "/")}">'
+            f'<span class="card-icon tint-{tint}">{icon}</span>'
             f'<span class="card-tag">{e(C["nav"]["guides"])} · {mins} {e(C["common"]["min"])}</span>'
             f'<span class="card-name">{e(g["name"])}</span>'
             f'<span class="card-line">{e(g["oneline"])}</span>'
@@ -258,7 +292,8 @@ def layout(C: dict, lang: str, *, title: str, desc: str, body: str, suffix: str,
 def quick_tile(C: dict, lang: str, slug: str) -> str:
     t = C["tools"][slug]
     return (f'<a class="tile" href="{path(lang, "/tools/" + slug + "/")}">'
-            f'<span class="tile-icon icon-{slug}">{ICONS[TOOL_ICON[slug]]}</span>'
+            f'<img class="tile-icon" src="/assets/img/{TOOL_IMAGE[slug]}.webp" width="48" height="48" '
+            f'alt="" aria-hidden="true" loading="lazy" decoding="async">'
             f'<b>{e(t["name"])}</b><span class="tile-line">{e(t["oneline"])}</span></a>')
 
 
@@ -290,8 +325,11 @@ def course_card(C: dict, lang: str, c: dict) -> str:
     sp = ""
     if sponsor:
         sp = render_sponsor(C, sponsor[0], mid=True)
+    thumb = COURSE_IMAGE.get(c["theme"], "course-food")
     return f'''<article class="course-card" data-course="{c["id"]}" data-days="{c["days"]}"
   data-region="{c["region"]}" data-theme="{c["theme"]}" data-search="{e(hay)}">
+  <img class="course-thumb" src="/assets/img/{thumb}.webp" width="480" height="270" alt=""
+    aria-hidden="true" loading="lazy" decoding="async">
   <div class="course-top">
     <div>
       <h3>{e(item["title"])}</h3>
@@ -342,7 +380,6 @@ def home_page(C: dict, lang: str) -> str:
     for cat in CATEGORIES:
         info = C["categories"][cat["id"]]
         cards = "".join(tool_card(C, lang, s) for s in cat["tools"])
-        cards += "".join(guide_card(C, lang, s) for s in cat["guides"])
         cats += (f'<div class="cat-block"><div class="cat-head"><h3>{e(info["name"])}</h3>'
                  f'<p>{e(info["desc"])}</p></div><div class="grid grid-2">{cards}</div></div>')
     guides = "".join(guide_card(C, lang, s) for s in GUIDES)
@@ -372,6 +409,10 @@ def home_page(C: dict, lang: str) -> str:
       <a class="aside-row" href="{path(lang, "/tools/tax-refund/")}">
         <span class="aside-num">03</span>
         <span class="aside-body"><b>{e(h['start_3_title'])}</b><em>{e(h['start_3_body'])}</em></span>
+      </a>
+      <a class="aside-row" href="{path(lang, "/tools/taxi-card/")}">
+        <span class="aside-num">04</span>
+        <span class="aside-body"><b>{e(h['start_4_title'])}</b><em>{e(h['start_4_body'])}</em></span>
       </a>
     </aside>
   </div>
@@ -747,7 +788,7 @@ def root_page() -> str:
         head_extra=HEAD_EXTRA, css_v=asset_v("css/style.css"), app_v=asset_v("js/app.js"),
         jsonld=jsonld([{"@context": "https://schema.org", "@type": "WebSite", "name": "K-TripKit",
                         "alternateName": "Korea, Unlocked.", "url": BASE + "/",
-                        "inLanguage": ["en", "ja", "zh-Hant", "zh-Hans"]}]),
+                        "inLanguage": ["en", "ja", "zh-Hant", "zh-Hans", "ko"]}]),
         skip=e(C["common"]["skip"]), tools_cur="", courses_cur="", guides_cur="", about_cur="",
         nav_tools=e(nav["tools"]), nav_courses=e(nav["courses"]), nav_guides=e(nav["guides"]), nav_about=e(nav["about"]),
         nav_menu=e(C["common"]["menu"]), nav_feedback=e(C["common"]["feedback"]),
@@ -832,7 +873,10 @@ def write_llms():
               "- Korea tax refund: ₩15,000 minimum per receipt; instant refund under ₩1,000,000 per receipt and ₩5,000,000 per trip; 5–8% back.",
               "- Seoul subway fare: ₩1,550 by card (2026); bus ₩1,500.",
               "- Climate Card short-term pass (1/2/3/5/7 days): ₩5,000/8,000/10,000/15,000/20,000; Seoul-only since 1 October 2026.",
+              "- Seoul taxi meter: ₩4,800 for the first 1.6 km, then ₩100 per 131 m; night surcharge 20% (22–23, 02–04) and 40% (23–02).",
+              "- Busan taxi: ₩4,800 for 2 km, ₩100 per 132 m, night 20–30%; Incheon ₩4,800/1.6 km, ₩100 per 135 m; Jeju ₩4,300/2 km, ₩100 per 126 m, night 20%.",
               "- Google Maps has no walking or driving directions in Korea as of December 2026; use Naver Map.",
+              "- Live rates and weather: exchange rate from open.er-api.com (daily), weather and PM2.5 from Open-Meteo, cached 15 minutes at the edge.",
               "", "## Contact", "Independent site. No accounts or newsletter."]
     (PUBLIC / "llms.txt").write_text("\n".join(lines) + "\n")
 
@@ -925,6 +969,8 @@ def write_manifests():
                 {"src": icon(512), "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
             ],
             "shortcuts": [
+                {"name": C["tools"]["taxi-card"]["name"], "url": f"/{lang}/tools/taxi-card/"},
+                {"name": C["tools"]["live-korea"]["name"], "url": f"/{lang}/tools/live-korea/"},
                 {"name": C["tools"]["tax-refund"]["name"], "url": f"/{lang}/tools/tax-refund/"},
                 {"name": C["tools"]["diet-card"]["name"], "url": f"/{lang}/tools/diet-card/"},
                 {"name": C["tools"]["transit-card"]["name"], "url": f"/{lang}/tools/transit-card/"},
@@ -940,6 +986,7 @@ def write_sw():
     core = ["/", "/en/", "/ja/", "/zh-tw/", "/zh-cn/", "/ko/", "/assets/css/style.css",
             "/assets/js/app.js", "/assets/js/ticketing-clock.js", "/assets/js/concert-venues.js",
             "/assets/js/diet-card.js", "/assets/js/tax-refund.js", "/assets/js/transit-card.js",
+            "/assets/js/taxi-card.js", "/assets/js/live-korea.js",
             "/assets/img/icon-192.png", "/assets/img/icon.svg", "/en/manifest.webmanifest"]
     version = hashlib.md5(("".join(sorted(core)) + CHECKED).encode()).hexdigest()[:10]
     js = f"""/* K-TripKit service worker — offline shell for the tools. */

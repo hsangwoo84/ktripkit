@@ -4,11 +4,13 @@ from __future__ import annotations
 
 import functools
 import http.server
+import json
 import os
 import socketserver
 import sys
 import threading
 import time
+import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -30,11 +32,84 @@ def fail(msg: str) -> None:
 
 
 def serve() -> socketserver.TCPServer:
-    handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(PUBLIC))
-    socketserver.TCPServer.allow_reuse_address = True
-    httpd = socketserver.TCPServer(("127.0.0.1", PORT), handler)
+    class Handler(http.server.SimpleHTTPRequestHandler):
+        def __init__(self, *a, **k):
+            super().__init__(*a, directory=str(PUBLIC), **k)
+
+        def do_GET(self):
+            if self.path.split("?")[0] == "/api/live-korea":
+                try:
+                    body = json.dumps(live_payload()).encode("utf-8")
+                except Exception as ex:  # noqa: BLE001
+                    self.send_error(503, str(ex))
+                    return
+                self.send_response(200)
+                self.send_header("content-type", "application/json; charset=utf-8")
+                self.send_header("content-length", str(len(body)))
+                self.end_headers()
+                self.wfile.write(body)
+                return
+            return super().do_GET()
+
+        def log_message(self, *a):
+            pass
+
+    socketserver.ThreadingTCPServer.allow_reuse_address = True
+    httpd = socketserver.ThreadingTCPServer(("127.0.0.1", PORT), Handler)
+    httpd.daemon_threads = True
     threading.Thread(target=httpd.serve_forever, daemon=True).start()
     return httpd
+
+
+# The real Pages Function cannot run under a plain static server, so the test
+# server answers /api/live-korea the same way it does: three public upstreams,
+# the same JSON shape, and the live values of the moment (never fixtures).
+_LIVE = {"at": 0.0, "body": None}
+LIVE_CITIES = [("seoul", 37.5665, 126.9780), ("busan", 35.1796, 129.0756),
+               ("jeju", 33.4996, 126.5312), ("incheon", 37.4563, 126.7052)]
+
+
+def _get_json(url: str) -> dict | list:
+    req = urllib.request.Request(url, headers={"User-Agent": "K-TripKit-test/1.0", "accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return json.load(r)
+
+
+def live_payload() -> dict:
+    if _LIVE["body"] and time.time() - _LIVE["at"] < 900:
+        return _LIVE["body"]
+    lat = ",".join(str(c[1]) for c in LIVE_CITIES)
+    lon = ",".join(str(c[2]) for c in LIVE_CITIES)
+    fx = _get_json("https://open.er-api.com/v6/latest/KRW")
+    wx = _get_json("https://api.open-meteo.com/v1/forecast?latitude=" + lat + "&longitude=" + lon +
+                   "&current=temperature_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m"
+                   "&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max"
+                   "&timezone=Asia%2FSeoul&forecast_days=1")
+    air = _get_json("https://air-quality-api.open-meteo.com/v1/air-quality?latitude=" + lat +
+                    "&longitude=" + lon + "&current=pm2_5,pm10&timezone=Asia%2FSeoul")
+    cities = []
+    for i, (cid, _, _) in enumerate(LIVE_CITIES):
+        w = (wx[i] if isinstance(wx, list) else wx) or {}
+        a = (air[i] if isinstance(air, list) else air) or {}
+        cur, day, aq = w.get("current", {}), w.get("daily", {}), a.get("current", {})
+        cities.append({
+            "id": cid, "temp": cur.get("temperature_2m"), "feels": cur.get("apparent_temperature"),
+            "precip": cur.get("precipitation"), "code": cur.get("weather_code"), "wind": cur.get("wind_speed_10m"),
+            "tmax": (day.get("temperature_2m_max") or [None])[0],
+            "tmin": (day.get("temperature_2m_min") or [None])[0],
+            "pop": (day.get("precipitation_probability_max") or [None])[0],
+            "pm25": aq.get("pm2_5"), "pm10": aq.get("pm10"),
+            "obs": cur.get("time"), "airObs": aq.get("time"),
+        })
+    body = {
+        "ok": True, "generated": "test",
+        "fx": {"base": "KRW", "rates": fx["rates"], "updated": fx.get("time_last_update_utc"),
+               "source": "https://open.er-api.com/v6/latest/KRW"},
+        "cities": cities,
+    }
+    _LIVE["body"] = body
+    _LIVE["at"] = time.time()
+    return body
 
 
 CLS_INIT = """
@@ -70,7 +145,8 @@ def main() -> int:
     pages = ["/", "/en/", "/ja/", "/zh-tw/", "/zh-cn/", "/ko/",
              "/en/tools/", "/en/tools/ticketing-clock/", "/ja/tools/concert-venues/",
              "/zh-tw/tools/diet-card/", "/zh-cn/tools/tax-refund/", "/en/tools/transit-card/",
-             "/en/tools/airport-transfer/", "/ja/tools/airport-transfer/", "/en/courses/",
+             "/en/tools/airport-transfer/", "/ja/tools/airport-transfer/", "/en/tools/taxi-card/",
+             "/ko/tools/taxi-card/", "/en/tools/live-korea/", "/zh-tw/tools/live-korea/", "/en/courses/",
              "/zh-tw/courses/", "/en/guides/", "/en/guides/seoul-kpop-concert-survival/",
              "/ja/guides/climate-card-vs-tmoney/", "/zh-cn/guides/google-maps-korea/",
              "/zh-tw/guides/olive-young-tax-refund/", "/en/guides/money-payments-korea/",
@@ -165,11 +241,118 @@ def main() -> int:
         page.goto(f"http://127.0.0.1:{PORT}/en/tools/airport-transfer/", wait_until="networkidle")
         page.wait_for_timeout(300)
         page.screenshot(path=str(DOWN / "ktripkit-airport-desktop.png"), full_page=True)
+
+        # ---------- taxi card: fare, night surcharge, driver card
+        page.goto(f"http://127.0.0.1:{PORT}/en/tools/taxi-card/", wait_until="networkidle")
+        page.select_option("#tx-from", "seoul_station")
+        page.select_option("#tx-to", "myeongdong")
+        page.fill("#tx-time", "14:00")
+        page.wait_for_timeout(300)
+        calc = page.evaluate("""() => {
+          const a = {lat: 37.55389, lon: 126.96988}, b = {lat: 37.56131, lon: 126.98509};
+          const km = window.KTK.taxi.kmBetween(a, b) * 1.3;
+          return window.KTK.taxi.fare('seoul', km, '14:00');
+        }""")
+        rng = page.inner_text("#tx-range")
+        if f"{calc['low']:,}" not in rng or f"{calc['high']:,}" not in rng:
+            fail(f"taxi fare range {rng!r} != {calc['low']}-{calc['high']} ({calc['km']} km)")
+        if "Day" not in page.inner_text("#tx-detail"):
+            fail("taxi day rate not labelled")
+        page.fill("#tx-time", "23:30")
+        page.wait_for_timeout(200)
+        if "40%" not in page.inner_text("#tx-detail"):
+            fail(f"taxi late-night surcharge not applied: {page.inner_text('#tx-detail')!r}")
+        night = page.evaluate("window.KTK.taxi.fare('seoul', 4.2, '23:30')")
+        if night["rate"] != 0.4 or night["low"] != 9520:
+            fail(f"taxi night vector {night}")
+        page.click("#tx-show-take")
+        page.wait_for_timeout(250)
+        if not page.is_visible("#tx-overlay"):
+            fail("taxi driver card did not open")
+        if page.inner_text("#tx-ko").strip() != "명동":
+            fail(f"taxi card Korean name {page.inner_text('#tx-ko')!r}")
+        if "기사님" not in page.inner_text("#tx-phrase"):
+            fail("taxi card phrase missing")
+        href = page.get_attribute("#tx-naver", "href") or ""
+        if "map.naver.com/p/search/" not in href:
+            fail(f"taxi Naver link {href!r}")
+        page.screenshot(path=str(DOWN / "ktripkit-taxi-card-overlay.png"))
+        page.keyboard.press("Escape")
+        page.wait_for_timeout(200)
+        if page.is_visible("#tx-overlay"):
+            fail("taxi card did not close on Escape")
+        page.click("#tx-show-stop")
+        page.wait_for_timeout(200)
+        if "세워" not in page.inner_text("#tx-phrase"):
+            fail(f"taxi stop phrase {page.inner_text('#tx-phrase')!r}")
+        page.click("#tx-close")
+        page.fill("#tx-custom", "서울 중구 세종대로 110")
+        page.wait_for_timeout(250)
+        if page.inner_text("#tx-range").strip() != "–":
+            fail(f"custom address should not compute a fare: {page.inner_text('#tx-range')!r}")
+        page.click("#tx-show-take")
+        page.wait_for_timeout(200)
+        if "세종대로" not in page.inner_text("#tx-ko"):
+            fail(f"typed address not on card: {page.inner_text('#tx-ko')!r}")
+        page.keyboard.press("Escape")
+
+        # ---------- live rates + weather
+        page.goto(f"http://127.0.0.1:{PORT}/en/tools/live-korea/", wait_until="networkidle")
+        try:
+            page.wait_for_function("() => { const o = document.getElementById('lk-out'); return o && o.textContent.trim() !== '–'; }", timeout=15000)
+        except Exception:  # noqa: BLE001
+            fail("live rates never rendered")
+        rate_line = page.inner_text("#lk-rate")
+        if "1 USD = " not in rate_line:
+            fail(f"live rate line {rate_line!r}")
+        page.fill("#lk-amount", "50000")
+        page.wait_for_timeout(250)
+        shown = page.inner_text("#lk-out")
+        want = page.evaluate("() => window.KTK.live.format(window.KTK.live.convert(50000, 'KRW', 'USD'), 2)")
+        if shown.strip() != want:
+            fail(f"live conversion {shown!r} != {want!r}")
+        page.click("#lk-swap")
+        page.wait_for_timeout(200)
+        if page.eval_on_selector("#lk-from", "e => e.value") != "USD":
+            fail("live swap did not swap currencies")
+        page.click("#lk-swap")
+        page.click(".chip-lite[data-won='100000']")
+        page.wait_for_timeout(200)
+        if page.eval_on_selector("#lk-amount", "e => e.value") != "100000":
+            fail("live quick chip did not set the amount")
+        cards = page.query_selector_all(".lk-city")
+        if len(cards) != 4:
+            fail(f"live weather cards {len(cards)}")
+        if "Seoul" not in page.inner_text("#lk-cities"):
+            fail("live weather city names missing")
+        if "PM2.5" not in page.inner_text("#lk-cities"):
+            fail("live PM2.5 missing")
+        if page.inner_text("#lk-shop").count("₩") < 4:
+            fail("live shop prices missing")
+        page.screenshot(path=str(DOWN / "ktripkit-live-rates-weather.png"), full_page=True)
+
+        # no upstream and no function: the page must say so, not invent numbers
+        err_ctx = browser.new_context(viewport={"width": 390, "height": 844}, locale="en-US")
+        err_page = err_ctx.new_page()
+        err_page.route("**/api/live-korea", lambda route: route.fulfill(status=503, body="{}"))
+        err_page.route("**open-meteo.com/**", lambda route: route.abort())
+        err_page.route("**open.er-api.com/**", lambda route: route.abort())
+        err_page.goto(f"http://127.0.0.1:{PORT}/en/tools/live-korea/", wait_until="domcontentloaded")
+        err_page.wait_for_timeout(2500)
+        if not err_page.is_visible("#lk-error"):
+            fail("live error state not shown when every source fails")
+        if err_page.inner_text("#lk-out").strip() != "–":
+            fail(f"live error state shows a value: {err_page.inner_text('#lk-out')!r}")
+        err_page.screenshot(path=str(DOWN / "ktripkit-live-error.png"))
+        err_ctx.close()
         ctx.close()
 
         ctx = browser.new_context(viewport={"width": 390, "height": 844}, device_scale_factor=2,
                                   is_mobile=True, has_touch=True, locale="en-US")
         page = ctx.new_page()
+        page.goto(f"http://127.0.0.1:{PORT}/en/", wait_until="networkidle")
+        page.wait_for_timeout(600)
+        page.screenshot(path=str(DOWN / "ktripkit-home-mobile-visual.png"), full_page=True)
         page.goto(f"http://127.0.0.1:{PORT}/en/tools/", wait_until="networkidle")
         page.wait_for_timeout(500)
         page.screenshot(path=str(DOWN / "ktripkit-tools-mobile.png"), full_page=True)
@@ -185,6 +368,22 @@ def main() -> int:
         page.click("#dc-show")
         page.wait_for_timeout(300)
         page.screenshot(path=str(DOWN / "ktripkit-diet-card-mobile.png"))
+        page.goto(f"http://127.0.0.1:{PORT}/ko/tools/taxi-card/", wait_until="networkidle")
+        page.select_option("#tx-to", "kspo")
+        page.fill("#tx-time", "19:30")
+        page.wait_for_timeout(300)
+        page.screenshot(path=str(DOWN / "ktripkit-taxi-live.png"), full_page=True)
+        page.click("#tx-show-take")
+        page.wait_for_timeout(300)
+        page.screenshot(path=str(DOWN / "ktripkit-taxi-card-mobile.png"))
+        page.keyboard.press("Escape")
+        page.goto(f"http://127.0.0.1:{PORT}/en/tools/live-korea/", wait_until="networkidle")
+        try:
+            page.wait_for_function("() => { const o = document.getElementById('lk-out'); return o && o.textContent.trim() !== '–'; }", timeout=15000)
+        except Exception:  # noqa: BLE001
+            fail("live rates never rendered on mobile")
+        page.wait_for_timeout(400)
+        page.screenshot(path=str(DOWN / "ktripkit-live-rates-weather-mobile.png"), full_page=True)
         ctx.close()
 
         # ---------- functional + JS unit tests

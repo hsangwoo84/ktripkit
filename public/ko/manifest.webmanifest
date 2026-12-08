@@ -36,6 +36,14 @@
   ],
   "shortcuts": [
     {
+      "name": "택시 카드·요금",
+      "url": "/ko/tools/taxi-card/"
+    },
+    {
+      "name": "실시간 환율·날씨",
+      "url": "/ko/tools/live-korea/"
+    },
+    {
       "name": "부가세 환급 계산",
       "url": "/ko/tools/tax-refund/"
     },

@@ -14,6 +14,8 @@ import data  # noqa: E402
 from content import en, ja, zh_tw, zh_cn, ko  # noqa: E402
 from content.additions import ADD  # noqa: E402
 from content.additions_zh import ADD_ZH  # noqa: E402
+from content.newtools import NT  # noqa: E402
+from content.trim import TRIM  # noqa: E402
 
 fails: list[str] = []
 
@@ -129,11 +131,11 @@ for c in data.COURSES:
 
 # ---------------------------------------------------------------- content parity
 MERGED = {
-    "en": deep_merge(en.C, ADD["en"]),
-    "ja": deep_merge(ja.C, ADD["ja"]),
-    "zh-tw": deep_merge(zh_tw.C, ADD_ZH["zh-tw"]),
-    "zh-cn": deep_merge(zh_cn.C, ADD_ZH["zh-cn"]),
-    "ko": ko.C,
+    "en": deep_merge(deep_merge(deep_merge(en.C, ADD["en"]), NT["en"]), TRIM["en"]),
+    "ja": deep_merge(deep_merge(deep_merge(ja.C, ADD["ja"]), NT["ja"]), TRIM["ja"]),
+    "zh-tw": deep_merge(deep_merge(deep_merge(zh_tw.C, ADD_ZH["zh-tw"]), NT["zh-tw"]), TRIM["zh-tw"]),
+    "zh-cn": deep_merge(deep_merge(deep_merge(zh_cn.C, ADD_ZH["zh-cn"]), NT["zh-cn"]), TRIM["zh-cn"]),
+    "ko": deep_merge(deep_merge(ko.C, NT["ko"]), TRIM["ko"]),
 }
 for code in ("ja", "zh-tw", "zh-cn", "ko"):
     missing = diff_keys(MERGED["en"], MERGED[code])
@@ -153,9 +155,93 @@ for code, C in MERGED.items():
         item = C["courses"]["items"].get(c["id"])
         check(item and item.get("title") and item.get("summary"), f"{code}: course {c['id']} copy missing")
 
+# card copy must stay short enough to scan: one line, no full sentences
+for code, C in MERGED.items():
+    limit = 46 if code == "en" else 28
+    for t in data.ALL_TOOLS:
+        line = C["tools"][t]["oneline"]
+        check(len(line) <= limit, f"{code}/{t}: oneline {len(line)} chars > {limit}: {line!r}")
+        check(not line.rstrip().endswith("."), f"{code}/{t}: oneline is a sentence")
+    for g in data.ALL_GUIDES:
+        line = C["guides"][g]["oneline"]
+        check(len(line) <= limit, f"{code}/{g}: oneline {len(line)} chars > {limit}: {line!r}")
+    check(len(C["home"]["lede"]) <= (60 if code == "en" else 40), f"{code}: hero lede too long")
+
 # sponsor slots stay disabled and empty
 check(all(not s["enabled"] for s in data.SPONSORS), "sponsor enabled unexpectedly")
 check(data.sponsors_for("seoul", "food", "mid") == [], "sponsor match leaked")
+
+# ---------------------------------------------------------------- taxi tariffs
+check(set(data.TAXI_CITIES) == {"seoul", "incheon", "busan", "jeju"}, "taxi cities")
+for cid, t in data.TAXI_CITIES.items():
+    check(t["base"] in (4_300, 4_800), f"{cid}: base fare {t['base']}")
+    check(1.0 <= t["base_km"] <= 2.5, f"{cid}: base distance")
+    check(120 <= t["per_m"] <= 140, f"{cid}: per-metre rate")
+    check(t["night"], f"{cid}: no night window")
+    for w in t["night"]:
+        check(len(w) == 3 and 0 < w[2] <= 0.5, f"{cid}: night window {w}")
+check(data.TAXI_CITIES["seoul"]["night"][1][2] == 0.40, "Seoul 23-02 surcharge must be 40%")
+
+
+def taxi_fare(city, km, hhmm="12:00"):
+    c = data.TAXI_CITIES[city]
+    steps = round(max(0, km - c["base_km"]) * 1000 / c["per_m"])
+    base = c["base"] + steps * c["per_won"]
+    h, m = map(int, hhmm.split(":"))
+    now = h * 60 + m
+    rate = 0.0
+    for start, end, pct in c["night"]:
+        sh, sm = map(int, start.split(":"))
+        eh, em = map(int, end.split(":"))
+        s, e = sh * 60 + sm, eh * 60 + em
+        inside = (s <= now < e) if s < e else (now >= s or now < e)
+        if inside:
+            rate = max(rate, pct)
+    return round(base * (1 + rate) / 10) * 10, rate
+
+
+check(taxi_fare("seoul", 4.2) == (6_800, 0.0), f"Seoul 4.2 km day {taxi_fare('seoul', 4.2)}")
+check(taxi_fare("seoul", 1.0) == (4_800, 0.0), "Seoul base fare under 1.6 km")
+check(taxi_fare("seoul", 4.2, "23:30")[0] == 9_520, f"Seoul 4.2 km late night {taxi_fare('seoul', 4.2, '23:30')}")
+check(taxi_fare("seoul", 10, "02:30")[1] == 0.20, "Seoul 02:30 is a 20% window")
+check(taxi_fare("busan", 10, "00:30")[1] == 0.30, "Busan 00:30 is a 30% window")
+check(taxi_fare("jeju", 10, "22:00")[1] == 0.0, "Jeju has no surcharge at 22:00")
+check(taxi_fare("jeju", 10, "23:30")[1] == 0.20, "Jeju 23:30 is 20%")
+
+check(45 <= len(data.TAXI_PLACES) <= 52, f"{len(data.TAXI_PLACES)} taxi places")
+ids = [p["id"] for p in data.TAXI_PLACES]
+check(len(ids) == len(set(ids)), "duplicate taxi place id")
+areas = {p["area"] for p in data.TAXI_PLACES}
+check(areas == {"seoul", "incheon", "busan", "jeju"}, f"place areas {areas}")
+for p in data.TAXI_PLACES:
+    check(bool(p["ko"]) and bool(p["addr"]), f"{p['id']}: empty Korean name/address")
+    check(33.0 <= p["lat"] <= 38.7 and 124.5 <= p["lon"] <= 132.0, f"{p['id']}: coordinate outside Korea")
+    check(p["area"] in data.TAXI_CITIES, f"{p['id']}: unknown area")
+
+# Seoul Station to Myeongdong should land inside a plausible taxi distance
+st = next(p for p in data.TAXI_PLACES if p["id"] == "seoul_station")
+md = next(p for p in data.TAXI_PLACES if p["id"] == "myeongdong")
+d_lat = (md["lat"] - st["lat"]) * 111.32
+d_lon = (md["lon"] - st["lon"]) * 111.32 * math.cos(math.radians((st["lat"] + md["lat"]) / 2))
+km = math.hypot(d_lat, d_lon) * 1.3
+check(1.0 <= km <= 4.0, f"Seoul Station > Myeongdong {km:.2f} km")
+
+# ---------------------------------------------------------------- live data
+check(len(data.LIVE_CITIES) == 4, "four live cities")
+for c in data.LIVE_CITIES:
+    check(33.0 <= c["lat"] <= 38.7 and 124.5 <= c["lon"] <= 132.0, f"live city {c['id']} coordinate")
+codes = [c["code"] for c in data.CURRENCIES]
+for want in ("USD", "JPY", "TWD", "CNY", "EUR", "THB", "VND"):
+    check(want in codes, f"currency {want} missing")
+check(len(codes) == len(set(codes)), "duplicate currency")
+check(len(data.SHOP_PRICES) >= 4, "shop price examples")
+check(data.PM25_GRADES[0][0] == 15 and data.PM25_GRADES[1][0] == 35, "PM2.5 grade thresholds")
+
+# footer must stay truthful now that AdSense runs on every page
+for code, C in MERGED.items():
+    foot = C["common"]["footer_note"]
+    check("no ads" not in foot.lower() and "광고도 없" not in foot and "広告なし" not in foot
+          and "無廣告" not in foot and "无广告" not in foot, f"{code}: footer still claims no ads")
 
 print(f"checks failed: {len(fails)}")
 for f in fails:

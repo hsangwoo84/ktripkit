@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>韩国实时汇率、物价与天气 | K-TripKit</title>
+<meta name="description" content="用今日基准汇率把韩元换成 USD、JPY、TWD、CNY、EUR、THB、VND，看日常用品行情，并确认首尔、釜山、济州、仁川的天气与 PM2.5。">
+<link rel="canonical" href="https://ktripkit.com/zh-cn/tools/live-korea/">
+<link rel="alternate" hreflang="en" href="https://ktripkit.com/en/tools/live-korea/">
+<link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/tools/live-korea/">
+<link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/tools/live-korea/">
+<link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/tools/live-korea/">
+<link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/tools/live-korea/">
+<link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/tools/live-korea/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:site_name" content="K-TripKit">
+<meta property="og:type" content="website">
+<meta property="og:title" content="韩国实时汇率、物价与天气 | K-TripKit">
+<meta property="og:description" content="用今日基准汇率把韩元换成 USD、JPY、TWD、CNY、EUR、THB、VND，看日常用品行情，并确认首尔、釜山、济州、仁川的天气与 PM2.5。">
+<meta property="og:url" content="https://ktripkit.com/zh-cn/tools/live-korea/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://ktripkit.com/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="K-TripKit — Korea, Unlocked.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="韩国实时汇率、物价与天气 | K-TripKit">
+<meta name="twitter:description" content="用今日基准汇率把韩元换成 USD、JPY、TWD、CNY、EUR、THB、VND，看日常用品行情，并确认首尔、釜山、济州、仁川的天气与 PM2.5。">
+<meta name="twitter:image" content="https://ktripkit.com/assets/img/og.png">
+<meta name="theme-color" content="#0f172a">
+<link rel="manifest" href="/zh-cn/manifest.webmanifest">
+<link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/icon-180.png">
+<link rel="stylesheet" href="/assets/css/style.css?v=7c946314">
+<!-- Google tag (gtag.js) — GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T8WM301EVT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-T8WM301EVT');</script>
+<meta name="google-adsense-account" content="ca-pub-2105760660800495">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2105760660800495" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://ktripkit.com/zh-cn/"},{"@type":"ListItem","position":2,"name":"工具","item":"https://ktripkit.com/zh-cn/tools/"},{"@type":"ListItem","position":3,"name":"实时汇率与天气","item":"https://ktripkit.com/zh-cn/tools/live-korea/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"实时汇率与天气","url":"https://ktripkit.com/zh-cn/tools/live-korea/","description":"用今日基准汇率把韩元换成 USD、JPY、TWD、CNY、EUR、THB、VND，看日常用品行情，并确认首尔、釜山、济州、仁川的天气与 PM2.5。","applicationCategory":"TravelApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","inLanguage":"zh-Hans","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"isPartOf":{"@type":"WebSite","name":"K-TripKit","url":"https://ktripkit.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"汇率从哪里来？","acceptedAnswer":{"@type":"Answer","text":"open.er-api.com 每天公布一次韩元基准汇率，卡片上会显示更新时间。这不是银行或信用卡汇率，刷卡可能相差 1–3%。"}},{"@type":"Question","name":"天气是天气预报吗？","acceptedAnswer":{"@type":"Answer","text":"最上面是目前的观测值，加上今日最高、最低和降雨概率，不是逐小时预报。"}},{"@type":"Question","name":"PM2.5「差」是什么意思？","acceptedAnswer":{"@type":"Answer","text":"韩国标准：15㎍/m³ 以下良好、35 以下普通、75 以下差、超过为非常差。达到差以上，户外戴口罩才有帮助。"}},{"@type":"Question","name":"会使用我的位置吗？","acceptedAnswer":{"@type":"Answer","text":"不会。四个城市是固定的，你输入的内容不会离开这个页面。"}}]}</script>
+</head>
+<body data-lang="zh-cn" data-page="tool">
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="/zh-cn/" aria-label="K-TripKit">
+      <span class="brand-mark" aria-hidden="true"><span>K</span></span>
+      <span class="brand-text">
+        <span class="brand-name">K-TripKit</span>
+        <span class="brand-tag">Korea, Unlocked.</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="/zh-cn/tools/" class="is-cur" aria-current="page">工具</a>
+      <a href="/zh-cn/courses/">行程</a>
+      <a href="/zh-cn/guides/">指南</a>
+      <a href="/zh-cn/about/">关于</a>
+    </nav>
+    <div class="head-act">
+      <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>添加到主屏幕</button>
+      <details class="lang" id="lang-menu">
+        <summary aria-label="语言"><span class="lang-cur">简</span><span class="caret" aria-hidden="true">▾</span></summary>
+        <ul class="lang-list">
+          <li><a href="/en/tools/live-korea/" hreflang="en" lang="en"><span>English</span><span class="lang-code">EN</span></a></li>
+          <li><a href="/ja/tools/live-korea/" hreflang="ja" lang="ja"><span>日本語</span><span class="lang-code">JA</span></a></li>
+          <li><a href="/zh-tw/tools/live-korea/" hreflang="zh-Hant" lang="zh-Hant"><span>繁體中文</span><span class="lang-code">繁</span></a></li>
+          <li><a href="/zh-cn/tools/live-korea/" hreflang="zh-Hans" lang="zh-Hans" aria-current="true"><span>简体中文</span><span class="lang-code">简</span></a></li>
+          <li><a href="/ko/tools/live-korea/" hreflang="ko" lang="ko"><span>한국어</span><span class="lang-code">KO</span></a></li>
+        </ul>
+      </details>
+      <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="mnav" aria-label="菜单">
+        <span class="nav-toggle-box" aria-hidden="true"><i></i><i></i><i></i></span>
+      </button>
+    </div>
+  </div>
+  <nav class="mnav" id="mnav" hidden aria-label="菜单">
+    <a href="/zh-cn/tools/" class="is-cur" aria-current="page">工具</a>
+    <a href="/zh-cn/courses/">行程</a>
+    <a href="/zh-cn/guides/">指南</a>
+    <a href="/zh-cn/about/">关于</a>
+    <a href="/zh-cn/feedback/">意见反馈</a>
+    <button class="mnav-add" type="button" id="mnav-add">添加到主屏幕</button>
+  </nav>
+</header>
+<main id="main">
+
+<div class="wrap page page-tool">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/zh-cn">首页</a><span aria-hidden="true">/</span><a href="/zh-cn/tools/">工具</a><span aria-hidden="true">/</span><span aria-current="page">实时汇率与天气</span></nav>
+  <header class="page-head">
+    <p class="kicker">K-TripKit · 工具</p>
+    <h1>今天的汇率，今天的天气</h1>
+    <p class="lede">今天的韩元汇率、日常物价，还有四个城市的天空。</p>
+    <aside class="tldr" aria-label="3 行总结"><p class="tldr-h"><span class="tldr-dot" aria-hidden="true"></span>3 行总结</p><ol><li>汇率卡显示 open.er-api.com 的基准汇率，以及实际更新时间。</li><li>天气与 PM2.5 来自 Open-Meteo；获取失败时会直接说明，不会填上假数字。</li><li>韩国把 PM2.5 超过 36㎍/m³ 列为「差」，这个程度在户外戴口罩才有帮助。</li></ol></aside>
+  </header>
+  <div class="tool-slot">
+<div class="widget lk" data-widget="live" id="tool-live">
+  <p class="lk-status" id="lk-status" role="status">正在加载今日数据…</p>
+  <p class="lk-error" id="lk-error" role="alert" hidden></p>
+  <div class="lk-grid">
+    <section class="lk-panel" aria-labelledby="lk-fx-title">
+      <h2 class="lk-h" id="lk-fx-title">换算</h2>
+      <div class="lk-fx-row">
+        <label class="field">
+          <span class="flabel">从</span>
+          <select id="lk-from"><option value="KRW" selected>KRW</option><option value="USD">USD</option><option value="JPY">JPY</option><option value="TWD">TWD</option><option value="CNY">CNY</option><option value="EUR">EUR</option><option value="THB">THB</option><option value="VND">VND</option><option value="HKD">HKD</option><option value="SGD">SGD</option><option value="PHP">PHP</option><option value="MYR">MYR</option><option value="AUD">AUD</option><option value="GBP">GBP</option><option value="IDR">IDR</option></select>
+        </label>
+        <button class="btn btn-ghost btn-sm lk-swap" type="button" id="lk-swap" aria-label="互换">⇄</button>
+        <label class="field">
+          <span class="flabel">换成</span>
+          <select id="lk-to"><option value="KRW">KRW</option><option value="USD" selected>USD</option><option value="JPY">JPY</option><option value="TWD">TWD</option><option value="CNY">CNY</option><option value="EUR">EUR</option><option value="THB">THB</option><option value="VND">VND</option><option value="HKD">HKD</option><option value="SGD">SGD</option><option value="PHP">PHP</option><option value="MYR">MYR</option><option value="AUD">AUD</option><option value="GBP">GBP</option><option value="IDR">IDR</option></select>
+        </label>
+      </div>
+      <label class="field">
+        <span class="flabel">金额</span>
+        <input id="lk-amount" type="number" inputmode="decimal" min="0" step="any" value="10000">
+      </label>
+      <div class="lk-quick"><button class="chip-lite" type="button" data-won="10000">₩10,000</button><button class="chip-lite" type="button" data-won="50000">₩50,000</button><button class="chip-lite" type="button" data-won="100000">₩100,000</button></div>
+      <div class="lk-result" aria-live="polite">
+        <b id="lk-out">–</b><span class="lk-out-code" id="lk-out-code"></span>
+      </div>
+      <p class="lk-rate" id="lk-rate"></p>
+      <p class="tiny muted" id="lk-updated"></p>
+      <button class="btn btn-ghost btn-sm" type="button" id="lk-retry" hidden>重试</button>
+    </section>
+    <section class="lk-panel" aria-labelledby="lk-shop-title">
+      <h2 class="lk-h" id="lk-shop-title">这里的物价</h2>
+      <ul class="lk-shop" id="lk-shop"></ul>
+      <p class="tiny muted">首尔常见价格，2026 年 12 月 8 日确认，含税。</p>
+    </section>
+  </div>
+  <section class="lk-weather" aria-labelledby="lk-wx-title">
+    <header class="lk-wx-head">
+      <h2 class="lk-h" id="lk-wx-title">今日韩国</h2>
+      <p class="tiny muted">现在的气温、降雨和细颗粒物</p>
+    </header>
+    <div class="lk-cities" id="lk-cities"></div>
+    <p class="tiny muted">天气与空气质量来自 Open-Meteo（气象厅与 CAMS 数据），时间为韩国时间。</p>
+  </section>
+</div>
+<script type="application/json" id="live-data">{"currencies": [{"code": "KRW", "decimals": 0}, {"code": "USD", "decimals": 2}, {"code": "JPY", "decimals": 0}, {"code": "TWD", "decimals": 2}, {"code": "CNY", "decimals": 2}, {"code": "EUR", "decimals": 2}, {"code": "THB", "decimals": 2}, {"code": "VND", "decimals": 0}, {"code": "HKD", "decimals": 2}, {"code": "SGD", "decimals": 2}, {"code": "PHP", "decimals": 2}, {"code": "MYR", "decimals": 2}, {"code": "AUD", "decimals": 2}, {"code": "GBP", "decimals": 2}, {"code": "IDR", "decimals": 0}], "cities": [{"id": "seoul", "lat": 37.5665, "lon": 126.978}, {"id": "busan", "lat": 35.1796, "lon": 129.0756}, {"id": "jeju", "lat": 33.4996, "lon": 126.5312}, {"id": "incheon", "lat": 37.4563, "lon": 126.7052}], "shop": [{"key": "coffee", "won": 5000}, {"key": "mask", "won": 1500}, {"key": "taxi_base", "won": 4800}, {"key": "convenience_lunch", "won": 6500}], "grades": [[15, "good"], [35, "moderate"], [75, "bad"], [10000, "very_bad"]]}</script>
+</div>
+  <section class="prose">
+    <h2>使用方法</h2>
+    <ol class="steps"><li><b>购物时直接换算</b><span>输入价格、选好币种就换算完成。三个快速按钮分别对应小零食、小额购物和较大的消费。</span></li><li><b>看日常用品行情</b><span>美式咖啡、面膜、出租车基本费、便利店午餐，用同一个汇率换算，判断价格是否合理。</span></li><li><b>出门前先看天气</b><span>四个城市的气温、降雨概率与 PM2.5，加一句结论：外套、雨伞或口罩。</span></li></ol>
+  </section>
+  <section class="prose faq-block">
+    <h2>常见问题</h2>
+    <details><summary>汇率从哪里来？</summary><p>open.er-api.com 每天公布一次韩元基准汇率，卡片上会显示更新时间。这不是银行或信用卡汇率，刷卡可能相差 1–3%。</p></details><details><summary>天气是天气预报吗？</summary><p>最上面是目前的观测值，加上今日最高、最低和降雨概率，不是逐小时预报。</p></details><details><summary>PM2.5「差」是什么意思？</summary><p>韩国标准：15㎍/m³ 以下良好、35 以下普通、75 以下差、超过为非常差。达到差以上，户外戴口罩才有帮助。</p></details><details><summary>会使用我的位置吗？</summary><p>不会。四个城市是固定的，你输入的内容不会离开这个页面。</p></details>
+  </section>
+  <section class="related"><h2>接着读</h2><div class="grid grid-2"><a class="card guide-card" href="/zh-cn/guides/money-payments-korea/"><span class="card-icon tint-blue"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 10h18"/><path d="M7 15h4"/></svg></span><span class="card-tag">指南 · 3 分钟</span><span class="card-name">金钱、小费与付款</span><span class="card-line">刷卡、现金、小费</span><span class="card-go" aria-hidden="true">→</span></a><a class="card guide-card" href="/zh-cn/guides/google-maps-korea/"><span class="card-icon tint-teal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6.5v14L9 18l6 2.5 6-2.5v-14L15 6.5 9 4z"/><path d="M9 4v14"/><path d="M15 6.5v14"/></svg></span><span class="card-tag">指南 · 3 分钟</span><span class="card-name">韩国的 Google 地图</span><span class="card-line">Google 地图失灵原因</span><span class="card-go" aria-hidden="true">→</span></a></div></section>
+  <section class="sources-block"><h2>资料来源</h2><ul><li><a href="https://www.exchangerate-api.com/docs/free" rel="noopener nofollow" target="_blank">ExchangeRate-API — 每日基准汇率<span class="ext" aria-hidden="true">↗</span></a></li><li><a href="https://open-meteo.com/" rel="noopener nofollow" target="_blank">Open-Meteo — 天气 API<span class="ext" aria-hidden="true">↗</span></a></li><li><a href="https://open-meteo.com/en/docs/air-quality-api" rel="noopener nofollow" target="_blank">Open-Meteo — 空气质量 API<span class="ext" aria-hidden="true">↗</span></a></li><li><a href="https://www.airkorea.or.kr/" rel="noopener nofollow" target="_blank">AirKorea — PM2.5 等级<span class="ext" aria-hidden="true">↗</span></a></li></ul><p class="tiny muted">2026年12月8日 核查</p></section>
+  <p class="disclaimer">本站为独立指南。票价、退税表和时刻表会变动，当天请以运营方公告为准。</p>
+</div>
+<script type="application/json" id="page-i18n">{"lang": "zh-cn", "common": {"share": "分享", "copy": "复制", "copied": "已复制", "share_copied": "已复制链接"}, "ui": {"amount": "金额", "convert": "换算", "from": "从", "to": "换成", "swap": "互换", "quick": "常用金额", "rate": "1 {cur} = ₩{krw}", "updated": "汇率更新 {time}", "source": "来源", "loading": "正在加载今日数据…", "error": "暂时无法获取实时数据。我们不会用猜测的数字填补，请检查网络后重试。", "retry": "重试", "shop_title": "这里的物价", "shop_note": "首尔常见价格，2026 年 12 月 8 日确认，含税。", "items": {"coffee": "美式咖啡", "mask": "面膜", "taxi_base": "出租车基本费", "convenience_lunch": "便利店午餐"}, "weather_title": "今日韩国", "weather_sub": "现在的气温、降雨和细颗粒物", "feels": "体感", "rain": "目前降雨", "rain_chance": "降雨概率", "high_low": "最高／最低", "dust": "PM2.5", "dust_unit": "㎍/m³", "grade": {"good": "良好", "moderate": "普通", "bad": "差", "very_bad": "非常差"}, "outfit": "穿着", "a_very_hot": "轻薄衣物与水分", "a_hot": "短袖就够", "a_mild": "薄外套", "a_cool": "夹克或大衣", "a_cold": "厚外套和手套", "a_umbrella": "记得带伞", "a_mask": "户外请戴口罩", "cities": {"seoul": "首尔", "busan": "釜山", "jeju": "济州", "incheon": "仁川"}, "wcode": {"0": "晴", "1": "晴间多云", "2": "多云转晴", "3": "阴", "45": "雾", "48": "雾", "51": "毛毛雨", "53": "毛毛雨", "55": "毛毛雨", "61": "雨", "63": "雨", "65": "大雨", "66": "冻雨", "67": "冻雨", "71": "雪", "73": "雪", "75": "大雪", "77": "霰", "80": "阵雨", "81": "阵雨", "82": "强阵雨", "85": "阵雪", "86": "阵雪", "95": "雷雨", "96": "雷雨", "99": "雷雨"}, "asof": "{time} 为止", "obs_note": "天气与空气质量来自 Open-Meteo（气象厅与 CAMS 数据），时间为韩国时间。"}}</script>
+
+</main>
+<footer class="site-foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <p class="foot-name">K-TripKit <span class="foot-slogan">Korea, Unlocked.</span></p>
+      <p class="foot-note">K-TripKit 是面向访韩游客的免费工具集。无需账号，计算与卡片都在浏览器内运行。为维持免费，部分页面会有广告。</p>
+      <p class="foot-checked">2026年12月8日 核查</p>
+    </div>
+    <div class="foot-col">
+      <p class="foot-h">工具</p>
+      <a href="/zh-cn/tools/tax-refund/">退税计算</a><a href="/zh-cn/tools/transit-card/">气候同行卡 vs T-money</a><a href="/zh-cn/tools/airport-transfer/">机场交通</a><a href="/zh-cn/tools/taxi-card/">出租车卡与车费</a><a href="/zh-cn/tools/live-korea/">实时汇率与天气</a><a href="/zh-cn/tools/ticketing-clock/">K-POP 售票时钟</a><a href="/zh-cn/tools/concert-venues/">场馆与末班车</a><a href="/zh-cn/tools/diet-card/">过敏与饮食卡</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-h">指南</p>
+      <a href="/zh-cn/guides/olive-young-tax-refund/">Olive Young 退税</a><a href="/zh-cn/guides/money-payments-korea/">金钱、小费与付款</a><a href="/zh-cn/guides/climate-card-vs-tmoney/">气候同行卡 vs T-money</a><a href="/zh-cn/guides/google-maps-korea/">韩国的 Google 地图</a><a href="/zh-cn/guides/seoul-kpop-concert-survival/">K-POP 演唱会生存</a><a href="/zh-cn/guides/korea-essentials-1330/">1330 与紧急电话</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-h">关于</p>
+      <a href="/zh-cn/about/">关于</a>
+      <a href="/zh-cn/feedback/">意见反馈</a>
+      <a href="/zh-cn/privacy/">隐私</a>
+    </div>
+  </div>
+  <div class="foot-base">
+    <p>本站为独立指南。票价、退税表和时刻表会变动，当天请以运营方公告为准。</p>
+    <p class="foot-copy">© 2026 K-TripKit · ktripkit.com</p>
+  </div>
+</footer>
+<div class="pwa-banner" id="pwa-banner" hidden>
+  <div class="pwa-in">
+    <div class="pwa-icon" aria-hidden="true">K</div>
+    <div class="pwa-copy">
+      <p class="pwa-title">把 K-TripKit 存到主屏幕</p>
+      <p class="pwa-body">从主屏幕一点就开，没有浏览器地址栏。这是快捷方式，不是从应用商店安装。</p>
+    </div>
+    <div class="pwa-act">
+      <button class="btn btn-primary btn-sm" type="button" id="pwa-banner-install">查看添加方法</button>
+      <button class="btn btn-ghost btn-sm" type="button" id="pwa-banner-later">稍后</button>
+    </div>
+  </div>
+</div>
+<div class="add-sheet" id="add-sheet" hidden>
+  <div class="add-scrim" data-sheet-close></div>
+  <div class="add-card" role="dialog" aria-modal="true" aria-labelledby="add-title" aria-describedby="add-note">
+    <p class="add-kicker" id="add-kicker"></p>
+    <p class="add-title" id="add-title">把快捷方式添加到主屏幕</p>
+    <div class="add-tabs" id="add-tabs" role="tablist" aria-label="把快捷方式添加到主屏幕"></div>
+    <ol class="add-steps" id="add-steps"></ol>
+    <p class="add-note" id="add-note"></p>
+    <div class="add-actions">
+      <button class="btn btn-primary btn-block" type="button" id="add-close">知道了</button>
+    </div>
+  </div>
+</div>
+<script type="application/json" id="pwa-i18n">{"title": "把 K-TripKit 存到主屏幕", "body": "从主屏幕一点就开，没有浏览器地址栏。这是快捷方式，不是从应用商店安装。", "save": "添加到主屏幕", "add": "添加到主屏幕", "how": "查看添加方法", "later": "稍后", "sheet_title": "把快捷方式添加到主屏幕", "confirm": "知道了", "menu": "添加到主屏幕", "devices": {"samsung": {"label": "Samsung Internet", "kicker": "Samsung Internet・Android", "steps": ["点右上角 <b>≡<\/b>（或 <b>⋮<\/b>）→ <b>添加当前页面<\/b>。", "选择 <b>主屏幕<\/b>，确认名称后点 <b>添加<\/b>。"], "note": "只是创建快捷方式图标，不会安装应用。"}, "android": {"label": "Android", "kicker": "Android・Chrome", "steps": ["点地址栏右侧 <b>⋮<\/b> → <b>添加到主屏幕<\/b>。", "确认名称后点 <b>添加<\/b>。"], "note": "“添加到主屏幕”只创建图标，不会安装应用。"}, "ios": {"label": "iPhone・iPad", "kicker": "iPhone・iPad・Safari", "steps": ["点屏幕下方（或地址栏旁）的 <b>分享<\/b>。", "选择 <b>添加到主屏幕<\/b>，再点右上角 <b>添加<\/b>。"], "note": "必须用 Safari 打开；在 KakaoTalk、Naver 应用内不会出现。"}, "inapp": {"label": "应用内", "kicker": "KakaoTalk・Naver・Instagram", "steps": ["点右上角 <b>⋮<\/b> 或 <b>⋯<\/b> → <b>在浏览器中打开<\/b>。", "在打开的浏览器中按该设备的步骤添加。"], "note": "应用内浏览器没有“添加到主屏幕”菜单。"}, "desktop": {"label": "电脑", "kicker": "电脑的 Chrome・Edge", "steps": ["点地址栏右侧 <b>⋮<\/b> → <b>投放、保存和分享<\/b> → <b>创建快捷方式<\/b>。", "确认名称后点 <b>创建<\/b>。"], "note": "会在电脑桌面或任务栏创建快捷方式。"}}}</script>
+<script src="/assets/js/app.js?v=51b7cf3f" defer></script>
+<script src="/assets/js/ga.js?v=20261208" defer></script>
+<script src="/assets/js/live-korea.js?v=dc38c613" defer></script>
+</body>
+</html>

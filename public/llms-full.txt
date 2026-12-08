@@ -52,6 +52,42 @@ A: Most limousine routes stop around 22:00. After that, use the train if it is s
 Q: How much is a taxi to Seoul?
 A: ₩55,000–95,000 depending on the area, including tolls; a jumbo taxi for 5+ people costs more.
 
+## Tool: Taxi card & fare
+Hand a taxi driver a full-screen Korean name and road address for 50 places in Seoul, Busan, Jeju and Incheon, and see the expected 2026 meter fare by distance and time of night.
+
+Summary:
+- Pick the place and turn the phone around: the Korean name and road address fill the screen, readable from the front seat.
+- Seoul's meter starts at ₩4,800 for 1.6 km, then ₩100 per 131 m; between 23:00 and 02:00 every meter runs 40% higher.
+- Fares here are distance estimates without tolls or waiting time — the meter in the car decides the price.
+
+FAQ:
+Q: Is there a foreigner surcharge?
+A: No. The meters in these four cities have no foreigner surcharge. A 20–30% out-of-zone surcharge applies only when the trip leaves the city's business area, and combined surcharges are capped.
+Q: Why is the fare a range, not one number?
+A: Distance is a straight-line estimate × 1.3, and traffic changes the meter. The low end is a free-flowing run; the high end adds 15% more distance charge for lights and queues.
+Q: Can I pay by card?
+A: Most taxis in these cities take cards, but keep ₩20,000–30,000 in cash for older cars and late nights.
+Q: Should I take a taxi to Incheon Airport?
+A: Only for two or more people with luggage. Tolls are extra and not included here; AREX is ₩4,750–5,350 and the airport bus about ₩17,000 per person.
+
+## Tool: Live rates & weather
+Convert KRW to USD, JPY, TWD, CNY, EUR, THB and VND at today's reference rate, see what everyday items cost, and check weather and PM2.5 in Seoul, Busan, Jeju and Incheon.
+
+Summary:
+- The rate card shows the reference rate from open.er-api.com and the exact time it was updated.
+- Weather and PM2.5 come from Open-Meteo; when a request fails the card says so and leaves the number blank instead of guessing.
+- Korea grades PM2.5 above 36 ㎍/m³ as bad — that is the level where a mask helps outdoors.
+
+FAQ:
+Q: Where does the rate come from?
+A: open.er-api.com publishes one reference rate a day for KRW. The card shows the update time. It is not a bank or card rate, so your card may differ by 1–3%.
+Q: Is the weather a forecast?
+A: The top line is the current observation, plus today's high, low and rain chance. It is not an hourly forecast.
+Q: What does PM2.5 bad mean?
+A: Korea's grades: good up to 15 ㎍/m³, moderate to 35, bad to 75, very bad above. At bad or worse a mask helps outdoors.
+Q: Does this use my location?
+A: No. The four cities are fixed, and nothing you type leaves the page.
+
 ## Tool: K-POP ticket clock
 Convert a Korean ticket open time (KST) to your local time and count down to it live. Checklist for Interpark/NOL, Melon and Yes24 global sales.
 

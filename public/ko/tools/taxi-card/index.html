@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>택시 한글 주소 카드 + 예상 요금 (2026) | K-TripKit</title>
+<meta name="description" content="서울·인천·부산·제주 50곳의 한글 상호와 도로명 주소를 전체 화면으로 보여주고, 거리와 시간대에 따른 2026년 미터 요금을 계산합니다.">
+<link rel="canonical" href="https://ktripkit.com/ko/tools/taxi-card/">
+<link rel="alternate" hreflang="en" href="https://ktripkit.com/en/tools/taxi-card/">
+<link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/tools/taxi-card/">
+<link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/tools/taxi-card/">
+<link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/tools/taxi-card/">
+<link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/tools/taxi-card/">
+<link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/tools/taxi-card/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:site_name" content="K-TripKit">
+<meta property="og:type" content="website">
+<meta property="og:title" content="택시 한글 주소 카드 + 예상 요금 (2026) | K-TripKit">
+<meta property="og:description" content="서울·인천·부산·제주 50곳의 한글 상호와 도로명 주소를 전체 화면으로 보여주고, 거리와 시간대에 따른 2026년 미터 요금을 계산합니다.">
+<meta property="og:url" content="https://ktripkit.com/ko/tools/taxi-card/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://ktripkit.com/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="K-TripKit — Korea, Unlocked.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="택시 한글 주소 카드 + 예상 요금 (2026) | K-TripKit">
+<meta name="twitter:description" content="서울·인천·부산·제주 50곳의 한글 상호와 도로명 주소를 전체 화면으로 보여주고, 거리와 시간대에 따른 2026년 미터 요금을 계산합니다.">
+<meta name="twitter:image" content="https://ktripkit.com/assets/img/og.png">
+<meta name="theme-color" content="#0f172a">
+<link rel="manifest" href="/ko/manifest.webmanifest">
+<link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/icon-180.png">
+<link rel="stylesheet" href="/assets/css/style.css?v=7c946314">
+<!-- Google tag (gtag.js) — GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T8WM301EVT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-T8WM301EVT');</script>
+<meta name="google-adsense-account" content="ca-pub-2105760660800495">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2105760660800495" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://ktripkit.com/ko/"},{"@type":"ListItem","position":2,"name":"도구","item":"https://ktripkit.com/ko/tools/"},{"@type":"ListItem","position":3,"name":"택시 카드·요금","item":"https://ktripkit.com/ko/tools/taxi-card/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"택시 카드·요금","url":"https://ktripkit.com/ko/tools/taxi-card/","description":"서울·인천·부산·제주 50곳의 한글 상호와 도로명 주소를 전체 화면으로 보여주고, 거리와 시간대에 따른 2026년 미터 요금을 계산합니다.","applicationCategory":"TravelApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"isPartOf":{"@type":"WebSite","name":"K-TripKit","url":"https://ktripkit.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"외국인 할증이 있나요?","acceptedAnswer":{"@type":"Answer","text":"없습니다. 이 네 도시 미터에는 외국인 할증이 없습니다. 20~30% 시계외 할증은 사업구역 밖으로 나갈 때만 붙고, 할증 합계에는 상한이 있습니다."}},{"@type":"Question","name":"왜 한 금액이 아니라 범위인가요?","acceptedAnswer":{"@type":"Answer","text":"거리는 직선거리 × 1.3의 추정이고, 정체에 따라 미터가 달라집니다. 아래 값은 막히지 않았을 때, 위 값은 신호 대기와 정체를 거리의 15%로 더한 금액입니다."}},{"@type":"Question","name":"카드로 낼 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"이 네 도시 대부분의 택시가 카드를 받지만, 오래된 차와 심야를 위해 현금 2~3만 원을 준비하세요."}},{"@type":"Question","name":"인천공항까지 택시가 나을까요?","acceptedAnswer":{"@type":"Answer","text":"짐이 있는 2인 이상이면 선택지가 됩니다. 통행료는 별도이고 여기에는 빠져 있습니다. 공항철도는 4,750~5,350원, 공항버스는 1인 약 17,000원입니다."}}]}</script>
+</head>
+<body data-lang="ko" data-page="tool">
+<a class="skip" href="#main">본문으로</a>
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="/ko/" aria-label="K-TripKit">
+      <span class="brand-mark" aria-hidden="true"><span>K</span></span>
+      <span class="brand-text">
+        <span class="brand-name">K-TripKit</span>
+        <span class="brand-tag">Korea, Unlocked.</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="/ko/tools/" class="is-cur" aria-current="page">도구</a>
+      <a href="/ko/courses/">코스</a>
+      <a href="/ko/guides/">가이드</a>
+      <a href="/ko/about/">소개</a>
+    </nav>
+    <div class="head-act">
+      <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>홈 화면에 추가</button>
+      <details class="lang" id="lang-menu">
+        <summary aria-label="언어"><span class="lang-cur">KO</span><span class="caret" aria-hidden="true">▾</span></summary>
+        <ul class="lang-list">
+          <li><a href="/en/tools/taxi-card/" hreflang="en" lang="en"><span>English</span><span class="lang-code">EN</span></a></li>
+          <li><a href="/ja/tools/taxi-card/" hreflang="ja" lang="ja"><span>日本語</span><span class="lang-code">JA</span></a></li>
+          <li><a href="/zh-tw/tools/taxi-card/" hreflang="zh-Hant" lang="zh-Hant"><span>繁體中文</span><span class="lang-code">繁</span></a></li>
+          <li><a href="/zh-cn/tools/taxi-card/" hreflang="zh-Hans" lang="zh-Hans"><span>简体中文</span><span class="lang-code">简</span></a></li>
+          <li><a href="/ko/tools/taxi-card/" hreflang="ko" lang="ko" aria-current="true"><span>한국어</span><span class="lang-code">KO</span></a></li>
+        </ul>
+      </details>
+      <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="mnav" aria-label="메뉴">
+        <span class="nav-toggle-box" aria-hidden="true"><i></i><i></i><i></i></span>
+      </button>
+    </div>
+  </div>
+  <nav class="mnav" id="mnav" hidden aria-label="메뉴">
+    <a href="/ko/tools/" class="is-cur" aria-current="page">도구</a>
+    <a href="/ko/courses/">코스</a>
+    <a href="/ko/guides/">가이드</a>
+    <a href="/ko/about/">소개</a>
+    <a href="/ko/feedback/">의견 보내기</a>
+    <button class="mnav-add" type="button" id="mnav-add">홈 화면에 추가</button>
+  </nav>
+</header>
+<main id="main">
+
+<div class="wrap page page-tool">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/ko">홈</a><span aria-hidden="true">/</span><a href="/ko/tools/">도구</a><span aria-hidden="true">/</span><span aria-current="page">택시 카드·요금</span></nav>
+  <header class="page-head">
+    <p class="kicker">K-TripKit · 도구</p>
+    <h1>기사님께 건네는 카드</h1>
+    <p class="lede">갈 곳을 고르고 한글 이름과 주소를 보여준 뒤, 미터가 얼마쯤 오를지 먼저 확인하세요.</p>
+    <aside class="tldr" aria-label="3줄 요약"><p class="tldr-h"><span class="tldr-dot" aria-hidden="true"></span>3줄 요약</p><ol><li>장소를 고르고 화면을 돌려 주면 한글 상호와 도로명 주소가 앞좌석에서도 읽히는 크기로 뜹니다.</li><li>서울 미터는 1.6km까지 4,800원, 이후 131m마다 100원. 23시~02시에는 40%가 더 붙습니다.</li><li>여기 요금은 거리로 계산한 범위이고 통행료·대기시간은 빠져 있습니다. 실제 요금은 차 안 미터가 정합니다.</li></ol></aside>
+  </header>
+  <div class="tool-slot">
+<div class="widget tx" data-widget="taxi" id="tool-taxi">
+  <div class="frow">
+    <label class="field">
+      <span class="flabel">출발지</span>
+      <select id="tx-from"><optgroup label="서울"><option value="gyeongbokgung">경복궁 · Gyeongbokgung Palace</option><option value="changdeokgung">창덕궁 · Changdeokgung Palace</option><option value="bukchon">북촌한옥마을 · Bukchon Hanok Village</option><option value="insadong">인사동 · Insadong</option><option value="myeongdong">명동 · Myeongdong</option><option value="namsan_tower">남산서울타워 · N Seoul Tower</option><option value="ddp">동대문디자인플라자 · Dongdaemun Design Plaza</option><option value="gwangjang">광장시장 · Gwangjang Market</option><option value="hongdae">홍대입구 · Hongdae</option><option value="yeonnam">연남동 · Yeonnam-dong</option><option value="gangnam">강남역 · Gangnam Station</option><option value="coex">코엑스 · COEX Mall</option><option value="lotte_world">롯데월드몰 · Lotte World Mall</option><option value="jamsil_arena">잠실실내체육관 · Jamsil Indoor Stadium</option><option value="kspo">올림픽체조경기장 · KSPO DOME</option><option value="gocheok">고척스카이돔 · Gocheok Sky Dome</option><option value="worldcup_stadium">서울월드컵경기장 · Seoul World Cup Stadium</option><option value="seongsu">성수동 카페거리 · Seongsu-dong cafés</option><option value="itaewon">이태원 · Itaewon</option><option value="garosu">가로수길 · Garosu-gil</option><option value="lotte_dept">롯데백화점 본점 · Lotte Department Store</option><option value="shinsegae">신세계백화점 본점 · Shinsegae Department Store</option><option value="oliveyoung_myeongdong">올리브영 명동 · Olive Young Myeongdong</option><option value="noryangjin">노량진수산시장 · Noryangjin Fish Market</option><option value="yeouido_park">여의도한강공원 · Yeouido Hangang Park</option><option value="mangwon">망원시장 · Mangwon Market</option><option value="ikseondong">익선동 · Ikseon-dong</option><option value="seoul_station" selected>서울역 · Seoul Station</option><option value="suseo">수서역 · Suseo Station</option><option value="hybe">하이브 · HYBE headquarters</option><option value="city_hall">서울시청 · Seoul City Hall</option><option value="gimpo_airport">김포국제공항 · Gimpo Airport</option></optgroup><optgroup label="인천"><option value="icn_t1">인천공항 제1터미널 · Incheon Airport T1</option><option value="icn_t2">인천공항 제2터미널 · Incheon Airport T2</option><option value="inspire">인스파이어 아레나 · Inspire Arena</option></optgroup><optgroup label="부산"><option value="haeundae">해운대해수욕장 · Haeundae Beach</option><option value="gwangalli">광안리해수욕장 · Gwangalli Beach</option><option value="jagalchi">자갈치시장 · Jagalchi Market</option><option value="gamcheon">감천문화마을 · Gamcheon Culture Village</option><option value="busan_station">부산역 · Busan Station</option><option value="seomyeon">서면역 · Seomyeon Station</option><option value="huinyeoul">흰여울문화마을 · Huinnyeoul Culture Village</option><option value="gukje">국제시장 · Gukje Market</option></optgroup><optgroup label="제주"><option value="jeju_airport">제주국제공항 · Jeju Airport</option><option value="seongsan">성산일출봉 · Seongsan Ilchulbong</option><option value="hamdeok">함덕해수욕장 · Hamdeok Beach</option><option value="jungmun">중문색달해변 · Jungmun Saekdal Beach</option><option value="seogwipo_market">서귀포매일올레시장 · Seogwipo Olle Market</option><option value="osulloc">오설록 티뮤지엄 · Osulloc Tea Museum</option><option value="aewol">애월 한담해변 · Aewol Handam Beach</option></optgroup></select>
+    </label>
+    <label class="field">
+      <span class="flabel">도착지</span>
+      <select id="tx-to"><optgroup label="서울"><option value="gyeongbokgung">경복궁 · Gyeongbokgung Palace</option><option value="changdeokgung">창덕궁 · Changdeokgung Palace</option><option value="bukchon">북촌한옥마을 · Bukchon Hanok Village</option><option value="insadong">인사동 · Insadong</option><option value="myeongdong" selected>명동 · Myeongdong</option><option value="namsan_tower">남산서울타워 · N Seoul Tower</option><option value="ddp">동대문디자인플라자 · Dongdaemun Design Plaza</option><option value="gwangjang">광장시장 · Gwangjang Market</option><option value="hongdae">홍대입구 · Hongdae</option><option value="yeonnam">연남동 · Yeonnam-dong</option><option value="gangnam">강남역 · Gangnam Station</option><option value="coex">코엑스 · COEX Mall</option><option value="lotte_world">롯데월드몰 · Lotte World Mall</option><option value="jamsil_arena">잠실실내체육관 · Jamsil Indoor Stadium</option><option value="kspo">올림픽체조경기장 · KSPO DOME</option><option value="gocheok">고척스카이돔 · Gocheok Sky Dome</option><option value="worldcup_stadium">서울월드컵경기장 · Seoul World Cup Stadium</option><option value="seongsu">성수동 카페거리 · Seongsu-dong cafés</option><option value="itaewon">이태원 · Itaewon</option><option value="garosu">가로수길 · Garosu-gil</option><option value="lotte_dept">롯데백화점 본점 · Lotte Department Store</option><option value="shinsegae">신세계백화점 본점 · Shinsegae Department Store</option><option value="oliveyoung_myeongdong">올리브영 명동 · Olive Young Myeongdong</option><option value="noryangjin">노량진수산시장 · Noryangjin Fish Market</option><option value="yeouido_park">여의도한강공원 · Yeouido Hangang Park</option><option value="mangwon">망원시장 · Mangwon Market</option><option value="ikseondong">익선동 · Ikseon-dong</option><option value="seoul_station">서울역 · Seoul Station</option><option value="suseo">수서역 · Suseo Station</option><option value="hybe">하이브 · HYBE headquarters</option><option value="city_hall">서울시청 · Seoul City Hall</option><option value="gimpo_airport">김포국제공항 · Gimpo Airport</option></optgroup><optgroup label="인천"><option value="icn_t1">인천공항 제1터미널 · Incheon Airport T1</option><option value="icn_t2">인천공항 제2터미널 · Incheon Airport T2</option><option value="inspire">인스파이어 아레나 · Inspire Arena</option></optgroup><optgroup label="부산"><option value="haeundae">해운대해수욕장 · Haeundae Beach</option><option value="gwangalli">광안리해수욕장 · Gwangalli Beach</option><option value="jagalchi">자갈치시장 · Jagalchi Market</option><option value="gamcheon">감천문화마을 · Gamcheon Culture Village</option><option value="busan_station">부산역 · Busan Station</option><option value="seomyeon">서면역 · Seomyeon Station</option><option value="huinyeoul">흰여울문화마을 · Huinnyeoul Culture Village</option><option value="gukje">국제시장 · Gukje Market</option></optgroup><optgroup label="제주"><option value="jeju_airport">제주국제공항 · Jeju Airport</option><option value="seongsan">성산일출봉 · Seongsan Ilchulbong</option><option value="hamdeok">함덕해수욕장 · Hamdeok Beach</option><option value="jungmun">중문색달해변 · Jungmun Saekdal Beach</option><option value="seogwipo_market">서귀포매일올레시장 · Seogwipo Olle Market</option><option value="osulloc">오설록 티뮤지엄 · Osulloc Tea Museum</option><option value="aewol">애월 한담해변 · Aewol Handam Beach</option></optgroup></select>
+    </label>
+  </div>
+  <p class="tiny muted">50곳: 서울·인천·부산·제주.</p>
+  <div class="tx-card-row">
+    <button class="btn btn-primary" type="button" id="tx-show-take">여기로 가주세요</button>
+    <button class="btn btn-ghost" type="button" id="tx-show-stop">여기서 세워 주세요</button>
+  </div>
+  <div class="tx-fare">
+    <div class="frow">
+      <label class="field">
+        <span class="flabel">탑승 시각</span>
+        <input id="tx-time" type="time" step="60">
+      </label>
+      <div class="field">
+        <span class="flabel">미터 예상 금액</span>
+        <p class="tx-range" id="tx-range" aria-live="polite">–</p>
+      </div>
+    </div>
+    <dl class="kv" id="tx-detail"></dl>
+  </div>
+  <label class="field tx-custom">
+    <span class="flabel">한글 장소·주소 직접 입력</span>
+    <input id="tx-custom" type="text" maxlength="90" autocomplete="off" placeholder="예: 서울 중구 명동길 53">
+    <span class="tiny muted">입력한 글자가 그대로 카드에 나옵니다.</span>
+  </label>
+  <p class="tiny muted">심야 할증은 서울·인천 22:00~04:00, 부산·제주 23:00~04:00입니다.<br>거리는 직선거리 × 1.3입니다. 통행료·호출료·대기시간은 빠져 있고, 실제 요금은 미터가 우선입니다.</p>
+</div>
+<div class="card-overlay tx-overlay" id="tx-overlay" hidden>
+  <div class="card-screen tx-screen" role="dialog" aria-modal="true" aria-label="기사님께 보여주세요">
+    <p class="card-kicker">기사님께 보여주세요</p>
+    <p class="tx-phrase" id="tx-phrase"></p>
+    <p class="tx-ko" id="tx-ko" lang="ko">경복궁</p>
+    <p class="tx-addr" id="tx-addr" lang="ko"></p>
+    <div class="card-actions">
+      <button class="btn btn-light" type="button" id="tx-close">닫기</button>
+      <button class="btn btn-light" type="button" id="tx-copy">주소 복사</button>
+      <a class="btn btn-light" id="tx-naver" href="https://map.naver.com" target="_blank" rel="noopener">네이버지도 ↗</a>
+      <a class="btn btn-light" id="tx-kakao" href="https://map.kakao.com" target="_blank" rel="noopener">카카오맵 ↗</a>
+    </div>
+  </div>
+</div>
+<script type="application/json" id="taxi-data">{"places": [{"id": "gyeongbokgung", "ko": "경복궁", "en": "Gyeongbokgung Palace", "addr": "종로구 사직로 161", "area": "seoul", "lat": 37.57975, "lon": 126.97668}, {"id": "changdeokgung", "ko": "창덕궁", "en": "Changdeokgung Palace", "addr": "종로구 율곡로 99", "area": "seoul", "lat": 37.58239, "lon": 126.9917}, {"id": "bukchon", "ko": "북촌한옥마을", "en": "Bukchon Hanok Village", "addr": "종로구 계동길 37", "area": "seoul", "lat": 37.58239, "lon": 126.98586}, {"id": "insadong", "ko": "인사동", "en": "Insadong", "addr": "종로구 인사동길", "area": "seoul", "lat": 37.57165, "lon": 126.98642}, {"id": "myeongdong", "ko": "명동", "en": "Myeongdong", "addr": "중구 명동길", "area": "seoul", "lat": 37.56131, "lon": 126.98509}, {"id": "namsan_tower", "ko": "남산서울타워", "en": "N Seoul Tower", "addr": "용산구 남산공원길 105", "area": "seoul", "lat": 37.55127, "lon": 126.9883}, {"id": "ddp", "ko": "동대문디자인플라자", "en": "Dongdaemun Design Plaza", "addr": "중구 을지로 281", "area": "seoul", "lat": 37.56707, "lon": 127.0099}, {"id": "gwangjang", "ko": "광장시장", "en": "Gwangjang Market", "addr": "종로구 창경궁로 88", "area": "seoul", "lat": 37.56949, "lon": 126.99786}, {"id": "hongdae", "ko": "홍대입구", "en": "Hongdae", "addr": "마포구 양화로 160", "area": "seoul", "lat": 37.55727, "lon": 126.92382}, {"id": "yeonnam", "ko": "연남동", "en": "Yeonnam-dong", "addr": "마포구 동교로 254", "area": "seoul", "lat": 37.56266, "lon": 126.92261}, {"id": "gangnam", "ko": "강남역", "en": "Gangnam Station", "addr": "강남구 강남대로 396", "area": "seoul", "lat": 37.50023, "lon": 127.02681}, {"id": "coex", "ko": "코엑스", "en": "COEX Mall", "addr": "강남구 영동대로 513", "area": "seoul", "lat": 37.51187, "lon": 127.05911}, {"id": "lotte_world", "ko": "롯데월드몰", "en": "Lotte World Mall", "addr": "송파구 올림픽로 300", "area": "seoul", "lat": 37.51374, "lon": 127.10425}, {"id": "jamsil_arena", "ko": "잠실실내체육관", "en": "Jamsil Indoor Stadium", "addr": "송파구 올림픽로 25", "area": "seoul", "lat": 37.5125, "lon": 127.0752}, {"id": "kspo", "ko": "올림픽체조경기장", "en": "KSPO DOME", "addr": "송파구 올림픽로 424", "area": "seoul", "lat": 37.51922, "lon": 127.12747}, {"id": "gocheok", "ko": "고척스카이돔", "en": "Gocheok Sky Dome", "addr": "구로구 경인로 430", "area": "seoul", "lat": 37.49819, "lon": 126.86707}, {"id": "worldcup_stadium", "ko": "서울월드컵경기장", "en": "Seoul World Cup Stadium", "addr": "마포구 월드컵로 240", "area": "seoul", "lat": 37.5683, "lon": 126.89725}, {"id": "seongsu", "ko": "성수동 카페거리", "en": "Seongsu-dong cafés", "addr": "성동구 연무장길", "area": "seoul", "lat": 37.5425, "lon": 127.0557}, {"id": "itaewon", "ko": "이태원", "en": "Itaewon", "addr": "용산구 이태원로", "area": "seoul", "lat": 37.5345, "lon": 126.99437}, {"id": "garosu", "ko": "가로수길", "en": "Garosu-gil", "addr": "강남구 압구정로14길", "area": "seoul", "lat": 37.52063, "lon": 127.02317}, {"id": "lotte_dept", "ko": "롯데백화점 본점", "en": "Lotte Department Store", "addr": "중구 남대문로 81", "area": "seoul", "lat": 37.56468, "lon": 126.98085}, {"id": "shinsegae", "ko": "신세계백화점 본점", "en": "Shinsegae Department Store", "addr": "중구 소공로 63", "area": "seoul", "lat": 37.56092, "lon": 126.98114}, {"id": "oliveyoung_myeongdong", "ko": "올리브영 명동", "en": "Olive Young Myeongdong", "addr": "중구 명동길 53", "area": "seoul", "lat": 37.5637, "lon": 126.985}, {"id": "noryangjin", "ko": "노량진수산시장", "en": "Noryangjin Fish Market", "addr": "동작구 노들로 674", "area": "seoul", "lat": 37.51472, "lon": 126.93774}, {"id": "yeouido_park", "ko": "여의도한강공원", "en": "Yeouido Hangang Park", "addr": "영등포구 여의동로 330", "area": "seoul", "lat": 37.52567, "lon": 126.93606}, {"id": "mangwon", "ko": "망원시장", "en": "Mangwon Market", "addr": "마포구 망원로8길 14", "area": "seoul", "lat": 37.55662, "lon": 126.90605}, {"id": "ikseondong", "ko": "익선동", "en": "Ikseon-dong", "addr": "종로구 수표로28길", "area": "seoul", "lat": 37.57436, "lon": 126.98978}, {"id": "seoul_station", "ko": "서울역", "en": "Seoul Station", "addr": "용산구 한강대로 405", "area": "seoul", "lat": 37.55389, "lon": 126.96988}, {"id": "suseo", "ko": "수서역", "en": "Suseo Station", "addr": "강남구 밤고개로 99", "area": "seoul", "lat": 37.48734, "lon": 127.10169}, {"id": "hybe", "ko": "하이브", "en": "HYBE headquarters", "addr": "용산구 한강대로 42", "area": "seoul", "lat": 37.52458, "lon": 126.96421}, {"id": "city_hall", "ko": "서울시청", "en": "Seoul City Hall", "addr": "중구 세종대로 110", "area": "seoul", "lat": 37.56679, "lon": 126.97842}, {"id": "gimpo_airport", "ko": "김포국제공항", "en": "Gimpo Airport", "addr": "강서구 하늘길 76", "area": "seoul", "lat": 37.55901, "lon": 126.79424}, {"id": "icn_t1", "ko": "인천공항 제1터미널", "en": "Incheon Airport T1", "addr": "중구 공항로 272", "area": "incheon", "lat": 37.44957, "lon": 126.45212}, {"id": "icn_t2", "ko": "인천공항 제2터미널", "en": "Incheon Airport T2", "addr": "중구 공항로 424", "area": "incheon", "lat": 37.46804, "lon": 126.43486}, {"id": "inspire", "ko": "인스파이어 아레나", "en": "Inspire Arena", "addr": "중구 공항문화로 127", "area": "incheon", "lat": 37.46678, "lon": 126.39064}, {"id": "haeundae", "ko": "해운대해수욕장", "en": "Haeundae Beach", "addr": "해운대구 해운대해변로 264", "area": "busan", "lat": 35.1587, "lon": 129.1604}, {"id": "gwangalli", "ko": "광안리해수욕장", "en": "Gwangalli Beach", "addr": "수영구 광안해변로 219", "area": "busan", "lat": 35.15089, "lon": 129.11678}, {"id": "jagalchi", "ko": "자갈치시장", "en": "Jagalchi Market", "addr": "중구 자갈치해안로 52", "area": "busan", "lat": 35.09574, "lon": 129.02512}, {"id": "gamcheon", "ko": "감천문화마을", "en": "Gamcheon Culture Village", "addr": "사하구 감내2로 203", "area": "busan", "lat": 35.09634, "lon": 129.00879}, {"id": "busan_station", "ko": "부산역", "en": "Busan Station", "addr": "동구 중앙대로 206", "area": "busan", "lat": 35.11555, "lon": 129.04259}, {"id": "seomyeon", "ko": "서면역", "en": "Seomyeon Station", "addr": "부산진구 중앙대로 730", "area": "busan", "lat": 35.15732, "lon": 129.05948}, {"id": "huinyeoul", "ko": "흰여울문화마을", "en": "Huinnyeoul Culture Village", "addr": "영도구 흰여울길 379", "area": "busan", "lat": 35.0774, "lon": 129.04565}, {"id": "gukje", "ko": "국제시장", "en": "Gukje Market", "addr": "중구 신창로4길 23", "area": "busan", "lat": 35.10116, "lon": 129.02819}, {"id": "jeju_airport", "ko": "제주국제공항", "en": "Jeju Airport", "addr": "제주시 공항로 2", "area": "jeju", "lat": 33.50707, "lon": 126.49164}, {"id": "seongsan", "ko": "성산일출봉", "en": "Seongsan Ilchulbong", "addr": "서귀포시 성산읍 일출로 284-12", "area": "jeju", "lat": 33.45889, "lon": 126.94082}, {"id": "hamdeok", "ko": "함덕해수욕장", "en": "Hamdeok Beach", "addr": "제주시 조천읍 조함해안로 525", "area": "jeju", "lat": 33.54319, "lon": 126.66988}, {"id": "jungmun", "ko": "중문색달해변", "en": "Jungmun Saekdal Beach", "addr": "서귀포시 중문관광로 72번길", "area": "jeju", "lat": 33.2448, "lon": 126.4106}, {"id": "seogwipo_market", "ko": "서귀포매일올레시장", "en": "Seogwipo Olle Market", "addr": "서귀포시 중앙로62번길 18", "area": "jeju", "lat": 33.25018, "lon": 126.56357}, {"id": "osulloc", "ko": "오설록 티뮤지엄", "en": "Osulloc Tea Museum", "addr": "서귀포시 안덕면 신화역사로 15", "area": "jeju", "lat": 33.3059, "lon": 126.2895}, {"id": "aewol", "ko": "애월 한담해변", "en": "Aewol Handam Beach", "addr": "제주시 애월읍 한담해안로", "area": "jeju", "lat": 33.463, "lon": 126.318}], "cities": {"seoul": {"base": 4800, "base_km": 1.6, "per_m": 131, "per_won": 100, "time_sec": 30, "time_won": 100, "night": [["22:00", "23:00", 0.2], ["23:00", "02:00", 0.4], ["02:00", "04:00", 0.2]]}, "incheon": {"base": 4800, "base_km": 1.6, "per_m": 135, "per_won": 100, "time_sec": 33, "time_won": 100, "night": [["22:00", "23:00", 0.2], ["23:00", "02:00", 0.4], ["02:00", "04:00", 0.2]]}, "busan": {"base": 4800, "base_km": 2.0, "per_m": 132, "per_won": 100, "time_sec": 33, "time_won": 100, "night": [["23:00", "00:00", 0.2], ["00:00", "02:00", 0.3], ["02:00", "04:00", 0.2]]}, "jeju": {"base": 4300, "base_km": 2.0, "per_m": 126, "per_won": 100, "time_sec": 31, "time_won": 100, "night": [["23:00", "04:00", 0.2]]}}, "order": ["seoul", "incheon", "busan", "jeju"], "names": {"seoul": "서울", "incheon": "인천", "busan": "부산", "jeju": "제주"}}</script>
+</div>
+  <section class="prose">
+    <h2>사용 방법</h2>
+    <ol class="steps"><li><b>도착지를 고릅니다</b><span>역, 궁궐, 시장, 쇼핑몰, 해변, 공연장을 서울·인천·부산·제주에서 고릅니다. 없는 곳은 한글 주소를 직접 입력하세요.</span></li><li><b>화면을 돌려 보여줍니다</b><span>한글 카드가 전체 화면으로 뜨고 &#x27;여기로 가주세요&#x27; 또는 &#x27;여기서 세워 주세요&#x27;를 고를 수 있습니다. 발음할 필요가 없습니다.</span></li><li><b>예상 요금을 확인합니다</b><span>출발지와 시각을 고르면 그 도시의 공개 미터 요율과 심야 할증으로 범위를 계산합니다.</span></li></ol>
+  </section>
+  <section class="prose faq-block">
+    <h2>자주 묻는 질문</h2>
+    <details><summary>외국인 할증이 있나요?</summary><p>없습니다. 이 네 도시 미터에는 외국인 할증이 없습니다. 20~30% 시계외 할증은 사업구역 밖으로 나갈 때만 붙고, 할증 합계에는 상한이 있습니다.</p></details><details><summary>왜 한 금액이 아니라 범위인가요?</summary><p>거리는 직선거리 × 1.3의 추정이고, 정체에 따라 미터가 달라집니다. 아래 값은 막히지 않았을 때, 위 값은 신호 대기와 정체를 거리의 15%로 더한 금액입니다.</p></details><details><summary>카드로 낼 수 있나요?</summary><p>이 네 도시 대부분의 택시가 카드를 받지만, 오래된 차와 심야를 위해 현금 2~3만 원을 준비하세요.</p></details><details><summary>인천공항까지 택시가 나을까요?</summary><p>짐이 있는 2인 이상이면 선택지가 됩니다. 통행료는 별도이고 여기에는 빠져 있습니다. 공항철도는 4,750~5,350원, 공항버스는 1인 약 17,000원입니다.</p></details>
+  </section>
+  <section class="related"><h2>이어서 보기</h2><div class="grid grid-2"><a class="card guide-card" href="/ko/guides/google-maps-korea/"><span class="card-icon tint-teal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6.5v14L9 18l6 2.5 6-2.5v-14L15 6.5 9 4z"/><path d="M9 4v14"/><path d="M15 6.5v14"/></svg></span><span class="card-tag">가이드 · 4 분</span><span class="card-name">한국의 구글 지도</span><span class="card-line">구글지도가 안 되는 이유</span><span class="card-go" aria-hidden="true">→</span></a><a class="card tool-card" href="/ko/tools/airport-transfer/"><img class="card-icon" src="/assets/img/tool-airport.webp" width="48" height="48" alt="" aria-hidden="true" loading="lazy" decoding="async"><span class="card-body"><span class="card-name">공항 이동</span><span class="card-line">인천·김포 → 서울</span></span><span class="card-go" aria-hidden="true">→</span></a></div></section>
+  <section class="sources-block"><h2>출처</h2><ul><li><a href="https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200023" rel="noopener nofollow" target="_blank">서울시 물가정보 — 택시 요금<span class="ext" aria-hidden="true">↗</span></a></li><li><a href="https://www.bstaxi.co.kr/?mid=fee" rel="noopener nofollow" target="_blank">부산광역시 택시운송사업조합 — 요금<span class="ext" aria-hidden="true">↗</span></a></li><li><a href="https://www.incheon.go.kr/traffic/TR010201" rel="noopener nofollow" target="_blank">인천광역시 — 택시 요금<span class="ext" aria-hidden="true">↗</span></a></li><li><a href="http://www.jeju.go.kr/traffic/bus/taxifee.htm" rel="noopener nofollow" target="_blank">제주특별자치도 — 택시요금표<span class="ext" aria-hidden="true">↗</span></a></li><li><a href="https://www.openstreetmap.org/copyright" rel="noopener nofollow" target="_blank">OpenStreetMap — 장소 좌표(ODbL)<span class="ext" aria-hidden="true">↗</span></a></li></ul><p class="tiny muted">2026년 12월 8일 확인</p></section>
+  <p class="disclaimer">독립 가이드입니다. 요금·환급표·시간표는 바뀝니다. 당일에는 운영기관 안내를 확인하세요.</p>
+</div>
+<script type="application/json" id="page-i18n">{"lang": "ko", "common": {"share": "공유", "copy": "복사", "copied": "복사했습니다", "share_copied": "링크를 복사했습니다"}, "ui": {"from": "출발지", "to": "도착지", "choose": "장소 선택", "time": "탑승 시각", "now": "지금", "estimate": "요금 계산", "card_kicker": "기사님께 보여주세요", "card_take": "여기로 가주세요", "card_stop": "여기서 세워 주세요", "card_take_ko": "기사님, 여기로 가주세요", "card_stop_ko": "여기서 세워 주세요", "card_close": "닫기", "copy_addr": "주소 복사", "copied": "복사했습니다", "open_naver": "네이버지도", "open_kakao": "카카오맵", "custom_label": "한글 장소·주소 직접 입력", "custom_ph": "예: 서울 중구 명동길 53", "custom_hint": "입력한 글자가 그대로 카드에 나옵니다.", "fare_title": "미터 예상 금액", "distance": "거리(추정)", "range": "예상 요금", "base_line": "기본 {base}({km}km) + {m}m마다 {per}", "night_line": "심야 할증 {pct}", "night_off": "주간 요율", "city_tariff": "{city} 미터", "note": "거리는 직선거리 × 1.3입니다. 통행료·호출료·대기시간은 빠져 있고, 실제 요금은 미터가 우선입니다.", "same": "서로 다른 두 곳을 골라 주세요.", "custom_no_fare": "직접 입력한 주소는 좌표가 없어 요금을 계산할 수 없습니다. 지도 버튼을 이용해 주세요.", "hint": "50곳: 서울·인천·부산·제주.", "cities": {"seoul": "서울", "incheon": "인천", "busan": "부산", "jeju": "제주"}, "night_note": "심야 할증은 서울·인천 22:00~04:00, 부산·제주 23:00~04:00입니다."}}</script>
+
+</main>
+<footer class="site-foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <p class="foot-name">K-TripKit <span class="foot-slogan">Korea, Unlocked.</span></p>
+      <p class="foot-note">K-TripKit은 방한 여행자를 위한 무료 도구 모음입니다. 계정 없이 계산과 카드가 브라우저에서 돌아가고, 무료 운영을 위해 일부 화면에 광고가 나옵니다.</p>
+      <p class="foot-checked">2026년 12월 8일 확인</p>
+    </div>
+    <div class="foot-col">
+      <p class="foot-h">도구</p>
+      <a href="/ko/tools/tax-refund/">부가세 환급 계산</a><a href="/ko/tools/transit-card/">기후동행카드 vs 티머니</a><a href="/ko/tools/airport-transfer/">공항 이동</a><a href="/ko/tools/taxi-card/">택시 카드·요금</a><a href="/ko/tools/live-korea/">실시간 환율·날씨</a><a href="/ko/tools/ticketing-clock/">K-POP 티켓 시계</a><a href="/ko/tools/concert-venues/">공연장·막차</a><a href="/ko/tools/diet-card/">알레르기·식단 카드</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-h">가이드</p>
+      <a href="/ko/guides/olive-young-tax-refund/">Olive Young 부가세 환급</a><a href="/ko/guides/money-payments-korea/">돈·팁·결제</a><a href="/ko/guides/climate-card-vs-tmoney/">기후동행카드 vs 티머니</a><a href="/ko/guides/google-maps-korea/">한국의 구글 지도</a><a href="/ko/guides/seoul-kpop-concert-survival/">K-POP 콘서트 생존</a><a href="/ko/guides/korea-essentials-1330/">1330·응급 상황</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-h">소개</p>
+      <a href="/ko/about/">소개</a>
+      <a href="/ko/feedback/">의견 보내기</a>
+      <a href="/ko/privacy/">개인정보</a>
+    </div>
+  </div>
+  <div class="foot-base">
+    <p>독립 가이드입니다. 요금·환급표·시간표는 바뀝니다. 당일에는 운영기관 안내를 확인하세요.</p>
+    <p class="foot-copy">© 2026 K-TripKit · ktripkit.com</p>
+  </div>
+</footer>
+<div class="pwa-banner" id="pwa-banner" hidden>
+  <div class="pwa-in">
+    <div class="pwa-icon" aria-hidden="true">K</div>
+    <div class="pwa-copy">
+      <p class="pwa-title">K-TripKit을 홈 화면에 바로가기로 저장</p>
+      <p class="pwa-body">홈 화면에서 한 번에 열립니다. 주소창이 없고, 앱스토어 설치가 아닌 바로가기입니다.</p>
+    </div>
+    <div class="pwa-act">
+      <button class="btn btn-primary btn-sm" type="button" id="pwa-banner-install">방법 보기</button>
+      <button class="btn btn-ghost btn-sm" type="button" id="pwa-banner-later">나중에</button>
+    </div>
+  </div>
+</div>
+<div class="add-sheet" id="add-sheet" hidden>
+  <div class="add-scrim" data-sheet-close></div>
+  <div class="add-card" role="dialog" aria-modal="true" aria-labelledby="add-title" aria-describedby="add-note">
+    <p class="add-kicker" id="add-kicker"></p>
+    <p class="add-title" id="add-title">홈 화면에 바로가기 추가</p>
+    <div class="add-tabs" id="add-tabs" role="tablist" aria-label="홈 화면에 바로가기 추가"></div>
+    <ol class="add-steps" id="add-steps"></ol>
+    <p class="add-note" id="add-note"></p>
+    <div class="add-actions">
+      <button class="btn btn-primary btn-block" type="button" id="add-close">확인</button>
+    </div>
+  </div>
+</div>
+<script type="application/json" id="pwa-i18n">{"title": "K-TripKit을 홈 화면에 바로가기로 저장", "body": "홈 화면에서 한 번에 열립니다. 주소창이 없고, 앱스토어 설치가 아닌 바로가기입니다.", "save": "홈 화면에 추가", "add": "홈 화면에 추가", "how": "방법 보기", "later": "나중에", "sheet_title": "홈 화면에 바로가기 추가", "confirm": "확인", "menu": "홈 화면에 추가", "devices": {"samsung": {"label": "삼성 인터넷", "kicker": "삼성 인터넷 · 안드로이드", "steps": ["오른쪽 위 <b>≡<\/b>(또는 <b>⋮<\/b>) → <b>현재 페이지 추가<\/b>를 누릅니다.", "<b>홈 화면<\/b>을 고르고 이름을 확인한 뒤 <b>추가<\/b>를 누릅니다."], "note": "앱을 설치하는 것이 아니라 아이콘만 생깁니다."}, "android": {"label": "안드로이드", "kicker": "안드로이드 · Chrome", "steps": ["주소창 오른쪽 <b>⋮<\/b> → <b>홈 화면에 추가<\/b>를 누릅니다.", "이름을 확인하고 <b>추가<\/b>를 누릅니다."], "note": "‘설치’가 아니라 ‘홈 화면에 추가’입니다. 앱 설치 없이 아이콘만 생깁니다."}, "ios": {"label": "아이폰 · 아이패드", "kicker": "아이폰 · 아이패드 · Safari", "steps": ["화면 아래(또는 주소창 옆) <b>공유<\/b> 버튼을 누릅니다.", "<b>홈 화면에 추가<\/b>를 고르고 오른쪽 위 <b>추가<\/b>를 누릅니다."], "note": "Safari로 열어야 보입니다. 카카오톡·네이버 앱 안에서는 보이지 않습니다."}, "inapp": {"label": "앱 안에서 열림", "kicker": "카카오톡 · 네이버 · 인스타그램", "steps": ["오른쪽 위 <b>⋮<\/b> 또는 <b>⋯<\/b> → <b>다른 브라우저로 열기<\/b>를 고릅니다.", "열린 브라우저에서 그 기기 방법대로 추가합니다."], "note": "인앱 브라우저에는 ‘홈 화면에 추가’ 메뉴가 없습니다."}, "desktop": {"label": "PC", "kicker": "PC · Chrome · Edge", "steps": ["주소창 오른쪽 <b>⋮<\/b> → <b>전송, 저장 및 공유<\/b> → <b>바로가기 만들기<\/b>를 고릅니다.", "이름을 확인하고 <b>만들기<\/b>를 누릅니다."], "note": "PC 바탕화면·작업 표시줄에 바로가기가 생깁니다."}}}</script>
+<script src="/assets/js/app.js?v=51b7cf3f" defer></script>
+<script src="/assets/js/ga.js?v=20261208" defer></script>
+<script src="/assets/js/taxi-card.js?v=4e98c19a" defer></script>
+</body>
+</html>

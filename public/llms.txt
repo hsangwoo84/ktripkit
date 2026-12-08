@@ -17,6 +17,8 @@ Checked: 2026-12-08
 - [Tax refund calculator](https://ktripkit.com/en/tools/tax-refund/): Calculate the actual VAT refund for a Korean receipt using Global Tax Free's 2026 bracket table. Minimum ₩15,000, instant-refund limits, and the top-up that pays.
 - [Climate Card vs T-money](https://ktripkit.com/en/tools/transit-card/): Compare Seoul's 2026 Climate Card short-term pass with T-money for 1–7 days. Real fares, the 1 October 2026 scope change, card cost and airport trips included.
 - [Airport transfer](https://ktripkit.com/en/tools/airport-transfer/): Compare AREX train, airport limousine and taxi from Incheon T1/T2 or Gimpo to Myeongdong, Hongdae, Gangnam, Jamsil or Seoul Station — cost, time and last train.
+- [Taxi card & fare](https://ktripkit.com/en/tools/taxi-card/): Hand a taxi driver a full-screen Korean name and road address for 50 places in Seoul, Busan, Jeju and Incheon, and see the expected 2026 meter fare by distance and time of night.
+- [Live rates & weather](https://ktripkit.com/en/tools/live-korea/): Convert KRW to USD, JPY, TWD, CNY, EUR, THB and VND at today's reference rate, see what everyday items cost, and check weather and PM2.5 in Seoul, Busan, Jeju and Incheon.
 - [K-POP ticket clock](https://ktripkit.com/en/tools/ticketing-clock/): Convert a Korean ticket open time (KST) to your local time and count down to it live. Checklist for Interpark/NOL, Melon and Yes24 global sales.
 - [Venue & last train](https://ktripkit.com/en/tools/concert-venues/): KSPO DOME, Gocheok Sky Dome, Inspire Arena, Jamsil Indoor Stadium and Seoul World Cup Stadium: nearest station, route from Myeongdong/Hongdae/Gangnam, lockers and last-train times.
 - [Allergy & diet card](https://ktripkit.com/en/tools/diet-card/): Make a full-screen Korean card for shellfish, peanut, pork, beef, dairy, egg or gluten allergies, vegan and halal diets. Copy the Korean text or show it at the restaurant.
@@ -44,7 +46,10 @@ Checked: 2026-12-08
 - Korea tax refund: ₩15,000 minimum per receipt; instant refund under ₩1,000,000 per receipt and ₩5,000,000 per trip; 5–8% back.
 - Seoul subway fare: ₩1,550 by card (2026); bus ₩1,500.
 - Climate Card short-term pass (1/2/3/5/7 days): ₩5,000/8,000/10,000/15,000/20,000; Seoul-only since 1 October 2026.
+- Seoul taxi meter: ₩4,800 for the first 1.6 km, then ₩100 per 131 m; night surcharge 20% (22–23, 02–04) and 40% (23–02).
+- Busan taxi: ₩4,800 for 2 km, ₩100 per 132 m, night 20–30%; Incheon ₩4,800/1.6 km, ₩100 per 135 m; Jeju ₩4,300/2 km, ₩100 per 126 m, night 20%.
 - Google Maps has no walking or driving directions in Korea as of December 2026; use Naver Map.
+- Live rates and weather: exchange rate from open.er-api.com (daily), weather and PM2.5 from Open-Meteo, cached 15 minutes at the edge.
 
 ## Contact
 Independent site. No accounts or newsletter.

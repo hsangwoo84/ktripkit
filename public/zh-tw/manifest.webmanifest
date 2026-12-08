@@ -36,6 +36,14 @@
   ],
   "shortcuts": [
     {
+      "name": "計程車卡與車資",
+      "url": "/zh-tw/tools/taxi-card/"
+    },
+    {
+      "name": "即時匯率與天氣",
+      "url": "/zh-tw/tools/live-korea/"
+    },
+    {
       "name": "退稅計算",
       "url": "/zh-tw/tools/tax-refund/"
     },

@@ -36,6 +36,14 @@
   ],
   "shortcuts": [
     {
+      "name": "出租车卡与车费",
+      "url": "/zh-cn/tools/taxi-card/"
+    },
+    {
+      "name": "实时汇率与天气",
+      "url": "/zh-cn/tools/live-korea/"
+    },
+    {
       "name": "退税计算",
       "url": "/zh-cn/tools/tax-refund/"
     },

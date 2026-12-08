@@ -132,3 +132,37 @@ git add -A && git commit -m "..." && git push
 ```
 
 Cloudflare Pages deploys on push to `main`.
+
+## Live data API — `/api/live-korea` (2026-12-08)
+
+`functions/api/live-korea.js` merges three free, key-less upstreams and caches the
+JSON for 15 minutes at the edge (`caches.default`, `s-maxage=900`):
+
+- `https://open.er-api.com/v6/latest/KRW` — daily reference rate (no bank rate)
+- `https://api.open-meteo.com/v1/forecast` — current weather for Seoul, Busan, Jeju, Incheon
+- `https://air-quality-api.open-meteo.com/v1/air-quality` — PM2.5 / PM10
+
+The page falls back to the same upstreams from the browser (CORS is open) when the
+function is missing or failing, and shows an explicit error state — it never fills in
+invented numbers. Response: `{ok, generated, fx:{base,rates,updated,source}, cities:[…]}`;
+upstream failure returns `503 {ok:false, error:"upstream_unavailable"}`.
+
+## Taxi card data
+
+`src/data_places.py` holds the 50 driver presets and the four city tariffs used by
+`/{lang}/tools/taxi-card/`:
+
+- Seoul 4,800 / 1.6 km, ₩100 per 131 m (sftc.seoul.go.kr, since 2023-02-01)
+- Busan 4,800 / 2 km, ₩100 per 132 m (bstaxi.co.kr, since 2023-06-01)
+- Incheon 4,800 / 1.6 km, ₩100 per 135 m (incheon.go.kr, since 2023-07-01)
+- Jeju 4,300 / 2 km, ₩100 per 126 m (jeju.go.kr, since 2024-07-01)
+
+Place coordinates come from OpenStreetMap (ODbL) and are credited on the page.
+Distance shown is straight-line × 1.3; tolls, call-out fees and waiting time are
+excluded. Update the table and the `CHECKED` date together when a city changes rates.
+
+## Artwork
+
+Tool/course images are generated 3D clay objects in `src/assets/img/*.webp`
+(tool-*.webp 160 px square, course-*.webp 480×270). Every `<img>` carries
+`width`/`height`, `loading="lazy"` except the hero, so LCP/CLS stay at zero.

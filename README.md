@@ -9,8 +9,8 @@ Free, source-linked tools and guides for visitors to Korea, in five languages
 
 | Area | Path | Notes |
 | --- | --- | --- |
-| Home | `/{lang}/` | editorial intro, quick tiles, four categories |
-| Tools | `/{lang}/tools/` | six tools grouped into Money, Transit, K-pop, Food |
+| Home | `/{lang}/` | short intro, 8-tile app launcher, five categories |
+| Tools | `/{lang}/tools/` | eight tools grouped into Money, Transit, Daily, K-pop, Food |
 | Courses | `/{lang}/courses/` | 9 routes, filter by length / region / theme / text |
 | Guides | `/{lang}/guides/` | six long-form guides |
 | Feedback | `/{lang}/feedback/` | private 1:1 form (Pages Function) |
@@ -19,9 +19,11 @@ Tools:
 1. `tax-refund` — Global Tax Free 2026 brackets, instant-refund limits
 2. `transit-card` — Climate Card short-term pass vs T-money
 3. `airport-transfer` — ICN T1/T2 or Gimpo to five Seoul bases
-4. `ticketing-clock` — KST ticket drop → local time, countdown, checklist
-5. `concert-venues` — five venues, routes, last trains, facilities
-6. `diet-card` — Korean allergy / vegan / halal card, fullscreen + copy/share
+4. `taxi-card` — 50 Korean address cards for drivers + 2026 meter fare estimate
+5. `live-korea` — daily exchange rate, shop prices, weather and PM2.5 (`/api/live-korea`)
+6. `ticketing-clock` — KST ticket drop → local time, countdown, checklist
+7. `concert-venues` — five venues, routes, last trains, facilities
+8. `diet-card` — Korean allergy / vegan / halal card, fullscreen + copy/share
 
 ## Build
 
@@ -29,12 +31,12 @@ Tools:
 python3 tools/make_assets.py   # icons + og.png (only when changing artwork)
 python3 tools/build.py         # writes public/
 python3 tests/test_tools.py    # data + Python unit tests
-python3 tests/verify_site.py   # 97 pages: SEO, hreflang, links, JSON-LD
+python3 tests/verify_site.py   # 107 pages: SEO, hreflang, links, JSON-LD
 python3 tests/browser_test.py  # Playwright: 1280/390, console 0, CLS, tools
 ```
 
 `public/` is the deployable output. `functions/` holds Cloudflare Pages
-Functions (root language routing, www→apex redirect, feedback API).
+Functions (root language routing, www→apex redirect, feedback API, live data API).
 
 Analytics, ads and indexing identifiers live at the top of `tools/build.py`
 (`GA_ID`, `ADSENSE_CLIENT`); the IndexNow key is `src/indexnow.txt`. See

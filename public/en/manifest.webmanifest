@@ -36,6 +36,14 @@
   ],
   "shortcuts": [
     {
+      "name": "Taxi card & fare",
+      "url": "/en/tools/taxi-card/"
+    },
+    {
+      "name": "Live rates & weather",
+      "url": "/en/tools/live-korea/"
+    },
+    {
       "name": "Tax refund calculator",
       "url": "/en/tools/tax-refund/"
     },

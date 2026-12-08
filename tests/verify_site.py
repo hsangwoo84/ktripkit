@@ -20,7 +20,8 @@ PUBLIC = ROOT / "public"
 BASE = "https://ktripkit.com"
 LANGS = ["en", "ja", "zh-tw", "zh-cn", "ko"]
 HTML_LANG = {"en": "en", "ja": "ja", "zh-tw": "zh-Hant", "zh-cn": "zh-Hans", "ko": "ko"}
-TOOLS = ["tax-refund", "transit-card", "airport-transfer", "ticketing-clock", "concert-venues", "diet-card"]
+TOOLS = ["tax-refund", "transit-card", "airport-transfer", "taxi-card", "live-korea",
+         "ticketing-clock", "concert-venues", "diet-card"]
 GUIDES = ["olive-young-tax-refund", "money-payments-korea", "climate-card-vs-tmoney",
           "google-maps-korea", "seoul-kpop-concert-survival", "korea-essentials-1330"]
 
@@ -330,15 +331,50 @@ def main() -> int:
         if "Korea, Unlocked." not in m.get("name", ""):
             err(f"manifest {lang}: slogan missing")
         sc = m.get("shortcuts", [])
-        if len(sc) != 5:
-            err(f"manifest {lang}: {len(sc)} shortcuts (want 5)")
+        if len(sc) != 7:
+            err(f"manifest {lang}: {len(sc)} shortcuts (want 7)")
         urls = " ".join(x.get("url", "") for x in sc)
-        for want in ("tax-refund", "diet-card", "transit-card", "courses", "ticketing-clock"):
+        for want in ("tax-refund", "diet-card", "transit-card", "courses", "ticketing-clock",
+                     "taxi-card", "live-korea"):
             if want not in urls:
                 err(f"manifest {lang}: shortcut {want} missing")
         for icon in m.get("icons", []):
             if not (PUBLIC / icon["src"].lstrip("/")).exists():
                 err(f"manifest {lang}: icon file missing {icon['src']}")
+
+    # live data function: edge cache, real upstreams, honest failure
+    live_fn = ROOT / "functions" / "api" / "live-korea.js"
+    if not live_fn.exists():
+        err("functions/api/live-korea.js missing")
+    else:
+        ljs = live_fn.read_text(encoding="utf-8")
+        for token in ("onRequestGet", "open.er-api.com", "api.open-meteo.com",
+                      "air-quality-api.open-meteo.com", "cache.match", "s-maxage", "503"):
+            if token not in ljs:
+                err(f"live-korea.js: {token} missing")
+
+    # taxi card: 50 presets, Korean names, driver card overlay
+    tx = (PUBLIC / "en" / "tools" / "taxi-card" / "index.html").read_text(encoding="utf-8")
+    if 'id="taxi-data"' not in tx or 'id="tx-overlay"' not in tx:
+        err("taxi-card: widget payload/overlay missing")
+    if tx.count("<option value=") < 50:
+        err(f"taxi-card: only {tx.count('<option value=')} place options")
+    if "경복궁" not in tx:
+        err("taxi-card: Korean place names missing")
+
+    # live korea: widget shell that shows an error instead of invented values
+    lk = (PUBLIC / "en" / "tools" / "live-korea" / "index.html").read_text(encoding="utf-8")
+    for token in ('id="live-data"', 'id="lk-cities"', 'id="lk-shop"', 'id="lk-amount"', 'id="lk-error"'):
+        if token not in lk:
+            err(f"live-korea: {token} missing")
+
+    # home: eight quick tiles and five categories in every language
+    for lang in LANGS:
+        home = (PUBLIC / lang / "index.html").read_text(encoding="utf-8")
+        if home.count('class="tile"') != len(TOOLS):
+            err(f"{lang}: {home.count('class=\"tile\"')} quick tiles (want {len(TOOLS)})")
+        if home.count('class="cat-block"') != 5:
+            err(f"{lang}: {home.count('class=\"cat-block\"')} categories (want 5)")
 
     # root language routing middleware
     mw = ROOT / "functions" / "_middleware.js"

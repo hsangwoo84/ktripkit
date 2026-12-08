@@ -175,11 +175,13 @@ DIET_ITEMS = [
 # grouped into four plain categories, each with the guides that belong to it.
 CATEGORIES = [
     {"id": "money", "tools": ["tax-refund"], "guides": ["olive-young-tax-refund", "money-payments-korea"]},
-    {"id": "transit", "tools": ["transit-card", "airport-transfer"], "guides": ["climate-card-vs-tmoney", "google-maps-korea"]},
+    {"id": "transit", "tools": ["transit-card", "airport-transfer"], "guides": ["climate-card-vs-tmoney"]},
+    {"id": "daily", "tools": ["live-korea", "taxi-card"], "guides": ["google-maps-korea"]},
     {"id": "kpop", "tools": ["ticketing-clock", "concert-venues"], "guides": ["seoul-kpop-concert-survival"]},
     {"id": "food", "tools": ["diet-card"], "guides": ["korea-essentials-1330"]},
 ]
-ALL_TOOLS = ["tax-refund", "transit-card", "airport-transfer", "ticketing-clock", "concert-venues", "diet-card"]
+ALL_TOOLS = ["tax-refund", "transit-card", "airport-transfer", "taxi-card",
+             "live-korea", "ticketing-clock", "concert-venues", "diet-card"]
 ALL_GUIDES = ["olive-young-tax-refund", "money-payments-korea", "climate-card-vs-tmoney",
               "google-maps-korea", "seoul-kpop-concert-survival", "korea-essentials-1330"]
 
@@ -301,3 +303,10 @@ def sponsors_for(region: str, theme: str, placement: str):
     return [s for s in SPONSORS
             if s.get("enabled") and s.get("region") == region
             and s.get("theme") == theme and s.get("placement", "end") == placement]
+
+
+# ---------------------------------------------------------------- live data
+# Kept in a separate module: tariffs, places, currencies and shop prices.
+from data_places import (  # noqa: E402,F401
+    TAXI_CITIES, CITY_ORDER, TAXI_PLACES, LIVE_CITIES, CURRENCIES, SHOP_PRICES, PM25_GRADES,
+)

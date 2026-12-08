@@ -261,6 +261,10 @@ def build_widget(slug: str, C: dict, lang: str) -> str:
         return tax_refund(C)
     if slug == "transit-card":
         return transit_card(C)
+    if slug == "taxi-card":
+        return taxi_card(C)
+    if slug == "live-korea":
+        return live_korea(C)
     raise KeyError(slug)
 
 
@@ -310,4 +314,153 @@ def airport_transfer(C: dict) -> str:
   </div>
 </div>
 <script type="application/json" id="airport-data">{_j(payload)}</script>
+"""
+
+
+def taxi_card(C: dict) -> str:
+    ui = C["tools"]["taxi-card"]["ui"]
+    cities = ui["cities"]
+    places = data.TAXI_PLACES
+
+    def options(selected: str) -> str:
+        out = []
+        for cid in data.CITY_ORDER:
+            out.append(f'<optgroup label="{escape(cities[cid])}">')
+            for p in places:
+                if p["area"] != cid:
+                    continue
+                label = f'{p["ko"]} · {p["en"]}' if C["lang"] == "ko" else f'{p["en"]} · {p["ko"]}'
+                sel = " selected" if p["id"] == selected else ""
+                out.append(f'<option value="{p["id"]}"{sel}>{escape(label)}</option>')
+            out.append("</optgroup>")
+        return "".join(out)
+
+    payload = {
+        "places": [{"id": p["id"], "ko": p["ko"], "en": p["en"], "addr": p["addr"],
+                    "area": p["area"], "lat": p["lat"], "lon": p["lon"]} for p in places],
+        "cities": data.TAXI_CITIES,
+        "order": data.CITY_ORDER,
+        "names": cities,
+    }
+    return f"""
+<div class="widget tx" data-widget="taxi" id="tool-taxi">
+  <div class="frow">
+    <label class="field">
+      <span class="flabel">{escape(ui['from'])}</span>
+      <select id="tx-from">{options('seoul_station')}</select>
+    </label>
+    <label class="field">
+      <span class="flabel">{escape(ui['to'])}</span>
+      <select id="tx-to">{options('myeongdong')}</select>
+    </label>
+  </div>
+  <p class="tiny muted">{escape(ui['hint'])}</p>
+  <div class="tx-card-row">
+    <button class="btn btn-primary" type="button" id="tx-show-take">{escape(ui['card_take'])}</button>
+    <button class="btn btn-ghost" type="button" id="tx-show-stop">{escape(ui['card_stop'])}</button>
+  </div>
+  <div class="tx-fare">
+    <div class="frow">
+      <label class="field">
+        <span class="flabel">{escape(ui['time'])}</span>
+        <input id="tx-time" type="time" step="60">
+      </label>
+      <div class="field">
+        <span class="flabel">{escape(ui['fare_title'])}</span>
+        <p class="tx-range" id="tx-range" aria-live="polite">–</p>
+      </div>
+    </div>
+    <dl class="kv" id="tx-detail"></dl>
+  </div>
+  <label class="field tx-custom">
+    <span class="flabel">{escape(ui['custom_label'])}</span>
+    <input id="tx-custom" type="text" maxlength="90" autocomplete="off" placeholder="{escape(ui['custom_ph'])}">
+    <span class="tiny muted">{escape(ui['custom_hint'])}</span>
+  </label>
+  <p class="tiny muted">{escape(ui['night_note'])}<br>{escape(ui['note'])}</p>
+</div>
+<div class="card-overlay tx-overlay" id="tx-overlay" hidden>
+  <div class="card-screen tx-screen" role="dialog" aria-modal="true" aria-label="{escape(ui['card_kicker'])}">
+    <p class="card-kicker">{escape(ui['card_kicker'])}</p>
+    <p class="tx-phrase" id="tx-phrase"></p>
+    <p class="tx-ko" id="tx-ko" lang="ko">경복궁</p>
+    <p class="tx-addr" id="tx-addr" lang="ko"></p>
+    <div class="card-actions">
+      <button class="btn btn-light" type="button" id="tx-close">{escape(ui['card_close'])}</button>
+      <button class="btn btn-light" type="button" id="tx-copy">{escape(ui['copy_addr'])}</button>
+      <a class="btn btn-light" id="tx-naver" href="https://map.naver.com" target="_blank" rel="noopener">{escape(ui['open_naver'])} ↗</a>
+      <a class="btn btn-light" id="tx-kakao" href="https://map.kakao.com" target="_blank" rel="noopener">{escape(ui['open_kakao'])} ↗</a>
+    </div>
+  </div>
+</div>
+<script type="application/json" id="taxi-data">{_j(payload)}</script>
+"""
+
+
+def live_korea(C: dict) -> str:
+    ui = C["tools"]["live-korea"]["ui"]
+    currencies = [{"code": "KRW", "decimals": 0}] + [
+        {"code": c["code"], "decimals": c["decimals"]} for c in data.CURRENCIES]
+    opts = "".join(f'<option value="{c["code"]}">{c["code"]}</option>' for c in currencies)
+    opts_from = "".join(
+        f'<option value="{c["code"]}"{" selected" if c["code"] == "KRW" else ""}>{c["code"]}</option>'
+        for c in currencies)
+    opts_to = "".join(
+        f'<option value="{c["code"]}"{" selected" if c["code"] == "USD" else ""}>{c["code"]}</option>'
+        for c in currencies)
+    chips = "".join(
+        f'<button class="chip-lite" type="button" data-won="{w}">₩{w:,}</button>'
+        for w in (10_000, 50_000, 100_000))
+    payload = {
+        "currencies": currencies,
+        "cities": [{"id": c["id"], "lat": c["lat"], "lon": c["lon"]} for c in data.LIVE_CITIES],
+        "shop": [{"key": s["key"], "won": s["won"]} for s in data.SHOP_PRICES],
+        "grades": [[g[0], g[1]] for g in data.PM25_GRADES],
+    }
+    return f"""
+<div class="widget lk" data-widget="live" id="tool-live">
+  <p class="lk-status" id="lk-status" role="status">{escape(ui['loading'])}</p>
+  <p class="lk-error" id="lk-error" role="alert" hidden></p>
+  <div class="lk-grid">
+    <section class="lk-panel" aria-labelledby="lk-fx-title">
+      <h2 class="lk-h" id="lk-fx-title">{escape(ui.get('convert') or ui['amount'])}</h2>
+      <div class="lk-fx-row">
+        <label class="field">
+          <span class="flabel">{escape(ui['from'])}</span>
+          <select id="lk-from">{opts_from}</select>
+        </label>
+        <button class="btn btn-ghost btn-sm lk-swap" type="button" id="lk-swap" aria-label="{escape(ui['swap'])}">⇄</button>
+        <label class="field">
+          <span class="flabel">{escape(ui['to'])}</span>
+          <select id="lk-to">{opts_to}</select>
+        </label>
+      </div>
+      <label class="field">
+        <span class="flabel">{escape(ui['amount'])}</span>
+        <input id="lk-amount" type="number" inputmode="decimal" min="0" step="any" value="10000">
+      </label>
+      <div class="lk-quick">{chips}</div>
+      <div class="lk-result" aria-live="polite">
+        <b id="lk-out">–</b><span class="lk-out-code" id="lk-out-code"></span>
+      </div>
+      <p class="lk-rate" id="lk-rate"></p>
+      <p class="tiny muted" id="lk-updated"></p>
+      <button class="btn btn-ghost btn-sm" type="button" id="lk-retry" hidden>{escape(ui['retry'])}</button>
+    </section>
+    <section class="lk-panel" aria-labelledby="lk-shop-title">
+      <h2 class="lk-h" id="lk-shop-title">{escape(ui['shop_title'])}</h2>
+      <ul class="lk-shop" id="lk-shop"></ul>
+      <p class="tiny muted">{escape(ui['shop_note'])}</p>
+    </section>
+  </div>
+  <section class="lk-weather" aria-labelledby="lk-wx-title">
+    <header class="lk-wx-head">
+      <h2 class="lk-h" id="lk-wx-title">{escape(ui['weather_title'])}</h2>
+      <p class="tiny muted">{escape(ui['weather_sub'])}</p>
+    </header>
+    <div class="lk-cities" id="lk-cities"></div>
+    <p class="tiny muted">{escape(ui['obs_note'])}</p>
+  </section>
+</div>
+<script type="application/json" id="live-data">{_j(payload)}</script>
 """
