@@ -133,6 +133,23 @@ git add -A && git commit -m "..." && git push
 
 Cloudflare Pages deploys on push to `main`.
 
+### Asset hash and the edge cache
+
+`/assets/*` is served `immutable` for a year, so every HTML page loads
+`style.css?v=<content hash>`. If the first request for a brand-new `?v=` URL
+arrives while the deploy is still copying files, the edge can cache the *old*
+body under that URL for a year — the page then keeps the previous CSS with no
+way for a returning browser to recover. Seen on 2026-12-08 with the bottom tab
+bar. Check after a deploy:
+
+```bash
+curl -s https://ktripkit.com/en/ | grep -o 'style.css?v=[a-z0-9]*'
+curl -s --compressed "https://ktripkit.com/assets/css/style.css?v=<hash>" | grep -c tabbar
+```
+
+If the old body comes back, change the file (even a comment) so the hash and
+URL move on; the new URL is a fresh cache key.
+
 ## Live data API — `/api/live-korea` (2026-12-08)
 
 `functions/api/live-korea.js` merges three free, key-less upstreams and caches the
