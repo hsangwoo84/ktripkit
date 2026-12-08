@@ -1,5 +1,6 @@
 /* K-TripKit — editorial travel toolkit.
-   White/off-white, 1px hairlines, one accent, line icons. */
+   White/off-white, 1px hairlines, one accent, line icons.
+   Phones get a fixed bottom tab bar (see "bottom tab bar" below). */
 
 :root {
   --ink: #0b1220;
