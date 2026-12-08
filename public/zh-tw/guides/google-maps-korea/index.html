@@ -32,7 +32,7 @@
 <link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/img/icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/icon-180.png">
-<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/style.css?v=add7da6d">
 <!-- Google tag (gtag.js) — GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T8WM301EVT"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-T8WM301EVT');</script>
@@ -59,7 +59,7 @@
       <a href="/zh-tw/about/">關於</a>
     </nav>
     <div class="head-act">
-      <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>存到主畫面</button>
+      <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>加到主畫面</button>
       <details class="lang" id="lang-menu">
         <summary aria-label="語言"><span class="lang-cur">繁</span><span class="caret" aria-hidden="true">▾</span></summary>
         <ul class="lang-list">
@@ -70,8 +70,19 @@
           <li><a href="/ko/guides/google-maps-korea/" hreflang="ko" lang="ko"><span>한국어</span><span class="lang-code">KO</span></a></li>
         </ul>
       </details>
+      <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="mnav" aria-label="選單">
+        <span class="nav-toggle-box" aria-hidden="true"><i></i><i></i><i></i></span>
+      </button>
     </div>
   </div>
+  <nav class="mnav" id="mnav" hidden aria-label="選單">
+    <a href="/zh-tw/tools/">工具</a>
+    <a href="/zh-tw/courses/">行程</a>
+    <a href="/zh-tw/guides/" class="is-cur" aria-current="page">指南</a>
+    <a href="/zh-tw/about/">關於</a>
+    <a href="/zh-tw/feedback/">意見回饋</a>
+    <button class="mnav-add" type="button" id="mnav-add">加到主畫面</button>
+  </nav>
 </header>
 <main id="main">
 
@@ -185,23 +196,26 @@
       <p class="pwa-body">從主畫面一點就開，沒有瀏覽器網址列。這是捷徑，不是從應用商店安裝。</p>
     </div>
     <div class="pwa-act">
-      <button class="btn btn-primary btn-sm" type="button" id="pwa-banner-install">存到主畫面</button>
+      <button class="btn btn-primary btn-sm" type="button" id="pwa-banner-install">看加入方法</button>
       <button class="btn btn-ghost btn-sm" type="button" id="pwa-banner-later">稍後</button>
     </div>
   </div>
 </div>
 <div class="add-sheet" id="add-sheet" hidden>
-  <div class="add-card" role="dialog" aria-modal="true" aria-labelledby="add-title">
-    <p id="add-title" class="add-title">把 K-TripKit 存到主畫面</p>
-    <p class="add-body" id="add-steps">iPhone：點「分享」→「加入主畫面」。</p>
-    <p class="add-note" id="add-inapp" hidden></p>
+  <div class="add-scrim" data-sheet-close></div>
+  <div class="add-card" role="dialog" aria-modal="true" aria-labelledby="add-title" aria-describedby="add-note">
+    <p class="add-kicker" id="add-kicker"></p>
+    <p class="add-title" id="add-title">把捷徑加到主畫面</p>
+    <div class="add-tabs" id="add-tabs" role="tablist" aria-label="把捷徑加到主畫面"></div>
+    <ol class="add-steps" id="add-steps"></ol>
+    <p class="add-note" id="add-note"></p>
     <div class="add-actions">
-      <button class="btn btn-primary" type="button" id="add-close">稍後</button>
+      <button class="btn btn-primary btn-block" type="button" id="add-close">知道了</button>
     </div>
   </div>
 </div>
-<script type="application/json" id="pwa-i18n">{"title": "把 K-TripKit 存到主畫面", "ios": "iPhone：點「分享」→「加入主畫面」。", "android": "Android Chrome：點 ⋮ 選單 →「加到主畫面」。", "inapp": "目前在應用程式內建瀏覽器。點 ⋯ →「在瀏覽器開啟」，再加入捷徑。", "later": "稍後"}</script>
-<script src="/assets/js/app.js" defer></script>
+<script type="application/json" id="pwa-i18n">{"title": "把 K-TripKit 存到主畫面", "body": "從主畫面一點就開，沒有瀏覽器網址列。這是捷徑，不是從應用商店安裝。", "save": "加到主畫面", "add": "加到主畫面", "how": "看加入方法", "later": "稍後", "sheet_title": "把捷徑加到主畫面", "confirm": "知道了", "menu": "加到主畫面", "devices": {"samsung": {"label": "Samsung Internet", "kicker": "Samsung Internet・Android", "steps": ["點右上角 <b>≡<\/b>（或 <b>⋮<\/b>）→ <b>新增目前頁面<\/b>。", "選 <b>主畫面<\/b>，確認名稱後點 <b>新增<\/b>。"], "note": "只是建立捷徑圖示，不會安裝應用程式。"}, "android": {"label": "Android", "kicker": "Android・Chrome", "steps": ["點網址列右側 <b>⋮<\/b> → <b>加到主畫面<\/b>。", "確認名稱後點 <b>新增<\/b>。"], "note": "「加到主畫面」只會建立圖示，不會安裝應用程式。"}, "ios": {"label": "iPhone・iPad", "kicker": "iPhone・iPad・Safari", "steps": ["點畫面下方（或網址列旁）的 <b>分享<\/b>。", "選 <b>加入主畫面<\/b>，再點右上角 <b>加入<\/b>。"], "note": "必須用 Safari 開啟；在 KakaoTalk、Naver 應用程式內不會出現。"}, "inapp": {"label": "App 內", "kicker": "KakaoTalk・Naver・Instagram", "steps": ["點右上角 <b>⋮<\/b> 或 <b>⋯<\/b> → <b>在瀏覽器開啟<\/b>。", "在開啟的瀏覽器依該裝置步驟加入。"], "note": "應用程式內建瀏覽器沒有「加入主畫面」選單。"}, "desktop": {"label": "電腦", "kicker": "電腦的 Chrome・Edge", "steps": ["點網址列右側 <b>⋮<\/b> → <b>投放、儲存及分享<\/b> → <b>建立捷徑<\/b>。", "確認名稱後點 <b>建立<\/b>。"], "note": "會在電腦桌面或工作列建立捷徑。"}}}</script>
+<script src="/assets/js/app.js?v=51b7cf3f" defer></script>
 <script src="/assets/js/ga.js?v=20261208" defer></script>
 
 </body>

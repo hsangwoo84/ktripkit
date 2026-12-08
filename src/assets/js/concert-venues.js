@@ -42,10 +42,15 @@
   function leaveBy(v, last) {
     var times = (last.match(/([01]?\d|2[0-3]):[0-5]\d/g) || []).map(toMin);
     if (!times.length) return '';
-    var latest = times.reduce(function (a, b) { return b < 360 ? b + 1440 : b; }, 0);
-    if (latest > 1440) latest -= 1440;
-    // use the latest departure in the range, then subtract walk + 10 min buffer
+    // Use the latest departure in the range (after-midnight times count as +1 day),
+    // then subtract the walk and a 10 minute buffer.
+    var latest = times.reduce(function (a, m) { return Math.max(a, m < 360 ? m + 1440 : m); }, 0);
+    latest = ((latest % 1440) + 1440) % 1440;
     return fmtMin(latest - v.walk - 10);
+  }
+
+  function fmtLast(t) {
+    return String(t).replace(/\bshuttle\b/gi, ui.shuttle || 'shuttle');
   }
 
   function render() {
@@ -66,10 +71,10 @@
         '<div class="venue-box"><h4>' + esc(ui.station || 'Nearest station') + '</h4>' +
           '<p>' + esc(v.station) + '</p><p class="muted tiny">' + esc(ui.walk || 'Walk') + ' ' + v.walk + ' ' + esc(ui.minutes || 'min') + '</p></div>' +
         '<div class="venue-box warn"><h4>' + esc(ui.last_train || 'Last train') + ' · ' + esc(ui.weekday || 'Mon–Fri') + '</h4>' +
-          '<p class="big">' + esc(v.last_wd) + '</p>' +
+          '<p class="big">' + esc(fmtLast(v.last_wd)) + '</p>' +
           '<p class="muted tiny">' + (ui.leave_by || 'Leave the venue by') + ' ' + esc(wd) + '</p></div>' +
         '<div class="venue-box warn"><h4>' + esc(ui.last_train || 'Last train') + ' · ' + esc(ui.weekend || 'Sat–Sun') + '</h4>' +
-          '<p class="big">' + esc(v.last_we) + '</p>' +
+          '<p class="big">' + esc(fmtLast(v.last_we)) + '</p>' +
           '<p class="muted tiny">' + (ui.leave_by || 'Leave the venue by') + ' ' + esc(we) + '</p></div>' +
         '<div class="venue-box"><h4>' + esc(ui.locker || 'Lockers') + '</h4><p>' + esc(v.tip) + '</p></div>' +
         '<div class="venue-box"><h4>' + esc(ui.taxi || 'Taxi') + '</h4><p>' + esc(v.taxi) + '</p></div>' +

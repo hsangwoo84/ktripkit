@@ -30,6 +30,72 @@ Set up a custom domain → `ktripkit.com`. Cloudflare creates the CNAME to
 
 Until then the site is fully live on `ktripkit.pages.dev`.
 
+## Domain — live (2026-12-08)
+
+- Zone `ktripkit.com` is active on Cloudflare nameservers
+  `tony.ns.cloudflare.com`, `tricia.ns.cloudflare.com`.
+- Pages custom domains: `ktripkit.com` (primary) and `www.ktripkit.com`.
+- `www` → apex is a **301** handled in `functions/_middleware.js`
+  (host starts with `www.` → same path on the apex), so `https://www.ktripkit.com/en/`
+  answers `301 https://ktripkit.com/en/`. No zone redirect rule is needed.
+
+## Analytics and ads (2026-12-08)
+
+| Service | Identifier | Where it is configured |
+| --- | --- | --- |
+| Google Analytics 4 | **`G-T8WM301EVT`** | `tools/build.py` → `GA_ID`; tag in every page `<head>` |
+| GA4 property | `K-TripKit` (account 418619777, property 568240274) | analytics.google.com |
+| GA4 web stream | `K-TripKit web`, stream ID `16503275493` | https://ktripkit.com |
+| Google AdSense | **`ca-pub-2105760660800495`** (`pub-2105760660800495`) | `tools/build.py` → `ADSENSE_CLIENT` / `ADSENSE_PUB` |
+| AdSense site | `ktripkit.com` — ownership verified, **review requested** 2026-12-08 | adsense.google.com |
+| ads.txt | `google.com, pub-2105760660800495, DIRECT, f08c47fec0942fa0` | `public/ads.txt` (generated) |
+
+GA4 property settings: time zone (GMT+09:00) Korea, currency KRW, industry
+Travel, size 1–10, objectives traffic + engagement.
+
+### Custom dimensions (event scope)
+
+Registered in GA4 Admin → Custom definitions:
+`tool_name`, `from_lang`, `to_lang`, `filter_type`, `filter_value`,
+`feedback_type`, `placement`.
+
+### Events (`src/assets/js/ga.js`)
+
+| Event | When | Parameters |
+| --- | --- | --- |
+| `lang` | language switcher click (outgoing page, beacon) | `from_lang`, `to_lang`, `method` |
+| `lang_landing` | arriving in a new language from another one | `from_lang`, `to_lang` |
+| `tool_view` | any `/tools/<slug>/` page view | `tool_name`, `tool_lang` |
+| `tool_open` | click on a link to a tool | `tool_name`, `source` |
+| `course_filter` | course finder filter button or search | `filter_type`, `filter_value`, `results` |
+| `shortcut_save_click` | add-to-home-screen button | `placement` |
+| `feedback_submit` | feedback POST stored by the Pages Function | `feedback_type`, `feedback_result` |
+| `share_click` | share/copy result (`ktk:share`) | `tool_name`, `method` |
+| `outbound_click` | click to another domain | `link_domain`, `source` |
+
+`feedback.js` dispatches `ktk:feedback` after the API stores a message; the
+analytics layer listens for it. No message text is ever sent to GA.
+
+## Search engines
+
+| Engine | State |
+| --- | --- |
+| Google Search Console | domain property `sc-domain:ktripkit.com`, verified with the Cloudflare DNS TXT `google-site-verification=yPUBJ4pmC7kWcICIoaNILvCd9-zeABkPf3j7CZVCux4`; `sitemap.xml` submitted (96 URLs); indexing requested for `/en/`, `/ja/`, `/zh-tw/`, `/zh-cn/`, `/ko/` |
+| Bing Webmaster Tools | site `https://ktripkit.com/` imported from Search Console; `sitemap.xml` submitted 2026-12-08 |
+| IndexNow | key **`ecc0b1fc12224cbaf89d3084dabe9228`**, served at `https://ktripkit.com/ecc0b1fc12224cbaf89d3084dabe9228.txt`; 96 URLs pinged 2026-12-08 → Bing `202`, Naver `200` |
+| Naver Search Advisor | not registered — Naver sign-in stopped at the image security check (`보안을 위해 추가 확인을 해주세요`); needs the account holder |
+| Daum 검색등록 | not registered — needs a Kakao/Daum account sign-in |
+
+IndexNow key lives in `src/indexnow.txt`; `tools/build.py` copies it to
+`public/<key>.txt`. Re-ping after a content change:
+
+```bash
+python3 tools/ping_indexnow.py --check-key
+python3 tools/ping_indexnow.py                       # every URL in the sitemap
+python3 tools/ping_indexnow.py --url /en/ --url /ko/ # only changed paths
+```
+
+
 ## Functions
 
 - `functions/_middleware.js` — redirects `/` by `request.cf.country` unless the

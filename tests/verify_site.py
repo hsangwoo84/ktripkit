@@ -360,9 +360,52 @@ def main() -> int:
             if token not in fjs and token not in ("rel",):
                 err(f"feedback.js: {token} missing")
 
+    # home-screen shortcut sheet: banner action, device tabs, 2-step guide, confirm
+    for lang in LANGS:
+        home = (PUBLIC / lang / "index.html").read_text(encoding="utf-8")
+        if 'id="nav-toggle"' not in home or 'id="mnav"' not in home:
+            err(f"{lang}: mobile menu (hamburger) missing")
+        for token in ('id="add-sheet"', 'id="add-tabs"', 'id="add-steps"', 'id="add-note"', 'id="add-close"'):
+            if token not in home:
+                err(f"{lang}: shortcut sheet part {token} missing")
+        m = re.search(r'<script type="application/json" id="pwa-i18n">(.*?)</script>', home, re.S)
+        if not m:
+            err(f"{lang}: pwa-i18n payload missing")
+        else:
+            try:
+                pwa = json.loads(m.group(1))
+            except Exception as ex:  # noqa: BLE001
+                err(f"{lang}: pwa-i18n not valid JSON ({ex})")
+                pwa = {}
+            for key in ("title", "add", "how", "later", "sheet_title", "confirm"):
+                if not pwa.get(key):
+                    err(f"{lang}: pwa.{key} missing")
+            devices = pwa.get("devices") or {}
+            for dev in ("samsung", "android", "ios", "inapp", "desktop"):
+                d = devices.get(dev) or {}
+                if len(d.get("steps") or []) != 2:
+                    err(f"{lang}: pwa.devices.{dev} needs 2 steps")
+                if not d.get("label") or not d.get("note"):
+                    err(f"{lang}: pwa.devices.{dev} label/note missing")
+            sam = devices.get("samsung") or {}
+            if not re.search(r"Samsung|삼성|Galaxy|サムスン", sam.get("label", "") + sam.get("kicker", "")):
+                err(f"{lang}: Samsung Internet guide missing")
+        if "$pwa_" in home:
+            err(f"{lang}: leftover pwa placeholder")
+
+    # assets/_headers marks /assets/* immutable for a year: every HTML page must
+    # therefore load the stylesheet with a content hash, or returning visitors
+    # keep the old CSS after a deploy.
+    for f in PUBLIC.rglob("*.html"):
+        raw = f.read_text(encoding="utf-8")
+        if "/assets/css/style.css" in raw and "style.css?v=" not in raw:
+            err(f"{f.relative_to(PUBLIC)}: stylesheet without cache-busting version")
+        if "/assets/js/app.js" in raw and "app.js?v=" not in raw:
+            err(f"{f.relative_to(PUBLIC)}: app.js without cache-busting version")
+
     # service worker + icons
     sw = (PUBLIC / "sw.js").read_text(encoding="utf-8")
-    for token in ("install", "activate", "fetch", "caches.open"):
+    for token in ("install", "activate", "fetch", "caches.open", "/ko/", "/zh-tw/"):
         if token not in sw:
             err(f"sw.js: {token} missing")
     for icon in ("icon-192.png", "icon-512.png", "icon-180.png", "icon.svg", "og.png", "icon-maskable-512.png"):

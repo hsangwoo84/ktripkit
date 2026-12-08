@@ -12,6 +12,7 @@
   var countEl = $('course-count');
   var emptyEl = $('course-empty');
   var searchEl = $('course-search');
+  if (!countEl) return;  // home-page teaser: the finder lives on /courses/ only
   var state = { days: '', region: '', theme: '' };
   var params = new URLSearchParams(location.search);
   state.days = params.get('d') || '';
@@ -87,5 +88,20 @@
         history.replaceState(null, '', location.pathname + '?' + p.toString());
       }
     }
+  });
+
+  /* Keep ?c=<id> in step with the expanded route (the click above runs before
+   * <details> flips its open state, so the toggle event is the reliable one). */
+  Array.prototype.forEach.call(root.querySelectorAll('[data-course] details'), function (det) {
+    det.addEventListener('toggle', function () {
+      var card = det.closest('[data-course]');
+      if (!card) return;
+      var id = card.getAttribute('data-course');
+      var p = new URLSearchParams(location.search);
+      if (det.open) p.set('c', id);
+      else if (p.get('c') === id) p.delete('c');
+      var q = p.toString();
+      history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + location.hash);
+    });
   });
 })();

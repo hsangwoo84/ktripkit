@@ -34,7 +34,12 @@ python3 tests/browser_test.py  # Playwright: 1280/390, console 0, CLS, tools
 ```
 
 `public/` is the deployable output. `functions/` holds Cloudflare Pages
-Functions (root language routing, feedback API).
+Functions (root language routing, www→apex redirect, feedback API).
+
+Analytics, ads and indexing identifiers live at the top of `tools/build.py`
+(`GA_ID`, `ADSENSE_CLIENT`); the IndexNow key is `src/indexnow.txt`. See
+`docs/deploy-notes.md` for the IDs and `tools/ping_indexnow.py` for re-pinging
+Bing and Naver after a content change.
 
 ## Languages and routing
 
@@ -46,7 +51,8 @@ Functions (root language routing, feedback API).
 
 ## Privacy
 
-No accounts, no analytics scripts, no ads in the tools. Calculator inputs stay
+No accounts. Google Analytics 4 (`G-T8WM301EVT`) and Google AdSense
+(`ca-pub-2105760660800495`) load on every page — see `/privacy/`. Calculator inputs stay
 in the browser; share links encode only the values needed to restore a result.
 Feedback messages are private and never listed publicly.
 

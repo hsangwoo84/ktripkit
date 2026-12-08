@@ -10,7 +10,7 @@
  */
 
 const TYPES = new Set(['tool', 'course', 'correction', 'other']);
-const LANGS = new Set(['en', 'ja', 'zh-tw', 'zh-cn']);
+const LANGS = new Set(['en', 'ja', 'zh-tw', 'zh-cn', 'ko']);
 const FALLBACK_EMAIL = 'hsangwoo84@gmail.com';
 const MAX = 4000;
 

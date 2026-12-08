@@ -237,17 +237,19 @@ def layout(C: dict, lang: str, *, title: str, desc: str, body: str, suffix: str,
         title=e(title), desc=e(desc), canonical=url(lang, suffix),
         hreflang=hreflang_block(suffix, lang),
         og_type=og_type, og_title=e(title), base=BASE, head_extra=HEAD_EXTRA,
+        css_v=asset_v("css/style.css"), app_v=asset_v("js/app.js"),
         jsonld=jsonld(jsonld_objs),
         skip=e(C["common"]["skip"]),
         tools_cur=cur["tools"], courses_cur=cur["courses"], guides_cur=cur["guides"], about_cur=cur["about"],
         nav_tools=e(nav["tools"]), nav_courses=e(nav["courses"]), nav_guides=e(nav["guides"]), nav_about=e(nav["about"]),
+        nav_menu=e(C["common"]["menu"]), nav_feedback=e(C["common"]["feedback"]),
         lang_switch=e(C["common"]["lang_switch"]), lang_items=lang_items(suffix, lang),
-        pwa_save=e(pwa["save"]), pwa_title=e(pwa["title"]), pwa_body=e(pwa["body"]),
-        pwa_later=e(pwa["later"]), pwa_ios=e(pwa["ios"]),
-        pwa_json=json.dumps({k: pwa[k] for k in ("title", "ios", "android", "inapp", "later")}, ensure_ascii=False).replace("</", "<\\/"),
+        pwa_save=e(pwa["save"]), pwa_add=e(pwa["add"]), pwa_how=e(pwa["how"]),
+        pwa_sheet_title=e(pwa["sheet_title"]), pwa_confirm=e(pwa["confirm"]),
+        pwa_title=e(pwa["title"]), pwa_body=e(pwa["body"]), pwa_later=e(pwa["later"]),
+        pwa_json=json.dumps(pwa, ensure_ascii=False).replace("</", "<\\/"),
         footer_note=e(C["common"]["footer_note"]), updated=e(C["common"]["updated"]),
         privacy=e(C["common"]["privacy"]), disclaimer=e(C["common"]["disclaimer"]),
-        nav_feedback=e(C["common"]["feedback"]),
         foot_tools=foot_tools, foot_guides=foot_guides, body=body, scripts=script_tag,
     )
 
@@ -348,7 +350,7 @@ def home_page(C: dict, lang: str) -> str:
 <section class="intro">
   <div class="wrap intro-grid">
     <div class="intro-copy">
-      <p class="kicker">Korea travel toolkit <span class="kicker-sep">·</span> <span class="kicker-date">{e(C['common']['updated'])}</span></p>
+      <p class="kicker">{e(h.get('kicker') or 'Korea travel toolkit')} <span class="kicker-sep">·</span> <span class="kicker-date">{e(C['common']['updated'])}</span></p>
       <h1 class="display">{e(h['h1'])}</h1>
       <p class="intro-sub"><b>{e(h['h1_local'])}</b> {e(h['lede'])}</p>
       <div class="intro-actions">
@@ -742,19 +744,20 @@ def root_page() -> str:
         html_lang="en", lang="en", lang_short="EN", og_locale="en_US", page="root",
         title=e(C["root"]["title"]), desc=e(C["root"]["desc"]), canonical=BASE + "/",
         hreflang=alts, og_type="website", og_title=e(C["root"]["title"]), base=BASE,
-        head_extra=HEAD_EXTRA,
+        head_extra=HEAD_EXTRA, css_v=asset_v("css/style.css"), app_v=asset_v("js/app.js"),
         jsonld=jsonld([{"@context": "https://schema.org", "@type": "WebSite", "name": "K-TripKit",
                         "alternateName": "Korea, Unlocked.", "url": BASE + "/",
                         "inLanguage": ["en", "ja", "zh-Hant", "zh-Hans"]}]),
         skip=e(C["common"]["skip"]), tools_cur="", courses_cur="", guides_cur="", about_cur="",
         nav_tools=e(nav["tools"]), nav_courses=e(nav["courses"]), nav_guides=e(nav["guides"]), nav_about=e(nav["about"]),
+        nav_menu=e(C["common"]["menu"]), nav_feedback=e(C["common"]["feedback"]),
         lang_switch=e(C["common"]["lang_switch"]), lang_items=lang_items("/", "en"),
-        pwa_save=e(pwa["save"]), pwa_title=e(pwa["title"]), pwa_body=e(pwa["body"]),
-        pwa_later=e(pwa["later"]), pwa_ios=e(pwa["ios"]),
-        pwa_json=json.dumps({k: pwa[k] for k in ("title", "ios", "android", "inapp", "later")}, ensure_ascii=False).replace("</", "<\\/"),
+        pwa_save=e(pwa["save"]), pwa_add=e(pwa["add"]), pwa_how=e(pwa["how"]),
+        pwa_sheet_title=e(pwa["sheet_title"]), pwa_confirm=e(pwa["confirm"]),
+        pwa_title=e(pwa["title"]), pwa_body=e(pwa["body"]), pwa_later=e(pwa["later"]),
+        pwa_json=json.dumps(pwa, ensure_ascii=False).replace("</", "<\\/"),
         footer_note=e(C["common"]["footer_note"]), updated=e(C["common"]["updated"]),
         privacy=e(C["common"]["privacy"]), disclaimer=e(C["common"]["disclaimer"]),
-        nav_feedback=e(C["common"]["feedback"]),
         foot_tools=foot_tools, foot_guides=foot_guides, body=body,
         scripts="",
     )
@@ -934,7 +937,7 @@ def write_manifests():
 
 
 def write_sw():
-    core = ["/", "/en/", "/assets/css/style.css",
+    core = ["/", "/en/", "/ja/", "/zh-tw/", "/zh-cn/", "/ko/", "/assets/css/style.css",
             "/assets/js/app.js", "/assets/js/ticketing-clock.js", "/assets/js/concert-venues.js",
             "/assets/js/diet-card.js", "/assets/js/tax-refund.js", "/assets/js/transit-card.js",
             "/assets/img/icon-192.png", "/assets/img/icon.svg", "/en/manifest.webmanifest"]
@@ -942,12 +945,19 @@ def write_sw():
     js = f"""/* K-TripKit service worker — offline shell for the tools. */
 const V = 'ktk-{version}';
 const CORE = {json.dumps(core)};
+const LANGS = ['en', 'ja', 'zh-tw', 'zh-cn', 'ko'];
 self.addEventListener('install', (e) => {{
   e.waitUntil(caches.open(V).then((c) => c.addAll(CORE)).catch(() => null).then(() => self.skipWaiting()));
 }});
 self.addEventListener('activate', (e) => {{
   e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== V).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
 }});
+/* Offline navigation lands on the same language the visitor was reading. */
+function fallbackFor(pathname) {{
+  const seg = (pathname || '/').split('/')[1];
+  const lang = LANGS.indexOf(seg) !== -1 ? seg : 'en';
+  return caches.match('/' + lang + '/').then((r) => r || caches.match('/en/'));
+}}
 self.addEventListener('fetch', (e) => {{
   const req = e.request;
   if (req.method !== 'GET') return;
@@ -958,7 +968,7 @@ self.addEventListener('fetch', (e) => {{
       const copy = r.clone();
       caches.open(V).then((c) => c.put(req, copy));
       return r;
-    }}).catch(() => caches.match(req).then((r) => r || caches.match('/en/'))));
+    }}).catch(() => caches.match(req).then((r) => r || fallbackFor(u.pathname))));
     return;
   }}
   e.respondWith(caches.match(req).then((hit) => hit || fetch(req).then((r) => {{
@@ -1009,16 +1019,17 @@ def write_404():
         html_lang="en", lang="en", lang_short="EN", og_locale="en_US", page="404",
         title="404 — K-TripKit", desc="Page not found.", canonical=BASE + "/404.html",
         hreflang="", og_type="website", og_title="404 — K-TripKit", base=BASE,
-        head_extra=HEAD_EXTRA, jsonld="",
+        head_extra=HEAD_EXTRA, css_v=asset_v("css/style.css"), app_v=asset_v("js/app.js"), jsonld="",
         skip=e(C["common"]["skip"]), tools_cur="", courses_cur="", guides_cur="", about_cur="",
         nav_tools="Tools", nav_courses="Courses", nav_guides="Guides", nav_about="About",
+        nav_menu="Menu", nav_feedback="Feedback",
         lang_switch="Language", lang_items=lang_items("/", "en"),
-        pwa_save=e(pwa["save"]), pwa_title=e(pwa["title"]), pwa_body=e(pwa["body"]),
-        pwa_later=e(pwa["later"]), pwa_ios=e(pwa["ios"]),
-        pwa_json=json.dumps({k: pwa[k] for k in ("title", "ios", "android", "inapp", "later")}, ensure_ascii=False).replace("</", "<\\/"),
+        pwa_save=e(pwa["save"]), pwa_add=e(pwa["add"]), pwa_how=e(pwa["how"]),
+        pwa_sheet_title=e(pwa["sheet_title"]), pwa_confirm=e(pwa["confirm"]),
+        pwa_title=e(pwa["title"]), pwa_body=e(pwa["body"]), pwa_later=e(pwa["later"]),
+        pwa_json=json.dumps(pwa, ensure_ascii=False).replace("</", "<\\/"),
         footer_note=e(C["common"]["footer_note"]), updated=e(C["common"]["updated"]),
         privacy="Privacy", disclaimer=e(C["common"]["disclaimer"]),
-        nav_feedback=e(C["common"]["feedback"]),
         foot_tools="", foot_guides="", body=body, scripts=""))
 
 

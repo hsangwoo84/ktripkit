@@ -284,9 +284,9 @@ def airport_transfer(C: dict) -> str:
     <label class="field">
       <span class="flabel">{escape(ui['airport'])}</span>
       <select id="at-airport">
-        <option value="T1">Incheon T1</option>
-        <option value="T2">Incheon T2</option>
-        <option value="GMP">Gimpo</option>
+        <option value="T1">{escape(C["airport_names"]["T1"])}</option>
+        <option value="T2">{escape(C["airport_names"]["T2"])}</option>
+        <option value="GMP">{escape(C["airport_names"]["GMP"])}</option>
       </select>
     </label>
     <label class="field">

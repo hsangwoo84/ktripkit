@@ -1,9 +1,9 @@
-/* K-TripKit — shared behaviour: language menu, copy/share, PWA install. */
+/* K-TripKit — shared behaviour: mobile menu, language menu, copy/share, home-screen shortcut. */
 (function () {
   'use strict';
   var body = document.body;
   var lang = body.getAttribute('data-lang') || 'en';
-  var LOCALES = { en: 'en-US', ja: 'ja-JP', 'zh-tw': 'zh-TW', 'zh-cn': 'zh-CN' };
+  var LOCALES = { en: 'en-US', ja: 'ja-JP', 'zh-tw': 'zh-TW', 'zh-cn': 'zh-CN', ko: 'ko-KR' };
   var locale = LOCALES[lang] || 'en-US';
   var i18nEl = document.getElementById('page-i18n');
   var I18N = {};
@@ -66,7 +66,8 @@
       if (v === '' || v === null || v === undefined) url.searchParams.delete(k);
       else url.searchParams.set(k, v);
     });
-    history.replaceState(null, '', url.pathname + '?' + url.searchParams.toString() + url.hash);
+    var q = url.searchParams.toString();
+    history.replaceState(null, '', url.pathname + (q ? '?' + q : '') + url.hash);
     return url.toString();
   }
 
@@ -108,20 +109,72 @@
     });
   });
 
-  /* Save-to-home-screen guidance (a shortcut, not a store install) */
+  /* ---------------- mobile menu (hamburger) ---------------- */
+  var navToggle = document.getElementById('nav-toggle');
+  var mnav = document.getElementById('mnav');
+  function closeMenu() {
+    if (!mnav || mnav.hidden) return;
+    mnav.hidden = true;
+    if (navToggle) {
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.classList.remove('is-on');
+    }
+  }
+  function openMenu() {
+    if (!mnav) return;
+    mnav.hidden = false;
+    if (navToggle) {
+      navToggle.setAttribute('aria-expanded', 'true');
+      navToggle.classList.add('is-on');
+    }
+  }
+  if (navToggle && mnav) {
+    navToggle.addEventListener('click', function () {
+      if (mnav.hidden) openMenu(); else closeMenu();
+    });
+    document.addEventListener('click', function (ev) {
+      if (mnav.hidden) return;
+      if (mnav.contains(ev.target) || navToggle.contains(ev.target)) return;
+      closeMenu();
+    });
+    document.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape') closeMenu();
+    });
+    mnav.addEventListener('click', function (ev) {
+      if (ev.target.closest('a')) closeMenu();
+    });
+    window.addEventListener('resize', function () {
+      if (window.innerWidth > 900) closeMenu();
+    });
+  }
+
+  /* ---------------- home-screen shortcut ----------------
+   * A shortcut icon, never a store install: we cancel beforeinstallprompt and
+   * explain the browser menu path for the device the visitor is actually on
+   * (Samsung Internet included), with tabs when the guess is wrong.
+   */
   var banner = document.getElementById('pwa-banner');
   var headBtn = document.getElementById('pwa-install-btn');
   var sheet = document.getElementById('add-sheet');
-  var stepsEl = document.getElementById('add-steps');
-  var inappEl = document.getElementById('add-inapp');
   var PWA = {};
   try { PWA = JSON.parse((document.getElementById('pwa-i18n') || {}).textContent || '{}'); } catch (e) { PWA = {}; }
+  var DEVICES = PWA.devices || {};
+  var DEVICE_ORDER = ['samsung', 'android', 'ios', 'inapp', 'desktop'];
   var standalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
   var ua = navigator.userAgent || '';
   var isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   var isAndroid = /Android/i.test(ua);
+  var isSamsung = /SamsungBrowser/i.test(ua);
   var inApp = /KAKAOTALK|Instagram|FBAN|FBAV|NAVER\(|DaumApps|\bLine\//i.test(ua);
   var KEY = 'ktk.pwa.dismissed';
+
+  function detectDevice() {
+    if (inApp) return 'inapp';
+    if (isSamsung) return 'samsung';
+    if (isAndroid) return 'android';
+    if (isIOS) return 'ios';
+    return 'desktop';
+  }
 
   function dismissedRecently() {
     try {
@@ -138,20 +191,54 @@
     if (headBtn) headBtn.hidden = false;
     if (banner && !dismissedRecently()) banner.hidden = false;
   }
-  function openSheet() {
-    if (!sheet) return;
-    if (stepsEl) stepsEl.textContent = isIOS ? (PWA.ios || '') : (isAndroid ? (PWA.android || '') : (PWA.ios || ''));
-    if (inappEl) {
-      inappEl.textContent = inApp ? (PWA.inapp || '') : '';
-      inappEl.hidden = !inApp;
+
+  var sheetTrigger = null;
+  function stepsHtml(key) {
+    var d = DEVICES[key] || DEVICES.android || {};
+    var out = '';
+    (d.steps || []).forEach(function (s, i) {
+      out += '<li><span class="add-step-n" aria-hidden="true">' + (i + 1) + '</span><span>' + s + '</span></li>';
+    });
+    return out;
+  }
+  function tabsHtml(current) {
+    var out = '';
+    DEVICE_ORDER.forEach(function (key) {
+      if (!DEVICES[key]) return;
+      out += '<button type="button" role="tab" data-device="' + key + '" aria-selected="' +
+        (key === current ? 'true' : 'false') + '" class="' + (key === current ? 'is-on' : '') + '">' +
+        DEVICES[key].label + '</button>';
+    });
+    return out;
+  }
+  function renderDevice(key) {
+    var d = DEVICES[key] || DEVICES.android || {};
+    var kicker = document.getElementById('add-kicker');
+    var list = document.getElementById('add-steps');
+    var note = document.getElementById('add-note');
+    var tabs = document.getElementById('add-tabs');
+    if (kicker) kicker.textContent = d.kicker || '';
+    if (list) list.innerHTML = stepsHtml(key);
+    if (note) note.textContent = d.note || '';
+    if (tabs) {
+      tabs.innerHTML = tabsHtml(key);
+      tabs.setAttribute('data-current', key);
     }
+  }
+  function openSheet(trigger) {
+    if (!sheet) return;
+    sheetTrigger = trigger || null;
+    renderDevice(detectDevice());
     sheet.hidden = false;
+    document.body.classList.add('is-sheet');
     var close = document.getElementById('add-close');
     if (close) close.focus();
   }
   function closeSheet() {
-    if (sheet) sheet.hidden = true;
-    if (headBtn) headBtn.focus();
+    if (!sheet || sheet.hidden) return;
+    sheet.hidden = true;
+    document.body.classList.remove('is-sheet');
+    if (sheetTrigger && sheetTrigger.focus) sheetTrigger.focus();
   }
 
   /* Never trigger the WebAPK install prompt; only explain the shortcut. */
@@ -167,8 +254,10 @@
   else setTimeout(showShortcut, 4500);
 
   var bannerBtn = document.getElementById('pwa-banner-install');
-  if (bannerBtn) bannerBtn.addEventListener('click', openSheet);
-  if (headBtn) headBtn.addEventListener('click', openSheet);
+  if (bannerBtn) bannerBtn.addEventListener('click', function () { openSheet(bannerBtn); });
+  if (headBtn) headBtn.addEventListener('click', function () { openSheet(headBtn); });
+  var menuAdd = document.getElementById('mnav-add');
+  if (menuAdd) menuAdd.addEventListener('click', function () { closeMenu(); openSheet(menuAdd); });
   var later = document.getElementById('pwa-banner-later');
   if (later) later.addEventListener('click', function () {
     if (banner) banner.hidden = true;
@@ -176,8 +265,17 @@
   });
   var addClose = document.getElementById('add-close');
   if (addClose) addClose.addEventListener('click', closeSheet);
-  if (sheet) sheet.addEventListener('click', function (ev) { if (ev.target === sheet) closeSheet(); });
-  document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && sheet && !sheet.hidden) closeSheet(); });
+  var addTabs = document.getElementById('add-tabs');
+  if (addTabs) addTabs.addEventListener('click', function (ev) {
+    var tab = ev.target.closest('[data-device]');
+    if (tab) renderDevice(tab.getAttribute('data-device'));
+  });
+  if (sheet) sheet.addEventListener('click', function (ev) {
+    if (ev.target === sheet || ev.target.hasAttribute('data-sheet-close')) closeSheet();
+  });
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape' && sheet && !sheet.hidden) closeSheet();
+  });
 
   /* expose helpers used by tool scripts */
   window.KTK.getI18N = function () { return I18N; };

@@ -32,7 +32,7 @@
 <link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/img/icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/icon-180.png">
-<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/style.css?v=add7da6d">
 <!-- Google tag (gtag.js) — GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T8WM301EVT"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-T8WM301EVT');</script>
@@ -59,7 +59,7 @@
       <a href="/zh-tw/about/">關於</a>
     </nav>
     <div class="head-act">
-      <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>存到主畫面</button>
+      <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>加到主畫面</button>
       <details class="lang" id="lang-menu">
         <summary aria-label="語言"><span class="lang-cur">繁</span><span class="caret" aria-hidden="true">▾</span></summary>
         <ul class="lang-list">
@@ -70,8 +70,19 @@
           <li><a href="/ko/courses/" hreflang="ko" lang="ko"><span>한국어</span><span class="lang-code">KO</span></a></li>
         </ul>
       </details>
+      <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="mnav" aria-label="選單">
+        <span class="nav-toggle-box" aria-hidden="true"><i></i><i></i><i></i></span>
+      </button>
     </div>
   </div>
+  <nav class="mnav" id="mnav" hidden aria-label="選單">
+    <a href="/zh-tw/tools/">工具</a>
+    <a href="/zh-tw/courses/" class="is-cur" aria-current="page">行程</a>
+    <a href="/zh-tw/guides/">指南</a>
+    <a href="/zh-tw/about/">關於</a>
+    <a href="/zh-tw/feedback/">意見回饋</a>
+    <button class="mnav-add" type="button" id="mnav-add">加到主畫面</button>
+  </nav>
 </header>
 <main id="main">
 
@@ -187,7 +198,7 @@
     <p class="course-tip">把韓文名稱貼進 Naver Map——英文名常帶你到另一家分店。</p>
   </details>
 </article><article class="course-card" data-course="jeju-3d" data-days="2-3d"
-  data-region="jeju" data-theme="food" data-search="濟州三天：海灘、山峰與海鮮 咸德、城山、西歸浦市場與茶園，開車或搭公車繞島。 濟州 美食與咖啡 hamdeok beach 함덕해수욕장 함덕 seongsan ilchulbong 성산일출봉 성산 seogwipo maeil olle market 서귀포매일올레시장 서귀포 cheonjiyeon falls 천지연폭포 서귀포 osulloc tea fields 오설록茶园 오설록">
+  data-region="jeju" data-theme="food" data-search="濟州三天：海灘、山峰與海鮮 咸德、城山、西歸浦市場與茶園，開車或搭公車繞島。 濟州 美食與咖啡 hamdeok beach 함덕해수욕장 함덕 seongsan ilchulbong 성산일출봉 성산 seogwipo maeil olle market 서귀포매일올레시장 서귀포 cheonjiyeon falls 천지연폭포 서귀포 osulloc tea fields 오설록 차밭 오설록">
   <div class="course-top">
     <div>
       <h3>濟州三天：海灘、山峰與海鮮</h3>
@@ -197,7 +208,7 @@
   </div>
   <details class="course-route">
     <summary class="course-toggle"><span class="when-closed">看路線</span><span class="when-open">收起</span></summary>
-    <ol class="stop-list"><li><span class="stop-n" aria-hidden="true">1</span><div class="stop-body"><b>함덕해수욕장</b><span class="stop-en">Hamdeok Beach</span><span class="stop-meta">함덕 · 90 分</span></div><a class="stop-map" href="https://map.naver.com/p/search/%ED%95%A8%EB%8D%95%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5" target="_blank" rel="noopener" aria-label="Naver Map: 함덕해수욕장">↗</a></li><li><span class="stop-n" aria-hidden="true">2</span><div class="stop-body"><b>성산일출봉</b><span class="stop-en">Seongsan Ilchulbong</span><span class="stop-meta">성산 · 120 分</span></div><a class="stop-map" href="https://map.naver.com/p/search/%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89" target="_blank" rel="noopener" aria-label="Naver Map: 성산일출봉">↗</a></li><li><span class="stop-n" aria-hidden="true">3</span><div class="stop-body"><b>서귀포매일올레시장</b><span class="stop-en">Seogwipo Maeil Olle Market</span><span class="stop-meta">서귀포 · 90 分</span></div><a class="stop-map" href="https://map.naver.com/p/search/%EC%84%9C%EA%B7%80%ED%8F%AC%EB%A7%A4%EC%9D%BC%EC%98%AC%EB%A0%88%EC%8B%9C%EC%9E%A5" target="_blank" rel="noopener" aria-label="Naver Map: 서귀포매일올레시장">↗</a></li><li><span class="stop-n" aria-hidden="true">4</span><div class="stop-body"><b>천지연폭포</b><span class="stop-en">Cheonjiyeon Falls</span><span class="stop-meta">서귀포 · 60 分</span></div><a class="stop-map" href="https://map.naver.com/p/search/%EC%B2%9C%EC%A7%80%EC%97%B0%ED%8F%AD%ED%8F%AC" target="_blank" rel="noopener" aria-label="Naver Map: 천지연폭포">↗</a></li><li><span class="stop-n" aria-hidden="true">5</span><div class="stop-body"><b>오설록茶园</b><span class="stop-en">Osulloc tea fields</span><span class="stop-meta">오설록 · 70 分</span></div><a class="stop-map" href="https://map.naver.com/p/search/%EC%98%A4%EC%84%A4%EB%A1%9D%E8%8C%B6%E5%9B%AD" target="_blank" rel="noopener" aria-label="Naver Map: 오설록茶园">↗</a></li></ol>
+    <ol class="stop-list"><li><span class="stop-n" aria-hidden="true">1</span><div class="stop-body"><b>함덕해수욕장</b><span class="stop-en">Hamdeok Beach</span><span class="stop-meta">함덕 · 90 分</span></div><a class="stop-map" href="https://map.naver.com/p/search/%ED%95%A8%EB%8D%95%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5" target="_blank" rel="noopener" aria-label="Naver Map: 함덕해수욕장">↗</a></li><li><span class="stop-n" aria-hidden="true">2</span><div class="stop-body"><b>성산일출봉</b><span class="stop-en">Seongsan Ilchulbong</span><span class="stop-meta">성산 · 120 分</span></div><a class="stop-map" href="https://map.naver.com/p/search/%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89" target="_blank" rel="noopener" aria-label="Naver Map: 성산일출봉">↗</a></li><li><span class="stop-n" aria-hidden="true">3</span><div class="stop-body"><b>서귀포매일올레시장</b><span class="stop-en">Seogwipo Maeil Olle Market</span><span class="stop-meta">서귀포 · 90 分</span></div><a class="stop-map" href="https://map.naver.com/p/search/%EC%84%9C%EA%B7%80%ED%8F%AC%EB%A7%A4%EC%9D%BC%EC%98%AC%EB%A0%88%EC%8B%9C%EC%9E%A5" target="_blank" rel="noopener" aria-label="Naver Map: 서귀포매일올레시장">↗</a></li><li><span class="stop-n" aria-hidden="true">4</span><div class="stop-body"><b>천지연폭포</b><span class="stop-en">Cheonjiyeon Falls</span><span class="stop-meta">서귀포 · 60 分</span></div><a class="stop-map" href="https://map.naver.com/p/search/%EC%B2%9C%EC%A7%80%EC%97%B0%ED%8F%AD%ED%8F%AC" target="_blank" rel="noopener" aria-label="Naver Map: 천지연폭포">↗</a></li><li><span class="stop-n" aria-hidden="true">5</span><div class="stop-body"><b>오설록 차밭</b><span class="stop-en">Osulloc tea fields</span><span class="stop-meta">오설록 · 70 分</span></div><a class="stop-map" href="https://map.naver.com/p/search/%EC%98%A4%EC%84%A4%EB%A1%9D%20%EC%B0%A8%EB%B0%AD" target="_blank" rel="noopener" aria-label="Naver Map: 오설록 차밭">↗</a></li></ol>
     <p class="course-tip">把韓文名稱貼進 Naver Map——英文名常帶你到另一家分店。</p>
   </details>
 </article><article class="course-card" data-course="gyeongju-palace-day" data-days="1d"
@@ -270,24 +281,27 @@
       <p class="pwa-body">從主畫面一點就開，沒有瀏覽器網址列。這是捷徑，不是從應用商店安裝。</p>
     </div>
     <div class="pwa-act">
-      <button class="btn btn-primary btn-sm" type="button" id="pwa-banner-install">存到主畫面</button>
+      <button class="btn btn-primary btn-sm" type="button" id="pwa-banner-install">看加入方法</button>
       <button class="btn btn-ghost btn-sm" type="button" id="pwa-banner-later">稍後</button>
     </div>
   </div>
 </div>
 <div class="add-sheet" id="add-sheet" hidden>
-  <div class="add-card" role="dialog" aria-modal="true" aria-labelledby="add-title">
-    <p id="add-title" class="add-title">把 K-TripKit 存到主畫面</p>
-    <p class="add-body" id="add-steps">iPhone：點「分享」→「加入主畫面」。</p>
-    <p class="add-note" id="add-inapp" hidden></p>
+  <div class="add-scrim" data-sheet-close></div>
+  <div class="add-card" role="dialog" aria-modal="true" aria-labelledby="add-title" aria-describedby="add-note">
+    <p class="add-kicker" id="add-kicker"></p>
+    <p class="add-title" id="add-title">把捷徑加到主畫面</p>
+    <div class="add-tabs" id="add-tabs" role="tablist" aria-label="把捷徑加到主畫面"></div>
+    <ol class="add-steps" id="add-steps"></ol>
+    <p class="add-note" id="add-note"></p>
     <div class="add-actions">
-      <button class="btn btn-primary" type="button" id="add-close">稍後</button>
+      <button class="btn btn-primary btn-block" type="button" id="add-close">知道了</button>
     </div>
   </div>
 </div>
-<script type="application/json" id="pwa-i18n">{"title": "把 K-TripKit 存到主畫面", "ios": "iPhone：點「分享」→「加入主畫面」。", "android": "Android Chrome：點 ⋮ 選單 →「加到主畫面」。", "inapp": "目前在應用程式內建瀏覽器。點 ⋯ →「在瀏覽器開啟」，再加入捷徑。", "later": "稍後"}</script>
-<script src="/assets/js/app.js" defer></script>
+<script type="application/json" id="pwa-i18n">{"title": "把 K-TripKit 存到主畫面", "body": "從主畫面一點就開，沒有瀏覽器網址列。這是捷徑，不是從應用商店安裝。", "save": "加到主畫面", "add": "加到主畫面", "how": "看加入方法", "later": "稍後", "sheet_title": "把捷徑加到主畫面", "confirm": "知道了", "menu": "加到主畫面", "devices": {"samsung": {"label": "Samsung Internet", "kicker": "Samsung Internet・Android", "steps": ["點右上角 <b>≡<\/b>（或 <b>⋮<\/b>）→ <b>新增目前頁面<\/b>。", "選 <b>主畫面<\/b>，確認名稱後點 <b>新增<\/b>。"], "note": "只是建立捷徑圖示，不會安裝應用程式。"}, "android": {"label": "Android", "kicker": "Android・Chrome", "steps": ["點網址列右側 <b>⋮<\/b> → <b>加到主畫面<\/b>。", "確認名稱後點 <b>新增<\/b>。"], "note": "「加到主畫面」只會建立圖示，不會安裝應用程式。"}, "ios": {"label": "iPhone・iPad", "kicker": "iPhone・iPad・Safari", "steps": ["點畫面下方（或網址列旁）的 <b>分享<\/b>。", "選 <b>加入主畫面<\/b>，再點右上角 <b>加入<\/b>。"], "note": "必須用 Safari 開啟；在 KakaoTalk、Naver 應用程式內不會出現。"}, "inapp": {"label": "App 內", "kicker": "KakaoTalk・Naver・Instagram", "steps": ["點右上角 <b>⋮<\/b> 或 <b>⋯<\/b> → <b>在瀏覽器開啟<\/b>。", "在開啟的瀏覽器依該裝置步驟加入。"], "note": "應用程式內建瀏覽器沒有「加入主畫面」選單。"}, "desktop": {"label": "電腦", "kicker": "電腦的 Chrome・Edge", "steps": ["點網址列右側 <b>⋮<\/b> → <b>投放、儲存及分享<\/b> → <b>建立捷徑<\/b>。", "確認名稱後點 <b>建立<\/b>。"], "note": "會在電腦桌面或工作列建立捷徑。"}}}</script>
+<script src="/assets/js/app.js?v=51b7cf3f" defer></script>
 <script src="/assets/js/ga.js?v=20261208" defer></script>
-<script src="/assets/js/courses.js?v=db83c939" defer></script>
+<script src="/assets/js/courses.js?v=a349e073" defer></script>
 </body>
 </html>

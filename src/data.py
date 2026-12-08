@@ -244,7 +244,7 @@ COURSES = [
         ("Seongsan Ilchulbong", "성산일출봉", "성산", "", 120),
         ("Seogwipo Maeil Olle Market", "서귀포매일올레시장", "서귀포", "", 90),
         ("Cheonjiyeon Falls", "천지연폭포", "서귀포", "", 60),
-        ("Osulloc tea fields", "오설록茶园", "오설록", "", 70),
+        ("Osulloc tea fields", "오설록 차밭", "오설록", "", 70),
     ]},
     {"id": "gyeongju-palace-day", "days": "1d", "region": "gyeongju", "theme": "palace", "stops": [
         ("Bulguksa Temple", "불국사", "불국사", "", 100),

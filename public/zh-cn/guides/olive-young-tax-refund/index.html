@@ -32,7 +32,7 @@
 <link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/img/icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/icon-180.png">
-<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/style.css?v=add7da6d">
 <!-- Google tag (gtag.js) — GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T8WM301EVT"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-T8WM301EVT');</script>
@@ -59,7 +59,7 @@
       <a href="/zh-cn/about/">关于</a>
     </nav>
     <div class="head-act">
-      <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>存到主屏幕</button>
+      <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>添加到主屏幕</button>
       <details class="lang" id="lang-menu">
         <summary aria-label="语言"><span class="lang-cur">简</span><span class="caret" aria-hidden="true">▾</span></summary>
         <ul class="lang-list">
@@ -70,8 +70,19 @@
           <li><a href="/ko/guides/olive-young-tax-refund/" hreflang="ko" lang="ko"><span>한국어</span><span class="lang-code">KO</span></a></li>
         </ul>
       </details>
+      <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="mnav" aria-label="菜单">
+        <span class="nav-toggle-box" aria-hidden="true"><i></i><i></i><i></i></span>
+      </button>
     </div>
   </div>
+  <nav class="mnav" id="mnav" hidden aria-label="菜单">
+    <a href="/zh-cn/tools/">工具</a>
+    <a href="/zh-cn/courses/">行程</a>
+    <a href="/zh-cn/guides/" class="is-cur" aria-current="page">指南</a>
+    <a href="/zh-cn/about/">关于</a>
+    <a href="/zh-cn/feedback/">意见反馈</a>
+    <button class="mnav-add" type="button" id="mnav-add">添加到主屏幕</button>
+  </nav>
 </header>
 <main id="main">
 
@@ -197,23 +208,26 @@
       <p class="pwa-body">从主屏幕一点就开，没有浏览器地址栏。这是快捷方式，不是从应用商店安装。</p>
     </div>
     <div class="pwa-act">
-      <button class="btn btn-primary btn-sm" type="button" id="pwa-banner-install">存到主屏幕</button>
+      <button class="btn btn-primary btn-sm" type="button" id="pwa-banner-install">查看添加方法</button>
       <button class="btn btn-ghost btn-sm" type="button" id="pwa-banner-later">稍后</button>
     </div>
   </div>
 </div>
 <div class="add-sheet" id="add-sheet" hidden>
-  <div class="add-card" role="dialog" aria-modal="true" aria-labelledby="add-title">
-    <p id="add-title" class="add-title">把 K-TripKit 存到主屏幕</p>
-    <p class="add-body" id="add-steps">iPhone：点“分享”→“添加到主屏幕”。</p>
-    <p class="add-note" id="add-inapp" hidden></p>
+  <div class="add-scrim" data-sheet-close></div>
+  <div class="add-card" role="dialog" aria-modal="true" aria-labelledby="add-title" aria-describedby="add-note">
+    <p class="add-kicker" id="add-kicker"></p>
+    <p class="add-title" id="add-title">把快捷方式添加到主屏幕</p>
+    <div class="add-tabs" id="add-tabs" role="tablist" aria-label="把快捷方式添加到主屏幕"></div>
+    <ol class="add-steps" id="add-steps"></ol>
+    <p class="add-note" id="add-note"></p>
     <div class="add-actions">
-      <button class="btn btn-primary" type="button" id="add-close">稍后</button>
+      <button class="btn btn-primary btn-block" type="button" id="add-close">知道了</button>
     </div>
   </div>
 </div>
-<script type="application/json" id="pwa-i18n">{"title": "把 K-TripKit 存到主屏幕", "ios": "iPhone：点“分享”→“添加到主屏幕”。", "android": "Android Chrome：点 ⋮ 菜单 →“添加到主屏幕”。", "inapp": "目前在应用内浏览器。点 ⋯ →“在浏览器打开”，再添加快捷方式。", "later": "稍后"}</script>
-<script src="/assets/js/app.js" defer></script>
+<script type="application/json" id="pwa-i18n">{"title": "把 K-TripKit 存到主屏幕", "body": "从主屏幕一点就开，没有浏览器地址栏。这是快捷方式，不是从应用商店安装。", "save": "添加到主屏幕", "add": "添加到主屏幕", "how": "查看添加方法", "later": "稍后", "sheet_title": "把快捷方式添加到主屏幕", "confirm": "知道了", "menu": "添加到主屏幕", "devices": {"samsung": {"label": "Samsung Internet", "kicker": "Samsung Internet・Android", "steps": ["点右上角 <b>≡<\/b>（或 <b>⋮<\/b>）→ <b>添加当前页面<\/b>。", "选择 <b>主屏幕<\/b>，确认名称后点 <b>添加<\/b>。"], "note": "只是创建快捷方式图标，不会安装应用。"}, "android": {"label": "Android", "kicker": "Android・Chrome", "steps": ["点地址栏右侧 <b>⋮<\/b> → <b>添加到主屏幕<\/b>。", "确认名称后点 <b>添加<\/b>。"], "note": "“添加到主屏幕”只创建图标，不会安装应用。"}, "ios": {"label": "iPhone・iPad", "kicker": "iPhone・iPad・Safari", "steps": ["点屏幕下方（或地址栏旁）的 <b>分享<\/b>。", "选择 <b>添加到主屏幕<\/b>，再点右上角 <b>添加<\/b>。"], "note": "必须用 Safari 打开；在 KakaoTalk、Naver 应用内不会出现。"}, "inapp": {"label": "应用内", "kicker": "KakaoTalk・Naver・Instagram", "steps": ["点右上角 <b>⋮<\/b> 或 <b>⋯<\/b> → <b>在浏览器中打开<\/b>。", "在打开的浏览器中按该设备的步骤添加。"], "note": "应用内浏览器没有“添加到主屏幕”菜单。"}, "desktop": {"label": "电脑", "kicker": "电脑的 Chrome・Edge", "steps": ["点地址栏右侧 <b>⋮<\/b> → <b>投放、保存和分享<\/b> → <b>创建快捷方式<\/b>。", "确认名称后点 <b>创建<\/b>。"], "note": "会在电脑桌面或任务栏创建快捷方式。"}}}</script>
+<script src="/assets/js/app.js?v=51b7cf3f" defer></script>
 <script src="/assets/js/ga.js?v=20261208" defer></script>
 
 </body>

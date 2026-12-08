@@ -90,6 +90,62 @@ def main() -> int:
                 visit(page, path, width)
             ctx.close()
 
+        # ---------- home-screen shortcut on Samsung Internet (reported bug)
+        SAM_UA = ("Mozilla/5.0 (Linux; Android 14; SM-S918B) AppleWebKit/537.36 (KHTML, like Gecko) "
+                  "SamsungBrowser/23.0 Chrome/116.0.0.0 Mobile Safari/537.36")
+        sam = browser.new_context(viewport={"width": 390, "height": 844}, device_scale_factor=2,
+                                  is_mobile=True, has_touch=True, user_agent=SAM_UA, locale="ko-KR")
+        page = sam.new_page()
+        page.goto(f"http://127.0.0.1:{PORT}/ko/", wait_until="networkidle")
+        page.wait_for_timeout(5200)
+        if not page.is_visible("#pwa-banner"):
+            fail("shortcut banner did not appear on Samsung Internet")
+        else:
+            label = page.inner_text("#pwa-banner-install")
+            if label.strip() != "방법 보기":
+                fail(f"banner action label {label!r} (want 방법 보기)")
+            page.click("#pwa-banner-install")
+            page.wait_for_timeout(400)
+            if not page.is_visible("#add-sheet"):
+                fail("shortcut sheet did not open")
+            tabs = page.eval_on_selector_all("#add-tabs [data-device]", "e => e.map(x => x.textContent.trim())")
+            if len(tabs) != 5:
+                fail(f"shortcut sheet tabs {tabs}")
+            steps = page.eval_on_selector_all("#add-steps li", "e => e.map(x => x.textContent.trim())")
+            if len(steps) != 2:
+                fail(f"shortcut sheet steps {steps}")
+            if page.get_attribute("#add-tabs [data-device=samsung]", "aria-selected") != "true":
+                fail("Samsung Internet tab not preselected on a Samsung UA")
+            if "현재 페이지 추가" not in page.inner_text("#add-steps"):
+                fail("Samsung Internet path missing from the steps")
+            if page.inner_text("#add-close").strip() != "확인":
+                fail(f"confirm button {page.inner_text('#add-close')!r}")
+            page.click("#add-tabs [data-device=ios]")
+            page.wait_for_timeout(200)
+            if "홈 화면에 추가" not in page.inner_text("#add-steps"):
+                fail("device tab switch did not change the steps")
+            page.screenshot(path=str(DOWN / "ktripkit-shortcut-sheet-mobile.png"))
+            page.click("#add-close")
+            page.wait_for_timeout(250)
+            if page.is_visible("#add-sheet"):
+                fail("confirm did not close the shortcut sheet")
+            page.wait_for_timeout(3000)
+            page.screenshot(path=str(DOWN / "ktripkit-shortcut-banner-mobile.png"))
+
+        # ---------- mobile menu
+        page.click("#nav-toggle")
+        page.wait_for_timeout(250)
+        if not page.is_visible("#mnav"):
+            fail("mobile menu did not open")
+        links = page.eval_on_selector_all("#mnav a", "e => e.filter(a => a.getBoundingClientRect().height > 0).length")
+        if links != 5:
+            fail(f"mobile menu links {links}")
+        page.click("#mnav a[href='/ko/guides/']")
+        page.wait_for_load_state("networkidle")
+        if "/ko/guides/" not in page.url:
+            fail(f"mobile menu navigation -> {page.url}")
+        sam.close()
+
         # ---------- screenshots
         ctx = browser.new_context(viewport={"width": 1280, "height": 900}, locale="en-US")
         page = ctx.new_page()

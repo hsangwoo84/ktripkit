@@ -32,7 +32,7 @@
 <link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/img/icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/icon-180.png">
-<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/style.css?v=add7da6d">
 <!-- Google tag (gtag.js) — GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T8WM301EVT"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-T8WM301EVT');</script>
@@ -59,7 +59,7 @@
       <a href="/ja/about/">このサイト</a>
     </nav>
     <div class="head-act">
-      <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>ホーム画面に保存</button>
+      <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>ホーム画面に追加</button>
       <details class="lang" id="lang-menu">
         <summary aria-label="言語"><span class="lang-cur">JA</span><span class="caret" aria-hidden="true">▾</span></summary>
         <ul class="lang-list">
@@ -70,8 +70,19 @@
           <li><a href="/ko/courses/" hreflang="ko" lang="ko"><span>한국어</span><span class="lang-code">KO</span></a></li>
         </ul>
       </details>
+      <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="mnav" aria-label="メニュー">
+        <span class="nav-toggle-box" aria-hidden="true"><i></i><i></i><i></i></span>
+      </button>
     </div>
   </div>
+  <nav class="mnav" id="mnav" hidden aria-label="メニュー">
+    <a href="/ja/tools/">ツール</a>
+    <a href="/ja/courses/" class="is-cur" aria-current="page">コース</a>
+    <a href="/ja/guides/">ガイド</a>
+    <a href="/ja/about/">このサイト</a>
+    <a href="/ja/feedback/">ご意見</a>
+    <button class="mnav-add" type="button" id="mnav-add">ホーム画面に追加</button>
+  </nav>
 </header>
 <main id="main">
 
@@ -187,7 +198,7 @@
     <p class="course-tip">韓国語名をNaver Mapに貼ってください。英語名は別店舗に着くことがあります。</p>
   </details>
 </article><article class="course-card" data-course="jeju-3d" data-days="2-3d"
-  data-region="jeju" data-theme="food" data-search="済州3日：ビーチ、山、海の幸 咸徳、城山、西帰浦市場、茶畑。車かバスで島を一周。 済州 グルメ・カフェ hamdeok beach 함덕해수욕장 함덕 seongsan ilchulbong 성산일출봉 성산 seogwipo maeil olle market 서귀포매일올레시장 서귀포 cheonjiyeon falls 천지연폭포 서귀포 osulloc tea fields 오설록茶园 오설록">
+  data-region="jeju" data-theme="food" data-search="済州3日：ビーチ、山、海の幸 咸徳、城山、西帰浦市場、茶畑。車かバスで島を一周。 済州 グルメ・カフェ hamdeok beach 함덕해수욕장 함덕 seongsan ilchulbong 성산일출봉 성산 seogwipo maeil olle market 서귀포매일올레시장 서귀포 cheonjiyeon falls 천지연폭포 서귀포 osulloc tea fields 오설록 차밭 오설록">
   <div class="course-top">
     <div>
       <h3>済州3日：ビーチ、山、海の幸</h3>
@@ -197,7 +208,7 @@
   </div>
   <details class="course-route">
     <summary class="course-toggle"><span class="when-closed">ルートを見る</span><span class="when-open">閉じる</span></summary>
-    <ol class="stop-list"><li><span class="stop-n" aria-hidden="true">1</span><div class="stop-body"><b>함덕해수욕장</b><span class="stop-en">Hamdeok Beach</span><span class="stop-meta">함덕 · 90 分</span></div><a class="stop-map" href="https://map.naver.com/p/search/%ED%95%A8%EB%8D%95%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5" target="_blank" rel="noopener" aria-label="Naver Map: 함덕해수욕장">↗</a></li><li><span class="stop-n" aria-hidden="true">2</span><div class="stop-body"><b>성산일출봉</b><span class="stop-en">Seongsan Ilchulbong</span><span class="stop-meta">성산 · 120 分</span></div><a class="stop-map" href="https://map.naver.com/p/search/%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89" target="_blank" rel="noopener" aria-label="Naver Map: 성산일출봉">↗</a></li><li><span class="stop-n" aria-hidden="true">3</span><div class="stop-body"><b>서귀포매일올레시장</b><span class="stop-en">Seogwipo Maeil Olle Market</span><span class="stop-meta">서귀포 · 90 分</span></div><a class="stop-map" href="https://map.naver.com/p/search/%EC%84%9C%EA%B7%80%ED%8F%AC%EB%A7%A4%EC%9D%BC%EC%98%AC%EB%A0%88%EC%8B%9C%EC%9E%A5" target="_blank" rel="noopener" aria-label="Naver Map: 서귀포매일올레시장">↗</a></li><li><span class="stop-n" aria-hidden="true">4</span><div class="stop-body"><b>천지연폭포</b><span class="stop-en">Cheonjiyeon Falls</span><span class="stop-meta">서귀포 · 60 分</span></div><a class="stop-map" href="https://map.naver.com/p/search/%EC%B2%9C%EC%A7%80%EC%97%B0%ED%8F%AD%ED%8F%AC" target="_blank" rel="noopener" aria-label="Naver Map: 천지연폭포">↗</a></li><li><span class="stop-n" aria-hidden="true">5</span><div class="stop-body"><b>오설록茶园</b><span class="stop-en">Osulloc tea fields</span><span class="stop-meta">오설록 · 70 分</span></div><a class="stop-map" href="https://map.naver.com/p/search/%EC%98%A4%EC%84%A4%EB%A1%9D%E8%8C%B6%E5%9B%AD" target="_blank" rel="noopener" aria-label="Naver Map: 오설록茶园">↗</a></li></ol>
+    <ol class="stop-list"><li><span class="stop-n" aria-hidden="true">1</span><div class="stop-body"><b>함덕해수욕장</b><span class="stop-en">Hamdeok Beach</span><span class="stop-meta">함덕 · 90 分</span></div><a class="stop-map" href="https://map.naver.com/p/search/%ED%95%A8%EB%8D%95%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5" target="_blank" rel="noopener" aria-label="Naver Map: 함덕해수욕장">↗</a></li><li><span class="stop-n" aria-hidden="true">2</span><div class="stop-body"><b>성산일출봉</b><span class="stop-en">Seongsan Ilchulbong</span><span class="stop-meta">성산 · 120 分</span></div><a class="stop-map" href="https://map.naver.com/p/search/%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89" target="_blank" rel="noopener" aria-label="Naver Map: 성산일출봉">↗</a></li><li><span class="stop-n" aria-hidden="true">3</span><div class="stop-body"><b>서귀포매일올레시장</b><span class="stop-en">Seogwipo Maeil Olle Market</span><span class="stop-meta">서귀포 · 90 分</span></div><a class="stop-map" href="https://map.naver.com/p/search/%EC%84%9C%EA%B7%80%ED%8F%AC%EB%A7%A4%EC%9D%BC%EC%98%AC%EB%A0%88%EC%8B%9C%EC%9E%A5" target="_blank" rel="noopener" aria-label="Naver Map: 서귀포매일올레시장">↗</a></li><li><span class="stop-n" aria-hidden="true">4</span><div class="stop-body"><b>천지연폭포</b><span class="stop-en">Cheonjiyeon Falls</span><span class="stop-meta">서귀포 · 60 分</span></div><a class="stop-map" href="https://map.naver.com/p/search/%EC%B2%9C%EC%A7%80%EC%97%B0%ED%8F%AD%ED%8F%AC" target="_blank" rel="noopener" aria-label="Naver Map: 천지연폭포">↗</a></li><li><span class="stop-n" aria-hidden="true">5</span><div class="stop-body"><b>오설록 차밭</b><span class="stop-en">Osulloc tea fields</span><span class="stop-meta">오설록 · 70 分</span></div><a class="stop-map" href="https://map.naver.com/p/search/%EC%98%A4%EC%84%A4%EB%A1%9D%20%EC%B0%A8%EB%B0%AD" target="_blank" rel="noopener" aria-label="Naver Map: 오설록 차밭">↗</a></li></ol>
     <p class="course-tip">韓国語名をNaver Mapに貼ってください。英語名は別店舗に着くことがあります。</p>
   </details>
 </article><article class="course-card" data-course="gyeongju-palace-day" data-days="1d"
@@ -270,24 +281,27 @@
       <p class="pwa-body">ホーム画面からワンタップで開けます。アプリストアのインストールではなく、ショートカットです。</p>
     </div>
     <div class="pwa-act">
-      <button class="btn btn-primary btn-sm" type="button" id="pwa-banner-install">ホーム画面に保存</button>
+      <button class="btn btn-primary btn-sm" type="button" id="pwa-banner-install">追加方法を見る</button>
       <button class="btn btn-ghost btn-sm" type="button" id="pwa-banner-later">あとで</button>
     </div>
   </div>
 </div>
 <div class="add-sheet" id="add-sheet" hidden>
-  <div class="add-card" role="dialog" aria-modal="true" aria-labelledby="add-title">
-    <p id="add-title" class="add-title">ホーム画面にショートカットを保存</p>
-    <p class="add-body" id="add-steps">iPhone: 共有ボタン →「ホーム画面に追加」。</p>
-    <p class="add-note" id="add-inapp" hidden></p>
+  <div class="add-scrim" data-sheet-close></div>
+  <div class="add-card" role="dialog" aria-modal="true" aria-labelledby="add-title" aria-describedby="add-note">
+    <p class="add-kicker" id="add-kicker"></p>
+    <p class="add-title" id="add-title">ホーム画面にショートカットを追加</p>
+    <div class="add-tabs" id="add-tabs" role="tablist" aria-label="ホーム画面にショートカットを追加"></div>
+    <ol class="add-steps" id="add-steps"></ol>
+    <p class="add-note" id="add-note"></p>
     <div class="add-actions">
-      <button class="btn btn-primary" type="button" id="add-close">あとで</button>
+      <button class="btn btn-primary btn-block" type="button" id="add-close">わかりました</button>
     </div>
   </div>
 </div>
-<script type="application/json" id="pwa-i18n">{"title": "ホーム画面にショートカットを保存", "ios": "iPhone: 共有ボタン →「ホーム画面に追加」。", "android": "Android Chrome: ⋮ メニュー →「ホーム画面に追加」。", "inapp": "アプリ内ブラウザです。⋯ →「ブラウザで開く」を選んでから追加してください。", "later": "あとで"}</script>
-<script src="/assets/js/app.js" defer></script>
+<script type="application/json" id="pwa-i18n">{"title": "ホーム画面にショートカットを保存", "body": "ホーム画面からワンタップで開けます。アプリストアのインストールではなく、ショートカットです。", "save": "ホーム画面に追加", "add": "ホーム画面に追加", "how": "追加方法を見る", "later": "あとで", "sheet_title": "ホーム画面にショートカットを追加", "confirm": "わかりました", "menu": "ホーム画面に追加", "devices": {"samsung": {"label": "Samsung Internet", "kicker": "Samsung Internet・Android", "steps": ["右上の <b>≡<\/b>（または <b>⋮<\/b>）→ <b>現在のページを追加<\/b> を選びます。", "<b>ホーム画面<\/b> を選び、名前を確認して <b>追加<\/b> を押します。"], "note": "アプリのインストールではなく、アイコンの追加です。"}, "android": {"label": "Android", "kicker": "Android・Chrome", "steps": ["アドレスバー右の <b>⋮<\/b> → <b>ホーム画面に追加<\/b> を選びます。", "名前を確認して <b>追加<\/b> を押します。"], "note": "「ホーム画面に追加」はアイコンを作るだけで、アプリはインストールされません。"}, "ios": {"label": "iPhone・iPad", "kicker": "iPhone・iPad・Safari", "steps": ["画面下（またはアドレスバー横）の <b>共有<\/b> ボタンを押します。", "<b>ホーム画面に追加<\/b> を選び、右上の <b>追加<\/b> を押します。"], "note": "Safari で開く必要があります。カカオトークや Naver アプリ内では表示されません。"}, "inapp": {"label": "アプリ内", "kicker": "カカオトーク・Naver・Instagram", "steps": ["右上の <b>⋮<\/b> または <b>⋯<\/b> → <b>ブラウザで開く<\/b> を選びます。", "開いたブラウザで、その端末の手順どおりに追加します。"], "note": "アプリ内ブラウザには「ホーム画面に追加」メニューがありません。"}, "desktop": {"label": "パソコン", "kicker": "パソコンの Chrome・Edge", "steps": ["アドレスバー右の <b>⋮<\/b> → <b>キャスト、保存、共有<\/b> → <b>ショートカットを作成<\/b> を選びます。", "名前を確認して <b>作成<\/b> を押します。"], "note": "パソコンのデスクトップやタスクバーにショートカットを作ります。"}}}</script>
+<script src="/assets/js/app.js?v=51b7cf3f" defer></script>
 <script src="/assets/js/ga.js?v=20261208" defer></script>
-<script src="/assets/js/courses.js?v=db83c939" defer></script>
+<script src="/assets/js/courses.js?v=a349e073" defer></script>
 </body>
 </html>

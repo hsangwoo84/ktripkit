@@ -27,7 +27,7 @@ $hreflang
 <link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/img/icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/icon-180.png">
-<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/style.css?v=$css_v">
 $head_extra
 $jsonld
 </head>
@@ -49,15 +49,26 @@ $jsonld
       <a href="/$lang/about/"$about_cur>$nav_about</a>
     </nav>
     <div class="head-act">
-      <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>$pwa_save</button>
+      <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>$pwa_add</button>
       <details class="lang" id="lang-menu">
         <summary aria-label="$lang_switch"><span class="lang-cur">$lang_short</span><span class="caret" aria-hidden="true">▾</span></summary>
         <ul class="lang-list">
           $lang_items
         </ul>
       </details>
+      <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="mnav" aria-label="$nav_menu">
+        <span class="nav-toggle-box" aria-hidden="true"><i></i><i></i><i></i></span>
+      </button>
     </div>
   </div>
+  <nav class="mnav" id="mnav" hidden aria-label="$nav_menu">
+    <a href="/$lang/tools/"$tools_cur>$nav_tools</a>
+    <a href="/$lang/courses/"$courses_cur>$nav_courses</a>
+    <a href="/$lang/guides/"$guides_cur>$nav_guides</a>
+    <a href="/$lang/about/"$about_cur>$nav_about</a>
+    <a href="/$lang/feedback/">$nav_feedback</a>
+    <button class="mnav-add" type="button" id="mnav-add">$pwa_add</button>
+  </nav>
 </header>
 <main id="main">
 $body
@@ -97,23 +108,26 @@ $body
       <p class="pwa-body">$pwa_body</p>
     </div>
     <div class="pwa-act">
-      <button class="btn btn-primary btn-sm" type="button" id="pwa-banner-install">$pwa_save</button>
+      <button class="btn btn-primary btn-sm" type="button" id="pwa-banner-install">$pwa_how</button>
       <button class="btn btn-ghost btn-sm" type="button" id="pwa-banner-later">$pwa_later</button>
     </div>
   </div>
 </div>
 <div class="add-sheet" id="add-sheet" hidden>
-  <div class="add-card" role="dialog" aria-modal="true" aria-labelledby="add-title">
-    <p id="add-title" class="add-title">$pwa_title</p>
-    <p class="add-body" id="add-steps">$pwa_ios</p>
-    <p class="add-note" id="add-inapp" hidden></p>
+  <div class="add-scrim" data-sheet-close></div>
+  <div class="add-card" role="dialog" aria-modal="true" aria-labelledby="add-title" aria-describedby="add-note">
+    <p class="add-kicker" id="add-kicker"></p>
+    <p class="add-title" id="add-title">$pwa_sheet_title</p>
+    <div class="add-tabs" id="add-tabs" role="tablist" aria-label="$pwa_sheet_title"></div>
+    <ol class="add-steps" id="add-steps"></ol>
+    <p class="add-note" id="add-note"></p>
     <div class="add-actions">
-      <button class="btn btn-primary" type="button" id="add-close">$pwa_later</button>
+      <button class="btn btn-primary btn-block" type="button" id="add-close">$pwa_confirm</button>
     </div>
   </div>
 </div>
 <script type="application/json" id="pwa-i18n">$pwa_json</script>
-<script src="/assets/js/app.js" defer></script>
+<script src="/assets/js/app.js?v=$app_v" defer></script>
 <script src="/assets/js/ga.js?v=20261208" defer></script>
 $scripts
 </body>

@@ -32,7 +32,7 @@
 <link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/img/icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/icon-180.png">
-<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/style.css?v=add7da6d">
 <!-- Google tag (gtag.js) — GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T8WM301EVT"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-T8WM301EVT');</script>
@@ -60,7 +60,7 @@
       <a href="/ja/about/">このサイト</a>
     </nav>
     <div class="head-act">
-      <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>ホーム画面に保存</button>
+      <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>ホーム画面に追加</button>
       <details class="lang" id="lang-menu">
         <summary aria-label="言語"><span class="lang-cur">JA</span><span class="caret" aria-hidden="true">▾</span></summary>
         <ul class="lang-list">
@@ -71,8 +71,19 @@
           <li><a href="/ko/tools/concert-venues/" hreflang="ko" lang="ko"><span>한국어</span><span class="lang-code">KO</span></a></li>
         </ul>
       </details>
+      <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="mnav" aria-label="メニュー">
+        <span class="nav-toggle-box" aria-hidden="true"><i></i><i></i><i></i></span>
+      </button>
     </div>
   </div>
+  <nav class="mnav" id="mnav" hidden aria-label="メニュー">
+    <a href="/ja/tools/" class="is-cur" aria-current="page">ツール</a>
+    <a href="/ja/courses/">コース</a>
+    <a href="/ja/guides/">ガイド</a>
+    <a href="/ja/about/">このサイト</a>
+    <a href="/ja/feedback/">ご意見</a>
+    <button class="mnav-add" type="button" id="mnav-add">ホーム画面に追加</button>
+  </nav>
 </header>
 <main id="main">
 
@@ -110,7 +121,7 @@
   <section class="sources-block"><h2>出典</h2><ul><li><a href="https://www.seoulmetro.co.kr/" rel="noopener nofollow" target="_blank">ソウル交通公社 時刻表データ（国土交通部提供）<span class="ext" aria-hidden="true">↗</span></a></li><li><a href="https://www.inspireresorts.com/ko/about-us/getting-here" rel="noopener nofollow" target="_blank">インスパイア・リゾート — アクセスとアリーナシャトル<span class="ext" aria-hidden="true">↗</span></a></li><li><a href="https://heroesbaseball.co.kr/" rel="noopener nofollow" target="_blank">キウム・ヒーローズ — 高尺スカイドーム案内<span class="ext" aria-hidden="true">↗</span></a></li></ul><p class="tiny muted">2026年12月8日 確認</p></section>
   <p class="disclaimer">当サイトは独立したガイドです。運賃・還付表・時刻表は変わります。当日は運営者に確認してください。</p>
 </div>
-<script type="application/json" id="page-i18n">{"lang": "ja", "common": {"share": "共有", "copy": "コピー", "copied": "コピーしました", "share_copied": "リンクをコピーしました"}, "ui": {"from": "出発地", "venue": "会場", "route": "ルート", "station": "最寄り駅", "walk": "徒歩", "capacity": "収容人数", "area": "エリア", "last_train": "終電", "weekday": "月〜金", "weekend": "土日・祝日", "leave_by": "会場を出る時間", "locker": "ロッカー", "convenience": "コンビニ", "taxi": "タクシー", "warning": "週末の注意", "warning_body": "土日の終電は平日より約45〜60分早いです。22:30終演なら間に合いますが、週末に23:00を過ぎる公演は間に合いません。", "taxi_warning": "完売公演の後はタクシー待ち20〜40分と割増が普通です。1駅歩く方が速いことが多いです。", "map": "Naver Mapで開く", "minutes": "分", "note": "時刻は2026年12月8日確認の公開時刻表の値です。公演延長や遅延はあります。当日は駅の表示を確認してください。", "advice": "目安：終電の15分前には駅に着く。ドアが開く前から出口は混みます。", "route_tpl": "約{m}分・{n}", "direct": "直通", "change_one": "乗換1回", "change_many": "乗換{n}回", "leave_by_tpl": "{t}まで"}}</script>
+<script type="application/json" id="page-i18n">{"lang": "ja", "common": {"share": "共有", "copy": "コピー", "copied": "コピーしました", "share_copied": "リンクをコピーしました"}, "ui": {"from": "出発地", "venue": "会場", "route": "ルート", "station": "最寄り駅", "walk": "徒歩", "capacity": "収容人数", "area": "エリア", "last_train": "終電", "weekday": "月〜金", "weekend": "土日・祝日", "leave_by": "会場を出る時間", "shuttle": "シャトル", "locker": "ロッカー", "convenience": "コンビニ", "taxi": "タクシー", "warning": "週末の注意", "warning_body": "土日の終電は平日より約45〜60分早いです。22:30終演なら間に合いますが、週末に23:00を過ぎる公演は間に合いません。", "taxi_warning": "完売公演の後はタクシー待ち20〜40分と割増が普通です。1駅歩く方が速いことが多いです。", "map": "Naver Mapで開く", "minutes": "分", "note": "時刻は2026年12月8日確認の公開時刻表の値です。公演延長や遅延はあります。当日は駅の表示を確認してください。", "advice": "目安：終電の15分前には駅に着く。ドアが開く前から出口は混みます。", "route_tpl": "約{m}分・{n}", "direct": "直通", "change_one": "乗換1回", "change_many": "乗換{n}回", "leave_by_tpl": "{t}まで"}}</script>
 
 </main>
 <footer class="site-foot">
@@ -148,24 +159,27 @@
       <p class="pwa-body">ホーム画面からワンタップで開けます。アプリストアのインストールではなく、ショートカットです。</p>
     </div>
     <div class="pwa-act">
-      <button class="btn btn-primary btn-sm" type="button" id="pwa-banner-install">ホーム画面に保存</button>
+      <button class="btn btn-primary btn-sm" type="button" id="pwa-banner-install">追加方法を見る</button>
       <button class="btn btn-ghost btn-sm" type="button" id="pwa-banner-later">あとで</button>
     </div>
   </div>
 </div>
 <div class="add-sheet" id="add-sheet" hidden>
-  <div class="add-card" role="dialog" aria-modal="true" aria-labelledby="add-title">
-    <p id="add-title" class="add-title">ホーム画面にショートカットを保存</p>
-    <p class="add-body" id="add-steps">iPhone: 共有ボタン →「ホーム画面に追加」。</p>
-    <p class="add-note" id="add-inapp" hidden></p>
+  <div class="add-scrim" data-sheet-close></div>
+  <div class="add-card" role="dialog" aria-modal="true" aria-labelledby="add-title" aria-describedby="add-note">
+    <p class="add-kicker" id="add-kicker"></p>
+    <p class="add-title" id="add-title">ホーム画面にショートカットを追加</p>
+    <div class="add-tabs" id="add-tabs" role="tablist" aria-label="ホーム画面にショートカットを追加"></div>
+    <ol class="add-steps" id="add-steps"></ol>
+    <p class="add-note" id="add-note"></p>
     <div class="add-actions">
-      <button class="btn btn-primary" type="button" id="add-close">あとで</button>
+      <button class="btn btn-primary btn-block" type="button" id="add-close">わかりました</button>
     </div>
   </div>
 </div>
-<script type="application/json" id="pwa-i18n">{"title": "ホーム画面にショートカットを保存", "ios": "iPhone: 共有ボタン →「ホーム画面に追加」。", "android": "Android Chrome: ⋮ メニュー →「ホーム画面に追加」。", "inapp": "アプリ内ブラウザです。⋯ →「ブラウザで開く」を選んでから追加してください。", "later": "あとで"}</script>
-<script src="/assets/js/app.js" defer></script>
+<script type="application/json" id="pwa-i18n">{"title": "ホーム画面にショートカットを保存", "body": "ホーム画面からワンタップで開けます。アプリストアのインストールではなく、ショートカットです。", "save": "ホーム画面に追加", "add": "ホーム画面に追加", "how": "追加方法を見る", "later": "あとで", "sheet_title": "ホーム画面にショートカットを追加", "confirm": "わかりました", "menu": "ホーム画面に追加", "devices": {"samsung": {"label": "Samsung Internet", "kicker": "Samsung Internet・Android", "steps": ["右上の <b>≡<\/b>（または <b>⋮<\/b>）→ <b>現在のページを追加<\/b> を選びます。", "<b>ホーム画面<\/b> を選び、名前を確認して <b>追加<\/b> を押します。"], "note": "アプリのインストールではなく、アイコンの追加です。"}, "android": {"label": "Android", "kicker": "Android・Chrome", "steps": ["アドレスバー右の <b>⋮<\/b> → <b>ホーム画面に追加<\/b> を選びます。", "名前を確認して <b>追加<\/b> を押します。"], "note": "「ホーム画面に追加」はアイコンを作るだけで、アプリはインストールされません。"}, "ios": {"label": "iPhone・iPad", "kicker": "iPhone・iPad・Safari", "steps": ["画面下（またはアドレスバー横）の <b>共有<\/b> ボタンを押します。", "<b>ホーム画面に追加<\/b> を選び、右上の <b>追加<\/b> を押します。"], "note": "Safari で開く必要があります。カカオトークや Naver アプリ内では表示されません。"}, "inapp": {"label": "アプリ内", "kicker": "カカオトーク・Naver・Instagram", "steps": ["右上の <b>⋮<\/b> または <b>⋯<\/b> → <b>ブラウザで開く<\/b> を選びます。", "開いたブラウザで、その端末の手順どおりに追加します。"], "note": "アプリ内ブラウザには「ホーム画面に追加」メニューがありません。"}, "desktop": {"label": "パソコン", "kicker": "パソコンの Chrome・Edge", "steps": ["アドレスバー右の <b>⋮<\/b> → <b>キャスト、保存、共有<\/b> → <b>ショートカットを作成<\/b> を選びます。", "名前を確認して <b>作成<\/b> を押します。"], "note": "パソコンのデスクトップやタスクバーにショートカットを作ります。"}}}</script>
+<script src="/assets/js/app.js?v=51b7cf3f" defer></script>
 <script src="/assets/js/ga.js?v=20261208" defer></script>
-<script src="/assets/js/concert-venues.js?v=133a1102" defer></script>
+<script src="/assets/js/concert-venues.js?v=a3446755" defer></script>
 </body>
 </html>

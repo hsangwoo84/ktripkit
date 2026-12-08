@@ -45,7 +45,7 @@
       return;
     }
     if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-      statusText(ui.error || 'Please check the email address.', 'error');
+      statusText(ui.error_email || 'Please check the email address.', 'error');
       $('fb-email').focus();
       return;
     }
