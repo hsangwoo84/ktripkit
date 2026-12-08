@@ -26,6 +26,10 @@ SITEMAP = ROOT / "public" / "sitemap.xml"
 HOST = "ktripkit.com"
 BASE = f"https://{HOST}"
 
+# Cloudflare's bot rules answer the bare urllib user agent with 403, so every
+# request here names the site — the same string IndexNow itself sends.
+UA = "K-TripKit-indexnow/1.0 (+https://ktripkit.com)"
+
 ENGINES = {
     "bing": "https://api.indexnow.org/indexnow",
     "naver": "https://searchadvisor.naver.com/indexnow",
@@ -53,7 +57,7 @@ def post(endpoint: str, body: dict) -> tuple[int, str]:
     data = json.dumps(body).encode("utf-8")
     req = urllib.request.Request(endpoint, data=data, method="POST", headers={
         "Content-Type": "application/json; charset=utf-8",
-        "User-Agent": "K-TripKit-indexnow/1.0 (+https://ktripkit.com)",
+        "User-Agent": UA,
     })
     try:
         with urllib.request.urlopen(req, timeout=30) as res:
@@ -64,8 +68,9 @@ def post(endpoint: str, body: dict) -> tuple[int, str]:
 
 def check_key() -> int:
     url = f"{BASE}/{key()}.txt"
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
     try:
-        with urllib.request.urlopen(url, timeout=20) as res:
+        with urllib.request.urlopen(req, timeout=20) as res:
             text = res.read().decode("utf-8", "replace").strip()
             print(f"{url} -> {res.status} {text!r}")
             return 0 if res.status == 200 and text == key() else 1
