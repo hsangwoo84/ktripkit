@@ -162,9 +162,26 @@ def visit(page, path: str, width: int):
     return cls
 
 
+def published_posts() -> list[dict]:
+    """Posts the hub renders: same publish-date and sort rule as tools/blog.py."""
+    day = os.environ.get("KTRIPKIT_BUILD_DATE") or time.strftime("%Y-%m-%d")
+    posts = []
+    for path in sorted((ROOT / "src" / "data" / "blog").glob("*.json")):
+        post = json.loads(path.read_text(encoding="utf-8"))
+        if post["publish"] <= day:
+            posts.append(post)
+    posts.sort(key=lambda p: (p["publish"], p.get("order", 0)), reverse=True)
+    return posts
+
+
 def main() -> int:
     httpd = serve()
     DOWN.mkdir(parents=True, exist_ok=True)
+    posts = published_posts()
+    featured = next((p for p in posts if p.get("featured")), posts[0])
+    grid = len(posts) - 1
+    money_grid = len([p for p in posts if p["slug"] != featured["slug"] and p["category"] == "money"])
+    kpop_grid = len([p for p in posts if p["slug"] != featured["slug"] and p["category"] == "kpop"])
     pages = ["/", "/en/", "/ja/", "/zh-tw/", "/zh-cn/", "/ko/",
              "/en/tools/", "/en/tools/ticketing-clock/", "/ja/tools/concert-venues/",
              "/zh-tw/tools/diet-card/", "/zh-cn/tools/tax-refund/", "/en/tools/transit-card/",
@@ -181,7 +198,13 @@ def main() -> int:
              "/ko/blog/incheon-airport-to-seoul-late-night-2026/",
              "/ja/blog/olive-young-tax-refund-instant-vs-airport-2026/",
              "/zh-tw/blog/kspo-dome-gocheok-last-train-after-concert-2026/",
-             "/zh-cn/blog/korea-daily-budget-cafe-convenience-taxi-2026/"]
+             "/zh-cn/blog/korea-daily-budget-cafe-convenience-taxi-2026/",
+             "/en/blog/gimpo-airport-to-seoul-arrival-guide-2026/",
+             "/ko/blog/gimpo-airport-to-seoul-arrival-guide-2026/",
+             "/ja/blog/climate-card-1-3-7-day-breakeven-2026/",
+             "/zh-tw/blog/myeongdong-vs-hongdae-where-to-stay-2026/",
+             "/zh-cn/blog/jamsil-indoor-stadium-concert-guide-2026/",
+             "/ko/blog/jamsil-indoor-stadium-concert-guide-2026/"]
     with sync_playwright() as p:
         browser = p.chromium.launch(args=["--no-sandbox"])
         for width, height in ((1280, 900), (390, 844)):
@@ -502,15 +525,15 @@ def main() -> int:
         page = bl.new_page()
         page.goto(f"http://127.0.0.1:{PORT}/en/blog/", wait_until="networkidle")
         cards = page.eval_on_selector_all("#blogList [data-cat]", "e => e.filter(a => !a.hidden).length")
-        if cards != 3:
-            fail(f"blog hub shows {cards} grid cards (want 3 beside the featured one)")
+        if cards != grid:
+            fail(f"blog hub shows {cards} grid cards (want {grid} beside the featured one)")
         if not page.is_visible(".blog-featured"):
             fail("blog hub featured card missing")
         page.click('[data-blog-filter="money"]')
         page.wait_for_timeout(250)
         shown = page.eval_on_selector_all("#blogList [data-cat]", "e => e.filter(a => !a.hidden).length")
-        if shown != 1:
-            fail(f"money filter shows {shown} cards")
+        if shown != money_grid:
+            fail(f"money filter shows {shown} cards (want {money_grid})")
         if page.is_visible(".blog-featured"):
             fail("featured card stayed while a filter was active")
         if "cat=money" not in page.url:
@@ -521,7 +544,7 @@ def main() -> int:
         page.goto(f"http://127.0.0.1:{PORT}/en/blog/?cat=kpop", wait_until="networkidle")
         page.wait_for_timeout(200)
         deep = page.eval_on_selector_all("#blogList [data-cat]", "e => e.filter(a => !a.hidden).map(a => a.getAttribute('data-cat'))")
-        if deep != ["kpop"]:
+        if deep != ["kpop"] * kpop_grid:
             fail(f"?cat=kpop deep link shows {deep}")
 
         page.goto(f"http://127.0.0.1:{PORT}/en/blog/incheon-airport-to-seoul-late-night-2026/",

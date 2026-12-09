@@ -40,7 +40,11 @@ def warn(msg: str) -> None:
 BLOG_POSTS = ["incheon-airport-to-seoul-late-night-2026",
               "olive-young-tax-refund-instant-vs-airport-2026",
               "kspo-dome-gocheok-last-train-after-concert-2026",
-              "korea-daily-budget-cafe-convenience-taxi-2026"]
+              "korea-daily-budget-cafe-convenience-taxi-2026",
+              "gimpo-airport-to-seoul-arrival-guide-2026",
+              "climate-card-1-3-7-day-breakeven-2026",
+              "myeongdong-vs-hongdae-where-to-stay-2026",
+              "jamsil-indoor-stadium-concert-guide-2026"]
 
 
 def expected_paths() -> set[str]:

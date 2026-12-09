@@ -308,6 +308,60 @@ check(data.CLIMATE_PASS[1] + 6500 + 10000 + data.TAXI_CITIES["seoul"]["base"] ==
       "daily post: comfortable day arithmetic")
 check(data.AREX_T1_SEOUL + 2 * data.SUBWAY_FARE + 6500 + 5000 == 19350, "daily post: arrival day arithmetic")
 
+# --- 2026-12-09 batch -------------------------------------------------------
+# Gimpo: fares come from the AREX station-to-station table (operator source,
+# not data.py, because the site has no Gimpo fare field).
+GIMPO = POSTS["gimpo-airport-to-seoul-arrival-guide-2026"]["langs"]["en"]["body"]
+for fare in ("1,750", "1,650"):
+    check(fare in GIMPO, f"gimpo post: airport-train fare {fare} missing")
+check(f"{data.SUBWAY_FARE:,}" in GIMPO, "gimpo post: base fare drifted from data.py")
+check(f"{data.BUS_FARE:,}" in GIMPO, "gimpo post: bus fare drifted from data.py")
+check(f"{data.TAXI_CITIES['seoul']['base']:,}" in GIMPO, "gimpo post: taxi base drifted")
+check(f"{data.CLIMATE_PASS[1]:,}" in GIMPO, "gimpo post: 1-day pass drifted")
+check(f"{data.TAXI_CITIES['seoul']['per_m']} m" in GIMPO, "gimpo post: per-metre step drifted")
+
+# Climate Card: every break-even and scenario must follow from the pass table.
+CLIMATE = POSTS["climate-card-1-3-7-day-breakeven-2026"]["langs"]["en"]["body"]
+for days, taps in ((1, 4), (2, 6), (3, 7), (5, 10), (7, 13)):
+    price = data.CLIMATE_PASS[days]
+    check(-(-price // data.SUBWAY_FARE) == taps, f"climate post: {days}-day break-even math")
+    check(f"{price:,}" in CLIMATE, f"climate post: {days}-day price {price:,} missing")
+check(f"{data.CLIMATE_CARD_PRICE:,}" in CLIMATE, "climate post: card price drifted")
+for taps, pass_days in ((6, 2), (9, 3), (12, 3), (16, 5), (21, 7)):
+    tmoney = taps * data.SUBWAY_FARE
+    pass_cost = data.CLIMATE_PASS[pass_days] + data.CLIMATE_CARD_PRICE
+    check(f"{tmoney:,}" in CLIMATE, f"climate post: T-money total {tmoney:,} missing")
+    check(f"{pass_cost:,}" in CLIMATE, f"climate post: pass total {pass_cost:,} missing")
+
+# Where to stay: airport times and taxi ranges must match AIRPORT_AREAS.
+STAY = POSTS["myeongdong-vs-hongdae-where-to-stay-2026"]["langs"]["en"]["body"]
+AREAS = {a["id"]: a for a in data.AIRPORT_AREAS}
+for aid in ("myeongdong", "hongdae"):
+    a = AREAS[aid]
+    check(f"{a['arex_min']} min" in STAY, f"stay post: {aid} airport-train minutes drifted")
+    check(f"{a['bus']}" in STAY and f"{a['bus_min']} min" in STAY, f"stay post: {aid} bus drifted")
+    check(f"{a['taxi'][0]:,}" in STAY and f"{a['taxi'][1]:,}" in STAY, f"stay post: {aid} taxi range drifted")
+for v in data.VENUES:
+    for area in ("myeongdong", "hongdae"):
+        minutes, transfers = v["routes"][area]
+        check(f"{minutes} min" in STAY, f"stay post: {v['id']} from {area} ({minutes} min) missing")
+
+# Jamsil: last trains, walk time and the three routes come from VENUES.
+JAMSIL = POSTS["jamsil-indoor-stadium-concert-guide-2026"]["langs"]["en"]["body"]
+J = {v["id"]: v for v in data.VENUES}["jamsil"]
+check(J["last_wd"] in JAMSIL or all(t in JAMSIL for t in J["last_wd"].split(" / ")),
+      "jamsil post: weekday last train drifted")
+check(J["last_we"] in JAMSIL or all(t in JAMSIL for t in J["last_we"].split(" / ")),
+      "jamsil post: weekend last train drifted")
+check(f"{J['walk']} minutes" in JAMSIL, "jamsil post: walk minutes drifted")
+for area, (minutes, _t) in J["routes"].items():
+    check(f"{minutes} min" in JAMSIL, f"jamsil post: route to {area} ({minutes} min) missing")
+check(f"{data.TAXI_CITIES['seoul']['base']:,}" in JAMSIL, "jamsil post: taxi base drifted")
+
+# the hub must feature exactly one post
+check(sum(1 for p in POSTS.values() if p.get("featured")) == 1,
+      "blog: more than one featured post")
+
 print(f"checks failed: {len(fails)}")
 for f in fails:
     print("  FAIL", f)

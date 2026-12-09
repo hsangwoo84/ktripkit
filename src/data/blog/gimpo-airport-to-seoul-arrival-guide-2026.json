@@ -1,0 +1,553 @@
+{
+  "slug": "gimpo-airport-to-seoul-arrival-guide-2026",
+  "category": "transit",
+  "publish": "2026-12-09",
+  "updated": "2026-12-09",
+  "order": 53,
+  "cta": [
+    "airport-transfer",
+    "taxi-card"
+  ],
+  "langs": {
+    "en": {
+      "short": "Gimpo Airport to Seoul",
+      "kicker": "K-TripKit Blog · Airport & transit",
+      "h1": "Gimpo Airport to Seoul: three lines, three fares, and the express you cannot take",
+      "lead": "Gimpo is inside Seoul, so getting in is a city ride: ₩1,750 to Seoul Station on the airport train, ₩1,650 to Hongdae, ₩1,550 for the base fare. Here are the fares by destination, which line to follow for which district, and why the express train on every sign does not stop here.",
+      "title": "Gimpo Airport to Seoul: fares and which line to take",
+      "headline": "Gimpo Airport to Seoul: the fares, the lines, and the express that skips it",
+      "description": "Gimpo Airport is inside Seoul: ₩1,750 by airport train to Seoul Station, ₩1,650 to Hongdae, ₩1,550 on Line 5 or 9. Which line for which district, the ₩100 single-use surcharge and the ₩500 deposit. Checked 9 Dec 2026.",
+      "summary": [
+        "Gimpo Airport station puts you on the airport train to Seoul Station for ₩1,750, to Hongdae for ₩1,650, or on Line 5 and Line 9 for the ₩1,550 base fare.",
+        "The express train between Incheon Airport and Seoul Station does not stop at Gimpo, so there is nothing to book: tap a transit card and take the all-stop train.",
+        "The ₩1,550 base covers 10 km and central Seoul is further, so the fare climbs ₩100 per 5 km; a single-use ticket adds ₩100 and a ₩500 deposit."
+      ],
+      "keywords": [
+        "gimpo airport to seoul",
+        "gimpo airport train fare",
+        "gimpo airport station",
+        "line 9 gimpo airport",
+        "gimpo airport taxi"
+      ],
+      "cover_alt": "A traveller with a green suitcase walking through Gimpo Airport's arrival hall toward the escalator down to the airport train platform, a jet visible on the tarmac outside",
+      "figure_alt": "Bar chart of card fares from Gimpo Airport station: Seoul Station ₩1,750, Gongdeok ₩1,750, Hongdae ₩1,650, Digital Media City ₩1,650, Magongnaru ₩1,550, city bus ₩1,500",
+      "figure_caption": "Adult card fares from Gimpo Airport station, airport train and city bus, checked 9 Dec 2026.",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "Seoul Station",
+            "text": "₩1,750",
+            "value": 1750,
+            "note": "airport train, all-stop"
+          },
+          {
+            "label": "Gongdeok",
+            "text": "₩1,750",
+            "value": 1750,
+            "note": "airport train, all-stop"
+          },
+          {
+            "label": "Hongdae",
+            "text": "₩1,650",
+            "value": 1650,
+            "note": "airport train, all-stop"
+          },
+          {
+            "label": "Digital Media City",
+            "text": "₩1,650",
+            "value": 1650,
+            "note": "airport train, all-stop"
+          },
+          {
+            "label": "Magongnaru",
+            "text": "₩1,550",
+            "value": 1550,
+            "note": "inside the base fare"
+          },
+          {
+            "label": "City bus",
+            "text": "₩1,500",
+            "value": 1500,
+            "note": "no luggage",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 6,
+      "faq": [
+        [
+          "Does the airport express train stop at Gimpo Airport?",
+          "No. The express runs non-stop between Seoul Station and the Incheon Airport terminals, so it does not call at Gimpo. Every train you can board at Gimpo is the all-stop service, paid with a transit card at the gate like any subway ride."
+        ],
+        [
+          "How much is the train from Gimpo Airport to Seoul Station?",
+          "₩1,750 by transit card on the airport train. A single-use ticket from the machine is ₩100 more and includes a ₩500 deposit that is refunded at the exit gate."
+        ],
+        [
+          "Which line goes to Gangnam from Gimpo Airport?",
+          "Line 9 leaves from the same station toward Sinnonhyeon and the Gangnam side, and some of its services run express. The fare starts at ₩1,550 for 10 km and adds ₩100 for every 5 km after that."
+        ],
+        [
+          "Can I use a T-money or Climate Card at Gimpo Airport?",
+          "Yes. For the airport train, Line 5, Line 9, the Gimpo Goldline and the Seohae Line, Gimpo Airport is an ordinary Seoul subway station: tap in at the gate, no separate airport ticket desk. A one-day Climate Card is ₩5,000 and covers Seoul subway sections and Seoul-licensed buses."
+        ],
+        [
+          "How much is a taxi from Gimpo Airport?",
+          "The Seoul meter starts at ₩4,800 for the first 1.6 km and adds ₩100 every 131 m, with 20% more from 22:00, 40% between 23:00 and 02:00, and 20% again from 02:00 to 04:00. Because Gimpo is inside the city, the long-distance airport fares quoted for Incheon do not apply."
+        ]
+      ],
+      "sources": [
+        [
+          "AREX — all-stop fares, station-to-station table",
+          "https://www.airportrailroad.com/train/normal/fare"
+        ],
+        [
+          "AREX — express train and line map",
+          "https://www.airportrailroad.com/train/express/introduce"
+        ],
+        [
+          "Seoul Metropolitan Government — taxi fares and night surcharge",
+          "https://www.seoul.go.kr/"
+        ],
+        [
+          "Korea Airports Corporation — Gimpo International Airport",
+          "https://www.airport.co.kr/gimpo/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer</h2>\n<p>Gimpo Airport is <strong>inside Seoul</strong>, so the ride into town is a city journey, not an airport transfer. The airport train runs to Seoul Station for <strong>₩1,750</strong> and to Hongdae for <strong>₩1,650</strong>; Line 5 and Line 9 start at the <strong>₩1,550</strong> city base fare.</p>\n<p>The express train advertised on every Incheon Airport page <strong>does not stop at Gimpo</strong>. Every train you can board here is the all-stop service, and you pay at the gate with a transit card like any other subway ride.</p>\n<p>One detail decides the fare: ₩1,550 covers the first 10 km, and central Seoul is further than that from the airport, so the total rises ₩100 for every 5 km after that. The station table below has the exact numbers, and the gap between them is smaller than most people expect.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>Fares by destination</h2>\n<p>The airport train fare is set by distance, and the operator publishes the full station-to-station table. The useful part is short enough to memorise in the arrivals hall.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>Adult transit-card fares from Gimpo Airport station, checked 9 Dec 2026</caption>\n<thead><tr><th scope='col'>Destination</th><th scope='col'>Line</th><th scope='col' class='num'>Fare</th><th scope='col'>Who it suits</th></tr></thead>\n<tbody>\n<tr><td>Seoul Station</td><td>Airport train (all-stop)</td><td class='num'>₩1,750</td><td>Line 1, Line 4 and KTX; Myeongdong is one Line 4 stop away</td></tr>\n<tr><td>Gongdeok</td><td>Airport train (all-stop)</td><td class='num'>₩1,750</td><td>Line 5 and Line 6, the Mapo side of the river</td></tr>\n<tr><td>Hongdae</td><td>Airport train (all-stop)</td><td class='num'>₩1,650</td><td>Line 2 and the Gyeongui-Jungang Line, straight into the nightlife district</td></tr>\n<tr><td>Digital Media City</td><td>Airport train (all-stop)</td><td class='num'>₩1,650</td><td>Line 6, the broadcast and office district</td></tr>\n<tr><td>Magongnaru</td><td>Airport train (all-stop)</td><td class='num'>₩1,550</td><td>Line 9; the nearest station still inside the base fare</td></tr>\n<tr><td>City bus</td><td>Seoul city bus</td><td class='num'>₩1,500</td><td>Short hops with no luggage</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>A single-use ticket is ₩100 more and comes with a ₩500 deposit that the exit gate refunds. On the airport train, children aged 6 to 12 start at ₩550 and passengers aged 13 to 18 at ₩900.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='which-line'>Which line for which district</h2>\n<p>Five lines meet under the same terminal, so the decision is about where you are sleeping, not about which station to walk to.</p>\n<ul>\n<li><strong>Seoul Station, Myeongdong, Jongno:</strong> airport train to Seoul Station (₩1,750), then Line 1 or Line 4. Myeongdong is one Line 4 stop from Seoul Station.</li>\n<li><strong>Hongdae, Sinchon, Yeonnam:</strong> airport train to Hongdae (₩1,650) — you step out inside the district you booked.</li>\n<li><strong>Gangnam, Sinnonhyeon, Yeouido:</strong> Line 9 from the same station. Some services run express and skip stops, so read the destination board before you board.</li>\n<li><strong>Gwanghwamun, Wangsimni:</strong> Line 5, the other platform level.</li>\n<li><strong>Gimpo city and the west toward Incheon:</strong> the Gimpo Goldline and the Seohae Line, both from the same station.</li>\n</ul>\n<p>The platform is underground and signed in English, so the whole transfer is one escalator ride. What catches people out is the destination, not the direction: a train can carry the right line name and still end before your stop.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='tickets'>Tickets, cards and the ₩100</h2>\n<p>There is no ticket counter to find. Tap a transit card at the gate — T-money, a Climate Card, or a contactless foreign card, though foreign-issued cards occasionally fail on Korean readers, so keep a physical card as backup.</p>\n<p>A single-use ticket from the machine costs <strong>₩100 more</strong> — ₩1,850 to Seoul Station — plus a <strong>₩500 deposit</strong> that you reclaim at the exit. One card, one person: the gate will not pass two people on a single tap.</p>\n<p>If your day has four or more rides in it, the 1-day Climate Card at ₩5,000 covers Seoul subway sections and Seoul-licensed buses; the break-even arithmetic is in the <a href='/en/guides/climate-card-vs-tmoney/'>Climate Card guide</a> and the <a href='/en/tools/transit-card/'>comparison tool</a>.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>The taxi, and when it wins</h2>\n<p>The Seoul meter starts at <strong>₩4,800</strong> for the first 1.6 km, adds ₩100 every 131 m, and then applies the night bands: 20% more from 22:00, 40% between 23:00 and 02:00, and 20% again until 04:00.</p>\n<p>Gimpo is the closer airport, so the long-haul airport fares quoted for Incheon — ₩65,000–75,000 to Myeongdong including tolls — simply do not apply here. For two travellers with suitcases and a hotel in Mapo, Jongno or Yeouido, the meter is often the calmer choice than two fares plus a walk from the station.</p>\n<p>Pay by card: the terminal sits behind the front seat and prints a receipt with the VAT separated. If the driver's meter shows a different starting figure, ask before the car moves.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>Four things to do before you go down</h2>\n<ul>\n<li><strong>Load a transit card</strong> at the convenience store in the arrivals hall. Topping up at the gate machine works too, but the queue moves faster upstairs.</li>\n<li><strong>Match your hotel to a station,</strong> not to the word \"Seoul\" — a hotel that calls itself central can be two transfers from Seoul Station.</li>\n<li><strong>Read the destination board,</strong> not just the line colour: short-run trains and expresses share the platform at peak times.</li>\n<li><strong>Decide the taxi before you queue.</strong> After the last train the kerb queue is the only option, and the night meter is already running at 40%.</li>\n</ul>\n<p>The airport transfer tool runs the same comparison for Incheon and Gimpo with your hotel area and arrival time.</p>\n</section>"
+    },
+    "ja": {
+      "short": "金浦空港からソウル",
+      "kicker": "K-TripKit ブログ・交通・空港",
+      "h1": "金浦空港からソウル：3つの路線、3つの運賃、そして乗れない直通列車",
+      "lead": "金浦はソウル市内にあります。だから市内への移動は市内交通です。空港鉄道でソウル駅1,750ウォン、弘大入口1,650ウォン、基本運賃なら1,550ウォン。行き先別の運賃、方面別の路線、そして案内で必ず見る直通列車がここに停まらない理由をまとめました。",
+      "title": "金浦空港からソウル：運賃と路線の選び方",
+      "headline": "金浦空港からソウル：運賃・路線・停まらない直通列車",
+      "description": "金浦空港はソウル市内。空港鉄道でソウル駅1,750ウォン、弘大入口1,650ウォン、5号線・9号線なら1,550ウォン。方面別の路線、1回用切符の100ウォンと500ウォンのデポジット、タクシーのメーターまで。2026年12月9日確認。",
+      "summary": [
+        "金浦空港駅から空港鉄道でソウル駅1,750ウォン、弘大入口1,650ウォン、5号線・9号線なら基本運賃1,550ウォンです。",
+        "仁川空港とソウル駅を結ぶ直通列車は金浦空港に停まりません。予約するものはなく、交通カードで一般列車に乗ります。",
+        "1,550ウォンは10kmまでで都心はそれを超えるため、以降は5kmごとに100ウォン。1回用切符は100ウォンと500ウォンのデポジットが別に要ります。"
+      ],
+      "keywords": [
+        "金浦空港 ソウル",
+        "金浦空港 運賃",
+        "空港鉄道 金浦",
+        "9号線 金浦空港",
+        "金浦空港 タクシー"
+      ],
+      "cover_alt": "緑のスーツケースを引いて金浦空港の到着ロビーを歩き、空港鉄道のホームへ下りるエスカレーターに向かう旅行者。窓の外に旅客機が見える",
+      "figure_alt": "金浦空港駅からの交通カード運賃の棒グラフ：ソウル駅1,750、孔徳1,750、弘大入口1,650、デジタルメディアシティ1,650、麻谷ナル1,550、市内バス1,500ウォン",
+      "figure_caption": "金浦空港駅からの大人交通カード運賃（空港鉄道・市内バス）。2026年12月9日確認。",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "ソウル駅",
+            "text": "₩1,750",
+            "value": 1750,
+            "note": "空港鉄道・一般"
+          },
+          {
+            "label": "孔徳",
+            "text": "₩1,750",
+            "value": 1750,
+            "note": "空港鉄道・一般"
+          },
+          {
+            "label": "弘大入口",
+            "text": "₩1,650",
+            "value": 1650,
+            "note": "空港鉄道・一般"
+          },
+          {
+            "label": "デジタルメディアシティ",
+            "text": "₩1,650",
+            "value": 1650,
+            "note": "空港鉄道・一般"
+          },
+          {
+            "label": "麻谷ナル",
+            "text": "₩1,550",
+            "value": 1550,
+            "note": "基本運賃内"
+          },
+          {
+            "label": "市内バス",
+            "text": "₩1,500",
+            "value": 1500,
+            "note": "荷物なし",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 6,
+      "faq": [
+        [
+          "金浦空港に直通列車は停まりますか？",
+          "停まりません。直通列車はソウル駅と仁川空港のターミナルを無停車で結ぶため、金浦には来ません。金浦で乗れるのはすべて一般列車で、改札で交通カードをタッチして乗ります。"
+        ],
+        [
+          "金浦空港からソウル駅までいくらですか？",
+          "空港鉄道の交通カード運賃で1,750ウォンです。券売機の1回用切符は100ウォン高く、500ウォンのデポジットが付き、降車駅の改札で返ってきます。"
+        ],
+        [
+          "金浦空港から江南へはどの路線ですか？",
+          "同じ駅から9号線が新論峴・江南方面へ出ていて、一部は急行です。運賃は10kmまで1,550ウォン、以降5kmごとに100ウォンです。"
+        ],
+        [
+          "金浦空港でT-moneyや気候同行カードは使えますか？",
+          "使えます。空港鉄道、5号線、9号線、金浦ゴールドライン、西海線にとって金浦空港は普通のソウル市内駅で、改札でタッチするだけです。空港専用の窓口はありません。1日券5,000ウォンの気候同行カードはソウル区間の地下鉄とソウル市のバスをカバーします。"
+        ],
+        [
+          "金浦空港からタクシーでいくらですか？",
+          "ソウルのメーターは1.6kmまで4,800ウォン、以降131mごとに100ウォンです。22:00から20%、23:00〜02:00は40%、02:00〜04:00は20%の割増が付きます。金浦は市内なので、仁川空港で言われる長距離の運賃は当てはまりません。"
+        ]
+      ],
+      "sources": [
+        [
+          "AREX（空港鉄道）— 一般列車の運賃・駅間表",
+          "https://www.airportrailroad.com/train/normal/fare"
+        ],
+        [
+          "AREX（空港鉄道）— 直通列車と路線図",
+          "https://www.airportrailroad.com/train/express/introduce"
+        ],
+        [
+          "ソウル市 — タクシー運賃と夜間割増",
+          "https://www.seoul.go.kr/"
+        ],
+        [
+          "韓国空港公社 — 金浦国際空港",
+          "https://www.airport.co.kr/gimpo/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>金浦空港は<strong>ソウル市内</strong>にあります。だから市内への移動は「空港送迎」ではなく市内交通です。空港鉄道でソウル駅まで<strong>1,750ウォン</strong>、弘大入口まで<strong>1,650ウォン</strong>。5号線と9号線なら市内基本運賃の<strong>1,550ウォン</strong>からです。</p>\n<p>仁川空港の案内で必ず出てくる<strong>直通列車は金浦空港に停まりません</strong>。ここで乗れるのはすべて一般列車で、改札で交通カードをタッチすれば乗れます。</p>\n<p>運賃を決めるのは距離です。1,550ウォンは10kmまでで、都心まではそれを超えるため、以降は5kmごとに100ウォンずつ上がります。下の駅別表が実際の数字で、差は思ったより小さいはずです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>行き先別の運賃</h2>\n<p>空港鉄道の運賃は距離制で、運営会社が駅間の運賃表を公開しています。覚えておくべき部分は到着ロビーで読み切れる短さです。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>金浦空港駅からの大人交通カード運賃（2026年12月9日確認）</caption>\n<thead><tr><th scope='col'>行き先</th><th scope='col'>路線</th><th scope='col' class='num'>運賃</th><th scope='col'>向いている人</th></tr></thead>\n<tbody>\n<tr><td>ソウル駅</td><td>空港鉄道（一般）</td><td class='num'>₩1,750</td><td>1号線・4号線・KTX。明洞は4号線で1駅</td></tr>\n<tr><td>孔徳</td><td>空港鉄道（一般）</td><td class='num'>₩1,750</td><td>5号線・6号線、麻浦側</td></tr>\n<tr><td>弘大入口</td><td>空港鉄道（一般）</td><td class='num'>₩1,650</td><td>2号線・京義中央線。繁華街にそのまま出られる</td></tr>\n<tr><td>デジタルメディアシティ</td><td>空港鉄道（一般）</td><td class='num'>₩1,650</td><td>6号線、放送・オフィス街</td></tr>\n<tr><td>麻谷ナル</td><td>空港鉄道（一般）</td><td class='num'>₩1,550</td><td>9号線。基本運賃内で行ける最後の駅</td></tr>\n<tr><td>市内バス</td><td>ソウル市内バス</td><td class='num'>₩1,500</td><td>荷物のない短距離</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>1回用切符は100ウォン高く、500ウォンのデポジットが付きます。デポジットは降車駅の改札で返ります。空港鉄道は6〜12歳が550ウォンから、13〜18歳が900ウォンからです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='which-line'>方面別にどの路線か</h2>\n<p>5つの路線が同じターミナルの下に集まっています。迷うのは駅までの道ではなく、自分がどこに泊まるかです。</p>\n<ul>\n<li><strong>ソウル駅・明洞・鍾路：</strong>空港鉄道でソウル駅（1,750ウォン）、そこから1号線か4号線。明洞はソウル駅から4号線で1駅です。</li>\n<li><strong>弘大・新村・延南：</strong>空港鉄道で弘大入口（1,650ウォン）。降りた瞬間にその街です。</li>\n<li><strong>江南・新論峴・汝矣島：</strong>同じ駅から9号線。急行は停車駅を飛ばすので、乗る前に行き先表示を確認してください。</li>\n<li><strong>光化門・往十里：</strong>5号線。ホームの階が違います。</li>\n<li><strong>金浦市街と仁川方面：</strong>金浦ゴールドラインと西海線。どちらも同じ駅からです。</li>\n</ul>\n<p>ホームは地下で英語表記もあり、乗り換えはエスカレーター1回です。つまずくのは方角より行き先で、路線名は合っているのに途中止まりの列車があります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='tickets'>切符・カード・100ウォン</h2>\n<p>切符売り場を探す必要はありません。改札で交通カードをタッチします。T-money、気候同行カード、タッチ決済の海外カードも使えますが、海外発行カードはたまに読取機で失敗するので、実物カードを1枚持っておくと安心です。</p>\n<p>券売機の1回用切符は<strong>100ウォン高く</strong>（ソウル駅まで1,850ウォン）、さらに<strong>500ウォンのデポジット</strong>がかかります。返金は降車駅の出口で受け取ります。カードは1人1枚で、1回のタッチで2人は通れません。</p>\n<p>1日に4回以上乗るなら、1日券5,000ウォンの気候同行カードがソウル区間の地下鉄とソウル市のバスをカバーします。損益分岐の計算は<a href='/ja/guides/climate-card-vs-tmoney/'>気候同行カードのガイド</a>と<a href='/ja/tools/transit-card/'>比較ツール</a>にあります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>タクシーと、タクシーが勝つ場面</h2>\n<p>ソウルのメーターは初乗り1.6kmまで<strong>4,800ウォン</strong>、以降131mごとに100ウォン。そこに夜間割増が乗ります。22:00から20%、23:00〜02:00は40%、02:00〜04:00はまた20%です。</p>\n<p>金浦は市内の空港なので、仁川空港で言われる「明洞まで6万5,000〜7万5,000ウォン（通行料込み）」はここには当てはまりません。スーツケース2つで2人、宿が麻浦・鍾路・汝矣島なら、運賃2人分と駅からの徒歩よりメーターのほうが楽なことが多いです。</p>\n<p>支払いはカードで。端末は助手席の後ろにあり、付加価値税を分けたレシートが出ます。メーターの初乗りが違って見えたら、発車前に確認してください。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>地下に降りる前にやる4つ</h2>\n<ul>\n<li><strong>交通カードを用意する。</strong>到着ロビーのコンビニで買えます。改札機でもチャージできますが、上の階のほうが早いです。</li>\n<li><strong>宿を駅で選ぶ。</strong>「ソウル中心部」と書いてあっても、ソウル駅から2回乗り換える宿はあります。</li>\n<li><strong>行き先表示を見る。</strong>路線色だけを追うと、途中止まりの列車に乗ります。</li>\n<li><strong>タクシーは並ぶ前に決める。</strong>終電後は路上の列が唯一の手段で、その時間のメーターはすでに40%増しです。</li>\n</ul>\n<p>空港移動ツールは、仁川と金浦の同じ比較を宿のエリアと到着時刻で計算します。</p>\n</section>"
+    },
+    "zh-tw": {
+      "short": "金浦機場到首爾",
+      "kicker": "K-TripKit 部落格・交通・機場",
+      "h1": "金浦機場到首爾：三條路線、三種票價，以及你搭不到的直達車",
+      "lead": "金浦就在首爾市內，所以進市區屬於市內交通。機場鐵路到首爾站1,750韓元、弘大入口1,650韓元，基本運費則從1,550韓元起。以下整理各目的地票價、各地區該搭哪條線，以及為什麼到處看到的直達車不停這裡。",
+      "title": "金浦機場到首爾：票價與該搭哪條線",
+      "headline": "金浦機場到首爾：票價、路線，以及跳過它的直達車",
+      "description": "金浦機場就在首爾市內：機場鐵路到首爾站1,750韓元、弘大入口1,650韓元，5或9號線1,550韓元。各地區該搭哪條線、單程票多100韓元與500韓元保證金、計程車跳表。2026年12月9日確認。",
+      "summary": [
+        "從金浦機場站搭機場鐵路到首爾站1,750韓元、弘大入口1,650韓元；搭5號線或9號線則是基本運費1,550韓元。",
+        "仁川機場與首爾站之間的直達車不停金浦，所以沒有東西需要預訂：刷交通卡搭普通車即可。",
+        "1,550韓元含10公里，首爾市中心超過這個距離，之後每5公里加100韓元；單程票另加100韓元與500韓元保證金。"
+      ],
+      "keywords": [
+        "金浦機場 首爾",
+        "金浦機場 票價",
+        "機場鐵路 金浦",
+        "9號線 金浦機場",
+        "金浦機場 計程車"
+      ],
+      "cover_alt": "拉著綠色行李箱的旅客走過金浦機場入境大廳，朝通往機場鐵路月台的手扶梯前進，窗外可見停機坪上的客機",
+      "figure_alt": "金浦機場站出發交通卡票價長條圖：首爾站1,750、孔德1,750、弘大入口1,650、數碼媒體城1,650、麻谷渡口1,550、市內公車1,500韓元",
+      "figure_caption": "金浦機場站出發的成人交通卡票價（機場鐵路與市內公車），2026年12月9日確認。",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "首爾站",
+            "text": "₩1,750",
+            "value": 1750,
+            "note": "機場鐵路・普通"
+          },
+          {
+            "label": "孔德",
+            "text": "₩1,750",
+            "value": 1750,
+            "note": "機場鐵路・普通"
+          },
+          {
+            "label": "弘大入口",
+            "text": "₩1,650",
+            "value": 1650,
+            "note": "機場鐵路・普通"
+          },
+          {
+            "label": "數碼媒體城",
+            "text": "₩1,650",
+            "value": 1650,
+            "note": "機場鐵路・普通"
+          },
+          {
+            "label": "麻谷渡口",
+            "text": "₩1,550",
+            "value": 1550,
+            "note": "基本運費內"
+          },
+          {
+            "label": "市內公車",
+            "text": "₩1,500",
+            "value": 1500,
+            "note": "無行李",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 6,
+      "faq": [
+        [
+          "機場直達車會停金浦嗎？",
+          "不會。直達車往返首爾站與仁川機場航廈之間不停站，因此不經金浦。金浦能搭的都是普通列車，在閘門刷交通卡即可。"
+        ],
+        [
+          "金浦機場到首爾站多少錢？",
+          "機場鐵路交通卡票價1,750韓元。售票機的單程票多100韓元，另含500韓元保證金，出站閘門退還。"
+        ],
+        [
+          "從金浦機場到江南搭哪條線？",
+          "同一站可搭9號線往新論峴、江南方向，部分班次為急行。票價10公里內1,550韓元，之後每5公里加100韓元。"
+        ],
+        [
+          "金浦機場可以用T-money或氣候同行卡嗎？",
+          "可以。對機場鐵路、5號線、9號線、金浦黃金線與西海線來說，金浦機場就是一般的首爾市內車站，刷閘門即可，沒有機場專用窗口。一日券5,000韓元的氣候同行卡涵蓋首爾區間地鐵與首爾市公車。"
+        ],
+        [
+          "從金浦機場搭計程車多少錢？",
+          "首爾跳表1.6公里4,800韓元，之後每131公尺100韓元。22:00起加20%，23:00至02:00加40%，02:00至04:00為20%。金浦在市內，仁川機場的長程報價不適用。"
+        ]
+      ],
+      "sources": [
+        [
+          "AREX（機場鐵路）— 普通列車票價與站間表",
+          "https://www.airportrailroad.com/train/normal/fare"
+        ],
+        [
+          "AREX（機場鐵路）— 直達車與路線圖",
+          "https://www.airportrailroad.com/train/express/introduce"
+        ],
+        [
+          "首爾市 — 計程車票價與夜間加成",
+          "https://www.seoul.go.kr/"
+        ],
+        [
+          "韓國機場公社 — 金浦國際機場",
+          "https://www.airport.co.kr/gimpo/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>金浦機場<strong>就在首爾市內</strong>，所以進市區是市內交通，不是機場接送。機場鐵路到首爾站<strong>1,750韓元</strong>、到弘大入口<strong>1,650韓元</strong>；搭5號線或9號線則是市內基本運費<strong>1,550韓元</strong>起。</p>\n<p>仁川機場頁面上一定會看到的<strong>直達列車並不停金浦</strong>。在這裡能搭的都是普通列車，閘門刷交通卡就能進站。</p>\n<p>決定票價的是距離：1,550韓元含10公里，首爾市中心超過這個距離，之後每5公里加100韓元。下方各站票價是實際數字，差距比多數人想的更小。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>依目的地的票價</h2>\n<p>機場鐵路採距離制，營運單位公布完整站間票價表。需要記住的部分很短，在入境大廳就能看完。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>金浦機場站出發的成人交通卡票價（2026年12月9日確認）</caption>\n<thead><tr><th scope='col'>目的地</th><th scope='col'>路線</th><th scope='col' class='num'>票價</th><th scope='col'>適合誰</th></tr></thead>\n<tbody>\n<tr><td>首爾站</td><td>機場鐵路（普通）</td><td class='num'>₩1,750</td><td>1號線、4號線、KTX；明洞搭4號線一站</td></tr>\n<tr><td>孔德</td><td>機場鐵路（普通）</td><td class='num'>₩1,750</td><td>5號線、6號線，麻浦一側</td></tr>\n<tr><td>弘大入口</td><td>機場鐵路（普通）</td><td class='num'>₩1,650</td><td>2號線、京義中央線，直接進入商圈</td></tr>\n<tr><td>數碼媒體城</td><td>機場鐵路（普通）</td><td class='num'>₩1,650</td><td>6號線，廣播與辦公區</td></tr>\n<tr><td>麻谷渡口</td><td>機場鐵路（普通）</td><td class='num'>₩1,550</td><td>9號線；基本運費範圍內最後一站</td></tr>\n<tr><td>市內公車</td><td>首爾市公車</td><td class='num'>₩1,500</td><td>沒有行李的短程</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>單程票多100韓元，另收500韓元保證金，出站閘門退還。機場鐵路6至12歲550韓元起、13至18歲900韓元起。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='which-line'>去哪一區搭哪一條線</h2>\n<p>五條路線在同一個航廈底下交會，所以真正要決定的是你住哪裡，而不是走到哪個月台。</p>\n<ul>\n<li><strong>首爾站、明洞、鍾路：</strong>機場鐵路到首爾站（1,750韓元），再轉1號線或4號線。明洞是首爾站4號線下一站。</li>\n<li><strong>弘大、新村、延南：</strong>機場鐵路到弘大入口（1,650韓元），出站就是你要住的街區。</li>\n<li><strong>江南、新論峴、汝矣島：</strong>同一站搭9號線。部分班次是急行並跳站，上車前先看目的地顯示。</li>\n<li><strong>光化門、往十里：</strong>5號線，在另一個月台層。</li>\n<li><strong>金浦市區與仁川方向：</strong>金浦黃金線與西海線，同樣從這一站出發。</li>\n</ul>\n<p>月台在地下，標示有英文，轉乘就是一段手扶梯。真正讓人出錯的是終點站而不是方向：車頭寫著正確路線名，卻可能在你的站之前就結束。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='tickets'>票、卡與那100韓元</h2>\n<p>不必找售票櫃檯。在閘門刷交通卡即可：T-money、氣候同行卡，或感應式海外信用卡；海外發卡偶爾在韓國讀卡機失敗，帶一張實體卡備用比較保險。</p>\n<p>售票機的單程票<strong>多100韓元</strong>（到首爾站1,850韓元），另付<strong>500韓元保證金</strong>，出站時退還。一張卡只能一人，一次感應不能兩人通過。</p>\n<p>一天搭四次以上，5,000韓元的一日券氣候同行卡可涵蓋首爾區間地鐵與首爾市公車；回本計算在<a href='/zh-tw/guides/climate-card-vs-tmoney/'>氣候同行卡指南</a>與<a href='/zh-tw/tools/transit-card/'>比較工具</a>。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>計程車，以及什麼時候該搭</h2>\n<p>首爾跳表起價1.6公里<strong>4,800韓元</strong>，之後每131公尺加100韓元，再加夜間加成：22:00起加20%，23:00至02:00加40%，02:00至04:00回到20%。</p>\n<p>金浦是市內機場，所以仁川機場那種「到明洞6萬5,000至7萬5,000韓元（含過路費）」的數字在這裡不適用。兩人兩件行李、住宿在麻浦、鍾路或汝矣島時，跳表往往比兩張票加一段步行更輕鬆。</p>\n<p>用卡付款：刷卡機在前座後方，收據會把加值稅分開列。若跳表起價看起來不一樣，請在車子開動前確認。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>下樓前先做四件事</h2>\n<ul>\n<li><strong>先備好交通卡。</strong>入境大廳的便利商店就能買；閘門旁的加值機也可用，但樓上排隊更快。</li>\n<li><strong>用車站挑住宿。</strong>就算寫「首爾市中心」，也可能從首爾站要轉兩次。</li>\n<li><strong>看目的地顯示。</strong>只看路線顏色，容易搭到區間車。</li>\n<li><strong>排隊前先決定要不要搭計程車。</strong>末班車之後，路邊排隊是唯一選項，而那時的跳表已經是加40%。</li>\n</ul>\n<p>機場交通工具會用你的住宿區與抵達時間，把仁川與金浦用同一套方式算一次。</p>\n</section>"
+    },
+    "zh-cn": {
+      "short": "金浦机场到首尔",
+      "kicker": "K-TripKit 博客・交通・机场",
+      "h1": "金浦机场到首尔：三条线路、三种票价，以及你坐不到的直达车",
+      "lead": "金浦就在首尔市内，所以进城属于市内交通。机场铁路到首尔站1,750韩元、弘大入口1,650韩元，基本运费从1,550韩元起。下面整理各目的地票价、各地区该坐哪条线，以及为什么到处看到的直达车不停这里。",
+      "title": "金浦机场到首尔：票价与该坐哪条线",
+      "headline": "金浦机场到首尔：票价、线路，以及跳过它的直达车",
+      "description": "金浦机场就在首尔市内：机场铁路到首尔站1,750韩元、弘大入口1,650韩元，5或9号线1,550韩元。各地区该坐哪条线、单程票多100韩元与500韩元押金、出租车跳表。2026年12月9日确认。",
+      "summary": [
+        "从金浦机场站坐机场铁路到首尔站1,750韩元、弘大入口1,650韩元；坐5号线或9号线则是基本运费1,550韩元。",
+        "仁川机场与首尔站之间的直达车不停金浦，所以没有东西需要预订：刷交通卡坐普通车即可。",
+        "1,550韩元含10公里，首尔市中心超过这个距离，之后每5公里加100韩元；单程票另加100韩元和500韩元押金。"
+      ],
+      "keywords": [
+        "金浦机场 首尔",
+        "金浦机场 票价",
+        "机场铁路 金浦",
+        "9号线 金浦机场",
+        "金浦机场 出租车"
+      ],
+      "cover_alt": "拉着绿色行李箱的旅客走过金浦机场入境大厅，走向通往机场铁路站台的扶梯，窗外可见停机坪上的客机",
+      "figure_alt": "金浦机场站出发交通卡票价条形图：首尔站1,750、孔德1,750、弘大入口1,650、数码媒体城1,650、麻谷渡口1,550、市内公交1,500韩元",
+      "figure_caption": "金浦机场站出发的成人交通卡票价（机场铁路与市内公交），2026年12月9日确认。",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "首尔站",
+            "text": "₩1,750",
+            "value": 1750,
+            "note": "机场铁路・普通"
+          },
+          {
+            "label": "孔德",
+            "text": "₩1,750",
+            "value": 1750,
+            "note": "机场铁路・普通"
+          },
+          {
+            "label": "弘大入口",
+            "text": "₩1,650",
+            "value": 1650,
+            "note": "机场铁路・普通"
+          },
+          {
+            "label": "数码媒体城",
+            "text": "₩1,650",
+            "value": 1650,
+            "note": "机场铁路・普通"
+          },
+          {
+            "label": "麻谷渡口",
+            "text": "₩1,550",
+            "value": 1550,
+            "note": "基本运费内"
+          },
+          {
+            "label": "市内公交",
+            "text": "₩1,500",
+            "value": 1500,
+            "note": "无行李",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 6,
+      "faq": [
+        [
+          "机场直达车会停金浦吗？",
+          "不会。直达车往返首尔站与仁川机场航站楼之间不停站，因此不经过金浦。金浦能坐的都是普通车，在闸机刷交通卡即可。"
+        ],
+        [
+          "金浦机场到首尔站多少钱？",
+          "机场铁路交通卡票价1,750韩元。售票机的单程票多100韩元，另含500韩元押金，出站闸机退还。"
+        ],
+        [
+          "从金浦机场到江南坐哪条线？",
+          "同一站可坐9号线往新论岘、江南方向，部分班次为急行。票价10公里内1,550韩元，之后每5公里加100韩元。"
+        ],
+        [
+          "金浦机场可以用T-money或气候同行卡吗？",
+          "可以。对机场铁路、5号线、9号线、金浦黄金线与西海线来说，金浦机场就是普通的首尔市内车站，刷闸机即可，没有机场专用窗口。一日券5,000韩元的气候同行卡覆盖首尔区间地铁与首尔市公交。"
+        ],
+        [
+          "从金浦机场坐出租车多少钱？",
+          "首尔跳表1.6公里4,800韩元，之后每131米100韩元。22:00起加20%，23:00至02:00加40%，02:00至04:00为20%。金浦在市内，仁川机场的长途报价不适用。"
+        ]
+      ],
+      "sources": [
+        [
+          "AREX（机场铁路）— 普通列车票价与站间表",
+          "https://www.airportrailroad.com/train/normal/fare"
+        ],
+        [
+          "AREX（机场铁路）— 直达车与线路图",
+          "https://www.airportrailroad.com/train/express/introduce"
+        ],
+        [
+          "首尔市 — 出租车票价与夜间加成",
+          "https://www.seoul.go.kr/"
+        ],
+        [
+          "韩国机场公社 — 金浦国际机场",
+          "https://www.airport.co.kr/gimpo/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>结论</h2>\n<p>金浦机场<strong>就在首尔市内</strong>，所以进城是市内交通，不是机场接送。机场铁路到首尔站<strong>1,750韩元</strong>、到弘大入口<strong>1,650韩元</strong>；坐5号线或9号线则是市内基本运费<strong>1,550韩元</strong>起。</p>\n<p>仁川机场页面上一定会看到的<strong>直达列车并不停金浦</strong>。在这里能坐的都是普通列车，闸机刷交通卡就能进站。</p>\n<p>决定票价的是距离：1,550韩元含10公里，首尔市中心超过这个距离，之后每5公里加100韩元。下方各站票价是实际数字，差距比多数人想的更小。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>按目的地的票价</h2>\n<p>机场铁路按距离计价，运营方公布了完整站间票价表。需要记住的部分很短，在入境大厅就能看完。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>金浦机场站出发的成人交通卡票价（2026年12月9日确认）</caption>\n<thead><tr><th scope='col'>目的地</th><th scope='col'>线路</th><th scope='col' class='num'>票价</th><th scope='col'>适合谁</th></tr></thead>\n<tbody>\n<tr><td>首尔站</td><td>机场铁路（普通）</td><td class='num'>₩1,750</td><td>1号线、4号线、KTX；明洞坐4号线一站</td></tr>\n<tr><td>孔德</td><td>机场铁路（普通）</td><td class='num'>₩1,750</td><td>5号线、6号线，麻浦一侧</td></tr>\n<tr><td>弘大入口</td><td>机场铁路（普通）</td><td class='num'>₩1,650</td><td>2号线、京义中央线，直接进入商圈</td></tr>\n<tr><td>数码媒体城</td><td>机场铁路（普通）</td><td class='num'>₩1,650</td><td>6号线，广播与办公区</td></tr>\n<tr><td>麻谷渡口</td><td>机场铁路（普通）</td><td class='num'>₩1,550</td><td>9号线；基本运费范围内最后一站</td></tr>\n<tr><td>市内公交</td><td>首尔市公交</td><td class='num'>₩1,500</td><td>没有行李的短程</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>单程票多100韩元，另收500韩元押金，出站闸机退还。机场铁路6至12岁550韩元起、13至18岁900韩元起。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='which-line'>去哪个区坐哪条线</h2>\n<p>五条线路在同一个航站楼底下交汇，所以真正要决定的是你住哪，而不是走到哪个站台。</p>\n<ul>\n<li><strong>首尔站、明洞、钟路：</strong>机场铁路到首尔站（1,750韩元），再换1号线或4号线。明洞是首尔站4号线下一站。</li>\n<li><strong>弘大、新村、延南：</strong>机场铁路到弘大入口（1,650韩元），出站就是你要住的街区。</li>\n<li><strong>江南、新论岘、汝矣岛：</strong>同一站坐9号线。部分班次是急行并跳站，上车前先看目的地显示。</li>\n<li><strong>光化门、往十里：</strong>5号线，在另一个站台层。</li>\n<li><strong>金浦市区与仁川方向：</strong>金浦黄金线与西海线，同样从这一站出发。</li>\n</ul>\n<p>站台在地下，标识有英文，换乘就是一段扶梯。真正让人出错的是终点站而不是方向：车头写着正确线路名，却可能在你的站之前就结束。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='tickets'>票、卡与那100韩元</h2>\n<p>不必找售票柜台。在闸机刷交通卡即可：T-money、气候同行卡，或感应式海外信用卡；海外发卡偶尔在韩国读卡机失败，带一张实体卡备用更稳妥。</p>\n<p>售票机的单程票<strong>多100韩元</strong>（到首尔站1,850韩元），另付<strong>500韩元押金</strong>，出站时退还。一张卡只能一人，一次感应不能两人通过。</p>\n<p>一天坐四次以上，5,000韩元的一日券气候同行卡可覆盖首尔区间地铁与首尔市公交；回本计算在<a href='/zh-cn/guides/climate-card-vs-tmoney/'>气候同行卡指南</a>与<a href='/zh-cn/tools/transit-card/'>比较工具</a>。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>出租车，以及什么时候该坐</h2>\n<p>首尔跳表起步1.6公里<strong>4,800韩元</strong>，之后每131米加100韩元，再加夜间加成：22:00起加20%，23:00至02:00加40%，02:00至04:00回到20%。</p>\n<p>金浦是市内机场，所以仁川机场那种“到明洞6万5,000至7万5,000韩元（含过路费）”的数字在这里不适用。两人两件行李、住在麻浦、钟路或汝矣岛时，跳表往往比两张票加一段步行更轻松。</p>\n<p>用卡付款：刷卡机在前座后方，收据会把增值税分开列。若跳表起步价看起来不一样，请在车开动前确认。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>下楼前先做四件事</h2>\n<ul>\n<li><strong>先备好交通卡。</strong>入境大厅的便利店就能买；闸机旁的充值机也能用，但楼上排队更快。</li>\n<li><strong>用车站挑住宿。</strong>就算写着“首尔市中心”，也可能从首尔站要换两次。</li>\n<li><strong>看目的地显示。</strong>只看线路颜色，容易坐上区间车。</li>\n<li><strong>排队前先决定要不要打车。</strong>末班车之后，路边排队是唯一选项，而那时的跳表已经是加40%。</li>\n</ul>\n<p>机场交通工具会用你的住宿区与抵达时间，把仁川和金浦用同一套方式算一次。</p>\n</section>"
+    },
+    "ko": {
+      "short": "김포공항에서 서울로",
+      "kicker": "K-TripKit 블로그 · 교통·공항",
+      "h1": "김포공항에서 서울로: 세 개 노선, 세 가지 요금, 그리고 여기 서지 않는 직통열차",
+      "lead": "김포는 서울 안에 있습니다. 그래서 시내로 들어오는 것은 공항 픽업이 아니라 시내 이동입니다. 공항철도로 서울역 1,750원, 홍대입구 1,650원, 기본요금이면 1,550원. 목적지별 요금과 동네별 노선, 그리고 안내판마다 보이는 직통열차가 여기 서지 않는 이유까지 정리했습니다.",
+      "title": "김포공항에서 서울로: 요금과 노선 선택",
+      "headline": "김포공항에서 서울로: 요금·노선, 그리고 여기 서지 않는 직통열차",
+      "description": "김포공항은 서울 안입니다. 공항철도로 서울역 1,750원, 홍대입구 1,650원, 5·9호선은 1,550원. 동네별 노선, 1회용 승차권 100원과 500원 보증금, 택시 미터기까지. 2026년 12월 9일 확인.",
+      "summary": [
+        "김포공항역에서 공항철도로 서울역 1,750원, 홍대입구 1,650원, 5호선·9호선은 기본요금 1,550원입니다.",
+        "인천공항과 서울역을 잇는 직통열차는 김포공항에 서지 않습니다. 예약할 것도 없이 교통카드로 일반열차를 타면 됩니다.",
+        "1,550원은 10km까지이고 도심은 그보다 멀어 이후 5km마다 100원이 붙습니다. 1회용 승차권은 100원과 500원 보증금이 더 듭니다."
+      ],
+      "keywords": [
+        "김포공항 서울",
+        "김포공항 요금",
+        "공항철도 김포공항",
+        "9호선 김포공항",
+        "김포공항 택시"
+      ],
+      "cover_alt": "초록 캐리어를 끌고 김포공항 도착홀을 지나 공항철도 승강장으로 내려가는 에스컬레이터로 향하는 여행자. 창밖 활주로에 여객기가 보인다",
+      "figure_alt": "김포공항역 출발 교통카드 요금 막대 차트: 서울역 1,750, 공덕 1,750, 홍대입구 1,650, 디지털미디어시티 1,650, 마곡나루 1,550, 시내버스 1,500원",
+      "figure_caption": "김포공항역에서 출발하는 성인 교통카드 요금(공항철도·시내버스), 2026년 12월 9일 확인.",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "서울역",
+            "text": "₩1,750",
+            "value": 1750,
+            "note": "공항철도 일반"
+          },
+          {
+            "label": "공덕",
+            "text": "₩1,750",
+            "value": 1750,
+            "note": "공항철도 일반"
+          },
+          {
+            "label": "홍대입구",
+            "text": "₩1,650",
+            "value": 1650,
+            "note": "공항철도 일반"
+          },
+          {
+            "label": "디지털미디어시티",
+            "text": "₩1,650",
+            "value": 1650,
+            "note": "공항철도 일반"
+          },
+          {
+            "label": "마곡나루",
+            "text": "₩1,550",
+            "value": 1550,
+            "note": "기본요금 구간"
+          },
+          {
+            "label": "시내버스",
+            "text": "₩1,500",
+            "value": 1500,
+            "note": "짐 없이",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 6,
+      "faq": [
+        [
+          "김포공항에 직통열차가 서나요?",
+          "서지 않습니다. 직통열차는 서울역과 인천공항 터미널을 무정차로 잇기 때문에 김포공항에 오지 않습니다. 김포에서 탈 수 있는 열차는 모두 일반열차이고, 개찰구에서 교통카드를 찍으면 됩니다."
+        ],
+        [
+          "김포공항에서 서울역까지 얼마인가요?",
+          "공항철도 교통카드 요금으로 1,750원입니다. 발매기 1회용 승차권은 100원 비싸고 500원 보증금이 붙으며, 보증금은 내린 역 개찰구에서 돌려받습니다."
+        ],
+        [
+          "김포공항에서 강남으로 가려면 어느 노선인가요?",
+          "같은 역에서 9호선이 신논현·강남 방면으로 출발하고 일부는 급행입니다. 요금은 10km까지 1,550원, 이후 5km마다 100원입니다."
+        ],
+        [
+          "김포공항에서 T-money나 기후동행카드를 쓸 수 있나요?",
+          "됩니다. 공항철도, 5호선, 9호선, 김포골드라인, 서해선 모두에게 김포공항은 평범한 서울 지하철역입니다. 개찰구에서 찍기만 하면 되고 공항 전용 창구는 없습니다. 1일권 5,000원짜리 기후동행카드는 서울 구간 지하철과 서울시 면허 버스를 덮습니다."
+        ],
+        [
+          "김포공항에서 택시 요금은 얼마인가요?",
+          "서울 미터기는 1.6km까지 4,800원, 이후 131m마다 100원입니다. 22:00부터 20%, 23:00~02:00은 40%, 02:00~04:00은 20%가 붙습니다. 김포는 시내 공항이라 인천공항 기준 장거리 요금은 해당하지 않습니다."
+        ]
+      ],
+      "sources": [
+        [
+          "공항철도(AREX) — 일반열차 운임·역간 요금표",
+          "https://www.airportrailroad.com/train/normal/fare"
+        ],
+        [
+          "공항철도(AREX) — 직통열차와 노선도",
+          "https://www.airportrailroad.com/train/express/introduce"
+        ],
+        [
+          "서울특별시 — 택시 요금과 심야 할증",
+          "https://www.seoul.go.kr/"
+        ],
+        [
+          "한국공항공사 — 김포국제공항",
+          "https://www.airport.co.kr/gimpo/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>결론</h2>\n<p>김포공항은 <strong>서울 안</strong>에 있습니다. 그래서 시내로 들어가는 것은 공항 픽업이 아니라 시내 이동입니다. 공항철도로 서울역까지 <strong>1,750원</strong>, 홍대입구까지 <strong>1,650원</strong>이고, 5호선·9호선은 서울 기본요금 <strong>1,550원</strong>부터입니다.</p>\n<p>인천공항 안내에서 늘 보이는 <strong>직통열차는 김포공항에 서지 않습니다</strong>. 여기서 탈 수 있는 열차는 모두 일반열차이고, 개찰구에서 교통카드를 찍으면 그대로 탑니다.</p>\n<p>요금을 가르는 것은 거리입니다. 1,550원은 10km까지이고 도심은 그보다 멀어서, 이후 5km마다 100원이 붙습니다. 아래 역별 표가 실제 숫자이고, 격차는 생각보다 작습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>목적지별 요금</h2>\n<p>공항철도는 거리제이고, 운영기관이 역간 요금표를 공개합니다. 외워야 할 부분은 도착홀에서 다 읽을 만큼 짧습니다.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>김포공항역에서 출발하는 성인 교통카드 요금 (2026년 12월 9일 확인)</caption>\n<thead><tr><th scope='col'>목적지</th><th scope='col'>노선</th><th scope='col' class='num'>요금</th><th scope='col'>이런 분께</th></tr></thead>\n<tbody>\n<tr><td>서울역</td><td>공항철도(일반)</td><td class='num'>₩1,750</td><td>1호선·4호선·KTX. 명동은 4호선 한 정거장</td></tr>\n<tr><td>공덕</td><td>공항철도(일반)</td><td class='num'>₩1,750</td><td>5호선·6호선, 마포 쪽</td></tr>\n<tr><td>홍대입구</td><td>공항철도(일반)</td><td class='num'>₩1,650</td><td>2호선·경의중앙선. 번화가로 바로 진입</td></tr>\n<tr><td>디지털미디어시티</td><td>공항철도(일반)</td><td class='num'>₩1,650</td><td>6호선, 방송·업무 지구</td></tr>\n<tr><td>마곡나루</td><td>공항철도(일반)</td><td class='num'>₩1,550</td><td>9호선. 기본요금으로 갈 수 있는 마지막 역</td></tr>\n<tr><td>시내버스</td><td>서울 시내버스</td><td class='num'>₩1,500</td><td>짐 없는 짧은 이동</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>1회용 승차권은 100원 비싸고 500원 보증금이 붙으며, 보증금은 내린 역 개찰구에서 돌려받습니다. 공항철도는 6~12세 550원, 13~18세 900원부터입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='which-line'>어느 동네에 어느 노선</h2>\n<p>다섯 개 노선이 같은 터미널 아래에서 만납니다. 고민할 것은 어느 역으로 걸어갈지가 아니라 어디에 묵는지입니다.</p>\n<ul>\n<li><strong>서울역·명동·종로:</strong> 공항철도로 서울역(1,750원), 거기서 1호선이나 4호선. 명동은 서울역에서 4호선 한 정거장입니다.</li>\n<li><strong>홍대·신촌·연남:</strong> 공항철도로 홍대입구(1,650원). 내리면 예약한 동네 안입니다.</li>\n<li><strong>강남·신논현·여의도:</strong> 같은 역에서 9호선. 일부는 급행이라 정차역을 건너뛰니 타기 전에 행선지 표시를 보세요.</li>\n<li><strong>광화문·왕십리:</strong> 5호선. 승강장 층이 다릅니다.</li>\n<li><strong>김포 시내와 인천 방면:</strong> 김포골드라인과 서해선. 둘 다 같은 역에서 출발합니다.</li>\n</ul>\n<p>승강장은 지하이고 영문 안내도 있어 환승은 에스컬레이터 한 번입니다. 사람들이 걸리는 것은 방향이 아니라 종착역입니다. 노선 이름은 맞는데 내릴 역 전에 끝나는 열차가 있습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='tickets'>승차권, 카드, 그리고 100원</h2>\n<p>매표소를 찾을 필요는 없습니다. 개찰구에서 교통카드를 찍으면 됩니다. T-money, 기후동행카드, 해외 컨택리스 카드 모두 되지만, 해외 발급 카드는 한국 단말기에서 가끔 실패하니 실물 카드를 하나 더 챙기면 안심입니다.</p>\n<p>발매기의 1회용 승차권은 <strong>100원 비싸고</strong>(서울역까지 1,850원), <strong>500원 보증금</strong>이 따로 붙습니다. 보증금은 내린 역 출구에서 돌려받습니다. 카드는 1인 1장이고, 한 번 찍어 두 사람이 지나갈 수는 없습니다.</p>\n<p>하루에 네 번 이상 탄다면 5,000원짜리 1일 기후동행카드가 서울 구간 지하철과 서울시 면허 버스를 덮습니다. 본전 계산은 <a href='/ko/guides/climate-card-vs-tmoney/'>기후동행카드 가이드</a>와 <a href='/ko/tools/transit-card/'>비교 도구</a>에 있습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>택시, 그리고 택시가 이기는 순간</h2>\n<p>서울 미터기는 1.6km까지 <strong>4,800원</strong>이고 이후 131m마다 100원이 붙습니다. 여기에 야간 할증이 더해집니다. 22:00부터 20%, 23:00~02:00은 40%, 02:00~04:00은 다시 20%입니다.</p>\n<p>김포는 시내 공항이라, 인천공항 기준으로 흔히 말하는 '명동까지 6만5,000~7만5,000원(통행료 포함)'은 여기에 해당하지 않습니다. 짐 두 개에 두 사람, 숙소가 마포·종로·여의도라면 요금 두 장에 역에서 걷는 것보다 미터기가 편한 경우가 많습니다.</p>\n<p>결제는 카드로 하세요. 단말기는 조수석 뒤에 있고, 부가세를 따로 적은 영수증이 나옵니다. 미터기 시작 요금이 다르게 보이면 출발 전에 확인하세요.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>지하로 내려가기 전에 할 네 가지</h2>\n<ul>\n<li><strong>교통카드를 먼저 마련하세요.</strong> 도착홀 편의점에서 살 수 있습니다. 개찰구 충전기도 되지만 위층이 더 빨리 빠집니다.</li>\n<li><strong>숙소를 역 기준으로 고르세요.</strong> '서울 중심'이라고 적어도 서울역에서 두 번 갈아타야 하는 숙소가 있습니다.</li>\n<li><strong>행선지 표시를 보세요.</strong> 노선 색만 따라가면 중간 종착 열차를 탑니다.</li>\n<li><strong>택시는 줄 서기 전에 정하세요.</strong> 막차 이후에는 길가 줄이 유일한 수단이고, 그 시간 미터기는 이미 40% 할증입니다.</li>\n</ul>\n<p>공항 이동 도구는 숙소 지역과 도착 시각으로 인천·김포를 같은 방식으로 계산합니다.</p>\n</section>"
+    }
+  }
+}

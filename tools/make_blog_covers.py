@@ -35,7 +35,8 @@ def cover(slug: str) -> None:
     # Detail-heavy art can miss the byte budget at 1600 px; step the width down
     # rather than pushing quality below ~46, which shows banding on gradients.
     best = None
-    for width, height in (SIZES["webp"], (1440, 810), (1280, 720), (1180, 664)):
+    for width, height in (SIZES["webp"], (1440, 810), (1280, 720), (1180, 664),
+                          (1024, 576), (960, 540)):
         im = ImageOps.fit(base, (width, height), method=Image.LANCZOS, centering=(0.5, 0.5))
         for q in (82, 78, 74, 70, 66, 62, 58, 52, 48, 44):
             buf = io.BytesIO()

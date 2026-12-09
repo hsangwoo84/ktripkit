@@ -1,0 +1,504 @@
+{
+  "slug": "climate-card-1-3-7-day-breakeven-2026",
+  "category": "money",
+  "publish": "2026-12-09",
+  "updated": "2026-12-09",
+  "featured": true,
+  "order": 52,
+  "cta": [
+    "transit-card",
+    "airport-transfer"
+  ],
+  "langs": {
+    "en": {
+      "short": "Climate Card break-even",
+      "kicker": "K-TripKit Blog · Money & refunds",
+      "h1": "Climate Card 1, 3 and 7 days: how many taps before the pass pays for itself",
+      "lead": "A one-day Climate Card is ₩5,000 and a subway ride is ₩1,550, so the pass pays from the fourth tap — if you tap four times. Transfers are free and the card itself costs ₩3,000, and those two facts decide whether a pass or a T-money card is cheaper for your trip.",
+      "title": "Climate Card 1, 3 and 7 days: the break-even in taps",
+      "headline": "Climate Card break-even: how many taps a 1, 3 or 7-day pass needs",
+      "description": "A 1-day Climate Card is ₩5,000, a 3-day ₩10,000, a 7-day ₩20,000, and a subway ride ₩1,550: break-even at 4, 7 and 13 taps. Worked trips, the ₩3,000 card cost and what the pass excludes since 1 Oct 2026. Checked 9 Dec 2026.",
+      "summary": [
+        "The 1-day pass (₩5,000) breaks even at 4 subway taps, the 3-day (₩10,000) at 7 and the 7-day (₩20,000) at 13, against a ₩1,550 fare.",
+        "The ₩3,000 card is charged once, so a two-day trip with three taps a day is still cheaper on T-money: ₩9,300 against ₩11,000.",
+        "Since 1 October 2026 the short-term pass covers Seoul subway sections and Seoul-licensed buses only, so keep T-money for the airport train, GTX and anything past the city line."
+      ],
+      "keywords": [
+        "climate card seoul",
+        "climate card break even",
+        "seoul transit pass",
+        "t-money vs climate card",
+        "seoul subway fare"
+      ],
+      "cover_alt": "A traveller in a beige coat tapping a blank transit card on the reader of a Seoul subway fare gate, green gates lined up behind in soft morning light",
+      "figure_alt": "Bar chart of break-even taps per Climate Card pass: 1 day 4 taps, 2 days 6, 3 days 7, 5 days 10, 7 days 13",
+      "figure_caption": "Taps needed to break even at ₩1,550 a ride (₩1,500 on a Seoul bus), checked 9 Dec 2026.",
+      "figure": {
+        "unit": "taps",
+        "bars": [
+          {
+            "label": "1-day pass",
+            "text": "4 taps",
+            "value": 4,
+            "note": "₩5,000 ÷ ₩1,550"
+          },
+          {
+            "label": "2-day pass",
+            "text": "6 taps",
+            "value": 6,
+            "note": "₩8,000"
+          },
+          {
+            "label": "3-day pass",
+            "text": "7 taps",
+            "value": 7,
+            "note": "₩10,000"
+          },
+          {
+            "label": "5-day pass",
+            "text": "10 taps",
+            "value": 10,
+            "note": "₩15,000"
+          },
+          {
+            "label": "7-day pass",
+            "text": "13 taps",
+            "value": 13,
+            "note": "₩20,000",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 6,
+      "faq": [
+        [
+          "Is the ₩3,000 card included in the pass price?",
+          "No. The short-term pass and the physical card are separate: ₩3,000 once for the card, then the pass price for 1, 2, 3, 5 or 7 days. If you already own a Climate Card, you only pay for the pass."
+        ],
+        [
+          "Does the Climate Card cover the airport train?",
+          "The short-term pass covers Seoul subway sections and Seoul-licensed buses. Since 1 October 2026 you can ride to Incheon Airport T1 or T2 and exit there, but you cannot board there, and the airport express, GTX, the Shinbundang Line and wide-area buses are not covered."
+        ],
+        [
+          "How do transfers count on a pass?",
+          "A transfer within 30 minutes is free and a subway-to-bus change counts as one ride, so the number of paid taps is lower than the number of places you visit. The pass removes those taps entirely."
+        ],
+        [
+          "Is a pass worth it for a two-day trip?",
+          "Usually not, if you tap three times a day: six taps are ₩9,300 on T-money, while the 2-day pass plus the ₩3,000 card is ₩11,000. A pass wins from about four taps a day, or from the second trip with the same card."
+        ],
+        [
+          "How long does one pass day last?",
+          "Until the last train, roughly 04:00 the next morning, rather than midnight. Load it on the day you start, since the short-term pass cannot be loaded in advance."
+        ]
+      ],
+      "sources": [
+        [
+          "Seoul Metropolitan Government — Climate Card passes and coverage",
+          "https://www.seoul.go.kr/"
+        ],
+        [
+          "Seoul Metro — subway fares and transfer rules",
+          "https://www.seoulmetro.co.kr/"
+        ],
+        [
+          "AREX — airport train fares",
+          "https://www.airportrailroad.com/train/normal/fare"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer</h2>\n<p>At <strong>₩1,550</strong> a subway ride, the 1-day Climate Card (₩5,000) pays from the <strong>4th tap</strong>, the 3-day (₩10,000) from the <strong>7th</strong>, the 5-day (₩15,000) from the <strong>10th</strong> and the 7-day (₩20,000) from the <strong>13th</strong>.</p>\n<p>The number that decides it is not how many places you visit but <strong>how many times you tap</strong>. Transfers within 30 minutes are free, so a day of four stops is often two taps, and two taps a day loses to T-money on any trip shorter than a week.</p>\n<p>Add the <strong>₩3,000</strong> card once and the sums shift again: a two-day trip with three taps a day costs ₩11,000 on the pass and ₩9,300 on T-money.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='basis'>The fare everything is measured against</h2>\n<p>The comparison is simple because Seoul's fares are flat inside the city: <strong>₩1,550</strong> per subway ride by card and <strong>₩1,500</strong> per city bus, with the first 10 km included.</p>\n<p>Two rules change the count:</p>\n<ul>\n<li><strong>Transfers inside 30 minutes are free</strong>, and a subway-to-bus change counts as one ride. That is why \"rides per day\" is lower than the number of places you go.</li>\n<li><strong>A pass day runs to the last train</strong>, roughly 04:00 the next morning, not to midnight.</li>\n</ul>\n<p>The pass replaces those taps with a flat price, so the only question is how many paid taps your trip contains.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='breakeven'>Break-even per pass</h2>\n<p>Divide the pass price by the fare and round up: that is the number of taps at which the pass stops losing money. Against ₩1,550 a ride the answer is a short list.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>Climate Card short-term passes, break-even at ₩1,550 per ride, checked 9 Dec 2026</caption>\n<thead><tr><th scope='col'>Pass</th><th scope='col' class='num'>Price</th><th scope='col' class='num'>Per day</th><th scope='col' class='num'>Break-even taps</th><th scope='col' class='num'>Taps per day</th></tr></thead>\n<tbody>\n<tr><td>1 day</td><td class='num'>₩5,000</td><td class='num'>₩5,000</td><td class='num'>4</td><td class='num'>4</td></tr>\n<tr><td>2 days</td><td class='num'>₩8,000</td><td class='num'>₩4,000</td><td class='num'>6</td><td class='num'>3</td></tr>\n<tr><td>3 days</td><td class='num'>₩10,000</td><td class='num'>₩3,333</td><td class='num'>7</td><td class='num'>2.3</td></tr>\n<tr><td>5 days</td><td class='num'>₩15,000</td><td class='num'>₩3,000</td><td class='num'>10</td><td class='num'>2</td></tr>\n<tr><td>7 days</td><td class='num'>₩20,000</td><td class='num'>₩2,857</td><td class='num'>13</td><td class='num'>1.9</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>The card itself is ₩3,000 if you do not already have one. On a Seoul bus at ₩1,500 the break-even moves by at most one tap.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='trips'>Five trips, worked out</h2>\n<p>Arithmetic, not averages. Each row compares the cheapest pass for that trip, card included, with the same taps paid one by one on T-money.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Pass against T-money, card cost included, checked 9 Dec 2026</caption>\n<thead><tr><th scope='col'>Trip</th><th scope='col' class='num'>Taps</th><th scope='col' class='num'>T-money</th><th scope='col' class='num'>Pass + card</th><th scope='col'>Result</th></tr></thead>\n<tbody>\n<tr><td>2 days, 3 taps a day</td><td class='num'>6</td><td class='num'>₩9,300</td><td class='num'>₩11,000</td><td>T-money wins by ₩1,700</td></tr>\n<tr><td>3 days, 3 taps a day</td><td class='num'>9</td><td class='num'>₩13,950</td><td class='num'>₩13,000</td><td>Pass wins by ₩950</td></tr>\n<tr><td>3 days, 4 taps a day</td><td class='num'>12</td><td class='num'>₩18,600</td><td class='num'>₩13,000</td><td>Pass wins by ₩5,600</td></tr>\n<tr><td>4 days, 4 taps a day</td><td class='num'>16</td><td class='num'>₩24,800</td><td class='num'>₩18,000</td><td>Pass wins by ₩6,800</td></tr>\n<tr><td>7 days, 3 taps a day</td><td class='num'>21</td><td class='num'>₩32,550</td><td class='num'>₩23,000</td><td>Pass wins by ₩9,550</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>The 4-day row uses a 5-day pass at ₩15,000; a 3-day pass plus one T-money day comes to ₩19,200, so the longer pass is both cheaper and simpler.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='card-cost'>Where the ₩3,000 card changes the answer</h2>\n<p>The pass price is only half of the first purchase. The physical card is <strong>₩3,000</strong>, charged once, and it is what flips short trips back to T-money.</p>\n<p>A two-day trip at three taps a day is the clearest case: six taps are ₩9,300 on T-money, while the 2-day pass plus the card is ₩11,000. The pass looks cheaper per day and still loses, because the card has not had time to pay for itself.</p>\n<p>Keep the card and the maths improves on the next visit — the same six taps would then be ₩8,000 against ₩9,300 — but a card bought for a three-day trip and never used again is a ₩3,000 souvenir.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='scope'>What changed on 1 October 2026</h2>\n<p>Since <strong>1 October 2026</strong> the short-term pass covers <strong>Seoul subway sections and Seoul-licensed buses only</strong>. You can ride out to Incheon Airport T1 or T2 and exit there, but you cannot board there.</p>\n<ul>\n<li><strong>Not covered:</strong> the Shinbundang Line, GTX, subway outside Seoul, wide-area and airport buses.</li>\n<li><strong>Ride past the boundary</strong> and staff charge the full fare from where you boarded.</li>\n<li><strong>Keep a T-money card</strong> for the airport train, the airport bus and any day trip to Gyeonggi or Incheon.</li>\n</ul>\n<p>The full rule set, including the 30-day passes residents use, is in the <a href='/en/guides/climate-card-vs-tmoney/'>Climate Card guide</a>; this article only prices the decision.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>Deciding in thirty seconds</h2>\n<ul>\n<li><strong>Count taps, not destinations.</strong> Two taps a day means no pass under a week.</li>\n<li><strong>One day with four or more taps:</strong> the ₩5,000 pass already wins, card included, by ₩1,200.</li>\n<li><strong>Three days or more at four taps:</strong> take the 3-day or 5-day pass and stop thinking about fares.</li>\n<li><strong>Flying out mid-trip:</strong> budget the airport leg separately and keep T-money for it.</li>\n</ul>\n{{CTA}}\n</section>"
+    },
+    "ja": {
+      "short": "気候同行カードの損益分岐",
+      "kicker": "K-TripKit ブログ・お金・還付",
+      "h1": "気候同行カード1日・3日・7日、何回乗れば元が取れるか",
+      "lead": "1日券は5,000ウォン、地下鉄は1回1,550ウォン。だから4回タッチすれば元が取れます。ただし乗り換えは無料で、カード本体は3,000ウォン。この2つがパスとT-moneyのどちらが得かを決めます。",
+      "title": "気候同行カード1・3・7日：何回で元が取れるか",
+      "headline": "気候同行カードの損益分岐：1日・3日・7日券に必要な回数",
+      "description": "1日券5,000ウォン、3日券10,000ウォン、7日券20,000ウォン、地下鉄1回1,550ウォン。分岐は4回・7回・13回。旅程別の計算、カード代3,000ウォン、2026年10月1日からの対象外まで。12月9日確認。",
+      "summary": [
+        "1日券（5,000ウォン）は地下鉄4回、3日券（10,000ウォン）は7回、7日券（20,000ウォン）は13回で元が取れます（1回1,550ウォン）。",
+        "カード代3,000ウォンは一度だけ。だから1日3回・2日の旅行はT-moneyが9,300ウォン、パスは11,000ウォンでT-moneyが勝ちます。",
+        "2026年10月1日から短期券の対象はソウル区間の地下鉄とソウル市のバスだけ。空港鉄道、GTX、市外へはT-moneyを残してください。"
+      ],
+      "keywords": [
+        "気候同行カード",
+        "気候同行カード 元が取れる",
+        "ソウル 交通パス",
+        "T-money 気候同行カード",
+        "ソウル 地下鉄 運賃"
+      ],
+      "cover_alt": "ベージュのコートの旅行者が、ソウルの地下鉄改札の読み取り機に無地の交通カードをタッチしている。背後に緑の改札機が並び、朝の光が差す",
+      "figure_alt": "気候同行カードの券種別の損益分岐タッチ数の棒グラフ：1日4回、2日6回、3日7回、5日10回、7日13回",
+      "figure_caption": "1回1,550ウォン（ソウル市内バスは1,500ウォン）での損益分岐タッチ数。2026年12月9日確認。",
+      "figure": {
+        "unit": "回",
+        "bars": [
+          {
+            "label": "1日券",
+            "text": "4回",
+            "value": 4,
+            "note": "5,000 ÷ 1,550"
+          },
+          {
+            "label": "2日券",
+            "text": "6回",
+            "value": 6,
+            "note": "8,000"
+          },
+          {
+            "label": "3日券",
+            "text": "7回",
+            "value": 7,
+            "note": "10,000"
+          },
+          {
+            "label": "5日券",
+            "text": "10回",
+            "value": 10,
+            "note": "15,000"
+          },
+          {
+            "label": "7日券",
+            "text": "13回",
+            "value": 13,
+            "note": "20,000",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 6,
+      "faq": [
+        [
+          "カード代3,000ウォンは券代に含まれますか？",
+          "含まれません。短期券とカード本体は別で、カードが3,000ウォン、券が1・2・3・5・7日の価格です。すでにカードを持っていれば券代だけです。"
+        ],
+        [
+          "気候同行カードで空港鉄道は乗れますか？",
+          "短期券が使えるのはソウル区間の地下鉄とソウル市のバスです。2026年10月1日からは仁川空港の第1・第2ターミナルまで乗って降りることはできますが、そこから乗ることはできません。直通列車、GTX、新盆唐線、広域バスは対象外です。"
+        ],
+        [
+          "乗り換えはどう数えますか？",
+          "30分以内の乗り換えは無料で、地下鉄からバスへの乗り換えは1回です。だから有料タッチは訪れた場所の数より少なく、パスはそのタッチを丸ごと消します。"
+        ],
+        [
+          "2日の旅行でもパスは得ですか？",
+          "1日3回なら多くの場合得になりません。6回はT-moneyで9,300ウォン、2日券＋カード3,000ウォンは11,000ウォンです。パスが勝つのは1日4回程度から、または同じカードで2回目の旅行からです。"
+        ],
+        [
+          "パスの1日はいつまでですか？",
+          "終電まで、おおよそ翌朝4時までです。0時で切れません。短期券は前もって積めないので、使い始める日に積みます。"
+        ]
+      ],
+      "sources": [
+        [
+          "ソウル市 — 気候同行カードの券種と対象範囲",
+          "https://www.seoul.go.kr/"
+        ],
+        [
+          "ソウル交通公社 — 地下鉄運賃と乗り換え規則",
+          "https://www.seoulmetro.co.kr/"
+        ],
+        [
+          "AREX（空港鉄道）— 運賃",
+          "https://www.airportrailroad.com/train/normal/fare"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>地下鉄1回<strong>1,550ウォン</strong>として、1日券（5,000ウォン）は<strong>4回</strong>、3日券（10,000ウォン）は<strong>7回</strong>、5日券（15,000ウォン）は<strong>10回</strong>、7日券（20,000ウォン）は<strong>13回</strong>タッチすれば元が取れます。</p>\n<p>決めるのは行き先の数ではなく<strong>タッチする回数</strong>です。30分以内の乗り換えは無料なので、4か所まわる一日が2回のタッチになることも多く、1日2回なら1週間未満の旅行ではT-moneyが勝ちます。</p>\n<p><strong>3,000ウォン</strong>のカード代を足すと計算が変わります。1日3回・2日の旅行は、パスが11,000ウォン、T-moneyが9,300ウォンです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='basis'>比較の基準になる運賃</h2>\n<p>ソウル市内の運賃は均一なので比較は単純です。地下鉄はカードで<strong>1,550ウォン</strong>、市内バスは<strong>1,500ウォン</strong>、どちらも10kmまでを含みます。</p>\n<p>数え方が変わる規則が2つあります。</p>\n<ul>\n<li><strong>30分以内の乗り換えは無料</strong>で、地下鉄からバスへの乗り換えは1回として数えます。だから「1日の乗車回数」は訪れた場所の数より少なくなります。</li>\n<li><strong>パスの1日は終電まで</strong>、おおよそ翌朝4時までです。深夜0時で切れるわけではありません。</li>\n</ul>\n<p>パスはそのタッチを定額に置き換えるだけなので、問いは「自分の旅行に有料のタッチが何回あるか」だけです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='breakeven'>パス別の損益分岐</h2>\n<p>パス代を運賃で割って切り上げれば、損をしなくなるタッチ回数が出ます。1,550ウォンに対しては短い表になります。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>気候同行カード短期券、1回1,550ウォンでの損益分岐（2026年12月9日確認）</caption>\n<thead><tr><th scope='col'>券種</th><th scope='col' class='num'>価格</th><th scope='col' class='num'>1日あたり</th><th scope='col' class='num'>分岐タッチ数</th><th scope='col' class='num'>1日あたりの回数</th></tr></thead>\n<tbody>\n<tr><td>1日</td><td class='num'>₩5,000</td><td class='num'>₩5,000</td><td class='num'>4</td><td class='num'>4</td></tr>\n<tr><td>2日</td><td class='num'>₩8,000</td><td class='num'>₩4,000</td><td class='num'>6</td><td class='num'>3</td></tr>\n<tr><td>3日</td><td class='num'>₩10,000</td><td class='num'>₩3,333</td><td class='num'>7</td><td class='num'>2.3</td></tr>\n<tr><td>5日</td><td class='num'>₩15,000</td><td class='num'>₩3,000</td><td class='num'>10</td><td class='num'>2</td></tr>\n<tr><td>7日</td><td class='num'>₩20,000</td><td class='num'>₩2,857</td><td class='num'>13</td><td class='num'>1.9</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>カードをまだ持っていなければ本体代3,000ウォンが別にかかります。市内バス1,500ウォンなら分岐は最大でも1回ずれます。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='trips'>5つの旅程で計算する</h2>\n<p>平均ではなく算数です。各行は、その旅程でいちばん安いパス（カード代込み）と、同じ回数をT-moneyで払った場合を比べています。</p>\n<div class='table-wrap'><table class='data'>\n<caption>カード代込みのパスとT-moneyの比較（2026年12月9日確認）</caption>\n<thead><tr><th scope='col'>旅程</th><th scope='col' class='num'>タッチ</th><th scope='col' class='num'>T-money</th><th scope='col' class='num'>パス＋カード</th><th scope='col'>結果</th></tr></thead>\n<tbody>\n<tr><td>2日・1日3回</td><td class='num'>6</td><td class='num'>₩9,300</td><td class='num'>₩11,000</td><td>T-moneyが1,700ウォン安い</td></tr>\n<tr><td>3日・1日3回</td><td class='num'>9</td><td class='num'>₩13,950</td><td class='num'>₩13,000</td><td>パスが950ウォン安い</td></tr>\n<tr><td>3日・1日4回</td><td class='num'>12</td><td class='num'>₩18,600</td><td class='num'>₩13,000</td><td>パスが5,600ウォン安い</td></tr>\n<tr><td>4日・1日4回</td><td class='num'>16</td><td class='num'>₩24,800</td><td class='num'>₩18,000</td><td>パスが6,800ウォン安い</td></tr>\n<tr><td>7日・1日3回</td><td class='num'>21</td><td class='num'>₩32,550</td><td class='num'>₩23,000</td><td>パスが9,550ウォン安い</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>4日の行は5日券15,000ウォンで計算しています。3日券＋T-money1日は19,200ウォンなので、長い券のほうが安くて簡単です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='card-cost'>3,000ウォンのカードが答えを変える</h2>\n<p>パス代は最初の購入額の半分にすぎません。カード本体は<strong>3,000ウォン</strong>で一度だけかかり、これが短期旅行をT-money側に戻します。</p>\n<p>わかりやすいのは1日3回・2日の旅程です。6回のタッチはT-moneyで9,300ウォン、2日券＋カードは11,000ウォン。1日あたりではパスが安く見えるのに、カードが元を取る時間がないため負けます。</p>\n<p>カードを残せば次回は計算が良くなります（同じ6回が8,000ウォン対9,300ウォン）。ただし3日の旅行のために買って二度と使わないカードは、3,000ウォンのお土産です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='scope'>2026年10月1日に変わったこと</h2>\n<p><strong>2026年10月1日</strong>から、短期券が使えるのは<strong>ソウル区間の地下鉄とソウル市のバスだけ</strong>です。仁川空港の第1・第2ターミナルまで乗って降りることはできますが、そこから乗ることはできません。</p>\n<ul>\n<li><strong>対象外：</strong>新盆唐線、GTX、ソウル市外の地下鉄、広域バスと空港バス。</li>\n<li><strong>境界を越えて乗ると</strong>、係員が乗った駅からの全額運賃を請求します。</li>\n<li><strong>T-moneyは残す。</strong>空港鉄道、空港バス、京畿道や仁川への日帰りに必要です。</li>\n</ul>\n<p>住民が使う30日券を含む制度の全体は<a href='/ja/guides/climate-card-vs-tmoney/'>気候同行カードのガイド</a>にまとめました。この記事は判断の値段だけを扱います。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>30秒で決める</h2>\n<ul>\n<li><strong>数えるのはタッチ。</strong>1日2回なら1週間未満でパスは勝ちません。</li>\n<li><strong>1日に4回以上：</strong>5,000ウォンの1日券がカード代込みでも1,200ウォン得です。</li>\n<li><strong>3日以上で1日4回：</strong>3日券か5日券を買って、運賃のことは忘れてください。</li>\n<li><strong>途中で飛行機：</strong>空港の区間は別会計にして、T-moneyを残します。</li>\n</ul>\n{{CTA}}\n</section>"
+    },
+    "zh-tw": {
+      "short": "氣候同行卡回本點",
+      "kicker": "K-TripKit 部落格・金錢・退稅",
+      "h1": "氣候同行卡一日、三日、七日：刷幾次才回本",
+      "lead": "一日券5,000韓元，地鐵一趟1,550韓元，所以第4次刷卡就回本。但轉乘免費、卡片本體3,000韓元，這兩件事決定票券與T-money哪個便宜。",
+      "title": "氣候同行卡一、三、七日：刷卡次數回本點",
+      "headline": "氣候同行卡回本點：一、三、七日券各要刷幾次",
+      "description": "一日券5,000韓元、三日券10,000韓元、七日券20,000韓元，地鐵一趟1,550韓元，回本點是4、7、13次。含卡費3,000韓元的行程試算，以及2026年10月1日起的不適用範圍。12月9日確認。",
+      "summary": [
+        "一日券（5,000韓元）在第4次地鐵刷卡、三日券（10,000韓元）在第7次、七日券（20,000韓元）在第13次回本（每趟1,550韓元）。",
+        "卡片本體3,000韓元只付一次，所以兩天、每天三刷的旅行T-money是9,300韓元，票券是11,000韓元，T-money勝。",
+        "2026年10月1日起短期券只涵蓋首爾區間地鐵與首爾市公車；機場鐵路、GTX與市外路線請留一張T-money。"
+      ],
+      "keywords": [
+        "氣候同行卡",
+        "氣候同行卡 回本",
+        "首爾 交通票券",
+        "T-money 氣候同行卡",
+        "首爾 地鐵 票價"
+      ],
+      "cover_alt": "穿米色大衣的旅客把一張空白交通卡貼在首爾地鐵閘門感應器上，後方成排綠色閘門，晨光柔和",
+      "figure_alt": "氣候同行卡各票券回本刷卡次數長條圖：一日4次、二日6次、三日7次、五日10次、七日13次",
+      "figure_caption": "以每趟1,550韓元（首爾市公車1,500韓元）計算的回本刷卡次數，2026年12月9日確認。",
+      "figure": {
+        "unit": "次",
+        "bars": [
+          {
+            "label": "一日券",
+            "text": "4次",
+            "value": 4,
+            "note": "5,000 ÷ 1,550"
+          },
+          {
+            "label": "二日券",
+            "text": "6次",
+            "value": 6,
+            "note": "8,000"
+          },
+          {
+            "label": "三日券",
+            "text": "7次",
+            "value": 7,
+            "note": "10,000"
+          },
+          {
+            "label": "五日券",
+            "text": "10次",
+            "value": 10,
+            "note": "15,000"
+          },
+          {
+            "label": "七日券",
+            "text": "13次",
+            "value": 13,
+            "note": "20,000",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 6,
+      "faq": [
+        [
+          "3,000韓元的卡片含在票價裡嗎？",
+          "沒有。短期券與卡片本體分開計價：卡片3,000韓元，票券依1、2、3、5、7日收費。已有卡片就只付票券的錢。"
+        ],
+        [
+          "氣候同行卡可以搭機場鐵路嗎？",
+          "短期券涵蓋首爾區間地鐵與首爾市公車。2026年10月1日起可以搭到仁川機場第一、第二航廈並在該站出站，但不能在該站進站；直達車、GTX、新盆唐線與廣域公車都不含。"
+        ],
+        [
+          "轉乘怎麼計算？",
+          "30分鐘內轉乘免費，地鐵轉公車算一趟，所以付費刷卡次數比造訪地點少，票券就是把這些刷卡全部抵掉。"
+        ],
+        [
+          "兩天旅行買票券划算嗎？",
+          "若每天三刷通常不划算：六次刷卡T-money是9,300韓元，二日券加3,000韓元卡片是11,000韓元。大約每天四刷起，或用同一張卡第二次旅行才勝出。"
+        ],
+        [
+          "票券的一天到什麼時候？",
+          "到末班車，大約隔天凌晨04:00，不是午夜。短期券不能預先加值，要在開始使用當天加值。"
+        ]
+      ],
+      "sources": [
+        [
+          "首爾市 — 氣候同行卡券種與適用範圍",
+          "https://www.seoul.go.kr/"
+        ],
+        [
+          "首爾交通公社 — 地鐵票價與轉乘規則",
+          "https://www.seoulmetro.co.kr/"
+        ],
+        [
+          "AREX（機場鐵路）— 票價",
+          "https://www.airportrailroad.com/train/normal/fare"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>以地鐵一趟<strong>1,550韓元</strong>計算，一日券（5,000韓元）在第<strong>4次</strong>刷卡、三日券（10,000韓元）在第<strong>7次</strong>、五日券（15,000韓元）在第<strong>10次</strong>、七日券（20,000韓元）在第<strong>13次</strong>回本。</p>\n<p>決定輸贏的不是去幾個地方，而是<strong>刷幾次卡</strong>。30分鐘內轉乘免費，所以一天跑四個點常常只刷兩次；一天兩刷的話，一週以內的旅行是T-money划算。</p>\n<p>再加上<strong>3,000韓元</strong>的卡費，算法又變了：兩天、每天三刷的旅行，票券11,000韓元，T-money 9,300韓元。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='basis'>比較所依據的票價</h2>\n<p>首爾市內票價均一，所以比較很單純：地鐵刷卡<strong>1,550韓元</strong>、市內公車<strong>1,500韓元</strong>，都含前10公里。</p>\n<p>兩條規則會改變計算方式：</p>\n<ul>\n<li><strong>30分鐘內轉乘免費</strong>，地鐵轉公車算一趟。這就是「一天搭乘次數」比造訪地點少的原因。</li>\n<li><strong>票券的一天算到末班車</strong>，大約隔天凌晨04:00，不是午夜12點。</li>\n</ul>\n<p>票券只是把這些刷卡換成定額，所以問題只剩：這趟旅行有幾次付費刷卡。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='breakeven'>各票券的回本點</h2>\n<p>把票價除以單趟運費再無條件進位，就是不再虧錢的刷卡次數。以1,550韓元計算，結果是一張很短的清單。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>氣候同行卡短期券，以每趟1,550韓元計算的回本點（2026年12月9日確認）</caption>\n<thead><tr><th scope='col'>票券</th><th scope='col' class='num'>價格</th><th scope='col' class='num'>每日</th><th scope='col' class='num'>回本刷次</th><th scope='col' class='num'>每日刷次</th></tr></thead>\n<tbody>\n<tr><td>一日</td><td class='num'>₩5,000</td><td class='num'>₩5,000</td><td class='num'>4</td><td class='num'>4</td></tr>\n<tr><td>二日</td><td class='num'>₩8,000</td><td class='num'>₩4,000</td><td class='num'>6</td><td class='num'>3</td></tr>\n<tr><td>三日</td><td class='num'>₩10,000</td><td class='num'>₩3,333</td><td class='num'>7</td><td class='num'>2.3</td></tr>\n<tr><td>五日</td><td class='num'>₩15,000</td><td class='num'>₩3,000</td><td class='num'>10</td><td class='num'>2</td></tr>\n<tr><td>七日</td><td class='num'>₩20,000</td><td class='num'>₩2,857</td><td class='num'>13</td><td class='num'>1.9</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>若還沒有卡片，本體另計3,000韓元。搭首爾市公車1,500韓元時，回本點最多差一次。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='trips'>五種行程，直接算</h2>\n<p>這是算術，不是平均值。每一列都用該行程最便宜的票券（含卡費）與同樣刷次數的T-money相比。</p>\n<div class='table-wrap'><table class='data'>\n<caption>含卡費的票券與T-money比較（2026年12月9日確認）</caption>\n<thead><tr><th scope='col'>行程</th><th scope='col' class='num'>刷次</th><th scope='col' class='num'>T-money</th><th scope='col' class='num'>票券＋卡</th><th scope='col'>結果</th></tr></thead>\n<tbody>\n<tr><td>二天、每天三刷</td><td class='num'>6</td><td class='num'>₩9,300</td><td class='num'>₩11,000</td><td>T-money省1,700韓元</td></tr>\n<tr><td>三天、每天三刷</td><td class='num'>9</td><td class='num'>₩13,950</td><td class='num'>₩13,000</td><td>票券省950韓元</td></tr>\n<tr><td>三天、每天四刷</td><td class='num'>12</td><td class='num'>₩18,600</td><td class='num'>₩13,000</td><td>票券省5,600韓元</td></tr>\n<tr><td>四天、每天四刷</td><td class='num'>16</td><td class='num'>₩24,800</td><td class='num'>₩18,000</td><td>票券省6,800韓元</td></tr>\n<tr><td>七天、每天三刷</td><td class='num'>21</td><td class='num'>₩32,550</td><td class='num'>₩23,000</td><td>票券省9,550韓元</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>四天那一列用五日券15,000韓元計算；三日券加一天T-money是19,200韓元，所以長券更便宜也更簡單。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='card-cost'>3,000韓元的卡片改變答案</h2>\n<p>票價只是第一次購買的一半。卡片本體<strong>3,000韓元</strong>只付一次，而它正是把短程旅行推回T-money的原因。</p>\n<p>最清楚的例子是兩天、每天三刷：六次刷卡用T-money是9,300韓元，二日券加卡片是11,000韓元。票券的每日單價看起來更便宜，卻還是輸，因為卡片還沒時間回本。</p>\n<p>把卡片留著，下次的算法就好看多了（同樣六次是8,000對9,300），但為三天旅行買一張之後不再使用的卡，就是3,000韓元的紀念品。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='scope'>2026年10月1日改了什麼</h2>\n<p>自<strong>2026年10月1日</strong>起，短期券只涵蓋<strong>首爾區間地鐵與首爾市公車</strong>。可以搭到仁川機場第一、第二航廈並在該站出站，但不能在該站進站。</p>\n<ul>\n<li><strong>不涵蓋：</strong>新盆唐線、GTX、首爾市外地鐵、廣域巴士與機場巴士。</li>\n<li><strong>越過界線</strong>的話，站務人員會依你上車的站收取全額運費。</li>\n<li><strong>留一張T-money。</strong>機場鐵路、機場巴士、京畿道或仁川一日遊都還要用。</li>\n</ul>\n<p>包含居民30日券在內的完整規則在<a href='/zh-tw/guides/climate-card-vs-tmoney/'>氣候同行卡指南</a>；本文只把選擇的價格算清楚。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>30秒決定</h2>\n<ul>\n<li><strong>數刷卡，不數景點。</strong>一天兩刷、旅行不到一週，票券不會贏。</li>\n<li><strong>一天四刷以上：</strong>5,000韓元一日券含卡費在內還省1,200韓元。</li>\n<li><strong>三天以上、每天四刷：</strong>買三日或五日券，別再想票價。</li>\n<li><strong>中途搭飛機：</strong>機場那趟另外算，T-money留著。</li>\n</ul>\n{{CTA}}\n</section>"
+    },
+    "zh-cn": {
+      "short": "气候同行卡回本点",
+      "kicker": "K-TripKit 博客・金钱・退税",
+      "h1": "气候同行卡一日、三日、七日：刷几次才回本",
+      "lead": "一日券5,000韩元，地铁一趟1,550韩元，所以第4次刷卡就回本。但换乘免费、卡片本体3,000韩元，这两件事决定票券和T-money哪个便宜。",
+      "title": "气候同行卡一、三、七日：刷卡次数回本点",
+      "headline": "气候同行卡回本点：一、三、七日券各要刷几次",
+      "description": "一日券5,000韩元、三日券10,000韩元、七日券20,000韩元，地铁一趟1,550韩元，回本点是4、7、13次。含卡费3,000韩元的行程试算，以及2026年10月1日起的适用范围。12月9日确认。",
+      "summary": [
+        "一日券（5,000韩元）在第4次地铁刷卡、三日券（10,000韩元）在第7次、七日券（20,000韩元）在第13次回本（每趟1,550韩元）。",
+        "卡片本体3,000韩元只付一次，所以两天、每天三刷的旅行T-money是9,300韩元，票券是11,000韩元，T-money胜。",
+        "2026年10月1日起短期券只覆盖首尔区间地铁与首尔市公交；机场铁路、GTX和市外线路请留一张T-money。"
+      ],
+      "keywords": [
+        "气候同行卡",
+        "气候同行卡 回本",
+        "首尔 交通票券",
+        "T-money 气候同行卡",
+        "首尔 地铁 票价"
+      ],
+      "cover_alt": "穿米色大衣的旅客把一张空白交通卡贴在首尔地铁闸机感应器上，后方成排绿色闸机，晨光柔和",
+      "figure_alt": "气候同行卡各票券回本刷卡次数条形图：一日4次、二日6次、三日7次、五日10次、七日13次",
+      "figure_caption": "以每趟1,550韩元（首尔市公交1,500韩元）计算的回本刷卡次数，2026年12月9日确认。",
+      "figure": {
+        "unit": "次",
+        "bars": [
+          {
+            "label": "一日券",
+            "text": "4次",
+            "value": 4,
+            "note": "5,000 ÷ 1,550"
+          },
+          {
+            "label": "二日券",
+            "text": "6次",
+            "value": 6,
+            "note": "8,000"
+          },
+          {
+            "label": "三日券",
+            "text": "7次",
+            "value": 7,
+            "note": "10,000"
+          },
+          {
+            "label": "五日券",
+            "text": "10次",
+            "value": 10,
+            "note": "15,000"
+          },
+          {
+            "label": "七日券",
+            "text": "13次",
+            "value": 13,
+            "note": "20,000",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 6,
+      "faq": [
+        [
+          "3,000韩元的卡片含在票价里吗？",
+          "没有。短期券和卡片本体分开计价：卡片3,000韩元，票券按1、2、3、5、7日收费。已有卡片就只付票券的钱。"
+        ],
+        [
+          "气候同行卡可以坐机场铁路吗？",
+          "短期券覆盖首尔区间地铁与首尔市公交。2026年10月1日起可以坐到仁川机场第一、第二航站楼并在该站出站，但不能在该站进站；直达车、GTX、新盆唐线和广域公交都不含。"
+        ],
+        [
+          "换乘怎么计算？",
+          "30分钟内换乘免费，地铁换公交算一趟，所以付费刷卡次数比造访地点少，票券就是把这些刷卡全部抵掉。"
+        ],
+        [
+          "两天旅行买票券划算吗？",
+          "若每天三刷通常不划算：六次刷卡T-money是9,300韩元，二日券加3,000韩元卡片是11,000韩元。大约每天四刷起，或用同一张卡第二次旅行才胜出。"
+        ],
+        [
+          "票券的一天到什么时候？",
+          "到末班车，大约次日凌晨04:00，不是午夜。短期券不能预先充值，要在开始使用当天充值。"
+        ]
+      ],
+      "sources": [
+        [
+          "首尔市 — 气候同行卡券种与适用范围",
+          "https://www.seoul.go.kr/"
+        ],
+        [
+          "首尔交通公社 — 地铁票价与换乘规则",
+          "https://www.seoulmetro.co.kr/"
+        ],
+        [
+          "AREX（机场铁路）— 票价",
+          "https://www.airportrailroad.com/train/normal/fare"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>结论</h2>\n<p>以地铁一趟<strong>1,550韩元</strong>计算，一日券（5,000韩元）在第<strong>4次</strong>刷卡、三日券（10,000韩元）在第<strong>7次</strong>、五日券（15,000韩元）在第<strong>10次</strong>、七日券（20,000韩元）在第<strong>13次</strong>回本。</p>\n<p>决定输赢的不是去几个地方，而是<strong>刷几次卡</strong>。30分钟内换乘免费，所以一天跑四个点常常只刷两次；一天两刷的话，一周以内的旅行是T-money划算。</p>\n<p>再加上<strong>3,000韩元</strong>的卡费，算法又变了：两天、每天三刷的旅行，票券11,000韩元，T-money 9,300韩元。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='basis'>比较所依据的票价</h2>\n<p>首尔市内票价统一，所以比较很单纯：地铁刷卡<strong>1,550韩元</strong>、市内公交<strong>1,500韩元</strong>，都含前10公里。</p>\n<p>两条规则会改变计算方式：</p>\n<ul>\n<li><strong>30分钟内换乘免费</strong>，地铁换公交算一趟。这就是“一天乘坐次数”比造访地点少的原因。</li>\n<li><strong>票券的一天算到末班车</strong>，大约次日凌晨04:00，不是午夜12点。</li>\n</ul>\n<p>票券只是把这些刷卡换成定额，所以问题只剩：这趟旅行有几次付费刷卡。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='breakeven'>各票券的回本点</h2>\n<p>把票价除以单程运费再向上取整，就是不再亏钱的刷卡次数。以1,550韩元计算，结果是一张很短的清单。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>气候同行卡短期券，以每趟1,550韩元计算的回本点（2026年12月9日确认）</caption>\n<thead><tr><th scope='col'>票券</th><th scope='col' class='num'>价格</th><th scope='col' class='num'>每日</th><th scope='col' class='num'>回本刷次</th><th scope='col' class='num'>每日刷次</th></tr></thead>\n<tbody>\n<tr><td>一日</td><td class='num'>₩5,000</td><td class='num'>₩5,000</td><td class='num'>4</td><td class='num'>4</td></tr>\n<tr><td>二日</td><td class='num'>₩8,000</td><td class='num'>₩4,000</td><td class='num'>6</td><td class='num'>3</td></tr>\n<tr><td>三日</td><td class='num'>₩10,000</td><td class='num'>₩3,333</td><td class='num'>7</td><td class='num'>2.3</td></tr>\n<tr><td>五日</td><td class='num'>₩15,000</td><td class='num'>₩3,000</td><td class='num'>10</td><td class='num'>2</td></tr>\n<tr><td>七日</td><td class='num'>₩20,000</td><td class='num'>₩2,857</td><td class='num'>13</td><td class='num'>1.9</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>若还没有卡片，本体另计3,000韩元。坐首尔市公交1,500韩元时，回本点最多差一次。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='trips'>五种行程，直接算</h2>\n<p>这是算术，不是平均值。每一列都用该行程最便宜的票券（含卡费）与同样刷次数的T-money相比。</p>\n<div class='table-wrap'><table class='data'>\n<caption>含卡费的票券与T-money比较（2026年12月9日确认）</caption>\n<thead><tr><th scope='col'>行程</th><th scope='col' class='num'>刷次</th><th scope='col' class='num'>T-money</th><th scope='col' class='num'>票券＋卡</th><th scope='col'>结果</th></tr></thead>\n<tbody>\n<tr><td>二天、每天三刷</td><td class='num'>6</td><td class='num'>₩9,300</td><td class='num'>₩11,000</td><td>T-money省1,700韩元</td></tr>\n<tr><td>三天、每天三刷</td><td class='num'>9</td><td class='num'>₩13,950</td><td class='num'>₩13,000</td><td>票券省950韩元</td></tr>\n<tr><td>三天、每天四刷</td><td class='num'>12</td><td class='num'>₩18,600</td><td class='num'>₩13,000</td><td>票券省5,600韩元</td></tr>\n<tr><td>四天、每天四刷</td><td class='num'>16</td><td class='num'>₩24,800</td><td class='num'>₩18,000</td><td>票券省6,800韩元</td></tr>\n<tr><td>七天、每天三刷</td><td class='num'>21</td><td class='num'>₩32,550</td><td class='num'>₩23,000</td><td>票券省9,550韩元</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>四天那一列用五日券15,000韩元计算；三日券加一天T-money是19,200韩元，所以长券更便宜也更简单。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='card-cost'>3,000韩元的卡片改变答案</h2>\n<p>票价只是第一次购买的一半。卡片本体<strong>3,000韩元</strong>只付一次，而它正是把短程旅行推回T-money的原因。</p>\n<p>最清楚的例子是两天、每天三刷：六次刷卡用T-money是9,300韩元，二日券加卡片是11,000韩元。票券的每日单价看起来更便宜，却还是输，因为卡片还没时间回本。</p>\n<p>把卡片留着，下次的算法就好看多了（同样六次是8,000对9,300），但为三天旅行买一张之后不再使用的卡，就是3,000韩元的纪念品。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='scope'>2026年10月1日改了什么</h2>\n<p>自<strong>2026年10月1日</strong>起，短期券只覆盖<strong>首尔区间地铁与首尔市公交</strong>。可以坐到仁川机场第一、第二航站楼并在该站出站，但不能在该站进站。</p>\n<ul>\n<li><strong>不含：</strong>新盆唐线、GTX、首尔市外地铁、广域公交与机场公交。</li>\n<li><strong>越过边界</strong>的话，站务人员会按你上车的站收取全额运费。</li>\n<li><strong>留一张T-money。</strong>机场铁路、机场公交、京畿道或仁川一日游都还要用。</li>\n</ul>\n<p>包含居民30日券在内的完整规则在<a href='/zh-cn/guides/climate-card-vs-tmoney/'>气候同行卡指南</a>；本文只把选择的价钱算清楚。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>30秒决定</h2>\n<ul>\n<li><strong>数刷卡，不数景点。</strong>一天两刷、旅行不到一周，票券不会赢。</li>\n<li><strong>一天四刷以上：</strong>5,000韩元一日券含卡费在内还省1,200韩元。</li>\n<li><strong>三天以上、每天四刷：</strong>买三日或五日券，别再想票价。</li>\n<li><strong>中途坐飞机：</strong>机场那趟另外算，T-money留着。</li>\n</ul>\n{{CTA}}\n</section>"
+    },
+    "ko": {
+      "short": "기후동행카드 본전",
+      "kicker": "K-TripKit 블로그 · 결제·환급",
+      "h1": "기후동행카드 1·3·7일, 몇 번 타야 본전인가",
+      "lead": "1일권은 5,000원, 지하철은 한 번 1,550원입니다. 그래서 네 번 찍으면 본전을 넘습니다. 다만 30분 안 환승은 무료이고 카드값은 3,000원. 이 두 가지가 패스와 T-money 중 무엇이 싼지를 가릅니다.",
+      "title": "기후동행카드 1·3·7일, 탑승 횟수 본전 계산",
+      "headline": "기후동행카드 본전: 1·3·7일권에 필요한 탑승 횟수",
+      "description": "1일권 5,000원, 3일권 10,000원, 7일권 20,000원, 지하철 한 번 1,550원. 본전은 4·7·13회. 여행별 계산과 카드값 3,000원, 2026년 10월 1일부터의 제외 범위까지. 12월 9일 확인.",
+      "summary": [
+        "1일권(5,000원)은 지하철 4회, 3일권(10,000원)은 7회, 7일권(20,000원)은 13회에서 본전입니다. 기준은 1회 1,550원입니다.",
+        "카드값 3,000원은 한 번만 듭니다. 그래서 이틀에 하루 세 번 타는 여행은 T-money 9,300원, 패스 11,000원으로 T-money가 이깁니다.",
+        "2026년 10월 1일부터 단기권은 서울 구간 지하철과 서울시 면허 버스만 덮습니다. 공항철도·GTX·시외는 T-money를 남겨 두세요."
+      ],
+      "keywords": [
+        "기후동행카드",
+        "기후동행카드 본전",
+        "서울 교통 패스",
+        "T-money 기후동행카드",
+        "서울 지하철 요금"
+      ],
+      "cover_alt": "베이지색 코트를 입은 여행자가 서울 지하철 개찰구 단말기에 무지 교통카드를 대고 있다. 뒤로 초록색 개찰구가 늘어서고 아침 빛이 든다",
+      "figure_alt": "기후동행카드 권종별 본전 탑승 횟수 막대 차트: 1일 4회, 2일 6회, 3일 7회, 5일 10회, 7일 13회",
+      "figure_caption": "1회 1,550원(서울 시내버스 1,500원) 기준 본전 탑승 횟수, 2026년 12월 9일 확인.",
+      "figure": {
+        "unit": "회",
+        "bars": [
+          {
+            "label": "1일권",
+            "text": "4회",
+            "value": 4,
+            "note": "5,000 ÷ 1,550"
+          },
+          {
+            "label": "2일권",
+            "text": "6회",
+            "value": 6,
+            "note": "8,000"
+          },
+          {
+            "label": "3일권",
+            "text": "7회",
+            "value": 7,
+            "note": "10,000"
+          },
+          {
+            "label": "5일권",
+            "text": "10회",
+            "value": 10,
+            "note": "15,000"
+          },
+          {
+            "label": "7일권",
+            "text": "13회",
+            "value": 13,
+            "note": "20,000",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 6,
+      "faq": [
+        [
+          "카드값 3,000원도 권 가격에 포함인가요?",
+          "아닙니다. 단기권과 카드 본체는 따로입니다. 카드가 3,000원이고, 권은 1·2·3·5·7일 가격입니다. 이미 카드가 있으면 권 값만 냅니다."
+        ],
+        [
+          "기후동행카드로 공항철도를 탈 수 있나요?",
+          "단기권은 서울 구간 지하철과 서울시 면허 버스를 덮습니다. 2026년 10월 1일부터 인천공항 제1·2터미널까지 타고 내릴 수는 있지만 그 역에서 탈 수는 없고, 직통열차·GTX·신분당선·광역버스는 제외입니다."
+        ],
+        [
+          "환승은 어떻게 세나요?",
+          "30분 안 환승은 무료이고 지하철에서 버스로 갈아타는 것은 한 번입니다. 그래서 유료 탑승이 다녀온 곳보다 적고, 패스는 그 탑승을 통째로 없앱니다."
+        ],
+        [
+          "이틀 여행에도 패스가 이득인가요?",
+          "하루 세 번이면 대개 아닙니다. 여섯 번은 T-money로 9,300원이고, 2일권에 카드 3,000원을 더하면 11,000원입니다. 패스는 하루 네 번 정도부터, 또는 같은 카드로 두 번째 여행부터 이깁니다."
+        ],
+        [
+          "패스의 하루는 언제까지인가요?",
+          "막차까지, 대략 다음 날 새벽 4시까지입니다. 자정에 끊기지 않습니다. 단기권은 미리 충전할 수 없어 쓰기 시작하는 날 충전합니다."
+        ]
+      ],
+      "sources": [
+        [
+          "서울특별시 — 기후동행카드 권종과 적용 범위",
+          "https://www.seoul.go.kr/"
+        ],
+        [
+          "서울교통공사 — 지하철 운임과 환승 규칙",
+          "https://www.seoulmetro.co.kr/"
+        ],
+        [
+          "공항철도(AREX) — 운임",
+          "https://www.airportrailroad.com/train/normal/fare"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>결론</h2>\n<p>지하철 한 번이 <strong>1,550원</strong>일 때, 1일권(5,000원)은 <strong>4번째</strong> 탑승에서, 3일권(10,000원)은 <strong>7번째</strong>, 5일권(15,000원)은 <strong>10번째</strong>, 7일권(20,000원)은 <strong>13번째</strong>에서 본전을 넘습니다.</p>\n<p>결정하는 숫자는 가는 곳의 개수가 아니라 <strong>몇 번 찍는지</strong>입니다. 30분 안의 환승은 무료라 네 곳을 도는 하루가 두 번 찍기로 끝나기도 하고, 하루 두 번이라면 일주일이 안 되는 여행에서는 T-money가 이깁니다.</p>\n<p>여기에 카드값 <strong>3,000원</strong>을 한 번 더하면 계산이 또 바뀝니다. 이틀에 하루 세 번씩 타는 여행은 패스가 11,000원, T-money가 9,300원입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='basis'>비교의 기준이 되는 요금</h2>\n<p>서울 시내 요금은 균일해서 비교가 단순합니다. 지하철은 카드로 <strong>1,550원</strong>, 시내버스는 <strong>1,500원</strong>이고 둘 다 10km까지 포함입니다.</p>\n<p>계산을 바꾸는 규칙이 두 가지 있습니다.</p>\n<ul>\n<li><strong>30분 안의 환승은 무료</strong>이고, 지하철에서 버스로 갈아타는 것은 한 번으로 칩니다. '하루 탑승 횟수'가 다녀온 곳의 수보다 적은 이유입니다.</li>\n<li><strong>패스의 하루는 막차까지</strong>입니다. 대략 다음 날 새벽 4시이고, 자정에 끊기지 않습니다.</li>\n</ul>\n<p>패스는 그 탑승을 정액으로 바꿀 뿐이니, 남는 질문은 '이 여행에 유료 탑승이 몇 번 있는가' 하나입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='breakeven'>패스별 본전</h2>\n<p>패스 가격을 요금으로 나눠 올림하면 손해를 보지 않는 탑승 횟수가 나옵니다. 1,550원 기준으로는 짧은 표가 됩니다.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>기후동행카드 단기권, 1회 1,550원 기준 본전 (2026년 12월 9일 확인)</caption>\n<thead><tr><th scope='col'>권종</th><th scope='col' class='num'>가격</th><th scope='col' class='num'>하루</th><th scope='col' class='num'>본전 탑승</th><th scope='col' class='num'>하루 탑승</th></tr></thead>\n<tbody>\n<tr><td>1일</td><td class='num'>₩5,000</td><td class='num'>₩5,000</td><td class='num'>4</td><td class='num'>4</td></tr>\n<tr><td>2일</td><td class='num'>₩8,000</td><td class='num'>₩4,000</td><td class='num'>6</td><td class='num'>3</td></tr>\n<tr><td>3일</td><td class='num'>₩10,000</td><td class='num'>₩3,333</td><td class='num'>7</td><td class='num'>2.3</td></tr>\n<tr><td>5일</td><td class='num'>₩15,000</td><td class='num'>₩3,000</td><td class='num'>10</td><td class='num'>2</td></tr>\n<tr><td>7일</td><td class='num'>₩20,000</td><td class='num'>₩2,857</td><td class='num'>13</td><td class='num'>1.9</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>카드가 없으면 본체 3,000원이 따로 듭니다. 서울 시내버스 1,500원이면 본전은 최대 한 번 차이입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='trips'>다섯 가지 여행으로 계산</h2>\n<p>평균이 아니라 산수입니다. 각 줄은 그 여행에 가장 싼 패스(카드값 포함)와 같은 횟수를 T-money로 낸 경우를 비교합니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>카드값 포함 패스와 T-money 비교 (2026년 12월 9일 확인)</caption>\n<thead><tr><th scope='col'>여행</th><th scope='col' class='num'>탑승</th><th scope='col' class='num'>T-money</th><th scope='col' class='num'>패스＋카드</th><th scope='col'>결과</th></tr></thead>\n<tbody>\n<tr><td>2일·하루 3회</td><td class='num'>6</td><td class='num'>₩9,300</td><td class='num'>₩11,000</td><td>T-money가 1,700원 저렴</td></tr>\n<tr><td>3일·하루 3회</td><td class='num'>9</td><td class='num'>₩13,950</td><td class='num'>₩13,000</td><td>패스가 950원 저렴</td></tr>\n<tr><td>3일·하루 4회</td><td class='num'>12</td><td class='num'>₩18,600</td><td class='num'>₩13,000</td><td>패스가 5,600원 저렴</td></tr>\n<tr><td>4일·하루 4회</td><td class='num'>16</td><td class='num'>₩24,800</td><td class='num'>₩18,000</td><td>패스가 6,800원 저렴</td></tr>\n<tr><td>7일·하루 3회</td><td class='num'>21</td><td class='num'>₩32,550</td><td class='num'>₩23,000</td><td>패스가 9,550원 저렴</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>4일 줄은 5일권 15,000원으로 계산했습니다. 3일권에 T-money 하루를 더하면 19,200원이라, 긴 권이 더 싸고 간단합니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='card-cost'>3,000원짜리 카드가 답을 바꾸는 곳</h2>\n<p>패스 가격은 첫 구매의 절반일 뿐입니다. 카드 본체가 <strong>3,000원</strong>이고 한 번만 들며, 이 값이 짧은 여행을 T-money 쪽으로 되돌립니다.</p>\n<p>가장 분명한 예는 이틀에 하루 세 번입니다. 여섯 번 탑승은 T-money로 9,300원이고, 2일권에 카드를 더하면 11,000원입니다. 하루 단가만 보면 패스가 싸 보이는데도 지는 이유는, 카드가 본전을 뽑을 시간이 없기 때문입니다.</p>\n<p>카드를 남겨 두면 다음 여행은 계산이 좋아집니다(같은 여섯 번이 8,000원 대 9,300원). 다만 사흘 쓰고 다시 쓰지 않을 카드는 3,000원짜리 기념품입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='scope'>2026년 10월 1일에 바뀐 것</h2>\n<p><strong>2026년 10월 1일</strong>부터 단기권이 덮는 범위는 <strong>서울 구간 지하철과 서울시 면허 버스</strong>뿐입니다. 인천공항 제1·2터미널까지 타고 내리는 것은 되지만, 그 역에서 타는 것은 안 됩니다.</p>\n<ul>\n<li><strong>제외:</strong> 신분당선, GTX, 서울 밖 지하철, 광역버스와 공항버스.</li>\n<li><strong>경계를 넘어 타면</strong> 역무원이 탄 역부터의 전액 운임을 받습니다.</li>\n<li><strong>T-money는 남겨 두세요.</strong> 공항철도, 공항버스, 경기도·인천 당일치기에 필요합니다.</li>\n</ul>\n<p>주민용 30일권까지 포함한 제도 전체는 <a href='/ko/guides/climate-card-vs-tmoney/'>기후동행카드 가이드</a>에 있고, 이 글은 선택의 값을 계산할 뿐입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>30초 만에 정하기</h2>\n<ul>\n<li><strong>세는 것은 탑승 횟수.</strong> 하루 두 번이면 일주일 미만 여행에서 패스는 이기지 못합니다.</li>\n<li><strong>하루 네 번 이상:</strong> 5,000원 1일권이 카드값을 넣어도 1,200원 남습니다.</li>\n<li><strong>사흘 이상에 하루 네 번:</strong> 3일권이나 5일권을 사고 요금은 잊으세요.</li>\n<li><strong>중간에 비행기:</strong> 공항 구간은 따로 계산하고 T-money를 남겨 두세요.</li>\n</ul>\n{{CTA}}\n</section>"
+    }
+  }
+}
