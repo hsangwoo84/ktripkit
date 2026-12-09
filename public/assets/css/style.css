@@ -487,9 +487,8 @@ body.is-sheet { overflow: hidden; }
 .foot-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 12px 0 0; }
 .foot-badges a { display: inline-flex; align-items: center; padding: 0; line-height: 0; border-radius: 8px; }
 .foot-badges a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
-.foot-badges img { display: block; height: auto; width: 165px; }
-.foot-badges .foot-badge-narrow img { width: 103px; }
-@media (max-width: 420px) { .foot-badges img { width: 140px; } .foot-badges .foot-badge-narrow img { width: 88px; } }
+.foot-badges img { display: block; width: auto; height: 34px; }
+@media (max-width: 420px) { .foot-badges img { height: 30px; } }
 .foot-h { font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin: 0 0 9px; }
 .foot-col { display: flex; flex-direction: column; gap: 6px; }
 .foot-col a { color: var(--body); text-decoration: none; font-size: 13px; }
