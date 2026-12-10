@@ -654,6 +654,7 @@ def tool_page(C: dict, lang: str, slug: str) -> str:
     {faq}
   </section>
   {related_block(C, lang, t['related'])}
+  {blog.tool_posts_html(lang, slug)}
   {source_list(C, t['sources'])}
   <p class="disclaimer">{e(C['common']['disclaimer'])}</p>
 </div>

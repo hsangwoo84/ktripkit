@@ -39,6 +39,8 @@ LABELS = {
     "summary": {"en": "In 3 lines", "ja": "3行まとめ", "zh-tw": "3 行總結", "zh-cn": "3 行总结", "ko": "3줄 요약"},
     "faq": {"en": "FAQ", "ja": "よくある質問", "zh-tw": "常見問題", "zh-cn": "常见问题", "ko": "자주 묻는 질문"},
     "next": {"en": "Read next", "ja": "次に読む", "zh-tw": "接著讀", "zh-cn": "接着读", "ko": "이어서 보기"},
+    "from_tool": {"en": "The guide behind this tool", "ja": "このツールの詳しい解説", "zh-tw": "這個工具的完整說明",
+                 "zh-cn": "这个工具的完整说明", "ko": "이 도구의 자세한 설명"},
     "home": {"en": "Home", "ja": "ホーム", "zh-tw": "首頁", "zh-cn": "首页", "ko": "홈"},
     "sources": {"en": "Sources", "ja": "出典", "zh-tw": "資料來源", "zh-cn": "资料来源", "ko": "출처"},
     "disclaimer": {
@@ -268,6 +270,29 @@ def sources_html(lang: str, entry: dict) -> str:
         f'<li><a href="{e(u)}" rel="noopener" target="_blank">{e(t)}<span class="ext" aria-hidden="true">↗</span></a></li>'
         for t, u in rows)
     return (f'<section class="sources-block"><h2>{e(L("sources", lang))}</h2><ul>{items}</ul></section>')
+
+
+def tool_posts_html(lang: str, tool_slug: str, posts: list[dict] | None = None, limit: int = 3) -> str:
+    """Reverse of the article CTA: the posts that send readers to this tool.
+
+    Tool pages had no way into the blog, so a visitor who just got a number out
+    of a calculator could not read the reasoning behind it, and the articles got
+    no internal links from the pages that already receive traffic.
+    """
+    copy = BLOG[lang]
+    rows = [p for p in (posts if posts is not None else published())
+            if tool_slug in (p.get("cta") or [])]
+    if not rows:
+        return ""
+    items = "".join(
+        f'<li><a href="{post_path(lang, p["slug"])}" data-tool-post="{p["slug"]}">'
+        f'<b>{e(p["langs"][lang]["short"])}</b>'
+        f'<span>{e(p["langs"][lang]["summary"][0])}</span>'
+        f'<span class="tool-blog-meta">{e(CATEGORIES[p["category"]][lang])}'
+        f' · {read_minutes(p["langs"][lang])} {e(copy["read"])}</span></a></li>'
+        for p in rows[:limit])
+    return (f'<section class="related tool-blog"><h2>{e(L("from_tool", lang))}</h2>'
+            f'<ul class="tool-blog-list">{items}</ul></section>')
 
 
 def related_html(lang: str, slug: str, category: str, posts: list[dict]) -> str:

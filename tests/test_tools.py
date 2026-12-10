@@ -405,6 +405,27 @@ check(f"{data.SUBWAY_FARE * 2 + PRICES['coffee'] + PRICES['convenience_lunch']:,
 check(sum(1 for p in POSTS.values() if p.get("featured")) == 1,
       "blog: more than one featured post")
 
+# Every tool page links back to the posts whose CTA sends readers to it, in all
+# five languages. This is the tool → blog hop that the articles alone lacked.
+sys.path.insert(0, str(ROOT / "tools"))
+import blog  # noqa: E402
+
+PUBLIC = ROOT / "public"
+TOOLS_WITH_POSTS: dict[str, list[str]] = {}
+for post in blog.published():
+    for tool in post.get("cta") or []:
+        TOOLS_WITH_POSTS.setdefault(tool, []).append(post["slug"])
+for tool, slugs in TOOLS_WITH_POSTS.items():
+    expected = slugs[:3]  # the tool page shows the three newest posts
+    for lang in ("en", "ja", "zh-tw", "zh-cn", "ko"):
+        page = PUBLIC / lang / "tools" / tool / "index.html"
+        check(page.exists(), f"tool page missing: {lang}/tools/{tool}/")
+        if page.exists():
+            html_text = page.read_text(encoding="utf-8")
+            for slug in expected:
+                check(f'data-tool-post="{slug}"' in html_text,
+                      f"{lang}/tools/{tool}/ has no link to blog post {slug}")
+
 print(f"checks failed: {len(fails)}")
 for f in fails:
     print("  FAIL", f)

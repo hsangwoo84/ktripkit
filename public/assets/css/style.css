@@ -365,6 +365,12 @@ body.is-card { overflow: hidden; }
 .faq-block details p { margin: 9px 0 2px; color: var(--muted); font-size: 14.5px; }
 .related, .tool-cta, .sources-block { margin: 42px 0 0; }
 .related h2, .tool-cta h2, .sources-block h2 { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: 12px; font-weight: 700; }
+.tool-blog-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.tool-blog-list a { display: grid; gap: 3px; padding: 12px 14px; border: 1px solid var(--border); border-radius: 10px; background: #fff; text-decoration: none; color: var(--ink); }
+.tool-blog-list a:hover { border-color: var(--border-2); }
+.tool-blog-list b { font-size: 14.5px; line-height: 1.35; letter-spacing: -.01em; }
+.tool-blog-list span { font-size: 13px; color: var(--muted); line-height: 1.45; }
+.tool-blog-list .tool-blog-meta { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .sources-block ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 5px; }
 .sources-block a { font-size: 13.5px; text-decoration: none; color: var(--body); }
 .sources-block a:hover { text-decoration: underline; color: var(--ink); }
