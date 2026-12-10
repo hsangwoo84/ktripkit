@@ -133,7 +133,40 @@ rules refuse the bare urllib user agent; it now sends the same
 
 - `functions/_middleware.js` — redirects `/` by `request.cf.country` unless the
   `ktk_lang` cookie is set. Crawlers always receive the language chooser.
+  It also 301s a bare section path to its `/en/` page (see below) and 301s
+  `www` to the apex.
 - `functions/api/feedback.js` — private feedback intake.
+
+### Bare paths without a language prefix (2026-12-10)
+
+Every real page lives under `/{lang}/…`, so `/blog/`, `/tools/tax-refund/` and
+similar links that lose the prefix used to answer **404**. The middleware now
+answers a **301** to the same path under `/en/` (the hreflang `x-default`
+language; the visitor can switch language from there).
+
+| Request | Answer |
+| --- | --- |
+| `/blog/`, `/blog` | `301 https://ktripkit.com/en/blog/` |
+| `/blog/<slug>/`, `/blog/<slug>` | `301 /en/blog/<slug>/` |
+| `/tools/`, `/tools/<slug>/` | `301 /en/tools/<slug>/` |
+| `/courses/`, `/guides/`, `/guides/<slug>/`, `/about/`, `/privacy/`, `/feedback/` | `301 /en/…` |
+
+Rules: GET and HEAD only (POST falls through), the query string is kept, a
+trailing slash is added for directory URLs but not for a path whose last
+segment has a file extension, and any other path (including every `/{lang}/…`
+URL and unknown paths) is passed to the asset server unchanged. Implemented in
+the middleware rather than in `_redirects` because Functions already run first
+on this project (`www` → apex proves it) and the middleware can normalise the
+trailing slash in a single hop.
+
+Check after a deploy:
+
+```bash
+curl -sIL https://ktripkit.com/blog/ | grep -Ei '^(HTTP|location)'   # 301 → /en/blog/ → 200
+curl -sIL https://ktripkit.com/tools/tax-refund/ | grep -Ei '^(HTTP|location)'
+curl -sIL https://ktripkit.com/en/blog/ | grep -Ei '^(HTTP|location)' # 200, untouched
+curl -sIL https://ktripkit.com/no-such-page/ | grep -Ei '^(HTTP|location)' # 404
+```
 
 Feedback storage resolution:
 
