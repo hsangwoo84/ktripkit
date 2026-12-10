@@ -1,9 +1,16 @@
 /**
- * K-TripKit — root language routing.
+ * K-TripKit — language routing at the edge.
  *
- * Only "/" is touched. Direct visits to /en/, /ja/, /ko/ ... are never redirected.
- * A manual language choice is stored in the `ktk_lang` cookie by the switcher.
- * Search and social crawlers always get the language chooser page.
+ * 1. www.ktripkit.com → 301 to the apex domain, same path.
+ * 2. A language-neutral path (/blog/, /tools/tax-refund/ …) → 301 to the same
+ *    page under /en/. Every real page exists only under a language prefix, so
+ *    these bare paths are what shared links, truncated URLs and copied links
+ *    land on; without this they answered 404. English is the canonical
+ *    fallback (hreflang x-default), and the visitor can switch language there.
+ * 3. "/" alone is language-picked (cookie → country → English) with a 302.
+ *    Direct visits to /en/, /ja/, /ko/ ... are never redirected.
+ *    A manual language choice is stored in the `ktk_lang` cookie by the switcher.
+ *    Search and social crawlers always get the language chooser page.
  */
 const LANGS = new Set(['en', 'ja', 'zh-tw', 'zh-cn', 'ko']);
 const BY_COUNTRY = {
@@ -16,6 +23,9 @@ const BY_COUNTRY = {
 };
 const BOT = /bot|crawler|spider|crawling|bingpreview|google-inspectiontool|facebookexternalhit|slurp|yeti|daum|kakaotalk-scrap|twitterbot|linkedinbot|embedly|pinterest|applebot|petalbot|bytespider/i;
 
+// Sections that exist only as /{lang}/{section}/… — never at the site root.
+const SECTION = new Set(['blog', 'tools', 'courses', 'guides', 'about', 'privacy', 'feedback']);
+
 export async function onRequest(context) {
   const { request, next } = context;
   const url = new URL(request.url);
@@ -27,8 +37,23 @@ export async function onRequest(context) {
     return Response.redirect(dest.toString(), 301);
   }
 
-  if (url.pathname !== '/') return next();
-  if (request.method !== 'GET' && request.method !== 'HEAD') return next();
+  const method = request.method;
+  const readable = method === 'GET' || method === 'HEAD';
+
+  // Bare section paths: /blog/ → /en/blog/ (301, query string kept).
+  if (readable) {
+    const first = url.pathname.split('/')[1] || '';
+    if (SECTION.has(first)) {
+      let path = `/en${url.pathname}`;
+      const last = path.split('/').pop();
+      if (!path.endsWith('/') && !last.includes('.')) path += '/';
+      const dest = new URL(url.toString());
+      dest.pathname = path;
+      return Response.redirect(dest.toString(), 301);
+    }
+  }
+
+  if (url.pathname !== '/' || !readable) return next();
 
   const ua = request.headers.get('user-agent') || '';
   if (BOT.test(ua)) return next();
