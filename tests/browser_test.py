@@ -204,7 +204,15 @@ def main() -> int:
              "/ja/blog/climate-card-1-3-7-day-breakeven-2026/",
              "/zh-tw/blog/myeongdong-vs-hongdae-where-to-stay-2026/",
              "/zh-cn/blog/jamsil-indoor-stadium-concert-guide-2026/",
-             "/ko/blog/jamsil-indoor-stadium-concert-guide-2026/"]
+             "/ko/blog/jamsil-indoor-stadium-concert-guide-2026/",
+             "/en/blog/korea-t-money-card-where-to-buy-2026/",
+             "/ko/blog/korea-t-money-card-where-to-buy-2026/",
+             "/en/blog/korea-tax-refund-gimpo-vs-incheon-2026/",
+             "/ja/blog/korea-tax-refund-gimpo-vs-incheon-2026/",
+             "/en/blog/inspire-arena-incheon-concert-transfer-2026/",
+             "/zh-tw/blog/inspire-arena-incheon-concert-transfer-2026/",
+             "/en/blog/seoul-cafe-study-spots-seongsu-2026/",
+             "/zh-cn/blog/seoul-cafe-study-spots-seongsu-2026/"]
     with sync_playwright() as p:
         browser = p.chromium.launch(args=["--no-sandbox"])
         for width, height in ((1280, 900), (390, 844)):

@@ -6,7 +6,7 @@
     "Rotate categories: never three posts in the same category in a row.",
     "Every schema field below is required: slug, category, priority, intent, query, tool, angle."
   ],
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "queue": [
     {
       "slug": "gimpo-airport-to-seoul-arrival-guide-2026",
@@ -44,7 +44,8 @@
       "intent": "Refund logistics",
       "query": "tax refund at gimpo airport korea",
       "tool": "tax-refund",
-      "angle": "Which airports and downtown counters handle which receipt sizes; the 6,000,000 downtown cap and the 75,000 customs threshold."
+      "angle": "Which airports and downtown counters handle which receipt sizes; the 6,000,000 downtown cap and the 75,000 customs threshold.",
+      "published": "2026-12-10"
     },
     {
       "slug": "olive-young-vs-lotte-duty-free-prices-2026",
@@ -62,7 +63,8 @@
       "intent": "Neighbourhood guide",
       "query": "seongsu cafe street seoul guide",
       "tool": "live-korea",
-      "angle": "A route through Seongsu with the day's cost in coffee and subway fares; link to the food course."
+      "angle": "A route through Seongsu with the day's cost in coffee and subway fares; link to the food course.",
+      "published": "2026-12-10"
     },
     {
       "slug": "korea-convenience-store-breakfast-2026",
@@ -90,7 +92,8 @@
       "intent": "Venue guide",
       "query": "inspire arena how to get there from seoul",
       "tool": "concert-venues",
-      "angle": "AREX Cargo Terminal shuttle, the 23:32 last Seoul-bound train from T2 and the 70,000–90,000 won taxi fallback."
+      "angle": "AREX Cargo Terminal shuttle, the 23:32 last Seoul-bound train from T2 and the 70,000–90,000 won taxi fallback.",
+      "published": "2026-12-10"
     },
     {
       "slug": "korea-t-money-card-where-to-buy-2026",
@@ -99,7 +102,8 @@
       "intent": "First-hour logistics",
       "query": "where to buy t-money card seoul airport",
       "tool": "transit-card",
-      "angle": "Card price (3,000), where to top up, and what happens if you only have a foreign card."
+      "angle": "Card price (3,000), where to top up, and what happens if you only have a foreign card.",
+      "published": "2026-12-10"
     },
     {
       "slug": "seoul-taxi-app-foreign-card-2026",

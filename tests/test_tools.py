@@ -358,6 +358,49 @@ for area, (minutes, _t) in J["routes"].items():
     check(f"{minutes} min" in JAMSIL, f"jamsil post: route to {area} ({minutes} min) missing")
 check(f"{data.TAXI_CITIES['seoul']['base']:,}" in JAMSIL, "jamsil post: taxi base drifted")
 
+# T-money post: card price, fares and the single-use surcharge come from data.py.
+TMONEY = POSTS["korea-t-money-card-where-to-buy-2026"]["langs"]["en"]["body"]
+check(f"{data.TMONEY_CARD_PRICE:,}" in TMONEY, "t-money post: card price drifted")
+check(f"{data.SUBWAY_FARE:,}" in TMONEY, "t-money post: subway fare drifted")
+check(f"{data.SUBWAY_FARE + 100:,}" in TMONEY, "t-money post: single-use fare drifted")
+check(f"{data.BUS_FARE:,}" in TMONEY, "t-money post: bus fare drifted")
+check("90,000" in TMONEY and "500,000" in TMONEY, "t-money post: top-up limits drifted")
+check(f"{data.AREX_T1_SEOUL:,}" in TMONEY, "t-money post: AREX T1 fare drifted")
+check(f"{data.AREX_T2_SEOUL:,}" in TMONEY, "t-money post: AREX T2 fare drifted")
+check(f"{data.AREX_EXPRESS:,}" in TMONEY, "t-money post: express fare drifted")
+
+# Refund post: the caps and the customs threshold come from data.py.
+REFUND2 = POSTS["korea-tax-refund-gimpo-vs-incheon-2026"]["langs"]["en"]["body"]
+check(f"{data.REFUND_MIN:,}" in REFUND2, "refund post: minimum receipt drifted")
+check(f"{data.INSTANT_MAX_RECEIPT:,}" in REFUND2, "refund post: instant cap drifted")
+check(f"{data.INSTANT_MAX_TRIP:,}" in REFUND2, "refund post: trip cap drifted")
+check(f"{data.DOWNTOWN_MAX_RECEIPT:,}" in REFUND2, "refund post: downtown cap drifted")
+check(f"{data.CUSTOMS_CHECK_REFUND:,}" in REFUND2, "refund post: customs threshold drifted")
+for amount in (100_000, 300_000, 1_000_000):
+    check(f"{refund_for(amount):,}" in REFUND2, f"refund post: {amount:,} refund missing")
+
+# Inspire Arena: last departures and the venue routes come from data.py.
+INSPIRE = POSTS["inspire-arena-incheon-concert-transfer-2026"]["langs"]["en"]["body"]
+check(data.AREX_LAST["T2"] in INSPIRE, "inspire post: AREX T2 last train drifted")
+check(data.AREX_LAST["T1"] in INSPIRE, "inspire post: AREX T1 last train drifted")
+check(data.AREX_EXPRESS_LAST in INSPIRE, "inspire post: express last train drifted")
+I = {v["id"]: v for v in data.VENUES}["inspire"]
+check("23:30" in INSPIRE, "inspire post: shuttle last departure drifted")
+for area, (minutes, _t) in I["routes"].items():
+    check(f"{minutes} min" in INSPIRE or f"{minutes} minutes" in INSPIRE,
+          f"inspire post: route to {area} ({minutes} min) missing")
+check("70,000" in INSPIRE and "90,000" in INSPIRE, "inspire post: taxi range drifted")
+
+# Seongsu post: fares and shelf prices come from data.py.
+SEONG = POSTS["seoul-cafe-study-spots-seongsu-2026"]["langs"]["en"]["body"]
+PRICES = {p["key"]: p["won"] for p in data.SHOP_PRICES}
+check(f"{data.SUBWAY_FARE:,}" in SEONG, "seongsu post: subway fare drifted")
+check(f"{data.SUBWAY_FARE * 2:,}" in SEONG, "seongsu post: return fare drifted")
+check(f"{PRICES['coffee']:,}" in SEONG, "seongsu post: coffee price drifted")
+check(f"{PRICES['convenience_lunch']:,}" in SEONG, "seongsu post: lunch price drifted")
+check(f"{data.SUBWAY_FARE * 2 + PRICES['coffee'] + PRICES['convenience_lunch']:,}" in SEONG,
+      "seongsu post: half-day total drifted")
+
 # the hub must feature exactly one post
 check(sum(1 for p in POSTS.values() if p.get("featured")) == 1,
       "blog: more than one featured post")

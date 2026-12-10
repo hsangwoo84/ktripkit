@@ -1,0 +1,523 @@
+{
+  "slug": "korea-t-money-card-where-to-buy-2026",
+  "category": "transit",
+  "publish": "2026-12-10",
+  "updated": "2026-12-10",
+  "order": 54,
+  "cta": [
+    "transit-card",
+    "airport-transfer"
+  ],
+  "langs": {
+    "en": {
+      "short": "T-money: buy, load, refund",
+      "kicker": "K-TripKit Blog · Airport & transit",
+      "h1": "T-money card: where to buy it, how to load it, and what you get back at the end",
+      "lead": "About ₩3,000 for the card, cash top-ups of ₩1,000 to ₩90,000, a ₩500 fee when you cash out — and a ₩100 surcharge on every single-use ticket that decides whether the card is worth it. Here is the whole loop, including the transfer discount almost nobody claims.",
+      "title": "T-money card: where to buy, how to load, how to refund",
+      "headline": "T-money: where to buy it, what it costs, and the ₩500 you leave behind",
+      "description": "T-money is about ₩3,000 at convenience stores, including Incheon Airport. Cash top-ups run ₩1,000–90,000, the balance refunds minus ₩500, and the card pays for itself after 30 rides. Checked 10 Dec 2026.",
+      "summary": [
+        "A T-money card is about ₩3,000 at any convenience store, including inside Incheon Airport, and is loaded with cash in ₩1,000 steps, up to ₩90,000 at a time.",
+        "A single-use ticket costs ₩100 more per ride and holds a ₩500 deposit, so the card only pays for itself after 30 rides — a five-day trip, not a weekend.",
+        "Cashing out costs ₩500 and never returns the card price; small balances go back at a store counter, anything above ₩50,000 only at T-money Town in Seoul Station."
+      ],
+      "keywords": [
+        "t-money card where to buy",
+        "t-money top up",
+        "t-money refund",
+        "korea transit card",
+        "incheon airport t-money"
+      ],
+      "cover_alt": "A traveller tapping a small blue transit card on a subway gate in Seoul, a convenience store counter with card racks visible behind",
+      "figure_alt": "Bar chart of T-money numbers: card ₩3,000, one subway ride ₩1,550, one single-use ticket ₩1,650, refund fee ₩500, city bus ride ₩1,500",
+      "figure_caption": "The five numbers that decide a T-money purchase, checked 10 Dec 2026.",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "Card itself",
+            "text": "₩3,000",
+            "value": 3000,
+            "note": "once, not refunded"
+          },
+          {
+            "label": "One subway ride",
+            "text": "₩1,550",
+            "value": 1550,
+            "note": "card fare"
+          },
+          {
+            "label": "Single-use ticket",
+            "text": "₩1,650",
+            "value": 1650,
+            "note": "+₩100, plus ₩500 deposit"
+          },
+          {
+            "label": "City bus ride",
+            "text": "₩1,500",
+            "value": 1500,
+            "note": "card fare"
+          },
+          {
+            "label": "Refund fee",
+            "text": "₩500",
+            "value": 500,
+            "note": "when you cash out",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 6,
+      "faq": [
+        [
+          "Can I buy a T-money card at Incheon Airport?",
+          "Yes. The convenience stores in both terminals sell them, in the arrivals hall before you reach the train. You pay for the blank card and the credit together; a card with ₩20,000 loaded costs ₩23,000."
+        ],
+        [
+          "Is the ₩3,000 card price refunded when I leave?",
+          "No. Only the balance is refunded, and a ₩500 service fee is deducted from it. The card itself stays with you — keep it, or hand it to someone arriving after you."
+        ],
+        [
+          "Can I top up with a foreign credit card?",
+          "Plan on cash in Korean won. T-money's guide describes top-ups as cash in ₩1,000 units from ₩1,000 to ₩90,000, and the card-reading kiosks Seoul installed for foreign cards were for single tickets and the Climate Card, not T-money balances."
+        ],
+        [
+          "Can two people share one card?",
+          "No. One card, one passenger — the gate will not pass two people on a single tap. Children aged 6 to 12 and teenagers 13 to 18 pay less, but the card must be registered with a date of birth at a convenience store or station information centre first."
+        ],
+        [
+          "Where do I get a large balance back?",
+          "A convenience store counter refunds small balances, with each chain setting its own ceiling. Partial refunds of ₩10,000 to ₩50,000 in ₩10,000 units are handled at T-money Town and staffed station service centres; anything above ₩50,000 needs T-money Town at Seoul Station exit 10."
+        ]
+      ],
+      "sources": [
+        [
+          "T-money — foreigner guide (where to buy, top-up, refund, transfer discount)",
+          "https://pay.tmoney.co.kr/ncs/pct/ugd/ReadFrgnGd.dev"
+        ],
+        [
+          "Korea Tourism Organization — transportation cards for visitors",
+          "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140663"
+        ],
+        [
+          "AREX — all-stop fares and station table",
+          "https://www.airportrailroad.com/train/normal/fare"
+        ],
+        [
+          "Seoul Metro — fares and single-journey tickets",
+          "https://www.seoulmetro.co.kr/en/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer</h2>\n<p>A T-money card costs about <strong>₩3,000</strong> and is sold at convenience stores, including the branches inside Incheon Airport. Load it with cash in ₩1,000 steps — <strong>₩1,000 to ₩90,000</strong> per top-up, up to <strong>₩500,000</strong> on the card.</p>\n<p>A single-use ticket from the machine costs <strong>₩100 more</strong> per ride and ties up a <strong>₩500 deposit</strong> until you reach the exit gate. That makes the card's ₩3,000 price the break-even point at <strong>30 rides</strong> — roughly five days of six rides.</p>\n<p>When you leave, the balance comes back as cash minus a <strong>₩500 fee</strong>, and the card price does not. Below: where to buy one, why the station machine is not the place to buy, and the transfer discount almost nobody claims.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='where'>Where to buy one</h2>\n<p>The card is a physical product with a chip, and T-money lists its own sellers. The short version: a convenience store counter, not a ticket machine.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Where a T-money card is sold and topped up (T-money guide, checked 10 Dec 2026)</caption>\n<thead><tr><th scope='col'>Place</th><th scope='col'>Card</th><th scope='col'>Top-up</th><th scope='col'>Notes</th></tr></thead>\n<tbody>\n<tr><td>GS25, CU, 7-Eleven, Ministop, Story Way, emart24, 365PLUS</td><td>Yes</td><td>Yes</td><td>Airport branches in the arrivals hall sell them; you pay for the card and the credit in one go</td></tr>\n<tr><td>Subway station machines</td><td>No</td><td>Yes</td><td>T-money lists stations as top-up points only; the machine also issues single-use tickets</td></tr>\n<tr><td>Subway information centre (Lines 1–8)</td><td>Yes</td><td>Yes</td><td>The tourism organisation names these; not every station has a staffed centre</td></tr>\n<tr><td>T-money Town, Seoul Station exit 10</td><td>Yes</td><td>Yes</td><td>Seoul City Tower 1F — also the place for refunds above the store limit</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>The card is blank when you buy it, so the first transaction is the card plus however much you load. A new card with ₩20,000 of credit costs ₩23,000.</p>\n<p>Because the airport shops are inside the terminal, you can have a card before you reach the train platform — worth doing, since the gate queue moves faster than the machine queue after a landing.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cost'>What it costs against a paper ticket</h2>\n<p>Two numbers decide this: the ₩100 surcharge on a single-use ticket, and the ₩500 you hand over as a deposit for one.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>One base subway ride by payment method, checked 10 Dec 2026</caption>\n<thead><tr><th scope='col'>How you pay</th><th scope='col' class='num'>Ride</th><th scope='col'>Other money</th></tr></thead>\n<tbody>\n<tr><td>T-money card</td><td class='num'>₩1,550</td><td>₩3,000 for the card, once</td></tr>\n<tr><td>Single-use ticket</td><td class='num'>₩1,650</td><td>₩500 deposit, refunded at the exit gate</td></tr>\n<tr><td>1-day Climate Card</td><td class='num'>₩5,000</td><td>Unlimited Seoul subway and city bus rides that day</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>A city bus ride is ₩1,500. The single-use ticket is the same ticket machine that sells top-ups, and its deposit comes back only when you tap out at the destination.</p>\n<p>The arithmetic is unusually clean: ₩3,000 divided by the ₩100 gap is 30 rides. A five-day trip with six rides a day clears it; a weekend does not. The ₩500 refund fee at the end is worth five rides of that advantage, which is why locals keep the card and visitors should not buy one for a two-day stay.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='topup'>Topping up: cash, in ₩1,000 steps</h2>\n<p>Every top-up is cash in Korean won, in units of ₩1,000, from ₩1,000 to ₩90,000 at a time, and the balance on one card cannot pass ₩500,000. There is no top-up fee.</p>\n<p>You can do it at the convenience store counter or at a station machine with a card-reload function. What you cannot reliably do is load a plain T-money card with a foreign credit card: T-money's own guide is written for cash, and the newer card-reading kiosks in Seoul stations were introduced for single tickets and the Climate Card, not for T-money balances.</p>\n<p>Load once, generously. <strong>₩20,000</strong> is about twelve subway rides, or the airport train to Seoul Station plus three days of city travel.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='transfers'>The discount almost nobody claims</h2>\n<p>Tap the same card when you move from subway to bus, or bus to bus, and the second ride is discounted by ₩100 or more. You get up to <strong>four</strong> of these a day, as long as the transfer happens within <strong>30 minutes</strong> — within 60 minutes between 21:00 and 07:00. Buses on the same route do not count.</p>\n<p>This is the part a paper ticket cannot do. A trip that needs a bus at both ends is a single fare with a discount, not two separate ones, and it is the reason a card is worth carrying even if you mostly walk.</p>\n<p>The same card also pays for taxis and convenience stores, so a leftover balance does not go to waste on the last day.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='refund'>Getting the money back</h2>\n<p>Refund where you topped up: the counter pays the balance in cash, minus a <strong>₩500 service fee</strong>. The card price stays with the card — it is not refunded.</p>\n<p>Partial refunds are a separate, narrower service: ₩10,000 to ₩50,000, in ₩10,000 units, only at T-money Town and staffed subway service centres. Above ₩50,000, T-money Town at Seoul Station (exit 10, Seoul City Tower 1F) is the place to go.</p>\n<p>Convenience stores handle the small cases, but each chain sets its own ceiling, so ask at the counter before you plan the last hour of your trip around it. And cash out before the airport: a refund queue in front of a boarding gate is the wrong place to discover a limit.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='airport'>At the airport, on the way out</h2>\n<p>The all-stop airport train is tapped with the card like any subway: <strong>₩4,750</strong> from Terminal 1 to Seoul Station, <strong>₩5,350</strong> from Terminal 2. The express train is a separate <strong>₩13,000</strong> ticket with its own gate and seat reservation, so a T-money balance does not cover it.</p>\n<p>For a family, the practical order is: one card each, load enough for the airport ride plus the city days, and refund only what is left at the very end. Two people cannot pass one gate on a single tap.</p>\n{{CTA}}\n</section>"
+    },
+    "ja": {
+      "short": "T-moneyの買い方・チャージ・返金",
+      "kicker": "K-TripKit ブログ・交通・空港",
+      "h1": "T-moneyカード：どこで買うか、いくらかかるか、帰りに戻るお金",
+      "lead": "カード約3,000ウォン、現金チャージは1,000〜90,000ウォン、精算時の手数料500ウォン。そして1回用切符の100ウォン加価が、カードが得かどうかを決めます。ほとんど誰も使わない乗継割引まで含めて、全体の流れをまとめました。",
+      "title": "T-moneyカード：買う場所・チャージ・返金の手順",
+      "headline": "T-money：どこで買い、いくらかかり、最後に500ウォンを残す理由",
+      "description": "T-moneyは仁川空港を含むコンビニで約3,000ウォン。現金で1,000〜90,000ウォンをチャージし、残高は500ウォン手数料で返金。券売機で買えない理由、30回で回収できる計算、乗継割引まで。2026年12月10日確認。",
+      "summary": [
+        "T-moneyカードは仁川空港内を含むコンビニで約3,000ウォン。現金で1,000ウォン単位、1回1,000〜90,000ウォンをチャージします。",
+        "1回用切符は1回ごとに100ウォン高く500ウォンのデポジットが付くので、カード代3,000ウォンは30回乗ってようやく回収できます。",
+        "精算は500ウォンの手数料が引かれ、カード代は戻りません。少額はコンビニ、5万ウォン超はソウル駅のT-moneyタウンです。"
+      ],
+      "keywords": [
+        "T-money 買い方",
+        "T-money チャージ",
+        "T-money 返金",
+        "韓国 交通カード",
+        "仁川空港 T-money"
+      ],
+      "cover_alt": "ソウルの地下鉄改札で小さな青い交通カードをタッチする旅行者。背後にカードを並べたコンビニのカウンターが見える",
+      "figure_alt": "T-moneyの数字の棒グラフ：カード3,000、地下鉄1回1,550、1回用切符1,650、返金手数料500、市バス1,500ウォン",
+      "figure_caption": "T-moneyを買うかどうかを決める5つの数字（2026年12月10日確認）。",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "カード本体",
+            "text": "₩3,000",
+            "value": 3000,
+            "note": "一度だけ・返金なし"
+          },
+          {
+            "label": "地下鉄1回",
+            "text": "₩1,550",
+            "value": 1550,
+            "note": "カード運賃"
+          },
+          {
+            "label": "1回用切符",
+            "text": "₩1,650",
+            "value": 1650,
+            "note": "+100ウォン・デポジット500"
+          },
+          {
+            "label": "市バス1回",
+            "text": "₩1,500",
+            "value": 1500,
+            "note": "カード運賃"
+          },
+          {
+            "label": "返金手数料",
+            "text": "₩500",
+            "value": 500,
+            "note": "精算時",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 6,
+      "faq": [
+        [
+          "仁川空港でT-moneyカードは買えますか？",
+          "買えます。両ターミナルのコンビニで売っていて、到着ロビーから列車に乗る前に用意できます。空のカード代とチャージ分を一緒に払うので、2万ウォンを入れたカードは2万3,000ウォンです。"
+        ],
+        [
+          "帰るときカード代3,000ウォンは戻りますか？",
+          "戻りません。返金されるのは残高だけで、そこから500ウォンの手数料が引かれます。カードは手元に残るので、次に来る人に渡すこともできます。"
+        ],
+        [
+          "海外のクレジットカードでチャージできますか？",
+          "現金前提で考えてください。T-moneyの案内は韓国ウォン現金、1,000ウォン単位、1,000〜90,000ウォンです。ソウルの駅に増えたカード対応機は1回用切符と気候同行カード用で、T-money残高用ではありません。"
+        ],
+        [
+          "1枚のカードを2人で使えますか？",
+          "使えません。1人1枚で、1回のタッチで2人は通れません。6〜12歳と13〜18歳は運賃が安くなりますが、先にコンビニか駅案内センターで生年月日を登録する必要があります。"
+        ],
+        [
+          "高額の残高はどこで戻せますか？",
+          "コンビニのレジは少額に対応し、上限はチェーンごとに異なります。1万〜5万ウォンを1万ウォン単位で返す一部返金はT-moneyタウンと有人の駅サービスセンター、5万ウォン超はソウル駅10番出口のT-moneyタウンです。"
+        ]
+      ],
+      "sources": [
+        [
+          "T-money — 外国人向け利用案内（購入場所・チャージ・返金・乗継割引）",
+          "https://pay.tmoney.co.kr/ncs/pct/ugd/ReadFrgnGd.dev"
+        ],
+        [
+          "韓国観光公社 — 外国人向け交通カード案内",
+          "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140663"
+        ],
+        [
+          "AREX（空港鉄道）— 一般列車の運賃・駅間表",
+          "https://www.airportrailroad.com/train/normal/fare"
+        ],
+        [
+          "ソウル交通公社 — 運賃と1回用切符",
+          "https://www.seoulmetro.co.kr/en/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>T-moneyカードは約<strong>3,000ウォン</strong>。仁川空港内の店舗を含むコンビニで買えます。チャージは現金で1,000ウォン単位、1回<strong>1,000〜90,000ウォン</strong>、カード残高の上限は<strong>50万ウォン</strong>です。</p>\n<p>券売機の1回用切符は1回ごとに<strong>100ウォン高く</strong>、降車するまで<strong>500ウォンのデポジット</strong>が拘束されます。つまりカード代3,000ウォンは<strong>30回</strong>乗れば回収できます。1日6回なら5日間です。</p>\n<p>帰るときは残高が現金で戻り、<strong>500ウォン</strong>の手数料が引かれます。カード代は戻りません。以下では買う場所、券売機で買えない理由、そしてほとんど誰も使っていない乗継割引をまとめます。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='where'>どこで買うか</h2>\n<p>カードはチップ入りの実物で、T-moneyが販売店を公表しています。結論から言えば、券売機ではなくコンビニのカウンターです。</p>\n<div class='table-wrap'><table class='data'>\n<caption>T-moneyカードの販売・チャージ場所（T-money案内、2026年12月10日確認）</caption>\n<thead><tr><th scope='col'>場所</th><th scope='col'>カード</th><th scope='col'>チャージ</th><th scope='col'>メモ</th></tr></thead>\n<tbody>\n<tr><td>GS25、CU、セブンイレブン、ミニストップ、Story Way、emart24、365PLUS</td><td>可</td><td>可</td><td>空港の到着ロビーの店でも購入可。カード代とチャージを一度に支払う</td></tr>\n<tr><td>地下鉄駅の券売機</td><td>不可</td><td>可</td><td>T-moneyは駅をチャージ拠点として案内。券売機は1回用切符も発行</td></tr>\n<tr><td>地下鉄案内センター（1〜8号線）</td><td>可</td><td>可</td><td>観光公社の案内にある。有人の窓口がない駅もある</td></tr>\n<tr><td>T-moneyタウン（ソウル駅10番出口）</td><td>可</td><td>可</td><td>ソウルシティタワー1階。店舗上限を超える返金もここ</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>買った時点では残高ゼロです。最初の支払いはカード代＋チャージ分。2万ウォンを入れたカードは2万3,000ウォンです。</p>\n<p>空港の店はターミナル内にあるので、ホームに降りる前にカードを用意できます。着陸後の券売機の列より、コンビニのレジのほうが速いのが実際のところです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cost'>切符と比べるといくらか</h2>\n<p>決めるのは2つの数字です。1回用切符の<strong>100ウォン</strong>と、その切符に付く<strong>500ウォン</strong>のデポジット。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>基本運賃1回分の支払い方法別比較（2026年12月10日確認）</caption>\n<thead><tr><th scope='col'>支払い方</th><th scope='col' class='num'>1回</th><th scope='col'>その他の費用</th></tr></thead>\n<tbody>\n<tr><td>T-moneyカード</td><td class='num'>₩1,550</td><td>カード代3,000ウォン（一度だけ）</td></tr>\n<tr><td>1回用切符</td><td class='num'>₩1,650</td><td>デポジット500ウォン（降車駅で返却）</td></tr>\n<tr><td>1日券の気候同行カード</td><td class='num'>₩5,000</td><td>その日のソウル区間の地下鉄と市バスが乗り放題</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>市バスは1,500ウォンです。1回用切符はチャージと同じ券売機で買え、デポジットは降車駅の改札でしか戻りません。</p>\n<p>計算はきれいです。3,000ウォンを100ウォンで割ると30回。1日6回の5日間なら回収できますが、週末だけでは届きません。最後に払う500ウォンの手数料は、その優位5回分に当たります。地元の人がカードを持ち続け、2日滞在の旅行者にはすすめない理由がここにあります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='topup'>チャージは現金、1,000ウォン単位</h2>\n<p>チャージは韓国ウォンの現金のみ、1,000ウォン単位で1回1,000〜90,000ウォン、1枚の残高は50万ウォンまで。手数料はありません。</p>\n<p>コンビニのレジでも、カードチャージ機能のある駅の券売機でもできます。できないのは、海外発行のクレジットカードで普通のT-moneyカードにチャージすることです。T-moneyの案内は現金前提で、ソウルの駅に増えたカード対応機は1回用切符と気候同行カード用に導入されたもので、T-money残高用ではありません。</p>\n<p>一度にまとめて入れてください。<strong>2万ウォン</strong>で地下鉄12回分、あるいは空港鉄道でソウル駅まで行って市内を3日使う計算になります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='transfers'>ほとんど誰も使わない割引</h2>\n<p>同じカードで地下鉄からバス、バスからバスへ乗り継ぐと、2回目の運賃が<strong>100ウォン以上</strong>割引されます。1日<strong>4回</strong>まで、乗継時間は<strong>30分</strong>以内（21:00〜07:00は60分以内）。同じ路線のバス同士は対象外です。</p>\n<p>これは切符にはできないことです。行きも帰りもバスが必要な移動は、2回分の運賃ではなく割引込みの1回分になります。ほとんど歩く日でもカードを持つ価値がある理由です。</p>\n<p>同じカードでタクシーもコンビニも払えるので、残った残高が最終日に無駄になりません。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='refund'>残高を取り戻す</h2>\n<p>チャージした場所で返金します。窓口が残高を現金で支払い、<strong>500ウォン</strong>の手数料が引かれます。カード代は返りません。</p>\n<p>一部返金は別の狭いサービスです。1万〜5万ウォンを1万ウォン単位で、T-moneyタウンと有人の駅サービスセンターのみ。5万ウォンを超える場合はソウル駅10番出口のT-moneyタウン（ソウルシティタワー1階）へ。</p>\n<p>コンビニは少額の返金に対応しますが、上限はチェーンごとに違います。旅の最後の1時間をそれに合わせる前に、レジで確認してください。そして空港ではなく市内で精算を。搭乗口の前の列で上限を知るのは遅すぎます。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='airport'>空港へ向かうとき</h2>\n<p>一般列車の空港鉄道は地下鉄と同じくカードでタッチします。第1ターミナルからソウル駅まで<strong>4,750ウォン</strong>、第2ターミナルから<strong>5,350ウォン</strong>。直通列車は<strong>13,000ウォン</strong>の別切符で、専用改札と座席指定があるためT-money残高では乗れません。</p>\n<p>家族なら、1人1枚、空港までの運賃と市内の日数分を入れて、最後に残った分だけ返金するのが実務的です。1回のタッチで2人は通れません。</p>\n{{CTA}}\n</section>"
+    },
+    "zh-tw": {
+      "short": "T-money 購買、加值、退款",
+      "kicker": "K-TripKit 部落格・交通・機場",
+      "h1": "T-money 卡：哪裡買、怎麼加值，以及離開時拿得回多少錢",
+      "lead": "卡費約3,000韓元，現金加值1,000至90,000韓元，退款扣500韓元手續費；而單程票每趟多100韓元，決定這張卡值不值得。以下把整個流程寫清楚，包括幾乎沒人使用的轉乘優惠。",
+      "title": "T-money 卡：在哪買、如何加值、怎麼退款",
+      "headline": "T-money：哪裡買、要多少錢，以及最後留下的500韓元",
+      "description": "T-money 在便利商店（含仁川機場）約3,000韓元，以現金加值1,000至90,000韓元，退款扣500韓元。為什麼售票機買不到、30趟回本的算法、轉乘優惠。2026年12月10日確認。",
+      "summary": [
+        "T-money 卡在便利商店（含仁川機場門市）約3,000韓元，以現金1,000韓元為單位、每次1,000至90,000韓元加值。",
+        "單程票每趟貴100韓元、還要押500韓元保證金，所以3,000韓元的卡費要坐滿30趟才回本，五天行程可以、週末不行。",
+        "退款扣500韓元手續費且不退卡費；小額在便利商店處理，超過5萬韓元只能到首爾站的 T-money Town。"
+      ],
+      "keywords": [
+        "T-money 哪裡買",
+        "T-money 加值",
+        "T-money 退款",
+        "韓國 交通卡",
+        "仁川機場 T-money"
+      ],
+      "cover_alt": "旅客在首爾地鐵閘門刷一張藍色小交通卡，後方可見擺著卡片的便利商店櫃檯",
+      "figure_alt": "T-money 關鍵數字長條圖：卡片3,000、地鐵一趟1,550、單程票1,650、退款手續費500、市公車1,500韓元",
+      "figure_caption": "決定要不要買 T-money 的五個數字（2026年12月10日確認）。",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "卡片本身",
+            "text": "₩3,000",
+            "value": 3000,
+            "note": "一次性，不退"
+          },
+          {
+            "label": "地鐵一趟",
+            "text": "₩1,550",
+            "value": 1550,
+            "note": "卡片票價"
+          },
+          {
+            "label": "單程票",
+            "text": "₩1,650",
+            "value": 1650,
+            "note": "多100＋押金500"
+          },
+          {
+            "label": "市公車一趟",
+            "text": "₩1,500",
+            "value": 1500,
+            "note": "卡片票價"
+          },
+          {
+            "label": "退款手續費",
+            "text": "₩500",
+            "value": 500,
+            "note": "結清時",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 6,
+      "faq": [
+        [
+          "可以在仁川機場買 T-money 卡嗎？",
+          "可以。兩個航廈的便利商店都有賣，在入境大廳、走到列車之前就能買到。卡費與加值一起付，加值2萬韓元的新卡是2萬3,000韓元。"
+        ],
+        [
+          "離開時3,000韓元卡費會退嗎？",
+          "不會。只退餘額，並從中扣500韓元手續費。卡片留在你手上，可以留著或交給之後來的人。"
+        ],
+        [
+          "可以用海外信用卡加值嗎？",
+          "請以現金規劃。T-money 的指南是韓元現金、1,000韓元單位、1,000至90,000韓元。首爾車站新增的刷卡機是為單程票與氣候同行卡設置，不是給 T-money 餘額用的。"
+        ],
+        [
+          "一張卡可以兩個人共用嗎？",
+          "不行。一人一張，一次感應不能讓兩人通過。6至12歲與13至18歲票價較低，但必須先在便利商店或車站服務中心登記出生日期。"
+        ],
+        [
+          "大筆餘額要在哪裡退？",
+          "便利商店櫃檯處理小額，上限各連鎖不同。1萬至5萬韓元、以1萬韓元為單位的部分退款在 T-money Town 與有人值守的車站服務中心辦理；超過5萬韓元請到首爾站10號出口的 T-money Town。"
+        ]
+      ],
+      "sources": [
+        [
+          "T-money — 外國旅客使用指南（購買、加值、退款、轉乘優惠）",
+          "https://pay.tmoney.co.kr/ncs/pct/ugd/ReadFrgnGd.dev"
+        ],
+        [
+          "韓國觀光公社 — 外國旅客交通卡說明",
+          "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140663"
+        ],
+        [
+          "AREX（機場鐵路）— 普通車票價與站間表",
+          "https://www.airportrailroad.com/train/normal/fare"
+        ],
+        [
+          "首爾交通公社 — 票價與單程票",
+          "https://www.seoulmetro.co.kr/en/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>T-money卡約<strong>3,000韓元</strong>，在便利商店（含仁川機場內的門市）就能買到。以現金加值，每次<strong>1,000至90,000韓元</strong>、以1,000韓元為單位，卡片餘額上限<strong>50萬韓元</strong>。</p>\n<p>售票機的單程票每趟<strong>貴100韓元</strong>，還要壓<strong>500韓元保證金</strong>到出站才退。也就是說，3,000韓元的卡費在<strong>30趟</strong>之後才回本——一天六趟的話是五天。</p>\n<p>離開時餘額以現金退還，扣<strong>500韓元</strong>手續費，卡費不退。以下說明哪裡買、為什麼不要在售票機買，以及幾乎沒有人用的轉乘優惠。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='where'>在哪裡買</h2>\n<p>卡片是有晶片的實體商品，T-money 公布了銷售點。簡短版：便利商店櫃檯，不是售票機。</p>\n<div class='table-wrap'><table class='data'>\n<caption>T-money 卡的販售與加值地點（T-money 指南，2026年12月10日確認）</caption>\n<thead><tr><th scope='col'>地點</th><th scope='col'>卡片</th><th scope='col'>加值</th><th scope='col'>備註</th></tr></thead>\n<tbody>\n<tr><td>GS25、CU、7-Eleven、MINISTOP、Story Way、emart24、365PLUS</td><td>可</td><td>可</td><td>機場入境大廳的門市也有賣；卡費與加值金額一次付清</td></tr>\n<tr><td>地鐵站售票機</td><td>不可</td><td>可</td><td>T-money 只把車站列為加值點；同一台機器也賣單程票</td></tr>\n<tr><td>地鐵服務中心（1至8號線）</td><td>可</td><td>可</td><td>觀光公社如此說明；並非每站都有服務人員</td></tr>\n<tr><td>T-money Town（首爾站10號出口）</td><td>可</td><td>可</td><td>首爾城市大樓1樓，超過門市上限的退款也在這裡</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>買到時卡片是空的，第一筆付款是卡費加上加值金額。加值2萬韓元的新卡要付2萬3,000韓元。</p>\n<p>機場門市就在航廈內，走到月台前就能先有卡。落地後便利商店的結帳隊伍通常比售票機快。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cost'>和紙本單程票比差多少</h2>\n<p>兩個數字決定一切：單程票的<strong>100韓元</strong>加價，以及那張票要押的<strong>500韓元</strong>。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>基本票價一趟，依付款方式比較（2026年12月10日確認）</caption>\n<thead><tr><th scope='col'>付款方式</th><th scope='col' class='num'>一趟</th><th scope='col'>其他費用</th></tr></thead>\n<tbody>\n<tr><td>T-money 卡</td><td class='num'>₩1,550</td><td>卡費3,000韓元（一次性）</td></tr>\n<tr><td>單程票</td><td class='num'>₩1,650</td><td>保證金500韓元，出站閘門退還</td></tr>\n<tr><td>一日券氣候同行卡</td><td class='num'>₩5,000</td><td>當天首爾區間地鐵與市公車無限次</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>市公車一趟1,500韓元。單程票與加值在同一台售票機購買，保證金只能在目的地出站時取回。</p>\n<p>算術很乾淨：3,000韓元除以100韓元是30趟。一天六趟、五天的行程能回本，一個週末不行。最後付的500韓元手續費，等於吃掉其中五趟的優勢——這就是當地人留著卡、而只待兩天的旅客不必買卡的原因。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='topup'>加值：現金、1,000韓元為單位</h2>\n<p>每次加值都是韓元現金，以1,000韓元為單位，一次1,000至90,000韓元，單卡餘額上限50萬韓元，不收手續費。</p>\n<p>在便利商店櫃檯或具備加值功能的車站售票機都能加值。做不到的是用海外信用卡加值一般 T-money 卡：T-money 的指南以現金為前提，首爾車站新增的刷卡機是為單程票與氣候同行卡設置，不是用來加值 T-money 餘額。</p>\n<p>一次加足夠。<strong>2萬韓元</strong>約等於地鐵12趟，或機場鐵路到首爾站加上市區三天。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='transfers'>幾乎沒有人用的優惠</h2>\n<p>用同一張卡從地鐵轉公車、或公車轉公車，第二段運費折<strong>100韓元以上</strong>。一天最多<strong>四次</strong>，轉乘須在<strong>30分鐘</strong>內（21:00至07:00為60分鐘內），同路線公車之間不算。</p>\n<p>這是紙本票做不到的。兩端都要搭公車的行程，只算一段有折扣的運費，而不是兩段。即使你大多走路，這也是值得帶卡的實際理由。</p>\n<p>同一張卡也能付計程車與便利商店，最後一天剩下的餘額不會浪費。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='refund'>把錢拿回來</h2>\n<p>在加值的地方退：櫃檯以現金退還餘額，扣<strong>500韓元</strong>手續費。卡費不退，卡片留在你手上。</p>\n<p>部分退款是另一種較窄的服務：1萬至5萬韓元、以1萬韓元為單位，只在 T-money Town 與有人的車站服務中心辦理。超過5萬韓元，請到首爾站10號出口的 T-money Town（首爾城市大樓1樓）。</p>\n<p>便利商店可處理小額，但上限各連鎖不同，安排旅程最後一小時之前先問櫃檯。也請在市區結清，不要在機場：在登機門前才發現上限，就太晚了。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='airport'>前往機場時</h2>\n<p>機場鐵路普通車和地鐵一樣刷卡通關：第1航廈到首爾站<strong>4,750韓元</strong>、第2航廈<strong>5,350韓元</strong>。直達車是<strong>13,000韓元</strong>的另購車票，有專用閘門與劃位，T-money 餘額不能搭。</p>\n<p>一家人的做法：一人一張、一次加足機場車資加上市區天數，最後只退剩下的。一張卡一次感應不能讓兩個人通過。</p>\n{{CTA}}\n</section>"
+    },
+    "zh-cn": {
+      "short": "T-money 购买、充值、退款",
+      "kicker": "K-TripKit 博客・交通・机场",
+      "h1": "T-money 卡：在哪买、怎么充值，以及离开时能拿回多少钱",
+      "lead": "卡费约3,000韩元，现金充值1,000至90,000韩元，退款扣500韩元手续费；而单程票每趟贵100韩元，决定这张卡值不值得。下面把整个流程说清楚，包括几乎没人用的换乘优惠。",
+      "title": "T-money 卡：在哪买、如何充值、怎么退款",
+      "headline": "T-money：在哪买、要多少钱，以及最后留下的500韩元",
+      "description": "T-money 在便利店（含仁川机场）约3,000韩元，现金充值1,000至90,000韩元，退款扣500韩元。为什么售票机买不到、30趟回本的算法、换乘优惠。2026年12月10日确认。",
+      "summary": [
+        "T-money 卡在便利店（含仁川机场门店）约3,000韩元，以现金1,000韩元为单位、每次1,000至90,000韩元充值。",
+        "单程票每趟贵100韩元、还要押500韩元押金，所以3,000韩元的卡费要坐满30趟才回本，五天行程可以、周末不行。",
+        "退款扣500韩元手续费且不退卡费；小额在便利店处理，超过5万韩元只能去首尔站的 T-money Town。"
+      ],
+      "keywords": [
+        "T-money 哪里买",
+        "T-money 充值",
+        "T-money 退款",
+        "韩国 交通卡",
+        "仁川机场 T-money"
+      ],
+      "cover_alt": "旅客在首尔地铁闸机刷一张蓝色小交通卡，后方是摆着卡片的便利店柜台",
+      "figure_alt": "T-money 关键数字条形图：卡片3,000、地铁一趟1,550、单程票1,650、退款手续费500、市公交1,500韩元",
+      "figure_caption": "决定要不要买 T-money 的五个数字（2026年12月10日确认）。",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "卡片本身",
+            "text": "₩3,000",
+            "value": 3000,
+            "note": "一次性，不退"
+          },
+          {
+            "label": "地铁一趟",
+            "text": "₩1,550",
+            "value": 1550,
+            "note": "卡片票价"
+          },
+          {
+            "label": "单程票",
+            "text": "₩1,650",
+            "value": 1650,
+            "note": "多100＋押金500"
+          },
+          {
+            "label": "市公交一趟",
+            "text": "₩1,500",
+            "value": 1500,
+            "note": "卡片票价"
+          },
+          {
+            "label": "退款手续费",
+            "text": "₩500",
+            "value": 500,
+            "note": "结清时",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 6,
+      "faq": [
+        [
+          "可以在仁川机场买 T-money 卡吗？",
+          "可以。两个航站楼的便利店都有卖，在入境大厅、走到列车之前就能买到。卡费与充值一起付，充2万韩元的新卡是2万3,000韩元。"
+        ],
+        [
+          "离开时3,000韩元卡费会退吗？",
+          "不会。只退余额，并从中扣500韩元手续费。卡留在你手里，可以留着或交给之后来的人。"
+        ],
+        [
+          "可以用海外信用卡充值吗？",
+          "请按现金规划。T-money 的指南是韩元现金、1,000韩元单位、1,000至90,000韩元。首尔车站新增的刷卡机是为单程票和气候同行卡准备的，不是给 T-money 余额用的。"
+        ],
+        [
+          "一张卡可以两个人共用吗？",
+          "不行。一人一张，一次刷卡不能让两人通过。6至12岁与13至18岁票价较低，但必须先在便利店或车站服务中心登记出生日期。"
+        ],
+        [
+          "大额余额在哪里退？",
+          "便利店柜台处理小额，上限各连锁不同。1万至5万韩元、以1万韩元为单位的部分退款在 T-money Town 与有人值守的车站服务中心办理；超过5万韩元请到首尔站10号出口的 T-money Town。"
+        ]
+      ],
+      "sources": [
+        [
+          "T-money — 外国旅客使用指南（购买、充值、退款、换乘优惠）",
+          "https://pay.tmoney.co.kr/ncs/pct/ugd/ReadFrgnGd.dev"
+        ],
+        [
+          "韩国观光公社 — 外国旅客交通卡说明",
+          "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140663"
+        ],
+        [
+          "AREX（机场铁路）— 普通车票价与站间表",
+          "https://www.airportrailroad.com/train/normal/fare"
+        ],
+        [
+          "首尔交通公社 — 票价与单程票",
+          "https://www.seoulmetro.co.kr/en/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>结论</h2>\n<p>T-money 卡约<strong>3,000韩元</strong>，在便利店（包括仁川机场内的门店）就能买到。现金充值，每次<strong>1,000至90,000韩元</strong>、以1,000韩元为单位，卡内余额上限<strong>50万韩元</strong>。</p>\n<p>售票机的单程票每趟<strong>贵100韩元</strong>，还要押<strong>500韩元押金</strong>到出站才退。也就是说，3,000韩元的卡费要坐<strong>30趟</strong>才回本——一天六趟是五天。</p>\n<p>离开时余额以现金退还，扣<strong>500韩元</strong>手续费，卡费不退。下面说清楚在哪买、为什么不要在售票机买，以及几乎没人用的换乘优惠。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='where'>在哪里买</h2>\n<p>卡是有芯片的实体商品，T-money 公布了销售点。简短版：便利店柜台，不是售票机。</p>\n<div class='table-wrap'><table class='data'>\n<caption>T-money 卡的销售与充值地点（T-money 指南，2026年12月10日确认）</caption>\n<thead><tr><th scope='col'>地点</th><th scope='col'>卡片</th><th scope='col'>充值</th><th scope='col'>备注</th></tr></thead>\n<tbody>\n<tr><td>GS25、CU、7-Eleven、MINISTOP、Story Way、emart24、365PLUS</td><td>可</td><td>可</td><td>机场入境大厅的门店也有；卡费与充值一次付清</td></tr>\n<tr><td>地铁站售票机</td><td>不可</td><td>可</td><td>T-money 只把车站列为充值点，同一台机器也卖单程票</td></tr>\n<tr><td>地铁服务中心（1至8号线）</td><td>可</td><td>可</td><td>观光公社如此说明，但并非每站都有值守窗口</td></tr>\n<tr><td>T-money Town（首尔站10号出口）</td><td>可</td><td>可</td><td>首尔城市大厦1层，超过门店上限的退款也在这里</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>买到时卡是空的，第一笔付款是卡费加充值金额。充2万韩元的新卡要付2万3,000韩元。</p>\n<p>机场门店就在航站楼里，走到站台前就能备好卡。落地后便利店结账通常比售票机排队更快。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cost'>和纸质单程票比差多少</h2>\n<p>两个数字决定一切：单程票的<strong>100韩元</strong>加价，以及那张票要押的<strong>500韩元</strong>。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>基本票价一趟，按付款方式比较（2026年12月10日确认）</caption>\n<thead><tr><th scope='col'>付款方式</th><th scope='col' class='num'>一趟</th><th scope='col'>其他费用</th></tr></thead>\n<tbody>\n<tr><td>T-money 卡</td><td class='num'>₩1,550</td><td>卡费3,000韩元（一次性）</td></tr>\n<tr><td>单程票</td><td class='num'>₩1,650</td><td>押金500韩元，出站闸机退还</td></tr>\n<tr><td>一日券气候同行卡</td><td class='num'>₩5,000</td><td>当天首尔区间地铁与市公交不限次</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>市公交一趟1,500韩元。单程票与充值在同一台售票机购买，押金只能在目的地出站时取回。</p>\n<p>算术很干净：3,000韩元除以100韩元是30趟。一天六趟、五天的行程能回本，一个周末不行。最后付的500韩元手续费，等于吃掉其中五趟的优势——这也是本地人留着卡、只待两天的旅客不必买卡的原因。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='topup'>充值：现金、以1,000韩元为单位</h2>\n<p>每次充值都是韩元现金，以1,000韩元为单位，一次1,000至90,000韩元，单卡余额上限50万韩元，不收手续费。</p>\n<p>在便利店柜台或带充值功能的车站售票机都能充。做不到的是用海外信用卡给普通 T-money 卡充值：T-money 的指南以现金为前提，首尔车站新增的刷卡机是为单程票和气候同行卡准备的，不是用来充 T-money 余额。</p>\n<p>一次充够。<strong>2万韩元</strong>约等于地铁12趟，或者机场铁路到首尔站再加上市区三天。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='transfers'>几乎没人用的优惠</h2>\n<p>用同一张卡从地铁换公交、或公交换公交，第二段运费折<strong>100韩元以上</strong>。一天最多<strong>四次</strong>，换乘须在<strong>30分钟</strong>内（21:00至07:00为60分钟内），同一线路的公交之间不算。</p>\n<p>这是纸质票做不到的。两头都要坐公交的行程，只算一段有折扣的运费，而不是两段。即使你大部分时间在走路，这也是值得带卡的实际理由。</p>\n<p>同一张卡也能付出租车和便利店，最后一天剩下的余额不会浪费。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='refund'>把钱拿回来</h2>\n<p>在充值的地方退：柜台以现金退还余额，扣<strong>500韩元</strong>手续费。卡费不退，卡留在你手里。</p>\n<p>部分退款是另一项范围更窄的服务：1万至5万韩元、以1万韩元为单位，只在 T-money Town 和有人值守的车站服务中心办理。超过5万韩元，请到首尔站10号出口的 T-money Town（首尔城市大厦1层）。</p>\n<p>便利店能处理小额，但上限各家连锁不同，安排旅程最后一小时之前先问柜台。也请在市内结清，不要留到机场：在登机口前才发现上限就太晚了。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='airport'>前往机场时</h2>\n<p>机场铁路普通车和地铁一样刷卡：第1航站楼到首尔站<strong>4,750韩元</strong>、第2航站楼<strong>5,350韩元</strong>。直达车是<strong>13,000韩元</strong>的另购车票，有专用闸机和座位，T-money 余额不能坐。</p>\n<p>一家人出行：一人一张、一次充够机场车费加上市区天数，最后只退剩下的。一张卡刷一次不能让两个人通过。</p>\n{{CTA}}\n</section>"
+    },
+    "ko": {
+      "short": "T-money 구매·충전·환불",
+      "kicker": "K-TripKit 블로그 · 교통·공항",
+      "h1": "T-money 카드: 어디서 사고, 어떻게 충전하고, 떠날 때 얼마를 돌려받나",
+      "lead": "카드값 약 3,000원, 현금 충전 1,000~90,000원, 환불 때 500원 수수료. 그리고 1회용 승차권의 100원이 이 카드가 남는 장사인지를 가릅니다. 거의 아무도 쓰지 않는 환승 할인까지 한 번에 정리했습니다.",
+      "title": "T-money 카드: 구매처·충전·환불 한 번에 정리",
+      "headline": "T-money: 어디서 사고, 얼마이며, 마지막에 남기는 500원",
+      "description": "T-money는 인천공항 포함 편의점에서 약 3,000원. 현금으로 1,000~90,000원을 충전하고, 잔액은 500원 수수료를 빼고 돌려받습니다. 발매기에서 못 사는 이유, 30회 본전 계산, 환승 할인까지. 2026년 12월 10일 확인.",
+      "summary": [
+        "T-money 카드는 인천공항 안 매장을 포함한 편의점에서 약 3,000원이고, 현금 1,000원 단위로 한 번에 1,000~90,000원을 충전합니다.",
+        "1회용 승차권은 한 번에 100원 비싸고 500원 보증금이 묶여, 카드값 3,000원은 30번을 타야 본전입니다. 닷새 여행은 되고 주말은 안 됩니다.",
+        "환불은 500원 수수료가 빠지고 카드값은 돌아오지 않습니다. 소액은 편의점, 5만 원을 넘으면 서울역 T-money 타운입니다."
+      ],
+      "keywords": [
+        "T-money 어디서 사나",
+        "T-money 충전",
+        "T-money 환불",
+        "한국 교통카드",
+        "인천공항 티머니"
+      ],
+      "cover_alt": "서울 지하철 개찰구에서 작은 파란 교통카드를 찍는 여행자. 뒤로 카드가 꽂힌 편의점 카운터가 보인다",
+      "figure_alt": "T-money 핵심 숫자 막대 차트: 카드 3,000, 지하철 1회 1,550, 1회용 승차권 1,650, 환불 수수료 500, 시내버스 1,500원",
+      "figure_caption": "T-money를 살지 결정하는 다섯 숫자(2026년 12월 10일 확인).",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "카드값",
+            "text": "₩3,000",
+            "value": 3000,
+            "note": "한 번, 환불 없음"
+          },
+          {
+            "label": "지하철 1회",
+            "text": "₩1,550",
+            "value": 1550,
+            "note": "카드 요금"
+          },
+          {
+            "label": "1회용 승차권",
+            "text": "₩1,650",
+            "value": 1650,
+            "note": "100원 추가+보증금 500"
+          },
+          {
+            "label": "시내버스 1회",
+            "text": "₩1,500",
+            "value": 1500,
+            "note": "카드 요금"
+          },
+          {
+            "label": "환불 수수료",
+            "text": "₩500",
+            "value": 500,
+            "note": "정산할 때",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 6,
+      "faq": [
+        [
+          "인천공항에서 T-money 카드를 살 수 있나요?",
+          "됩니다. 두 터미널 편의점에서 팔고, 도착홀에서 열차를 타기 전에 마련할 수 있습니다. 빈 카드값과 충전액을 함께 내므로 2만 원을 넣은 카드는 2만3,000원입니다."
+        ],
+        [
+          "떠날 때 카드값 3,000원도 돌려받나요?",
+          "아니요. 잔액만 돌려받고 거기서 500원 수수료가 빠집니다. 카드는 손에 남으니 그대로 두거나 나중에 오는 사람에게 주면 됩니다."
+        ],
+        [
+          "해외 신용카드로 충전할 수 있나요?",
+          "현금으로 계획하세요. 티머니 안내는 한국 원화 현금, 1,000원 단위, 1,000~90,000원입니다. 서울 역에 늘어난 카드 단말기는 1회용 승차권과 기후동행카드용이라 T-money 잔액 충전에 쓰는 기계가 아닙니다."
+        ],
+        [
+          "카드 한 장을 두 사람이 쓸 수 있나요?",
+          "안 됩니다. 1인 1장이고 한 번 찍어 두 사람이 지나갈 수 없습니다. 6~12세와 13~18세는 요금이 싸지만, 먼저 편의점이나 역 안내센터에서 생년월일을 등록해야 합니다."
+        ],
+        [
+          "큰 잔액은 어디서 돌려받나요?",
+          "편의점 계산대는 소액을 처리하고 한도는 체인마다 다릅니다. 1만~5만 원을 1만 원 단위로 돌려주는 부분 환불은 T-money 타운과 직원이 있는 역 서비스센터, 5만 원을 넘으면 서울역 10번 출구 T-money 타운입니다."
+        ]
+      ],
+      "sources": [
+        [
+          "티머니 — 외국인 이용안내(구매처·충전·환불·환승 할인)",
+          "https://pay.tmoney.co.kr/ncs/pct/ugd/ReadFrgnGd.dev"
+        ],
+        [
+          "한국관광공사 — 외국인 교통카드 안내",
+          "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140663"
+        ],
+        [
+          "공항철도(AREX) — 일반열차 운임·역간 요금표",
+          "https://www.airportrailroad.com/train/normal/fare"
+        ],
+        [
+          "서울교통공사 — 운임과 1회용 승차권",
+          "https://www.seoulmetro.co.kr/en/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>결론</h2>\n<p>T-money 카드는 약 <strong>3,000원</strong>이고, 인천공항 안 매장을 포함한 편의점에서 삽니다. 충전은 현금으로 1,000원 단위, 한 번에 <strong>1,000~90,000원</strong>, 카드 잔액은 최대 <strong>50만 원</strong>입니다.</p>\n<p>발매기의 1회용 승차권은 한 번에 <strong>100원 비싸고</strong>, 내릴 때까지 <strong>500원 보증금</strong>이 묶입니다. 그래서 카드값 3,000원은 <strong>30회</strong>를 타면 본전입니다. 하루 여섯 번이면 닷새입니다.</p>\n<p>떠날 때 잔액은 현금으로 돌려받고 <strong>500원</strong> 수수료가 빠집니다. 카드값은 돌아오지 않습니다. 아래에는 어디서 사는지, 왜 발매기가 아니라 편의점인지, 그리고 거의 아무도 쓰지 않는 환승 할인이 있습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='where'>어디서 사나</h2>\n<p>카드는 칩이 든 실물이고, 티머니가 판매처를 공개합니다. 짧게 말하면 발매기가 아니라 편의점 카운터입니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>T-money 카드 판매·충전 장소 (티머니 안내, 2026년 12월 10일 확인)</caption>\n<thead><tr><th scope='col'>장소</th><th scope='col'>카드</th><th scope='col'>충전</th><th scope='col'>메모</th></tr></thead>\n<tbody>\n<tr><td>GS25, CU, 세븐일레븐, 미니스톱, Story Way, emart24, 365PLUS</td><td>가능</td><td>가능</td><td>공항 도착홀 매장에서도 판매. 카드값과 충전액을 한 번에 결제</td></tr>\n<tr><td>지하철역 발매기</td><td>불가</td><td>가능</td><td>티머니는 역을 충전 거점으로만 안내. 같은 기계가 1회용 승차권도 발매</td></tr>\n<tr><td>지하철 안내센터(1~8호선)</td><td>가능</td><td>가능</td><td>관광공사 안내에 있음. 상주 직원이 없는 역도 있음</td></tr>\n<tr><td>T-money 타운(서울역 10번 출구)</td><td>가능</td><td>가능</td><td>서울시티타워 1층. 매장 한도를 넘는 환불도 여기</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>사면 잔액은 0원입니다. 첫 결제는 카드값과 충전액을 합친 금액이라, 2만 원을 넣은 새 카드는 2만3,000원입니다.</p>\n<p>공항 매장은 터미널 안에 있어 승강장에 내려가기 전에 카드를 만들 수 있습니다. 착륙 뒤 발매기 줄보다 편의점 계산대가 실제로 더 빨리 빠집니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cost'>종이 승차권과 비교하면</h2>\n<p>결정하는 숫자는 둘입니다. 1회용 승차권의 <strong>100원</strong>과, 그 승차권에 붙는 <strong>500원</strong> 보증금.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>기본요금 한 번, 결제 수단별 비교 (2026년 12월 10일 확인)</caption>\n<thead><tr><th scope='col'>결제 수단</th><th scope='col' class='num'>한 번</th><th scope='col'>그 밖의 비용</th></tr></thead>\n<tbody>\n<tr><td>T-money 카드</td><td class='num'>₩1,550</td><td>카드값 3,000원(한 번)</td></tr>\n<tr><td>1회용 승차권</td><td class='num'>₩1,650</td><td>보증금 500원, 내린 역 개찰구에서 반환</td></tr>\n<tr><td>1일권 기후동행카드</td><td class='num'>₩5,000</td><td>그날 서울 구간 지하철과 서울시 버스 무제한</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>시내버스는 1,500원입니다. 1회용 승차권은 충전과 같은 발매기에서 사고, 보증금은 목적지 개찰구에서만 돌려받습니다.</p>\n<p>계산은 깔끔합니다. 3,000원을 100원으로 나누면 30회. 하루 여섯 번, 닷새면 본전이고 주말 이틀로는 못 넘습니다. 마지막에 내는 500원 수수료는 그 우위 다섯 번분에 해당합니다. 현지인이 카드를 계속 들고 다니고, 이틀 머무는 여행자에게는 권하지 않는 이유입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='topup'>충전은 현금, 1,000원 단위</h2>\n<p>충전은 한국 원화 현금만, 1,000원 단위로 한 번에 1,000~90,000원, 카드 한 장 잔액은 50만 원까지입니다. 수수료는 없습니다.</p>\n<p>편의점 카운터에서도, 충전 기능이 있는 역 발매기에서도 됩니다. 안 되는 것은 해외 신용카드로 일반 T-money 카드를 충전하는 일입니다. 티머니 안내는 현금 기준이고, 서울 역에 늘어난 카드 인식 단말기는 1회용 승차권과 기후동행카드용으로 들어온 것이라 T-money 잔액 충전용이 아닙니다.</p>\n<p>한 번에 넉넉히 넣으세요. <strong>2만 원</strong>이면 지하철 12회, 또는 공항철도로 서울역까지 간 뒤 사흘치 시내 이동입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='transfers'>거의 아무도 안 쓰는 할인</h2>\n<p>같은 카드로 지하철에서 버스로, 버스에서 버스로 갈아타면 두 번째 요금이 <strong>100원 이상</strong> 할인됩니다. 하루 <strong>네 번</strong>까지, 환승 시간은 <strong>30분</strong> 이내(21:00~07:00는 60분 이내)입니다. 같은 노선 버스끼리는 해당되지 않습니다.</p>\n<p>종이 승차권이 못 하는 일입니다. 양쪽 끝에 버스가 필요한 이동이 두 번 요금이 아니라 할인 붙은 한 번 요금이 됩니다. 대부분 걷는 날에도 카드를 챙길 이유입니다.</p>\n<p>같은 카드로 택시도 편의점도 결제되니, 남은 잔액이 마지막 날에 버려지지 않습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='refund'>돈 돌려받기</h2>\n<p>충전한 곳에서 환불합니다. 창구가 잔액을 현금으로 주고 <strong>500원</strong> 수수료를 뺍니다. 카드값은 돌려주지 않습니다.</p>\n<p>부분 환불은 범위가 좁은 별도 서비스입니다. 1만~5만 원을 1만 원 단위로, T-money 타운과 직원이 있는 역 서비스센터에서만 됩니다. 5만 원을 넘으면 서울역 10번 출구 T-money 타운(서울시티타워 1층)으로 가야 합니다.</p>\n<p>편의점은 소액을 처리하지만 한도는 체인마다 다르니, 여행 마지막 한 시간을 그것에 맞추기 전에 계산대에서 물어보세요. 그리고 공항이 아니라 시내에서 정산하세요. 탑승구 앞 줄에서 한도를 알게 되면 늦습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='airport'>공항으로 나갈 때</h2>\n<p>일반 공항철도는 지하철처럼 카드로 찍습니다. 제1터미널에서 서울역까지 <strong>4,750원</strong>, 제2터미널에서 <strong>5,350원</strong>입니다. 직통열차는 <strong>13,000원</strong>짜리 별도 승차권이고 전용 개찰구와 좌석 지정이 있어 T-money 잔액으로는 탈 수 없습니다.</p>\n<p>가족이라면 1인 1장, 공항까지 요금과 시내 일수만큼 넣고 마지막에 남은 것만 환불하는 순서가 실무적입니다. 한 번 찍어 두 사람이 지나갈 수는 없습니다.</p>\n{{CTA}}\n</section>"
+    }
+  }
+}

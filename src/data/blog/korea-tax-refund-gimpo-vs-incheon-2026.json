@@ -1,0 +1,493 @@
+{
+  "slug": "korea-tax-refund-gimpo-vs-incheon-2026",
+  "category": "money",
+  "publish": "2026-12-10",
+  "updated": "2026-12-10",
+  "order": 57,
+  "cta": [
+    "tax-refund",
+    "airport-transfer"
+  ],
+  "langs": {
+    "en": {
+      "short": "Refunds: Gimpo vs Incheon",
+      "kicker": "K-TripKit Blog · Money & refunds",
+      "h1": "Tax refund at Gimpo or Incheon: the hours, floors and limits that decide your airport",
+      "lead": "Gimpo's refund counter closes at 20:00; Incheon T1 runs to 22:00 and T2 to 21:30, and the kiosks never close. Same tax, different clock — plus which receipt size each counter accepts, and the ₩75,000 line where customs takes over.",
+      "title": "Tax refund at Gimpo or Incheon: hours, floors, limits",
+      "headline": "Gimpo or Incheon: where the refund counter is, and when it closes",
+      "description": "Gimpo's staffed refund counter runs 06:30–20:00 on 3F; Incheon T1 07:00–22:00, T2 07:00–21:30. Kiosks are 24 hours. The ₩15,000 minimum, ₩6,000,000 downtown cap and the ₩75,000 customs line. Checked 10 Dec 2026.",
+      "summary": [
+        "Gimpo's staffed refund counter closes at 20:00 (3F, near gate 36–37); Incheon T1 runs to 22:00 and T2 to 21:30, and the kiosks at all three stay open 24 hours.",
+        "Airport counters accept any refund company and state no purchase ceiling, while a downtown counter caps a receipt at ₩6,000,000 and handles its own company only.",
+        "A refund of ₩75,000 or more needs the customs desk with the goods unopened — before security, so keep those items in your hand luggage."
+      ],
+      "keywords": [
+        "tax refund gimpo airport",
+        "incheon airport tax refund",
+        "tax refund counter hours",
+        "korea tax refund limit",
+        "customs tax refund 75000"
+      ],
+      "cover_alt": "A traveller holding a passport and a tax refund voucher at an airport counter, a departures board and a sealed shopping bag beside them",
+      "figure_alt": "Bar chart of closing times: Gimpo refund counter 20:00, Incheon Terminal 2 21:30, Terminal 1 22:00, self-service kiosk 24 hours",
+      "figure_caption": "When each refund point stops paying out, checked 10 Dec 2026.",
+      "figure": {
+        "unit": "",
+        "bars": [
+          {
+            "label": "Gimpo counter",
+            "text": "20:00",
+            "value": 20.0,
+            "note": "3F, gate 36–37"
+          },
+          {
+            "label": "Incheon T2 counter",
+            "text": "21:30",
+            "value": 21.5,
+            "note": "3F, gate 250/253"
+          },
+          {
+            "label": "Incheon T1 counter",
+            "text": "22:00",
+            "value": 22.0,
+            "note": "3F, gate 28"
+          },
+          {
+            "label": "Kiosk, all three",
+            "text": "24 h",
+            "value": 24.0,
+            "note": "passport scan",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 6,
+      "faq": [
+        [
+          "What time does the tax refund counter close at Gimpo Airport?",
+          "The staffed counter on the 3rd floor near gate 36–37 closes at 20:00. The self-service kiosk in the same departures area runs 24 hours, so a late flight still gets a refund — in won, Alipay or WeChat Pay."
+        ],
+        [
+          "Is the tax refund counter open 24 hours at Incheon Airport?",
+          "The kiosks are. The staffed counters run 07:00–22:00 at Terminal 1 (gate 28) and 07:00–21:30 at Terminal 2 (opposite gate 250, near 253)."
+        ],
+        [
+          "How much can I refund at the airport?",
+          "Airport counters and kiosks state no purchase ceiling, so a ₩3,000,000 receipt is fine. The limit belongs to the other routes: instant refund at the till is under ₩1,000,000 per receipt and ₩5,000,000 per trip, and a downtown counter caps a receipt at ₩6,000,000."
+        ],
+        [
+          "When do I have to see customs?",
+          "When the refund comes to ₩75,000 or more. Take the passport, the voucher and the unopened goods to the customs desk before security. If the goods are in a checked bag, tell the airline at check-in so the bag can be tagged and shown first."
+        ],
+        [
+          "Can I get a refund at Gimpo for shopping done in Seoul?",
+          "Yes — Gimpo's airport counter handles vouchers from any refund company. It only has to be before you fly, and before 20:00 unless you use the kiosk."
+        ]
+      ],
+      "sources": [
+        [
+          "Incheon Airport — tax refund counters and kiosks (hours, gates)",
+          "https://business.airport.kr/ap_ko/898/subview.do"
+        ],
+        [
+          "Korea Tourism Organization — duty free and tax refunds (limits per receipt)",
+          "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140736"
+        ],
+        [
+          "Nice Tax Free — refund counter list by departure airport",
+          "https://nicetaxfree.co.kr/service/cash_counter"
+        ],
+        [
+          "Korea Customs Service — export confirmation for tax refunds",
+          "https://www.customs.go.kr/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer</h2>\n<p>Both airports refund the same tax, but not on the same clock. At <strong>Gimpo</strong> the staffed refund counter closes at <strong>20:00</strong>; at <strong>Incheon Terminal 1</strong> it runs to <strong>22:00</strong> and at <strong>Terminal 2</strong> to <strong>21:30</strong>. The self-service kiosks at all three stay open <strong>24 hours</strong>.</p>\n<p>The second difference is what each counter accepts. An <strong>airport</strong> counter takes vouchers from any refund company and states no purchase ceiling. A <strong>downtown</strong> counter caps a receipt at <strong>₩6,000,000</strong> and only processes its own company's vouchers.</p>\n<p>Whichever airport you fly from, the minimum is <strong>₩15,000</strong> per receipt, the goods must leave within three months, and a refund of <strong>₩75,000 or more</strong> sends you to the customs desk with the goods in hand.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='counters'>Two counters, two airports</h2>\n<p>The refund happens after passport control, in the duty-free area. At every airport the customs desk sits before security, which is why the two steps are on different floors and in a fixed order.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Tax refund counters at Seoul's two airports, checked 10 Dec 2026</caption>\n<thead><tr><th scope='col'>Airport</th><th scope='col'>Customs / kiosk before security</th><th scope='col'>Staffed counter after security</th><th scope='col'>Kiosk</th></tr></thead>\n<tbody>\n<tr><td>Gimpo, international terminal</td><td>2F near gate 1</td><td>3F near gate 36–37, 06:30–20:00</td><td>24 hours</td></tr>\n<tr><td>Incheon T1</td><td>3F near check-in counters E and J</td><td>3F duty-free area near gate 28, 07:00–22:00</td><td>24 hours</td></tr>\n<tr><td>Incheon T2</td><td>3F near check-in counters F and G</td><td>3F duty-free area opposite gate 250 / near 253, 07:00–21:30</td><td>24 hours</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Gimpo's counter is listed at gate 36 by the tourism organisation and gate 37 by the operator, which is why both numbers appear here — follow the signs on the day. Kiosks pay out from a passport scan once the voucher is approved.</p>\n<p>Gimpo's whole international terminal is one building with one security line, so the two floors are three minutes apart. Incheon is two terminals with their own counters: the terminal on your boarding pass decides where you queue.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='sizes'>Which receipt size goes where</h2>\n<p>Three systems share the word \"refund\", and each has its own ceiling. Mixing them up is how people queue twice.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>Refund route by receipt size, checked 10 Dec 2026</caption>\n<thead><tr><th scope='col'>Route</th><th scope='col'>Minimum</th><th scope='col'>Ceiling</th><th scope='col'>Where</th></tr></thead>\n<tbody>\n<tr><td>Instant refund at the shop</td><td>₩15,000</td><td>Under ₩1,000,000 per receipt, ₩5,000,000 per trip</td><td>The till, with your passport</td></tr>\n<tr><td>Downtown counter</td><td>₩15,000</td><td>₩6,000,000 per receipt</td><td>Seoul, before the airport — own company only</td></tr>\n<tr><td>Airport counter or kiosk</td><td>₩15,000</td><td>No purchase ceiling stated</td><td>Gimpo 3F, Incheon T1/T2 3F, all companies</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>A refund scales with the receipt: ₩100,000 returns ₩7,000, ₩300,000 returns ₩19,000, ₩1,000,000 returns ₩75,000 on the published table. The 5–7.5% band is why a single large receipt beats several small ones.</p>\n<p>The practical rule: if one receipt is over <strong>₩1,000,000</strong>, instant refund at the till is out and you carry the voucher to the airport. If the total for the trip passes <strong>₩5,000,000</strong>, instant refund stops working even on small receipts.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='customs'>The ₩75,000 line</h2>\n<p>A refund of <strong>₩75,000 or more</strong> needs customs to confirm the goods left the country. That is the moment the airport you chose matters: the customs desk is before security, so the goods have to be in your hand luggage, unopened and unused.</p>\n<p>If the goods are in a checked bag, tell the airline staff at check-in that you have tax-refund items inside. They tag the bag and hand it back so customs can look, then it goes on the belt beside the desk. At Incheon, the kiosk comes first: it either approves you or marks you for inspection, and only then do you join the customs queue.</p>\n<p>Under ₩75,000, the kiosk usually pays out from a passport scan without an inspection — but the voucher still has to exist and still has to be for goods you are exporting.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='timing'>Timing: the counter, the kiosk, the night flight</h2>\n<p>Gimpo is the airport where the counter can close on you. A 22:30 departure from Gimpo arrives after the <strong>20:00</strong> close, and the only option is the kiosk — which pays in won, Alipay or WeChat Pay, not in every currency the staffed counter handles.</p>\n<p>At Incheon the counter stays open for evening departures, but T2 closes 30 minutes before T1. Both terminals keep kiosks running all night, so a 01:00 flight is workable; a 01:00 flight with a ₩75,000-plus refund and a sealed box is not, because the customs desk keeps staffed hours of its own.</p>\n<p>Arrive with time for the order, not just the flight: check-in, kiosk, customs if flagged, security, counter. At Gimpo that is 20 minutes; at Incheon T1 in the evening it can be 40.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='which'>Which airport is easier for a refund</h2>\n<p><strong>Gimpo</strong> is the easier building: one terminal, one security line, the counter and the kiosk three floors above the check-in hall. Its weakness is the 20:00 close and a thinner choice of payout currencies.</p>\n<p><strong>Incheon</strong> is the safer bet for a late flight or a large refund: counters to 22:00 (T1) and 21:30 (T2), kiosks all night, and a customs desk that sees tax-refund paperwork all day. Its weakness is scale — a refund in the wrong terminal costs a train ride.</p>\n<p>If you are flying out of Gimpo with shopping from Seoul, do the downtown counter first and leave the airport step as confirmation only. The <a href='/en/guides/olive-young-tax-refund/'>refund guide</a> covers which stores refund what; the <a href='/en/tools/tax-refund/'>calculator</a> turns a receipt into the exact amount.</p>\n{{CTA}}\n</section>"
+    },
+    "ja": {
+      "short": "還付：金浦と仁川の違い",
+      "kicker": "K-TripKit ブログ・決済・還付",
+      "h1": "金浦と仁川、税金還付はどちらの空港で：時間・階・上限で決める",
+      "lead": "金浦の還付カウンターは20:00で閉まり、仁川は第1ターミナル22:00、第2ターミナル21:30。無人の還付機は3か所とも24時間です。同じ税金でも時計が違い、窓口が受け付ける金額も違います。関税庁の確認が必要になる7万5,000ウォンの線も整理しました。",
+      "title": "金浦と仁川の税金還付：時間・階・上限",
+      "headline": "金浦か仁川か：還付カウンターの場所と閉まる時刻",
+      "description": "金浦の有人還付カウンターは3階36〜37ゲート付近で06:30〜20:00。仁川は第1が07:00〜22:00、第2が07:00〜21:30。無人は24時間。最低1万5,000ウォン、市内6,000万ウォン上限、7万5,000ウォンの税関ライン。2026年12月10日確認。",
+      "summary": [
+        "金浦の有人還付カウンターは20:00まで（3階36〜37ゲート付近）。仁川は第1が22:00、第2が21:30までで、無人の還付機は3か所とも24時間動いています。",
+        "空港の窓口はどの還付会社の伝票も受け付け、購入額の上限がありません。市内の窓口は1枚6,000万ウォンまでで、自社の伝票しか扱いません。",
+        "還付額が7万5,000ウォン以上なら、未開封の商品を持って税関へ。税関は保安検査前なので、その商品は手荷物に入れておきます。"
+      ],
+      "keywords": [
+        "金浦空港 税金還付",
+        "仁川空港 税金還付",
+        "還付カウンター 時間",
+        "韓国 タックスリファンド 上限",
+        "税関 7万5千ウォン"
+      ],
+      "cover_alt": "空港カウンターでパスポートと還付伝票を出す旅行者。そばに出発案内板と封のされた買い物袋",
+      "figure_alt": "還付窓口の終了時刻の棒グラフ：金浦カウンター20:00、仁川第2ターミナル21:30、第1ターミナル22:00、無人機24時間",
+      "figure_caption": "各還付窓口が支払いを止める時刻（2026年12月10日確認）。",
+      "figure": {
+        "unit": "",
+        "bars": [
+          {
+            "label": "金浦カウンター",
+            "text": "20:00",
+            "value": 20.0,
+            "note": "3階 36〜37ゲート"
+          },
+          {
+            "label": "仁川第2カウンター",
+            "text": "21:30",
+            "value": 21.5,
+            "note": "3階 250/253ゲート"
+          },
+          {
+            "label": "仁川第1カウンター",
+            "text": "22:00",
+            "value": 22.0,
+            "note": "3階 28ゲート"
+          },
+          {
+            "label": "無人の還付機",
+            "text": "24時間",
+            "value": 24.0,
+            "note": "パスポート認証",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 6,
+      "faq": [
+        [
+          "金浦空港の還付カウンターは何時までですか？",
+          "3階36〜37ゲート付近の有人カウンターは20:00までです。同じ出国エリアの無人の還付機は24時間動いているので、夜便でもウォン・アリペイ・微信払いで受け取れます。"
+        ],
+        [
+          "仁川空港の還付カウンターは24時間ですか？",
+          "無人は24時間です。有人は第1ターミナルが07:00〜22:00（28ゲート）、第2ターミナルが07:00〜21:30（250ゲート向かい、253ゲート付近）です。"
+        ],
+        [
+          "空港ではいくらまで還付できますか？",
+          "空港の窓口と無人の還付機に購入額の上限はなく、300万ウォンの伝票でも構いません。上限があるのは他の経路です。店内即時還付は1枚100万ウォン未満・旅行全体500万ウォン以下、市内窓口は1枚600万ウォンまでです。"
+        ],
+        [
+          "税関にはいつ行きますか？",
+          "還付額が7万5,000ウォン以上の場合です。パスポート、伝票、未開封の商品を持って保安検査前の税関へ。商品が預け荷物にあるなら、チェックインで航空会社に伝えてタグを付けてもらい、先に見せます。"
+        ],
+        [
+          "ソウルで買った物を金浦で還付できますか？",
+          "できます。金浦の空港カウンターはどの還付会社の伝票も扱います。条件は出発前であること、そして無人の還付機を使わないなら20:00より前であることだけです。"
+        ]
+      ],
+      "sources": [
+        [
+          "仁川空港 — 内国税還付カウンターとキオスク（時間・ゲート）",
+          "https://business.airport.kr/ap_ko/898/subview.do"
+        ],
+        [
+          "韓国観光公社 — 免税店と税金還付（1枚あたりの上限）",
+          "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140736"
+        ],
+        [
+          "ナイスタックスフリー — 出発空港別の還付カウンター一覧",
+          "https://nicetaxfree.co.kr/service/cash_counter"
+        ],
+        [
+          "韓国関税庁 — 税金還付のための搬出確認",
+          "https://www.customs.go.kr/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>どちらの空港でも同じ税金が戻りますが、時計が違います。<strong>金浦</strong>の有人還付カウンターは<strong>20:00</strong>で閉まり、<strong>仁川第1ターミナル</strong>は<strong>22:00</strong>、<strong>第2ターミナル</strong>は<strong>21:30</strong>まで。無人の還付機は3か所とも<strong>24時間</strong>です。</p>\n<p>二つ目の違いは窓口が受け付ける範囲です。<strong>空港</strong>の窓口はどの還付会社の伝票も受け付け、購入額の上限を設けていません。<strong>市内</strong>の窓口は1枚<strong>600万ウォン</strong>までで、自社の伝票しか扱いません。</p>\n<p>どちらの空港でも最低<strong>1万5,000ウォン</strong>、商品は3か月以内に国外へ、そして還付額が<strong>7万5,000ウォン以上</strong>なら商品を持って税関へ行くことになります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='counters'>二つの窓口、二つの空港</h2>\n<p>還付は出国審査のあと、免税エリアで行います。どの空港でも税関は保安検査の前にあり、だから二つの手続きは階が違い、順番も決まっています。</p>\n<div class='table-wrap'><table class='data'>\n<caption>ソウル二空港の税金還付窓口（2026年12月10日確認）</caption>\n<thead><tr><th scope='col'>空港</th><th scope='col'>保安検査前の税関・キオスク</th><th scope='col'>保安検査後の有人窓口</th><th scope='col'>無人機</th></tr></thead>\n<tbody>\n<tr><td>金浦 国際線ターミナル</td><td>2階 1ゲート付近</td><td>3階 36〜37ゲート付近 06:30〜20:00</td><td>24時間</td></tr>\n<tr><td>仁川 第1ターミナル</td><td>3階 チェックインE・Jカウンター付近</td><td>3階 免税エリア28ゲート付近 07:00〜22:00</td><td>24時間</td></tr>\n<tr><td>仁川 第2ターミナル</td><td>3階 チェックインF・Gカウンター付近</td><td>3階 免税エリア250ゲート向かい／253ゲート付近 07:00〜21:30</td><td>24時間</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>金浦の窓口は観光公社が36ゲート、運営会社が37ゲートと案内しており、両方を併記しています。当日は現地の案内表示に従ってください。無人の還付機は伝票が承認されていればパスポート認証で支払います。</p>\n<p>金浦の国際線ターミナルは建物が一つで保安検査も一つなので、二つの階は3分の距離です。仁川はターミナルが二つあり窓口も別で、搭乗券のターミナルが並ぶ場所を決めます。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='sizes'>金額の大きさで窓口が変わる</h2>\n<p>「還付」という言葉を三つの仕組みが共有していて、それぞれ上限が違います。混同すると同じ列に二度並ぶことになります。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>伝票の金額別の還付経路（2026年12月10日確認）</caption>\n<thead><tr><th scope='col'>経路</th><th scope='col'>最低</th><th scope='col'>上限</th><th scope='col'>場所</th></tr></thead>\n<tbody>\n<tr><td>店内即時還付</td><td>1万5,000ウォン</td><td>1枚100万ウォン未満、旅行全体500万ウォン以下</td><td>レジでパスポートを提示</td></tr>\n<tr><td>市内の還付窓口</td><td>1万5,000ウォン</td><td>1枚600万ウォン</td><td>空港の前、ソウル市内。自社の伝票のみ</td></tr>\n<tr><td>空港の窓口・無人機</td><td>1万5,000ウォン</td><td>購入額の上限なし</td><td>金浦3階、仁川第1・第2の3階。全社対応</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>還付額は伝票に比例します。公表表では10万ウォンで7,000ウォン、30万ウォンで1万9,000ウォン、100万ウォンで7万5,000ウォン。率が5〜7.5%で上がっていくため、小さな伝票を何枚も作るより1枚にまとめるほうが得です。</p>\n<p>実務のルールは単純です。1枚が<strong>100万ウォン</strong>を超えたら店内即時還付は使えず、伝票を持って空港へ。旅行全体が<strong>500万ウォン</strong>を超えると、小さな伝票でも即時還付は止まります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='customs'>7万5,000ウォンの線</h2>\n<p>還付額が<strong>7万5,000ウォン以上</strong>なら、商品が国外に出たことを税関が確認します。ここで選んだ空港が効いてきます。税関は保安検査の前にあるので、商品は手荷物に入れて未開封のまま持って行きます。</p>\n<p>商品が預け荷物にあるなら、チェックインで航空会社の係員に還付対象品があると伝えます。荷物にタグを付けて返してもらい、税関に見せてから、窓口横の大型ベルトに載せます。仁川ではキオスクが先で、承認されるか検査対象として表示されるかが決まり、そのあと税関の列に並びます。</p>\n<p>7万5,000ウォン未満なら、多くの場合キオスクがパスポート認証だけで支払います。それでも伝票は必要で、国外へ持ち出す商品の伝票でなければなりません。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='timing'>時間：窓口、無人機、夜便</h2>\n<p>窓口に閉められる可能性があるのは金浦です。金浦22:30発の便は<strong>20:00</strong>の閉店後に着くので、選択肢は無人の還付機だけ。支払いはウォン、アリペイ、微信払いで、有人窓口のような通貨の広さはありません。</p>\n<p>仁川は夕方の便まで窓口が開いていますが、第2は第1より30分早く閉まります。両ターミナルとも無人の還付機は終夜動くので、01:00発の便でも還付自体は可能です。ただし7万5,000ウォン以上の還付と未開封の箱がある01:00発は別で、税関の窓口には窓口の勤務時間があります。</p>\n<p>余裕は「フライトまで」ではなく「順番の分まで」取ってください。チェックイン、キオスク、必要なら税関、保安検査、窓口。金浦なら20分、夕方の仁川第1なら40分見ておくと安全です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='which'>還付だけならどちらの空港が楽か</h2>\n<p><strong>金浦</strong>は建物が楽です。ターミナル一つ、保安検査一つ、カウンターと無人機はチェックインホールの3階上。弱点は20:00の閉店と、受け取れる通貨の選択肢が少ないことです。</p>\n<p><strong>仁川</strong>は夜便や高額還付に強いです。窓口は第1が22:00、第2が21:30まで、無人は終夜、税関も一日中還付の書類を見ています。弱点は規模で、ターミナルを間違えると列車で移動することになります。</p>\n<p>金浦発でソウルの買い物を還付するなら、市内の窓口で先に済ませ、空港では確認だけにしてください。どの店が何を還付するかは<a href='/ja/guides/olive-young-tax-refund/'>還付ガイド</a>、伝票から金額を出すのは<a href='/ja/tools/tax-refund/'>計算ツール</a>です。</p>\n{{CTA}}\n</section>"
+    },
+    "zh-tw": {
+      "short": "退稅：金浦與仁川",
+      "kicker": "K-TripKit 部落格・支付・退稅",
+      "h1": "金浦還是仁川退稅：用時間、樓層與上限決定你的機場",
+      "lead": "金浦的退稅櫃檯20:00關閉，仁川第1航廈到22:00、第2航廈到21:30，自助退稅機三處都24小時。同樣的稅，不同的時鐘；還有各櫃檯收的金額上限，以及超過7萬5,000韓元就交給海關的那條線。",
+      "title": "金浦與仁川退稅：時間、樓層、上限",
+      "headline": "金浦或仁川：退稅櫃檯在哪一層、幾點關",
+      "description": "金浦有人櫃檯在3樓36–37號登機門附近，06:30–20:00；仁川第1航廈07:00–22:00、第2航廈07:00–21:30，自助機24小時。最低1萬5,000韓元、市區單張上限600萬、7萬5,000韓元海關線。2026年12月10日確認。",
+      "summary": [
+        "金浦有人退稅櫃檯20:00關（3樓36–37號門附近）；仁川第1航廈到22:00、第2航廈到21:30，三處自助機都是24小時。",
+        "機場櫃檯接受任何退稅公司的憑證、沒有購買金額上限；市區櫃檯單張上限600萬韓元，且只處理自家公司的憑證。",
+        "退稅額7萬5,000韓元以上要帶未開封商品去海關，海關在安全檢查前，所以那些商品要放手提行李。"
+      ],
+      "keywords": [
+        "金浦機場 退稅",
+        "仁川機場 退稅",
+        "退稅櫃檯 時間",
+        "韓國 退稅 上限",
+        "海關 7萬5千韓元"
+      ],
+      "cover_alt": "旅客在機場櫃檯拿著護照與退稅憑證，旁邊有航班看板與封好的購物袋",
+      "figure_alt": "退稅據點結束時間長條圖：金浦櫃檯20:00、仁川第2航廈21:30、第1航廈22:00、自助機24小時",
+      "figure_caption": "各退稅據點停止付款的時間（2026年12月10日確認）。",
+      "figure": {
+        "unit": "",
+        "bars": [
+          {
+            "label": "金浦櫃檯",
+            "text": "20:00",
+            "value": 20.0,
+            "note": "3樓 36–37號門"
+          },
+          {
+            "label": "仁川T2櫃檯",
+            "text": "21:30",
+            "value": 21.5,
+            "note": "3樓 250/253號門"
+          },
+          {
+            "label": "仁川T1櫃檯",
+            "text": "22:00",
+            "value": 22.0,
+            "note": "3樓 28號門"
+          },
+          {
+            "label": "自助退稅機",
+            "text": "24小時",
+            "value": 24.0,
+            "note": "護照掃描",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 6,
+      "faq": [
+        [
+          "金浦機場退稅櫃檯幾點關？",
+          "3樓36–37號登機門附近的有人櫃檯20:00關閉。同一出境區的自助退稅機24小時運作，晚班機也能退，支付韓元、支付寶或微信支付。"
+        ],
+        [
+          "仁川機場退稅櫃檯是24小時嗎？",
+          "自助機是。有人櫃檯第1航廈07:00–22:00（28號門）、第2航廈07:00–21:30（250號門對面、253號門附近）。"
+        ],
+        [
+          "在機場最多能退多少？",
+          "機場櫃檯與自助機沒有購買金額上限，300萬韓元的憑證也可以。上限屬於其他路徑：店內即時退稅單張未滿100萬、整趟500萬韓元以內，市區櫃檯單張600萬韓元。"
+        ],
+        [
+          "什麼時候要去找海關？",
+          "退稅額7萬5,000韓元以上時。帶護照、憑證與未開封商品到安全檢查前的海關。商品在託運行李裡的話，先在報到櫃檯告知航空公司，讓行李貼標後先出示。"
+        ],
+        [
+          "在首爾買的東西可以在金浦退稅嗎？",
+          "可以。金浦機場櫃檯處理任何退稅公司的憑證。條件只有出發前，以及沒用自助機時要在20:00之前。"
+        ]
+      ],
+      "sources": [
+        [
+          "仁川機場 — 退稅櫃檯與自動退稅機（時間、登機門）",
+          "https://business.airport.kr/ap_ko/898/subview.do"
+        ],
+        [
+          "韓國觀光公社 — 免稅店與退稅（每張憑證上限）",
+          "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140736"
+        ],
+        [
+          "Nice Tax Free — 各出境機場退稅櫃檯一覽",
+          "https://nicetaxfree.co.kr/service/cash_counter"
+        ],
+        [
+          "韓國關稅廳 — 退稅所需的出境確認",
+          "https://www.customs.go.kr/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>兩個機場退的是同一種稅，但時鐘不同。<strong>金浦</strong>的有人退稅櫃檯<strong>20:00</strong>關門，<strong>仁川第1航廈</strong>到<strong>22:00</strong>、<strong>第2航廈</strong>到<strong>21:30</strong>；三處的自助退稅機都是<strong>24小時</strong>。</p>\n<p>第二個差別是櫃檯收什麼。<strong>機場</strong>櫃檯接受任何退稅公司的憑證，也沒有購買金額上限；<strong>市區</strong>櫃檯單張上限<strong>600萬韓元</strong>，而且只處理自家公司的憑證。</p>\n<p>不論哪個機場，單張最低<strong>1萬5,000韓元</strong>、商品須在三個月內出境，而退稅額<strong>7萬5,000韓元</strong>以上就得帶著商品去海關。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='counters'>兩個櫃檯、兩個機場</h2>\n<p>退稅在護照查驗之後、免稅區裡辦理。每個機場的海關都在安全檢查之前，所以兩個步驟在不同樓層，順序也固定。</p>\n<div class='table-wrap'><table class='data'>\n<caption>首爾兩座機場的退稅櫃檯（2026年12月10日確認）</caption>\n<thead><tr><th scope='col'>機場</th><th scope='col'>安檢前的海關／自助機</th><th scope='col'>安檢後的有人櫃檯</th><th scope='col'>自助機</th></tr></thead>\n<tbody>\n<tr><td>金浦 國際航廈</td><td>2樓 1號門附近</td><td>3樓 36–37號門附近 06:30–20:00</td><td>24小時</td></tr>\n<tr><td>仁川 第1航廈</td><td>3樓 報到櫃檯E、J附近</td><td>3樓 免稅區28號門附近 07:00–22:00</td><td>24小時</td></tr>\n<tr><td>仁川 第2航廈</td><td>3樓 報到櫃檯F、G附近</td><td>3樓 免稅區250號門對面／253號門附近 07:00–21:30</td><td>24小時</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>金浦的櫃檯觀光公社寫36號門、營運公司寫37號門，所以兩個號碼都列出來，當天請跟著現場標示。自助機在憑證核准後，掃護照即可付款。</p>\n<p>金浦國際航廈是一棟建築、一道安檢，兩個樓層相距三分鐘。仁川是兩座航廈、各自的櫃檯，決定你排哪一列的是登機證上的航廈。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='sizes'>憑證金額決定走哪條路</h2>\n<p>「退稅」這個詞由三套制度共用，各有各的上限。混在一起，就會在同一條隊伍排兩次。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>依憑證金額選擇的退稅路徑（2026年12月10日確認）</caption>\n<thead><tr><th scope='col'>路徑</th><th scope='col'>最低</th><th scope='col'>上限</th><th scope='col'>地點</th></tr></thead>\n<tbody>\n<tr><td>店內即時退稅</td><td>1萬5,000韓元</td><td>單張未滿100萬、整趟500萬韓元以內</td><td>結帳櫃檯，出示護照</td></tr>\n<tr><td>市區退稅櫃檯</td><td>1萬5,000韓元</td><td>單張600萬韓元</td><td>首爾市區，出發前；僅限自家公司</td></tr>\n<tr><td>機場櫃檯或自助機</td><td>1萬5,000韓元</td><td>未設購買金額上限</td><td>金浦3樓、仁川T1／T2 3樓，所有公司</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>退稅額隨憑證放大：公布的表上，10萬韓元退7,000、30萬退1萬9,000、100萬退7萬5,000。比率從5%爬到7.5%，所以一張大憑證比好幾張小憑證有利。</p>\n<p>實務規則很簡單：單張超過<strong>100萬韓元</strong>，店內即時退稅就不能用，帶著憑證去機場；整趟超過<strong>500萬韓元</strong>，連小額憑證的即時退稅也會停。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='customs'>7萬5,000韓元那條線</h2>\n<p>退稅額<strong>7萬5,000韓元</strong>以上，要由海關確認商品確實出境。這時選哪個機場就有差別：海關在安檢之前，所以商品必須放在手提行李、保持未開封。</p>\n<p>商品在託運行李裡的話，報到時告訴航空公司人員裡面有退稅品。行李貼上標籤後先還給你，讓海關看過，再放到櫃檯旁的大件輸送帶。仁川的順序是先自助機：核准或標記為查驗，之後才去排海關。</p>\n<p>7萬5,000韓元以下，自助機通常掃護照就付款，不必檢查。但憑證仍要存在，而且必須是你帶出境的商品。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='timing'>時間：櫃檯、自助機、夜班機</h2>\n<p>櫃檯會先關的機場是金浦。22:30從金浦出發的班機，抵達時<strong>20:00</strong>已過，只剩自助機可用；它付韓元、支付寶或微信支付，不像有人櫃檯那樣有多種貨幣。</p>\n<p>仁川的櫃檯開到傍晚以後，但第2航廈比第1早30分鐘關。兩座航廈的自助機整夜運作，所以凌晨1點的班機退稅可行；但凌晨1點又碰上7萬5,000韓元以上、商品裝箱未開封，就不行，因為海關有它自己的上班時間。</p>\n<p>留時間要以「流程」計算，不是只看班機：報到、自助機、必要時海關、安檢、櫃檯。金浦抓20分鐘，傍晚的仁川第1抓40分鐘比較安全。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='which'>只為退稅，哪個機場輕鬆</h2>\n<p><strong>金浦</strong>是輕鬆的建築：一座航廈、一道安檢，櫃檯與自助機就在報到大廳樓上三層。弱點是20:00關門，以及可領取的貨幣選擇較少。</p>\n<p><strong>仁川</strong>適合晚班機與大額退稅：櫃檯到22:00（T1）與21:30（T2），自助機整夜，海關整天都在看退稅文件。弱點是規模，跑錯航廈就得搭一趟車。</p>\n<p>從金浦出發、退的是首爾的購物，先去市區櫃檯辦完，把機場那段留作確認。哪些店退什麼看<a href='/zh-tw/guides/olive-young-tax-refund/'>退稅指南</a>，把憑證換成金額用<a href='/zh-tw/tools/tax-refund/'>計算工具</a>。</p>\n{{CTA}}\n</section>"
+    },
+    "zh-cn": {
+      "short": "退税：金浦与仁川",
+      "kicker": "K-TripKit 博客・支付・退税",
+      "h1": "金浦还是仁川退税：用时间、楼层与上限决定你的机场",
+      "lead": "金浦的退税柜台20:00关闭，仁川第1航站楼到22:00、第2航站楼到21:30，自助退税机三处都是24小时。同样的税，不同的时钟；还有各柜台收的金额上限，以及超过7万5,000韩元就交给海关的那条线。",
+      "title": "金浦与仁川退税：时间、楼层、上限",
+      "headline": "金浦或仁川：退税柜台在哪层、几点关",
+      "description": "金浦有人柜台在3楼36–37号登机口附近，06:30–20:00；仁川第1航站楼07:00–22:00、第2航站楼07:00–21:30，自助机24小时。最低1万5,000韩元、市区单张上限600万、7万5,000韩元海关线。2026年12月10日确认。",
+      "summary": [
+        "金浦有人退税柜台20:00关（3楼36–37号门附近）；仁川第1航站楼到22:00、第2航站楼到21:30，三处自助机都是24小时。",
+        "机场柜台接受任何退税公司的凭证、没有购买金额上限；市区柜台单张上限600万韩元，且只处理自家公司的凭证。",
+        "退税额7万5,000韩元以上要带未开封商品去海关，海关在安检之前，所以那些商品要放手提行李。"
+      ],
+      "keywords": [
+        "金浦机场 退税",
+        "仁川机场 退税",
+        "退税柜台 时间",
+        "韩国 退税 上限",
+        "海关 7万5千韩元"
+      ],
+      "cover_alt": "旅客在机场柜台拿着护照与退税凭证，旁边是航班看板和封好的购物袋",
+      "figure_alt": "退税点结束时间条形图：金浦柜台20:00、仁川第2航站楼21:30、第1航站楼22:00、自助机24小时",
+      "figure_caption": "各退税点停止付款的时间（2026年12月10日确认）。",
+      "figure": {
+        "unit": "",
+        "bars": [
+          {
+            "label": "金浦柜台",
+            "text": "20:00",
+            "value": 20.0,
+            "note": "3楼 36–37号门"
+          },
+          {
+            "label": "仁川T2柜台",
+            "text": "21:30",
+            "value": 21.5,
+            "note": "3楼 250/253号门"
+          },
+          {
+            "label": "仁川T1柜台",
+            "text": "22:00",
+            "value": 22.0,
+            "note": "3楼 28号门"
+          },
+          {
+            "label": "自助退税机",
+            "text": "24小时",
+            "value": 24.0,
+            "note": "护照扫描",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 6,
+      "faq": [
+        [
+          "金浦机场退税柜台几点关？",
+          "3楼36–37号登机口附近的有人柜台20:00关闭。同一出境区的自助退税机24小时运作，晚班机也能退，支付韩元、支付宝或微信支付。"
+        ],
+        [
+          "仁川机场退税柜台是24小时吗？",
+          "自助机是。有人柜台第1航站楼07:00–22:00（28号门）、第2航站楼07:00–21:30（250号门对面、253号门附近）。"
+        ],
+        [
+          "在机场最多能退多少？",
+          "机场柜台和自助机没有购买金额上限，300万韩元的凭证也可以。上限属于其他路径：店内即时退税单张未满100万、整趟500万韩元以内，市区柜台单张600万韩元。"
+        ],
+        [
+          "什么时候要去找海关？",
+          "退税额7万5,000韩元以上时。带护照、凭证和未开封商品到安检前的海关。商品在托运行李里的话，先在值机柜台告知航空公司，让行李贴标后先出示。"
+        ],
+        [
+          "在首尔买的东西可以在金浦退税吗？",
+          "可以。金浦机场柜台处理任何退税公司的凭证。条件只有出发前，以及不用自助机时要在20:00之前。"
+        ]
+      ],
+      "sources": [
+        [
+          "仁川机场 — 退税柜台与自助退税机（时间、登机口）",
+          "https://business.airport.kr/ap_ko/898/subview.do"
+        ],
+        [
+          "韩国观光公社 — 免税店与退税（每张凭证上限）",
+          "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140736"
+        ],
+        [
+          "Nice Tax Free — 各出境机场退税柜台一览",
+          "https://nicetaxfree.co.kr/service/cash_counter"
+        ],
+        [
+          "韩国关税厅 — 退税所需的出境确认",
+          "https://www.customs.go.kr/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>结论</h2>\n<p>两个机场退的是同一种税，但时钟不同。<strong>金浦</strong>的有人退税柜台<strong>20:00</strong>关门，<strong>仁川第1航站楼</strong>到<strong>22:00</strong>、<strong>第2航站楼</strong>到<strong>21:30</strong>；三处的自助退税机都是<strong>24小时</strong>。</p>\n<p>第二个差别是柜台收什么。<strong>机场</strong>柜台接受任何退税公司的凭证，也没有购买金额上限；<strong>市区</strong>柜台单张上限<strong>600万韩元</strong>，而且只处理自家公司的凭证。</p>\n<p>不论哪个机场，单张最低<strong>1万5,000韩元</strong>、商品须在三个月内出境，而退税额<strong>7万5,000韩元</strong>以上就得带着商品去海关。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='counters'>两个柜台、两个机场</h2>\n<p>退税在护照查验之后、免税区里办理。每个机场的海关都在安检之前，所以两个步骤在不同楼层，顺序也固定。</p>\n<div class='table-wrap'><table class='data'>\n<caption>首尔两座机场的退税柜台（2026年12月10日确认）</caption>\n<thead><tr><th scope='col'>机场</th><th scope='col'>安检前的海关／自助机</th><th scope='col'>安检后的有人柜台</th><th scope='col'>自助机</th></tr></thead>\n<tbody>\n<tr><td>金浦 国际航站楼</td><td>2楼 1号门附近</td><td>3楼 36–37号门附近 06:30–20:00</td><td>24小时</td></tr>\n<tr><td>仁川 第1航站楼</td><td>3楼 值机柜台E、J附近</td><td>3楼 免税区28号门附近 07:00–22:00</td><td>24小时</td></tr>\n<tr><td>仁川 第2航站楼</td><td>3楼 值机柜台F、G附近</td><td>3楼 免税区250号门对面／253号门附近 07:00–21:30</td><td>24小时</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>金浦的柜台观光公社写36号门、运营公司写37号门，所以两个号码都列出来，当天请跟着现场标识走。自助机在凭证核准后，扫护照即可付款。</p>\n<p>金浦国际航站楼是一栋建筑、一道安检，两个楼层相距三分钟。仁川是两座航站楼、各自的柜台，决定你排哪一列的是登机牌上的航站楼。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='sizes'>凭证金额决定走哪条路</h2>\n<p>“退税”这个词由三套制度共用，各有各的上限。混在一起，就会在同一条队伍排两次。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>按凭证金额选择的退税路径（2026年12月10日确认）</caption>\n<thead><tr><th scope='col'>路径</th><th scope='col'>最低</th><th scope='col'>上限</th><th scope='col'>地点</th></tr></thead>\n<tbody>\n<tr><td>店内即时退税</td><td>1万5,000韩元</td><td>单张未满100万、整趟500万韩元以内</td><td>收银台，出示护照</td></tr>\n<tr><td>市区退税柜台</td><td>1万5,000韩元</td><td>单张600万韩元</td><td>首尔市区，出发前；仅限自家公司</td></tr>\n<tr><td>机场柜台或自助机</td><td>1万5,000韩元</td><td>未设购买金额上限</td><td>金浦3楼、仁川T1／T2 3楼，所有公司</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>退税额随凭证放大：公布的表上，10万韩元退7,000、30万退1万9,000、100万退7万5,000。比率从5%爬到7.5%，所以一张大凭证比好几张小凭证有利。</p>\n<p>实务规则很简单：单张超过<strong>100万韩元</strong>，店内即时退税就不能用，带着凭证去机场；整趟超过<strong>500万韩元</strong>，连小额凭证的即时退税也会停。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='customs'>7万5,000韩元那条线</h2>\n<p>退税额<strong>7万5,000韩元</strong>以上，要由海关确认商品确实出境。这时选哪个机场就有差别：海关在安检之前，所以商品必须放在手提行李、保持未开封。</p>\n<p>商品在托运行李里的话，值机时告诉航空公司人员里面有退税品。行李贴上标签后先还给你，让海关看过，再放到柜台旁的大件输送带。仁川的顺序是先自助机：核准或标记为查验，之后才去排海关。</p>\n<p>7万5,000韩元以下，自助机通常扫护照就付款，不必检查。但凭证仍要存在，而且必须是你带出境的商品。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='timing'>时间：柜台、自助机、夜班机</h2>\n<p>柜台会先关的机场是金浦。22:30从金浦出发的班机，抵达时<strong>20:00</strong>已过，只剩自助机可用；它付韩元、支付宝或微信支付，不像有人柜台那样有多种货币。</p>\n<p>仁川的柜台开到傍晚以后，但第2航站楼比第1早30分钟关。两座航站楼的自助机整夜运作，所以凌晨1点的班机退税可行；但凌晨1点又碰上7万5,000韩元以上、商品装箱未开封，就不行，因为海关有它自己的上班时间。</p>\n<p>留时间要按“流程”计算，不是只看班机：值机、自助机、必要时海关、安检、柜台。金浦留20分钟，傍晚的仁川第1留40分钟比较安全。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='which'>只为退税，哪个机场轻松</h2>\n<p><strong>金浦</strong>是轻松的建筑：一座航站楼、一道安检，柜台与自助机就在值机大厅楼上三层。弱点是20:00关门，以及可领取的货币选择较少。</p>\n<p><strong>仁川</strong>适合晚班机与大额退税：柜台到22:00（T1）与21:30（T2），自助机整夜，海关整天都在看退税文件。弱点是规模，跑错航站楼就得坐一趟车。</p>\n<p>从金浦出发、退的是首尔的购物，先去市区柜台办完，把机场那段留作确认。哪些店退什么看<a href='/zh-cn/guides/olive-young-tax-refund/'>退税指南</a>，把凭证换成金额用<a href='/zh-cn/tools/tax-refund/'>计算工具</a>。</p>\n{{CTA}}\n</section>"
+    },
+    "ko": {
+      "short": "환급: 김포와 인천",
+      "kicker": "K-TripKit 블로그 · 결제·환급",
+      "h1": "김포냐 인천이냐, 세금환급은 어느 공항에서: 시간·층·한도로 정하기",
+      "lead": "김포 환급창구는 20:00에 닫고, 인천은 제1터미널 22:00·제2터미널 21:30까지 엽니다. 무인 환급기는 세 곳 모두 24시간입니다. 같은 세금인데 시계가 다르고, 창구가 받는 금액도 다릅니다. 세관 확인이 필요한 7만5,000원 선까지 정리했습니다.",
+      "title": "김포·인천 세금환급: 시간과 층, 한도",
+      "headline": "김포냐 인천이냐: 환급 창구의 위치와 닫는 시각",
+      "description": "김포 유인 환급창구는 3층 36~37번 게이트, 06:30~20:00. 인천은 T1 07:00~22:00, T2 07:00~21:30이고 무인기는 24시간. 최저 1만5,000원, 시내 600만 원 한도, 7만5,000원 세관선. 2026년 12월 10일 확인.",
+      "summary": [
+        "김포 유인 환급창구는 20:00에 닫고(3층 36~37번 게이트), 인천은 T1 22:00·T2 21:30까지이며 무인 환급기는 세 곳 모두 24시간입니다.",
+        "공항 창구는 모든 환급회사 전표를 받고 구매액 한도가 없지만, 시내 창구는 영수증당 600만 원까지이고 자사 전표만 처리합니다.",
+        "환급액이 7만5,000원 이상이면 미개봉 상품을 들고 세관으로 가야 합니다. 세관은 보안검색 전이라 그 상품은 기내 수하물에 넣습니다."
+      ],
+      "keywords": [
+        "김포공항 세금환급",
+        "인천공항 택스리펀드",
+        "환급창구 운영시간",
+        "한국 세금환급 한도",
+        "세관 7만5천원"
+      ],
+      "cover_alt": "공항 창구에서 여권과 환급 전표를 내미는 여행자. 옆에 출발 안내판과 봉인된 쇼핑백",
+      "figure_alt": "환급 창구 마감 시각 막대 차트: 김포 창구 20:00, 인천 제2터미널 21:30, 제1터미널 22:00, 무인기 24시간",
+      "figure_caption": "환급 거점별 지급 마감 시각(2026년 12월 10일 확인).",
+      "figure": {
+        "unit": "",
+        "bars": [
+          {
+            "label": "김포 창구",
+            "text": "20:00",
+            "value": 20.0,
+            "note": "3층 36~37번 게이트"
+          },
+          {
+            "label": "인천 T2 창구",
+            "text": "21:30",
+            "value": 21.5,
+            "note": "3층 250·253번 게이트"
+          },
+          {
+            "label": "인천 T1 창구",
+            "text": "22:00",
+            "value": 22.0,
+            "note": "3층 28번 게이트"
+          },
+          {
+            "label": "무인 환급기",
+            "text": "24시간",
+            "value": 24.0,
+            "note": "여권 인식",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 6,
+      "faq": [
+        [
+          "김포공항 환급창구는 몇 시에 닫나요?",
+          "3층 36~37번 게이트 근처 유인 창구가 20:00에 닫습니다. 같은 출국 구역의 무인 환급기는 24시간 돌아가므로 밤 비행기도 원화·알리페이·위챗페이로 받을 수 있습니다."
+        ],
+        [
+          "인천공항 환급창구는 24시간인가요?",
+          "무인기는 그렇습니다. 유인 창구는 제1터미널 07:00~22:00(28번 게이트), 제2터미널 07:00~21:30(250번 게이트 맞은편·253번 게이트 부근)입니다."
+        ],
+        [
+          "공항에서 얼마까지 환급되나요?",
+          "공항 창구와 무인기에는 구매액 한도가 없어 300만 원 영수증도 됩니다. 한도는 다른 경로에 있습니다. 매장 즉시환급은 영수증당 100만 원 미만·여행 전체 500만 원 이하, 시내 창구는 영수증당 600만 원입니다."
+        ],
+        [
+          "세관에는 언제 가야 하나요?",
+          "환급액이 7만5,000원 이상일 때입니다. 여권, 전표, 미개봉 상품을 들고 보안검색 전 세관으로 가세요. 상품이 위탁 수하물에 있으면 체크인 때 항공사에 알려 태그를 붙인 뒤 먼저 보여 주면 됩니다."
+        ],
+        [
+          "서울에서 산 물건을 김포에서 환급받을 수 있나요?",
+          "됩니다. 김포 공항 창구는 모든 환급회사 전표를 처리합니다. 조건은 출발 전, 그리고 무인기를 쓰지 않는다면 20:00 이전입니다."
+        ]
+      ],
+      "sources": [
+        [
+          "인천국제공항 — 내국세환급 창구·무인기기(이용시간·게이트)",
+          "https://business.airport.kr/ap_ko/898/subview.do"
+        ],
+        [
+          "한국관광공사 — 면세점과 세금환급(영수증당 한도)",
+          "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140736"
+        ],
+        [
+          "나이스택스프리 — 출국장별 환급창구 안내",
+          "https://nicetaxfree.co.kr/service/cash_counter"
+        ],
+        [
+          "관세청 — 세금환급을 위한 반출확인",
+          "https://www.customs.go.kr/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>결론</h2>\n<p>두 공항 모두 같은 세금을 돌려주지만 시계가 다릅니다. <strong>김포</strong>의 유인 환급창구는 <strong>20:00</strong>에 닫고, <strong>인천 제1터미널</strong>은 <strong>22:00</strong>, <strong>제2터미널</strong>은 <strong>21:30</strong>까지입니다. 무인 환급기는 세 곳 모두 <strong>24시간</strong>입니다.</p>\n<p>두 번째 차이는 창구가 받는 범위입니다. <strong>공항</strong> 창구는 어느 환급회사 전표든 받고 구매액 한도를 두지 않습니다. <strong>시내</strong> 창구는 영수증당 <strong>600만 원</strong>까지이고 자사 전표만 처리합니다.</p>\n<p>어느 공항이든 최저 <strong>1만5,000원</strong>, 상품은 3개월 안에 반출, 그리고 환급액이 <strong>7만5,000원 이상</strong>이면 상품을 들고 세관으로 가야 합니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='counters'>두 창구, 두 공항</h2>\n<p>환급은 출국심사 뒤 면세구역에서 합니다. 어느 공항이든 세관은 보안검색 전에 있어서, 두 절차는 층이 다르고 순서도 정해져 있습니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>서울 두 공항의 세금환급 창구 (2026년 12월 10일 확인)</caption>\n<thead><tr><th scope='col'>공항</th><th scope='col'>보안검색 전 세관·무인기</th><th scope='col'>보안검색 후 유인 창구</th><th scope='col'>무인기</th></tr></thead>\n<tbody>\n<tr><td>김포 국제선 터미널</td><td>2층 1번 게이트 부근</td><td>3층 36~37번 게이트 부근 06:30~20:00</td><td>24시간</td></tr>\n<tr><td>인천 제1터미널</td><td>3층 체크인 E·J 카운터 부근</td><td>3층 면세구역 28번 게이트 부근 07:00~22:00</td><td>24시간</td></tr>\n<tr><td>인천 제2터미널</td><td>3층 체크인 F·G 카운터 부근</td><td>3층 면세구역 250번 게이트 맞은편·253번 부근 07:00~21:30</td><td>24시간</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>김포 창구는 관광공사가 36번 게이트, 운영사가 37번 게이트로 안내해 둘 다 적었습니다. 당일에는 현장 표지를 따르세요. 무인기는 전표가 승인돼 있으면 여권 인식으로 지급합니다.</p>\n<p>김포 국제선은 건물 하나에 보안검색 하나라 두 층이 3분 거리입니다. 인천은 터미널이 둘이고 창구도 따로여서, 탑승권의 터미널이 줄 설 곳을 정합니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='sizes'>영수증 크기로 창구가 갈린다</h2>\n<p>'환급'이라는 말을 세 제도가 나눠 쓰고, 각각 한도가 다릅니다. 섞으면 같은 줄에 두 번 서게 됩니다.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>영수증 금액별 환급 경로 (2026년 12월 10일 확인)</caption>\n<thead><tr><th scope='col'>경로</th><th scope='col'>최저</th><th scope='col'>한도</th><th scope='col'>장소</th></tr></thead>\n<tbody>\n<tr><td>매장 즉시환급</td><td>1만5,000원</td><td>영수증당 100만 원 미만, 여행 전체 500만 원 이하</td><td>계산대에서 여권 제시</td></tr>\n<tr><td>시내 환급창구</td><td>1만5,000원</td><td>영수증당 600만 원</td><td>공항 전, 서울 시내. 자사 전표만</td></tr>\n<tr><td>공항 창구·무인기</td><td>1만5,000원</td><td>구매액 한도 없음</td><td>김포 3층, 인천 T1·T2 3층. 전 회사</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>환급액은 영수증에 비례합니다. 공표표 기준 10만 원에 7,000원, 30만 원에 1만9,000원, 100만 원에 7만5,000원입니다. 비율이 5~7.5%로 올라가므로 작은 영수증 여러 장보다 한 장이 유리합니다.</p>\n<p>실무 규칙은 간단합니다. 한 장이 <strong>100만 원</strong>을 넘으면 매장 즉시환급은 못 쓰고 전표를 들고 공항으로 갑니다. 여행 전체가 <strong>500만 원</strong>을 넘으면 작은 영수증도 즉시환급이 멈춥니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='customs'>7만5,000원의 선</h2>\n<p>환급액이 <strong>7만5,000원</strong> 이상이면 상품이 국외로 나갔는지 세관이 확인합니다. 여기서 고른 공항이 작용합니다. 세관은 보안검색 전에 있으니 상품은 기내 수하물에 넣어 미개봉으로 들고 가야 합니다.</p>\n<p>상품이 위탁 수하물에 있으면 체크인 때 항공사 직원에게 환급 대상품이 있다고 알리세요. 짐에 태그를 붙여 돌려받아 세관에 보여 준 뒤, 창구 옆 대형 벨트에 넣습니다. 인천은 무인기가 먼저이고, 승인되거나 검사 대상으로 표시된 다음에 세관 줄로 갑니다.</p>\n<p>7만5,000원 미만이면 대개 무인기가 여권 인식만으로 지급합니다. 그래도 전표는 있어야 하고, 반출하는 상품의 전표여야 합니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='timing'>시간: 창구, 무인기, 밤 비행기</h2>\n<p>창구에 닫힐 수 있는 공항은 김포입니다. 김포 22:30 출발편은 <strong>20:00</strong> 마감 뒤에 도착하니 선택지는 무인기뿐입니다. 원화·알리페이·위챗페이로 지급하고, 유인 창구처럼 통화가 넓지는 않습니다.</p>\n<p>인천은 저녁 출발편까지 창구가 열려 있지만 T2가 T1보다 30분 먼저 닫습니다. 두 터미널 모두 무인기가 밤새 돌아 01:00 출발편도 환급 자체는 됩니다. 다만 7만5,000원 이상에 봉인된 상자가 있는 01:00편은 다릅니다. 세관 창구에는 세관의 근무 시간이 있습니다.</p>\n<p>여유는 '비행기까지'가 아니라 '순서까지'로 잡으세요. 체크인, 무인기, 필요하면 세관, 보안검색, 창구. 김포는 20분, 저녁 인천 T1은 40분을 보면 안전합니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='which'>환급만 놓고 보면 어느 공항이 편한가</h2>\n<p><strong>김포</strong>는 건물이 편합니다. 터미널 하나, 보안검색 하나, 창구와 무인기는 체크인홀 위 3층입니다. 약점은 20:00 마감과 받을 수 있는 통화가 적다는 점입니다.</p>\n<p><strong>인천</strong>은 밤 비행기와 큰 환급에 강합니다. 창구는 T1 22:00, T2 21:30까지, 무인기는 밤새, 세관은 하루 종일 환급 서류를 봅니다. 약점은 규모라서 터미널을 잘못 잡으면 열차를 타야 합니다.</p>\n<p>김포에서 출발하며 서울 쇼핑을 환급한다면 시내 창구에서 먼저 끝내고, 공항 단계는 확인만 남기세요. 어느 매장이 무엇을 환급하는지는 <a href='/ko/guides/olive-young-tax-refund/'>환급 가이드</a>, 영수증을 금액으로 바꾸는 것은 <a href='/ko/tools/tax-refund/'>계산 도구</a>입니다.</p>\n{{CTA}}\n</section>"
+    }
+  }
+}

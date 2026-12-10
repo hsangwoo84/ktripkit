@@ -1,0 +1,493 @@
+{
+  "slug": "inspire-arena-incheon-concert-transfer-2026",
+  "category": "kpop",
+  "publish": "2026-12-10",
+  "updated": "2026-12-10",
+  "order": 56,
+  "cta": [
+    "concert-venues",
+    "airport-transfer"
+  ],
+  "langs": {
+    "en": {
+      "short": "Inspire Arena: shuttle and last train",
+      "kicker": "K-TripKit Blog · K-pop & shows",
+      "h1": "Inspire Arena: the free shuttle, the 23:30 last bus, and the 23:32 train you will miss",
+      "lead": "The arena is next to Incheon Airport, not in Seoul. The free shuttle takes you there from Cargo Terminal station, but brings you back to Terminal 2 with a last departure of 23:30 — two minutes after the last Seoul-bound airport train leaves. Here is the plan that actually works.",
+      "title": "Inspire Arena: shuttle, last bus and the 23:32 train",
+      "headline": "Inspire Arena: how the shuttle back works, and why 23:30 misses the train",
+      "description": "Inspire Arena sits by Incheon Airport: AREX to Cargo Terminal, free shuttle, return to Terminal 2 only with a 23:30 last bus, while the last Seoul train leaves 23:32. Night buses and taxi. Checked 10 Dec 2026.",
+      "summary": [
+        "Take the all-stop airport train to Cargo Terminal station and the free show-day shuttle from exit 2; the express train does not stop there and its last departure is 22:48.",
+        "Coming back, the free shuttle goes to Terminal 2 only and its last departure is 23:30, while the last Seoul-bound airport train leaves Terminal 2 at 23:32 — the connection does not exist.",
+        "Plan on a show that ends by 22:30, a night bus from Terminal 2 (₩17,000–18,000, running past 01:00), a ₩70,000–90,000 taxi, or a room on Yeongjongdo."
+      ],
+      "keywords": [
+        "inspire arena how to get there",
+        "inspire arena shuttle",
+        "inspire arena last train",
+        "incheon airport night bus",
+        "yeongjongdo concert"
+      ],
+      "cover_alt": "Fans walking out of a large arena at night toward a row of waiting shuttle buses, an airport control tower lit in the distance",
+      "figure_alt": "Bar chart of trip times from Inspire Arena: Hongdae 55 minutes, taxi to Seoul 60 to 80 minutes, Myeongdong 90 minutes, Gangnam 90 minutes",
+      "figure_caption": "How far the arena is from where you are staying, on the train and in a taxi (checked 10 Dec 2026).",
+      "figure": {
+        "unit": "min",
+        "bars": [
+          {
+            "label": "Hongdae",
+            "text": "55 min",
+            "value": 55,
+            "note": "1 transfer"
+          },
+          {
+            "label": "Taxi to Seoul",
+            "text": "60–80 min",
+            "value": 70,
+            "note": "₩70,000–90,000",
+            "tone": "accent"
+          },
+          {
+            "label": "Myeongdong",
+            "text": "90 min",
+            "value": 90,
+            "note": "1 transfer"
+          },
+          {
+            "label": "Gangnam",
+            "text": "90 min",
+            "value": 90,
+            "note": "1 transfer"
+          }
+        ]
+      },
+      "read_minutes": 7,
+      "faq": [
+        [
+          "How do I get to Inspire Arena from Seoul?",
+          "Take the all-stop airport train to Cargo Terminal station, leave by exit 2, and ride the free arena shuttle on show days. The express train does not stop at Cargo Terminal, and its last departure toward the airport is 22:48."
+        ],
+        [
+          "Does the free shuttle go back to Cargo Terminal station?",
+          "No. The return shuttle goes to Incheon Airport Terminal 2 only, from a marked stop outside the arena. The boarding point you arrived at is not the one you leave from."
+        ],
+        [
+          "Can I catch the last train after a show at Inspire Arena?",
+          "Only if you are at Terminal 2 before 23:32. The last shuttle leaves the arena at 23:30, so it cannot make it. Take an earlier shuttle — be at the stop by about 22:30 — or use a night bus."
+        ],
+        [
+          "What are my options if the show ends after 22:30?",
+          "Night buses from Terminal 2 run past 01:00 to Seoul Station, Hongdae, Gangnam, COEX and Jamsil at ₩17,000–18,000, or a taxi into Seoul costs ₩70,000–90,000 and takes 60–80 minutes."
+        ],
+        [
+          "Is there anywhere to stay near the arena?",
+          "The arena is inside the Inspire resort complex on Yeongjongdo, and Incheon Airport's hotels are one shuttle stop away. For a show that ends late, a room beats a 90-minute ride back to Seoul."
+        ]
+      ],
+      "sources": [
+        [
+          "Incheon Airport — Seoul late-night buses from Terminal 2 (times, fares)",
+          "https://www.airport.kr/ap_en/1510/subview.do"
+        ],
+        [
+          "AREX — all-stop timetable and fares",
+          "https://www.airportrailroad.com/train/normal/fare"
+        ],
+        [
+          "Inspire Resort — arena shuttle notice (Korean PDF, Jul 2026)",
+          "https://www.inspireresorts.com/pdfs/Arena_Shuttle_Info_K.pdf"
+        ],
+        [
+          "Incheon Airport — tax refund and terminal facility guide",
+          "https://business.airport.kr/ap_ko/898/subview.do"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer</h2>\n<p>Inspire Arena is not in Seoul. It is on Yeongjongdo, next to Incheon Airport: an airport-train ride to <strong>Cargo Terminal station</strong>, then a free shuttle from exit 2 that runs on show days.</p>\n<p>The return trip is the part that catches people. The free shuttle goes back to <strong>Terminal 2 only</strong>, and its last departure is <strong>23:30</strong>. The last Seoul-bound airport train leaves Terminal 2 at <strong>23:32</strong>. Two minutes is not a connection — it is a missed train.</p>\n<p>So the plan is either a show that ends early enough to be on a bus before 23:00, or one of the night buses from Terminal 2 that run until the small hours, or a taxi at <strong>₩70,000–90,000</strong> for 60–80 minutes into Seoul.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='there'>Getting there</h2>\n<p>Take the <strong>all-stop</strong> airport train to Cargo Terminal station. The express train does not stop there — and its last departure toward the airport is 22:48, so an evening plan that leans on it is already too late. From Cargo Terminal, exit 2 puts you at the shuttle stop.</p>\n<p>The arena shuttle is free and runs on show days from <strong>five hours before the show starts until the start</strong>, with extra buses when one fills. It is a 20-minute ride; the queue is the variable, not the distance.</p>\n<p>From the other side, the arena sits about <strong>55 minutes</strong> from Hongdae and <strong>90 minutes</strong> from Myeongdong or Gangnam by train, with one transfer. Those are normal-hours numbers — check the last train before you rely on them at night.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='back'>Getting back: the two-minute gap</h2>\n<p>After the show, the free shuttle leaves from a marked spot outside the arena — not the stop you arrived at — and it goes to <strong>Terminal 2</strong>, not back to Cargo Terminal. It keeps running for up to <strong>90 minutes after the show ends</strong>, but whatever time the show finishes, the <strong>last bus leaves at 23:30</strong>, and the resort warns of waits of 30 minutes or more at the stop.</p>\n<p>Terminal 2's last Seoul-bound airport train leaves at <strong>23:32</strong>; Terminal 1's at <strong>23:38</strong>. A 23:30 bus cannot make either — the bus still has to drive there, and you still have to walk to the platform.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>Last departures from Incheon Airport toward Seoul, checked 10 Dec 2026</caption>\n<thead><tr><th scope='col'>From</th><th scope='col'>Service</th><th scope='col' class='num'>Last departure</th><th scope='col'>Where it ends</th></tr></thead>\n<tbody>\n<tr><td>Terminal 2</td><td>AREX all-stop</td><td class='num'>23:32</td><td>Seoul Station</td></tr>\n<tr><td>Terminal 1</td><td>AREX all-stop</td><td class='num'>23:38</td><td>Seoul Station</td></tr>\n<tr><td>Terminal 2</td><td>Night bus N6701</td><td class='num'>23:30</td><td>Seoul Station, Euljiro, DDP</td></tr>\n<tr><td>Terminal 2</td><td>Night bus N6002</td><td class='num'>23:40</td><td>Hongdae, Cheongnyangni</td></tr>\n<tr><td>Terminal 2</td><td>Night bus N6000</td><td class='num'>23:50</td><td>Gangnam Express Bus Terminal</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>The 23:30 night bus and the 23:30 shuttle leave at the same minute from different places — one from the terminal, one from the arena. If you are on the shuttle at 23:30, that bus is already gone.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='planb'>Plan B: night buses, taxi, or sleep there</h2>\n<p>If the show runs past 22:30, skip the last train and aim at the night buses from Terminal 2, which keep leaving through the night: <strong>N6701</strong> to Seoul Station and Dongdaemun at 00:20 and 01:20, <strong>N6002</strong> to Hongdae and Cheongnyangni at 00:10, 00:40 and 01:20, <strong>N6000</strong> to Gangnam at 00:30 and 01:10, <strong>N6703</strong> to COEX and Jamsil at 00:00, 00:45 and 01:25.</p>\n<p>Fares are <strong>₩17,000</strong> on N6000 and N6002, <strong>₩18,000</strong> on N6701 and N6703, bought at the ticket desk or the machine; the stop is in the Transportation Center on B1, not at the kerb outside arrivals.</p>\n<p>The taxi is the simple answer for three or four people: <strong>₩70,000–90,000</strong> and <strong>60–80 minutes</strong> to Seoul, roughly the same as four night-bus tickets. And the least stressful option of all is a room on Yeongjongdo — the arena is inside a resort complex, so a late show ends with a lift, not a timetable.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='arithmetic'>The arithmetic to do before you book</h2>\n<p>Work backwards from the last train: to be on the <strong>23:32</strong> from Terminal 2, you want to be at the terminal by about <strong>23:20</strong>. The shuttle takes 20 minutes and can queue for 30, so you want to be at the stop by <strong>22:30</strong> — which means leaving your seat as the show ends, not after the encore.</p>\n<p>In practice that suits a show that starts at 17:00 or 18:00 and runs two hours. A 19:00 start with a two-hour set ends at 21:00: comfortable. A 19:00 start where the artist returns twice ends at 21:30 or later: the last train is gone, and you are choosing between a night bus at 00:20 and a taxi.</p>\n<p>None of this is a reason to skip the show — 15,000 seats next to an airport is a venue you plan around, not against. Just decide before the encore, not at the kerb.</p>\n{{CTA}}\n</section>"
+    },
+    "ja": {
+      "short": "インスパイア・アリーナの行き帰り",
+      "kicker": "K-TripKit ブログ・K-POP・公演",
+      "h1": "インスパイア・アリーナ：無料シャトル、23:30の最終バス、乗れない23:32の列車",
+      "lead": "会場はソウルではなく仁川空港の隣です。無料シャトルは貨物ターミナル駅から会場へ運びますが、帰りは第2ターミナル行きで最終が23:30。ソウル行き空港鉄道の最終は23:32なので、2分差で乗れません。実際に機能する計画をまとめました。",
+      "title": "インスパイア・アリーナ：シャトルと最終バス、23:32の壁",
+      "headline": "インスパイア・アリーナ：帰りのシャトルと、23:30で乗れない列車",
+      "description": "会場は仁川空港の隣。空港鉄道で貨物ターミナル駅へ、2番出口から無料シャトル。帰りは第2ターミナル行きのみで最終23:30、ソウル行き最終列車は23:32。深夜バスとタクシーの代替案まで。2026年12月10日確認。",
+      "summary": [
+        "空港鉄道の一般列車で貨物ターミナル駅へ、2番出口の無料シャトルで会場へ。直通列車は停まらず、空港方面の最終は22:48です。",
+        "帰りの無料シャトルは第2ターミナル行きのみで最終23:30。ソウル行き空港鉄道の最終は第2ターミナル23:32なので、この接続は成立しません。",
+        "22:30までに終わる公演にするか、第2ターミナル発の深夜バス（1万7,000〜1万8,000ウォン、01時台まで）、タクシー7万〜9万ウォン、永宗島泊のどれかを選びます。"
+      ],
+      "keywords": [
+        "インスパイアアリーナ 行き方",
+        "インスパイアアリーナ シャトル",
+        "インスパイアアリーナ 終電",
+        "仁川空港 深夜バス",
+        "永宗島 公演"
+      ],
+      "cover_alt": "夜のアリーナから出て、待機するシャトルバスの列へ歩く観客。遠くに明かりのついた空港の管制塔",
+      "figure_alt": "インスパイア・アリーナからの所要時間の棒グラフ：弘大55分、ソウルへのタクシー60〜80分、明洞90分、江南90分",
+      "figure_caption": "泊まる場所から会場までの距離（電車とタクシー、2026年12月10日確認）。",
+      "figure": {
+        "unit": "分",
+        "bars": [
+          {
+            "label": "弘大",
+            "text": "55分",
+            "value": 55,
+            "note": "乗換1回"
+          },
+          {
+            "label": "ソウルへタクシー",
+            "text": "60〜80分",
+            "value": 70,
+            "note": "7万〜9万ウォン",
+            "tone": "accent"
+          },
+          {
+            "label": "明洞",
+            "text": "90分",
+            "value": 90,
+            "note": "乗換1回"
+          },
+          {
+            "label": "江南",
+            "text": "90分",
+            "value": 90,
+            "note": "乗換1回"
+          }
+        ]
+      },
+      "read_minutes": 7,
+      "faq": [
+        [
+          "ソウルからインスパイア・アリーナへはどう行きますか？",
+          "空港鉄道の一般列車で貨物ターミナル駅へ、2番出口から公演日の無料シャトルに乗ります。直通列車は貨物ターミナルに停まらず、空港方面の最終は22:48です。"
+        ],
+        [
+          "無料シャトルは貨物ターミナル駅に戻りますか？",
+          "戻りません。帰りのシャトルは会場外の指定場所から仁川空港第2ターミナル行きのみです。行きに降りた場所が帰りの乗り場ではありません。"
+        ],
+        [
+          "公演後に終電に間に合いますか？",
+          "第2ターミナルに23:32より前に着ける場合だけです。最終シャトルは23:30に会場を出るので間に合いません。22:30ごろまでに乗り場に着くか、深夜バスに切り替えてください。"
+        ],
+        [
+          "22:30以降に終わる公演ならどうしますか？",
+          "第2ターミナル発の深夜バスが01時台までソウル駅・弘大・江南・COEX・蚕室方面へ1万7,000〜1万8,000ウォンで出ています。タクシーならソウルまで7万〜9万ウォン、60〜80分です。"
+        ],
+        [
+          "会場の近くに泊まる場所はありますか？",
+          "会場は永宗島のインスパイア・リゾート内で、仁川空港のホテルもシャトル1本です。遅い公演なら、ソウルまで90分戻るより部屋を取るほうが楽です。"
+        ]
+      ],
+      "sources": [
+        [
+          "仁川空港 — 第2ターミナル発ソウル行き深夜バス（時刻・運賃）",
+          "https://www.airport.kr/ap_en/1510/subview.do"
+        ],
+        [
+          "AREX（空港鉄道）— 一般列車の時刻表と運賃",
+          "https://www.airportrailroad.com/train/normal/fare"
+        ],
+        [
+          "インスパイア・リゾート — アリーナシャトル案内（韓国語PDF、2026年7月）",
+          "https://www.inspireresorts.com/pdfs/Arena_Shuttle_Info_K.pdf"
+        ],
+        [
+          "仁川空港 — ターミナル施設案内",
+          "https://business.airport.kr/ap_ko/898/subview.do"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>インスパイア・アリーナはソウルにありません。仁川空港の隣、永宗島です。空港鉄道で<strong>貨物ターミナル駅</strong>へ行き、2番出口から公演日だけ走る無料シャトルに乗ります。</p>\n<p>つまずくのは帰りです。無料シャトルは<strong>第2ターミナル行きのみ</strong>で、最終は<strong>23:30</strong>。ソウル行き空港鉄道の最終は第2ターミナル<strong>23:32</strong>発です。2分は乗り継ぎではなく、乗り遅れです。</p>\n<p>だから計画は三つに一つ。23:00より前にバスへ乗れる終演時刻の公演にする、第2ターミナル発の深夜バスで未明まで戻る、あるいはタクシーで<strong>7万〜9万ウォン</strong>・60〜80分かけてソウルへ入る。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='there'>行き方</h2>\n<p>空港鉄道の<strong>一般列車</strong>で貨物ターミナル駅へ。直通列車はここに停まりません。しかも空港方面の最終は22:48なので、夜の計画を直通列車に預けると既に手遅れです。貨物ターミナル駅の2番出口を出ればシャトルのりばです。</p>\n<p>アリーナのシャトルは無料で、公演日は<strong>開演5時間前から開演まで</strong>運行し、満車になれば増車します。所要は約20分。読めないのは距離ではなく列です。</p>\n<p>逆方向で見ると、会場から弘大まで約<strong>55分</strong>、明洞や江南まで約<strong>90分</strong>（乗換1回）。これは通常時間帯の数字で、夜に当てにする前に終電を確認してください。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='back'>帰り：2分の差</h2>\n<p>終演後、無料シャトルは会場外の指定場所から出ます。行きに降りた場所ではありません。行き先は<strong>第2ターミナル</strong>で、貨物ターミナル駅には戻りません。終演後<strong>最大90分</strong>まで運行しますが、終演時刻にかかわらず<strong>最終バスは23:30発</strong>で、リゾートは乗り場で30分以上待つことがあると案内しています。</p>\n<p>第2ターミナルのソウル行き最終は<strong>23:32</strong>、第1ターミナルは<strong>23:38</strong>。23:30のバスではどちらにも間に合いません。バスはそこまで走り、あなたはホームまで歩く必要があります。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>仁川空港からソウル方面の最終便（2026年12月10日確認）</caption>\n<thead><tr><th scope='col'>出発</th><th scope='col'>手段</th><th scope='col' class='num'>最終</th><th scope='col'>行き先</th></tr></thead>\n<tbody>\n<tr><td>第2ターミナル</td><td>空港鉄道 一般</td><td class='num'>23:32</td><td>ソウル駅</td></tr>\n<tr><td>第1ターミナル</td><td>空港鉄道 一般</td><td class='num'>23:38</td><td>ソウル駅</td></tr>\n<tr><td>第2ターミナル</td><td>深夜バス N6701</td><td class='num'>23:30</td><td>ソウル駅・乙支路・DDP</td></tr>\n<tr><td>第2ターミナル</td><td>深夜バス N6002</td><td class='num'>23:40</td><td>弘大・清涼里</td></tr>\n<tr><td>第2ターミナル</td><td>深夜バス N6000</td><td class='num'>23:50</td><td>江南高速バスターミナル</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>23:30の深夜バスと23:30のシャトルは同じ分に出ますが、場所が違います。片方はターミナル、片方は会場です。23:30にシャトルに乗っているなら、そのバスはもう出ています。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='planb'>代替案：深夜バス、タクシー、泊まる</h2>\n<p>公演が22:30を回るなら、終電は捨てて第2ターミナル発の深夜バスを狙ってください。夜通し出ています。<strong>N6701</strong>はソウル駅・東大門行きが00:20と01:20、<strong>N6002</strong>は弘大・清涼里行きが00:10、00:40、01:20、<strong>N6000</strong>は江南行きが00:30と01:10、<strong>N6703</strong>はCOEX・蚕室行きが00:00、00:45、01:25です。</p>\n<p>運賃はN6000とN6002が<strong>1万7,000ウォン</strong>、N6701とN6703が<strong>1万8,000ウォン</strong>。窓口か券売機で買います。乗り場は交通センター地下1階で、到着口の外の道路ではありません。</p>\n<p>3〜4人ならタクシーが単純です。<strong>7万〜9万ウォン</strong>、<strong>60〜80分</strong>でソウルへ。深夜バス4枚とほぼ同じ金額です。いちばん楽なのは永宗島に部屋を取ること。会場はリゾートの中なので、遅い公演がエレベーターで終わります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='arithmetic'>予約前にやっておく計算</h2>\n<p>終電から逆算します。第2ターミナル<strong>23:32</strong>に乗るなら、ターミナルには<strong>23:20</strong>ごろ着いていたい。シャトルは20分、列は30分になり得るので、乗り場には<strong>22:30</strong>までに。つまりアンコールのあとではなく、終演と同時に席を立つ計算です。</p>\n<p>実際、17:00や18:00開演で2時間の公演なら楽です。19:00開演の2時間なら21:00終演で余裕。19:00開演でアーティストが二度戻ってくる公演は21:30以降に終わり、終電はなく、00:20の深夜バスかタクシーの選択になります。</p>\n<p>だからといって公演を諦める話ではありません。空港の隣に1万5,000席がある会場は、敵ではなく設計する相手です。決めるのはアンコールの前、道端ではなく。</p>\n{{CTA}}\n</section>"
+    },
+    "zh-tw": {
+      "short": "INSPIRE 場館接駁與末班",
+      "kicker": "K-TripKit 部落格・K-POP・演出",
+      "h1": "INSPIRE 體育館：免費接駁、23:30 的末班接駁車，以及你搭不上的 23:32 列車",
+      "lead": "場館不在首爾，在仁川機場旁。免費接駁從貨運航站樓站把你送到場館，回程只到第2航廈、末班23:30；而往首爾的機場鐵路末班是23:32。兩分鐘之差，就是搭不上。以下是實際可行的計畫。",
+      "title": "INSPIRE 體育館：接駁、末班車與 23:32 的牆",
+      "headline": "INSPIRE 體育館：回程接駁怎麼運作，為何 23:30 趕不上列車",
+      "description": "場館在仁川機場旁：機場鐵路到貨運航站樓站、2號出口免費接駁，回程只到第2航廈、末班23:30，而往首爾末班列車23:32。深夜巴士、票價與計程車備案。2026年12月10日確認。",
+      "summary": [
+        "搭機場鐵路普通車到貨運航站樓站，2號出口搭演出日免費接駁；直達車不停這站，往機場末班是22:48。",
+        "回程免費接駁只到第2航廈、末班23:30，而往首爾的機場鐵路末班是第2航廈23:32，這個轉乘不成立。",
+        "請規劃22:30前結束的演出，或第2航廈的深夜巴士（1萬7,000–1萬8,000韓元，開到凌晨1點多）、7萬–9萬韓元計程車，或住永宗島。"
+      ],
+      "keywords": [
+        "INSPIRE 體育館 怎麼去",
+        "INSPIRE 接駁車",
+        "INSPIRE 末班車",
+        "仁川機場 深夜巴士",
+        "永宗島 演唱會"
+      ],
+      "cover_alt": "夜裡觀眾從大型場館走出，走向一整排等待的接駁車，遠處機場塔台亮著燈",
+      "figure_alt": "從 INSPIRE 場館出發的時間長條圖：弘大55分、計程車到首爾60–80分、明洞90分、江南90分",
+      "figure_caption": "從住宿地到場館的距離（地鐵與計程車，2026年12月10日確認）。",
+      "figure": {
+        "unit": "分",
+        "bars": [
+          {
+            "label": "弘大",
+            "text": "55分",
+            "value": 55,
+            "note": "轉乘1次"
+          },
+          {
+            "label": "計程車到首爾",
+            "text": "60–80分",
+            "value": 70,
+            "note": "7萬–9萬韓元",
+            "tone": "accent"
+          },
+          {
+            "label": "明洞",
+            "text": "90分",
+            "value": 90,
+            "note": "轉乘1次"
+          },
+          {
+            "label": "江南",
+            "text": "90分",
+            "value": 90,
+            "note": "轉乘1次"
+          }
+        ]
+      },
+      "read_minutes": 7,
+      "faq": [
+        [
+          "從首爾怎麼去 INSPIRE 體育館？",
+          "搭機場鐵路普通車到貨運航站樓站，2號出口出去搭演出日免費接駁。直達車不停貨運航站樓站，往機場的末班是22:48。"
+        ],
+        [
+          "免費接駁會回到貨運航站樓站嗎？",
+          "不會。回程接駁從場館外的指定地點出發，只到仁川機場第2航廈。你下車的地方不是上車的地方。"
+        ],
+        [
+          "演出後趕得上末班列車嗎？",
+          "只有23:32前到第2航廈才行。末班接駁23:30離開場館，所以趕不上。請在22:30左右到乘車處，或改搭深夜巴士。"
+        ],
+        [
+          "演出22:30之後才結束怎麼辦？",
+          "第2航廈的深夜巴士開到凌晨1點多，往首爾站、弘大、江南、COEX、蠶室，票價1萬7,000–1萬8,000韓元；計程車到首爾7萬–9萬韓元、60–80分鐘。"
+        ],
+        [
+          "場館附近有地方住嗎？",
+          "場館在永宗島 INSPIRE 度假村內，仁川機場的飯店也只要一段接駁。演出結束得晚，訂房比花90分鐘回首爾輕鬆。"
+        ]
+      ],
+      "sources": [
+        [
+          "仁川機場 — 第2航廈往首爾深夜巴士（時間、票價）",
+          "https://www.airport.kr/ap_en/1510/subview.do"
+        ],
+        [
+          "AREX（機場鐵路）— 普通車時刻表與票價",
+          "https://www.airportrailroad.com/train/normal/fare"
+        ],
+        [
+          "INSPIRE 度假村 — 場館接駁公告（韓文PDF，2026年7月）",
+          "https://www.inspireresorts.com/pdfs/Arena_Shuttle_Info_K.pdf"
+        ],
+        [
+          "仁川機場 — 航廈設施指南",
+          "https://business.airport.kr/ap_ko/898/subview.do"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>INSPIRE 體育館不在首爾，在仁川機場旁的永宗島。搭機場鐵路到<strong>貨運航站樓站</strong>，2號出口有演出日行駛的免費接駁。</p>\n<p>容易出錯的是回程。免費接駁<strong>只到第2航廈</strong>，末班<strong>23:30</strong>。往首爾的機場鐵路末班是第2航廈<strong>23:32</strong>。兩分鐘不是轉乘，是錯過。</p>\n<p>所以計畫只有三種：選23:00前能上車的演出、搭第2航廈的深夜巴士回到凌晨，或花<strong>7萬–9萬韓元</strong>、60–80分鐘坐計程車進首爾。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='there'>前往</h2>\n<p>搭機場鐵路<strong>普通車</strong>到貨運航站樓站。直達車不停這一站，而且往機場的末班是22:48，把晚上的行程交給直達車就已經太晚。從貨運航站樓站2號出口出來就是接駁站。</p>\n<p>場館接駁免費，演出日從<strong>開演前五小時到開演</strong>行駛，坐滿就加開。車程約20分鐘，不可控的是隊伍，不是距離。</p>\n<p>反過來看，從場館到弘大約<strong>55分鐘</strong>、到明洞或江南約<strong>90分鐘</strong>（轉乘1次）。這是正常時段的數字，晚上要依賴它之前先確認末班。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='back'>回程：兩分鐘的差距</h2>\n<p>演出結束後，免費接駁從場館外的指定地點出發，不是你抵達時的下車處，目的地是<strong>第2航廈</strong>，不回貨運航站樓站。它會行駛到演出結束後<strong>最多90分鐘</strong>，但不論幾點結束，<strong>末班車23:30開</strong>，度假村也提醒乘車處可能排30分鐘以上。</p>\n<p>第2航廈往首爾的末班是<strong>23:32</strong>，第1航廈是<strong>23:38</strong>。23:30的接駁車兩班都趕不上——車還要開過去，你還得走到月台。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>仁川機場往首爾方向的末班（2026年12月10日確認）</caption>\n<thead><tr><th scope='col'>出發地</th><th scope='col'>方式</th><th scope='col' class='num'>末班</th><th scope='col'>終點</th></tr></thead>\n<tbody>\n<tr><td>第2航廈</td><td>機場鐵路 普通</td><td class='num'>23:32</td><td>首爾站</td></tr>\n<tr><td>第1航廈</td><td>機場鐵路 普通</td><td class='num'>23:38</td><td>首爾站</td></tr>\n<tr><td>第2航廈</td><td>深夜巴士 N6701</td><td class='num'>23:30</td><td>首爾站、乙支路、DDP</td></tr>\n<tr><td>第2航廈</td><td>深夜巴士 N6002</td><td class='num'>23:40</td><td>弘大、清涼里</td></tr>\n<tr><td>第2航廈</td><td>深夜巴士 N6000</td><td class='num'>23:50</td><td>江南高速巴士客運站</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>23:30的深夜巴士和23:30的接駁車同一分鐘出發，但地點不同：一個在航廈，一個在場館。如果你23:30在接駁車上，那班巴士已經開走。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='planb'>備案：深夜巴士、計程車、或住下來</h2>\n<p>演出超過22:30，就放棄末班列車，改抓第2航廈的深夜巴士，整夜都有：<strong>N6701</strong>往首爾站與東大門00:20、01:20，<strong>N6002</strong>往弘大與清涼里00:10、00:40、01:20，<strong>N6000</strong>往江南00:30、01:10，<strong>N6703</strong>往COEX與蠶室00:00、00:45、01:25。</p>\n<p>票價 N6000、N6002 為<strong>1萬7,000韓元</strong>，N6701、N6703 為<strong>1萬8,000韓元</strong>，在售票窗口或機器購買；乘車處在交通中心地下一樓，不是入境口外的路邊。</p>\n<p>三、四個人時計程車最簡單：<strong>7萬–9萬韓元</strong>、<strong>60–80分鐘</strong>到首爾，差不多等於四張深夜巴士票。最輕鬆的選擇是在永宗島訂房——場館就在度假村裡，晚場演出結束後只要搭電梯。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='arithmetic'>訂票前先算一次</h2>\n<p>從末班列車往回推：要搭第2航廈<strong>23:32</strong>，最好<strong>23:20</strong>左右到航廈。接駁車程20分鐘、隊伍可能30分鐘，所以<strong>22:30</strong>前要到乘車處——也就是演出結束就離席，不是等安可。</p>\n<p>實務上，17:00或18:00開演、兩個小時的演出很輕鬆。19:00開演的兩小時演出21:00結束，有餘裕。19:00開演、歌手兩次安可，21:30以後才結束，末班列車已經走了，你要在00:20的深夜巴士和計程車之間選一個。</p>\n<p>這不是要你放棄演出。機場旁一萬五千個座位的場館，是拿來規劃的，不是拿來對抗的。決定要在安可之前做，不要在路邊做。</p>\n{{CTA}}\n</section>"
+    },
+    "zh-cn": {
+      "short": "INSPIRE 场馆接驳与末班",
+      "kicker": "K-TripKit 博客・K-POP・演出",
+      "h1": "INSPIRE 体育馆：免费接驳、23:30 的末班接驳车，以及你赶不上的 23:32 列车",
+      "lead": "场馆不在首尔，在仁川机场旁。免费接驳从货运航站楼站把你送到场馆，回程只到第2航站楼、末班23:30；而往首尔的机场铁路末班是23:32。两分钟之差，就是赶不上。以下是实际可行的计划。",
+      "title": "INSPIRE 体育馆：接驳、末班车与 23:32 的墙",
+      "headline": "INSPIRE 体育馆：回程接驳怎么运作，为何 23:30 赶不上列车",
+      "description": "场馆在仁川机场旁：机场铁路到货运航站楼站、2号出口免费接驳，回程只到第2航站楼、末班23:30，而往首尔末班列车23:32。深夜巴士、票价与出租车备选。2026年12月10日确认。",
+      "summary": [
+        "坐机场铁路普通车到货运航站楼站，2号出口坐演出日免费接驳；直达车不停这一站，往机场末班是22:48。",
+        "回程免费接驳只到第2航站楼、末班23:30，而往首尔的机场铁路末班是第2航站楼23:32，这个换乘不成立。",
+        "请安排22:30前结束的演出，或第2航站楼的深夜巴士（1万7,000–1万8,000韩元，开到凌晨1点多）、7万–9万韩元出租车，或住永宗岛。"
+      ],
+      "keywords": [
+        "INSPIRE 体育馆 怎么去",
+        "INSPIRE 接驳车",
+        "INSPIRE 末班车",
+        "仁川机场 深夜巴士",
+        "永宗岛 演唱会"
+      ],
+      "cover_alt": "夜里观众从大型场馆走出，走向一排等待的接驳车，远处机场塔台亮着灯",
+      "figure_alt": "从 INSPIRE 场馆出发的时间条形图：弘大55分、出租车到首尔60–80分、明洞90分、江南90分",
+      "figure_caption": "从住宿地到场馆的距离（地铁与出租车，2026年12月10日确认）。",
+      "figure": {
+        "unit": "分",
+        "bars": [
+          {
+            "label": "弘大",
+            "text": "55分",
+            "value": 55,
+            "note": "换乘1次"
+          },
+          {
+            "label": "出租车到首尔",
+            "text": "60–80分",
+            "value": 70,
+            "note": "7万–9万韩元",
+            "tone": "accent"
+          },
+          {
+            "label": "明洞",
+            "text": "90分",
+            "value": 90,
+            "note": "换乘1次"
+          },
+          {
+            "label": "江南",
+            "text": "90分",
+            "value": 90,
+            "note": "换乘1次"
+          }
+        ]
+      },
+      "read_minutes": 7,
+      "faq": [
+        [
+          "从首尔怎么去 INSPIRE 体育馆？",
+          "坐机场铁路普通车到货运航站楼站，2号出口出去坐演出日免费接驳。直达车不停货运航站楼站，往机场的末班是22:48。"
+        ],
+        [
+          "免费接驳会回到货运航站楼站吗？",
+          "不会。回程接驳从场馆外的指定地点出发，只到仁川机场第2航站楼。你下车的地方不是上车的地方。"
+        ],
+        [
+          "演出后赶得上末班列车吗？",
+          "只有23:32前到第2航站楼才行。末班接驳23:30离开场馆，所以赶不上。请在22:30左右到乘车处，或改坐深夜巴士。"
+        ],
+        [
+          "演出22:30之后才结束怎么办？",
+          "第2航站楼的深夜巴士开到凌晨1点多，往首尔站、弘大、江南、COEX、蚕室，票价1万7,000–1万8,000韩元；出租车到首尔7万–9万韩元、60–80分钟。"
+        ],
+        [
+          "场馆附近有地方住吗？",
+          "场馆在永宗岛 INSPIRE 度假村内，仁川机场的酒店也只要一段接驳。演出结束得晚，订房比花90分钟回首尔轻松。"
+        ]
+      ],
+      "sources": [
+        [
+          "仁川机场 — 第2航站楼往首尔深夜巴士（时间、票价）",
+          "https://www.airport.kr/ap_en/1510/subview.do"
+        ],
+        [
+          "AREX（机场铁路）— 普通车时刻表与票价",
+          "https://www.airportrailroad.com/train/normal/fare"
+        ],
+        [
+          "INSPIRE 度假村 — 场馆接驳公告（韩文PDF，2026年7月）",
+          "https://www.inspireresorts.com/pdfs/Arena_Shuttle_Info_K.pdf"
+        ],
+        [
+          "仁川机场 — 航站楼设施指南",
+          "https://business.airport.kr/ap_ko/898/subview.do"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>结论</h2>\n<p>INSPIRE 体育馆不在首尔，在仁川机场旁的永宗岛。坐机场铁路到<strong>货运航站楼站</strong>，2号出口有演出日运行的免费接驳。</p>\n<p>容易出错的是回程。免费接驳<strong>只到第2航站楼</strong>，末班<strong>23:30</strong>。往首尔的机场铁路末班是第2航站楼<strong>23:32</strong>。两分钟不是换乘，是错过。</p>\n<p>所以计划只有三种：选23:00前能上车的演出、坐第2航站楼的深夜巴士回到凌晨，或花<strong>7万–9万韩元</strong>、60–80分钟坐出租车进首尔。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='there'>前往</h2>\n<p>坐机场铁路<strong>普通车</strong>到货运航站楼站。直达车不停这一站，而且往机场的末班是22:48，把晚上的行程交给直达车就已经太晚。从货运航站楼站2号出口出来就是接驳站。</p>\n<p>场馆接驳免费，演出日从<strong>开演前五小时到开演</strong>运行，坐满就加开。车程约20分钟，不可控的是队伍，不是距离。</p>\n<p>反过来看，从场馆到弘大约<strong>55分钟</strong>、到明洞或江南约<strong>90分钟</strong>（换乘1次）。这是正常时段的数字，晚上要依赖它之前先确认末班。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='back'>回程：两分钟的差距</h2>\n<p>演出结束后，免费接驳从场馆外的指定地点出发，不是你抵达时的下车处，目的地是<strong>第2航站楼</strong>，不回货运航站楼站。它会运行到演出结束后<strong>最多90分钟</strong>，但不论几点结束，<strong>末班车23:30开</strong>，度假村也提醒乘车处可能排30分钟以上。</p>\n<p>第2航站楼往首尔的末班是<strong>23:32</strong>，第1航站楼是<strong>23:38</strong>。23:30的接驳车两班都赶不上——车还要开过去，你还得走到站台。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>仁川机场往首尔方向的末班（2026年12月10日确认）</caption>\n<thead><tr><th scope='col'>出发地</th><th scope='col'>方式</th><th scope='col' class='num'>末班</th><th scope='col'>终点</th></tr></thead>\n<tbody>\n<tr><td>第2航站楼</td><td>机场铁路 普通</td><td class='num'>23:32</td><td>首尔站</td></tr>\n<tr><td>第1航站楼</td><td>机场铁路 普通</td><td class='num'>23:38</td><td>首尔站</td></tr>\n<tr><td>第2航站楼</td><td>深夜巴士 N6701</td><td class='num'>23:30</td><td>首尔站、乙支路、DDP</td></tr>\n<tr><td>第2航站楼</td><td>深夜巴士 N6002</td><td class='num'>23:40</td><td>弘大、清凉里</td></tr>\n<tr><td>第2航站楼</td><td>深夜巴士 N6000</td><td class='num'>23:50</td><td>江南高速巴士客运站</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>23:30的深夜巴士和23:30的接驳车同一分钟出发，但地点不同：一个在航站楼，一个在场馆。如果你23:30在接驳车上，那班巴士已经开走。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='planb'>备选：深夜巴士、出租车、或住下来</h2>\n<p>演出超过22:30，就放弃末班列车，改抓第2航站楼的深夜巴士，整夜都有：<strong>N6701</strong>往首尔站与东大门00:20、01:20，<strong>N6002</strong>往弘大与清凉里00:10、00:40、01:20，<strong>N6000</strong>往江南00:30、01:10，<strong>N6703</strong>往COEX与蚕室00:00、00:45、01:25。</p>\n<p>票价 N6000、N6002 为<strong>1万7,000韩元</strong>，N6701、N6703 为<strong>1万8,000韩元</strong>，在售票窗口或机器购买；乘车处在交通中心地下一层，不是入境口外的路边。</p>\n<p>三四个人时出租车最简单：<strong>7万–9万韩元</strong>、<strong>60–80分钟</strong>到首尔，差不多等于四张深夜巴士票。最轻松的选择是在永宗岛订房——场馆就在度假村里，晚场演出结束后只要坐电梯。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='arithmetic'>订票前先算一次</h2>\n<p>从末班列车往回推：要坐第2航站楼<strong>23:32</strong>，最好<strong>23:20</strong>左右到航站楼。接驳车程20分钟、队伍可能30分钟，所以<strong>22:30</strong>前要到乘车处——也就是演出结束就离席，不是等安可。</p>\n<p>实务上，17:00或18:00开演、两个小时的演出很轻松。19:00开演的两小时演出21:00结束，有余裕。19:00开演、歌手两次安可，21:30以后才结束，末班列车已经走了，你要在00:20的深夜巴士和出租车之间选一个。</p>\n<p>这不是要你放弃演出。机场旁一万五千个座位的场馆，是拿来规划的，不是拿来对抗的。决定要在安可之前做，不要在路边做。</p>\n{{CTA}}\n</section>"
+    },
+    "ko": {
+      "short": "인스파이어 아레나 가는 법",
+      "kicker": "K-TripKit 블로그 · K-POP·공연",
+      "h1": "인스파이어 아레나: 무료 셔틀, 23:30 막차, 그리고 놓치는 23:32 열차",
+      "lead": "공연장은 서울이 아니라 인천공항 옆입니다. 무료 셔틀이 공항화물청사역에서 데려다주지만, 돌아올 때는 제2터미널행이고 막차가 23:30입니다. 서울행 공항철도 막차는 23:32. 2분 차이로 못 탑니다. 실제로 되는 계획을 정리했습니다.",
+      "title": "인스파이어 아레나: 셔틀·막차·23:32의 벽",
+      "headline": "인스파이어 아레나: 돌아오는 셔틀과, 23:30에 놓치는 열차",
+      "description": "공연장은 인천공항 옆. 공항철도로 공항화물청사역, 2번 출구 무료 셔틀. 돌아올 때는 제2터미널행뿐이고 막차 23:30, 서울행 막차는 23:32입니다. 심야버스와 택시 대안까지. 2026년 12월 10일 확인.",
+      "summary": [
+        "공항철도 일반열차로 공항화물청사역에 내려 2번 출구의 공연일 무료 셔틀을 탑니다. 직통열차는 이 역에 서지 않고, 공항 방면 막차는 22:48입니다.",
+        "돌아오는 무료 셔틀은 제2터미널행뿐이고 막차가 23:30인데, 서울행 공항철도 막차는 제2터미널 23:32라 이 연결은 성립하지 않습니다.",
+        "22:30까지 끝나는 공연으로 잡거나, 제2터미널 심야버스(1만7,000~1만8,000원, 01시대까지), 택시 7만~9만 원, 영종도 숙박 중에서 고르세요."
+      ],
+      "keywords": [
+        "인스파이어 아레나 가는 법",
+        "인스파이어 아레나 셔틀",
+        "인스파이어 아레나 막차",
+        "인천공항 심야버스",
+        "영종도 공연"
+      ],
+      "cover_alt": "밤에 대형 공연장에서 나와 대기 중인 셔틀버스 줄로 걸어가는 관객. 멀리 공항 관제탑에 불이 켜져 있다",
+      "figure_alt": "인스파이어 아레나에서 걸리는 시간 막대 차트: 홍대 55분, 서울까지 택시 60~80분, 명동 90분, 강남 90분",
+      "figure_caption": "묵는 곳에서 공연장까지 걸리는 시간(전철·택시, 2026년 12월 10일 확인).",
+      "figure": {
+        "unit": "분",
+        "bars": [
+          {
+            "label": "홍대",
+            "text": "55분",
+            "value": 55,
+            "note": "환승 1회"
+          },
+          {
+            "label": "서울까지 택시",
+            "text": "60~80분",
+            "value": 70,
+            "note": "7만~9만 원",
+            "tone": "accent"
+          },
+          {
+            "label": "명동",
+            "text": "90분",
+            "value": 90,
+            "note": "환승 1회"
+          },
+          {
+            "label": "강남",
+            "text": "90분",
+            "value": 90,
+            "note": "환승 1회"
+          }
+        ]
+      },
+      "read_minutes": 7,
+      "faq": [
+        [
+          "서울에서 인스파이어 아레나에 어떻게 가나요?",
+          "공항철도 일반열차로 공항화물청사역에 내려 2번 출구에서 공연일 무료 셔틀을 탑니다. 직통열차는 공항화물청사역에 서지 않고, 공항 방면 막차는 22:48입니다."
+        ],
+        [
+          "무료 셔틀이 공항화물청사역으로 돌아오나요?",
+          "아니요. 돌아오는 셔틀은 공연장 밖 지정 장소에서 인천공항 제2터미널행뿐입니다. 내렸던 자리가 타는 자리가 아닙니다."
+        ],
+        [
+          "공연 끝나고 막차를 탈 수 있나요?",
+          "제2터미널에 23:32 전에 도착해야만 됩니다. 막 셔틀이 23:30에 공연장을 떠나므로 불가능합니다. 22:30쯤 탑승장에 나서거나 심야버스로 바꾸세요."
+        ],
+        [
+          "공연이 22:30을 넘으면 어떻게 하나요?",
+          "제2터미널 심야버스가 01시대까지 서울역·홍대·강남·COEX·잠실 방면으로 1만7,000~1만8,000원에 다닙니다. 택시는 서울까지 7만~9만 원, 60~80분입니다."
+        ],
+        [
+          "공연장 근처에 묵을 곳이 있나요?",
+          "공연장은 영종도 인스파이어 리조트 안이고, 인천공항 호텔도 셔틀 한 번입니다. 늦게 끝나는 공연이라면 서울까지 90분 돌아가는 것보다 방을 잡는 편이 낫습니다."
+        ]
+      ],
+      "sources": [
+        [
+          "인천국제공항 — 제2터미널 출발 서울 심야버스(시각·요금)",
+          "https://www.airport.kr/ap_en/1510/subview.do"
+        ],
+        [
+          "공항철도(AREX) — 일반열차 시각표와 운임",
+          "https://www.airportrailroad.com/train/normal/fare"
+        ],
+        [
+          "인스파이어 리조트 — 아레나 셔틀 안내(2026년 7월)",
+          "https://www.inspireresorts.com/pdfs/Arena_Shuttle_Info_K.pdf"
+        ],
+        [
+          "인천국제공항 — 터미널 시설 안내",
+          "https://business.airport.kr/ap_ko/898/subview.do"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>결론</h2>\n<p>인스파이어 아레나는 서울에 없습니다. 인천공항 옆 영종도입니다. 공항철도로 <strong>공항화물청사역</strong>에 내려 2번 출구에서 공연일에만 다니는 무료 셔틀을 탑니다.</p>\n<p>걸리는 쪽은 돌아올 때입니다. 무료 셔틀은 <strong>제2터미널행뿐</strong>이고 막차가 <strong>23:30</strong>입니다. 서울행 공항철도 막차는 제2터미널 <strong>23:32</strong> 출발입니다. 2분은 환승이 아니라 탑승 실패입니다.</p>\n<p>그래서 계획은 셋 중 하나입니다. 23:00 전에 버스에 오를 수 있는 종연 시각의 공연으로 잡거나, 제2터미널 심야버스로 새벽까지 돌아오거나, 택시로 <strong>7만~9만 원</strong>·60~80분을 들여 서울로 들어옵니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='there'>가는 길</h2>\n<p>공항철도 <strong>일반열차</strong>로 공항화물청사역까지 갑니다. 직통열차는 이 역에 서지 않고, 게다가 공항 방면 막차가 22:48이라 저녁 계획을 직통열차에 맡기면 이미 늦습니다. 공항화물청사역 2번 출구를 나오면 셔틀 정류장입니다.</p>\n<p>아레나 셔틀은 무료이고, 공연일에는 <strong>공연 시작 5시간 전부터 시작 시각까지</strong> 다니며 만차가 되면 증차합니다. 20분 거리이고, 변수는 거리가 아니라 줄입니다.</p>\n<p>반대 방향으로 보면 공연장에서 홍대까지 약 <strong>55분</strong>, 명동이나 강남까지 약 <strong>90분</strong>(환승 1회)입니다. 평소 시간대 숫자이니 밤에 기대기 전에 막차를 확인하세요.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='back'>돌아오기: 2분의 차이</h2>\n<p>공연이 끝나면 무료 셔틀은 공연장 밖 지정 장소에서 출발합니다. 내렸던 곳이 아닙니다. 행선지는 <strong>제2터미널</strong>이고 공항화물청사역으로 돌아가지 않습니다. 종연 후 <strong>최대 90분</strong>까지 다니지만, 몇 시에 끝나든 <strong>막차는 23:30 출발</strong>이고, 리조트는 정류장에서 30분 넘게 기다릴 수 있다고 안내합니다.</p>\n<p>제2터미널의 서울행 막차는 <strong>23:32</strong>, 제1터미널은 <strong>23:38</strong>입니다. 23:30 버스로는 둘 다 못 탑니다. 버스가 그쪽까지 가야 하고, 당신은 승강장까지 걸어야 합니다.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>인천공항에서 서울 방면 마지막 출발 (2026년 12월 10일 확인)</caption>\n<thead><tr><th scope='col'>출발</th><th scope='col'>수단</th><th scope='col' class='num'>막차</th><th scope='col'>행선지</th></tr></thead>\n<tbody>\n<tr><td>제2터미널</td><td>공항철도 일반</td><td class='num'>23:32</td><td>서울역</td></tr>\n<tr><td>제1터미널</td><td>공항철도 일반</td><td class='num'>23:38</td><td>서울역</td></tr>\n<tr><td>제2터미널</td><td>심야버스 N6701</td><td class='num'>23:30</td><td>서울역·을지로·DDP</td></tr>\n<tr><td>제2터미널</td><td>심야버스 N6002</td><td class='num'>23:40</td><td>홍대·청량리</td></tr>\n<tr><td>제2터미널</td><td>심야버스 N6000</td><td class='num'>23:50</td><td>강남고속버스터미널</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>23:30 심야버스와 23:30 셔틀은 같은 분에 출발하지만 장소가 다릅니다. 하나는 터미널, 하나는 공연장입니다. 23:30에 셔틀에 타고 있다면 그 버스는 이미 떠났습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='planb'>대안: 심야버스, 택시, 아니면 숙박</h2>\n<p>공연이 22:30을 넘으면 막차는 버리고 제2터미널 심야버스를 노리세요. 밤새 다닙니다. <strong>N6701</strong>은 서울역·동대문 방면 00:20과 01:20, <strong>N6002</strong>는 홍대·청량리 방면 00:10, 00:40, 01:20, <strong>N6000</strong>은 강남 방면 00:30과 01:10, <strong>N6703</strong>은 COEX·잠실 방면 00:00, 00:45, 01:25입니다.</p>\n<p>요금은 N6000·N6002가 <strong>1만7,000원</strong>, N6701·N6703이 <strong>1만8,000원</strong>이고 매표소나 발권기에서 삽니다. 타는 곳은 교통센터 지하 1층이고, 도착구 밖 길가가 아닙니다.</p>\n<p>3~4명이면 택시가 단순합니다. <strong>7만~9만 원</strong>, <strong>60~80분</strong>이면 서울입니다. 심야버스 네 장과 비슷한 값입니다. 가장 편한 선택은 영종도에 방을 잡는 것입니다. 공연장이 리조트 안이라 늦은 공연이 엘리베이터로 끝납니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='arithmetic'>예매 전에 해 둘 계산</h2>\n<p>막차에서 거꾸로 계산합니다. 제2터미널 <strong>23:32</strong>를 타려면 터미널에 <strong>23:20</strong>쯤 도착해야 합니다. 셔틀이 20분, 줄이 30분까지 될 수 있으니 탑승장에는 <strong>22:30</strong>까지 나와야 합니다. 앙코르를 보고 나서가 아니라 종연과 동시에 자리에서 일어나는 계산입니다.</p>\n<p>실제로 17시나 18시 시작에 두 시간 공연이면 여유롭습니다. 19시 시작 두 시간이면 21시 종연으로 충분합니다. 19시 시작인데 가수가 두 번 돌아오면 21시 30분 이후에 끝나고, 막차는 없으며 00:20 심야버스와 택시 중에서 고르게 됩니다.</p>\n<p>그렇다고 공연을 포기하라는 말은 아닙니다. 공항 옆 1만5,000석 공연장은 피할 대상이 아니라 설계할 대상입니다. 결정은 앙코르 전에, 길가가 아니라 자리에서 하세요.</p>\n{{CTA}}\n</section>"
+    }
+  }
+}
