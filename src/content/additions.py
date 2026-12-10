@@ -18,7 +18,7 @@ ADD = {
   "types": {
    "tool": "Feature request",
    "course": "Travel course",
-   "correction": "Bug or error report",
+   "correction": "Bug report",
    "other": "Other"
   },
   "type": "What is it?",
