@@ -262,7 +262,7 @@ def bottom_nav(C: dict, lang: str, suffix: str, page: str) -> str:
     </button>
     <a class="more-row" href="{path(lang, '/feedback/')}">
       <span class="more-ico" aria-hidden="true">{ICONS['phone']}</span>
-      <span class="more-body"><b>{e(c['feedback'])}</b></span>
+      <span class="more-body"><b>{e(c['feedback'])}</b><span>{e(s['feedback_card_body'])}</span></span>
     </a>
     <a class="more-row" href="{path(lang, '/about/')}">
       <span class="more-ico" aria-hidden="true">{ICONS['star']}</span>
@@ -737,6 +737,11 @@ def feedback_page(C: dict, lang: str) -> str:
         f'<label class="chk chk-radio"><input type="radio" name="fb-type" value="{k}"{" checked" if k == "tool" else ""}>'
         f'<span class="chk-box" aria-hidden="true"></span><span class="chk-text"><b>{e(v)}</b></span></label>'
         for k, v in f["types"].items())
+    promise = ""
+    if f.get("promise"):
+        promise = (f'<div class="fb-promise">'
+                   f'<p class="fb-promise-h">{e(f.get("promise_h", ""))}</p>'
+                   f'<p>{e(f["promise"])}</p></div>')
     body = f"""
 <div class="wrap page page-narrow">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="{path(lang)}">{e(C['common']['home'])}</a><span aria-hidden="true">/</span><span aria-current="page">{e(C['common']['feedback'])}</span></nav>
@@ -745,6 +750,7 @@ def feedback_page(C: dict, lang: str) -> str:
     <h1>{e(f['h1'])}</h1>
     <p class="lede">{e(f['lede'])}</p>
   </header>
+  {promise}
   <form class="feedback-form" id="feedback-form" novalidate>
     <fieldset class="fb-fieldset">
       <legend class="flabel">{e(f['type'])}</legend>

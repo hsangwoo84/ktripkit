@@ -13,8 +13,8 @@ SLIM = {
         "courses_slim_h": "Ready-made routes",
         "courses_all": "See all 9 courses",
         "guides_card_cta": "Read all 6 guides",
-        "feedback_card_title": "Need a tool that is not here?",
-        "feedback_card_body": "Send it 1:1 — it shapes the next update.",
+        "feedback_card_title": "Something missing, or something broken?",
+        "feedback_card_body": "Report it 1:1 — we check it and fix it fast.",
     },
     "ja": {
         "tabbar_label": "ボトムメニュー",
@@ -24,8 +24,8 @@ SLIM = {
         "courses_slim_h": "そのまま使えるコース",
         "courses_all": "9コースをすべて見る",
         "guides_card_cta": "ガイド6本を読む",
-        "feedback_card_title": "ほしい機能がありませんか？",
-        "feedback_card_body": "1対1で送ってください。次の更新に入れます。",
+        "feedback_card_title": "ほしい機能や、エラーはありませんか？",
+        "feedback_card_body": "1対1で送ってください。確認して速やかに反映します。",
     },
     "zh-tw": {
         "tabbar_label": "底部選單",
@@ -35,8 +35,8 @@ SLIM = {
         "courses_slim_h": "現成行程",
         "courses_all": "看全部 9 條行程",
         "guides_card_cta": "讀 6 篇指南",
-        "feedback_card_title": "需要這裡沒有的工具？",
-        "feedback_card_body": "一對一告訴我們，會排進下次更新。",
+        "feedback_card_title": "缺少功能，或遇到錯誤？",
+        "feedback_card_body": "一對一告訴我們，確認後盡快修正。",
     },
     "zh-cn": {
         "tabbar_label": "底部菜单",
@@ -46,8 +46,8 @@ SLIM = {
         "courses_slim_h": "现成行程",
         "courses_all": "看全部 9 条行程",
         "guides_card_cta": "读 6 篇指南",
-        "feedback_card_title": "需要这里没有的工具？",
-        "feedback_card_body": "一对一告诉我们，会排进下次更新。",
+        "feedback_card_title": "缺少功能，或遇到错误？",
+        "feedback_card_body": "一对一告诉我们，确认后尽快修正。",
     },
     "ko": {
         "tabbar_label": "하단 메뉴",
@@ -57,7 +57,7 @@ SLIM = {
         "courses_slim_h": "바로 쓰는 코스",
         "courses_all": "코스 9개 전체 보기",
         "guides_card_cta": "가이드 6편 읽기",
-        "feedback_card_title": "없는 기능이 필요하신가요?",
-        "feedback_card_body": "1:1로 알려주시면 다음 업데이트에 반영합니다.",
+        "feedback_card_title": "필요한 기능이나 오류가 있나요?",
+        "feedback_card_body": "1:1로 알려주시면 확인 후 신속히 반영합니다.",
     },
 }

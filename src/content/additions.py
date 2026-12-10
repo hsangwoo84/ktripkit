@@ -9,24 +9,26 @@ from __future__ import annotations
 ADD = {
 "en": {
  "feedback": {
-  "title": "Request a tool or course — private feedback | K-TripKit",
-  "desc": "Ask for a new tool or travel course, report a mistake, or send a private note. One-to-one inbox, nothing posted publicly, email optional.",
-  "h1": "Request a tool, or tell us what was wrong",
-  "lede": "This is a private 1:1 inbox. Ask for a tool or course you wished existed, flag an out-of-date fare, or send a correction. Nothing you write is published.",
+  "title": "Request a feature or report an error — private feedback | K-TripKit",
+  "desc": "Need a feature, or found an error? Report it and we check it and update the site quickly. Private 1:1 inbox, nothing posted publicly, email optional.",
+  "h1": "Request a feature, or report an error",
+  "lede": "If a tool is missing something or you hit an error, tell us here. Every report is checked and the fix goes into the site quickly. This is a private 1:1 inbox — nothing you write is published.",
+  "promise_h": "What happens to your report",
+  "promise": "Feature requests and error reports are all read and checked, and what can be fixed goes live in the next update. The page you were on and what you were doing make it much faster to reproduce.",
   "types": {
-   "tool": "New tool",
+   "tool": "Feature request",
    "course": "Travel course",
-   "correction": "Correction",
+   "correction": "Bug or error report",
    "other": "Other"
   },
   "type": "What is it?",
   "message": "Your message",
-  "message_ph": "What were you trying to do? Which page, city or venue?",
+  "message_ph": "Which feature do you need? Which page, city or venue had the error?",
   "email": "Email (optional)",
   "email_hint": "Only if you want a reply.",
   "submit": "Send",
   "sending": "Sending…",
-  "success": "Thank you — your message was received.",
+  "success": "Thank you — received. We will check it and update the site.",
   "fallback": "The form could not send right now. Email us directly instead:",
   "mail": "Open email app",
   "error": "Please add a little more detail (at least 10 characters).",
@@ -34,7 +36,7 @@ ADD = {
   "privacy": "We use your message only to reply or improve the site. Your email is never shown publicly.",
   "email_alt": "Prefer email?",
   "lang_note": "Your language ({lang}) is included automatically.",
-  "cta_home": "Request a tool or send feedback"
+  "cta_home": "Request a feature or report an error"
  },
 
  "airport_areas": {"myeongdong": "Myeongdong", "hongdae": "Hongdae", "gangnam": "Gangnam", "jamsil": "Jamsil", "seoul-station": "Seoul Station"},
@@ -240,24 +242,26 @@ ADD = {
 },
 "ja": {
  "feedback": {
-  "title": "ツール・コースのリクエスト（非公開） | K-TripKit",
-  "desc": "新しいツールやコースの希望、誤りの報告、非公開のメッセージ。1対1の受信箱で、公開はされません。メールは任意。",
-  "h1": "ほしいツールや、間違いを教えてください",
-  "lede": "ここは非公開の1対1受信箱です。こんなツールやコースが欲しかった、運賃が古い、表記が違う——何でも。書いた内容が公開されることはありません。",
+  "title": "機能リクエスト・エラー報告（非公開） | K-TripKit",
+  "desc": "ほしい機能やエラーの報告をお送りください。内容を確認し、速やかにサイトへ反映します。1対1の非公開受信箱、メールは任意。",
+  "h1": "ほしい機能や、エラーを教えてください",
+  "lede": "ほしい機能がある、エラーを見つけた——そんなときはここから送ってください。一件ずつ確認し、サイトに速やかに反映します。非公開の1対1受信箱なので、書いた内容が公開されることはありません。",
+  "promise_h": "送っていただいた内容の扱い",
+  "promise": "機能リクエストもエラー報告もすべて確認し、直せるものは次の更新でサイトに入れます。どのページで何をしていたかを書いていただくと、より早く特定できます。",
   "types": {
-   "tool": "新しいツール",
+   "tool": "機能リクエスト",
    "course": "旅行コース",
-   "correction": "訂正",
+   "correction": "エラー報告",
    "other": "その他"
   },
   "type": "種類",
   "message": "内容",
-  "message_ph": "何をしたかったですか？どのページ、都市、会場ですか？",
+  "message_ph": "どんな機能が必要ですか？どのページ、都市、会場でエラーが出ましたか？",
   "email": "メール（任意）",
   "email_hint": "返信が必要な場合のみ。",
   "submit": "送信",
   "sending": "送信中…",
-  "success": "ありがとうございます。受け付けました。",
+  "success": "ありがとうございます。受け付けました。確認して反映します。",
   "fallback": "現在フォームから送信できません。メールでご連絡ください：",
   "mail": "メールを開く",
   "error": "もう少し詳しく書いてください（10文字以上）。",
@@ -265,7 +269,7 @@ ADD = {
   "privacy": "内容は返信とサイト改善にのみ使います。メールが公開されることはありません。",
   "email_alt": "メールで送る",
   "lang_note": "表示言語（{lang}）は自動で添付されます。",
-  "cta_home": "ツールのリクエスト・ご意見"
+  "cta_home": "機能リクエスト・エラー報告"
  },
 
  "airport_areas": {"myeongdong": "明洞", "hongdae": "弘大", "gangnam": "江南", "jamsil": "蚕室", "seoul-station": "ソウル駅"},
