@@ -39,6 +39,23 @@ Until then the site is fully live on `ktripkit.pages.dev`.
   (host starts with `www.` → same path on the apex), so `https://www.ktripkit.com/en/`
   answers `301 https://ktripkit.com/en/`. No zone redirect rule is needed.
 
+### GA4 data filters (2026-12-10)
+
+GA4 has no user-facing "exclude known bots" switch (known bots from the IAB list
+are dropped automatically), so the noise that arrived as Boardman (AWS
+us-west-2), Ashburn (us-east-1) and North Charleston (Google Cloud) is filtered
+by city instead.
+
+| Filter | Type | Operation | Condition | State |
+| --- | --- | --- | --- | --- |
+| `Data center bot traffic` | Custom condition traffic | Exclude | city (시/군/구) exactly matches Boardman **or** Ashburn **or** North Charleston | **Active** (2026-12-10) |
+| `Internal Traffic` | Internal traffic | Exclude | `traffic_type = internal` | Test — matches nothing until internal IP ranges are defined on the stream |
+
+Admin → Data collection and modification → Data filters. A filter applies to data
+that arrives after it is activated and cannot be switched off again; past figures
+keep the bots (7-day users read 181 before the filter, 130 of them from those
+three cities). Add another city by creating a new filter, not by editing this one.
+
 ## Analytics and ads (2026-12-08)
 
 | Service | Identifier | Where it is configured |
@@ -128,6 +145,22 @@ python3 tools/ping_indexnow.py --url /en/ --url /ko/ # only changed paths
 `tools/ping_indexnow.py --check-key` used to answer 403 because Cloudflare's bot
 rules refuse the bare urllib user agent; it now sends the same
 `K-TripKit-indexnow/1.0` string as the pings.
+
+### Indexing state (2026-12-10)
+
+| Check | Result |
+| --- | --- |
+| Sitemap | `https://ktripkit.com/sitemap.xml` — last read 2026-12-10, status 성공, **171 pages** discovered |
+| Index report (Page indexing) | 0 indexed / 131 not indexed, but the data is stamped **2026-12-07** and is stale |
+| Live URL inspection | 3 of the 4 English posts published 2026-12-10 are already indexed; the T-money post and the JA/ZH-TW variants were "Discovered — currently not indexed" |
+| Indexing requests made | `en/blog/korea-t-money-card-where-to-buy-2026/`, `zh-tw/blog/inspire-arena-incheon-concert-transfer-2026/`, `ja/blog/korea-t-money-card-where-to-buy-2026/` → all "added to the priority crawl queue" |
+| Quota | Exhausted after the 3rd request on 2026-12-10 ("일일 할당량을 초과"); `zh-tw`/`zh-cn` T-money posts are next |
+
+The "Crawled — currently not indexed" reason covered 127 URLs as of 2026-12-07,
+which is normal for a three-day-old domain with almost no inbound links; it is not
+a penalty. Internal links are the lever we control: every tool page now links to
+the three newest posts whose `cta` names it (see below), which gives the articles
+links from the pages that already get crawled and visited.
 
 ## Functions
 

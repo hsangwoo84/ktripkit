@@ -51,6 +51,13 @@ Blog: posts are one JSON per article in `src/data/blog/`, topic queue in
 `src/data/blog-backlog.json`, rules in `docs/blog-editorial-guide.md`, renderer
 in `tools/blog.py`. Feeds at `/rss.xml` and `/{lang}/rss.xml`.
 
+Tool ↔ blog both ways: an article's `cta` list sends readers to a tool
+(`inline_cta`, `landing_card`), and `blog.tool_posts_html()` puts the three newest
+posts that name the tool on that tool page (2026-12-10). Adding a post with
+`"cta": ["ticketing-clock"]` is what makes it appear on
+`/en/tools/ticketing-clock/`; `tests/test_tools.py` fails if the link is missing,
+so give a new tool at least one post with it in `cta`.
+
 Analytics, ads and indexing identifiers live at the top of `tools/build.py`
 (`GA_ID`, `ADSENSE_CLIENT`); the IndexNow key is `src/indexnow.txt`. See
 `docs/deploy-notes.md` for the IDs and `tools/ping_indexnow.py` for re-pinging
