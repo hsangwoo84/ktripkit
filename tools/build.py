@@ -505,7 +505,7 @@ def home_page(C: dict, lang: str) -> str:
       <aside class="home-feedback">
         <p class="home-feedback-h">{e(s['feedback_card_title'])}</p>
         <p class="home-feedback-body">{e(s['feedback_card_body'])}</p>
-        <a class="btn btn-ghost btn-sm" href="{path(lang, "/feedback/")}">{e(C['common']['feedback'])} <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost btn-sm" href="{path(lang, "/feedback/")}">{e(C['feedback'].get('cta_home') or C['common']['feedback'])} <span aria-hidden="true">→</span></a>
       </aside>
     </div>
   </div>
