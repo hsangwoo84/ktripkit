@@ -6,7 +6,7 @@
     "Rotate categories: never three posts in the same category in a row.",
     "Every schema field below is required: slug, category, priority, intent, query, tool, angle."
   ],
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "queue": [
     {
       "slug": "gimpo-airport-to-seoul-arrival-guide-2026",
@@ -112,7 +112,8 @@
       "intent": "Payment friction",
       "query": "kakao taxi foreign card seoul",
       "tool": "taxi-card",
-      "angle": "What the meter does when the app fails: street hail, the Korean address card, and the night surcharge windows."
+      "angle": "What the meter does when the app fails: street hail, the Korean address card, and the night surcharge windows.",
+      "published": "2026-12-11"
     },
     {
       "slug": "korea-hanbok-palace-free-entry-2026",
@@ -175,7 +176,8 @@
       "intent": "Safety",
       "query": "korea allergy card restaurant staff",
       "tool": "diet-card",
-      "angle": "What to show, what to say, and which dishes are the usual trap (shared fryer, anchovy stock)."
+      "angle": "What to show, what to say, and which dishes are the usual trap (shared fryer, anchovy stock).",
+      "published": "2026-12-11"
     },
     {
       "slug": "seoul-world-cup-stadium-concert-2026",
@@ -184,7 +186,8 @@
       "intent": "Venue guide",
       "query": "seoul world cup stadium concert line 6 last train",
       "tool": "concert-venues",
-      "angle": "Line 6 only — the 00:45/00:49 weekday last train and the 23:49 weekend one; taxi to Hongdae as the exit plan."
+      "angle": "Line 6 only — the 00:45/00:49 weekday last train and the 23:49 weekend one; taxi to Hongdae as the exit plan.",
+      "published": "2026-12-11"
     },
     {
       "slug": "busan-taxi-fare-vs-seoul-2026",
@@ -329,7 +332,8 @@
       "intent": "Neighbourhood guide",
       "query": "gyeongbokgung bukchon insadong walking route",
       "tool": "live-korea",
-      "angle": "The palace half-day course from data.COURSES stop by stop, with the subway fares and the one-hour café stop that keeps it realistic."
+      "angle": "The palace half-day course from data.COURSES stop by stop, with the subway fares and the one-hour café stop that keeps it realistic.",
+      "published": "2026-12-11"
     },
     {
       "slug": "gocheok-dome-baseball-to-concert-2026",
