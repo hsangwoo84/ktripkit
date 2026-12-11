@@ -1,0 +1,503 @@
+{
+ "slug": "seoul-world-cup-stadium-concert-2026",
+ "category": "kpop",
+ "publish": "2026-12-11",
+ "updated": "2026-12-11",
+ "order": 59,
+ "cta": [
+  "concert-venues",
+  "taxi-card"
+ ],
+ "langs": {
+  "en": {
+   "short": "World Cup Stadium: 56 minutes",
+   "kicker": "K-TripKit Blog · K-pop & shows",
+   "h1": "Seoul World Cup Stadium after a show: the 56 minutes a Saturday costs you",
+   "lead": "The biggest concert room in Seoul sits on one subway line, and that line's last train leaves at 00:45 on a Friday and 23:49 on a Saturday. That 56-minute gap decides whether you walk to the platform or queue for a taxi. Here are the times, the exit, and the ₩10,000 fallback.",
+   "title": "World Cup Stadium concerts: the 56 minutes Saturday costs",
+   "headline": "Seoul World Cup Stadium: last trains, the exit, and the taxi fallback",
+   "description": "Seoul World Cup Stadium holds about 66,000 on Line 6 only. Last train 00:45/00:49 on weekdays, 23:49/23:57 on weekends — 56 minutes earlier. Exit 1, 10-minute walk, taxi to Hongdae about ₩10,000. Checked 11 Dec 2026.",
+   "summary": [
+    "Seoul World Cup Stadium holds about 66,000 people and has one subway line: Line 6, with the station a 10-minute walk from the ground.",
+    "The last train toward the city leaves at 00:45 and 00:49 on weekdays but 23:49 and 23:57 on Saturdays and Sundays — a Saturday costs you 56 minutes.",
+    "If you miss it, a taxi to Hongdae is about ₩10,000 and 15 minutes, and it is usually faster than queueing for the Line 6 platform with 66,000 people."
+   ],
+   "keywords": [
+    "seoul world cup stadium concert",
+    "world cup stadium station last train",
+    "line 6 last train saturday",
+    "hongdae taxi after concert",
+    "seoul stadium capacity concert"
+   ],
+   "cover_alt": "A large stadium at dusk seen from outside, crowds walking down toward a subway entrance under floodlights, city blocks behind",
+   "figure_alt": "Bar chart of Seoul concert venue capacity: World Cup Stadium 66,000, Gocheok Sky Dome 17,000, KSPO Dome and Inspire Arena 15,000 each, Jamsil Indoor Stadium 11,000",
+   "figure_caption": "Capacity of the five Seoul venues this site covers, from the venue data, checked 11 Dec 2026.",
+   "figure": {
+    "unit": "seats",
+    "bars": [
+     {
+      "label": "World Cup Stadium",
+      "text": "≈66,000",
+      "value": 66000,
+      "note": "Line 6 only",
+      "tone": "accent"
+     },
+     {
+      "label": "Gocheok Sky Dome",
+      "text": "≈17,000",
+      "value": 17000,
+      "note": "Line 1"
+     },
+     {
+      "label": "KSPO DOME",
+      "text": "≈15,000",
+      "value": 15000,
+      "note": "Lines 5 & 9"
+     },
+     {
+      "label": "Inspire Arena",
+      "text": "≈15,000",
+      "value": 15000,
+      "note": "AREX + shuttle"
+     },
+     {
+      "label": "Jamsil Indoor",
+      "text": "≈11,000",
+      "value": 11000,
+      "note": "Lines 2 & 8"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "What time is the last train from World Cup Stadium station?",
+     "00:45 and 00:49 on weekdays, and 23:49 and 23:57 on Saturdays, Sundays and public holidays. The two times are the two directions of Line 6, so check which one goes your way before the show, not after."
+    ],
+    [
+     "Is Line 6 the only option?",
+     "For the subway, yes. The stadium has no second line within walking distance at night, which is why a sold-out show turns one platform into the whole exit route. Line 6 also runs through the city rather than around it, so a wrong direction costs a long ride."
+    ],
+    [
+     "How far is the station from the stadium?",
+     "About a 10-minute walk from World Cup Stadium station, Exit 1. The operator's own directions point to the station exits on the stadium side, and the walk is flat but uncovered."
+    ],
+    [
+     "How much is a taxi if I miss the last train?",
+     "To Hongdae it is roughly ₩10,000 and 15 minutes, which is one of the cheapest taxi exits from any Seoul venue. Later at night the meter adds a surcharge — 20% from 22:00 to 23:00 and 02:00 to 04:00, 40% between 23:00 and 02:00."
+    ],
+    [
+     "Where do I leave a bag?",
+     "Stadium lockers are limited on show days. The reliable lockers are at Hongdae and Digital Media City stations, which means dropping the bag on the way in and collecting it on the way home."
+    ]
+   ],
+   "sources": [
+    [
+     "Seoul Facilities Corporation — Seoul World Cup Stadium access and location",
+     "https://sisul.or.kr/open_content/worldcup/"
+    ],
+    [
+     "Visit Seoul — Seoul World Cup Stadium",
+     "https://english.visitseoul.net/attractions/Seoul-World-Cup-Stadium/ENP002101"
+    ],
+    [
+     "Seoul Metro — fares, timetables and last trains",
+     "https://www.seoulmetro.co.kr/en/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer</h2>\n<p>Seoul World Cup Stadium holds about <strong>66,000</strong> people and is served by <strong>Line 6 only</strong>, with the station about a <strong>10-minute walk</strong> from the ground (Exit 1).</p>\n<p>The last train toward the city leaves at <strong>00:45 and 00:49</strong> on weekdays, but at <strong>23:49 and 23:57</strong> on Saturdays, Sundays and holidays. A Saturday show loses you <strong>56 minutes</strong> of margin compared with a Friday one.</p>\n<p>Miss it and the fallback is a taxi: about <strong>₩10,000</strong> and <strong>15 minutes</strong> to Hongdae, which after a sold-out show is often faster than the platform queue.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='capacity'>Why the exits matter more here</h2>\n<p>This is the largest room on the site's venue list, and the gap to the next one is not small.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>Seoul concert venues by capacity and subway access (venue data, checked 11 Dec 2026)</caption>\n<thead><tr><th scope='col'>Venue</th><th scope='col' class='num'>Capacity</th><th scope='col'>Subway</th></tr></thead>\n<tbody>\n<tr><td>Seoul World Cup Stadium</td><td class='num'>≈66,000</td><td>Line 6 only</td></tr>\n<tr><td>Gocheok Sky Dome</td><td class='num'>≈17,000</td><td>Line 1</td></tr>\n<tr><td>KSPO DOME</td><td class='num'>≈15,000</td><td>Lines 5 and 9</td></tr>\n<tr><td>Inspire Arena</td><td class='num'>≈15,000</td><td>AREX plus arena shuttle</td></tr>\n<tr><td>Jamsil Indoor Stadium</td><td class='num'>≈11,000</td><td>Lines 2 and 8</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Capacity figures are the venues' published concert capacities rounded, not attendance records. Crowd flow depends on how the promoter opens the gates.</p>\n<p>Every other venue on that list has a second line or a station inside the complex. This one has one line, so the entire audience leaves through the same stairways. Budget 20 to 30 minutes from your seat to the platform, and leave before the last song if the train matters more than the encore.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last-trains'>The last trains, and the Friday-Saturday gap</h2>\n<p>Seoul runs a weekday timetable from Monday to Friday and a weekend timetable on Saturday, Sunday and public holidays. Concerts cluster on Saturdays, which is exactly the day the earlier timetable applies.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Last trains from World Cup Stadium station, Line 6 (venue data, checked 11 Dec 2026)</caption>\n<thead><tr><th scope='col'>Day</th><th scope='col' class='num'>Last train</th><th scope='col'>Against a Saturday</th></tr></thead>\n<tbody>\n<tr><td>Monday–Friday</td><td class='num'>00:45 / 00:49</td><td>56 minutes later</td></tr>\n<tr><td>Saturday, Sunday, holidays</td><td class='num'>23:49 / 23:57</td><td>—</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>The two times are the two directions of the line, not two trains you can choose between. Times are the operator's published last departures and can change with engineering work.</p>\n<p>So the same 19:00 show ends with two different evenings. On a Friday you can walk out at 23:20 and still catch a train. On a Saturday the same walk means a taxi. If the date is yours to choose, a Friday ticket is worth more than the seat difference suggests.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='exit'>The exit route</h2>\n<p>Leave by the station side, not by the road where the taxis queue. The 10-minute walk to Exit 1 is flat and lit, and the crowd thins after the first corner.</p>\n<p>Inside the station, the two directions split at the concourse: check the destination board before you commit to a platform, because the wrong direction on Line 6 is a long way round. If your hotel is on Line 2, Line 5 or the airport line, your transfer station is where the clock starts working against you.</p>\n<p>Travel times from the venue, in the site's route data: <strong>Hongdae 25 minutes</strong>, <strong>Myeongdong 30 minutes</strong>, <strong>Gangnam 50 minutes</strong>, each with one transfer. A 23:49 departure with 50 minutes of travel is a 00:39 arrival, which is fine — but only if you are on the platform, not in the queue.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>The taxi fallback, with the meter rules</h2>\n<p>A taxi to Hongdae is about <strong>₩10,000</strong> and <strong>15 minutes</strong>, which makes it the cheapest late-night escape of the Seoul venues. From 23:00 to 02:00 the meter runs a 40% late-night surcharge, so a show that ends at 23:30 already pays it.</p>\n<p>The taxi rank at a 66,000-seat show is the slowest part of the night. Walking 10 minutes away from the stadium before hailing gets you a car sooner than joining the rank at the gate. Show the driver the Korean address or the station name rather than an English venue name.</p>\n<p>Convenience stores sit at Exit 2 and there is a Homeplus nearby, which is where the crowd goes while the rank clears. Thirty minutes there often costs less than thirty minutes in the queue.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='plan'>Planning the evening backwards</h2>\n<p>Work from the last train, not from the door time. For a Saturday: last train <strong>23:49</strong>, 20–30 minutes from seat to platform, so leave the arena by <strong>23:15</strong>. For a Friday: last train <strong>00:45</strong>, so <strong>00:10</strong> is the same deadline.</p>\n<p>If the show is your only reason for the trip, book the hotel on Line 6 or within a ₩10,000 taxi of the stadium and the whole question disappears. If it is not, the taxi is not a failure plan — it is the plan.</p>\n{{CTA}}\n</section>"
+  },
+  "ja": {
+   "short": "ワールドカップ競技場、56分",
+   "kicker": "K-TripKit ブログ・K-POP・公演",
+   "h1": "ソウルワールドカップ競技場、公演後の56分差",
+   "lead": "ソウルで最大の公演会場は地下鉄1路線しかなく、その終電は金曜が00:45、土曜が23:49です。この56分が、ホームへ歩けるかタクシーに並ぶかを分けます。時刻、出口、そして1万ウォンの逃げ道をまとめました。",
+   "title": "ワールドカップ競技場：土曜が失う56分",
+   "headline": "ソウルワールドカップ競技場：終電、出口、タクシーの逃げ道",
+   "description": "ソウルワールドカップ競技場は約66,000人、地下鉄は6号線のみ。終電は平日00:45/00:49、週末23:49/23:57で56分早い。1番出口から徒歩10分、弘大までタクシー約1万ウォン。2026年12月11日確認。",
+   "summary": [
+    "ソウルワールドカップ競技場は約66,000人を収容し、地下鉄は6号線だけ。駅から会場まで徒歩10分です。",
+    "都心方向の終電は平日00:45と00:49、土日祝は23:49と23:57。土曜の公演は56分早く終わります。",
+    "乗り遅れたら弘大までタクシー約1万ウォン・15分。66,000人のホームに並ぶより速いことが多いです。"
+   ],
+   "keywords": [
+    "ワールドカップ競技場 公演",
+    "ワールドカップ競技場駅 終電",
+    "6号線 終電 土曜",
+    "弘大 タクシー 公演後",
+    "ソウル 競技場 収容人数"
+   ],
+   "cover_alt": "夕暮れの大きな競技場の外観、照明の下で地下鉄入口へ降りていく人波、背後に街の建物",
+   "figure_alt": "ソウル公演会場の収容人数の棒グラフ：ワールドカップ競技場66,000、高尺スカイドーム17,000、KSPOドームとインスパイア・アリーナ各15,000、蚕室室内体育館11,000",
+   "figure_caption": "当サイトが扱うソウル5会場の収容人数（会場データ、2026年12月11日確認）。",
+   "figure": {
+    "unit": "席",
+    "bars": [
+     {
+      "label": "ワールドカップ競技場",
+      "text": "約66,000",
+      "value": 66000,
+      "note": "6号線のみ",
+      "tone": "accent"
+     },
+     {
+      "label": "高尺スカイドーム",
+      "text": "約17,000",
+      "value": 17000,
+      "note": "1号線"
+     },
+     {
+      "label": "KSPOドーム",
+      "text": "約15,000",
+      "value": 15000,
+      "note": "5・9号線"
+     },
+     {
+      "label": "インスパイア・アリーナ",
+      "text": "約15,000",
+      "value": 15000,
+      "note": "空港鉄道＋シャトル"
+     },
+     {
+      "label": "蚕室室内体育館",
+      "text": "約11,000",
+      "value": 11000,
+      "note": "2・8号線"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "ワールドカップ競技場駅の終電は何時ですか？",
+     "平日は00:45と00:49、土日祝は23:49と23:57です。2つの時刻は6号線の上下方向なので、公演の後にではなく前に、自分の方向を確認してください。"
+    ],
+    [
+     "6号線しかないのですか？",
+     "地下鉄はそうです。夜に徒歩圏で使える別路線がないため、完売公演ではホーム1つが出口のすべてになります。6号線は都心を貫く路線なので、逆方向に乗ると戻るのに時間がかかります。"
+    ],
+    [
+     "駅から競技場までどのくらいですか？",
+     "ワールドカップ競技場駅1番出口から徒歩約10分です。運営会社の案内も競技場側の出口を指しており、道は平坦ですが屋根はありません。"
+    ],
+    [
+     "終電を逃したらタクシーはいくらですか？",
+     "弘大まで約1万ウォン・15分で、ソウルの会場のなかでは安い逃げ道です。深夜は割増があり、22:00〜23:00と02:00〜04:00が20%、23:00〜02:00が40%です。"
+    ],
+    [
+     "荷物はどこに預けますか？",
+     "公演日の競技場ロッカーは限られます。確実なのは弘大駅とデジタルメディアシティ駅のロッカーで、行きに預けて帰りに受け取る形になります。"
+    ]
+   ],
+   "sources": [
+    [
+     "Seoul Facilities Corporation — Seoul World Cup Stadium access and location",
+     "https://sisul.or.kr/open_content/worldcup/"
+    ],
+    [
+     "Visit Seoul — Seoul World Cup Stadium",
+     "https://english.visitseoul.net/attractions/Seoul-World-Cup-Stadium/ENP002101"
+    ],
+    [
+     "Seoul Metro — fares, timetables and last trains",
+     "https://www.seoulmetro.co.kr/en/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>ソウルワールドカップ競技場は約<strong>66,000人</strong>を収容し、地下鉄は<strong>6号線だけ</strong>。駅から会場まで徒歩約<strong>10分</strong>（1番出口）です。</p>\n<p>都心方向の終電は平日<strong>00:45と00:49</strong>、土日祝は<strong>23:49と23:57</strong>。土曜の公演は金曜に比べて<strong>56分</strong>余裕が減ります。</p>\n<p>逃したときの逃げ道はタクシーで、弘大まで約<strong>1万ウォン</strong>・<strong>15分</strong>。完売公演の後では、ホームに並ぶより速いことが多いです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='capacity'>ここで出口が重い理由</h2>\n<p>当サイトの会場リストで最大の会場で、2番目との差も小さくありません。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>ソウルの公演会場：収容人数と地下鉄（会場データ、2026年12月11日確認）</caption>\n<thead><tr><th scope='col'>会場</th><th scope='col' class='num'>収容</th><th scope='col'>地下鉄</th></tr></thead>\n<tbody>\n<tr><td>ソウルワールドカップ競技場</td><td class='num'>約66,000</td><td>6号線のみ</td></tr>\n<tr><td>高尺スカイドーム</td><td class='num'>約17,000</td><td>1号線</td></tr>\n<tr><td>KSPOドーム</td><td class='num'>約15,000</td><td>5・9号線</td></tr>\n<tr><td>インスパイア・アリーナ</td><td class='num'>約15,000</td><td>空港鉄道＋会場シャトル</td></tr>\n<tr><td>蚕室室内体育館</td><td class='num'>約11,000</td><td>2・8号線</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>収容人数は各会場が公表する公演時収容数を丸めたもので、動員記録ではありません。人の流れは主催者の開場方法で変わります。</p>\n<p>他の会場はすべて別路線か複合施設内の駅があります。ここは1路線なので、観客全員が同じ階段を使います。席からホームまで20〜30分を見ておき、終電が大事ならアンコールより先に動いてください。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last-trains'>終電と、金曜と土曜の差</h2>\n<p>ソウルは月〜金が平日ダイヤ、土日祝が休日ダイヤです。公演は土曜に集まり、その土曜が早いダイヤの日です。</p>\n<div class='table-wrap'><table class='data'>\n<caption>ワールドカップ競技場駅・6号線の終電（会場データ、2026年12月11日確認）</caption>\n<thead><tr><th scope='col'>曜日</th><th scope='col' class='num'>終電</th><th scope='col'>土曜との差</th></tr></thead>\n<tbody>\n<tr><td>月〜金</td><td class='num'>00:45 / 00:49</td><td>56分遅い</td></tr>\n<tr><td>土・日・祝</td><td class='num'>23:49 / 23:57</td><td>—</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>2つの時刻は選べる2本ではなく、路線の上下方向です。運営会社が公表する最終発時刻で、工事で変わることがあります。</p>\n<p>同じ19:00開演でも夜は2通りになります。金曜なら23:20に外へ出ても間に合い、土曜なら同じ行動がタクシーになります。日付を選べるなら、金曜のチケットは席の差以上に価値があります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='exit'>出口の使い方</h2>\n<p>タクシー乗り場のある道路側ではなく、駅側へ出てください。1番出口までの10分は平坦で明るく、最初の角を曲がれば人の列が薄くなります。</p>\n<p>駅構内ではコンコースで上下が分かれます。ホームに降りる前に方面表示を確認してください。6号線は逆方向に乗ると戻るのが遠い路線です。2号線・5号線・空港鉄道へ乗り継ぐ人は、乗り換え駅から時計が厳しくなります。</p>\n<p>会場からの所要時間は当サイトの経路データで、<strong>弘大25分</strong>、<strong>明洞30分</strong>、<strong>江南50分</strong>、いずれも乗り換え1回。23:49発で50分なら00:39着で間に合いますが、それはホームに立っている場合の話です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>タクシーの逃げ道とメーターの規則</h2>\n<p>弘大まで約<strong>1万ウォン</strong>・<strong>15分</strong>は、ソウルの会場のなかで最も安い深夜の逃げ道です。23:00〜02:00は深夜割増40%が乗るので、23:30終演の公演はすでにその時間帯です。</p>\n<p>66,000人の公演で最も遅いのはタクシー乗り場です。競技場から10分歩いてから拾うほうが、門前の列に並ぶより早く車に乗れます。行き先は英語の会場名ではなく、韓国語の住所か駅名を見せてください。</p>\n<p>2番出口側にコンビニがあり、近くにホームプラスもあります。乗り場が空くのをそこで待つ30分は、列で待つ30分より安く済みます。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='plan'>夜を逆算して組む</h2>\n<p>開場時刻ではなく終電から逆算します。土曜は終電<strong>23:49</strong>、席からホームまで20〜30分なので<strong>23:15</strong>までに会場を出ます。金曜は終電<strong>00:45</strong>なので締切は<strong>00:10</strong>です。</p>\n<p>公演だけが旅の目的なら、6号線沿いか競技場からタクシー1万ウォン圏内のホテルを取れば、この問題自体が消えます。そうでないなら、タクシーは失敗時の策ではなく最初から計画です。</p>\n{{CTA}}\n</section>"
+  },
+  "zh-tw": {
+   "short": "世界盃競技場：56分鐘",
+   "kicker": "K-TripKit 部落格・K-POP・演出",
+   "h1": "首爾世界盃競技場散場：星期六少掉的56分鐘",
+   "lead": "首爾最大的演出場地只有一條地鐵線，而末班車星期五是00:45、星期六是23:49。這56分鐘決定你是走上月台，還是排隊等計程車。以下時刻、出口，以及1萬韓元的退路。",
+   "title": "世界盃競技場：星期六的代價是56分鐘",
+   "headline": "首爾世界盃競技場：末班車、出口與計程車退路",
+   "description": "首爾世界盃競技場約66,000席，只有6號線。末班車平日00:45/00:49、週末23:49/23:57，早56分鐘。1號出口步行10分鐘，弘大計程車約1萬韓元。2026年12月11日確認。",
+   "summary": [
+    "首爾世界盃競技場可容納約66,000人，地鐵只有6號線，車站到場館步行約10分鐘。",
+    "往市區末班車平日是00:45與00:49，週六、週日與假日是23:49與23:57，星期六少了56分鐘。",
+    "錯過的話，計程車到弘大約1萬韓元、15分鐘，通常比跟66,000人一起排月台更快。"
+   ],
+   "keywords": [
+    "世界盃競技場 演唱會",
+    "世界盃競技場站 末班車",
+    "6號線 末班車 星期六",
+    "弘大 計程車 散場",
+    "首爾 場館 容納人數"
+   ],
+   "cover_alt": "黃昏時從場館外看見大型體育場，人潮在燈光下走向地鐵入口，背後是市區街廓",
+   "figure_alt": "首爾演出場地容量長條圖：世界盃競技場66,000、高尺天空巨蛋17,000、KSPO DOME與Inspire Arena各15,000、蠶室室內體育館11,000",
+   "figure_caption": "本站收錄的五個首爾場地容量（場地資料，2026年12月11日確認）。",
+   "figure": {
+    "unit": "席",
+    "bars": [
+     {
+      "label": "世界盃競技場",
+      "text": "約66,000",
+      "value": 66000,
+      "note": "僅6號線",
+      "tone": "accent"
+     },
+     {
+      "label": "高尺天空巨蛋",
+      "text": "約17,000",
+      "value": 17000,
+      "note": "1號線"
+     },
+     {
+      "label": "KSPO DOME",
+      "text": "約15,000",
+      "value": 15000,
+      "note": "5、9號線"
+     },
+     {
+      "label": "Inspire Arena",
+      "text": "約15,000",
+      "value": 15000,
+      "note": "機場鐵路＋接駁"
+     },
+     {
+      "label": "蠶室室內體育館",
+      "text": "約11,000",
+      "value": 11000,
+      "note": "2、8號線"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "世界盃競技場站的末班車幾點？",
+     "平日00:45與00:49，週六、週日與國定假日23:49與23:57。兩個時刻是6號線的兩個行駛方向，請在演出前而非演出後確認你要去的方向。"
+    ],
+    [
+     "只有6號線嗎？",
+     "就地鐵而言是。夜間步行範圍內沒有第二條線，所以完售演出時，一個月台就是全部出口。6號線貫穿市中心，坐錯方向要繞很遠。"
+    ],
+    [
+     "車站到場館多遠？",
+     "從世界盃競技場站1號出口步行約10分鐘。營運單位的指引也指向場館側的出口，路面平坦但沒有遮雨。"
+    ],
+    [
+     "錯過末班車，計程車多少錢？",
+     "到弘大約1萬韓元、15分鐘，是首爾各場地裡便宜的退路。深夜有加成：22:00–23:00與02:00–04:00為20%，23:00–02:00為40%。"
+    ],
+    [
+     "行李可以放哪？",
+     "演出當天場館置物櫃有限。可靠的是弘大站與數位媒體城站的置物櫃，等於去程寄放、回程領取。"
+    ]
+   ],
+   "sources": [
+    [
+     "Seoul Facilities Corporation — Seoul World Cup Stadium access and location",
+     "https://sisul.or.kr/open_content/worldcup/"
+    ],
+    [
+     "Visit Seoul — Seoul World Cup Stadium",
+     "https://english.visitseoul.net/attractions/Seoul-World-Cup-Stadium/ENP002101"
+    ],
+    [
+     "Seoul Metro — fares, timetables and last trains",
+     "https://www.seoulmetro.co.kr/en/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>首爾世界盃競技場可容納約<strong>66,000人</strong>，地鐵<strong>只有6號線</strong>，車站到場館步行約<strong>10分鐘</strong>（1號出口）。</p>\n<p>往市區的末班車平日是<strong>00:45與00:49</strong>，週六、週日與假日是<strong>23:49與23:57</strong>。星期六的演出比星期五少<strong>56分鐘</strong>的餘裕。</p>\n<p>錯過之後的退路是計程車：到弘大約<strong>1萬韓元</strong>、<strong>15分鐘</strong>，完售演出散場時往往比排月台更快。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='capacity'>這裡的出口為什麼更關鍵</h2>\n<p>這是本站場地清單中最大的場館，與第二名的差距也不小。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>首爾演出場地：容量與地鐵（場地資料，2026年12月11日確認）</caption>\n<thead><tr><th scope='col'>場地</th><th scope='col' class='num'>容量</th><th scope='col'>地鐵</th></tr></thead>\n<tbody>\n<tr><td>首爾世界盃競技場</td><td class='num'>約66,000</td><td>僅6號線</td></tr>\n<tr><td>高尺天空巨蛋</td><td class='num'>約17,000</td><td>1號線</td></tr>\n<tr><td>KSPO DOME</td><td class='num'>約15,000</td><td>5、9號線</td></tr>\n<tr><td>Inspire Arena</td><td class='num'>約15,000</td><td>機場鐵路＋場館接駁</td></tr>\n<tr><td>蠶室室內體育館</td><td class='num'>約11,000</td><td>2、8號線</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>容量為各場館公布的演出容量取整，並非動員紀錄。人流取決於主辦單位的開場方式。</p>\n<p>其他場地都有第二條線或園區內的車站。這裡只有一條線，全場觀眾走同一組樓梯。請把座位到月台算成20到30分鐘；若末班車比安可重要，最後一首歌前就該移動。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last-trains'>末班車，以及星期五與星期六的落差</h2>\n<p>首爾週一到週五採平日時刻表，週六、週日與假日採假日時刻表。演出偏偏集中在星期六，也就是早班表的哪一天。</p>\n<div class='table-wrap'><table class='data'>\n<caption>世界盃競技場站6號線末班車（場地資料，2026年12月11日確認）</caption>\n<thead><tr><th scope='col'>日期</th><th scope='col' class='num'>末班車</th><th scope='col'>與星期六相比</th></tr></thead>\n<tbody>\n<tr><td>週一–週五</td><td class='num'>00:45 / 00:49</td><td>晚56分鐘</td></tr>\n<tr><td>週六、週日、假日</td><td class='num'>23:49 / 23:57</td><td>—</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>兩個時刻不是可挑的兩班車，而是同一條線的兩個方向。時刻為營運單位公布的末班發車，遇工程可能調整。</p>\n<p>同樣19:00開演，晚上卻有兩種結局。星期五23:20走出場館還來得及；星期六同樣的動作就變成計程車。如果日期能選，星期五的票比座位差異更值錢。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='exit'>出口怎麼走</h2>\n<p>往車站側走，不要往計程車排班的那條路。到1號出口的10分鐘路平坦有燈，轉過第一個街角人潮就散開。</p>\n<p>站內大廳分成兩個方向，下月台前先看目的地看板。6號線坐錯方向要繞很遠。若你的旅館在2號線、5號線或機場鐵路，轉乘站就是時間開始不利的地方。</p>\n<p>本站路線資料的所需時間：<strong>弘大25分鐘</strong>、<strong>明洞30分鐘</strong>、<strong>江南50分鐘</strong>，各轉乘一次。23:49發車加50分鐘是00:39抵達，還算安全——前提是你站在月台上，而不是在隊伍裡。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>計程車退路與跳表規則</h2>\n<p>到弘大約<strong>1萬韓元</strong>、<strong>15分鐘</strong>，是首爾各場地最便宜的深夜退路。23:00到02:00跳表加收40%，23:30散場的演出已經落在這個時段。</p>\n<p>66,000人的演出，最慢的環節是計程車排班。先離開場館走10分鐘再攔車，會比在門口排隊更早上車。給司機看韓文地址或站名，不要只說英文場館名。</p>\n<p>2號出口側有便利商店，附近也有Homeplus。在排班消化時去那裡待30分鐘，通常比在隊伍裡待30分鐘便宜。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='plan'>從末班車往回推</h2>\n<p>不要從開演時間排，而要從末班車回推。星期六：末班<strong>23:49</strong>，座位到月台20–30分鐘，所以<strong>23:15</strong>前離開場館。星期五：末班<strong>00:45</strong>，同樣的期限是<strong>00:10</strong>。</p>\n<p>如果演出就是旅行的全部理由，訂6號線沿線或距場館1萬韓元計程車程內的旅館，這個問題就消失。如果不是，計程車不是備案，而是計畫本身。</p>\n{{CTA}}\n</section>"
+  },
+  "zh-cn": {
+   "short": "世界杯竞技场：56分钟",
+   "kicker": "K-TripKit 博客・K-POP・演出",
+   "h1": "首尔世界杯竞技场散场：星期六少掉的56分钟",
+   "lead": "首尔最大的演出场地只有一条地铁线，而末班车星期五是00:45、星期六是23:49。这56分钟决定你是走上站台，还是排队等出租车。以下时刻、出口，以及1万韩元的退路。",
+   "title": "世界杯竞技场：星期六的代价是56分钟",
+   "headline": "首尔世界杯竞技场：末班车、出口与出租车退路",
+   "description": "首尔世界杯竞技场约66,000席，只有6号线。末班车平日00:45/00:49、周末23:49/23:57，早56分钟。1号出口步行10分钟，弘大出租车约1万韩元。2026年12月11日确认。",
+   "summary": [
+    "首尔世界杯竞技场可容纳约66,000人，地铁只有6号线，车站到场馆步行约10分钟。",
+    "往市区末班车平日是00:45与00:49，周六、周日与假日是23:49与23:57，星期六少了56分钟。",
+    "错过的话，出租车到弘大约1万韩元、15分钟，通常比跟66,000人一起排站台更快。"
+   ],
+   "keywords": [
+    "世界杯竞技场 演唱会",
+    "世界杯竞技场站 末班车",
+    "6号线 末班车 星期六",
+    "弘大 出租车 散场",
+    "首尔 场馆 容纳人数"
+   ],
+   "cover_alt": "黄昏时从场馆外看见大型体育场，人潮在灯光下走向地铁入口，背后是市区街廓",
+   "figure_alt": "首尔演出场地容量条形图：世界杯竞技场66,000、高尺天空巨蛋17,000、KSPO DOME与Inspire Arena各15,000、蚕室室内体育馆11,000",
+   "figure_caption": "本站收录的五个首尔场地容量（场地数据，2026年12月11日确认）。",
+   "figure": {
+    "unit": "席",
+    "bars": [
+     {
+      "label": "世界杯竞技场",
+      "text": "约66,000",
+      "value": 66000,
+      "note": "仅6号线",
+      "tone": "accent"
+     },
+     {
+      "label": "高尺天空巨蛋",
+      "text": "约17,000",
+      "value": 17000,
+      "note": "1号线"
+     },
+     {
+      "label": "KSPO DOME",
+      "text": "约15,000",
+      "value": 15000,
+      "note": "5、9号线"
+     },
+     {
+      "label": "Inspire Arena",
+      "text": "约15,000",
+      "value": 15000,
+      "note": "机场铁路＋接驳"
+     },
+     {
+      "label": "蚕室室内体育馆",
+      "text": "约11,000",
+      "value": 11000,
+      "note": "2、8号线"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "世界杯竞技场站的末班车几点？",
+     "平日00:45与00:49，周六、周日与法定假日23:49与23:57。两个时刻是6号线的两个行驶方向，请在演出前而不是演出后确认你要去的方向。"
+    ],
+    [
+     "只有6号线吗？",
+     "就地铁而言是。夜间步行范围内没有第二条线，所以售罄演出时，一个月台就是全部出口。6号线贯穿市中心，坐错方向要绕很远。"
+    ],
+    [
+     "车站到场馆多远？",
+     "从世界杯竞技场站1号出口步行约10分钟。运营单位的指引也指向场馆侧的出口，路面平坦但没有遮雨。"
+    ],
+    [
+     "错过末班车，出租车多少钱？",
+     "到弘大约1万韩元、15分钟，是首尔各场地里便宜的退路。深夜有加成：22:00–23:00与02:00–04:00为20%，23:00–02:00为40%。"
+    ],
+    [
+     "行李可以放哪？",
+     "演出当天场馆储物柜有限。可靠的是弘大站与数码媒体城站的储物柜，等于去程寄存、回程领取。"
+    ]
+   ],
+   "sources": [
+    [
+     "Seoul Facilities Corporation — Seoul World Cup Stadium access and location",
+     "https://sisul.or.kr/open_content/worldcup/"
+    ],
+    [
+     "Visit Seoul — Seoul World Cup Stadium",
+     "https://english.visitseoul.net/attractions/Seoul-World-Cup-Stadium/ENP002101"
+    ],
+    [
+     "Seoul Metro — fares, timetables and last trains",
+     "https://www.seoulmetro.co.kr/en/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>结论</h2>\n<p>首尔世界杯竞技场可容纳约<strong>66,000人</strong>，地铁<strong>只有6号线</strong>，车站到场馆步行约<strong>10分钟</strong>（1号出口）。</p>\n<p>往市区的末班车平日是<strong>00:45与00:49</strong>，周六、周日与假日是<strong>23:49与23:57</strong>。星期六的演出比星期五少<strong>56分钟</strong>的余量。</p>\n<p>错过之后的退路是出租车：到弘大约<strong>1万韩元</strong>、<strong>15分钟</strong>，售罄演出散场时往往比排站台更快。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='capacity'>这里的出口为什么更关键</h2>\n<p>这是本站场地清单中最大的场馆，与第二名的差距也不小。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>首尔演出场地：容量与地铁（场地数据，2026年12月11日确认）</caption>\n<thead><tr><th scope='col'>场地</th><th scope='col' class='num'>容量</th><th scope='col'>地铁</th></tr></thead>\n<tbody>\n<tr><td>首尔世界杯竞技场</td><td class='num'>约66,000</td><td>仅6号线</td></tr>\n<tr><td>高尺天空巨蛋</td><td class='num'>约17,000</td><td>1号线</td></tr>\n<tr><td>KSPO DOME</td><td class='num'>约15,000</td><td>5、9号线</td></tr>\n<tr><td>Inspire Arena</td><td class='num'>约15,000</td><td>机场铁路＋场馆接驳</td></tr>\n<tr><td>蚕室室内体育馆</td><td class='num'>约11,000</td><td>2、8号线</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>容量为各场馆公布的演出容量取整，并非动员纪录。人流取决于主办方的开场方式。</p>\n<p>其他场地都有第二条线或园区内的车站。这里只有一条线，全场观众走同一组楼梯。请把座位到站台算成20到30分钟；若末班车比安可重要，最后一首歌前就该移动。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last-trains'>末班车，以及星期五与星期六的落差</h2>\n<p>首尔周一到周五采平日时刻表，周六、周日与假日采假日时刻表。演出偏偏集中在星期六，也就是早班表的那一天。</p>\n<div class='table-wrap'><table class='data'>\n<caption>世界杯竞技场站6号线末班车（场地数据，2026年12月11日确认）</caption>\n<thead><tr><th scope='col'>日期</th><th scope='col' class='num'>末班车</th><th scope='col'>与星期六相比</th></tr></thead>\n<tbody>\n<tr><td>周一–周五</td><td class='num'>00:45 / 00:49</td><td>晚56分钟</td></tr>\n<tr><td>周六、周日、假日</td><td class='num'>23:49 / 23:57</td><td>—</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>两个时刻不是可挑的两班车，而是同一条线的两个方向。时刻为运营单位公布的末班发车，遇工程可能调整。</p>\n<p>同样19:00开演，晚上却有两种结局。星期五23:20走出场馆还来得及；星期六同样的动作就变成出租车。如果日期能选，星期五的票比座位差异更值钱。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='exit'>出口怎么走</h2>\n<p>往车站侧走，不要往出租车排班的那条路。到1号出口的10分钟路平坦有灯，转过第一个街角人潮就散开。</p>\n<p>站内大厅分成两个方向，下站台前先看目的地看板。6号线坐错方向要绕很远。若你的旅馆在2号线、5号线或机场铁路，换乘站就是时间开始不利的地方。</p>\n<p>本站路线数据的所需时间：<strong>弘大25分钟</strong>、<strong>明洞30分钟</strong>、<strong>江南50分钟</strong>，各换乘一次。23:49发车加50分钟是00:39抵达，还算安全——前提是你站在站台上，而不是在队伍里。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>出租车退路与跳表规则</h2>\n<p>到弘大约<strong>1万韩元</strong>、<strong>15分钟</strong>，是首尔各场地最便宜的深夜退路。23:00到02:00跳表加收40%，23:30散场的演出已经落在这个时段。</p>\n<p>66,000人的演出，最慢的环节是出租车排班。先离开场馆走10分钟再拦车，会比在门口排队更早上车。给司机看韩文地址或站名，不要只说英文场馆名。</p>\n<p>2号出口侧有便利店，附近也有Homeplus。在排班消化时去那里待30分钟，通常比在队伍里待30分钟便宜。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='plan'>从末班车往回推</h2>\n<p>不要从开演时间排，而要从末班车回推。星期六：末班<strong>23:49</strong>，座位到站台20–30分钟，所以<strong>23:15</strong>前离开场馆。星期五：末班<strong>00:45</strong>，同样的期限是<strong>00:10</strong>。</p>\n<p>如果演出就是旅行的全部理由，订6号线沿线或距场馆1万韩元出租车程内的旅馆，这个问题就消失。如果不是，出租车不是备案，而是计划本身。</p>\n{{CTA}}\n</section>"
+  },
+  "ko": {
+   "short": "월드컵경기장, 56분",
+   "kicker": "K-TripKit 블로그 · K-POP·공연",
+   "h1": "서울월드컵경기장, 공연 끝나고 56분이 갈리는 이유",
+   "lead": "서울에서 가장 큰 공연장은 지하철이 한 노선뿐이고, 그 노선의 막차가 금요일 00:45, 토요일 23:49에 끊깁니다. 이 56분이 승강장으로 걸어갈지 택시 줄에 설지를 가릅니다. 시간표, 출구, 그리고 1만 원짜리 탈출구를 정리했습니다.",
+   "title": "월드컵경기장: 토요일이 잃는 56분",
+   "headline": "서울월드컵경기장: 막차와 출구, 그리고 택시 탈출구",
+   "description": "서울월드컵경기장은 약 66,000석, 지하철은 6호선뿐입니다. 막차는 평일 00:45·00:49, 주말 23:49·23:57로 56분 빠릅니다. 1번 출구에서 도보 10분, 홍대까지 택시 약 1만 원. 2026년 12월 11일 확인.",
+   "summary": [
+    "서울월드컵경기장은 약 66,000명을 받고 지하철은 6호선 하나, 역에서 경기장까지 도보 10분입니다.",
+    "도심 방향 막차는 평일 00:45·00:49지만 토요일·일요일·공휴일은 23:49·23:57로, 토요일 공연은 56분이 짧습니다.",
+    "놓치면 홍대까지 택시 약 1만 원·15분. 매진 공연 뒤에는 66,000명과 같은 승강장에 서는 것보다 빠릅니다."
+   ],
+   "keywords": [
+    "월드컵경기장 공연",
+    "월드컵경기장역 막차",
+    "6호선 막차 토요일",
+    "홍대 택시 공연 후",
+    "서울 경기장 수용인원"
+   ],
+   "cover_alt": "해질 무렵 큰 경기장 바깥, 조명 아래 지하철 입구로 내려가는 인파와 뒤편의 도시 건물",
+   "figure_alt": "서울 공연장 수용인원 막대 차트: 월드컵경기장 66,000, 고척스카이돔 17,000, KSPO DOME과 인스파이어 아레나 각 15,000, 잠실실내체육관 11,000",
+   "figure_caption": "이 사이트가 다루는 서울 5개 공연장의 수용인원(공연장 데이터, 2026년 12월 11일 확인).",
+   "figure": {
+    "unit": "석",
+    "bars": [
+     {
+      "label": "월드컵경기장",
+      "text": "약 66,000",
+      "value": 66000,
+      "note": "6호선 하나",
+      "tone": "accent"
+     },
+     {
+      "label": "고척스카이돔",
+      "text": "약 17,000",
+      "value": 17000,
+      "note": "1호선"
+     },
+     {
+      "label": "KSPO DOME",
+      "text": "약 15,000",
+      "value": 15000,
+      "note": "5·9호선"
+     },
+     {
+      "label": "인스파이어 아레나",
+      "text": "약 15,000",
+      "value": 15000,
+      "note": "공항철도+셔틀"
+     },
+     {
+      "label": "잠실실내체육관",
+      "text": "약 11,000",
+      "value": 11000,
+      "note": "2·8호선"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "월드컵경기장역 막차는 몇 시인가요?",
+     "평일 00:45와 00:49, 토요일·일요일·공휴일은 23:49와 23:57입니다. 두 시각은 6호선의 두 방향이므로 공연이 끝난 뒤가 아니라 전에 내 방향을 확인하세요."
+    ],
+    [
+     "6호선 말고는 없나요?",
+     "지하철은 그렇습니다. 밤에 걸어갈 수 있는 다른 노선이 없어서 매진 공연에서는 승강장 하나가 출구 전부가 됩니다. 6호선은 도심을 가로지르는 노선이라 반대로 타면 되돌아오는 데 오래 걸립니다."
+    ],
+    [
+     "역에서 경기장까지 얼마나 걸리나요?",
+     "월드컵경기장역 1번 출구에서 도보 약 10분입니다. 운영기관 안내도 경기장 쪽 출구를 가리키고, 길은 평지지만 지붕은 없습니다."
+    ],
+    [
+     "막차를 놓치면 택시비는 얼마인가요?",
+     "홍대까지 약 1만 원·15분으로 서울 공연장 중 싼 탈출구입니다. 심야에는 할증이 붙어 22:00–23:00과 02:00–04:00이 20%, 23:00–02:00이 40%입니다."
+    ],
+    [
+     "짐은 어디에 맡기나요?",
+     "공연 당일 경기장 물품보관함은 한정적입니다. 확실한 곳은 홍대역과 디지털미디어시티역 보관함이라, 갈 때 맡기고 올 때 찾는 동선이 됩니다."
+    ]
+   ],
+   "sources": [
+    [
+     "Seoul Facilities Corporation — Seoul World Cup Stadium access and location",
+     "https://sisul.or.kr/open_content/worldcup/"
+    ],
+    [
+     "Visit Seoul — Seoul World Cup Stadium",
+     "https://english.visitseoul.net/attractions/Seoul-World-Cup-Stadium/ENP002101"
+    ],
+    [
+     "Seoul Metro — fares, timetables and last trains",
+     "https://www.seoulmetro.co.kr/en/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>결론</h2>\n<p>서울월드컵경기장은 약 <strong>66,000명</strong>을 받고 지하철은 <strong>6호선 하나</strong>, 역에서 경기장까지 도보 약 <strong>10분</strong>입니다(1번 출구).</p>\n<p>도심 방향 막차는 평일 <strong>00:45와 00:49</strong>지만 토요일·일요일·공휴일은 <strong>23:49와 23:57</strong>입니다. 토요일 공연은 금요일보다 여유가 <strong>56분</strong> 짧습니다.</p>\n<p>놓쳤을 때의 탈출구는 택시입니다. 홍대까지 약 <strong>1만 원</strong>·<strong>15분</strong>이고, 매진 공연 뒤에는 승강장 줄보다 이쪽이 빠른 경우가 많습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='capacity'>여기서 출구가 더 중요한 이유</h2>\n<p>이 사이트 공연장 목록에서 가장 큰 곳이고, 2위와의 차이도 작지 않습니다.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>서울 공연장: 수용인원과 지하철(공연장 데이터, 2026년 12월 11일 확인)</caption>\n<thead><tr><th scope='col'>공연장</th><th scope='col' class='num'>수용</th><th scope='col'>지하철</th></tr></thead>\n<tbody>\n<tr><td>서울월드컵경기장</td><td class='num'>약 66,000</td><td>6호선 하나</td></tr>\n<tr><td>고척스카이돔</td><td class='num'>약 17,000</td><td>1호선</td></tr>\n<tr><td>KSPO DOME</td><td class='num'>약 15,000</td><td>5·9호선</td></tr>\n<tr><td>인스파이어 아레나</td><td class='num'>약 15,000</td><td>공항철도+경기장 셔틀</td></tr>\n<tr><td>잠실실내체육관</td><td class='num'>약 11,000</td><td>2·8호선</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>수용인원은 각 공연장이 공표한 공연 수용을 반올림한 값이고 동원 기록이 아닙니다. 인파 흐름은 주최 측의 개장 방식에 따라 달라집니다.</p>\n<p>다른 공연장은 모두 두 번째 노선이나 단지 안의 역이 있습니다. 여기는 한 노선이라 관객 전원이 같은 계단을 씁니다. 좌석에서 승강장까지 20~30분을 잡고, 막차가 앙코르보다 중요하면 마지막 곡 전에 움직이세요.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last-trains'>막차, 그리고 금요일과 토요일의 차이</h2>\n<p>서울은 월~금이 평일 시각표, 토·일·공휴일이 휴일 시각표입니다. 공연은 토요일에 몰리고, 그 토요일이 이른 시각표를 쓰는 날입니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>월드컵경기장역 6호선 막차(공연장 데이터, 2026년 12월 11일 확인)</caption>\n<thead><tr><th scope='col'>요일</th><th scope='col' class='num'>막차</th><th scope='col'>토요일과 비교</th></tr></thead>\n<tbody>\n<tr><td>월–금</td><td class='num'>00:45 / 00:49</td><td>56분 늦음</td></tr>\n<tr><td>토·일·공휴일</td><td class='num'>23:49 / 23:57</td><td>—</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>두 시각은 고를 수 있는 두 편이 아니라 한 노선의 두 방향입니다. 운영기관이 공표한 막차 발차 시각이며 공사에 따라 달라질 수 있습니다.</p>\n<p>같은 19:00 공연인데 저녁은 두 갈래로 끝납니다. 금요일에는 23:20에 나와도 되고, 토요일에는 같은 행동이 택시가 됩니다. 날짜를 고를 수 있다면 금요일 표가 좌석 차이보다 값어치가 있습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='exit'>출구 동선</h2>\n<p>택시가 줄 서는 도로 쪽이 아니라 역 쪽으로 나오세요. 1번 출구까지 10분은 평지이고 밝으며, 첫 모퉁이를 돌면 줄이 얇아집니다.</p>\n<p>역 안에서는 대합실에서 두 방향이 갈립니다. 승강장으로 내려가기 전에 행선지 안내를 보세요. 6호선은 반대로 타면 되돌아오는 길이 깁니다. 숙소가 2호선·5호선·공항철도라면 환승역에서부터 시계가 불리해집니다.</p>\n<p>이 사이트 경로 데이터의 소요 시간은 <strong>홍대 25분</strong>, <strong>명동 30분</strong>, <strong>강남 50분</strong>이고 각각 환승 한 번입니다. 23:49에 타서 50분이면 00:39 도착이라 늦지 않습니다. 단, 줄이 아니라 승강장에 서 있을 때의 이야기입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>택시 탈출구와 미터 규칙</h2>\n<p>홍대까지 약 <strong>1만 원</strong>·<strong>15분</strong>은 서울 공연장 중 가장 싼 심야 탈출구입니다. 23:00–02:00에는 심야 할증 40%가 붙으므로 23:30에 끝나는 공연은 이미 그 시간대입니다.</p>\n<p>66,000명짜리 공연에서 가장 느린 구간은 택시 승강장입니다. 경기장에서 10분 걸어 나간 뒤 잡으면 문 앞 줄보다 빨리 탑니다. 목적지는 영어 공연장 이름이 아니라 한글 주소나 역 이름을 보여 주세요.</p>\n<p>2번 출구 쪽에 편의점이 있고 근처에 홈플러스도 있습니다. 승강장이 비는 동안 그곳에서 보내는 30분이 줄에서 보내는 30분보다 싸게 끝나는 경우가 많습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='plan'>밤을 거꾸로 계산하기</h2>\n<p>개장 시간이 아니라 막차에서 거꾸로 계산합니다. 토요일은 막차가 <strong>23:49</strong>이고 좌석에서 승강장까지 20~30분이므로 <strong>23:15</strong>까지 공연장을 나와야 합니다. 금요일은 막차가 <strong>00:45</strong>라 같은 마감이 <strong>00:10</strong>입니다.</p>\n<p>공연이 여행의 유일한 목적이라면 6호선 주변이나 경기장에서 택시 1만 원 거리 안에 숙소를 잡으세요. 그러면 이 문제 자체가 사라집니다. 아니라면 택시는 실패 대비가 아니라 계획입니다.</p>\n{{CTA}}\n</section>"
+  }
+ }
+}

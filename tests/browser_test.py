@@ -212,7 +212,15 @@ def main() -> int:
              "/en/blog/inspire-arena-incheon-concert-transfer-2026/",
              "/zh-tw/blog/inspire-arena-incheon-concert-transfer-2026/",
              "/en/blog/seoul-cafe-study-spots-seongsu-2026/",
-             "/zh-cn/blog/seoul-cafe-study-spots-seongsu-2026/"]
+             "/zh-cn/blog/seoul-cafe-study-spots-seongsu-2026/",
+             "/en/blog/seoul-palace-village-walking-route-2026/",
+             "/ko/blog/seoul-palace-village-walking-route-2026/",
+             "/ja/blog/seoul-world-cup-stadium-concert-2026/",
+             "/zh-tw/blog/seoul-world-cup-stadium-concert-2026/",
+             "/en/blog/seoul-taxi-app-foreign-card-2026/",
+             "/ko/blog/seoul-taxi-app-foreign-card-2026/",
+             "/zh-cn/blog/korea-allergy-card-restaurant-2026/",
+             "/en/blog/korea-allergy-card-restaurant-2026/"]
     with sync_playwright() as p:
         browser = p.chromium.launch(args=["--no-sandbox"])
         for width, height in ((1280, 900), (390, 844)):

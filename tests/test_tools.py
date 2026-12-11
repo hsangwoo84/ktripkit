@@ -401,6 +401,65 @@ check(f"{PRICES['convenience_lunch']:,}" in SEONG, "seongsu post: lunch price dr
 check(f"{data.SUBWAY_FARE * 2 + PRICES['coffee'] + PRICES['convenience_lunch']:,}" in SEONG,
       "seongsu post: half-day total drifted")
 
+# --- 2026-12-11 batch -------------------------------------------------------
+# Palace route: stop minutes come from data.COURSES, the fare from data.py.
+PALACE = POSTS["seoul-palace-village-walking-route-2026"]["langs"]["en"]["body"]
+COURSE = {c["id"]: c for c in data.COURSES}["seoul-palace-half"]
+for _name_en, _name_ko, _stn, _line, minutes in COURSE["stops"]:
+    check(f"{minutes} min" in PALACE, f"palace post: {minutes}-minute stop missing")
+check(sum(s[4] for s in COURSE["stops"]) == 250, "palace post: stop minutes no longer add up to 250")
+check(f"{sum(s[4] for s in COURSE['stops']) // 60} hours {sum(s[4] for s in COURSE['stops']) % 60} minutes" in PALACE,
+      "palace post: total hours/minutes drifted")
+check(f"{data.SUBWAY_FARE:,}" in PALACE, "palace post: subway fare drifted")
+check("3,000" in PALACE and "10,000" in PALACE, "palace post: admission prices drifted")
+
+# World Cup Stadium: capacity, walk, last trains and routes come from VENUES.
+CUP = POSTS["seoul-world-cup-stadium-concert-2026"]["langs"]["en"]["body"]
+WC = {v["id"]: v for v in data.VENUES}["worldcup"]
+check(WC["capacity"].replace("≈", "") in CUP, "world-cup post: capacity drifted")
+check(f"{WC['walk']}-minute walk" in CUP, "world-cup post: walk minutes drifted")
+for _t in WC["last_wd"].split(" / "):
+    check(_t in CUP, f"world-cup post: weekday last train {_t} drifted")
+for _t in WC["last_we"].split(" / "):
+    check(_t in CUP, f"world-cup post: weekend last train {_t} drifted")
+for _area, (minutes, _tr) in WC["routes"].items():
+    check(f"{minutes} min" in CUP, f"world-cup post: route to {_area} ({minutes} min) missing")
+# the 56-minute gap the headline claims must follow from the times themselves
+def _mins(t):
+    h, m = (int(x) for x in t.split(":"))
+    return h * 60 + m + (1440 if h < 12 else 0)   # past-midnight departures
+_wd = [_mins(t) for t in WC["last_wd"].split(" / ")]
+_we = [_mins(t) for t in WC["last_we"].split(" / ")]
+check(min(_wd) - min(_we) == 56, "world-cup post: Friday-Saturday gap no longer 56 minutes")
+
+# Taxi post: the day fare must fall out of TAXI_CITIES; the night rates are the
+# operator's published night table, checked as strings.
+TAXI = POSTS["seoul-taxi-app-foreign-card-2026"]["langs"]["en"]["body"]
+S = data.TAXI_CITIES["seoul"]
+check(f"{S['base']:,}" in TAXI, "taxi post: base fare drifted")
+check(f"{S['per_m']} m" in TAXI, "taxi post: per-metre step drifted")
+check(f"{data.SUBWAY_FARE:,}" in TAXI and f"{data.BUS_FARE:,}" in TAXI, "taxi post: transit fares drifted")
+for km in (3, 5, 8):
+    steps = -(-(km * 1000 - int(S["base_km"] * 1000)) // S["per_m"])
+    check(f"{S['base'] + steps * S['per_won']:,}" in TAXI, f"taxi post: {km} km day fare drifted")
+    check(f"{5800 + steps * 120:,}" in TAXI, f"taxi post: {km} km 22:00 fare drifted")
+    check(f"{6700 + steps * 140:,}" in TAXI, f"taxi post: {km} km 23:00 fare drifted")
+
+# Allergy post: the card sentence count and the 19/11/8 split.
+ALLERGY = POSTS["korea-allergy-card-restaurant-2026"]["langs"]["en"]["body"]
+check(len(data.DIET_ITEMS) == 12, "allergy post: diet card no longer has 12 sentences")
+check("twelve Korean sentences" in ALLERGY, "allergy post: 12-sentence count drifted")
+LABELLED = ["egg", "milk", "buckwheat", "peanut", "soy", "wheat", "mackerel", "crab", "shrimp",
+            "pork", "peach", "tomato", "sulphites", "walnut", "chicken", "beef", "squid", "shellfish", "pine nut"]
+CARD_COVERS = ["egg", "milk", "peanut", "walnut", "pine nut", "pork", "beef", "crab", "shrimp",
+               "wheat", "mackerel"]
+check(len(LABELLED) == 19, "allergy post: labelled allergen list no longer has 19 items")
+check(len(CARD_COVERS) == 11, "allergy post: card coverage no longer counts 11 items")
+check(len(set(LABELLED) - set(CARD_COVERS)) == 8, "allergy post: gap no longer 8 items")
+for _word, _ko in (("soy", "대두"), ("buckwheat", "메밀"), ("shellfish", "조개류")):
+    check(_ko in ALLERGY, f"allergy post: Korean word for {_word} missing")
+check("1330" in ALLERGY, "allergy post: 1330 hotline missing")
+
 # the hub must feature exactly one post
 check(sum(1 for p in POSTS.values() if p.get("featured")) == 1,
       "blog: more than one featured post")

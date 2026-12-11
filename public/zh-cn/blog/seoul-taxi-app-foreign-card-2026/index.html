@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>首尔出租车：App 失灵时，看懂跳表</title>
+<meta name="description" content="首尔出租车起步 1.6 公里 4,800 韩元，每 131 米 100 韩元，每 30 秒 100 韩元，23:00–02:00 为 40% 深夜加成。5 公里白天 7,400、深夜 10,340 韩元。2026年12月11日确认。">
+<link rel="canonical" href="https://ktripkit.com/zh-cn/blog/seoul-taxi-app-foreign-card-2026/">
+<link rel="alternate" hreflang="en" href="https://ktripkit.com/en/blog/seoul-taxi-app-foreign-card-2026/">
+<link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/blog/seoul-taxi-app-foreign-card-2026/">
+<link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/blog/seoul-taxi-app-foreign-card-2026/">
+<link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/blog/seoul-taxi-app-foreign-card-2026/">
+<link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/blog/seoul-taxi-app-foreign-card-2026/">
+<link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/blog/seoul-taxi-app-foreign-card-2026/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:site_name" content="K-TripKit">
+<meta property="og:type" content="article">
+<meta property="og:title" content="首尔出租车：App 失灵时，看懂跳表">
+<meta property="og:description" content="首尔出租车起步 1.6 公里 4,800 韩元，每 131 米 100 韩元，每 30 秒 100 韩元，23:00–02:00 为 40% 深夜加成。5 公里白天 7,400、深夜 10,340 韩元。2026年12月11日确认。">
+<meta property="og:url" content="https://ktripkit.com/zh-cn/blog/seoul-taxi-app-foreign-card-2026/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://ktripkit.com/assets/blog/seoul-taxi-app-foreign-card-2026-cover-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="K-TripKit — Korea, Unlocked.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="首尔出租车：App 失灵时，看懂跳表">
+<meta name="twitter:description" content="首尔出租车起步 1.6 公里 4,800 韩元，每 131 米 100 韩元，每 30 秒 100 韩元，23:00–02:00 为 40% 深夜加成。5 公里白天 7,400、深夜 10,340 韩元。2026年12月11日确认。">
+<meta name="twitter:image" content="https://ktripkit.com/assets/blog/seoul-taxi-app-foreign-card-2026-cover-og.jpg">
+<meta name="theme-color" content="#0f172a">
+<link rel="manifest" href="/zh-cn/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="K-TripKit Blog" href="/zh-cn/rss.xml">
+<link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/icon-180.png">
+<link rel="stylesheet" href="/assets/css/style.css?v=391eefdb">
+<!-- Google tag (gtag.js) — GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T8WM301EVT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-T8WM301EVT');</script>
+<meta name="google-adsense-account" content="ca-pub-2105760660800495">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2105760660800495" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"没有 App 的首尔出租车：跳表、深夜加成与地址卡","description":"首尔出租车起步 1.6 公里 4,800 韩元，每 131 米 100 韩元，每 30 秒 100 韩元，23:00–02:00 为 40% 深夜加成。5 公里白天 7,400、深夜 10,340 韩元。2026年12月11日确认。","url":"https://ktripkit.com/zh-cn/blog/seoul-taxi-app-foreign-card-2026/","mainEntityOfPage":{"@type":"WebPage","@id":"https://ktripkit.com/zh-cn/blog/seoul-taxi-app-foreign-card-2026/"},"datePublished":"2026-12-11T09:00:00+09:00","dateModified":"2026-12-11T09:00:00+09:00","image":[{"@type":"ImageObject","url":"https://ktripkit.com/assets/blog/seoul-taxi-app-foreign-card-2026-cover-og.jpg","width":1200,"height":630}],"inLanguage":"zh-Hans","isAccessibleForFree":true,"articleSection":"机场·交通","keywords":["Kakao T 海外信用卡","首尔 出租车 深夜加成","首尔 出租车 不用 App","韩国 出租车 现金"],"author":{"@type":"Organization","name":"K-TripKit 编辑团队","url":"https://ktripkit.com/zh-cn/about/"},"publisher":{"@type":"Organization","name":"K-TripKit","url":"https://ktripkit.com/","logo":{"@type":"ImageObject","url":"https://ktripkit.com/assets/img/icon-512.png"}},"isPartOf":{"@type":"Blog","name":"K-TripKit Blog","url":"https://ktripkit.com/zh-cn/blog/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"首尔出租车收海外信用卡吗？","acceptedAnswer":{"@type":"Answer","text":"多数车上有刷卡机，韩国发行的卡几乎都能刷。海外卡较不确定，机器拒绝时司机也说不出原因。带着 2 至 3 万韩元现金，付款就不会变成争执。"}},{"@type":"Question","name":"车费怎么算？","acceptedAnswer":{"@type":"Answer","text":"起步 1.6 公里 4,800 韩元，之后每 131 米 100 韩元，时速低于 15.72 公里时每 30 秒 100 韩元，最后四舍五入到 10 韩元。深夜不是最后才加，而是跳表直接切换成深夜的起步与里程费率。"}},{"@type":"Question","name":"等到 02:00 之后会便宜吗？","acceptedAnswer":{"@type":"Answer","text":"会便宜一点。40% 时段是 23:00–02:00，02:00–04:00 降为 20%，同样 5 公里从 10,340 韩元降到 8,920 韩元。22:00 以前没有加成。"}},{"@type":"Question","name":"说不出地址时要给司机看什么？","acceptedAnswer":{"@type":"Answer","text":"韩文地址或韩文站名，纸本或手机画面都可以。本站出租车工具会输出收录地点的韩文道路名地址。只说英文场馆名，常换来一个点头和另一个目的地。"}},{"@type":"Question","name":"需要给小费吗？","acceptedAnswer":{"@type":"Answer","text":"不需要。跳表就是价格，并以 10 韩元为单位进位。请拿收据，上面有车号，那是东西落在车上时唯一能追回的线索。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://ktripkit.com/zh-cn"},{"@type":"ListItem","position":2,"name":"博客","item":"https://ktripkit.com/zh-cn/blog/"},{"@type":"ListItem","position":3,"name":"出租车跳表 7,400→10,340","item":"https://ktripkit.com/zh-cn/blog/seoul-taxi-app-foreign-card-2026/"}]}</script>
+</head>
+<body data-lang="zh-cn" data-page="blog" data-article-title="叫车 App 不收你的卡时，首尔的出租车跳表怎么算" data-article-category="机场·交通" data-article-slug="seoul-taxi-app-foreign-card-2026" data-content-group="blog">
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="/zh-cn/" aria-label="K-TripKit">
+      <span class="brand-mark" aria-hidden="true"><span>K</span></span>
+      <span class="brand-text">
+        <span class="brand-name">K-TripKit</span>
+        <span class="brand-tag">Korea, Unlocked.</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="/zh-cn/tools/">工具</a>
+      <a href="/zh-cn/courses/">行程</a>
+      <a href="/zh-cn/guides/">指南</a>
+      <a href="/zh-cn/blog/" class="is-cur" aria-current="page">博客</a>
+      <a href="/zh-cn/about/">关于</a>
+    </nav>
+    <div class="head-act">
+      <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>添加到主屏幕</button>
+      <details class="lang" id="lang-menu">
+        <summary aria-label="语言"><span class="lang-cur">简</span><span class="caret" aria-hidden="true">▾</span></summary>
+        <ul class="lang-list">
+          <li><a href="/en/blog/seoul-taxi-app-foreign-card-2026/" hreflang="en" lang="en"><span>English</span><span class="lang-code">EN</span></a></li>
+          <li><a href="/ja/blog/seoul-taxi-app-foreign-card-2026/" hreflang="ja" lang="ja"><span>日本語</span><span class="lang-code">JA</span></a></li>
+          <li><a href="/zh-tw/blog/seoul-taxi-app-foreign-card-2026/" hreflang="zh-Hant" lang="zh-Hant"><span>繁體中文</span><span class="lang-code">繁</span></a></li>
+          <li><a href="/zh-cn/blog/seoul-taxi-app-foreign-card-2026/" hreflang="zh-Hans" lang="zh-Hans" aria-current="true"><span>简体中文</span><span class="lang-code">简</span></a></li>
+          <li><a href="/ko/blog/seoul-taxi-app-foreign-card-2026/" hreflang="ko" lang="ko"><span>한국어</span><span class="lang-code">KO</span></a></li>
+        </ul>
+      </details>
+      <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="mnav" aria-label="菜单">
+        <span class="nav-toggle-box" aria-hidden="true"><i></i><i></i><i></i></span>
+      </button>
+    </div>
+  </div>
+  <nav class="mnav" id="mnav" hidden aria-label="菜单">
+    <a href="/zh-cn/tools/">工具</a>
+    <a href="/zh-cn/courses/">行程</a>
+    <a href="/zh-cn/guides/">指南</a>
+    <a href="/zh-cn/blog/" class="is-cur" aria-current="page">博客</a>
+    <a href="/zh-cn/about/">关于</a>
+    <a href="/zh-cn/feedback/">意见反馈</a>
+    <button class="mnav-add" type="button" id="mnav-add">添加到主屏幕</button>
+  </nav>
+</header>
+<main id="main">
+
+<div class="wrap page blog-post">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/zh-cn">首页</a>
+    <span aria-hidden="true">/</span><a href="/zh-cn/blog/">博客</a>
+    <span aria-hidden="true">/</span><span aria-current="page">出租车跳表 7,400→10,340</span></nav>
+  <article>
+    <header class="blog-head blog-head-post">
+      <a class="blog-badge blog-badge-link" href="/zh-cn/blog/?cat=transit#blogList">机场·交通</a>
+      <h1>叫车 App 不收你的卡时，首尔的出租车跳表怎么算</h1>
+      <p class="ameta">
+        <span class="ameta-who">K-TripKit 编辑团队</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <span>发布 <b>2026年12月11日</b></span>
+        <span class="sep" aria-hidden="true">·</span>
+        <span>更新 <b>2026年12月11日</b></span>
+        <span class="sep" aria-hidden="true">·</span>
+        <span>6 分钟阅读</span>
+      </p>
+      <p class="lede">在路边拦车不需要账号、App 或绑定的信用卡，跳表也和 App 一样。同样 5 公里，15:00 是 7,400 韩元，23:30 是 10,340 韩元。以下说明差在哪里，还有韩文地址卡与最后要留的现金。</p>
+    </header>
+    <figure class="blog-hero"><img src="/assets/blog/seoul-taxi-app-foreign-card-2026-cover.webp" alt="夜里从首尔出租车后座看出去，仪表板上的跳表亮着，挡风玻璃外是湿亮的街灯"
+      width="1600" height="900" fetchpriority="high" decoding="async"></figure>
+    <aside class="tldr" aria-label="3 行总结">
+      <p class="tldr-h">3 行总结</p>
+      <ol><li>在首尔路边拦出租车不需要账号、App 或绑卡，跳表为起步 1.6 公里 4,800 韩元、每 131 米 100 韩元、每 30 秒 100 韩元。</li><li>同样 5 公里，白天 7,400 韩元、22:00–23:00 为 8,920 韩元、23:00–02:00 因 40% 加成变 10,340 韩元。</li><li>把韩文地址写在纸上、带 2 至 3 万韩元现金：卡片刷不过要在上车前解决，而不是凌晨一点跳表还在跑的时候。</li></ol>
+    </aside>
+    <details class="toc-m"><summary>目录 · 6</summary><nav class="toc" aria-label="目录"><ol><li><a href="#short-answer">结论</a>
+</li>
+<li><a href="#meter">跳表在做什么</a>
+</li>
+<li><a href="#night">23:00 这条线</a>
+</li>
+<li><a href="#compare">那个时间的地铁对照</a>
+</li>
+<li><a href="#address">地址卡比 App 有用</a>
+</li>
+<li><a href="#pay">付款，以及卡片刷不过时</a>
+</li></ol></nav></details>
+    <div class="article-wrap">
+      <aside class="article-toc" aria-label="目录"><p class="toc-h">目录</p><nav class="toc"><ol><li><a href="#short-answer">结论</a>
+</li>
+<li><a href="#meter">跳表在做什么</a>
+</li>
+<li><a href="#night">23:00 这条线</a>
+</li>
+<li><a href="#compare">那个时间的地铁对照</a>
+</li>
+<li><a href="#address">地址卡比 App 有用</a>
+</li>
+<li><a href="#pay">付款，以及卡片刷不过时</a>
+</li></ol></nav></aside>
+      <div class="article-main prose">
+        <section class='section prose'>
+<h2 id='short-answer'>结论</h2>
+<p>在首尔路边拦出租车，不需要账号、App 或绑定的卡。跳表为<strong>起步 1.6 公里 4,800 韩元</strong>，之后<strong>每 131 米 100 韩元</strong>，车速慢时<strong>每 30 秒 100 韩元</strong>。</p>
+<p>那套跳表和 App 用的是同一套。随时间改变的是数字：<strong>5 公里</strong>白天<strong>7,400 韩元</strong>，23:00 到 02:00 因深夜 40% 变成<strong>10,340 韩元</strong>。</p>
+<p>要把 App 失灵变成小问题而不是深夜问题，只需要两件事：写下来的<strong>韩文地址</strong>，以及给拒卡机器用的<strong>2 至 3 万韩元现金</strong>。</p>
+</section>
+
+<section class='section prose'>
+<h2 id='meter'>跳表在做什么</h2>
+<p>费率是公告的，简单到可以在眼前屏幕上自己核对。</p>
+<figure class="bl-fig" role="img" aria-label="5 公里首尔出租车费条形图：白天 7,400 韩元、22:00–23:00 为 8,920、23:00–02:00 为 10,340"><div class="bl-bars"><div class="bl-bar-row"><div class="bl-bar-head"><span class="bl-bar-label">15:00</span><span class="bl-bar-value">7,400</span></div><div class="bl-bar-track"><span class="bl-bar-fill" style="width:71.6%"></span></div><span class="bl-bar-note">白天跳表</span></div><div class="bl-bar-row"><div class="bl-bar-head"><span class="bl-bar-label">22:30</span><span class="bl-bar-value">8,920</span></div><div class="bl-bar-track"><span class="bl-bar-fill" style="width:86.3%"></span></div><span class="bl-bar-note">20% 时段</span></div><div class="bl-bar-row"><div class="bl-bar-head"><span class="bl-bar-label">23:30</span><span class="bl-bar-value">10,340</span></div><div class="bl-bar-track"><span class="bl-bar-fill is-accent" style="width:100.0%"></span></div><span class="bl-bar-note">40% 时段</span></div><div class="bl-bar-row"><div class="bl-bar-head"><span class="bl-bar-label">01:00</span><span class="bl-bar-value">10,340</span></div><div class="bl-bar-track"><span class="bl-bar-fill is-accent" style="width:100.0%"></span></div><span class="bl-bar-note">同一 40% 时段</span></div></div><figcaption>按公告费率仅计算里程的 5 公里车费估算（2026年12月11日确认）。</figcaption></figure>
+<div class='table-wrap'><table class='data'>
+<caption>首尔出租车里程与时段费率，仅计里程（首尔市，2026年12月11日确认）</caption>
+<thead><tr><th scope='col'>车程</th><th scope='col' class='num'>15:00</th><th scope='col' class='num'>22:30</th><th scope='col' class='num'>23:30</th></tr></thead>
+<tbody>
+<tr><td>3 公里</td><td class='num'>5,900</td><td class='num'>7,120</td><td class='num'>8,240</td></tr>
+<tr><td>5 公里</td><td class='num'>7,400</td><td class='num'>8,920</td><td class='num'>10,340</td></tr>
+<tr><td>8 公里</td><td class='num'>9,700</td><td class='num'>11,680</td><td class='num'>13,560</td></tr>
+</tbody></table></div>
+<p class='tbl-note'>按公告费率仅就里程计算的估算。时速低于 15.72 公里时每 30 秒加 100 韩元，堵车是唯一能大幅改变这些数字的因素。</p>
+<p>深夜加成不是最后才加：跳表直接切换成深夜的起步费与里程费，所以 23:30 的 5 公里是另一组运费，而不是白天价加 40%。离开首尔市区再加 20%，与深夜重叠时上限 60%。</p>
+</section>
+
+<section class='section prose'>
+<h2 id='night'>23:00 这条线</h2>
+<p>深夜时段是 22:00 到 04:00，但并不是单一费率。</p>
+<div class='table-wrap'><table class='data'>
+<caption>首尔出租车时段费率（首尔市，2026年12月11日确认）</caption>
+<thead><tr><th scope='col'>时间</th><th scope='col' class='num'>起步 1.6 公里</th><th scope='col' class='num'>每 131 米</th><th scope='col'>加成</th></tr></thead>
+<tbody>
+<tr><td>04:00–22:00</td><td class='num'>4,800</td><td class='num'>100</td><td>无</td></tr>
+<tr><td>22:00–23:00、02:00–04:00</td><td class='num'>5,800</td><td class='num'>120</td><td>20%</td></tr>
+<tr><td>23:00–02:00</td><td class='num'>6,700</td><td class='num'>140</td><td>40%</td></tr>
+</tbody></table></div>
+<p class='tbl-note'>模范出租车与大型轿车另有费率：3 公里内 7,000 韩元，深夜 8,400 韩元。跨出市区加 20%，与深夜重叠上限 60%。</p>
+<p>真正有影响的是 23:00–02:00，刚好是演出或晚餐结束的时间。早 40 分钟离开，同样 5 公里就从 10,340 韩元变成 8,920 韩元。</p>
+</section>
+
+<section class='section prose'>
+<h2 id='compare'>那个时间的地铁对照</h2>
+<p>地铁<strong>1,550 韩元</strong>、公交<strong>1,500 韩元</strong>，所以深夜 5 公里的出租车约等于六趟半地铁。这个比较只在列车还在跑的时候成立。</p>
+<p>首尔末班车按线路与星期不同，大约在 23:30 到 00:50 之间离开市中心，之后出租车不是奢侈，而是唯一选择。若行程靠地铁，先确认自己那条线、那一天末班车；23:20 和 23:40 的判断差，就是整趟车费。</p>
+<p>两人以上，算法立刻翻转：10,340 韩元除以二是每人 5,170 韩元，已接近地铁票价，门到门的时间就赢了。</p>
+</section>
+
+<section class='section prose'>
+<h2 id='address'>地址卡比 App 有用</h2>
+<p>司机靠韩文地址和地标开车。只给英文场馆名，常换来点头和另一个建筑；首尔改名、搬迁的场馆并不少。</p>
+<p>本站出租车工具会输出收录地点的韩文道路名地址，那是司机能打进自己导航的格式。没有网络时，韩文地址的截图和纸本一样有效。</p>
+<p>如果卡在发音，<strong>1330</strong> 旅游热线 24 小时免费口译：把手机交给司机，让口译员说目的地与付款问题。这是让停住的出租车重新开动最便宜的方法。</p>
+</section>
+
+<section class='section prose'>
+<h2 id='pay'>付款，以及卡片刷不过时</h2>
+<p>中控台的刷卡机对韩国卡很可靠，T-money 也能用。不确定的是海外卡，而且重试几次也问不出原因。</p>
+<p>所以先给卡，同时准备现金。付现很正常，跳表就是价格，司机印的收据上有车号——那是找回失物唯一的线索。每次都要拿。</p>
+<p>机场与大饭店可能被报一个定额，但你不必接受。跳表才是原则，也是能对照上表的数字。</p>
+<p class="bl-inline"><a href="/zh-cn/tools/taxi-card/" data-blog-cta data-cta-position="mid" data-cta-to="taxi-card" data-post="seoul-taxi-app-foreign-card-2026">出租车车费＋韩文地址卡 <span aria-hidden="true">→</span></a></p>
+</section>
+        <section class="faq-block" id="faq"><h2>常见问题</h2>
+        <details><summary>首尔出租车收海外信用卡吗？</summary><div class="a"><p>多数车上有刷卡机，韩国发行的卡几乎都能刷。海外卡较不确定，机器拒绝时司机也说不出原因。带着 2 至 3 万韩元现金，付款就不会变成争执。</p></div></details><details><summary>车费怎么算？</summary><div class="a"><p>起步 1.6 公里 4,800 韩元，之后每 131 米 100 韩元，时速低于 15.72 公里时每 30 秒 100 韩元，最后四舍五入到 10 韩元。深夜不是最后才加，而是跳表直接切换成深夜的起步与里程费率。</p></div></details><details><summary>等到 02:00 之后会便宜吗？</summary><div class="a"><p>会便宜一点。40% 时段是 23:00–02:00，02:00–04:00 降为 20%，同样 5 公里从 10,340 韩元降到 8,920 韩元。22:00 以前没有加成。</p></div></details><details><summary>说不出地址时要给司机看什么？</summary><div class="a"><p>韩文地址或韩文站名，纸本或手机画面都可以。本站出租车工具会输出收录地点的韩文道路名地址。只说英文场馆名，常换来一个点头和另一个目的地。</p></div></details><details><summary>需要给小费吗？</summary><div class="a"><p>不需要。跳表就是价格，并以 10 韩元为单位进位。请拿收据，上面有车号，那是东西落在车上时唯一能追回的线索。</p></div></details></section>
+      </div>
+    </div>
+    <aside class="blog-landing"><p class="bl-k">用自己的数字算一次</p><p class="bl-t">出租车车费＋韩文地址卡</p><a class="bl-btn" href="/zh-cn/tools/taxi-card/" data-blog-cta data-cta-position="landing" data-cta-to="taxi-card" data-post="seoul-taxi-app-foreign-card-2026">出租车车费＋韩文地址卡<span aria-hidden="true">→</span></a><a class="bl-alt" href="/zh-cn/tools/transit-card/" data-blog-cta data-cta-position="landing" data-cta-to="transit-card" data-post="seoul-taxi-app-foreign-card-2026">气候同行卡 vs T-money</a><p class="bl-note">免费・无需注册・输入的内容不会离开浏览器</p></aside>
+    <section class="related"><h2>接着读</h2><div class="blog-grid blog-grid-3"><a class="blog-card" href="/zh-cn/blog/seoul-palace-village-walking-route-2026/" data-cat="course"><span class="blog-card-thumb"><img src="/assets/blog/seoul-palace-village-walking-route-2026-cover.webp" alt="" aria-hidden="true" width="1600" height="900" loading="lazy" decoding="async"></span><span class="blog-card-body"><span class="blog-card-top"><span class="blog-badge">路线·街区</span><span class="blog-meta">6 分钟阅读</span></span><b>宫殿半日：3,000韩元、4站</b><span class="blog-answer">景福宫门票3,000韩元，穿韩服免费，但12月17:00关门、16:00停止入场，而且每周二闭馆。</span></span></a><a class="blog-card" href="/zh-cn/blog/seoul-world-cup-stadium-concert-2026/" data-cat="kpop"><span class="blog-card-thumb"><img src="/assets/blog/seoul-world-cup-stadium-concert-2026-cover.webp" alt="" aria-hidden="true" width="1600" height="900" loading="lazy" decoding="async"></span><span class="blog-card-body"><span class="blog-card-top"><span class="blog-badge">K-POP·演出</span><span class="blog-meta">5 分钟阅读</span></span><b>世界杯竞技场：56分钟</b><span class="blog-answer">首尔世界杯竞技场可容纳约66,000人，地铁只有6号线，车站到场馆步行约10分钟。</span></span></a><a class="blog-card" href="/zh-cn/blog/korea-allergy-card-restaurant-2026/" data-cat="food"><span class="blog-card-thumb"><img src="/assets/blog/korea-allergy-card-restaurant-2026-cover.webp" alt="" aria-hidden="true" width="1600" height="900" loading="lazy" decoding="async"></span><span class="blog-card-body"><span class="blog-card-top"><span class="blog-badge">美食·生活</span><span class="blog-meta">6 分钟阅读</span></span><b>过敏卡：19项中的11项</b><span class="blog-answer">韩国食品标示法规列出19项过敏原，卡片的韩文句子涵盖其中11项：蛋、乳、小麦、花生、核桃、松子、猪肉、牛肉、蟹、虾与鲭鱼。</span></span></a></div></section>
+    <section class="sources-block"><h2>资料来源</h2><ul><li><a href="https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/" rel="noopener" target="_blank">Seoul Metropolitan Government — taxi fare system and late-night surcharge<span class="ext" aria-hidden="true">↗</span></a></li><li><a href="https://news.seoul.go.kr/traffic/archives/1659" rel="noopener" target="_blank">Seoul Metropolitan Government — 서울 택시요금 (fare table, updated 2026)<span class="ext" aria-hidden="true">↗</span></a></li><li><a href="https://www.seoulmetro.co.kr/en/" rel="noopener" target="_blank">Seoul Metro — fares and single-journey tickets<span class="ext" aria-hidden="true">↗</span></a></li><li><a href="https://english.visitkorea.or.kr/" rel="noopener" target="_blank">VisitKorea — 1330 Korea Travel Hotline<span class="ext" aria-hidden="true">↗</span></a></li></ul></section>
+    <p class="disclaimer">独立指南。票价、时刻表与退税级距会变动，当天请以运营单位公告为准。</p>
+  </article>
+</div>
+<script src="/assets/js/blog.js?792f1be6" defer></script>
+
+</main>
+<footer class="site-foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <p class="foot-name">K-TripKit <span class="foot-slogan">Korea, Unlocked.</span></p>
+      <p class="foot-note">K-TripKit 是面向访韩游客的免费工具集。无需账号，计算与卡片都在浏览器内运行。为维持免费，部分页面会有广告。</p>
+      <p class="foot-checked">2026年12月8日 核查</p>
+      <div class="foot-badges" aria-label="Listed on">
+        <a href="https://openhunts.com/" target="_blank" rel="noopener noreferrer" title="OpenHunts Club"><img src="https://cdn.openhunts.com/badges/club.webp" alt="OpenHunts Club Member" width="486" height="105" loading="lazy" decoding="async"></a>
+        <a href="https://twelve.tools/" target="_blank" rel="noopener noreferrer" title="Featured on Twelve Tools"><img src="https://twelve.tools/badge0-white.svg" alt="Featured on Twelve Tools" width="200" height="54" loading="lazy" decoding="async"></a>
+        <a href="https://startupfa.me/s/k-tripkit?utm_source=ktripkit.com" target="_blank" rel="noopener noreferrer" title="Featured on Startup Fame"><img src="https://startupfa.me/badge?t=classic&amp;theme=default" alt="K-TripKit - Featured on Startup Fame" width="171" height="54" loading="lazy" decoding="async"></a>
+      </div>
+    </div>
+    <div class="foot-col">
+      <p class="foot-h">工具</p>
+      <a href="/zh-cn/tools/tax-refund/">退税计算</a><a href="/zh-cn/tools/transit-card/">气候同行卡 vs T-money</a><a href="/zh-cn/tools/airport-transfer/">机场交通</a><a href="/zh-cn/tools/taxi-card/">出租车卡与车费</a><a href="/zh-cn/tools/live-korea/">实时汇率与天气</a><a href="/zh-cn/tools/ticketing-clock/">K-POP 售票时钟</a><a href="/zh-cn/tools/concert-venues/">场馆与末班车</a><a href="/zh-cn/tools/diet-card/">过敏与饮食卡</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-h">指南</p>
+      <a href="/zh-cn/guides/olive-young-tax-refund/">Olive Young 退税</a><a href="/zh-cn/guides/money-payments-korea/">金钱、小费与付款</a><a href="/zh-cn/guides/climate-card-vs-tmoney/">气候同行卡 vs T-money</a><a href="/zh-cn/guides/google-maps-korea/">韩国的 Google 地图</a><a href="/zh-cn/guides/seoul-kpop-concert-survival/">K-POP 演唱会生存</a><a href="/zh-cn/guides/korea-essentials-1330/">1330 与紧急电话</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-h">关于</p>
+      <a href="/zh-cn/blog/">博客</a>
+      <a href="/zh-cn/about/">关于</a>
+      <a href="/zh-cn/feedback/">意见反馈</a>
+      <a href="/zh-cn/privacy/">隐私</a>
+    </div>
+  </div>
+  <div class="foot-base">
+    <p>本站为独立指南。票价、退税表和时刻表会变动，当天请以运营方公告为准。</p>
+    <p class="foot-copy">© 2026 K-TripKit · ktripkit.com</p>
+  </div>
+</footer>
+
+<nav class="tabbar" id="tabbar" aria-label="底部菜单">
+  <a class="tab" href="/zh-cn/"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.8 10.6 12 3.8l8.2 6.8"/><path d="M6.3 9.6V20h11.4V9.6"/><path d="M10 20v-5.2h4V20"/></svg></span><span class="tab-label">首页</span></a><a class="tab" href="/zh-cn/tools/"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.7"/><rect x="13" y="4" width="7" height="7" rx="1.7"/><rect x="4" y="13" width="7" height="7" rx="1.7"/><rect x="13" y="13" width="7" height="7" rx="1.7"/></svg></span><span class="tab-label">工具</span></a><a class="tab" href="/zh-cn/courses/"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5.5v9a3 3 0 0 0 3 3h8"/><circle cx="6.4" cy="4.6" r="2"/><path d="M15.6 15.1 18.8 17.5 15.6 19.9"/></svg></span><span class="tab-label">行程</span></a><a class="tab" href="/zh-cn/guides/"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.6C10.4 5.1 8.4 4.6 4.8 4.6v13.2c3.6 0 5.6.5 7.2 2 1.6-1.5 3.6-2 7.2-2V4.6c-3.6 0-5.6.5-7.2 2z"/><path d="M12 6.6v13.2"/></svg></span><span class="tab-label">指南</span></a><button class="tab" type="button" id="more-tab" aria-haspopup="dialog" aria-expanded="false" aria-controls="more-sheet"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.6" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="18.4" cy="12" r="1.5"/></svg></span><span class="tab-label">更多</span></button>
+</nav>
+<div class="more-sheet" id="more-sheet" hidden>
+  <div class="more-scrim" data-more-close></div>
+  <div class="more-panel" role="dialog" aria-modal="true" aria-labelledby="more-title">
+    <div class="more-head"><b id="more-title">所有页面</b><button type="button" class="more-close" data-more-close aria-label="菜单">×</button></div>
+    <a class="more-row more-row-blog" href="/zh-cn/blog/">
+      <span class="more-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h10.5A2.5 2.5 0 0 1 18 6.5V20H7.5A2.5 2.5 0 0 1 5 17.5V4z"/><path d="M8 8h7"/><path d="M8 12h7"/><path d="M8 16h4"/></svg></span>
+      <span class="more-body"><b>博客</b><span>票价、时刻表、退税表都附核查日期</span></span>
+    </a>
+    <button class="more-row" type="button" id="more-install">
+      <span class="more-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.8 10.6 12 3.8l8.2 6.8"/><path d="M6.3 9.6V20h11.4V9.6"/><path d="M10 20v-5.2h4V20"/></svg></span>
+      <span class="more-body"><b>添加到主屏幕</b><span>没有地址栏，一点就开</span></span>
+    </button>
+    <a class="more-row" href="/zh-cn/feedback/">
+      <span class="more-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h4l2 5-2.5 1.5a12 12 0 0 0 5 5L16 12l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2z"/></svg></span>
+      <span class="more-body"><b>意见反馈</b><span>一对一告诉我们，确认后尽快修正。</span></span>
+    </a>
+    <a class="more-row" href="/zh-cn/about/">
+      <span class="more-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.7l5.9-.8z"/></svg></span>
+      <span class="more-body"><b>关于</b></span>
+    </a>
+    <a class="more-row" href="/zh-cn/privacy/">
+      <span class="more-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 10h18"/><path d="M7 15h4"/></svg></span>
+      <span class="more-body"><b>隐私</b></span>
+    </a>
+    <p class="more-h">语言</p>
+    <div class="more-langs"><a href="/en/" hreflang="en" lang="en">English<span class="more-lang-code">EN</span></a><a href="/ja/" hreflang="ja" lang="ja">日本語<span class="more-lang-code">JA</span></a><a href="/zh-tw/" hreflang="zh-Hant" lang="zh-Hant">繁體中文<span class="more-lang-code">繁</span></a><a href="/zh-cn/" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文<span class="more-lang-code">简</span></a><a href="/ko/" hreflang="ko" lang="ko">한국어<span class="more-lang-code">KO</span></a></div>
+  </div>
+</div>
+
+<div class="pwa-banner" id="pwa-banner" hidden>
+  <div class="pwa-in">
+    <div class="pwa-icon" aria-hidden="true">K</div>
+    <div class="pwa-copy">
+      <p class="pwa-title">把 K-TripKit 存到主屏幕</p>
+      <p class="pwa-body" id="pwa-banner-body">从主屏幕一点就开，没有浏览器地址栏。这是快捷方式，不是从应用商店安装。</p>
+    </div>
+    <div class="pwa-act">
+      <button class="btn btn-primary btn-sm" type="button" id="pwa-banner-install">查看添加方法</button>
+      <button class="btn btn-ghost btn-sm" type="button" id="pwa-banner-later">稍后</button>
+    </div>
+  </div>
+</div>
+<div class="add-sheet" id="add-sheet" hidden>
+  <div class="add-scrim" data-sheet-close></div>
+  <div class="add-card" role="dialog" aria-modal="true" aria-labelledby="add-title" aria-describedby="add-note">
+    <p class="add-kicker" id="add-kicker"></p>
+    <p class="add-title" id="add-title">把快捷方式添加到主屏幕</p>
+    <div class="add-tabs" id="add-tabs" role="tablist" aria-label="把快捷方式添加到主屏幕"></div>
+    <ol class="add-steps" id="add-steps"></ol>
+    <p class="add-note" id="add-note"></p>
+    <div class="add-actions">
+      <button class="btn btn-primary btn-block" type="button" id="add-close">知道了</button>
+    </div>
+  </div>
+</div>
+<script type="application/json" id="pwa-i18n">{"title": "把 K-TripKit 存到主屏幕", "body": "从主屏幕一点就开，没有浏览器地址栏。这是快捷方式，不是从应用商店安装。", "body_prompt": "按一下，浏览器就会添加到主屏幕。不用应用商店，也不用账号。", "save": "添加到主屏幕", "add": "添加到主屏幕", "how": "查看添加方法", "later": "稍后", "sheet_title": "把快捷方式添加到主屏幕", "confirm": "知道了", "menu": "添加到主屏幕", "devices": {"samsung": {"label": "Samsung Internet", "kicker": "Samsung Internet・Android", "steps": ["点右上角 <b>≡<\/b>（或 <b>⋮<\/b>）→ <b>添加当前页面<\/b>。", "选择 <b>主屏幕<\/b>，确认名称后点 <b>添加<\/b>。"], "note": "只是创建快捷方式图标，不会安装应用。"}, "android": {"label": "Android", "kicker": "Android・Chrome", "steps": ["点地址栏右侧 <b>⋮<\/b> → <b>添加到主屏幕<\/b>。", "确认名称后点 <b>添加<\/b>。"], "note": "“添加到主屏幕”只创建图标，不会安装应用。"}, "ios": {"label": "iPhone・iPad", "kicker": "iPhone・iPad・Safari", "steps": ["点屏幕下方（或地址栏旁）的 <b>分享<\/b>。", "选择 <b>添加到主屏幕<\/b>，再点右上角 <b>添加<\/b>。"], "note": "必须用 Safari 打开；在 KakaoTalk、Naver 应用内不会出现。"}, "inapp": {"label": "应用内", "kicker": "KakaoTalk・Naver・Instagram", "steps": ["点右上角 <b>⋮<\/b> 或 <b>⋯<\/b> → <b>在浏览器中打开<\/b>。", "在打开的浏览器中按该设备的步骤添加。"], "note": "应用内浏览器没有“添加到主屏幕”菜单。"}, "desktop": {"label": "电脑", "kicker": "电脑的 Chrome・Edge", "steps": ["点地址栏右侧 <b>⋮<\/b> → <b>投放、保存和分享<\/b> → <b>创建快捷方式<\/b>。", "确认名称后点 <b>创建<\/b>。"], "note": "会在电脑桌面或任务栏创建快捷方式。"}}}</script>
+<script src="/assets/js/app.js?v=32fa7c2b" defer></script>
+<script src="/assets/js/ga.js?v=3c72a100" defer></script>
+
+</body>
+</html>

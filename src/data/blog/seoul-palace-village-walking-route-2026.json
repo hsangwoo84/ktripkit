@@ -1,0 +1,523 @@
+{
+ "slug": "seoul-palace-village-walking-route-2026",
+ "category": "course",
+ "publish": "2026-12-11",
+ "updated": "2026-12-11",
+ "order": 61,
+ "cta": [
+  "live-korea",
+  "transit-card"
+ ],
+ "langs": {
+  "en": {
+   "short": "Palace half-day: ₩3,000, 4 stops",
+   "kicker": "K-TripKit Blog · Routes & areas",
+   "h1": "Gyeongbokgung in half a day: ₩3,000, four stops, and a 16:00 last entry",
+   "lead": "The palace stops letting people in at 16:00 in December and closes at 17:00, and it shuts every Tuesday. Those three numbers, not the guidebook, decide the order of the day. Here is the four-stop route with the minutes it actually takes, the Bukchon window that fines you ₩100,000 if you miss it, and the one subway fare that covers all of it.",
+   "title": "Gyeongbokgung half-day: ₩3,000 and a 16:00 last entry",
+   "headline": "Gyeongbokgung in half a day: the order, the hours, the ₩3,000",
+   "description": "A half-day route from Gyeongbokgung: ₩3,000 admission (free in hanbok), December hours 09:00–17:00 with last entry at 16:00, closed Tuesdays, then Bukchon 10:00–17:00, Insadong and Cheonggyecheon. Checked 11 Dec 2026.",
+   "summary": [
+    "Gyeongbokgung costs ₩3,000 and is free in hanbok, but in December it closes at 17:00, stops admitting at 16:00 and is shut every Tuesday.",
+    "The stop lengths in this site's course data are 100 minutes at the palace, 60 in Bukchon, 60 in Insadong and 30 at Cheonggyecheon — 4 hours 10 minutes before you count walking.",
+    "Bukchon's red zone admits tourists only 10:00–17:00 with a ₩100,000 fine outside those hours, so start at the palace gate by 11:00 and one ₩1,550 fare covers the whole route."
+   ],
+   "keywords": [
+    "gyeongbokgung half day",
+    "gyeongbokgung hanbok free entry",
+    "bukchon hanok village hours",
+    "seoul palace route",
+    "gyeongbokgung opening hours december"
+   ],
+   "cover_alt": "A visitor in rented hanbok walking across the stone courtyard of a Korean palace at winter morning, tiled roof and bare trees behind",
+   "figure_alt": "Bar chart of the half-day stop lengths: palace 100 minutes, Bukchon 60, Insadong 60, Cheonggyecheon 30, total 250 minutes",
+   "figure_caption": "Minutes spent at each stop of the half-day route, from this site's course data, checked 11 Dec 2026.",
+   "figure": {
+    "unit": "min",
+    "bars": [
+     {
+      "label": "Gyeongbokgung",
+      "text": "100 min",
+      "value": 100,
+      "note": "the palace itself"
+     },
+     {
+      "label": "Bukchon",
+      "text": "60 min",
+      "value": 60,
+      "note": "10:00–17:00 only"
+     },
+     {
+      "label": "Insadong",
+      "text": "60 min",
+      "value": 60,
+      "note": "tea street"
+     },
+     {
+      "label": "Cheonggyecheon",
+      "text": "30 min",
+      "value": 30,
+      "note": "walk after dark"
+     },
+     {
+      "label": "Stops in total",
+      "text": "250 min",
+      "value": 250,
+      "note": "4 h 10 m, before walking",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "Is Gyeongbokgung free if I wear a hanbok?",
+     "Yes. The palace fee table lists hanbok wearers as free, alongside visitors aged 65 and over, visitors aged 18 and under, and the last Wednesday of the month. You still queue for a zero-won ticket at the gate, and the hanbok has to be worn, not carried."
+    ],
+    [
+     "Which day is Gyeongbokgung closed?",
+     "Tuesdays. If the Tuesday is a public holiday or a substitute holiday, the palace opens and the next non-holiday becomes the closing day. Chandeokgung, Deoksugung and Changgyeonggung close on Mondays instead, so a Tuesday is a good day for one of those."
+    ],
+    [
+     "What time is the guard changing ceremony?",
+     "10:00 and 14:00, about 20 minutes, at Heungnyemun inside Gwanghwamun. A shorter gate guard ceremony runs at 11:00 and 13:00 at Gwanghwamun itself for about 10 minutes. Neither runs on Tuesdays or in bad weather, and neither needs a booking."
+    ],
+    [
+     "Can I walk from the palace to Bukchon?",
+     "Yes, roughly 15 minutes east from the palace's east gate. The catch is the clock, not the distance: Bukchon's red zone admits tourists from 10:00 to 17:00, and visitors found there outside those hours for sightseeing face a ₩100,000 fine."
+    ],
+    [
+     "Is the ₩10,000 combination ticket worth it?",
+     "Only if you will see four sites. It covers Gyeongbokgung, Changdeokgung (including the Secret Garden), Changgyeonggung, Deoksugung and Jongmyo for three months, and single adult admission to each palace is ₩3,000, so the ticket starts saving money at the fourth stop."
+    ]
+   ],
+   "sources": [
+    [
+     "Royal Palaces and Tombs Center — opening hours and closing days",
+     "https://royal.khs.go.kr/ENG/contents/R702000000.do"
+    ],
+    [
+     "Korea Heritage Service — Gyeongbokgung hours, fees and free-entry categories",
+     "https://heritage.go.kr/heri/html/HtmlPage.do?pg=%2Fpalaces%2Fwatch_info%2FpalacesRoyalGuide.jsp"
+    ],
+    [
+     "Seoul Metropolitan Government — Bukchon special management area visiting hours and fines",
+     "https://english.seoul.go.kr/notice-on-restrictions-for-tourist-visits-to-bukchon-special-management-area-effective-from-november-2024/"
+    ],
+    [
+     "Seoul Metro — fares and single-journey tickets",
+     "https://www.seoulmetro.co.kr/en/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer</h2>\n<p>Gyeongbokgung is <strong>₩3,000</strong> for an adult and <strong>free</strong> if you are wearing hanbok. In December it is open <strong>09:00–17:00</strong>, the last entry is <strong>16:00</strong>, and it is closed every <strong>Tuesday</strong>. Three numbers decide the whole day.</p>\n<p>The half-day route in this site's course data is palace → Bukchon → Insadong → Cheonggyecheon, with stops of <strong>100, 60, 60 and 30 minutes</strong>: <strong>4 hours 10 minutes</strong> before you add walking. One subway fare of <strong>₩1,550</strong> covers all four, because the transfers fall inside the free window.</p>\n<p>One rule catches visitors who start late: Bukchon's red zone has admitted tourists only <strong>10:00–17:00</strong> since March 2025, and a <strong>₩100,000</strong> fine applies outside those hours. Miss the window at 17:10 and the route breaks at its second stop.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='hours'>The hours that set the order</h2>\n<p>Season changes the closing time, so check the month before you plan the afternoon.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Gyeongbokgung visiting hours by season (Royal Palaces and Tombs Center, checked 11 Dec 2026)</caption>\n<thead><tr><th scope='col'>Months</th><th scope='col'>Open</th><th scope='col'>Last entry</th></tr></thead>\n<tbody>\n<tr><td>January–February, November–December</td><td>09:00–17:00</td><td>16:00</td></tr>\n<tr><td>March–May, September–October</td><td>09:00–18:00</td><td>17:00</td></tr>\n<tr><td>June–August</td><td>09:00–18:30</td><td>17:30</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Closed Tuesdays. If that Tuesday is a public or substitute holiday the palace opens, and the next non-holiday becomes the closing day. Hours can be shortened for palace events.</p>\n<p>The consequence for a winter visit is blunt: an arrival at 16:00 buys you one hour in a palace that the route gives 100 minutes to. Do the palace first and the stream last, not the other way round.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cost'>What it costs, and who gets in free</h2>\n<p>Adult admission is <strong>₩3,000</strong>, or <strong>₩2,400</strong> each for a group of ten or more. The free categories are the useful part of the table.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Gyeongbokgung admission, checked 11 Dec 2026</caption>\n<thead><tr><th scope='col'>Who</th><th scope='col' class='num'>Price</th><th scope='col'>Note</th></tr></thead>\n<tbody>\n<tr><td>Adult 19–64</td><td class='num'>₩3,000</td><td>₩2,400 in a group of 10+</td></tr>\n<tr><td>Under 19</td><td class='num'>Free</td><td>Since 1 April 2023</td></tr>\n<tr><td>65 and over</td><td class='num'>Free</td><td>ID required</td></tr>\n<tr><td>Wearing hanbok</td><td class='num'>Free</td><td>Worn, not carried; guidelines apply</td></tr>\n<tr><td>Last Wednesday of the month</td><td class='num'>Free</td><td>Culture Day</td></tr>\n<tr><td>Combination ticket</td><td class='num'>₩10,000</td><td>Four palaces and Jongmyo, valid three months</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>The hanbok free-entry rule is generous but not a costume loophole: the palace publishes guidelines, and staff at the gate apply them.</p>\n<p>Skip the ₩10,000 combination ticket for a single half-day. At ₩3,000 a palace it only starts paying from the fourth site, and this route visits one.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>The four stops in order</h2>\n<p>The order below is the course data's order, and it is also the order that keeps you inside the palace gates before 16:00.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>Half-day route: station, stop length and cost (course data, checked 11 Dec 2026)</caption>\n<thead><tr><th scope='col'>Stop</th><th scope='col'>Nearest station</th><th scope='col' class='num'>Time</th><th scope='col' class='num'>Cost</th></tr></thead>\n<tbody>\n<tr><td>Gyeongbokgung Palace</td><td>Gyeongbokgung, Line 3</td><td class='num'>100 min</td><td class='num'>₩3,000</td></tr>\n<tr><td>Bukchon Hanok Village</td><td>Anguk, Line 3</td><td class='num'>60 min</td><td class='num'>Free</td></tr>\n<tr><td>Insadong tea street</td><td>Anguk, Line 3</td><td class='num'>60 min</td><td class='num'>Free</td></tr>\n<tr><td>Cheonggyecheon stream</td><td>Jonggak, Line 1</td><td class='num'>30 min</td><td class='num'>Free</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>The walking links between the four stops add roughly 40 minutes in total (estimate, not a published figure). Add them to the 4 h 10 m of stops.</p>\n<p>All four stops sit on Line 3 and Line 1 within about 2 km, which is why one fare is enough: the subway only matters if you skip the walk between Insadong and Cheonggyecheon.</p>\n<p>A realistic winter timetable: gate at 10:00 for the guard ceremony, palace until 12:00, lunch, Bukchon 13:00–14:00, Insadong 14:15–15:15, stream at dusk.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='bukchon'>Bukchon is a village, not a set</h2>\n<p>Bukchon is a residential neighbourhood of hanok houses between the two palaces, and since 1 November 2024 it has been a special management area. The red zone — Bukchon-ro 11-gil and about 34,000 m² around it — admits tourists from <strong>10:00 to 17:00</strong> only. Fines of <strong>₩100,000</strong> have been enforced since 1 March 2025.</p>\n<p>Inside the allowed hours, the behaviour rules still apply: keep your voice down, no filming into open doors, groups of ten or fewer, no microphones. Sunday is treated as a rest day for the alleys. Residents, shop customers and people simply walking through are exempt from the time limit, but not from the tourism rules if they stop to photograph.</p>\n<p>If your schedule cannot reach Bukchon before 17:00, drop it rather than rush it — the palace alone plus Insadong still fills the half-day.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='ceremony'>The 10:00 ceremony most people miss</h2>\n<p>The royal guard changing ceremony runs at <strong>10:00 and 14:00</strong>, about <strong>20 minutes</strong>, at Heungnyemun just inside Gwanghwamun. A shorter gate guard ceremony runs at <strong>11:00 and 13:00</strong> at Gwanghwamun for about 10 minutes, and the guards take up their posts every hour.</p>\n<p>Neither needs a ticket or a reservation, but Heungnyemun is past the ticket gate, so the 10:00 ceremony is a reason to buy your ₩3,000 ticket by 09:50. On Tuesdays the palace is closed and the ceremony does not run; rain can cancel the gate ceremony without closing the palace.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='evening'>The last hour, after the gates close</h2>\n<p>Cheonggyecheon is free, open at night, and 30 minutes is enough for the stretch between Gwanghwamun and Jonggak. In December that walk happens in the dark, which is the point: the stream is lit and the palace is not.</p>\n<p>From there, Jonggak station on Line 1 puts Myeongdong two stops away and Dongdaemun three. The same ₩1,550 card fare you entered with still applies — Seoul charges by distance, and this route never leaves the inner ring.</p>\n{{CTA}}\n</section>"
+  },
+  "ja": {
+   "short": "宮殿の半日、3,000ウォン・4か所",
+   "kicker": "K-TripKit ブログ・コース・街",
+   "h1": "景福宮を半日で：3,000ウォン、4か所、そして16:00の入場締切",
+   "lead": "12月の景福宮は17:00に閉まり、入場は16:00で止まり、毎週火曜は休みです。一日の順番を決めるのはガイドブックではなくこの3つの数字です。実際にかかる分数で組んだ4か所の順路、逃すと10万ウォンの過料が待つ北村の時間帯、そして全行程を1回の運賃で済ませる方法をまとめました。",
+   "title": "景福宮の半日：3,000ウォンと16:00の入場締切",
+   "headline": "景福宮を半日で：順番、時間、そして3,000ウォン",
+   "description": "景福宮から始める半日コース。入場料3,000ウォン（韓服なら無料）、12月は09:00〜17:00で最終入場16:00、火曜休み。その後は北村10:00〜17:00、仁寺洞、清渓川。2026年12月11日確認。",
+   "summary": [
+    "景福宮は3,000ウォン、韓服姿なら無料。ただし12月は17:00に閉まり、入場は16:00まで、毎週火曜は休みです。",
+    "このサイトのコースデータの滞在時間は、宮殿100分、北村60分、仁寺洞60分、清渓川30分。移動を数える前で4時間10分です。",
+    "北村のレッドゾーンは10:00〜17:00しか観光客を受け入れず、時間外は10万ウォンの過料。11:00までに宮殿の門をくぐれば、1回1,550ウォンの運賃で全行程を回れます。"
+   ],
+   "keywords": [
+    "景福宮 半日",
+    "景福宮 韓服 無料",
+    "北村韓屋村 時間",
+    "ソウル 宮殿 コース",
+    "景福宮 12月 営業時間"
+   ],
+   "cover_alt": "冬の朝、韓服姿の旅行者が石畳の宮殿の中庭を歩く。瓦屋根と落葉した木々",
+   "figure_alt": "半日コースの滞在時間の棒グラフ：宮殿100分、北村60分、仁寺洞60分、清渓川30分、合計250分",
+   "figure_caption": "半日コース各地点の滞在時間（当サイトのコースデータ、2026年12月11日確認）。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "景福宮",
+      "text": "100分",
+      "value": 100,
+      "note": "宮殿そのもの"
+     },
+     {
+      "label": "北村",
+      "text": "60分",
+      "value": 60,
+      "note": "10:00〜17:00のみ"
+     },
+     {
+      "label": "仁寺洞",
+      "text": "60分",
+      "value": 60,
+      "note": "お茶の通り"
+     },
+     {
+      "label": "清渓川",
+      "text": "30分",
+      "value": 30,
+      "note": "日没後の散策"
+     },
+     {
+      "label": "滞在の合計",
+      "text": "250分",
+      "value": 250,
+      "note": "移動を除いて4時間10分",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "韓服を着ていれば景福宮は無料ですか？",
+     "はい。宮殿の料金表に韓服着用者は無料と明記されています。65歳以上、18歳以下、毎月最終水曜も同じ扱いです。ただし0ウォンの入場券を窓口で受け取る必要があり、韓服は持つのではなく着ていなければなりません。"
+    ],
+    [
+     "景福宮が休みの日はいつですか？",
+     "毎週火曜です。火曜が祝日や代替休日に当たる場合は開館し、次の平日が休館日になります。昌徳宮・徳寿宮・昌慶宮は月曜休みなので、火曜はそちらに向かうのが正解です。"
+    ],
+    [
+     "守門将交代式は何時ですか？",
+     "10:00と14:00、約20分、光化門の内側の興礼門で行われます。光化門そのものでは11:00と13:00に約10分の門把守儀式があります。どちらも火曜と荒天時は行われず、予約も不要です。"
+    ],
+    [
+     "宮殿から北村まで歩けますか？",
+     "歩けます。東門から東へ徒歩15分ほどです。問題は距離ではなく時間で、北村のレッドゾーンは10:00〜17:00しか観光客を受け入れず、時間外に観光目的で見つかると10万ウォンの過料が科されます。"
+    ],
+    [
+     "10,000ウォンの統合観覧券は得ですか？",
+     "4か所回るなら得です。景福宮・昌徳宮（後苑含む）・昌慶宮・徳寿宮・宗廟を3か月間利用でき、各宮の大人入場料は3,000ウォンなので、4か所目から元が取れます。半日コースなら1か所だけなので不要です。"
+    ]
+   ],
+   "sources": [
+    [
+     "Royal Palaces and Tombs Center — opening hours and closing days",
+     "https://royal.khs.go.kr/ENG/contents/R702000000.do"
+    ],
+    [
+     "Korea Heritage Service — Gyeongbokgung hours, fees and free-entry categories",
+     "https://heritage.go.kr/heri/html/HtmlPage.do?pg=%2Fpalaces%2Fwatch_info%2FpalacesRoyalGuide.jsp"
+    ],
+    [
+     "Seoul Metropolitan Government — Bukchon special management area visiting hours and fines",
+     "https://english.seoul.go.kr/notice-on-restrictions-for-tourist-visits-to-bukchon-special-management-area-effective-from-november-2024/"
+    ],
+    [
+     "Seoul Metro — fares and single-journey tickets",
+     "https://www.seoulmetro.co.kr/en/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>景福宮は大人<strong>3,000ウォン</strong>、韓服を着ていれば<strong>無料</strong>です。12月は<strong>09:00〜17:00</strong>、最終入場は<strong>16:00</strong>、毎週<strong>火曜</strong>は休み。この3つの数字が一日の組み立てを決めます。</p>\n<p>当サイトのコースデータの半日順路は、景福宮→北村→仁寺洞→清渓川で、滞在は<strong>100分・60分・60分・30分</strong>。移動を足す前で<strong>4時間10分</strong>です。地下鉄運賃<strong>1,550ウォン</strong>の1回で4か所すべてを回れます。乗り換えが無料時間内に収まるからです。</p>\n<p>遅く出発した人が引っかかるルールが1つあります。北村のレッドゾーンは2025年3月から<strong>10:00〜17:00</strong>しか観光客を受け入れず、時間外は<strong>10万ウォン</strong>の過料です。17:10に着けば、コースは2か所目で崩れます。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='hours'>順番を決める営業時間</h2>\n<p>閉まる時間は季節で変わるので、午後を組む前に月を確認してください。</p>\n<div class='table-wrap'><table class='data'>\n<caption>景福宮の観覧時間（宮陵遺跡本部、2026年12月11日確認）</caption>\n<thead><tr><th scope='col'>月</th><th scope='col'>開館</th><th scope='col'>最終入場</th></tr></thead>\n<tbody>\n<tr><td>1〜2月、11〜12月</td><td>09:00〜17:00</td><td>16:00</td></tr>\n<tr><td>3〜5月、9〜10月</td><td>09:00〜18:00</td><td>17:00</td></tr>\n<tr><td>6〜8月</td><td>09:00〜18:30</td><td>17:30</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>毎週火曜休み。その火曜が祝日・代替休日なら開館し、次の平日が休館日になります。宮殿の行事で時間が短縮されることがあります。</p>\n<p>冬の訪問への結論は単純です。16:00に着いても宮殿で使えるのは1時間で、コースデータは100分を充てています。宮殿を先に、川を最後にしてください。逆は成り立ちません。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cost'>料金と無料の条件</h2>\n<p>大人<strong>3,000ウォン</strong>、10人以上の団体は1人<strong>2,400ウォン</strong>。使えるのは無料の区分のほうです。</p>\n<div class='table-wrap'><table class='data'>\n<caption>景福宮の観覧料（2026年12月11日確認）</caption>\n<thead><tr><th scope='col'>対象</th><th scope='col' class='num'>料金</th><th scope='col'>備考</th></tr></thead>\n<tbody>\n<tr><td>大人19〜64歳</td><td class='num'>3,000ウォン</td><td>10人以上は2,400ウォン</td></tr>\n<tr><td>18歳以下</td><td class='num'>無料</td><td>2023年4月1日から</td></tr>\n<tr><td>65歳以上</td><td class='num'>無料</td><td>身分証が必要</td></tr>\n<tr><td>韓服着用者</td><td class='num'>無料</td><td>着用が条件。ガイドラインあり</td></tr>\n<tr><td>毎月最終水曜</td><td class='num'>無料</td><td>文化がある日</td></tr>\n<tr><td>統合観覧券</td><td class='num'>10,000ウォン</td><td>4宮と宗廟、3か月有効</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>韓服の無料入場は寛容ですが、仮装の抜け道ではありません。宮殿がガイドラインを公開しており、門の係員がそれに従って判断します。</p>\n<p>半日だけなら統合観覧券は不要です。1宮3,000ウォンなので4か所目から得になり、このコースは1か所しか入りません。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>4か所の順番</h2>\n<p>下の順番はコースデータの順番であり、16:00までに宮殿の門をくぐれる順番でもあります。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>半日順路：最寄り駅・滞在時間・料金（コースデータ、2026年12月11日確認）</caption>\n<thead><tr><th scope='col'>立ち寄り先</th><th scope='col'>最寄り駅</th><th scope='col' class='num'>時間</th><th scope='col' class='num'>料金</th></tr></thead>\n<tbody>\n<tr><td>景福宮</td><td>景福宮駅（3号線）</td><td class='num'>100分</td><td class='num'>3,000ウォン</td></tr>\n<tr><td>北村韓屋村</td><td>安国駅（3号線）</td><td class='num'>60分</td><td class='num'>無料</td></tr>\n<tr><td>仁寺洞のお茶通り</td><td>安国駅（3号線）</td><td class='num'>60分</td><td class='num'>無料</td></tr>\n<tr><td>清渓川</td><td>鐘閣駅（1号線）</td><td class='num'>30分</td><td class='num'>無料</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>4か所をつなぐ徒歩移動は合計40分ほど（推定値で、公表数値ではありません）。滞在4時間10分に足してください。</p>\n<p>4か所は3号線と1号線の約2km圏内に収まります。だから運賃1回で済むのであり、地下鉄が効くのは仁寺洞から清渓川を歩かない場合だけです。</p>\n<p>冬の現実的な時間割はこうです。10:00に門で交代式、12:00まで宮殿、昼食、13:00〜14:00北村、14:15〜15:15仁寺洞、日没に川。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='bukchon'>北村は暮らしの集落で、撮影セットではありません</h2>\n<p>北村は二つの宮殿のあいだにある韓屋の住宅街で、2024年11月1日から特別管理区域に指定されています。北村路11キル周辺およそ34,000㎡のレッドゾーンは、観光客の立ち入りが<strong>10:00〜17:00</strong>に限られます。過料<strong>10万ウォン</strong>は2025年3月1日から実際に科されています。</p>\n<p>時間内でも作法は残ります。声を落とす、開いた戸口の中を撮らない、10人以下の少人数、拡声器を使わない。日曜は路地の「休みの日」とされています。住民、店の利用客、単に通り抜ける人は時間制限の例外ですが、立ち止まって写真を撮れば観光行為として扱われます。</p>\n<p>17:00までに北村へ着けない日程なら、急ぐのではなく外してください。宮殿と仁寺洞だけでも半日は埋まります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='ceremony'>見落とされがちな10:00の交代式</h2>\n<p>守門将交代式は<strong>10:00と14:00</strong>、約<strong>20分</strong>、光化門をくぐった先の興礼門で行われます。光化門そのものでは<strong>11:00と13:00</strong>に約10分の門把守儀式があり、守門軍は毎時配置につきます。</p>\n<p>どちらも券も予約も要りませんが、興礼門は入場ゲートの内側です。だから10:00の交代式は、09:50までに3,000ウォンの券を買う理由になります。火曜は宮殿が閉まり式も行われません。雨で中止になるのは門の儀式だけで、宮殿は開いたままです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='evening'>門が閉まったあとの1時間</h2>\n<p>清渓川は無料で夜も開いており、光化門から鐘閣までの区間なら30分で足ります。12月はその散策が暗くなってからになりますが、それが狙いです。川はライトアップされ、宮殿は閉まっています。</p>\n<p>そこから1号線の鐘閣駅で、明洞は2駅、東大門は3駅です。入場時に使った<strong>1,550ウォン</strong>がそのまま効きます。ソウルは距離制で、この順路は都心の内側から出ません。</p>\n{{CTA}}\n</section>"
+  },
+  "zh-tw": {
+   "short": "宮殿半日：3,000韓元、4站",
+   "kicker": "K-TripKit 部落格・路線・街區",
+   "h1": "景福宮半日行程：3,000韓元、四個停靠點，以及16:00最後入場",
+   "lead": "12月的景福宮17:00關門、16:00停止入場，而且每週二休館。決定這一天順序的不是旅遊書，而是這三個數字。以下是用實際分鐘數排出的四站路線、錯過就會挨10萬韓元罰款的北村時段，以及一張1,550韓元車票如何走完全程。",
+   "title": "景福宮半日：3,000韓元與16:00最後入場",
+   "headline": "景福宮半日：順序、時間，以及那3,000韓元",
+   "description": "從景福宮出發的半日路線：門票3,000韓元（穿韓服免費），12月09:00–17:00、最後入場16:00、週二休館；接著北村10:00–17:00、仁寺洞、清溪川。2026年12月11日確認。",
+   "summary": [
+    "景福宮門票3,000韓元，穿韓服免費，但12月17:00關門、16:00停止入場，而且每週二休館。",
+    "本網站路線資料的停留時間是：宮殿100分鐘、北村60分鐘、仁寺洞60分鐘、清溪川30分鐘，尚未計步行就已是4小時10分鐘。",
+    "北村紅區只在10:00–17:00開放觀光客進入，時間外罰款10萬韓元；因此11:00前進宮門，一張1,550韓元車票就能走完全程。"
+   ],
+   "keywords": [
+    "景福宮 半日",
+    "景福宮 韓服 免費",
+    "北村韓屋村 時間",
+    "首爾 宮殿 路線",
+    "景福宮 12月 開放時間"
+   ],
+   "cover_alt": "冬日清晨，穿韓服的旅人走過宮殿石鋪庭院，背景是瓦屋頂與落葉後的樹",
+   "figure_alt": "半日路線停留時間長條圖：宮殿100分鐘、北村60、仁寺洞60、清溪川30，合計250分鐘",
+   "figure_caption": "半日路線各站停留時間（本網站路線資料，2026年12月11日確認）。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "景福宮",
+      "text": "100 分",
+      "value": 100,
+      "note": "宮殿本身"
+     },
+     {
+      "label": "北村",
+      "text": "60 分",
+      "value": 60,
+      "note": "僅 10:00–17:00"
+     },
+     {
+      "label": "仁寺洞",
+      "text": "60 分",
+      "value": 60,
+      "note": "茶街"
+     },
+     {
+      "label": "清溪川",
+      "text": "30 分",
+      "value": 30,
+      "note": "天黑後散步"
+     },
+     {
+      "label": "停留合計",
+      "text": "250 分",
+      "value": 250,
+      "note": "不含步行，4 小時 10 分",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "穿韓服進景福宮真的免費嗎？",
+     "是。宮殿收費表把韓服著用者列為免費，與65歲以上、18歲以下、每月最後一個週三同列。仍須在售票口領取0韓元門票，而且韓服要穿在身上，不能只是拿著。"
+    ],
+    [
+     "景福宮哪一天休館？",
+     "每週二。若該週二是國定假日或替代休日則開館，並以之後第一個非假日為休館日。昌德宮、德壽宮、昌慶宮是週一休館，所以週二正好去那裡。"
+    ],
+    [
+     "守門將交接儀式幾點？",
+     "10:00與14:00，約20分鐘，地點在光化門內的興禮門。光化門本身另有11:00與13:00約10分鐘的門把守儀式。兩者週二與天候不佳時都不舉行，也不需要預約。"
+    ],
+    [
+     "可以從宮殿走到北村嗎？",
+     "可以，從東門往東步行約15分鐘。真正的問題是時間：北村紅區只允許觀光客在10:00–17:00進入，時間外以觀光為目的被查到，罰款10萬韓元。"
+    ],
+    [
+     "10,000韓元的統合觀覽券划算嗎？",
+     "要跑四個點才划算。它涵蓋景福宮、昌德宮（含後苑）、昌慶宮、德壽宮與宗廟，三個月有效；各宮成人票3,000韓元，所以從第四個點開始才省錢。半日行程只進一座，不必買。"
+    ]
+   ],
+   "sources": [
+    [
+     "Royal Palaces and Tombs Center — opening hours and closing days",
+     "https://royal.khs.go.kr/ENG/contents/R702000000.do"
+    ],
+    [
+     "Korea Heritage Service — Gyeongbokgung hours, fees and free-entry categories",
+     "https://heritage.go.kr/heri/html/HtmlPage.do?pg=%2Fpalaces%2Fwatch_info%2FpalacesRoyalGuide.jsp"
+    ],
+    [
+     "Seoul Metropolitan Government — Bukchon special management area visiting hours and fines",
+     "https://english.seoul.go.kr/notice-on-restrictions-for-tourist-visits-to-bukchon-special-management-area-effective-from-november-2024/"
+    ],
+    [
+     "Seoul Metro — fares and single-journey tickets",
+     "https://www.seoulmetro.co.kr/en/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>景福宮成人票<strong>3,000韓元</strong>，穿韓服則<strong>免費</strong>。12月<strong>09:00–17:00</strong>開放、最後入場<strong>16:00</strong>，每週<strong>二</strong>休館。三個數字決定整天的排法。</p>\n<p>本網站路線資料的半日順序是宮殿→北村→仁寺洞→清溪川，停留<strong>100、60、60、30分鐘</strong>，尚未計步行就是<strong>4小時10分鐘</strong>。地鐵<strong>1,550韓元</strong>一段票就能走完四站，因為轉乘都落在免費時間內。</p>\n<p>有一條規則專門絆住晚出發的人：北村紅區自2025年3月起只允許觀光客在<strong>10:00–17:00</strong>進入，時間外罰款<strong>10萬韓元</strong>。17:10才到，路線就在第二站斷掉。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='hours'>決定順序的開放時間</h2>\n<p>閉館時間隨季節變動，排下午行程前先確認月份。</p>\n<div class='table-wrap'><table class='data'>\n<caption>景福宮參觀時間（宮陵遺跡本部，2026年12月11日確認）</caption>\n<thead><tr><th scope='col'>月份</th><th scope='col'>開放</th><th scope='col'>最後入場</th></tr></thead>\n<tbody>\n<tr><td>1–2月、11–12月</td><td>09:00–17:00</td><td>16:00</td></tr>\n<tr><td>3–5月、9–10月</td><td>09:00–18:00</td><td>17:00</td></tr>\n<tr><td>6–8月</td><td>09:00–18:30</td><td>17:30</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>每週二休館。若該週二為國定假日或替代休日則開館，並以之後第一個非假日為休館日。宮殿活動時可能縮短時間。</p>\n<p>冬季的結論很直接：16:00才到，宮殿只剩一小時，而路線資料給它100分鐘。先走宮殿、最後走溪邊，反過來就不成立。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cost'>票價，以及誰可以免費</h2>\n<p>成人<strong>3,000韓元</strong>，十人以上團體每人<strong>2,400韓元</strong>。真正有用的是免費那一欄。</p>\n<div class='table-wrap'><table class='data'>\n<caption>景福宮門票（2026年12月11日確認）</caption>\n<thead><tr><th scope='col'>對象</th><th scope='col' class='num'>價格</th><th scope='col'>備註</th></tr></thead>\n<tbody>\n<tr><td>成人 19–64 歲</td><td class='num'>3,000韓元</td><td>10人以上 2,400韓元</td></tr>\n<tr><td>18 歲以下</td><td class='num'>免費</td><td>2023年4月1日起</td></tr>\n<tr><td>65 歲以上</td><td class='num'>免費</td><td>需出示證件</td></tr>\n<tr><td>穿韓服者</td><td class='num'>免費</td><td>須著用，另有指引</td></tr>\n<tr><td>每月最後一個週三</td><td class='num'>免費</td><td>文化之日</td></tr>\n<tr><td>統合觀覽券</td><td class='num'>10,000韓元</td><td>四宮與宗廟，三個月有效</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>韓服免費入場很寬鬆，但不是扮裝漏洞：宮殿公布了自己的指引，驗票人員依此判斷。</p>\n<p>只有半天的話，不必買10,000韓元統合券。一宮3,000韓元，要到第四個點才開始划算，而這條路線只進一座。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>四站的正確順序</h2>\n<p>下面的順序就是路線資料的順序，也是能在16:00前進宮門的順序。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>半日路線：最近車站、停留時間、費用（路線資料，2026年12月11日確認）</caption>\n<thead><tr><th scope='col'>停留點</th><th scope='col'>最近車站</th><th scope='col' class='num'>時間</th><th scope='col' class='num'>費用</th></tr></thead>\n<tbody>\n<tr><td>景福宮</td><td>景福宮站（3號線）</td><td class='num'>100 分</td><td class='num'>3,000韓元</td></tr>\n<tr><td>北村韓屋村</td><td>安國站（3號線）</td><td class='num'>60 分</td><td class='num'>免費</td></tr>\n<tr><td>仁寺洞茶街</td><td>安國站（3號線）</td><td class='num'>60 分</td><td class='num'>免費</td></tr>\n<tr><td>清溪川</td><td>鐘閣站（1號線）</td><td class='num'>30 分</td><td class='num'>免費</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>四站之間的步行合計約40分鐘（估計值，非官方公布數字），請加在4小時10分之上。</p>\n<p>四站都在3號線與1號線約2公里範圍內，所以一段票就夠。地鐵真正派上用場，只有你不想從仁寺洞走到清溪川的時候。</p>\n<p>冬天的現實時間表：10:00在門前看交接儀式，逛到12:00，午餐，13:00–14:00北村，14:15–15:15仁寺洞，天黑後到溪邊。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='bukchon'>北村是住宅聚落，不是攝影棚</h2>\n<p>北村是兩座宮殿之間的韓屋住宅區，2024年11月1日起被指定為特別管理區域。北村路11街一帶約34,000平方公尺的紅區，觀光客只能<strong>10:00到17:00</strong>進入；<strong>10萬韓元</strong>罰款自2025年3月1日起實際開罰。</p>\n<p>即使在時間內，規矩仍在：放低音量、不要拍攝敞開的門內、團體十人以下、不得使用擴音器。週日被視為巷弄的休息日。居民、店家顧客與單純路過者不受時間限制，但若停下來拍照，仍算觀光行為。</p>\n<p>如果行程趕不上17:00前到北村，就把它刪掉，不要趕。只走宮殿加仁寺洞，半日依然飽滿。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='ceremony'>多數人錯過的10:00儀式</h2>\n<p>守門將交接儀式在<strong>10:00與14:00</strong>，約<strong>20分鐘</strong>，地點是光化門內的興禮門。光化門另有<strong>11:00與13:00</strong>約10分鐘的門把守儀式，守門軍每小時換崗。</p>\n<p>兩者都不需要票或預約，但興禮門在驗票口內，所以10:00的儀式正是09:50前買好3,000韓元門票的理由。週二宮殿休館、儀式也不舉行；下雨取消的只是門前儀式，宮殿照常開放。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='evening'>關門後的一小時</h2>\n<p>清溪川免費、夜間開放，從光化門到鐘閣這一段30分鐘足夠。12月的這段散步在天黑後進行，而這正是重點：溪邊有燈，宮殿已關。</p>\n<p>從那裡搭1號線鐘閣站，明洞兩站、東大門三站。進場時用的<strong>1,550韓元</strong>仍適用，首爾按距離計費，而這條路線沒有離開市中心。</p>\n{{CTA}}\n</section>"
+  },
+  "zh-cn": {
+   "short": "宫殿半日：3,000韩元、4站",
+   "kicker": "K-TripKit 博客・路线・街区",
+   "h1": "景福宫半日行程：3,000韩元、四个停靠点，以及16:00最后入场",
+   "lead": "12月的景福宫17:00关门、16:00停止入场，而且每周二闭馆。决定这一天顺序的不是旅游书，而是这三个数字。以下是用实际分钟数排出的四站路线、错过就要挨10万韩元罚款的北村时段，以及一张1,550韩元车票如何走完全程。",
+   "title": "景福宫半日：3,000韩元与16:00最后入场",
+   "headline": "景福宫半日：顺序、时间，以及那3,000韩元",
+   "description": "从景福宫出发的半日路线：门票3,000韩元（穿韩服免费），12月09:00–17:00、最后入场16:00、周二闭馆；接着北村10:00–17:00、仁寺洞、清溪川。2026年12月11日确认。",
+   "summary": [
+    "景福宫门票3,000韩元，穿韩服免费，但12月17:00关门、16:00停止入场，而且每周二闭馆。",
+    "本站路线数据的停留时间是：宫殿100分钟、北村60分钟、仁寺洞60分钟、清溪川30分钟，还没算步行就已4小时10分钟。",
+    "北村红区只在10:00–17:00允许游客进入，时间外罚款10万韩元；所以11:00前进宫门，一张1,550韩元车票就能走完全程。"
+   ],
+   "keywords": [
+    "景福宫 半日",
+    "景福宫 韩服 免费",
+    "北村韩屋村 时间",
+    "首尔 宫殿 路线",
+    "景福宫 12月 开放时间"
+   ],
+   "cover_alt": "冬日清晨，身穿韩服的旅人走过宫殿石铺庭院，背景是瓦屋顶与落叶后的树",
+   "figure_alt": "半日路线停留时间条形图：宫殿100分钟、北村60、仁寺洞60、清溪川30，合计250分钟",
+   "figure_caption": "半日路线各站停留时间（本站路线数据，2026年12月11日确认）。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "景福宫",
+      "text": "100 分",
+      "value": 100,
+      "note": "宫殿本身"
+     },
+     {
+      "label": "北村",
+      "text": "60 分",
+      "value": 60,
+      "note": "仅 10:00–17:00"
+     },
+     {
+      "label": "仁寺洞",
+      "text": "60 分",
+      "value": 60,
+      "note": "茶街"
+     },
+     {
+      "label": "清溪川",
+      "text": "30 分",
+      "value": 30,
+      "note": "天黑后散步"
+     },
+     {
+      "label": "停留合计",
+      "text": "250 分",
+      "value": 250,
+      "note": "不含步行，4 小时 10 分",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "穿韩服进景福宫真的免费吗？",
+     "是。宫殿收费表把韩服穿着者列为免费，与65岁以上、18岁以下、每月最后一个周三同列。仍需在售票口领取0韩元门票，而且韩服要穿在身上，不能只是拿着。"
+    ],
+    [
+     "景福宫哪一天闭馆？",
+     "每周二。若该周二是法定假日或替代休日则开馆，并以之后第一个非假日为闭馆日。昌德宫、德寿宫、昌庆宫是周一闭馆，所以周二正好去那里。"
+    ],
+    [
+     "守门将交接仪式几点？",
+     "10:00与14:00，约20分钟，地点在光化门内的兴礼门。光化门本身另有11:00与13:00约10分钟的门把守仪式。两者周二与天气不佳时都不举行，也不需要预约。"
+    ],
+    [
+     "可以从宫殿走到北村吗？",
+     "可以，从东门往东步行约15分钟。真正的问题是时间：北村红区只允许游客在10:00–17:00进入，时间外以观光为目的被查到，罚款10万韩元。"
+    ],
+    [
+     "10,000韩元的统合观览券划算吗？",
+     "要跑四个点才划算。它涵盖景福宫、昌德宫（含后苑）、昌庆宫、德寿宫与宗庙，三个月有效；各宫成人票3,000韩元，所以从第四个点才开始省钱。半日行程只进一座，不必买。"
+    ]
+   ],
+   "sources": [
+    [
+     "Royal Palaces and Tombs Center — opening hours and closing days",
+     "https://royal.khs.go.kr/ENG/contents/R702000000.do"
+    ],
+    [
+     "Korea Heritage Service — Gyeongbokgung hours, fees and free-entry categories",
+     "https://heritage.go.kr/heri/html/HtmlPage.do?pg=%2Fpalaces%2Fwatch_info%2FpalacesRoyalGuide.jsp"
+    ],
+    [
+     "Seoul Metropolitan Government — Bukchon special management area visiting hours and fines",
+     "https://english.seoul.go.kr/notice-on-restrictions-for-tourist-visits-to-bukchon-special-management-area-effective-from-november-2024/"
+    ],
+    [
+     "Seoul Metro — fares and single-journey tickets",
+     "https://www.seoulmetro.co.kr/en/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>结论</h2>\n<p>景福宫成人票<strong>3,000韩元</strong>，穿韩服则<strong>免费</strong>。12月<strong>09:00–17:00</strong>开放、最后入场<strong>16:00</strong>，每周<strong>二</strong>闭馆。三个数字决定整天的排法。</p>\n<p>本站路线数据的半日顺序是宫殿→北村→仁寺洞→清溪川，停留<strong>100、60、60、30分钟</strong>，还没算步行就是<strong>4小时10分钟</strong>。地铁<strong>1,550韩元</strong>一段票就能走完四站，因为换乘都落在免费时间内。</p>\n<p>有一条规则专门绊住晚出发的人：北村红区自2025年3月起只允许游客在<strong>10:00–17:00</strong>进入，时间外罚款<strong>10万韩元</strong>。17:10才到，路线就在第二站断掉。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='hours'>决定顺序的开放时间</h2>\n<p>闭馆时间随季节变动，排下午行程前先确认月份。</p>\n<div class='table-wrap'><table class='data'>\n<caption>景福宫参观时间（宫陵遗迹本部，2026年12月11日确认）</caption>\n<thead><tr><th scope='col'>月份</th><th scope='col'>开放</th><th scope='col'>最后入场</th></tr></thead>\n<tbody>\n<tr><td>1–2月、11–12月</td><td>09:00–17:00</td><td>16:00</td></tr>\n<tr><td>3–5月、9–10月</td><td>09:00–18:00</td><td>17:00</td></tr>\n<tr><td>6–8月</td><td>09:00–18:30</td><td>17:30</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>每周二闭馆。若该周二为法定假日或替代休日则开馆，并以之后第一个非假日为闭馆日。宫殿活动时可能缩短时间。</p>\n<p>冬季的结论很直接：16:00才到，宫殿只剩一小时，而路线数据给它100分钟。先走宫殿、最后走溪边，反过来就不成立。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cost'>票价，以及谁可以免费</h2>\n<p>成人<strong>3,000韩元</strong>，十人以上团体每人<strong>2,400韩元</strong>。真正有用的是免费那一栏。</p>\n<div class='table-wrap'><table class='data'>\n<caption>景福宫门票（2026年12月11日确认）</caption>\n<thead><tr><th scope='col'>对象</th><th scope='col' class='num'>价格</th><th scope='col'>备注</th></tr></thead>\n<tbody>\n<tr><td>成人 19–64 岁</td><td class='num'>3,000韩元</td><td>10人以上 2,400韩元</td></tr>\n<tr><td>18 岁以下</td><td class='num'>免费</td><td>2023年4月1日起</td></tr>\n<tr><td>65 岁以上</td><td class='num'>免费</td><td>需出示证件</td></tr>\n<tr><td>穿韩服者</td><td class='num'>免费</td><td>须穿着，另有指引</td></tr>\n<tr><td>每月最后一个周三</td><td class='num'>免费</td><td>文化之日</td></tr>\n<tr><td>统合观览券</td><td class='num'>10,000韩元</td><td>四宫与宗庙，三个月有效</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>韩服免费入场很宽松，但不是扮装漏洞：宫殿公布了自己的指引，验票人员据此判断。</p>\n<p>只有半天的话，不必买10,000韩元统合券。一宫3,000韩元，要到第四个点才开始划算，而这条路线只进一座。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>四站的正确顺序</h2>\n<p>下面的顺序就是路线数据的顺序，也是能在16:00前进宫门的顺序。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>半日路线：最近车站、停留时间、费用（路线数据，2026年12月11日确认）</caption>\n<thead><tr><th scope='col'>停留点</th><th scope='col'>最近车站</th><th scope='col' class='num'>时间</th><th scope='col' class='num'>费用</th></tr></thead>\n<tbody>\n<tr><td>景福宫</td><td>景福宫站（3号线）</td><td class='num'>100 分</td><td class='num'>3,000韩元</td></tr>\n<tr><td>北村韩屋村</td><td>安国站（3号线）</td><td class='num'>60 分</td><td class='num'>免费</td></tr>\n<tr><td>仁寺洞茶街</td><td>安国站（3号线）</td><td class='num'>60 分</td><td class='num'>免费</td></tr>\n<tr><td>清溪川</td><td>钟阁站（1号线）</td><td class='num'>30 分</td><td class='num'>免费</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>四站之间的步行合计约40分钟（估计值，非官方公布数字），请加在4小时10分之上。</p>\n<p>四站都在3号线与1号线约2公里范围内，所以一段票就够。地铁真正派上用场，只有你不想从仁寺洞走到清溪川的时候。</p>\n<p>冬天的现实时间表：10:00在门前看交接仪式，逛到12:00，午餐，13:00–14:00北村，14:15–15:15仁寺洞，天黑后到溪边。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='bukchon'>北村是住宅聚落，不是摄影棚</h2>\n<p>北村是两座宫殿之间的韩屋住宅区，2024年11月1日起被指定为特别管理区域。北村路11街一带约34,000平方米的红区，游客只能在<strong>10:00到17:00</strong>进入；<strong>10万韩元</strong>罚款自2025年3月1日起实际开罚。</p>\n<p>即使在时间内，规矩仍在：放低音量、不要拍摄敞开的门内、团体十人以下、不得使用扩音器。周日被视为巷子的休息日。居民、店家顾客与单纯路过者不受时间限制，但若停下来拍照，仍算观光行为。</p>\n<p>如果行程赶不上17:00前到北村，就把它删掉，不要赶。只走宫殿加仁寺洞，半日依然饱满。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='ceremony'>多数人错过的10:00仪式</h2>\n<p>守门将交接仪式在<strong>10:00与14:00</strong>，约<strong>20分钟</strong>，地点是光化门内的兴礼门。光化门另有<strong>11:00与13:00</strong>约10分钟的门把守仪式，守门军每小时换岗。</p>\n<p>两者都不需要票或预约，但兴礼门在验票口内，所以10:00的仪式正是09:50前买好3,000韩元门票的理由。周二宫殿闭馆、仪式也不举行；下雨取消的只是门前仪式，宫殿照常开放。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='evening'>关门后的一小时</h2>\n<p>清溪川免费、夜间开放，从光化门到钟阁这一段30分钟足够。12月的这段散步在天黑后进行，而这正是重点：溪边有灯，宫殿已关。</p>\n<p>从那里搭1号线钟阁站，明洞两站、东大门三站。进场时用的<strong>1,550韩元</strong>仍然适用，首尔按距离计费，而这条路线没有离开市中心。</p>\n{{CTA}}\n</section>"
+  },
+  "ko": {
+   "short": "궁궐 반나절, 3,000원과 4곳",
+   "kicker": "K-TripKit 블로그 · 코스·동네",
+   "h1": "경복궁 반나절: 3,000원, 네 곳, 그리고 16:00 입장 마감",
+   "lead": "12월 경복궁은 17:00에 닫고 16:00에 입장을 끊으며 화요일마다 문을 닫습니다. 하루의 순서를 정하는 것은 안내서가 아니라 이 세 숫자입니다. 실제로 걸리는 시간으로 짠 네 곳의 순서, 놓치면 10만 원 과태료가 따르는 북촌의 시간대, 그리고 한 번의 운임으로 전부 해결하는 방법을 정리했습니다.",
+   "title": "경복궁 반나절: 3,000원과 16:00 입장 마감",
+   "headline": "경복궁 반나절: 순서와 시간, 그리고 3,000원",
+   "description": "경복궁에서 시작하는 반나절 코스. 입장료 3,000원(한복이면 무료), 12월 09:00–17:00·입장 마감 16:00·화요일 휴궁, 이어서 북촌 10:00–17:00, 인사동, 청계천. 2026년 12월 11일 확인.",
+   "summary": [
+    "경복궁은 3,000원이고 한복을 입으면 무료입니다. 다만 12월에는 17:00에 닫고 16:00에 입장을 끊으며 화요일은 휴궁입니다.",
+    "이 사이트 코스 데이터의 체류 시간은 궁궐 100분, 북촌 60분, 인사동 60분, 청계천 30분입니다. 걷는 시간을 빼고도 4시간 10분입니다.",
+    "북촌 레드존은 10:00–17:00에만 관광객을 받고 그 밖의 시간에는 10만 원 과태료가 붙습니다. 11:00까지 궁궐 문을 들어서면 1,550원 한 번으로 코스 전체가 해결됩니다."
+   ],
+   "keywords": [
+    "경복궁 반나절",
+    "경복궁 한복 무료",
+    "북촌한옥마을 시간",
+    "서울 궁궐 코스",
+    "경복궁 12월 운영시간"
+   ],
+   "cover_alt": "겨울 아침, 한복을 입은 여행자가 궁궐의 돌바닥 마당을 걷는다. 뒤로 기와지붕과 잎이 진 나무",
+   "figure_alt": "반나절 코스 체류 시간 막대 차트: 궁궐 100분, 북촌 60분, 인사동 60분, 청계천 30분, 합계 250분",
+   "figure_caption": "반나절 코스 각 지점의 체류 시간(이 사이트 코스 데이터, 2026년 12월 11일 확인).",
+   "figure": {
+    "unit": "분",
+    "bars": [
+     {
+      "label": "경복궁",
+      "text": "100분",
+      "value": 100,
+      "note": "궁궐 자체"
+     },
+     {
+      "label": "북촌",
+      "text": "60분",
+      "value": 60,
+      "note": "10:00–17:00만"
+     },
+     {
+      "label": "인사동",
+      "text": "60분",
+      "value": 60,
+      "note": "찻길"
+     },
+     {
+      "label": "청계천",
+      "text": "30분",
+      "value": 30,
+      "note": "해진 뒤 산책"
+     },
+     {
+      "label": "체류 합계",
+      "text": "250분",
+      "value": 250,
+      "note": "이동 빼고 4시간 10분",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "한복을 입으면 경복궁이 무료인가요?",
+     "네. 궁궐 요금표에 한복 착용자가 무료로 적혀 있고, 65세 이상·18세 이하·매월 마지막 수요일도 같은 대우입니다. 다만 0원 입장권을 매표소에서 받아야 하고, 한복은 들고 가는 것이 아니라 입고 있어야 합니다."
+    ],
+    [
+     "경복궁이 쉬는 날은 언제인가요?",
+     "매주 화요일입니다. 그 화요일이 공휴일이나 대체공휴일이면 개방하고, 다음 첫 비공휴일이 휴궁일이 됩니다. 창덕궁·덕수궁·창경궁은 월요일에 쉬므로 화요일에는 그쪽으로 가는 편이 맞습니다."
+    ],
+    [
+     "수문장 교대식은 몇 시인가요?",
+     "10:00과 14:00, 약 20분이며 광화문 안쪽 흥례문에서 합니다. 광화문에서는 11:00과 13:00에 약 10분짜리 광화문 파수의식이 따로 열립니다. 둘 다 화요일과 궂은 날씨에는 하지 않고 예약도 필요 없습니다."
+    ],
+    [
+     "궁궐에서 북촌까지 걸어갈 수 있나요?",
+     "걸어갈 수 있습니다. 동쪽 문에서 동쪽으로 15분쯤입니다. 문제는 거리가 아니라 시계입니다. 북촌 레드존은 10:00–17:00에만 관광객을 받고, 그 밖의 시간에 관광 목적으로 발견되면 10만 원 과태료가 부과됩니다."
+    ],
+    [
+     "10,000원 궁궐 통합관람권은 이득인가요?",
+     "네 곳을 볼 때만 이득입니다. 경복궁·창덕궁(후원 포함)·창경궁·덕수궁·종묘를 석 달 동안 쓸 수 있고, 궁마다 성인 입장료가 3,000원이므로 네 번째 지점부터 이득이 됩니다. 반나절 코스는 한 곳만 들어가니 필요 없습니다."
+    ]
+   ],
+   "sources": [
+    [
+     "Royal Palaces and Tombs Center — opening hours and closing days",
+     "https://royal.khs.go.kr/ENG/contents/R702000000.do"
+    ],
+    [
+     "Korea Heritage Service — Gyeongbokgung hours, fees and free-entry categories",
+     "https://heritage.go.kr/heri/html/HtmlPage.do?pg=%2Fpalaces%2Fwatch_info%2FpalacesRoyalGuide.jsp"
+    ],
+    [
+     "Seoul Metropolitan Government — Bukchon special management area visiting hours and fines",
+     "https://english.seoul.go.kr/notice-on-restrictions-for-tourist-visits-to-bukchon-special-management-area-effective-from-november-2024/"
+    ],
+    [
+     "Seoul Metro — fares and single-journey tickets",
+     "https://www.seoulmetro.co.kr/en/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>결론</h2>\n<p>경복궁은 성인 <strong>3,000원</strong>, 한복을 입고 있으면 <strong>무료</strong>입니다. 12월에는 <strong>09:00–17:00</strong>에 열고 입장은 <strong>16:00</strong>에 끊으며 <strong>화요일</strong>은 휴궁입니다. 이 세 숫자가 하루의 순서를 정합니다.</p>\n<p>이 사이트 코스 데이터의 반나절 순서는 궁궐 → 북촌 → 인사동 → 청계천이고, 체류는 <strong>100분·60분·60분·30분</strong>으로 걷는 시간을 빼고 <strong>4시간 10분</strong>입니다. 지하철 <strong>1,550원</strong> 한 번이면 네 곳이 모두 해결됩니다. 환승이 무료 시간 안에 들어오기 때문입니다.</p>\n<p>늦게 출발한 사람이 걸리는 규칙이 하나 있습니다. 북촌 레드존은 2025년 3월부터 <strong>10:00–17:00</strong>에만 관광객을 받고, 그 밖의 시간에는 <strong>10만 원</strong> 과태료가 붙습니다. 17:10에 도착하면 코스는 두 번째 지점에서 무너집니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='hours'>순서를 정하는 운영 시간</h2>\n<p>닫는 시간이 계절마다 달라지므로 오후를 짜기 전에 달을 확인하세요.</p>\n<div class='table-wrap'><table class='data'>\n<caption>경복궁 관람 시간(궁능유적본부, 2026년 12월 11일 확인)</caption>\n<thead><tr><th scope='col'>월</th><th scope='col'>개장</th><th scope='col'>입장 마감</th></tr></thead>\n<tbody>\n<tr><td>1–2월, 11–12월</td><td>09:00–17:00</td><td>16:00</td></tr>\n<tr><td>3–5월, 9–10월</td><td>09:00–18:00</td><td>17:00</td></tr>\n<tr><td>6–8월</td><td>09:00–18:30</td><td>17:30</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>매주 화요일 휴궁. 그 화요일이 공휴일이나 대체공휴일이면 개방하고 다음 첫 비공휴일을 휴궁일로 삼습니다. 궁궐 행사에 따라 시간이 줄어들 수 있습니다.</p>\n<p>겨울 방문의 결론은 단순합니다. 16:00에 도착하면 궁궐에서 쓸 수 있는 시간은 한 시간인데, 코스 데이터는 100분을 배정합니다. 궁궐을 먼저, 개울을 마지막에 두세요. 반대는 성립하지 않습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cost'>요금과 무료 조건</h2>\n<p>성인 <strong>3,000원</strong>, 10인 이상 단체는 1인 <strong>2,400원</strong>입니다. 실제로 써먹을 것은 무료 항목입니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>경복궁 관람료(2026년 12월 11일 확인)</caption>\n<thead><tr><th scope='col'>대상</th><th scope='col' class='num'>요금</th><th scope='col'>비고</th></tr></thead>\n<tbody>\n<tr><td>성인 19–64세</td><td class='num'>3,000원</td><td>10인 이상 2,400원</td></tr>\n<tr><td>18세 이하</td><td class='num'>무료</td><td>2023년 4월 1일부터</td></tr>\n<tr><td>65세 이상</td><td class='num'>무료</td><td>신분증 필요</td></tr>\n<tr><td>한복 착용자</td><td class='num'>무료</td><td>입고 있어야 함, 지침 적용</td></tr>\n<tr><td>매월 마지막 수요일</td><td class='num'>무료</td><td>문화가 있는 날</td></tr>\n<tr><td>궁궐 통합관람권</td><td class='num'>10,000원</td><td>4대 궁과 종묘, 석 달 유효</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>한복 무료 입장은 관대하지만 변장의 우회로는 아닙니다. 궁궐이 지침을 공개하고 있고, 문에서 직원이 그 지침으로 판단합니다.</p>\n<p>반나절만 본다면 10,000원 통합권은 사지 마세요. 궁 하나가 3,000원이라 네 번째 지점부터 이득이고, 이 코스는 한 곳만 들어갑니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>네 곳의 순서</h2>\n<p>아래 순서는 코스 데이터의 순서이고, 동시에 16:00 전에 궁궐 문을 들어설 수 있는 순서입니다.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>반나절 코스: 가까운 역, 체류 시간, 비용(코스 데이터, 2026년 12월 11일 확인)</caption>\n<thead><tr><th scope='col'>들르는 곳</th><th scope='col'>가까운 역</th><th scope='col' class='num'>시간</th><th scope='col' class='num'>비용</th></tr></thead>\n<tbody>\n<tr><td>경복궁</td><td>경복궁역(3호선)</td><td class='num'>100분</td><td class='num'>3,000원</td></tr>\n<tr><td>북촌한옥마을</td><td>안국역(3호선)</td><td class='num'>60분</td><td class='num'>무료</td></tr>\n<tr><td>인사동 찻길</td><td>안국역(3호선)</td><td class='num'>60분</td><td class='num'>무료</td></tr>\n<tr><td>청계천</td><td>종각역(1호선)</td><td class='num'>30분</td><td class='num'>무료</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>네 곳 사이 도보 이동은 합쳐 40분쯤입니다(추정치이며 공표된 수치가 아닙니다). 체류 4시간 10분에 더하세요.</p>\n<p>네 곳 모두 3호선과 1호선의 2km 안쪽에 있어 운임 한 번으로 충분합니다. 지하철이 실제로 필요한 경우는 인사동에서 청계천까지 걷지 않을 때뿐입니다.</p>\n<p>겨울의 현실적인 시간표는 이렇습니다. 10:00 문 앞에서 교대식, 12:00까지 궁궐, 점심, 13:00–14:00 북촌, 14:15–15:15 인사동, 해질 무렵 개울.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='bukchon'>북촌은 사는 동네이지 촬영 세트가 아닙니다</h2>\n<p>북촌은 두 궁궐 사이의 한옥 주거지이고, 2024년 11월 1일부터 특별관리지역으로 지정됐습니다. 북촌로11길 일대 약 34,000㎡의 레드존은 관광객 출입이 <strong>10:00부터 17:00까지</strong>로 제한됩니다. <strong>10만 원</strong> 과태료는 2025년 3월 1일부터 실제로 부과됩니다.</p>\n<p>허용 시간 안에서도 예절은 남습니다. 목소리를 낮추고, 열린 문 안쪽을 찍지 않고, 단체는 10인 이하로, 확성기는 쓰지 않습니다. 일요일은 골목의 쉬는 날로 안내됩니다. 주민, 가게 이용객, 그냥 지나가는 사람은 시간 제한의 예외지만, 멈춰 서서 사진을 찍으면 관광 행위로 봅니다.</p>\n<p>17:00 전에 북촌에 닿을 수 없는 일정이라면 서두르지 말고 빼세요. 궁궐과 인사동만으로도 반나절은 채워집니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='ceremony'>많이 놓치는 10:00 교대식</h2>\n<p>수문장 교대의식은 <strong>10:00과 14:00</strong>, 약 <strong>20분</strong>이며 광화문을 지나 흥례문에서 열립니다. 광화문 자체에서는 <strong>11:00과 13:00</strong>에 약 10분짜리 광화문 파수의식이 있고, 수문군은 매시 입직합니다.</p>\n<p>둘 다 표도 예약도 필요 없습니다. 다만 흥례문은 매표 게이트 안쪽이므로, 10:00 교대식은 09:50까지 3,000원 표를 사 두는 이유가 됩니다. 화요일은 궁궐이 닫고 의식도 하지 않습니다. 비가 와서 중단되는 것은 문 앞 의식이고 궁궐은 그대로 엽니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='evening'>문이 닫힌 뒤의 한 시간</h2>\n<p>청계천은 무료이고 밤에도 열려 있으며, 광화문에서 종각까지 구간이면 30분으로 충분합니다. 12월에는 그 산책이 어두워진 뒤에 시작되는데, 그게 핵심입니다. 개울은 불이 켜지고 궁궐은 닫혀 있습니다.</p>\n<p>거기서 1호선 종각역을 타면 명동은 두 정거장, 동대문은 세 정거장입니다. 들어올 때 쓴 <strong>1,550원</strong>이 그대로 적용됩니다. 서울은 거리제이고, 이 코스는 도심을 벗어나지 않습니다.</p>\n{{CTA}}\n</section>"
+  }
+ }
+}

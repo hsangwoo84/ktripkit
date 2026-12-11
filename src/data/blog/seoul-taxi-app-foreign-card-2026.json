@@ -1,0 +1,494 @@
+{
+ "slug": "seoul-taxi-app-foreign-card-2026",
+ "category": "transit",
+ "publish": "2026-12-11",
+ "updated": "2026-12-11",
+ "order": 60,
+ "cta": [
+  "taxi-card",
+  "transit-card"
+ ],
+ "langs": {
+  "en": {
+   "short": "Taxi meter: 7,400 → 10,340",
+   "kicker": "K-TripKit Blog · Airport & transit",
+   "h1": "When the taxi app will not take your card: what the Seoul meter does instead",
+   "lead": "A hail on the street works without an account, an app or a saved card, and the meter is the same one the app would have charged. Here is what that meter does to a 5 km ride at 15:00 and at 23:30 — ₩7,400 against ₩10,340 — plus the address card and the cash you should keep for the end.",
+   "title": "Seoul taxi when the app fails: read the meter, not the app",
+   "headline": "Seoul taxi without the app: the meter, the night bands and the address card",
+   "description": "Seoul taxi fares from the meter: ₩4,800 for the first 1.6 km, ₩100 per 131 m, ₩100 per 30 seconds, and a 40% night band from 23:00 to 02:00. A 5 km ride is ₩7,400 by day, ₩10,340 at midnight. Checked 11 Dec 2026.",
+   "summary": [
+    "A street-hailed Seoul taxi needs no account, app or saved card, and charges the published meter: ₩4,800 for the first 1.6 km, ₩100 per 131 m, ₩100 per 30 seconds.",
+    "The same 5 km ride costs ₩7,400 in the afternoon, ₩8,920 between 22:00 and 23:00, and ₩10,340 between 23:00 and 02:00, when the 40% night band applies.",
+    "Carry the Korean address on paper and some cash: a foreign card that fails in a taxi is a problem you solve at the door, not at 01:00 with the meter running."
+   ],
+   "keywords": [
+    "kakao taxi foreign card",
+    "seoul taxi fare night",
+    "seoul taxi without app",
+    "taxi korea cash",
+    "seoul taxi meter"
+   ],
+   "cover_alt": "Night view from the back seat of a Seoul taxi, a lit meter on the dashboard and wet street lights through the windscreen",
+   "figure_alt": "Bar chart of a 5 km Seoul taxi ride by time band: 7,400 won in the day, 8,920 won 22:00–23:00, 10,340 won 23:00–02:00",
+   "figure_caption": "Distance-only meter estimate for a 5 km Seoul taxi ride by time band, calculated from the published fare table, checked 11 Dec 2026.",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "15:00",
+      "text": "₩7,400",
+      "value": 7400,
+      "note": "day meter"
+     },
+     {
+      "label": "22:30",
+      "text": "₩8,920",
+      "value": 8920,
+      "note": "20% band"
+     },
+     {
+      "label": "23:30",
+      "text": "₩10,340",
+      "value": 10340,
+      "note": "40% band",
+      "tone": "accent"
+     },
+     {
+      "label": "01:00",
+      "text": "₩10,340",
+      "value": 10340,
+      "note": "same 40% band",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "Do Seoul taxis take foreign credit cards?",
+     "Most cars have a card reader on the console and Korean cards work every time. A foreign card is less certain — some terminals refuse them, and the driver cannot tell you why. Carry ₩20,000–30,000 in cash as the fallback and the ride never becomes a negotiation."
+    ],
+    [
+     "How is the fare calculated?",
+     "The meter charges ₩4,800 for the first 1.6 km, then ₩100 per 131 m, plus ₩100 per 30 seconds when the car is below 15.72 km/h. It rounds the final amount to the nearest ₩10. Night rates replace these numbers rather than being added at the end."
+    ],
+    [
+     "Is it cheaper to wait until after 02:00?",
+     "Slightly. The 40% band runs 23:00–02:00 and drops to 20% from 02:00 to 04:00, so the same 5 km ride falls from ₩10,340 to ₩8,920. Below 22:00 there is no surcharge at all."
+    ],
+    [
+     "What do I show the driver if I cannot say the address?",
+     "The Korean address or the Korean station name, written or on a screen. The site's taxi tool prints the Korean road-name address for the places it covers; an English venue name alone often gets a nod and the wrong destination."
+    ],
+    [
+     "Do I need to tip?",
+     "No. The meter is the price, rounding is to ₩10, and a tip is not expected. Ask for the receipt — it carries the car number, which is what you need if you leave something behind."
+    ]
+   ],
+   "sources": [
+    [
+     "Seoul Metropolitan Government — taxi fare system and late-night surcharge",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ],
+    [
+     "Seoul Metropolitan Government — 서울 택시요금 (fare table, updated 2026)",
+     "https://news.seoul.go.kr/traffic/archives/1659"
+    ],
+    [
+     "Seoul Metro — fares and single-journey tickets",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "VisitKorea — 1330 Korea Travel Hotline",
+     "https://english.visitkorea.or.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer</h2>\n<p>Hail a Seoul taxi on the street and you need no account, no app and no saved card. The meter charges <strong>₩4,800 for the first 1.6 km</strong>, then <strong>₩100 per 131 m</strong>, and <strong>₩100 per 30 seconds</strong> when traffic is slow.</p>\n<p>That meter is the same one the app would have used. What changes with the clock: a <strong>5 km ride</strong> is <strong>₩7,400</strong> in the afternoon and <strong>₩10,340</strong> between 23:00 and 02:00, when the night band is 40%.</p>\n<p>Two things make a failed app a small problem instead of a late-night one: the Korean address written down, and <strong>₩20,000–30,000</strong> in cash for the terminal that refuses your card.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='meter'>What the meter is doing</h2>\n<p>The fare is published, and it is simple enough to check on the screen in front of you.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>Seoul taxi meter by distance and time band, distance component only (Seoul Metropolitan Government, checked 11 Dec 2026)</caption>\n<thead><tr><th scope='col'>Ride</th><th scope='col' class='num'>15:00</th><th scope='col' class='num'>22:30</th><th scope='col' class='num'>23:30</th></tr></thead>\n<tbody>\n<tr><td>3 km</td><td class='num'>₩5,900</td><td class='num'>₩7,120</td><td class='num'>₩8,240</td></tr>\n<tr><td>5 km</td><td class='num'>₩7,400</td><td class='num'>₩8,920</td><td class='num'>₩10,340</td></tr>\n<tr><td>8 km</td><td class='num'>₩9,700</td><td class='num'>₩11,680</td><td class='num'>₩13,560</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Estimates calculated from the published rate table for distance alone. Waiting time adds ₩100 per 30 seconds below 15.72 km/h, so a jam is the one thing that can move these numbers a lot.</p>\n<p>The night surcharge is not added at the end of the ride: the meter switches to night base and night distance rates, which is why a 5 km ride at 23:30 is a different fare rather than the day fare plus 40%. Trips that leave Seoul add another 20%, and both together are capped at 60%.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>The 23:00 line</h2>\n<p>The night bands run from 22:00 to 04:00, but they are not one rate.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Seoul taxi rates by band (Seoul Metropolitan Government, checked 11 Dec 2026)</caption>\n<thead><tr><th scope='col'>Hours</th><th scope='col' class='num'>First 1.6 km</th><th scope='col' class='num'>Per 131 m</th><th scope='col'>Surcharge</th></tr></thead>\n<tbody>\n<tr><td>04:00–22:00</td><td class='num'>₩4,800</td><td class='num'>₩100</td><td>none</td></tr>\n<tr><td>22:00–23:00, 02:00–04:00</td><td class='num'>₩5,800</td><td class='num'>₩120</td><td>20%</td></tr>\n<tr><td>23:00–02:00</td><td class='num'>₩6,700</td><td class='num'>₩140</td><td>40%</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Deluxe taxis and large sedans use a different table: ₩7,000 for the first 3 km, and ₩8,400 at night. Out-of-city trips add 20%, capped at 60% together with the night rate.</p>\n<p>The band that matters is 23:00–02:00, which is exactly when a concert or a late dinner ends. Leaving 40 minutes earlier can be the difference between ₩8,920 and ₩10,340 on the same 5 km.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='compare'>Taxi against the subway at that hour</h2>\n<p>The subway is <strong>₩1,550</strong> a ride and the bus <strong>₩1,500</strong>, so a 5 km taxi at midnight costs about what six and a half subway rides do. That is the correct comparison only while trains are running.</p>\n<p>Seoul's last trains leave the centre between roughly 23:30 and 00:50 depending on the line and the day, and after that the taxi is not a luxury, it is the only option. If your plan depends on the subway, check the last train for your line and day first — the gap between a 23:20 decision and a 23:40 one is the whole fare.</p>\n<p>For two or more people the arithmetic flips quickly: ₩10,340 split two ways is ₩5,170 each, which is close enough to a subway fare that the door-to-door time wins.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='address'>The address card does more than the app</h2>\n<p>Drivers navigate by Korean address and landmark. An English venue name gets a nod and, sometimes, the wrong building — Seoul has several renamed and relocated venues.</p>\n<p>The site's taxi tool prints the Korean road-name address for the places it covers, which is the format a driver can type into their own navigation. If you have no data, a screenshot of the Korean address works as well as paper.</p>\n<p>When pronunciation is the problem, the <strong>1330</strong> travel hotline interprets for free, 24 hours a day: hand the phone to the driver and let the interpreter say the destination and the question about payment. It is the cheapest fix for a taxi ride that has stopped moving.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='pay'>Paying, and what to do when the card fails</h2>\n<p>The reader on the console takes Korean cards reliably and T-money transit cards too. A foreign card is the uncertain part, and no amount of retrying teaches you why a terminal refuses it.</p>\n<p>So: offer the card first, and have cash ready. Paying cash is normal, the meter is the price, and the receipt the driver prints carries the car number — the one detail that gets a lost phone back. Take it every time.</p>\n<p>At the airport and at major hotels the driver may offer a flat fare. You do not have to accept one; the meter is the rule, and it is the number you can check against the table above.</p>\n{{CTA}}\n</section>"
+  },
+  "ja": {
+   "short": "タクシー料金 7,400→10,340",
+   "kicker": "K-TripKit ブログ・交通・空港",
+   "h1": "タクシーアプリがカードを受け付けないとき、ソウルのメーターはこう動く",
+   "lead": "路上で拾えばアカウントもアプリも登録カードも要りません。請求するのはアプリと同じメーターです。5kmの乗車が15:00に7,400ウォン、23:30に10,340ウォンになる理由、韓国語の住所カード、そして最後に使う現金をまとめました。",
+   "title": "ソウルのタクシー、アプリがだめなときのメーターの読み方",
+   "headline": "アプリなしのソウルタクシー：メーター、深夜料金、住所カード",
+   "description": "ソウルのタクシーは初乗り1.6kmまで4,800ウォン、131mごとに100ウォン、30秒ごとに100ウォン。23:00〜02:00は40%の深夜料金。5kmは昼7,400ウォン、深夜10,340ウォン。2026年12月11日確認。",
+   "summary": [
+    "ソウルのタクシーは路上で拾えばアカウントもアプリも登録カードも不要。料金は初乗り1.6kmまで4,800ウォン、131mごと100ウォン、30秒ごと100ウォンです。",
+    "同じ5kmが昼は7,400ウォン、22:00〜23:00は8,920ウォン、23:00〜02:00は40%の深夜料金で10,340ウォンになります。",
+    "韓国語の住所を紙に書き、現金を2〜3万ウォン持ってください。カードが通らない問題は、メーターが動いている01:00ではなくドアの前で片付けます。"
+   ],
+   "keywords": [
+    "カカオタクシー 海外カード",
+    "ソウル タクシー 深夜料金",
+    "ソウル タクシー アプリなし",
+    "韓国 タクシー 現金"
+   ],
+   "cover_alt": "夜のソウルのタクシー後部座席から見た車内、ダッシュボードの光るメーターとフロントガラス越しの濡れた街灯",
+   "figure_alt": "5kmのソウルタクシー料金の棒グラフ：昼7,400ウォン、22:00〜23:00が8,920ウォン、23:00〜02:00が10,340ウォン",
+   "figure_caption": "公表料金表から計算した5km乗車の距離部分のみの推計（2026年12月11日確認）。",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "15:00",
+      "text": "7,400",
+      "value": 7400,
+      "note": "昼のメーター"
+     },
+     {
+      "label": "22:30",
+      "text": "8,920",
+      "value": 8920,
+      "note": "20%の時間帯"
+     },
+     {
+      "label": "23:30",
+      "text": "10,340",
+      "value": 10340,
+      "note": "40%の時間帯",
+      "tone": "accent"
+     },
+     {
+      "label": "01:00",
+      "text": "10,340",
+      "value": 10340,
+      "note": "同じ40%の帯",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "ソウルのタクシーは海外のクレジットカードが使えますか？",
+     "ほとんどの車にカード端末があり、韓国発行のカードは確実に通ります。海外カードは不確実で、端末が拒否しても理由は分かりません。現金2〜3万ウォンを持っておけば、支払いが交渉になることはありません。"
+    ],
+    [
+     "料金はどう計算されますか？",
+     "初乗り1.6kmまで4,800ウォン、その後131mごとに100ウォン、時速15.72km未満では30秒ごとに100ウォン。最終額は10ウォン単位に四捨五入されます。深夜は最後に加算するのではなく、メーターの基本料金と距離料金が切り替わります。"
+    ],
+    [
+     "02:00以降まで待つと安いですか？",
+     "少し安くなります。40%の時間帯は23:00〜02:00で、02:00〜04:00は20%になるため、同じ5kmが10,340ウォンから8,920ウォンになります。22:00より前は割増なしです。"
+    ],
+    [
+     "住所を言えないときは何を見せますか？",
+     "韓国語の住所か駅名を、紙でも画面でも見せてください。当サイトのタクシーツールは対応地点の韓国語道路名住所を出力します。英語の施設名だけだと、うなずかれて別の場所に着くことがあります。"
+    ],
+    [
+     "チップは必要ですか？",
+     "不要です。メーターが価格で、10ウォン単位に丸められます。領収書は車番が載っているので、忘れ物をしたときに必要になります。毎回もらってください。"
+    ]
+   ],
+   "sources": [
+    [
+     "Seoul Metropolitan Government — taxi fare system and late-night surcharge",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ],
+    [
+     "Seoul Metropolitan Government — 서울 택시요금 (fare table, updated 2026)",
+     "https://news.seoul.go.kr/traffic/archives/1659"
+    ],
+    [
+     "Seoul Metro — fares and single-journey tickets",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "VisitKorea — 1330 Korea Travel Hotline",
+     "https://english.visitkorea.or.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>ソウルのタクシーを路上で拾えば、アカウントもアプリも登録カードも要りません。メーターは<strong>初乗り1.6kmまで4,800ウォン</strong>、その後<strong>131mごとに100ウォン</strong>、流れが遅いときは<strong>30秒ごとに100ウォン</strong>です。</p>\n<p>そのメーターはアプリが使うのと同じものです。変わるのは時間帯で、<strong>5km</strong>の乗車は昼<strong>7,400ウォン</strong>、23:00〜02:00は深夜40%で<strong>10,340ウォン</strong>になります。</p>\n<p>アプリの失敗を深夜の問題にしないために必要なのは2つ。<strong>韓国語の住所</strong>を書いておくこと、そしてカードを拒む端末用に<strong>現金2〜3万ウォン</strong>を持つことです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='meter'>メーターがしていること</h2>\n<p>料金は公表されていて、目の前の画面で確認できる程度に単純です。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>ソウルタクシーの距離別・時間帯別料金（距離部分のみ、ソウル市、2026年12月11日確認）</caption>\n<thead><tr><th scope='col'>乗車</th><th scope='col' class='num'>15:00</th><th scope='col' class='num'>22:30</th><th scope='col' class='num'>23:30</th></tr></thead>\n<tbody>\n<tr><td>3km</td><td class='num'>5,900</td><td class='num'>7,120</td><td class='num'>8,240</td></tr>\n<tr><td>5km</td><td class='num'>7,400</td><td class='num'>8,920</td><td class='num'>10,340</td></tr>\n<tr><td>8km</td><td class='num'>9,700</td><td class='num'>11,680</td><td class='num'>13,560</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>公表料金表から距離だけで計算した推計です。時速15.72km未満では30秒ごとに100ウォンが加わるため、渋滞すると数字は大きく動きます。</p>\n<p>深夜割増は最後に足すのではなく、メーターの基本料金と距離料金が深夜用に切り替わります。だから23:30の5kmは「昼＋40%」ではなく別の運賃になります。ソウル市外へ出る乗車はさらに20%、深夜と重なると最大60%です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>23:00という線</h2>\n<p>深夜料金は22:00〜04:00ですが、一律ではありません。</p>\n<div class='table-wrap'><table class='data'>\n<caption>ソウルタクシーの時間帯別料率（ソウル市、2026年12月11日確認）</caption>\n<thead><tr><th scope='col'>時間</th><th scope='col' class='num'>初乗り1.6km</th><th scope='col' class='num'>131mごと</th><th scope='col'>割増</th></tr></thead>\n<tbody>\n<tr><td>04:00〜22:00</td><td class='num'>4,800</td><td class='num'>100</td><td>なし</td></tr>\n<tr><td>22:00〜23:00、02:00〜04:00</td><td class='num'>5,800</td><td class='num'>120</td><td>20%</td></tr>\n<tr><td>23:00〜02:00</td><td class='num'>6,700</td><td class='num'>140</td><td>40%</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>模範タクシーと大型車は別表で、3kmまで7,000ウォン、深夜は8,400ウォンです。市外への乗車は20%増、深夜と重なると最大60%です。</p>\n<p>効いてくるのは23:00〜02:00で、公演や遅い夕食が終わる時間と重なります。40分早く出るかどうかが、同じ5kmで8,920ウォンと10,340ウォンの差になります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='compare'>その時間の地下鉄との比較</h2>\n<p>地下鉄は<strong>1,550ウォン</strong>、バスは<strong>1,500ウォン</strong>なので、深夜の5kmタクシーは地下鉄6回半分に相当します。その比較が成り立つのは電車が動いている間だけです。</p>\n<p>ソウルの終電は路線と曜日で異なり、おおむね23:30から00:50の間に都心を出ます。それ以降はタクシーが贅沢ではなく唯一の手段です。地下鉄前提の計画なら、まず自分の路線と曜日の終電を確認してください。23:20の判断と23:40の判断の差が、運賃そのものです。</p>\n<p>2人以上なら計算はすぐ逆転します。10,340ウォンを2人で割れば1人5,170ウォンで、地下鉄運賃に近づき、ドア・ツー・ドアの時間が勝ちます。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='address'>住所カードはアプリより働く</h2>\n<p>運転手は韓国語の住所と目印で動きます。英語の施設名だけだと、うなずかれて別の建物に着くことがあります。ソウルには改名・移転した施設が少なくありません。</p>\n<p>当サイトのタクシーツールは対応地点の韓国語道路名住所を出力し、運転手が自分のナビに入力できる形式になっています。通信がなければ、韓国語住所のスクリーンショットでも紙と同じ働きをします。</p>\n<p>発音が問題なら、<strong>1330</strong>の観光通訳案内が24時間無料です。電話を運転手に渡し、行き先と支払い方法を通訳に伝えてもらってください。動かなくなったタクシーを解く最も安い方法です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='pay'>支払いと、カードが通らないとき</h2>\n<p>コンソールの端末は韓国発行のカードを確実に読み、T-moneyも使えます。不確実なのは海外カードで、何度試しても拒否の理由は分かりません。</p>\n<p>だからカードを先に出し、現金を用意しておきます。現金払いは普通のことで、メーターが価格です。運転手が印刷する領収書には車番が載っており、忘れ物を取り戻す唯一の手がかりになります。毎回もらってください。</p>\n<p>空港や大きなホテルでは定額を提示されることがありますが、受ける義務はありません。メーターが原則で、上の表と照らし合わせられる数字です。</p>\n{{CTA}}\n</section>"
+  },
+  "zh-tw": {
+   "short": "計程車跳表 7,400→10,340",
+   "kicker": "K-TripKit 部落格・交通・機場",
+   "h1": "叫車 App 不收你的卡時，首爾的計程車跳表怎麼算",
+   "lead": "在路邊攔車不需要帳號、App 或綁定的信用卡，跳表也和 App 一樣。同樣 5 公里，15:00 是 7,400 韓元，23:30 是 10,340 韓元。以下說明差在哪裡，還有韓文地址卡與最後要留的現金。",
+   "title": "首爾計程車：App 失靈時，看懂跳表",
+   "headline": "沒有 App 的首爾計程車：跳表、深夜加成與地址卡",
+   "description": "首爾計程車起跳 1.6 公里 4,800 韓元，每 131 公尺 100 韓元，每 30 秒 100 韓元，23:00–02:00 為 40% 深夜加成。5 公里白天 7,400、深夜 10,340 韓元。2026年12月11日確認。",
+   "summary": [
+    "在首爾路邊攔計程車不需要帳號、App 或綁卡，跳表為起跳 1.6 公里 4,800 韓元、每 131 公尺 100 韓元、每 30 秒 100 韓元。",
+    "同樣 5 公里，白天 7,400 韓元、22:00–23:00 為 8,920 韓元、23:00–02:00 因 40% 加成變 10,340 韓元。",
+    "把韓文地址寫在紙上、帶 2 至 3 萬韓元現金：卡片刷不過要在上車前解決，不是凌晨一點跳表還在跑的時候。"
+   ],
+   "keywords": [
+    "Kakao T 海外信用卡",
+    "首爾 計程車 深夜加成",
+    "首爾 計程車 不用 App",
+    "韓國 計程車 現金"
+   ],
+   "cover_alt": "夜裡從首爾計程車後座看出去，儀表板上的跳表亮著，擋風玻璃外是濕亮的街燈",
+   "figure_alt": "5 公里首爾計程車資長條圖：白天 7,400 韓元、22:00–23:00 為 8,920、23:00–02:00 為 10,340",
+   "figure_caption": "依公告費率僅計算里程的 5 公里車資估算（2026年12月11日確認）。",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "15:00",
+      "text": "7,400",
+      "value": 7400,
+      "note": "白天跳表"
+     },
+     {
+      "label": "22:30",
+      "text": "8,920",
+      "value": 8920,
+      "note": "20% 時段"
+     },
+     {
+      "label": "23:30",
+      "text": "10,340",
+      "value": 10340,
+      "note": "40% 時段",
+      "tone": "accent"
+     },
+     {
+      "label": "01:00",
+      "text": "10,340",
+      "value": 10340,
+      "note": "同一 40% 時段",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "首爾計程車收海外信用卡嗎？",
+     "多數車上有刷卡機，韓國發行的卡幾乎都能刷。海外卡較不確定，機器拒絕時司機也說不出原因。帶著 2 至 3 萬韓元現金，付款就不會變成爭執。"
+    ],
+    [
+     "車資怎麼算？",
+     "起跳 1.6 公里 4,800 韓元，之後每 131 公尺 100 韓元，時速低於 15.72 公里時每 30 秒 100 韓元，最後四捨五入到 10 韓元。深夜不是最後才加，而是跳表直接切換成深夜的基本與里程費率。"
+    ],
+    [
+     "等到 02:00 之後會便宜嗎？",
+     "會便宜一點。40% 時段是 23:00–02:00，02:00–04:00 降為 20%，同樣 5 公里從 10,340 韓元降到 8,920 韓元。22:00 以前沒有加成。"
+    ],
+    [
+     "說不出地址時要給司機看什麼？",
+     "韓文地址或韓文站名，紙本或手機畫面都可以。本站計程車工具會輸出收錄地點的韓文道路名地址。只說英文場館名，常換來一個點頭和另一個目的地。"
+    ],
+    [
+     "需要給小費嗎？",
+     "不需要。跳表就是價格，並以 10 韓元為單位進位。請拿收據，上面有車號，那是東西掉在車上時唯一能追回的線索。"
+    ]
+   ],
+   "sources": [
+    [
+     "Seoul Metropolitan Government — taxi fare system and late-night surcharge",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ],
+    [
+     "Seoul Metropolitan Government — 서울 택시요금 (fare table, updated 2026)",
+     "https://news.seoul.go.kr/traffic/archives/1659"
+    ],
+    [
+     "Seoul Metro — fares and single-journey tickets",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "VisitKorea — 1330 Korea Travel Hotline",
+     "https://english.visitkorea.or.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>在首爾路邊攔計程車，不需要帳號、App 或綁定的卡。跳表為<strong>起跳 1.6 公里 4,800 韓元</strong>，之後<strong>每 131 公尺 100 韓元</strong>，車速慢時<strong>每 30 秒 100 韓元</strong>。</p>\n<p>那組跳表和 App 用的是同一套。隨時間改變的是數字：<strong>5 公里</strong>白天<strong>7,400 韓元</strong>，23:00 到 02:00 因深夜 40% 變成<strong>10,340 韓元</strong>。</p>\n<p>要把 App 失靈變成小問題而不是深夜問題，只需要兩件事：寫下來的<strong>韓文地址</strong>，以及給拒卡機器用的<strong>2 至 3 萬韓元現金</strong>。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='meter'>跳表在做什麼</h2>\n<p>費率是公告的，簡單到可以在眼前螢幕上自己核對。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>首爾計程車里程與時段費率，僅計里程（首爾市，2026年12月11日確認）</caption>\n<thead><tr><th scope='col'>車程</th><th scope='col' class='num'>15:00</th><th scope='col' class='num'>22:30</th><th scope='col' class='num'>23:30</th></tr></thead>\n<tbody>\n<tr><td>3 公里</td><td class='num'>5,900</td><td class='num'>7,120</td><td class='num'>8,240</td></tr>\n<tr><td>5 公里</td><td class='num'>7,400</td><td class='num'>8,920</td><td class='num'>10,340</td></tr>\n<tr><td>8 公里</td><td class='num'>9,700</td><td class='num'>11,680</td><td class='num'>13,560</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>依公告費率僅就里程計算的估算。時速低於 15.72 公里時每 30 秒加 100 韓元，塞車是唯一能大幅改變這些數字的因素。</p>\n<p>深夜加成不是最後才加：跳表直接切換成深夜的基本費與里程費，所以 23:30 的 5 公里是另一組運費，而不是白天價加 40%。離開首爾市區再加 20%，與深夜重疊時上限 60%。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>23:00 這條線</h2>\n<p>深夜時段是 22:00 到 04:00，但並不是單一費率。</p>\n<div class='table-wrap'><table class='data'>\n<caption>首爾計程車時段費率（首爾市，2026年12月11日確認）</caption>\n<thead><tr><th scope='col'>時間</th><th scope='col' class='num'>起跳 1.6 公里</th><th scope='col' class='num'>每 131 公尺</th><th scope='col'>加成</th></tr></thead>\n<tbody>\n<tr><td>04:00–22:00</td><td class='num'>4,800</td><td class='num'>100</td><td>無</td></tr>\n<tr><td>22:00–23:00、02:00–04:00</td><td class='num'>5,800</td><td class='num'>120</td><td>20%</td></tr>\n<tr><td>23:00–02:00</td><td class='num'>6,700</td><td class='num'>140</td><td>40%</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>模範計程車與大型轎車另有費率：3 公里內 7,000 韓元，深夜 8,400 韓元。跨出市區加 20%，與深夜重疊上限 60%。</p>\n<p>真正有影響的是 23:00–02:00，剛好是演出或晚餐結束的時間。早 40 分鐘離開，同樣 5 公里就從 10,340 韓元變成 8,920 韓元。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='compare'>那個時間的地鐵對照</h2>\n<p>地鐵<strong>1,550 韓元</strong>、公車<strong>1,500 韓元</strong>，所以深夜 5 公里的計程車約等於六趟半地鐵。這個比較只在列車還在跑的時候成立。</p>\n<p>首爾末班車依路線與星期不同，大約在 23:30 到 00:50 之間離開市中心，之後計程車不是奢侈，而是唯一選擇。若行程靠地鐵，先確認自己那條線、那一天的末班車；23:20 和 23:40 的判斷差，就是整趟車資。</p>\n<p>兩人以上，算法立刻翻轉：10,340 韓元除以二是每人 5,170 韓元，已接近地鐵票價，門到門的時間就贏了。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='address'>地址卡比 App 有用</h2>\n<p>司機靠韓文地址和地標開車。只給英文場館名，常換來點頭和另一個建築；首爾改名、搬遷的場館並不少。</p>\n<p>本站計程車工具會輸出收錄地點的韓文道路名地址，那是司機能打進自己導航的格式。沒有網路時，韓文地址的截圖和紙本一樣有效。</p>\n<p>如果卡在發音，<strong>1330</strong> 旅遊熱線 24 小時免費口譯：把手機交給司機，讓口譯員說目的地與付款問題。這是讓停住的計程車重新開動最便宜的方法。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='pay'>付款，以及卡片刷不過時</h2>\n<p>中控台的刷卡機對韓國卡很可靠，T-money 也能用。不確定的是海外卡，而且重試幾次也問不出原因。</p>\n<p>所以先給卡，同時準備現金。付現很正常，跳表就是價格，司機印的收據上有車號——那是找回遺失物唯一的線索。每次都要拿。</p>\n<p>機場與大飯店可能被報一個定額，但你不必接受。跳表才是原則，也是能對照上表的數字。</p>\n{{CTA}}\n</section>"
+  },
+  "zh-cn": {
+   "short": "出租车跳表 7,400→10,340",
+   "kicker": "K-TripKit 博客・交通・机场",
+   "h1": "叫车 App 不收你的卡时，首尔的出租车跳表怎么算",
+   "lead": "在路边拦车不需要账号、App 或绑定的信用卡，跳表也和 App 一样。同样 5 公里，15:00 是 7,400 韩元，23:30 是 10,340 韩元。以下说明差在哪里，还有韩文地址卡与最后要留的现金。",
+   "title": "首尔出租车：App 失灵时，看懂跳表",
+   "headline": "没有 App 的首尔出租车：跳表、深夜加成与地址卡",
+   "description": "首尔出租车起步 1.6 公里 4,800 韩元，每 131 米 100 韩元，每 30 秒 100 韩元，23:00–02:00 为 40% 深夜加成。5 公里白天 7,400、深夜 10,340 韩元。2026年12月11日确认。",
+   "summary": [
+    "在首尔路边拦出租车不需要账号、App 或绑卡，跳表为起步 1.6 公里 4,800 韩元、每 131 米 100 韩元、每 30 秒 100 韩元。",
+    "同样 5 公里，白天 7,400 韩元、22:00–23:00 为 8,920 韩元、23:00–02:00 因 40% 加成变 10,340 韩元。",
+    "把韩文地址写在纸上、带 2 至 3 万韩元现金：卡片刷不过要在上车前解决，而不是凌晨一点跳表还在跑的时候。"
+   ],
+   "keywords": [
+    "Kakao T 海外信用卡",
+    "首尔 出租车 深夜加成",
+    "首尔 出租车 不用 App",
+    "韩国 出租车 现金"
+   ],
+   "cover_alt": "夜里从首尔出租车后座看出去，仪表板上的跳表亮着，挡风玻璃外是湿亮的街灯",
+   "figure_alt": "5 公里首尔出租车费条形图：白天 7,400 韩元、22:00–23:00 为 8,920、23:00–02:00 为 10,340",
+   "figure_caption": "按公告费率仅计算里程的 5 公里车费估算（2026年12月11日确认）。",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "15:00",
+      "text": "7,400",
+      "value": 7400,
+      "note": "白天跳表"
+     },
+     {
+      "label": "22:30",
+      "text": "8,920",
+      "value": 8920,
+      "note": "20% 时段"
+     },
+     {
+      "label": "23:30",
+      "text": "10,340",
+      "value": 10340,
+      "note": "40% 时段",
+      "tone": "accent"
+     },
+     {
+      "label": "01:00",
+      "text": "10,340",
+      "value": 10340,
+      "note": "同一 40% 时段",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "首尔出租车收海外信用卡吗？",
+     "多数车上有刷卡机，韩国发行的卡几乎都能刷。海外卡较不确定，机器拒绝时司机也说不出原因。带着 2 至 3 万韩元现金，付款就不会变成争执。"
+    ],
+    [
+     "车费怎么算？",
+     "起步 1.6 公里 4,800 韩元，之后每 131 米 100 韩元，时速低于 15.72 公里时每 30 秒 100 韩元，最后四舍五入到 10 韩元。深夜不是最后才加，而是跳表直接切换成深夜的起步与里程费率。"
+    ],
+    [
+     "等到 02:00 之后会便宜吗？",
+     "会便宜一点。40% 时段是 23:00–02:00，02:00–04:00 降为 20%，同样 5 公里从 10,340 韩元降到 8,920 韩元。22:00 以前没有加成。"
+    ],
+    [
+     "说不出地址时要给司机看什么？",
+     "韩文地址或韩文站名，纸本或手机画面都可以。本站出租车工具会输出收录地点的韩文道路名地址。只说英文场馆名，常换来一个点头和另一个目的地。"
+    ],
+    [
+     "需要给小费吗？",
+     "不需要。跳表就是价格，并以 10 韩元为单位进位。请拿收据，上面有车号，那是东西落在车上时唯一能追回的线索。"
+    ]
+   ],
+   "sources": [
+    [
+     "Seoul Metropolitan Government — taxi fare system and late-night surcharge",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ],
+    [
+     "Seoul Metropolitan Government — 서울 택시요금 (fare table, updated 2026)",
+     "https://news.seoul.go.kr/traffic/archives/1659"
+    ],
+    [
+     "Seoul Metro — fares and single-journey tickets",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "VisitKorea — 1330 Korea Travel Hotline",
+     "https://english.visitkorea.or.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>结论</h2>\n<p>在首尔路边拦出租车，不需要账号、App 或绑定的卡。跳表为<strong>起步 1.6 公里 4,800 韩元</strong>，之后<strong>每 131 米 100 韩元</strong>，车速慢时<strong>每 30 秒 100 韩元</strong>。</p>\n<p>那套跳表和 App 用的是同一套。随时间改变的是数字：<strong>5 公里</strong>白天<strong>7,400 韩元</strong>，23:00 到 02:00 因深夜 40% 变成<strong>10,340 韩元</strong>。</p>\n<p>要把 App 失灵变成小问题而不是深夜问题，只需要两件事：写下来的<strong>韩文地址</strong>，以及给拒卡机器用的<strong>2 至 3 万韩元现金</strong>。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='meter'>跳表在做什么</h2>\n<p>费率是公告的，简单到可以在眼前屏幕上自己核对。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>首尔出租车里程与时段费率，仅计里程（首尔市，2026年12月11日确认）</caption>\n<thead><tr><th scope='col'>车程</th><th scope='col' class='num'>15:00</th><th scope='col' class='num'>22:30</th><th scope='col' class='num'>23:30</th></tr></thead>\n<tbody>\n<tr><td>3 公里</td><td class='num'>5,900</td><td class='num'>7,120</td><td class='num'>8,240</td></tr>\n<tr><td>5 公里</td><td class='num'>7,400</td><td class='num'>8,920</td><td class='num'>10,340</td></tr>\n<tr><td>8 公里</td><td class='num'>9,700</td><td class='num'>11,680</td><td class='num'>13,560</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>按公告费率仅就里程计算的估算。时速低于 15.72 公里时每 30 秒加 100 韩元，堵车是唯一能大幅改变这些数字的因素。</p>\n<p>深夜加成不是最后才加：跳表直接切换成深夜的起步费与里程费，所以 23:30 的 5 公里是另一组运费，而不是白天价加 40%。离开首尔市区再加 20%，与深夜重叠时上限 60%。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>23:00 这条线</h2>\n<p>深夜时段是 22:00 到 04:00，但并不是单一费率。</p>\n<div class='table-wrap'><table class='data'>\n<caption>首尔出租车时段费率（首尔市，2026年12月11日确认）</caption>\n<thead><tr><th scope='col'>时间</th><th scope='col' class='num'>起步 1.6 公里</th><th scope='col' class='num'>每 131 米</th><th scope='col'>加成</th></tr></thead>\n<tbody>\n<tr><td>04:00–22:00</td><td class='num'>4,800</td><td class='num'>100</td><td>无</td></tr>\n<tr><td>22:00–23:00、02:00–04:00</td><td class='num'>5,800</td><td class='num'>120</td><td>20%</td></tr>\n<tr><td>23:00–02:00</td><td class='num'>6,700</td><td class='num'>140</td><td>40%</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>模范出租车与大型轿车另有费率：3 公里内 7,000 韩元，深夜 8,400 韩元。跨出市区加 20%，与深夜重叠上限 60%。</p>\n<p>真正有影响的是 23:00–02:00，刚好是演出或晚餐结束的时间。早 40 分钟离开，同样 5 公里就从 10,340 韩元变成 8,920 韩元。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='compare'>那个时间的地铁对照</h2>\n<p>地铁<strong>1,550 韩元</strong>、公交<strong>1,500 韩元</strong>，所以深夜 5 公里的出租车约等于六趟半地铁。这个比较只在列车还在跑的时候成立。</p>\n<p>首尔末班车按线路与星期不同，大约在 23:30 到 00:50 之间离开市中心，之后出租车不是奢侈，而是唯一选择。若行程靠地铁，先确认自己那条线、那一天末班车；23:20 和 23:40 的判断差，就是整趟车费。</p>\n<p>两人以上，算法立刻翻转：10,340 韩元除以二是每人 5,170 韩元，已接近地铁票价，门到门的时间就赢了。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='address'>地址卡比 App 有用</h2>\n<p>司机靠韩文地址和地标开车。只给英文场馆名，常换来点头和另一个建筑；首尔改名、搬迁的场馆并不少。</p>\n<p>本站出租车工具会输出收录地点的韩文道路名地址，那是司机能打进自己导航的格式。没有网络时，韩文地址的截图和纸本一样有效。</p>\n<p>如果卡在发音，<strong>1330</strong> 旅游热线 24 小时免费口译：把手机交给司机，让口译员说目的地与付款问题。这是让停住的出租车重新开动最便宜的方法。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='pay'>付款，以及卡片刷不过时</h2>\n<p>中控台的刷卡机对韩国卡很可靠，T-money 也能用。不确定的是海外卡，而且重试几次也问不出原因。</p>\n<p>所以先给卡，同时准备现金。付现很正常，跳表就是价格，司机印的收据上有车号——那是找回失物唯一的线索。每次都要拿。</p>\n<p>机场与大饭店可能被报一个定额，但你不必接受。跳表才是原则，也是能对照上表的数字。</p>\n{{CTA}}\n</section>"
+  },
+  "ko": {
+   "short": "택시 미터 7,400→10,340",
+   "kicker": "K-TripKit 블로그 · 교통·공항",
+   "h1": "택시 앱이 카드를 안 받을 때, 서울 미터기는 이렇게 움직인다",
+   "lead": "길에서 손을 들면 계정도 앱도 등록 카드도 필요 없고, 요금은 앱이 썼을 그 미터기입니다. 같은 5km가 15:00에 7,400원, 23:30에 10,340원이 되는 이유와 한글 주소 카드, 마지막에 쓸 현금을 정리했습니다.",
+   "title": "서울 택시, 앱이 막힐 때 미터기 읽는 법",
+   "headline": "앱 없이 타는 서울 택시: 미터기와 심야 요금, 주소 카드",
+   "description": "서울 택시 기본요금 1.6km까지 4,800원, 131m당 100원, 30초당 100원, 23:00–02:00은 40% 심야 할증. 5km가 낮 7,400원, 자정 10,340원. 2026년 12월 11일 확인.",
+   "summary": [
+    "서울 택시는 길에서 잡으면 계정도 앱도 등록 카드도 필요 없습니다. 요금은 기본 1.6km까지 4,800원, 131m당 100원, 30초당 100원입니다.",
+    "같은 5km가 낮에는 7,400원, 22:00–23:00에는 8,920원, 23:00–02:00에는 40% 심야 요금으로 10,340원입니다.",
+    "한글 주소를 적어 두고 현금 2~3만 원을 챙기세요. 카드가 막히는 문제는 미터기가 돌아가는 새벽 1시가 아니라 문 앞에서 끝냅니다."
+   ],
+   "keywords": [
+    "카카오택시 외국카드",
+    "서울 택시 심야할증",
+    "서울 택시 앱 없이",
+    "한국 택시 현금"
+   ],
+   "cover_alt": "밤의 서울 택시 뒷좌석에서 본 차 안, 계기판의 밝은 미터기와 앞유리 너머 젖은 가로등",
+   "figure_alt": "5km 서울 택시 요금 막대 차트: 낮 7,400원, 22:00–23:00 8,920원, 23:00–02:00 10,340원",
+   "figure_caption": "공표 요금표로 거리만 계산한 5km 승차 추정치(2026년 12월 11일 확인).",
+   "figure": {
+    "unit": "원",
+    "bars": [
+     {
+      "label": "15:00",
+      "text": "7,400",
+      "value": 7400,
+      "note": "낮 미터기"
+     },
+     {
+      "label": "22:30",
+      "text": "8,920",
+      "value": 8920,
+      "note": "20% 시간대"
+     },
+     {
+      "label": "23:30",
+      "text": "10,340",
+      "value": 10340,
+      "note": "40% 시간대",
+      "tone": "accent"
+     },
+     {
+      "label": "01:00",
+      "text": "10,340",
+      "value": 10340,
+      "note": "같은 40% 구간",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "서울 택시가 해외 신용카드를 받나요?",
+     "대부분 차에 카드 단말기가 있고 한국 발급 카드는 확실히 됩니다. 해외 카드는 불확실하고, 단말기가 거절해도 이유를 알려 주지 않습니다. 현금 2~3만 원을 두면 결제가 협상이 되는 일은 없습니다."
+    ],
+    [
+     "요금은 어떻게 계산되나요?",
+     "기본 1.6km까지 4,800원, 이후 131m당 100원, 시속 15.72km 미만에서는 30초당 100원입니다. 최종 금액은 10원 단위로 반올림합니다. 심야에는 마지막에 더하는 것이 아니라 기본요금과 거리요금 자체가 심야 요율로 바뀝니다."
+    ],
+    [
+     "02:00 이후까지 기다리면 싼가요?",
+     "조금 쌉니다. 40% 구간이 23:00–02:00이고 02:00–04:00은 20%라서 같은 5km가 10,340원에서 8,920원으로 내려갑니다. 22:00 이전에는 할증이 없습니다."
+    ],
+    [
+     "주소를 말할 수 없을 때 무엇을 보여 주나요?",
+     "한글 주소나 한글 역 이름을 종이나 화면으로 보여 주세요. 이 사이트 택시 도구는 지원하는 장소의 한글 도로명 주소를 출력합니다. 영어 시설 이름만 보여 주면 고개만 끄덕이고 다른 건물에 닿기 쉽습니다."
+    ],
+    [
+     "팁을 줘야 하나요?",
+     "아니요. 미터기가 곧 가격이고 10원 단위로 반올림됩니다. 영수증을 받으세요. 차 번호가 적혀 있어 물건을 두고 내렸을 때 유일한 단서가 됩니다."
+    ]
+   ],
+   "sources": [
+    [
+     "Seoul Metropolitan Government — taxi fare system and late-night surcharge",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ],
+    [
+     "Seoul Metropolitan Government — 서울 택시요금 (fare table, updated 2026)",
+     "https://news.seoul.go.kr/traffic/archives/1659"
+    ],
+    [
+     "Seoul Metro — fares and single-journey tickets",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "VisitKorea — 1330 Korea Travel Hotline",
+     "https://english.visitkorea.or.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>결론</h2>\n<p>서울에서 길에서 택시를 잡으면 계정도, 앱도, 등록 카드도 필요 없습니다. 미터기는 <strong>기본 1.6km까지 4,800원</strong>, 이후 <strong>131m당 100원</strong>, 차가 느릴 때는 <strong>30초당 100원</strong>을 받습니다.</p>\n<p>그 미터기는 앱이 썼을 그 미터기입니다. 시계에 따라 달라지는 것은 숫자입니다. <strong>5km</strong> 승차가 낮에는 <strong>7,400원</strong>, 23:00–02:00에는 심야 40%가 적용돼 <strong>10,340원</strong>입니다.</p>\n<p>앱 실패를 새벽 문제가 아니라 작은 문제로 만드는 것은 두 가지입니다. 적어 둔 <strong>한글 주소</strong>, 그리고 카드를 거절하는 단말기를 위한 <strong>현금 2~3만 원</strong>.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='meter'>미터기가 하는 일</h2>\n<p>요금은 공표돼 있고, 눈앞의 화면에서 직접 확인할 수 있을 만큼 단순합니다.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>서울 택시의 거리·시간대별 요금, 거리분만 계산(서울시, 2026년 12월 11일 확인)</caption>\n<thead><tr><th scope='col'>승차</th><th scope='col' class='num'>15:00</th><th scope='col' class='num'>22:30</th><th scope='col' class='num'>23:30</th></tr></thead>\n<tbody>\n<tr><td>3km</td><td class='num'>5,900원</td><td class='num'>7,120원</td><td class='num'>8,240원</td></tr>\n<tr><td>5km</td><td class='num'>7,400원</td><td class='num'>8,920원</td><td class='num'>10,340원</td></tr>\n<tr><td>8km</td><td class='num'>9,700원</td><td class='num'>11,680원</td><td class='num'>13,560원</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>공표 요금표로 거리만 계산한 추정치입니다. 시속 15.72km 미만에서는 30초당 100원이 더해지므로 정체가 유일하게 이 숫자를 크게 흔드는 변수입니다.</p>\n<p>심야 할증은 마지막에 붙는 것이 아니라 미터기의 기본요금과 거리요금이 심야용으로 바뀝니다. 그래서 23:30의 5km는 '낮 요금 + 40%'가 아니라 다른 요금입니다. 서울 밖으로 나가면 20%가 더해지고, 심야와 겹치면 최대 60%입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>23:00이라는 선</h2>\n<p>심야 요금은 22:00–04:00이지만 하나의 요율이 아닙니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>서울 택시 시간대별 요율(서울시, 2026년 12월 11일 확인)</caption>\n<thead><tr><th scope='col'>시간</th><th scope='col' class='num'>기본 1.6km</th><th scope='col' class='num'>131m당</th><th scope='col'>할증</th></tr></thead>\n<tbody>\n<tr><td>04:00–22:00</td><td class='num'>4,800원</td><td class='num'>100원</td><td>없음</td></tr>\n<tr><td>22:00–23:00, 02:00–04:00</td><td class='num'>5,800원</td><td class='num'>120원</td><td>20%</td></tr>\n<tr><td>23:00–02:00</td><td class='num'>6,700원</td><td class='num'>140원</td><td>40%</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>모범·대형 택시는 다른 표를 씁니다. 3km까지 7,000원, 심야 8,400원입니다. 시계외는 20%가 더해지고 심야와 겹치면 최대 60%입니다.</p>\n<p>실제로 문제가 되는 구간은 23:00–02:00이고, 공연이나 늦은 저녁이 끝나는 시간과 정확히 겹칩니다. 40분 먼저 나오는 것이 같은 5km에서 8,920원과 10,340원을 가릅니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='compare'>그 시간의 지하철과 비교</h2>\n<p>지하철은 <strong>1,550원</strong>, 버스는 <strong>1,500원</strong>입니다. 자정의 5km 택시는 지하철 여섯 번 반과 맞먹습니다. 그 비교가 성립하는 것은 열차가 다니는 동안뿐입니다.</p>\n<p>서울 막차는 노선과 요일에 따라 대략 23:30에서 00:50 사이에 도심을 떠나고, 그 뒤에는 택시가 사치가 아니라 유일한 수단입니다. 지하철에 기대는 계획이라면 먼저 내 노선과 요일의 막차를 확인하세요. 23:20의 판단과 23:40의 판단 사이가 곧 요금입니다.</p>\n<p>둘 이상이면 계산이 금방 뒤집힙니다. 10,340원을 둘로 나누면 1인 5,170원으로 지하철 요금에 가까워지고, 문에서 문까지의 시간이 이깁니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='address'>주소 카드가 앱보다 하는 일</h2>\n<p>기사는 한글 주소와 눈에 띄는 건물로 길을 찾습니다. 영어 시설 이름만 보여 주면 고개를 끄덕이고 다른 건물에 닿기 쉽습니다. 서울에는 이름이 바뀌거나 옮겨 간 공연장이 적지 않습니다.</p>\n<p>이 사이트 택시 도구는 지원하는 장소의 한글 도로명 주소를 출력하고, 기사가 자기 내비게이션에 입력할 수 있는 형식입니다. 데이터가 없다면 한글 주소를 캡처한 화면도 종이만큼 쓸모가 있습니다.</p>\n<p>발음이 문제라면 <strong>1330</strong> 관광 통역이 24시간 무료입니다. 휴대전화를 기사에게 건네고 목적지와 결제 방법을 통역사가 말하게 하세요. 멈춰 버린 택시를 다시 움직이는 가장 싼 방법입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='pay'>결제, 그리고 카드가 막힐 때</h2>\n<p>콘솔의 단말기는 한국 카드를 확실히 읽고 T-money도 됩니다. 불확실한 것은 해외 카드이고, 몇 번을 다시 긁어도 거절 이유는 알 수 없습니다.</p>\n<p>그래서 카드를 먼저 내고 현금을 준비합니다. 현금 결제는 흔한 일이고 미터기가 곧 가격입니다. 기사가 찍어 주는 영수증에는 차 번호가 있어, 물건을 두고 내렸을 때 유일한 단서가 됩니다. 매번 받으세요.</p>\n<p>공항이나 큰 호텔에서는 정액을 제안받을 수 있지만 받을 의무는 없습니다. 미터기가 원칙이고, 위 표와 대조할 수 있는 숫자입니다.</p>\n{{CTA}}\n</section>"
+  }
+ }
+}
