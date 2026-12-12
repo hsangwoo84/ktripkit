@@ -82,6 +82,7 @@
   function closeCard() {
     overlay.hidden = true;
     document.body.classList.remove('is-card');
+    if (window.speechSynthesis) window.speechSynthesis.cancel();
     var show = $('dc-show');
     if (show) show.focus();
   }
@@ -111,6 +112,23 @@
   }
   var copyBtn = $('dc-copy'); if (copyBtn) copyBtn.addEventListener('click', doCopy);
   var cardCopy = $('dc-card-copy'); if (cardCopy) cardCopy.addEventListener('click', doCopy);
+
+  /* Read the Korean card aloud — useful when the kitchen would rather listen
+     than read, or when you want to hear it before you hand the phone over. */
+  var speakBtn = $('dc-card-speak');
+  if (speakBtn) {
+    if (!K.speak) {
+      speakBtn.hidden = true;
+    } else {
+      speakBtn.addEventListener('click', function () {
+        if (!selected.size && !severeEl.checked) { K.toast && K.toast(ui.empty || ''); return; }
+        if (!K.speak(koText())) {
+          K.toast && K.toast(ui.speak_fail || '');
+          speakBtn.hidden = true;
+        }
+      });
+    }
+  }
 
   function doShare() {
     var text = koText();

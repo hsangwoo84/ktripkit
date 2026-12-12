@@ -170,18 +170,70 @@ DIET_ITEMS = [
     {"key": "severe", "ko_short": "심한 알레르기", "ko": "심한 알레르기라서 아주 적은 양도 위험합니다. 조리 전에 반드시 확인해 주세요.", "modifier": True},
 ]
 
+# ---------------------------------------------------------------- emergency
+# Phone numbers a visitor may need, in call order. Labels and hours live in the
+# language files; the numbers themselves do not change.
+#   119 fire & ambulance (24 h, interpreter on the call, and since 10 Dec 2026
+#       the 119 Safety Report Center takes web/app reports in EN/JA/ZH)
+#   112 police (24 h)
+#   1330 Korea Travel Helpline (24 h EN/JA/ZH; RU/VI/TH/MS 08:00-19:00)
+#   1345 Immigration Contact Center (Mon-Fri 09:00-22:00, 20 languages to 18:00)
+EMERGENCY_NUMBERS = [
+    {"id": "119", "tel": "119", "abroad": ""},
+    {"id": "112", "tel": "112", "abroad": ""},
+    {"id": "1330", "tel": "1330", "abroad": "+82-2-1330"},
+    {"id": "1345", "tel": "1345", "abroad": "+82-2-1345"},
+]
+
+# Korean sentences shown full screen to a pharmacist, a doctor or an officer.
+# Written to be read, not to diagnose: no doses, no drug names, no advice.
+# "pharmacy" lines answer "what do I need from the counter"; "help" lines are
+# for an emergency, where the phone is handed to someone else.
+EMERGENCY_LINES = [
+    {"key": "fever", "group": "pharmacy",
+     "ko": "열이 38도 이상 나고 몸살 기운이 있습니다. 해열진통제를 사고 싶습니다."},
+    {"key": "stomach", "group": "pharmacy",
+     "ko": "어제부터 설사와 복통이 있습니다. 지사제와 소화제를 사고 싶습니다."},
+    {"key": "cold", "group": "pharmacy",
+     "ko": "기침과 콧물이 나고 목이 아픕니다. 감기약을 사고 싶습니다."},
+    {"key": "rash", "group": "pharmacy",
+     "ko": "피부에 두드러기가 나고 가렵습니다. 알레르기 약이 필요합니다."},
+    {"key": "injury", "group": "pharmacy",
+     "ko": "넘어져서 다쳐 부었습니다. 소독약과 밴드, 파스를 사고 싶습니다."},
+    {"key": "tooth", "group": "pharmacy",
+     "ko": "이가 아파서 잠을 못 잤습니다. 치통에 듣는 진통제가 필요합니다."},
+    {"key": "ambulance", "group": "help",
+     "ko": "구급차를 불러 주세요. 지금 이 주소에 있습니다."},
+    {"key": "er", "group": "help",
+     "ko": "가까운 병원 응급실로 가야 합니다. 안내해 주세요."},
+    {"key": "nokorean", "group": "help",
+     "ko": "한국어를 못합니다. 통역이 필요합니다."},
+    {"key": "theft", "group": "help",
+     "ko": "소지품을 도난당했습니다. 경찰에 신고하고 싶습니다."},
+    {"key": "lost", "group": "help",
+     "ko": "길을 잃었습니다. 이 주소로 가는 방법을 알려 주세요."},
+    {"key": "chest", "group": "help",
+     "ko": "가슴이 아프고 숨쉬기가 힘듭니다."},
+]
+EMERGENCY_HOTEL_KO = "저는 {hotel}에 묵고 있습니다."
+EMERGENCY_FOOTER_KO = "부탁드립니다. 감사합니다."
+
+# Pages whose facts were re-checked after the site-wide CHECKED date; used for
+# the sitemap lastmod so a new or revised page is not dated in the past.
+PAGE_UPDATED = {"emergency": "2026-12-12"}
+
 # ---------------------------------------------------------------- categories
-# Top-level menu is Tools · Courses · Guides. Inside Tools the six tools are
-# grouped into four plain categories, each with the guides that belong to it.
+# Top-level menu is Tools · Courses · Guides. Inside Tools the eight tools are
+# grouped into five plain categories, each with the guides that belong to it.
 CATEGORIES = [
     {"id": "money", "tools": ["tax-refund"], "guides": ["olive-young-tax-refund", "money-payments-korea"]},
     {"id": "transit", "tools": ["transit-card", "airport-transfer"], "guides": ["climate-card-vs-tmoney"]},
     {"id": "daily", "tools": ["live-korea", "taxi-card"], "guides": ["google-maps-korea"]},
     {"id": "kpop", "tools": ["ticketing-clock", "concert-venues"], "guides": ["seoul-kpop-concert-survival"]},
-    {"id": "food", "tools": ["diet-card"], "guides": ["korea-essentials-1330"]},
+    {"id": "food", "tools": ["diet-card", "emergency"], "guides": ["korea-essentials-1330"]},
 ]
 ALL_TOOLS = ["tax-refund", "transit-card", "airport-transfer", "taxi-card",
-             "live-korea", "ticketing-clock", "concert-venues", "diet-card"]
+             "live-korea", "ticketing-clock", "concert-venues", "diet-card", "emergency"]
 ALL_GUIDES = ["olive-young-tax-refund", "money-payments-korea", "climate-card-vs-tmoney",
               "google-maps-korea", "seoul-kpop-concert-survival", "korea-essentials-1330"]
 

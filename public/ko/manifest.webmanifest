@@ -36,6 +36,10 @@
   ],
   "shortcuts": [
     {
+      "name": "긴급 연락·약국",
+      "url": "/ko/tools/emergency/"
+    },
+    {
       "name": "택시 카드·요금",
       "url": "/ko/tools/taxi-card/"
     },

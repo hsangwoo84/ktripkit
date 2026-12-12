@@ -1,6 +1,6 @@
 /* K-TripKit service worker — offline shell for the tools. */
-const V = 'ktk-0cb2302a1a';
-const CORE = ["/", "/en/", "/ja/", "/zh-tw/", "/zh-cn/", "/ko/", "/assets/css/style.css", "/assets/js/app.js", "/assets/js/ticketing-clock.js", "/assets/js/concert-venues.js", "/assets/js/diet-card.js", "/assets/js/tax-refund.js", "/assets/js/transit-card.js", "/assets/js/taxi-card.js", "/assets/js/live-korea.js", "/assets/img/icon-192.png", "/assets/img/icon.svg", "/en/manifest.webmanifest"];
+const V = 'ktk-dedf317ef7';
+const CORE = ["/", "/en/", "/ja/", "/zh-tw/", "/zh-cn/", "/ko/", "/assets/css/style.css", "/assets/js/app.js", "/assets/js/ticketing-clock.js", "/assets/js/concert-venues.js", "/assets/js/diet-card.js", "/assets/js/tax-refund.js", "/assets/js/transit-card.js", "/assets/js/taxi-card.js", "/assets/js/live-korea.js", "/assets/js/emergency.js", "/assets/img/icon-192.png", "/assets/img/icon.svg", "/en/manifest.webmanifest"];
 const LANGS = ['en', 'ja', 'zh-tw', 'zh-cn', 'ko'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(V).then((c) => c.addAll(CORE)).catch(() => null).then(() => self.skipWaiting()));

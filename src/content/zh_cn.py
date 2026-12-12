@@ -280,6 +280,8 @@ C = {
                 "share": "分享",
                 "empty": "请至少勾选一项。",
                 "count": "已选 {n} 项",
+                "speak": "韩文发音",
+                "speak_fail": "此浏览器无法播放语音",
                 "card_title": "请阅读",
                 "card_sub": "我不能吃以下食物",
                 "card_footer": "감사합니다 · 谢谢",

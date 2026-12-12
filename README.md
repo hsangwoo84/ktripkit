@@ -10,7 +10,7 @@ Free, source-linked tools and guides for visitors to Korea, in five languages
 | Area | Path | Notes |
 | --- | --- | --- |
 | Home | `/{lang}/` | slim hero, 8-tile launcher, compact course/guide links |
-| Tools | `/{lang}/tools/` | eight tools grouped into Money, Transit, Daily, K-pop, Food |
+| Tools | `/{lang}/tools/` | nine tools grouped into Money, Transit, Daily, K-pop, Food |
 | Courses | `/{lang}/courses/` | 9 routes, filter by length / region / theme / text |
 | Guides | `/{lang}/guides/` | six long-form guides |
 | Blog | `/{lang}/blog/` | hub + articles: fares, timetables and refund tables, 5 languages |
@@ -32,6 +32,7 @@ Tools:
 6. `ticketing-clock` — KST ticket drop → local time, countdown, checklist
 7. `concert-venues` — five venues, routes, last trains, facilities
 8. `diet-card` — Korean allergy / vegan / halal card, fullscreen + copy/share
+9. `emergency` — 119/112/1330/1345 one-tap, open pharmacy & ER (Naver Map, E-gen), 12 Korean cards (2026-12-12)
 
 ## Build
 
@@ -40,7 +41,7 @@ python3 tools/make_assets.py   # icons + og.png (only when changing artwork)
 python3 tools/make_blog_covers.py  # blog covers (only when adding a post)
 python3 tools/build.py         # writes public/
 python3 tests/test_tools.py    # data + Python unit tests
-python3 tests/verify_site.py   # 132 pages: SEO, hreflang, links, JSON-LD
+python3 tests/verify_site.py   # 217 pages: SEO, hreflang, links, JSON-LD
 python3 tests/browser_test.py  # Playwright: 1280/390, console 0, CLS, tools
 ```
 

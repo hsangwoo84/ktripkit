@@ -187,6 +187,7 @@ def main() -> int:
              "/zh-tw/tools/diet-card/", "/zh-cn/tools/tax-refund/", "/en/tools/transit-card/",
              "/en/tools/airport-transfer/", "/ja/tools/airport-transfer/", "/en/tools/taxi-card/",
              "/ko/tools/taxi-card/", "/en/tools/live-korea/", "/zh-tw/tools/live-korea/", "/en/courses/",
+             "/en/tools/emergency/", "/ko/tools/emergency/",
              "/zh-tw/courses/", "/en/guides/", "/en/guides/seoul-kpop-concert-survival/",
              "/ja/guides/climate-card-vs-tmoney/", "/zh-cn/guides/google-maps-korea/",
              "/zh-tw/guides/olive-young-tax-refund/", "/en/guides/money-payments-korea/",
@@ -231,6 +232,15 @@ def main() -> int:
              "/ko/blog/seoul-rainy-day-indoor-route-2026/"]
     with sync_playwright() as p:
         browser = p.chromium.launch(args=["--no-sandbox"])
+        # A full 217-page pass twice over (1280 and 390) outlives one shell call,
+        # so KTK_TEST_SLICE=1/2 or 2/2 walks one half of the page list per run.
+        # The functional section below runs either way.
+        slice_env = os.environ.get("KTK_TEST_SLICE", "")
+        if "/" in slice_env:
+            idx, total = (int(x) for x in slice_env.split("/", 1))
+            size = -(-len(pages) // total)
+            pages = pages[(idx - 1) * size: idx * size]
+            print(f"page slice {idx}/{total}: {len(pages)} pages")
         for width, height in ((1280, 900), (390, 844)):
             ctx = browser.new_context(viewport={"width": width, "height": height},
                                       device_scale_factor=2 if width < 500 else 1,
@@ -384,12 +394,15 @@ def main() -> int:
         if page.get_attribute("#more-tab", "aria-expanded") != "true":
             fail("more tab aria-expanded not true while the sheet is open")
         rows = page.eval_on_selector_all("#more-sheet .more-row", "e => e.length")
-        if rows != 5:
-            fail(f"more sheet rows {rows} (want blog, shortcut, feedback, about, privacy)")
-        # the blog row sits first in the sheet and is the highlighted one
+        if rows != 6:
+            fail(f"more sheet rows {rows} (want emergency, blog, shortcut, feedback, about, privacy)")
+        # emergency sits first in the sheet, the blog row is the highlighted one
         first_row = page.eval_on_selector_all("#more-sheet .more-row", "e => e[0].getAttribute('href')")
-        if not str(first_row).endswith("/blog/"):
-            fail(f"more sheet first row {first_row} (want the blog)")
+        if not str(first_row).endswith("/tools/emergency/"):
+            fail(f"more sheet first row {first_row} (want the emergency tool)")
+        blog_row = page.eval_on_selector_all("#more-sheet .more-row", "e => e[1].getAttribute('href')")
+        if not str(blog_row).endswith("/blog/"):
+            fail(f"more sheet second row {blog_row} (want the blog)")
         if page.eval_on_selector_all("#more-sheet .more-langs a", "e => e.length") != 5:
             fail("more sheet language links missing")
         page.keyboard.press("Escape")
@@ -855,6 +868,32 @@ def main() -> int:
         page.wait_for_timeout(150)
         if page.is_visible("#dc-overlay"):
             fail("diet card overlay did not close on Escape")
+
+        # ---------- emergency: tel links, Korean card, hotel line
+        page.goto(f"http://127.0.0.1:{PORT}/ja/tools/emergency/", wait_until="networkidle")
+        calls = page.eval_on_selector_all(".emg-call", "els => els.map(e => e.getAttribute('href'))")
+        if calls != ["tel:119", "tel:112", "tel:1330", "tel:1345"]:
+            fail(f"emergency call links {calls}")
+        if page.eval_on_selector_all(".emg-chip", "els => els.length") != 12:
+            fail("emergency: not twelve symptom chips")
+        page.click("[data-line=fever]")
+        page.wait_for_timeout(200)
+        if page.is_hidden("#emg-overlay"):
+            fail("emergency card did not open")
+        if "열이" not in page.inner_text("#emg-ko"):
+            fail(f"emergency Korean sentence missing: {page.inner_text('#emg-ko')[:40]!r}")
+        page.fill("#emg-hotel", "롯데호텔")
+        page.dispatch_event("#emg-hotel", "change")
+        page.click("#emg-close")
+        page.click("[data-line=ambulance]")
+        page.wait_for_timeout(150)
+        if "롯데호텔" not in page.inner_text("#emg-hotel-line"):
+            fail("emergency: hotel line not added to the card")
+        page.keyboard.press("Escape")
+        page.wait_for_timeout(150)
+        if page.is_visible("#emg-overlay"):
+            fail("emergency card did not close on Escape")
+        page.screenshot(path=str(DOWN / "ktripkit-emergency-card-2026-12-12.png"))
 
         page.goto(f"http://127.0.0.1:{PORT}/en/tools/airport-transfer/", wait_until="networkidle")
         page.wait_for_timeout(300)

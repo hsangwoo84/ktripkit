@@ -136,6 +136,24 @@ A: No card can guarantee a kitchen. It reduces the risk; it does not remove it. 
 Q: Does it work for halal?
 A: It states halal-only, no pork and no alcohol, and that meat must be halal-certified. Korean BBQ places often cannot meet this; look for certified restaurants.
 
+## Tool: Emergency & pharmacy
+Call 119, 112, 1330 or 1345 in one tap, find the nearest open pharmacy or emergency room, and show twelve Korean sentences to a pharmacist, a doctor or a police officer.
+
+Summary:
+- 119 is fire and ambulance, 112 is police, and both answer around the clock without Korean.
+- 1330 is the tourist hotline: English, Japanese and Chinese 24 h, and it can connect you to 119 or 1345.
+- Pharmacies shut around 19:00 and most close on Sundays; late-night pharmacies run 22:00-01:00.
+
+FAQ:
+Q: Do they speak English when I call 119?
+A: The 119 call centre brings an interpreter into the call for English and other widely used languages. Since 10 December 2026 its website and app also accept reports written in English, Japanese or Chinese and translate them into Korean.
+Q: Where do I buy medicine at 1 a.m.?
+A: A public late-night pharmacy (simya-yakguk) is open 22:00-01:00; Seoul runs 39 of them. After that a 24-hour pharmacy is rare, so a registered convenience store selling the 13 listed basics is the realistic option.
+Q: Do I need ID or insurance at a pharmacy?
+A: No. Over-the-counter medicine needs no ID, no insurance and no Korean address. A prescription is only needed for prescription-only drugs, and the doctor writes that, not you.
+Q: Can a hospital treat me if I don't speak Korean?
+A: University hospitals run international clinics with English-speaking staff. Elsewhere, show the card on this page and call 1330 for interpretation.
+
 ## Guide: Olive Young tax refund: the 5-minute version
 How to get an instant tax refund at Olive Young in 2026: passport, ₩15,000 minimum, the ₩1,000,000 limit, real refund amounts and the bracket trick.
 

@@ -10,7 +10,7 @@ TRIM = {
 "en": {
  "home": {
   "h1_local": "Korea without guesswork.",
-  "lede": "8 tools · 6 guides · 5 languages.",
+  "lede": "9 tools · 6 guides · 5 languages.",
   "tools_sub": "Money, transit, daily, K-POP, food — one tap each.",
   "guides_sub": "Rules, numbers, sources. Read on the plane.",
   "quick_sub": "Airport, venue, taxi, counter — one tap.",
@@ -45,7 +45,7 @@ TRIM = {
 "ja": {
  "home": {
   "h1_local": "迷わない韓国旅行。",
-  "lede": "ツール8つ・ガイド6本・5言語。",
+  "lede": "ツール9つ・ガイド6本・5言語。",
   "tools_sub": "お金・交通・毎日・K-POP・食事。ワンタップずつ。",
   "guides_sub": "ルールと数字と出典。機内で読めます。",
   "quick_sub": "空港・会場・タクシー・レジ。ワンタップ。",
@@ -80,7 +80,7 @@ TRIM = {
 "zh-tw": {
  "home": {
   "h1_local": "韓國，不用猜。",
-  "lede": "8 個工具 · 6 篇指南 · 5 種語言。",
+  "lede": "9 個工具 · 6 篇指南 · 5 種語言。",
   "tools_sub": "金錢、交通、日常、K-POP、飲食，一鍵直達。",
   "guides_sub": "規則、數字、出處。飛機上讀完。",
   "quick_sub": "機場、場館、計程車、櫃檯，一鍵直達。",
@@ -115,7 +115,7 @@ TRIM = {
 "zh-cn": {
  "home": {
   "h1_local": "韩国，不用猜。",
-  "lede": "8 个工具 · 6 篇指南 · 5 种语言。",
+  "lede": "9 个工具 · 6 篇指南 · 5 种语言。",
   "tools_sub": "金钱、交通、日常、K-POP、饮食，一键直达。",
   "guides_sub": "规则、数字、出处。飞机上读完。",
   "quick_sub": "机场、场馆、出租车、柜台，一键直达。",
@@ -150,7 +150,7 @@ TRIM = {
 "ko": {
  "home": {
   "h1_local": "짐작 없이, 한국.",
-  "lede": "도구 8개 · 가이드 6편 · 5개 언어.",
+  "lede": "도구 9개 · 가이드 6편 · 5개 언어.",
   "tools_sub": "돈·교통·매일·K-POP·식사, 한 번의 탭.",
   "guides_sub": "규칙과 숫자, 출처까지. 비행기에서 읽으세요.",
   "quick_sub": "공항·공연장·택시·계산대, 한 번의 탭.",

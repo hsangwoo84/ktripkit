@@ -14,24 +14,24 @@ NT = {
   "footer_note": "K-TripKit is a free, independent tool kit for visitors to Korea. No account needed; calculators and cards run in your browser. A few ads keep it free."
  },
  "home": {
-  "lede": "Eight working tools and six straight guides for K-pop concerts, tax refunds, taxi rides and the weather — in English, 日本語, 繁體中文, 简体中文 and 한국어.",
-  "cta_secondary": "See all eight tools",
-  "stat1": "8 tools",
-  "tools_title": "Eight tools in five plain groups",
+  "lede": "Nine working tools and six straight guides for K-pop concerts, tax refunds, taxi rides and the weather — in English, 日本語, 繁體中文, 简体中文 and 한국어.",
+  "cta_secondary": "See all nine tools",
+  "stat1": "9 tools",
+  "tools_title": "Nine tools in five plain groups",
   "tools_sub": "Concert logistics, money back, a taxi card, live rates and weather, and how to eat safely. Every tool works offline once the page is open.",
-  "categories_summary": ["Eight tools in five groups: money, transit, daily, K-pop, food.", "Each group keeps its guides next to the tool that does the work.", "Everything runs in the browser, in all five languages."],
-  "quick_sub": "Eight tools, one tap each. The things you need at the airport, the venue, the taxi and the counter.",
+  "categories_summary": ["Nine tools in five groups: money, transit, daily, K-pop, food and safety.", "Each group keeps its guides next to the tool that does the work.", "Everything runs in the browser, in all five languages."],
+  "quick_sub": "Nine tools, one tap each. The things you need at the airport, the venue, the taxi and the counter.",
   "start_4_title": "The driver does not speak English",
   "start_4_body": "Show a full-screen Korean address card and the expected fare."
  },
  "tools_index": {
   "title": "Korea travel tools — K-TripKit",
-  "desc": "All eight K-TripKit tools: tax refund, transit cards, airport transfer, taxi address card and fare, live exchange rate and weather, ticket countdown, venues and a Korean diet card.",
-  "h1": "All eight tools",
+  "desc": "All nine K-TripKit tools: tax refund, transit cards, airport transfer, taxi card and fare, live rates and weather, ticket countdown, venues, a Korean diet card and an emergency card.",
+  "h1": "All nine tools",
   "lede": "Each one answers a single question in under a minute. They work in all five languages and keep your inputs on your device."
  },
  "root": {
-  "lede": "Choose your language. Eight tools and six guides for K-pop concerts, tax refunds, taxis and the weather."
+  "lede": "Choose your language. Nine tools and six guides for K-pop concerts, tax refunds, taxis and the weather."
  },
  "categories": {
   "money": {"name": "Money & Shopping", "desc": "Refunds, prices and paying — before you reach the counter."},
@@ -185,24 +185,24 @@ NT = {
   "footer_note": "K-TripKit は訪韓者向けの無料ツール集です。アカウント不要、計算とカードはブラウザ内で動きます。無料で続けるため、一部の画面に広告が出ます。"
  },
  "home": {
-  "lede": "K-POPのチケット、免税還付、タクシー、天気まで。使えるツール8つと、遠回りしないガイド6本。英語・日本語・繁體中文・简体中文・한국어で。",
-  "cta_secondary": "8つのツールを見る",
-  "stat1": "ツール8つ",
-  "tools_title": "8つのツール、5つのグループ",
+  "lede": "K-POPのチケット、免税還付、タクシー、天気まで。使えるツール9つと、遠回りしないガイド6本。英語・日本語・繁體中文・简体中文・한국어で。",
+  "cta_secondary": "9つのツールを見る",
+  "stat1": "ツール9つ",
+  "tools_title": "9つのツール、5つのグループ",
   "tools_sub": "コンサートの動線、戻ってくるお金、タクシーカード、為替と天気、安全に食べる方法。ページを開けばオフラインでも動きます。",
-  "categories_summary": ["ツール8つを5グループに：お金、交通、毎日、K-POP、食事。", "各グループに、その道具と関連ガイドを並べています。", "すべてブラウザで動き、5言語に対応。"],
-  "quick_sub": "8つのツール、ワンタップ。空港・会場・タクシー・レジで必要なもの。",
+  "categories_summary": ["ツール9つを5グループに：お金、交通、毎日、K-POP、食事。", "各グループに、その道具と関連ガイドを並べています。", "すべてブラウザで動き、5言語に対応。"],
+  "quick_sub": "9つのツール、ワンタップ。空港・会場・タクシー・レジで必要なもの。",
   "start_4_title": "運転手と英語が通じない",
   "start_4_body": "韓国語の住所カードと運賃の目安を全画面で。"
  },
  "tools_index": {
   "title": "韓国旅行ツール一覧 — K-TripKit",
-  "desc": "K-TripKitの8つのツール：免税還付、交通カード、空港移動、タクシー住所カードと運賃、為替と天気、チケット時計、会場と終電、韓国語アレルギーカード。",
-  "h1": "8つのツール",
+  "desc": "K-TripKitの9つのツール：免税還付、交通カード、空港移動、タクシー住所カードと運賃、為替と天気、チケット時計、会場と終電、韓国語アレルギーカード、救急カード。",
+  "h1": "9つのツール",
   "lede": "どれも1分以内に1つの問いに答えます。5言語で動き、入力内容は端末内に残ります。"
  },
  "root": {
-  "lede": "言語を選んでください。K-POPコンサート、免税還付、タクシー、天気のツール8つとガイド6本。"
+  "lede": "言語を選んでください。K-POPコンサート、免税還付、タクシー、天気のツール9つとガイド6本。"
  },
  "categories": {
   "money": {"name": "お金・買い物", "desc": "還付、価格、支払い。レジに着く前に。"},
@@ -356,24 +356,24 @@ NT = {
   "footer_note": "K-TripKit 是給訪韓旅客的免費工具組。不需帳號，計算與卡片都在瀏覽器內執行。為了維持免費，部分畫面會顯示廣告。"
  },
  "home": {
-  "lede": "K-POP 搶票、退稅、計程車、天氣——8 個實用工具與 6 篇不繞路的指南，提供英文、日文、繁體中文、簡體中文與韓文。",
-  "cta_secondary": "看 8 個工具",
-  "stat1": "8 個工具",
-  "tools_title": "8 個工具、5 組分類",
+  "lede": "K-POP 搶票、退稅、計程車、天氣——9 個實用工具與 6 篇不繞路的指南，提供英文、日文、繁體中文、簡體中文與韓文。",
+  "cta_secondary": "看 9 個工具",
+  "stat1": "9 個工具",
+  "tools_title": "9 個工具、5 組分類",
   "tools_sub": "演唱會動線、能拿回的錢、計程車卡、即時匯率與天氣，還有怎麼吃得安全。頁面開啟後即可離線使用。",
-  "categories_summary": ["八個工具分成五組：金錢、交通、日常、K-POP、飲食。", "每組都把相關指南放在工具旁邊。", "全部在瀏覽器執行，五種語言。"],
-  "quick_sub": "8 個工具，一鍵直達。機場、場館、計程車、櫃檯真正用得到的東西。",
+  "categories_summary": ["九個工具分成五組：金錢、交通、日常、K-POP、飲食。", "每組都把相關指南放在工具旁邊。", "全部在瀏覽器執行，五種語言。"],
+  "quick_sub": "9 個工具，一鍵直達。機場、場館、計程車、櫃檯真正用得到的東西。",
   "start_4_title": "司機聽不懂英文",
   "start_4_body": "全螢幕韓文地址卡與預估車資。"
  },
  "tools_index": {
   "title": "韓國旅遊工具 — K-TripKit",
-  "desc": "K-TripKit 全部 8 個工具：退稅、交通卡、機場接送、計程車地址卡與車資、即時匯率與天氣、售票時鐘、場館與末班車、韓文過敏卡。",
-  "h1": "8 個工具",
+  "desc": "K-TripKit 全部 9 個工具：退稅、交通卡、機場接送、計程車地址卡與車資、即時匯率與天氣、售票時鐘、場館與末班車、韓文過敏卡與緊急電話卡。",
+  "h1": "9 個工具",
   "lede": "每一個都在一分鐘內回答一個問題。五種語言皆可用，輸入內容留在你的裝置。"
  },
  "root": {
-  "lede": "選擇語言。K-POP 演唱會、退稅、計程車與天氣的 8 個工具、6 篇指南。"
+  "lede": "選擇語言。K-POP 演唱會、退稅、計程車與天氣的 9 個工具、6 篇指南。"
  },
  "categories": {
   "money": {"name": "金錢與購物", "desc": "退稅、價格與付款——在走到櫃檯之前。"},
@@ -527,24 +527,24 @@ NT = {
   "footer_note": "K-TripKit 是面向访韩游客的免费工具集。无需账号，计算与卡片都在浏览器内运行。为维持免费，部分页面会有广告。"
  },
  "home": {
-  "lede": "K-POP 抢票、退税、出租车、天气——8 个实用工具和 6 篇不绕路的指南，提供英语、日语、繁体中文、简体中文和韩语。",
-  "cta_secondary": "看 8 个工具",
-  "stat1": "8 个工具",
-  "tools_title": "8 个工具、5 组分类",
+  "lede": "K-POP 抢票、退税、出租车、天气——9 个实用工具和 6 篇不绕路的指南，提供英语、日语、繁体中文、简体中文和韩语。",
+  "cta_secondary": "看 9 个工具",
+  "stat1": "9 个工具",
+  "tools_title": "9 个工具、5 组分类",
   "tools_sub": "演唱会的路线、能拿回的钱、出租车卡、实时汇率与天气，还有怎么吃得安全。页面打开后可离线使用。",
-  "categories_summary": ["八个工具分成五组：金钱、交通、日常、K-POP、饮食。", "每组都把相关指南放在工具旁边。", "全部在浏览器运行，五种语言。"],
-  "quick_sub": "8 个工具，一键直达。机场、场馆、出租车、柜台真正用得到的东西。",
+  "categories_summary": ["九个工具分成五组：金钱、交通、日常、K-POP、饮食。", "每组都把相关指南放在工具旁边。", "全部在浏览器运行，五种语言。"],
+  "quick_sub": "9 个工具，一键直达。机场、场馆、出租车、柜台真正用得到的东西。",
   "start_4_title": "司机听不懂英文",
   "start_4_body": "全屏韩文地址卡与预估车费。"
  },
  "tools_index": {
   "title": "韩国旅行工具 — K-TripKit",
-  "desc": "K-TripKit 全部 8 个工具：退税、交通卡、机场接送、出租车地址卡与车费、实时汇率与天气、售票时钟、场馆与末班车、韩语过敏卡。",
-  "h1": "8 个工具",
+  "desc": "K-TripKit 全部 9 个工具：退税、交通卡、机场接送、出租车地址卡与车费、实时汇率与天气、售票时钟、场馆与末班车、韩语过敏卡与紧急电话卡。",
+  "h1": "9 个工具",
   "lede": "每一个都在一分钟内回答一个问题。五种语言都能用，输入内容留在你的设备上。"
  },
  "root": {
-  "lede": "选择语言。K-POP 演唱会、退税、出租车和天气的 8 个工具、6 篇指南。"
+  "lede": "选择语言。K-POP 演唱会、退税、出租车和天气的 9 个工具、6 篇指南。"
  },
  "categories": {
   "money": {"name": "金钱与购物", "desc": "退税、价格与付款——在走到柜台之前。"},
@@ -698,24 +698,24 @@ NT = {
   "footer_note": "K-TripKit은 방한 여행자를 위한 무료 도구 모음입니다. 계정 없이 계산과 카드가 브라우저에서 돌아가고, 무료 운영을 위해 일부 화면에 광고가 나옵니다."
  },
  "home": {
-  "lede": "K-POP 티켓, 부가세 환급, 택시, 오늘 날씨까지. 바로 쓰는 도구 8개와 곁길 없는 가이드 6편을 영어·일본어·번체중국어·간체중국어·한국어로.",
-  "cta_secondary": "도구 8개 보기",
-  "stat1": "도구 8개",
-  "tools_title": "도구 8개, 5개 묶음",
+  "lede": "K-POP 티켓, 부가세 환급, 택시, 오늘 날씨까지. 바로 쓰는 도구 9개와 곁길 없는 가이드 6편을 영어·일본어·번체중국어·간체중국어·한국어로.",
+  "cta_secondary": "도구 9개 보기",
+  "stat1": "도구 9개",
+  "tools_title": "도구 9개, 5개 묶음",
   "tools_sub": "공연 동선, 돌려받을 돈, 택시 카드, 실시간 환율과 날씨, 안전하게 먹는 법. 페이지를 열면 오프라인에서도 작동합니다.",
-  "categories_summary": ["도구 8개를 5묶음으로: 돈, 교통, 매일, K-POP, 식사.", "각 묶음에 그 도구와 맞는 가이드를 함께 두었습니다.", "모두 브라우저에서 돌고 5개 언어로 됩니다."],
-  "quick_sub": "도구 8개, 한 번의 탭. 공항·공연장·택시·계산대에서 실제로 쓰는 것.",
+  "categories_summary": ["도구 9개를 5묶음으로: 돈, 교통, 매일, K-POP, 식사·안전.", "각 묶음에 그 도구와 맞는 가이드를 함께 두었습니다.", "모두 브라우저에서 돌고 5개 언어로 됩니다."],
+  "quick_sub": "도구 9개, 한 번의 탭. 공항·공연장·택시·계산대에서 실제로 쓰는 것.",
   "start_4_title": "기사님과 영어가 안 통해요",
   "start_4_body": "한글 주소 카드와 예상 요금을 한 화면에."
  },
  "tools_index": {
   "title": "한국 여행 도구 — K-TripKit",
-  "desc": "K-TripKit 도구 8개: 부가세 환급, 교통카드, 공항 이동, 택시 한글 주소 카드와 요금, 실시간 환율·날씨, 티켓 시계, 공연장·막차, 한글 알레르기 카드.",
-  "h1": "도구 8개",
+  "desc": "K-TripKit 도구 9개: 부가세 환급, 교통카드, 공항 이동, 택시 한글 주소 카드와 요금, 실시간 환율·날씨, 티켓 시계, 공연장·막차, 한글 알레르기 카드, 긴급 연락 카드.",
+  "h1": "도구 9개",
   "lede": "하나씩 1분 안에 한 가지 질문에 답합니다. 5개 언어로 작동하고 입력값은 기기에 남습니다."
  },
  "root": {
-  "lede": "언어를 선택하세요. K-POP 공연, 부가세 환급, 택시, 날씨의 도구 8개와 가이드 6편."
+  "lede": "언어를 선택하세요. K-POP 공연, 부가세 환급, 택시, 날씨의 도구 9개와 가이드 6편."
  },
  "categories": {
   "money": {"name": "돈과 쇼핑", "desc": "환급, 가격, 결제 — 계산대에 가기 전에."},

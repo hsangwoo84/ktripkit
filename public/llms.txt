@@ -22,6 +22,7 @@ Checked: 2026-12-08
 - [K-POP ticket clock](https://ktripkit.com/en/tools/ticketing-clock/): Convert a Korean ticket open time (KST) to your local time and count down to it live. Checklist for Interpark/NOL, Melon and Yes24 global sales.
 - [Venue & last train](https://ktripkit.com/en/tools/concert-venues/): KSPO DOME, Gocheok Sky Dome, Inspire Arena, Jamsil Indoor Stadium and Seoul World Cup Stadium: nearest station, route from Myeongdong/Hongdae/Gangnam, lockers and last-train times.
 - [Allergy & diet card](https://ktripkit.com/en/tools/diet-card/): Make a full-screen Korean card for shellfish, peanut, pork, beef, dairy, egg or gluten allergies, vegan and halal diets. Copy the Korean text or show it at the restaurant.
+- [Emergency & pharmacy](https://ktripkit.com/en/tools/emergency/): Call 119, 112, 1330 or 1345 in one tap, find the nearest open pharmacy or emergency room, and show twelve Korean sentences to a pharmacist, a doctor or a police officer.
 
 ## Guides
 - [Olive Young tax refund: the 5-minute version](https://ktripkit.com/en/guides/olive-young-tax-refund/): How to get an instant tax refund at Olive Young in 2026: passport, ₩15,000 minimum, the ₩1,000,000 limit, real refund amounts and the bracket trick.
@@ -71,6 +72,8 @@ Checked: 2026-12-08
 - Seoul taxi meter: ₩4,800 for the first 1.6 km, then ₩100 per 131 m; night surcharge 20% (22–23, 02–04) and 40% (23–02).
 - Busan taxi: ₩4,800 for 2 km, ₩100 per 132 m, night 20–30%; Incheon ₩4,800/1.6 km, ₩100 per 135 m; Jeju ₩4,300/2 km, ₩100 per 126 m, night 20%.
 - Google Maps has no walking or driving directions in Korea as of December 2026; use Naver Map.
+- Emergency: 119 fire and ambulance (24 h, interpreter on the call; web/app reports in English, Japanese or Chinese since 10 December 2026), 112 police, 1330 travel hotline (24 h in EN/JA/ZH), 1345 immigration contact centre (Mon-Fri 09:00-22:00).
+- Pharmacies: weekday hours about 09:00-19:00, most closed on Sunday; Seoul public late-night pharmacies stay open 22:00-01:00 (39 of them). Registered convenience stores sell 13 listed basics only.
 - Live rates and weather: exchange rate from open.er-api.com (daily), weather and PM2.5 from Open-Meteo, cached 15 minutes at the edge.
 
 ## Contact

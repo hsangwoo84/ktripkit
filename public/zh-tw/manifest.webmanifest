@@ -36,6 +36,10 @@
   ],
   "shortcuts": [
     {
+      "name": "緊急電話與藥局",
+      "url": "/zh-tw/tools/emergency/"
+    },
+    {
       "name": "計程車卡與車資",
       "url": "/zh-tw/tools/taxi-card/"
     },

@@ -148,6 +148,7 @@ def diet_card(C: dict) -> str:
     <p class="card-foot">감사합니다 · {escape(ui['card_footer'])}</p>
     <div class="card-actions">
       <button class="btn btn-light" type="button" id="dc-close">{escape(ui['hide'])}</button>
+      <button class="btn btn-light" type="button" id="dc-card-speak">{escape(ui['speak'])}</button>
       <button class="btn btn-light" type="button" id="dc-card-copy">{escape(ui['copy'])}</button>
       <button class="btn btn-light" type="button" id="dc-card-share">{escape(ui['share'])}</button>
     </div>
@@ -257,6 +258,8 @@ def build_widget(slug: str, C: dict, lang: str) -> str:
         return concert_venues(C, lang)
     if slug == "diet-card":
         return diet_card(C)
+    if slug == "emergency":
+        return emergency(C)
     if slug == "tax-refund":
         return tax_refund(C)
     if slug == "transit-card":
@@ -266,6 +269,97 @@ def build_widget(slug: str, C: dict, lang: str) -> str:
     if slug == "live-korea":
         return live_korea(C)
     raise KeyError(slug)
+
+
+def emergency(C: dict) -> str:
+    """Four numbers to call, three map searches, and twelve Korean cards.
+
+    Nothing here needs a network call: the numbers are tel: links, the maps open
+    Naver Map (and the government E-gen page), and the Korean sentences ship
+    inside the page, so the whole tool works offline once it has been opened.
+    """
+    ui = C["tools"]["emergency"]["ui"]
+    # 119 / 112 / 1330 / 1345 in call order, each a real dialler link
+    calls = []
+    for n in data.EMERGENCY_NUMBERS:
+        info = ui["numbers"][n["id"]]
+        calls.append(
+            f'<a class="emg-call" href="tel:{escape(n["tel"])}">'
+            f'<span class="emg-call-num">{escape(n["id"])}</span>'
+            f'<span class="emg-call-lbl">{escape(info["label"])}</span>'
+            f'<span class="emg-call-note">{escape(info["note"])}</span></a>')
+
+    def maps(href: str, label: str, icon: str, extra: str = "") -> str:
+        return (f'<a class="emg-map{extra}" href="{escape(href)}" target="_blank" rel="noopener">'
+                f'<span class="emg-map-ico" aria-hidden="true">{icon}</span>'
+                f'<span class="emg-map-lbl">{escape(label)}</span></a>')
+
+    naver = '<svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>'
+    cross = '<svg viewBox="0 0 24 24"><path d="M12 5v14"/><path d="M5 12h14"/></svg>'
+    map_row = (
+        maps("https://map.naver.com/p/search/%EC%95%BD%EA%B5%AD", ui["map_pharmacy"], naver)
+        + maps("https://map.naver.com/p/search/%EC%8B%AC%EC%95%BC%EC%95%BD%EA%B5%AD", ui["map_night"], naver)
+        + maps("https://map.naver.com/p/search/%EC%9D%91%EA%B8%89%EC%8B%A4", ui["map_er"], cross)
+        + maps("https://www.e-gen.or.kr/egen/search_emergency_room.do", ui["map_egen"], cross, " emg-map-alt"))
+
+    payload = [{"key": ln["key"], "group": ln["group"], "ko": ln["ko"],
+                "label": ui["lines"][ln["key"]]} for ln in data.EMERGENCY_LINES]
+
+    def chips(group: str) -> str:
+        return "".join(
+            f'<button class="emg-chip" type="button" data-line="{p["key"]}">'
+            f'<span class="emg-chip-lbl">{escape(p["label"])}</span></button>'
+            for p in payload if p["group"] == group)
+
+    return f"""
+<div class="widget emg" data-widget="emergency" id="tool-emg">
+  <section class="emg-sec" aria-label="{escape(ui['call_head'])}">
+    <p class="emg-h">{escape(ui['call_head'])}</p>
+    <div class="emg-calls">{''.join(calls)}</div>
+    <p class="tiny muted emg-note">{escape(ui['call_note'])}</p>
+    <p class="emg-sms"><b>{escape(ui['sms_head'])}</b> {escape(ui['sms_body'])}
+      <a href="https://www.119.go.kr/Center119/" target="_blank" rel="noopener">{escape(ui['sms_link'])} ↗</a></p>
+  </section>
+
+  <section class="emg-sec" aria-label="{escape(ui['map_head'])}">
+    <p class="emg-h">{escape(ui['map_head'])}</p>
+    <div class="emg-maps">{map_row}</div>
+    <p class="tiny muted emg-note">{escape(ui['map_note'])}</p>
+  </section>
+
+  <section class="emg-sec emg-show" aria-label="{escape(ui['show_head'])}">
+    <p class="emg-h">{escape(ui['show_head'])}</p>
+    <p class="emg-sub">{escape(ui['show_sub'])}</p>
+    <p class="chk-head">{escape(ui['group_pharmacy'])}</p>
+    <div class="emg-chips">{chips('pharmacy')}</div>
+    <p class="chk-head">{escape(ui['group_help'])}</p>
+    <div class="emg-chips">{chips('help')}</div>
+    <label class="field emg-hotel">
+      <span class="flabel">{escape(ui['hotel_label'])}</span>
+      <input id="emg-hotel" type="text" maxlength="60" autocomplete="off" placeholder="{escape(ui['hotel_ph'])}">
+      <span class="tiny muted">{escape(ui['hotel_note'])}</span>
+    </label>
+    <p class="tiny muted emg-note">{escape(ui['pharm_note'])}<br>{escape(ui['conv_note'])}</p>
+  </section>
+</div>
+<div class="card-overlay emg-overlay" id="emg-overlay" hidden>
+  <div class="card-screen emg-screen" role="dialog" aria-modal="true" aria-labelledby="emg-card-title">
+    <p class="card-kicker" id="emg-card-title">{escape(ui['card_title'])}</p>
+    <p class="card-sub">{escape(ui['card_sub'])}</p>
+    <p class="emg-card-label" id="emg-label"></p>
+    <p class="emg-card-ko" id="emg-ko" lang="ko"></p>
+    <p class="emg-card-hotel" id="emg-hotel-line" lang="ko" hidden></p>
+    <p class="card-foot" id="emg-foot" lang="ko">{escape(data.EMERGENCY_FOOTER_KO)}</p>
+    <div class="card-actions">
+      <button class="btn btn-light" type="button" id="emg-close">{escape(ui['close'])}</button>
+      <button class="btn btn-light" type="button" id="emg-speak">{escape(ui['speak'])}</button>
+      <button class="btn btn-light" type="button" id="emg-card-copy">{escape(ui['copy'])}</button>
+      <button class="btn btn-light" type="button" id="emg-share">{escape(ui['share'])}</button>
+    </div>
+  </div>
+</div>
+<script type="application/json" id="emg-data">{_j({"lines": payload, "hotel": data.EMERGENCY_HOTEL_KO, "foot": data.EMERGENCY_FOOTER_KO})}</script>
+"""
 
 
 def airport_transfer(C: dict) -> str:

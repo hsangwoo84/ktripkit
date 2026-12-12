@@ -280,6 +280,8 @@ C = {
                 "share": "Share",
                 "empty": "Pick at least one item above.",
                 "count": "{n} selected",
+                "speak": "Play in Korean",
+                "speak_fail": "This browser cannot play Korean audio",
                 "card_title": "Please read this",
                 "card_sub": "I cannot eat the following",
                 "card_footer": "감사합니다 · Thank you",

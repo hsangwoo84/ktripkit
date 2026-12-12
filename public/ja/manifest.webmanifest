@@ -36,6 +36,10 @@
   ],
   "shortcuts": [
     {
+      "name": "救急電話と薬局",
+      "url": "/ja/tools/emergency/"
+    },
+    {
       "name": "タクシーカード・運賃",
       "url": "/ja/tools/taxi-card/"
     },

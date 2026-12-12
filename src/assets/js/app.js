@@ -71,8 +71,32 @@
     return url.toString();
   }
 
+  /* Speak a Korean sentence with the device's own voice (cards, phrases).
+     Returns false when the browser has no speech synthesis, so the caller can
+     hide the button instead of leaving a dead control. */
+  function speak(text, langCode) {
+    if (!('speechSynthesis' in window) || !window.SpeechSynthesisUtterance) return false;
+    var code = langCode || 'ko-KR';
+    try {
+      var u = new SpeechSynthesisUtterance(String(text));
+      u.lang = code;
+      u.rate = 0.92;
+      u.pitch = 1;
+      var voices = window.speechSynthesis.getVoices() || [];
+      var want = code.slice(0, 2).toLowerCase();
+      for (var i = 0; i < voices.length; i++) {
+        if ((voices[i].lang || '').toLowerCase().indexOf(want) === 0) { u.voice = voices[i]; break; }
+      }
+      window.speechSynthesis.cancel();
+      window.speechSynthesis.speak(u);
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
+
   window.KTK = {
-    lang: lang, locale: locale, t: COMMON, copy: copy, toast: toast,
+    lang: lang, locale: locale, t: COMMON, copy: copy, toast: toast, speak: speak,
     share: shareOrCopy, fmtWon: fmtWon, setQuery: setQuery,
     nf: function (n, d) { return new Intl.NumberFormat(locale, d ? { maximumFractionDigits: d } : undefined).format(n); }
   };

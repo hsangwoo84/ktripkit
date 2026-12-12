@@ -36,6 +36,10 @@
   ],
   "shortcuts": [
     {
+      "name": "Emergency & pharmacy",
+      "url": "/en/tools/emergency/"
+    },
+    {
       "name": "Taxi card & fare",
       "url": "/en/tools/taxi-card/"
     },
