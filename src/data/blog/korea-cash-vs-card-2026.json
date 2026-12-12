@@ -1,0 +1,523 @@
+{
+ "slug": "korea-cash-vs-card-2026",
+ "category": "money",
+ "publish": "2026-12-12",
+ "updated": "2026-12-12",
+ "order": 82,
+ "cta": [
+  "live-korea",
+  "transit-card"
+ ],
+ "langs": {
+  "en": {
+   "short": "₩29,590 for the day a card fails",
+   "kicker": "K-TripKit Blog · Money & refunds",
+   "h1": "Do you need cash in Korea? ₩29,590 for the day your card stops working",
+   "lead": "Korea runs on cards, and a foreign Visa or Mastercard works in most places. The exceptions are narrow and badly timed: a market stall, a taxi at midnight, a recharge machine. Add up those five moments and you get ₩29,590 — the cash float that makes them a small problem.",
+   "title": "Cash in Korea: how much to carry and where cards still fail",
+   "headline": "How much cash Korea actually needs, from five real moments",
+   "description": "Cards work almost everywhere in Korea, but a market stall, a midnight taxi or a recharge machine can want cash. Five items add up to ₩29,590, so ₩30,000 is the floor and ₩50,000 the comfortable float. Checked 12 Dec 2026.",
+   "summary": [
+    "Korea is a card country: terminals are everywhere, and a foreign Visa or Mastercard works in most shops, cafés, restaurants, taxis and on the subway.",
+    "The day a card fails costs ₩29,590 in cash — one airport train ride, a transit card, a meal, a coffee and a 5 km taxi at midnight — so carry ₩30,000 as the floor and ₩50,000 to stop thinking about it.",
+    "Recharge the transit card with cash at a machine or a convenience-store counter, keep small notes for markets and taxis, and never assume the taxi terminal will take your card."
+   ],
+   "keywords": [
+    "do i need cash in korea",
+    "korea card payment foreign card",
+    "how much cash to bring korea",
+    "korea atm foreign card",
+    "t-money recharge cash"
+   ],
+   "cover_alt": "A warm evening market alley in Seoul: paper money changing hands at a lantern-lit stall with a small card terminal beside the till",
+   "figure_alt": "Bar chart of the five cash items that add up to 29,590 won: 4,750 airport train, 3,000 transit card, 5,000 coffee, 6,500 meal, 10,340 for a 5 km taxi at midnight",
+   "figure_caption": "The five cash moments a card cannot cover, priced from published fares and shelf prices, checked 12 Dec 2026.",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "Airport train, T1",
+      "text": "₩4,750",
+      "value": 4750,
+      "note": "one ride"
+     },
+     {
+      "label": "Transit card",
+      "text": "₩3,000",
+      "value": 3000,
+      "note": "the card itself"
+     },
+     {
+      "label": "Coffee",
+      "text": "₩5,000",
+      "value": 5000,
+      "note": "one café"
+     },
+     {
+      "label": "Convenience meal",
+      "text": "₩6,500",
+      "value": 6500,
+      "note": "lunch or dinner"
+     },
+     {
+      "label": "5 km taxi at 23:30",
+      "text": "₩10,340",
+      "value": 10340,
+      "note": "40% night band",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "Do I need cash in Korea?",
+     "Not for most of a trip — cards work in shops, cafés, restaurants, malls, taxis and on the subway. Carry about ₩30,000 from the airport for the cases where a terminal is off, a stall is cash-only, or a recharge machine only takes notes."
+    ],
+    [
+     "How much cash should I bring for a week?",
+     "₩50,000 is enough for most people if you pay by card otherwise: it covers a taxi, a market meal, a coffee and a top-up with room left. Bring more if you plan to shop in traditional markets, where stalls often prefer notes."
+    ],
+    [
+     "Can I use a foreign card in a Korean taxi?",
+     "Usually yes, but it is the most common place to be refused. Offer the card first and keep enough cash for the ride — a 5 km trip at midnight is ₩10,340, so ₩20,000 covers a longer one."
+    ],
+    [
+     "Where do I get cash at the airport?",
+     "ATMs in the arrivals halls accept foreign cards and show the operator fee and the exchange rate on screen before you confirm. Currency exchange counters are beside them. A card-only ATM is rare; if one refuses, try the next machine rather than the same one twice."
+    ],
+    [
+     "Do I tip in Korea?",
+     "No. The price on the menu, the meter or the screen is the price, VAT included, and a tip is not expected in restaurants, taxis or cafés. Service charges appear only at some hotels and upscale restaurants, and they are printed on the bill."
+    ]
+   ],
+   "sources": [
+    [
+     "VisitKorea — practical travel information",
+     "https://english.visitkorea.or.kr/"
+    ],
+    [
+     "Bank of Korea — currency and payment information",
+     "https://www.bok.or.kr/eng/"
+    ],
+    [
+     "T-money — transit card information",
+     "https://www.tmoney.co.kr/"
+    ],
+    [
+     "Seoul Metropolitan Government — transport fares",
+     "https://www.seoul.go.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer</h2>\n<p>Korea is a card country. A foreign Visa or Mastercard works in shops, cafés, restaurants, department stores, most taxis and on the subway, and the terminal is usually handed to you without a word.</p>\n<p>What still wants cash is narrow: a market stall, a taxi whose terminal is off or refuses the card, a recharge machine that takes notes, and the small shops that simply prefer it. Price those moments and the answer is <strong>₩29,590</strong> — so <strong>₩30,000</strong> is the floor and <strong>₩50,000</strong> is the version where you stop thinking about it.</p>\n<p>The mistake is not carrying too little for a whole trip. It is carrying a single ₩50,000 note that no market stall can break at nine in the evening.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='five'>The five moments, priced</h2>\n<p>Each item below is one thing you might have to pay in cash, at the price the site's own data uses.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>Cash-only moments and their prices, from published fares and shelf prices, checked 12 Dec 2026</caption>\n<thead><tr><th scope='col'>Moment</th><th scope='col' class='num'>Cash</th><th scope='col'>Why the card fails</th></tr></thead>\n<tbody>\n<tr><td>Airport train from T1, one ride</td><td class='num'>₩4,750</td><td>machine or gate refuses the card</td></tr>\n<tr><td>Transit card purchase</td><td class='num'>₩3,000</td><td>sold at a counter or kiosk that wants notes</td></tr>\n<tr><td>One café coffee</td><td class='num'>₩5,000</td><td>small shop, offline terminal</td></tr>\n<tr><td>One convenience-store meal</td><td class='num'>₩6,500</td><td>kiosk asks for a Korean phone number</td></tr>\n<tr><td>A 5 km taxi at 23:30</td><td class='num'>₩10,340</td><td>driver's terminal refuses the card</td></tr>\n<tr><td><strong>Total</strong></td><td class='num'><strong>₩29,590</strong></td><td></td></tr>\n</tbody></table></div>\n<p class='tbl-note'>The taxi figure is the meter for 5 km in the 23:00–02:00 band, when the 40% night rate applies. In the afternoon the same ride is ₩7,400, which is why a daytime float can be smaller.</p>\n<p>Read the total as a worst case, not a daily budget: you will not hit all five in one day. But any one of them at the wrong hour turns into a negotiation you cannot win in a language you do not speak, and ₩30,000 in notes ends it.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='where'>Where the card works, and where it does not</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Card acceptance by place, from traveller reports and operator notices, checked 12 Dec 2026</caption>\n<thead><tr><th scope='col'>Place</th><th scope='col'>Foreign card</th><th scope='col'>Note</th></tr></thead>\n<tbody>\n<tr><td>Convenience stores (CU, GS25, 7-Eleven)</td><td>Yes</td><td>the most reliable terminal you will meet</td></tr>\n<tr><td>Cafés, restaurants, bakeries</td><td>Usually</td><td>small owner-run shops may be cash or local card only</td></tr>\n<tr><td>Department stores, malls, Olive Young</td><td>Yes</td><td>tax refund counters are here too</td></tr>\n<tr><td>Traditional markets (Gwangjang, Mangwon)</td><td>Often not</td><td>many stalls are cash only; some take a transfer, which you cannot send</td></tr>\n<tr><td>Taxi</td><td>Usually</td><td>the terminal can be off or refuse a foreign card</td></tr>\n<tr><td>Subway, bus, airport train</td><td>Yes, via transit card</td><td>single-ride machines take notes and coins</td></tr>\n<tr><td>Unmanned ordering kiosks</td><td>Sometimes</td><td>some ask for a Korean phone number to proceed</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>A refusal is not a rule about the country, it is a terminal and an owner. The same card that fails at one stall works at the next one.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='recharge'>Recharging the transit card</h2>\n<p>The transit card is the one thing you will top up repeatedly, so it is where cash earns its place. Station machines take notes; convenience-store counters take a card or cash and are open when the station office is not.</p>\n<p>Top-ups run from <strong>₩1,000</strong> in <strong>₩1,000</strong> steps up to <strong>₩90,000</strong> at a time, and the card can hold up to <strong>₩500,000</strong>. A single subway ride is <strong>₩1,550</strong> and a bus ride <strong>₩1,500</strong>, so ₩10,000 is about six rides — enough for a day of hopping and no more.</p>\n<p>Do not over-load it. The balance is refundable only through the app or a station office, with a fee, and a card with ₩40,000 left on it at the end of a trip is money you have to work to get back.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='atm'>Getting cash without paying twice</h2>\n<p>Airport arrivals halls have ATMs that take foreign cards, and every one of them shows the operator fee and the exchange rate on screen before you confirm — read that screen, because the rate is where the cost hides.</p>\n<p>Two habits save money. Withdraw once, in a larger amount, rather than four times in small amounts, because the fee is per withdrawal. And when a machine offers to charge you in your home currency, decline it and let your bank do the conversion; the machine's rate is the worse of the two.</p>\n<p>Exchanging notes at a counter is fine for a small amount and worse for a large one. If you arrive with dollars or yen, change only what you need for the first day and use an ATM after that.</p>\n{{CTA}}\n</section>"
+  },
+  "ja": {
+   "short": "カードが止まる日の29,590ウォン",
+   "kicker": "K-TripKit ブログ・決済・還付",
+   "h1": "韓国に現金は必要か、カードが使えない日の29,590ウォン",
+   "lead": "韓国はカード社会で、海外のVisa・Mastercardはほとんどの場所で通ります。例外は狭く、そして時間帯が悪い。市場の屋台、深夜のタクシー、チャージ機。その5つを足すと29,590ウォンになり、これがあれば小さな問題で済みます。",
+   "title": "韓国の現金、いくら持つかとカードが通らない場所",
+   "headline": "韓国に必要な現金を、実際の5場面から計算する",
+   "description": "韓国はカードがほぼ全滅で使えますが、市場の屋台・深夜のタクシー・チャージ機は現金が要ることがあります。5項目で29,590ウォン、最低3万ウォン、余裕を見るなら5万ウォンです。2026年12月12日確認。",
+   "summary": [
+    "韓国はカード社会で、海外のVisa・Mastercardは店・カフェ・食堂・タクシー・地下鉄のほとんどで使えます。",
+    "カードが止まる日は現金29,590ウォンで足ります。空港鉄道1回、交通カード、食事1回、コーヒー1杯、深夜0時台の5kmタクシー。最低3万ウォン、余裕を見るなら5万ウォンです。",
+    "交通カードは現金で券売機かコンビニでチャージし、市場とタクシー用に小額紙幣を分けて持ち、タクシーの端末を当てにしないでください。"
+   ],
+   "keywords": [
+    "韓国 現金 必要",
+    "韓国 海外カード 使える",
+    "韓国 現金 いくら",
+    "韓国 ATM 海外カード",
+    "T-money チャージ 現金"
+   ],
+   "cover_alt": "夕暮れのソウルの市場の路地、提灯の下で紙幣が交わされる屋台と、レジ横の小さなカード端末",
+   "figure_alt": "現金が必要な5項目の合計29,590ウォンの棒グラフ：空港鉄道4,750、交通カード3,000、コーヒー5,000、食事6,500、深夜5kmタクシー10,340",
+   "figure_caption": "カードで払えない5つの場面の金額（公表運賃・店頭価格、2026年12月12日確認）。",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "空港鉄道 T1",
+      "text": "4,750",
+      "value": 4750,
+      "note": "1回"
+     },
+     {
+      "label": "交通カード",
+      "text": "3,000",
+      "value": 3000,
+      "note": "カード本体"
+     },
+     {
+      "label": "コーヒー",
+      "text": "5,000",
+      "value": 5000,
+      "note": "カフェ1杯"
+     },
+     {
+      "label": "コンビニ食",
+      "text": "6,500",
+      "value": 6500,
+      "note": "昼か夜1食"
+     },
+     {
+      "label": "23:30の5kmタクシー",
+      "text": "10,340",
+      "value": 10340,
+      "note": "深夜40%",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "韓国に現金は必要ですか？",
+     "旅行の大部分では不要です。店・カフェ・食堂・モール・タクシー・地下鉄でカードが使えます。端末が止まっている、屋台が現金のみ、チャージ機が紙幣だけ、という場面のために空港で3万ウォンほど持っておいてください。"
+    ],
+    [
+     "1週間でいくら持てばいいですか？",
+     "ほかをカードで払うなら5万ウォンで足ります。タクシー・市場の食事・コーヒー・チャージをまかなって余りが出ます。在来市場で買い物をするなら多めに。"
+    ],
+    [
+     "韓国のタクシーで海カードは使えますか？",
+     "たいていは使えますが、断られる最多の場所です。まずカードを出し、現金も残してください。深夜の5kmは10,340ウォンなので2万ウォンあれば長めの乗車も足ります。"
+    ],
+    [
+     "空港で現金はどこで下ろしますか？",
+     "到着ホールのATMは海外カードに対応し、手数料と為替レートを確認前に画面に出します。隣に両替所もあります。1台が拒否しても同じ機械を繰り返さず、次の機械へ。"
+    ],
+    [
+     "チップは必要ですか？",
+     "不要です。メニュー・メーター・画面の金額が税込みの価格で、食堂・タクシー・カフェでチップは要りません。サービス料は一部のホテルと高級店だけで、請求書に印字されます。"
+    ]
+   ],
+   "sources": [
+    [
+     "VisitKorea — practical travel information",
+     "https://english.visitkorea.or.kr/"
+    ],
+    [
+     "Bank of Korea — currency and payment information",
+     "https://www.bok.or.kr/eng/"
+    ],
+    [
+     "T-money — transit card information",
+     "https://www.tmoney.co.kr/"
+    ],
+    [
+     "Seoul Metropolitan Government — transport fares",
+     "https://www.seoul.go.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>韓国はカード社会です。海外のVisa・Mastercardは店・カフェ・食堂・百貨店・ほとんどのタクシー・地下鉄で通り、端末はたいてい黙って差し出されます。</p>\n<p>現金が要る場面は狭いです。市場の屋台、端末が止まったタクシー、紙幣しか受け付けないチャージ機、そして現金を好む小さな店。その金額を足すと<strong>29,590ウォン</strong>になります。だから<strong>3万ウォン</strong>が下限、<strong>5万ウォン</strong>なら考えなくて済む額です。</p>\n<p>失敗は旅全体で足りないことではありません。夜9時に市場の屋台が崩せない5万ウォン札1枚だけを持つことです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='five'>5つの場面に値段をつける</h2>\n<p>以下は現金で払う可能性がある項目を、サイトのデータと同じ価格で並べたものです。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>現金が要る場面と金額（公表運賃・店頭価格、2026年12月12日確認）</caption>\n<thead><tr><th scope='col'>場面</th><th scope='col' class='num'>現金</th><th scope='col'>カードがだめな理由</th></tr></thead>\n<tbody>\n<tr><td>空港鉄道 T1 1回</td><td class='num'>4,750ウォン</td><td>券売機・改札がカードを拒否</td></tr>\n<tr><td>交通カードの購入</td><td class='num'>3,000ウォン</td><td>紙幣しか受けない窓口・券売機</td></tr>\n<tr><td>カフェ1杯</td><td class='num'>5,000ウォン</td><td>小さな店、オフラインの端末</td></tr>\n<tr><td>コンビニ1食</td><td class='num'>6,500ウォン</td><td>券売機が韓国の電話番号を要求</td></tr>\n<tr><td>23:30の5kmタクシー</td><td class='num'>10,340ウォン</td><td>運転手の端末がカードを拒否</td></tr>\n<tr><td><strong>合計</strong></td><td class='num'><strong>29,590ウォン</strong></td><td></td></tr>\n</tbody></table></div>\n<p class='tbl-note'>タクシーの金額は23:00〜02:00の深夜40%がかかる時間帯の5kmのメーターです。昼なら同じ乗車が7,400ウォンなので、日中だけならもっと少なく済みます。</p>\n<p>合計は1日の予算ではなく最悪の場合として読んでください。5つ全部が同じ日に来ることはありません。ただ、どれか1つが妙な時間に来ると、話せない言語で勝てない交渉になります。紙幣で3万ウォンあればそれで終わります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='where'>カードが通る場所、通らない場所</h2>\n<div class='table-wrap'><table class='data'>\n<caption>場所別のカード可否（旅行者の報告と事業者の案内、2026年12月12日確認）</caption>\n<thead><tr><th scope='col'>場所</th><th scope='col'>海外カード</th><th scope='col'>メモ</th></tr></thead>\n<tbody>\n<tr><td>コンビニ（CU・GS25・セブンイレブン）</td><td>可</td><td>もっとも確実な端末</td></tr>\n<tr><td>カフェ・食堂・パン屋</td><td>たいてい可</td><td>個人経営の小店は現金か韓国カードのみのことがある</td></tr>\n<tr><td>百貨店・モール・オリーブヤング</td><td>可</td><td>還付カウンターもここにある</td></tr>\n<tr><td>在来市場（広蔵市場・望遠市場）</td><td>多くは不可</td><td>現金のみの屋台が多い。送金はできない</td></tr>\n<tr><td>タクシー</td><td>たいてい可</td><td>端末が止まる、海外カードを拒否することがある</td></tr>\n<tr><td>地下鉄・バス・空港鉄道</td><td>交通カードで可</td><td>1回券の券売機は紙幣・硬貨</td></tr>\n<tr><td>無人注文機</td><td>場合による</td><td>韓国の電話番号を求められることがある</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>拒否は国のルールではなく、端末と店主の問題です。ある屋台で通らなかったカードが、次の屋台では通ります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='recharge'>交通カードのチャージ</h2>\n<p>繰り返しチャージするのは交通カードなので、現金の出番はここです。駅の券売機は紙幣を受け付け、コンビニのレジはカードでも現金でもチャージでき、駅の窓口が閉まった時間も開いています。</p>\n<p>チャージは<strong>1,000ウォン</strong>から<strong>1,000ウォン</strong>単位で<strong>90,000ウォン</strong>まで、カードの残額上限は<strong>500,000ウォン</strong>です。地下鉄1回<strong>1,550ウォン</strong>、バス1回<strong>1,500ウォン</strong>なので、1万ウォンで約6回。1日乗り回すには足りて、それ以上ではありません。</p>\n<p>入れすぎないでください。残額の払い戻しはアプリか駅窓口で手数料がかかり、旅の終わりに4万ウォン残ったカードは、取り戻す手間のあるお金になります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='atm'>二重に払わずに現金を下ろす</h2>\n<p>空港の到着ホールのATMは海外カードに対応し、手数料と為替レートを確認前に画面に表示します。その画面を読んでください。コストはレートに隠れています。</p>\n<p>節約の習慣は2つ。小額を4回ではなく、一度にまとめて下ろす（手数料は1回ごと）。そして「自国通貨で請求しますか」と聞かれたら断り、銀行に換算させること。機械のレートのほうが不利です。</p>\n<p>窓口での両替は少額なら問題なく、多額なら不利です。ドルや円で着いたなら、初日に必要な分だけ両替し、あとはATMを使ってください。</p>\n{{CTA}}\n</section>"
+  },
+  "zh-tw": {
+   "short": "卡片失效那天的 29,590 韓元",
+   "kicker": "K-TripKit 部落格・付款・退稅",
+   "h1": "韓國需要現金嗎？卡片失效那天的 29,590 韓元",
+   "lead": "韓國是卡片社會，海外 Visa、Mastercard 在大多數地方都能刷。例外很少，但時間點很糟：市場攤位、深夜計程車、加值機。把這五個場景加起來是 29,590 韓元，帶著它，這些都只是小問題。",
+   "title": "韓國現金：帶多少，以及卡片還是會失效的地方",
+   "headline": "用五個真實場景算出韓國到底要帶多少現金",
+   "description": "韓國幾乎到處能刷卡，但市場攤位、深夜計程車、加值機仍可能要現金。五個項目合計 29,590 韓元，最低 3 萬韓元，想安心就帶 5 萬韓元。2026年12月12日確認。",
+   "summary": [
+    "韓國是卡片社會，海外 Visa、Mastercard 在商店、咖啡店、餐廳、計程車與地鐵大多可用。",
+    "卡片失效那天需要現金 29,590 韓元——一趟機場鐵道、一張交通卡、一餐、一杯咖啡、深夜 5 公里計程車——最低帶 3 萬韓元，5 萬韓元則不必再想。",
+    "交通卡用現金在機台或便利商店加值，市場與計程車留小鈔，也別假設計程車的刷卡機一定收你的卡。"
+   ],
+   "keywords": [
+    "韓國 需要現金嗎",
+    "韓國 海外信用卡",
+    "韓國 現金 帶多少",
+    "韓國 ATM 海外卡",
+    "T-money 加值 現金"
+   ],
+   "cover_alt": "黃昏的首爾市場巷弄，燈籠下的攤位正在收付紙鈔，收銀機旁放著小小的刷卡機",
+   "figure_alt": "需要現金的五個項目合計 29,590 韓元的長條圖：機場鐵道 4,750、交通卡 3,000、咖啡 5,000、一餐 6,500、深夜 5 公里計程車 10,340",
+   "figure_caption": "卡片付不了的五個場景（依公告票價與店頭價格，2026年12月12日確認）。",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "機場鐵道 T1",
+      "text": "4,750",
+      "value": 4750,
+      "note": "單程"
+     },
+     {
+      "label": "交通卡",
+      "text": "3,000",
+      "value": 3000,
+      "note": "卡片本身"
+     },
+     {
+      "label": "咖啡",
+      "text": "5,000",
+      "value": 5000,
+      "note": "一杯"
+     },
+     {
+      "label": "便利商店一餐",
+      "text": "6,500",
+      "value": 6500,
+      "note": "午或晚餐"
+     },
+     {
+      "label": "23:30 的 5 公里計程車",
+      "text": "10,340",
+      "value": 10340,
+      "note": "深夜 40%",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "韓國需要現金嗎？",
+     "大部分行程不需要。商店、咖啡店、餐廳、百貨、計程車、地鐵都能刷卡。請在機場準備約 3 萬韓元，應付刷卡機故障、只收現金的攤位、只吃紙鈔的加值機。"
+    ],
+    [
+     "一週要帶多少現金？",
+     "其餘都刷卡的話，5 萬韓元足夠：計程車、市場一餐、咖啡、加值都涵蓋還有剩。若要在傳統市場買東西，多帶一些，因為攤位常偏好紙鈔。"
+    ],
+    [
+     "韓國計程車能用海外卡嗎？",
+     "通常可以，但也是最常被拒的地方。先給卡，同時留足夠現金：深夜 5 公里是 10,340 韓元，2 萬韓元能應付更長的车程。"
+    ],
+    [
+     "機場哪裡可以領現金？",
+     "入境大廳的 ATM 可用海外卡，確認前會顯示手續費與匯率。旁邊也有兌換櫃檯。一台拒絕就換下一台，不要對同一台重試。"
+    ],
+    [
+     "韓國要給小費嗎？",
+     "不用。菜單、跳表、螢幕上的金額就是含稅價格，餐廳、計程車、咖啡店都不給小費。服務費只出現在部分飯店與高級餐廳，且會印在帳單上。"
+    ]
+   ],
+   "sources": [
+    [
+     "VisitKorea — practical travel information",
+     "https://english.visitkorea.or.kr/"
+    ],
+    [
+     "Bank of Korea — currency and payment information",
+     "https://www.bok.or.kr/eng/"
+    ],
+    [
+     "T-money — transit card information",
+     "https://www.tmoney.co.kr/"
+    ],
+    [
+     "Seoul Metropolitan Government — transport fares",
+     "https://www.seoul.go.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>韓國是卡片社會。海外 Visa、Mastercard 在商店、咖啡店、餐廳、百貨公司、多數計程車與地鐵都能用，店員通常一句話不說就把刷卡機遞過來。</p>\n<p>仍要現金的地方很少：市場攤位、刷卡機故障或拒收的計程車、只吃紙鈔的加值機，以及單純偏好現金的小店。把這些場景定價後是<strong>29,590 韓元</strong>，所以<strong>3 萬韓元</strong>是下限，<strong>5 萬韓元</strong>是不必再想的版本。</p>\n<p>真正的錯誤不是整趟帶太少，而是只帶一張晚上九點市場攤位找不開的 5 萬韓元紙鈔。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='five'>五個場景，各自多少錢</h2>\n<p>以下是可能需要用現金支付的項目，價格與本站資料一致。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>需要現金的場景與金額（依公告票價與店頭價格，2026年12月12日確認）</caption>\n<thead><tr><th scope='col'>場景</th><th scope='col' class='num'>現金</th><th scope='col'>卡片為何失效</th></tr></thead>\n<tbody>\n<tr><td>機場鐵道 T1 單程</td><td class='num'>4,750 韓元</td><td>售票機或閘門拒收</td></tr>\n<tr><td>購買交通卡</td><td class='num'>3,000 韓元</td><td>櫃檯或機台只收紙鈔</td></tr>\n<tr><td>一杯咖啡</td><td class='num'>5,000 韓元</td><td>小店、離線刷卡機</td></tr>\n<tr><td>便利商店一餐</td><td class='num'>6,500 韓元</td><td>點餐機要求韓國手機號碼</td></tr>\n<tr><td>23:30 的 5 公里計程車</td><td class='num'>10,340 韓元</td><td>司機的刷卡機拒收</td></tr>\n<tr><td><strong>合計</strong></td><td class='num'><strong>29,590 韓元</strong></td><td></td></tr>\n</tbody></table></div>\n<p class='tbl-note'>計程車金額是 23:00–02:00 深夜 40% 時段、5 公里的跳表。白天同一趟是 7,400 韓元，所以只跑白天可以帶更少。</p>\n<p>這個合計要當成最壞情況，不是每日預算：五個不會在同一天發生。但任何一個發生在奇怪的時刻，就會變成一場用你不會的語言、贏不了的協商，而 3 萬韓元紙鈔可以結束它。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='where'>卡片能用與不能用的地方</h2>\n<div class='table-wrap'><table class='data'>\n<caption>各場所的刷卡情況（旅客回報與業者公告，2026年12月12日確認）</caption>\n<thead><tr><th scope='col'>場所</th><th scope='col'>海外卡</th><th scope='col'>備註</th></tr></thead>\n<tbody>\n<tr><td>便利商店（CU、GS25、7-Eleven）</td><td>可</td><td>最可靠的刷卡機</td></tr>\n<tr><td>咖啡店、餐廳、麵包店</td><td>大多可</td><td>小型自營店可能只收現金或韓國卡</td></tr>\n<tr><td>百貨公司、商場、Olive Young</td><td>可</td><td>退稅櫃檯也在這裡</td></tr>\n<tr><td>傳統市場（廣藏、望遠）</td><td>常不可</td><td>許多攤位只收現金，轉帳你做不到</td></tr>\n<tr><td>計程車</td><td>大多可</td><td>刷卡機可能沒開或拒收海外卡</td></tr>\n<tr><td>地鐵、公車、機場鐵道</td><td>可用交通卡</td><td>單程售票機收紙鈔與硬幣</td></tr>\n<tr><td>無人點餐機</td><td>不一定</td><td>有些要求韓國手機號碼</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>被拒不是國家的規則，而是刷卡機與店主的問題。在這個攤位刷不過的卡，下一個攤位就過了。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='recharge'>交通卡加值</h2>\n<p>最常重複加值的是交通卡，現金在這裡最有價值。車站機台收紙鈔，便利商店櫃檯可用卡片或現金，而且車站窗口關了它還開著。</p>\n<p>加值從<strong>1,000 韓元</strong>起、以<strong>1,000 韓元</strong>為單位、單次最高<strong>90,000 韓元</strong>，卡片餘額上限<strong>500,000 韓元</strong>。地鐵單程<strong>1,550 韓元</strong>、公車<strong>1,500 韓元</strong>，所以 1 萬韓元約六趟，夠一天跑來跑去，但也就這樣。</p>\n<p>不要加太多。餘額只能透過 App 或車站窗口退，且要手續費；旅行結束時卡片剩 4 萬韓元，就是需要花力氣才拿得回來的錢。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='atm'>領現金不要付兩次</h2>\n<p>機場入境大廳的 ATM 接受海外卡，確認前會顯示手續費與匯率。請讀那個畫面，成本藏在匯率裡。</p>\n<p>兩個省錢習慣。一次領較大金額，而不是分四次領小額，因為手續費按次收。還有當機器問要不要用「本國貨幣」計價時，選不要，讓你的銀行換算；機器的匯率比較差。</p>\n<p>櫃檯換鈔小額可以、大額不利。若帶著美元或日圓抵達，只換第一天需要的量，之後用 ATM。</p>\n{{CTA}}\n</section>"
+  },
+  "zh-cn": {
+   "short": "卡片失效那天的 29,590 韩元",
+   "kicker": "K-TripKit 博客・支付・退税",
+   "h1": "韩国需要现金吗？卡片失效那天的 29,590 韩元",
+   "lead": "韩国是卡片社会，海外 Visa、Mastercard 在大多数地方都能刷。例外很少，但时间点很糟：市场摊位、深夜出租车、充值机。把这五个场景加起来是 29,590 韩元，带着它，这些都只是小问题。",
+   "title": "韩国现金：带多少，以及卡片还是会失效的地方",
+   "headline": "用五个真实场景算出韩国到底要带多少现金",
+   "description": "韩国几乎到处能刷卡，但市场摊位、深夜出租车、充值机仍可能要现金。五个项目合计 29,590 韩元，最低 3 万韩元，想安心就带 5 万韩元。2026年12月12日确认。",
+   "summary": [
+    "韩国是卡片社会，海外 Visa、Mastercard 在商店、咖啡店、餐厅、出租车与地铁大多可用。",
+    "卡片失效那天需要现金 29,590 韩元——一趟机场铁道、一张交通卡、一餐、一杯咖啡、深夜 5 公里出租车——最低带 3 万韩元，5 万韩元则不必再想。",
+    "交通卡用现金在机台或便利店充值，市场与出租车留小钞，也别假设计程车的刷卡机一定收你的卡。"
+   ],
+   "keywords": [
+    "韩国 需要现金吗",
+    "韩国 海外信用卡",
+    "韩国 现金 带多少",
+    "韩国 ATM 海外卡",
+    "T-money 充值 现金"
+   ],
+   "cover_alt": "黄昏的首尔市场巷子，灯笼下的摊位正在收付纸钞，收银机旁放着小小的刷卡机",
+   "figure_alt": "需要现金的五个项目合计 29,590 韩元的条形图：机场铁道 4,750、交通卡 3,000、咖啡 5,000、一餐 6,500、深夜 5 公里出租车 10,340",
+   "figure_caption": "卡片付不了的五场景（按公告票价与店头价格，2026年12月12日确认）。",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "机场铁道 T1",
+      "text": "4,750",
+      "value": 4750,
+      "note": "单程"
+     },
+     {
+      "label": "交通卡",
+      "text": "3,000",
+      "value": 3000,
+      "note": "卡片本身"
+     },
+     {
+      "label": "咖啡",
+      "text": "5,000",
+      "value": 5000,
+      "note": "一杯"
+     },
+     {
+      "label": "便利店一餐",
+      "text": "6,500",
+      "value": 6500,
+      "note": "午或晚餐"
+     },
+     {
+      "label": "23:30 的 5 公里出租车",
+      "text": "10,340",
+      "value": 10340,
+      "note": "深夜 40%",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "韩国需要现金吗？",
+     "大部分行程不需要。商店、咖啡店、餐厅、百货、出租车、地铁都能刷卡。请在机场准备约 3 万韩元，应付刷卡机故障、只收现金的摊位、只吃纸钞的充值机。"
+    ],
+    [
+     "一周要带多少现金？",
+     "其余都刷卡的话，5 万韩元足够：出租车、市场一餐、咖啡、充值都涵盖还有余。若要在传统市场买东西，多带一些，因为摊位常偏好纸钞。"
+    ],
+    [
+     "韩国出租车能用海外卡吗？",
+     "通常可以，但也是最常被拒的地方。先给卡，同时留足够现金：深夜 5 公里是 10,340 韩元，2 万韩元能应付更长的车程。"
+    ],
+    [
+     "机场哪里可以取现金？",
+     "入境大厅的 ATM 可用海外卡，确认前会显示手续费与汇率。旁边也有兑换柜台。一台拒绝就换下一台，不要对同一台重试。"
+    ],
+    [
+     "韩国要给小费吗？",
+     "不用。菜单、跳表、屏幕上的金额就是含税价格，餐厅、出租车、咖啡店都不给小费。服务费只出现在部分酒店与高级餐厅，且会印在账单上。"
+    ]
+   ],
+   "sources": [
+    [
+     "VisitKorea — practical travel information",
+     "https://english.visitkorea.or.kr/"
+    ],
+    [
+     "Bank of Korea — currency and payment information",
+     "https://www.bok.or.kr/eng/"
+    ],
+    [
+     "T-money — transit card information",
+     "https://www.tmoney.co.kr/"
+    ],
+    [
+     "Seoul Metropolitan Government — transport fares",
+     "https://www.seoul.go.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>结论</h2>\n<p>韩国是卡片社会。海外 Visa、Mastercard 在商店、咖啡店、餐厅、百货公司、多数出租车与地铁都能用，店员通常一句话不说就把刷卡机递过来。</p>\n<p>仍要现金的地方很少：市场摊位、刷卡机故障或拒收的出租车、只吃纸钞的充值机，以及单纯偏好现金的小店。把这些场景定价后是<strong>29,590 韩元</strong>，所以<strong>3 万韩元</strong>是下限，<strong>5 万韩元</strong>是不必再想的版本。</p>\n<p>真正的错误不是整趟带太少，而是只带一张晚上九点市场摊位找不开的 5 万韩元纸钞。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='five'>五个场景，各自多少钱</h2>\n<p>以下是可能需要用现金支付的项目，价格与本站数据一致。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>需要现金的场景与金额（按公告票价与店头价格，2026年12月12日确认）</caption>\n<thead><tr><th scope='col'>场景</th><th scope='col' class='num'>现金</th><th scope='col'>卡片为何失效</th></tr></thead>\n<tbody>\n<tr><td>机场铁道 T1 单程</td><td class='num'>4,750 韩元</td><td>售票机或闸门拒收</td></tr>\n<tr><td>购买交通卡</td><td class='num'>3,000 韩元</td><td>柜台或机台只收纸钞</td></tr>\n<tr><td>一杯咖啡</td><td class='num'>5,000 韩元</td><td>小店、离线刷卡机</td></tr>\n<tr><td>便利店一餐</td><td class='num'>6,500 韩元</td><td>点餐机要求韩国手机号</td></tr>\n<tr><td>23:30 的 5 公里出租车</td><td class='num'>10,340 韩元</td><td>司机的刷卡机拒收</td></tr>\n<tr><td><strong>合计</strong></td><td class='num'><strong>29,590 韩元</strong></td><td></td></tr>\n</tbody></table></div>\n<p class='tbl-note'>出租车金额是 23:00–02:00 深夜 40% 时段、5 公里的跳表。白天同一趟是 7,400 韩元，所以只跑白天可以带更少。</p>\n<p>这个合计要当成最坏情况，不是每日预算：五个不会在同一天发生。但任何一个发生在奇怪的时刻，就会变成一场用你不会的语言、赢不了的协商，而 3 万韩元纸钞可以结束它。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='where'>卡片能用与不能用的地方</h2>\n<div class='table-wrap'><table class='data'>\n<caption>各场所的刷卡情况（旅客反馈与业者公告，2026年12月12日确认）</caption>\n<thead><tr><th scope='col'>场所</th><th scope='col'>海外卡</th><th scope='col'>备注</th></tr></thead>\n<tbody>\n<tr><td>便利店（CU、GS25、7-Eleven）</td><td>可</td><td>最可靠的刷卡机</td></tr>\n<tr><td>咖啡店、餐厅、面包店</td><td>大多可</td><td>小型自营店可能只收现金或韩国卡</td></tr>\n<tr><td>百货公司、商场、Olive Young</td><td>可</td><td>退税柜台也在这里</td></tr>\n<tr><td>传统市场（广藏、望远）</td><td>常不可</td><td>许多摊位只收现金，转账你做不到</td></tr>\n<tr><td>出租车</td><td>大多可</td><td>刷卡机可能没开或拒收海外卡</td></tr>\n<tr><td>地铁、公交、机场铁道</td><td>可用交通卡</td><td>单程售票机收纸钞与硬币</td></tr>\n<tr><td>无人点餐机</td><td>不一定</td><td>有些要求韩国手机号</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>被拒不是国家的规则，而是刷卡机与店主的问题。在这个摊位刷不过的卡，下一个摊位就过了。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='recharge'>交通卡充值</h2>\n<p>最常重复充值的是交通卡，现金在这里最有价值。车站机台收纸钞，便利店柜台可用卡片或现金，而且车站窗口关了它还开着。</p>\n<p>充值从<strong>1,000 韩元</strong>起、以<strong>1,000 韩元</strong>为单位、单次最高<strong>90,000 韩元</strong>，卡片余额上限<strong>500,000 韩元</strong>。地铁单程<strong>1,550 韩元</strong>、公交<strong>1,500 韩元</strong>，所以 1 万韩元约六趟，够一天跑来跑去，但也就这样。</p>\n<p>不要充太多。余额只能通过 App 或车站窗口退，且要手续费；旅行结束时卡片剩 4 万韩元，就是需要花力气才拿得回来的钱。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='atm'>取现金不要付两次</h2>\n<p>机场入境大厅的 ATM 接受海外卡，确认前会显示手续费与汇率。请读那个屏幕，成本藏在汇率里。</p>\n<p>两个省钱习惯。一次取较大金额，而不是分四次取小额，因为手续费按次收。还有当机器问要不要用“本国货币”计价时，选不要，让你的银行换算；机器的汇率比较差。</p>\n<p>柜台换钞小额可以、大额不利。若带着美元或日元抵达，只换第一天需要的量，之后用 ATM。</p>\n{{CTA}}\n</section>"
+  },
+  "ko": {
+   "short": "카드가 막힌 날 29,590원",
+   "kicker": "K-TripKit 블로그 · 결제·환급",
+   "h1": "한국에 현금이 필요할까, 카드가 막힌 날의 29,590원",
+   "lead": "한국은 카드 사회이고 해외 비자·마스터카드는 대부분의 가게에서 됩니다. 예외는 좁지만 시간대가 나쁩니다. 시장 노점, 자정의 택시, 충전기. 그 다섯 장면을 더하면 29,590원이 되고, 이 돈이 있으면 작은 문제로 끝납니다.",
+   "title": "한국 현금, 얼마를 챙기고 어디서 카드가 막히나",
+   "headline": "한국에 필요한 현금을 다섯 장면으로 계산하면",
+   "description": "한국은 거의 어디서나 카드가 되지만 시장 노점·심야 택시·충전기는 현금을 요구할 수 있습니다. 다섯 항목 합계 29,590원, 최소 3만 원, 넉넉히 5만 원이면 충분합니다. 2026년 12월 12일 확인.",
+   "summary": [
+    "한국은 카드 사회로, 해외 비자·마스터카드가 가게·카페·식당·택시·지하철 대부분에서 됩니다.",
+    "카드가 막힌 날 필요한 현금은 29,590원입니다. 공항철도 한 번, 교통카드, 한 끼, 커피 한 잔, 자정의 5km 택시. 최소 3만 원, 넉넉히 5만 원을 챙기세요.",
+    "교통카드는 현금으로 기기나 편의점에서 충전하고, 시장과 택시를 위해 소액권을 나눠 갖고, 택시 단말기를 믿지 마세요."
+   ],
+   "keywords": [
+    "한국 현금 필요",
+    "한국 해외카드 사용",
+    "한국 현금 얼마",
+    "한국 ATM 해외카드",
+    "티머니 충전 현금"
+   ],
+   "cover_alt": "해질녘 서울 시장 골목, 등불 아래 지폐가 오가는 노점과 계산대 옆 작은 카드 단말기",
+   "figure_alt": "현금이 필요한 다섯 항목 합계 29,590원 막대 차트: 공항철도 4,750, 교통카드 3,000, 커피 5,000, 한 끼 6,500, 자정 5km 택시 10,340",
+   "figure_caption": "카드로 낼 수 없는 다섯 장면의 금액(공표 요금·매장 가격, 2026년 12월 12일 확인).",
+   "figure": {
+    "unit": "원",
+    "bars": [
+     {
+      "label": "공항철도 T1",
+      "text": "4,750",
+      "value": 4750,
+      "note": "한 번"
+     },
+     {
+      "label": "교통카드",
+      "text": "3,000",
+      "value": 3000,
+      "note": "카드 자체"
+     },
+     {
+      "label": "커피",
+      "text": "5,000",
+      "value": 5000,
+      "note": "한 잔"
+     },
+     {
+      "label": "편의점 한 끼",
+      "text": "6,500",
+      "value": 6500,
+      "note": "점심이나 저녁"
+     },
+     {
+      "label": "23:30 5km 택시",
+      "text": "10,340",
+      "value": 10340,
+      "note": "심야 40%",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "한국에 현금이 필요한가요?",
+     "여행의 대부분은 필요 없습니다. 가게·카페·식당·쇼핑몰·택시·지하철에서 카드가 됩니다. 단말기가 꺼져 있는 경우, 현금만 받는 노점, 지폐만 받는 충전기를 위해 공항에서 3만 원 정도를 챙기세요."
+    ],
+    [
+     "일주일이면 현금을 얼마나 가져가야 하나요?",
+     "나머지를 카드로 낸다면 5만 원이면 충분합니다. 택시, 시장 한 끼, 커피, 충전을 해결하고도 남습니다. 전통시장에서 살 계획이면 조금 더 챙기세요. 노점은 지폐를 선호합니다."
+    ],
+    [
+     "한국 택시에서 해외 카드가 되나요?",
+     "대개 되지만 가장 자주 거절당하는 곳입니다. 카드를 먼저 내고 현금도 남겨 두세요. 자정의 5km가 10,340원이니 2만 원이면 더 긴 거리도 됩니다."
+    ],
+    [
+     "공항에서 현금은 어디서 찾나요?",
+     "입국장 ATM이 해외 카드를 받고, 확인 전에 수수료와 환율을 화면에 보여 줍니다. 옆에 환전소도 있습니다. 한 대가 거절하면 같은 기기를 반복하지 말고 다음 기기로 가세요."
+    ],
+    [
+     "팁을 줘야 하나요?",
+     "아니요. 메뉴·미터기·화면의 금액이 부가세 포함 가격이고 식당·택시·카페에서 팁은 없습니다. 서비스 요금은 일부 호텔과 고급 식당에만 있고 계산서에 인쇄됩니다."
+    ]
+   ],
+   "sources": [
+    [
+     "VisitKorea — practical travel information",
+     "https://english.visitkorea.or.kr/"
+    ],
+    [
+     "Bank of Korea — currency and payment information",
+     "https://www.bok.or.kr/eng/"
+    ],
+    [
+     "T-money — transit card information",
+     "https://www.tmoney.co.kr/"
+    ],
+    [
+     "Seoul Metropolitan Government — transport fares",
+     "https://www.seoul.go.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>결론</h2>\n<p>한국은 카드 사회입니다. 해외 비자·마스터카드가 가게, 카페, 식당, 백화점, 대부분의 택시와 지하철에서 되고, 단말기는 보통 말없이 건네집니다.</p>\n<p>현금이 필요한 곳은 좁습니다. 시장 노점, 단말기가 꺼졌거나 카드를 거절하는 택시, 지폐만 받는 충전기, 그리고 그냥 현금을 좋아하는 작은 가게. 이 장면들의 값을 더하면 <strong>29,590원</strong>입니다. 그래서 <strong>3만 원</strong>이 하한이고 <strong>5만 원</strong>이면 더 생각하지 않아도 되는 금액입니다.</p>\n<p>실수는 여행 전체에 돈이 모자라는 것이 아닙니다. 밤 아홉 시 시장 노점이 거슬러 줄 수 없는 5만 원짜리 한 장만 들고 있는 것입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='five'>다섯 장면에 값을 매기면</h2>\n<p>아래는 현금으로 낼 수 있는 항목을 사이트 데이터와 같은 가격으로 늘어놓은 것입니다.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>현금이 필요한 장면과 금액(공표 요금·매장 가격, 2026년 12월 12일 확인)</caption>\n<thead><tr><th scope='col'>장면</th><th scope='col' class='num'>현금</th><th scope='col'>카드가 막히는 이유</th></tr></thead>\n<tbody>\n<tr><td>공항철도 T1 한 번</td><td class='num'>4,750원</td><td>발권기·개찰구가 카드를 거절</td></tr>\n<tr><td>교통카드 구입</td><td class='num'>3,000원</td><td>지폐만 받는 창구·기기</td></tr>\n<tr><td>카페 커피 한 잔</td><td class='num'>5,000원</td><td>작은 가게, 오프라인 단말기</td></tr>\n<tr><td>편의점 한 끼</td><td class='num'>6,500원</td><td>주문 기기가 한국 휴대폰 번호를 요구</td></tr>\n<tr><td>23:30의 5km 택시</td><td class='num'>10,340원</td><td>기사 단말기가 카드를 거절</td></tr>\n<tr><td><strong>합계</strong></td><td class='num'><strong>29,590원</strong></td><td></td></tr>\n</tbody></table></div>\n<p class='tbl-note'>택시 금액은 23:00–02:00 심야 40%가 붙는 시간대의 5km 미터기입니다. 낮에는 같은 거리가 7,400원이라 daytime만 움직인다면 더 적게 챙겨도 됩니다.</p>\n<p>합계는 하루 예산이 아니라 최악의 경우로 읽으세요. 다섯 가지가 같은 날 겹치지는 않습니다. 다만 하나라도 이상한 시간에 걸리면 말이 통하지 않는 언어로 이길 수 없는 협상이 되고, 지폐 3만 원이면 그것으로 끝납니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='where'>카드가 되는 곳, 안 되는 곳</h2>\n<div class='table-wrap'><table class='data'>\n<caption>장소별 카드 사용(여행자 경험과 사업자 안내, 2026년 12월 12일 확인)</caption>\n<thead><tr><th scope='col'>장소</th><th scope='col'>해외 카드</th><th scope='col'>메모</th></tr></thead>\n<tbody>\n<tr><td>편의점(CU·GS25·세븐일레븐)</td><td>가능</td><td>가장 믿을 만한 단말기</td></tr>\n<tr><td>카페·식당·빵집</td><td>대개 가능</td><td>작은 자영업 가게는 현금이나 국내 카드만 받기도</td></tr>\n<tr><td>백화점·쇼핑몰·올리브영</td><td>가능</td><td>환급 창구도 여기에</td></tr>\n<tr><td>전통시장(광장·망원)</td><td>자주 안 됨</td><td>현금만 받는 노점이 많고 송금은 할 수 없음</td></tr>\n<tr><td>택시</td><td>대개 가능</td><td>단말기가 꺼졌거나 해외 카드를 거절할 수 있음</td></tr>\n<tr><td>지하철·버스·공항철도</td><td>교통카드로 가능</td><td>1회권 발권기는 지폐·동전</td></tr>\n<tr><td>무인 주문기</td><td>경우에 따라</td><td>한국 휴대폰 번호를 요구하는 기기가 있음</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>거절은 나라의 규칙이 아니라 단말기와 주인의 문제입니다. 한 노점에서 막힌 카드가 다음 노점에서는 됩니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='recharge'>교통카드 충전</h2>\n<p>반복해서 충전하는 것은 교통카드라서 현금이 쓸모 있는 곳이 여기입니다. 역 발권기는 지폐를 받고, 편의점 계산대는 카드도 현금도 되며, 역 창구가 닫힌 시간에도 열려 있습니다.</p>\n<p>충전은 <strong>1,000원</strong>부터 <strong>1,000원</strong> 단위로 한 번에 <strong>90,000원</strong>까지, 카드 잔액 상한은 <strong>500,000원</strong>입니다. 지하철 한 번이 <strong>1,550원</strong>, 버스 한 번이 <strong>1,500원</strong>이라 1만 원이면 여섯 번 정도입니다. 하루 종일 다니기에는 충분하고 그 이상은 아닙니다.</p>\n<p>너무 넣지 마세요. 잔액 환불은 앱이나 역 창구에서 수수료를 내야 하고, 여행 끝에 4만 원이 남은 카드는 되찾는 데 품이 드는 돈입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='atm'>현금을 두 번 내지 않고 찾는 법</h2>\n<p>공항 입국장 ATM은 해외 카드를 받고, 확인 전에 수수료와 환율을 화면에 보여 줍니다. 그 화면을 읽으세요. 비용은 환율에 숨어 있습니다.</p>\n<p>아끼는 습관 두 가지. 소액을 네 번 나눠 찾기보다 한 번에 크게 찾으세요. 수수료는 건당입니다. 그리고 기기가 자국 통화로 청구할지 물으면 거절하고 은행이 환산하게 두세요. 기기 환율이 더 불리합니다.</p>\n<p>창구 환전은 소액이면 괜찮고 큰돈이면 손해입니다. 달러나 엔으로 도착했다면 첫날 필요한 만큼만 바꾸고 그 뒤에는 ATM을 쓰세요.</p>\n{{CTA}}\n</section>"
+  }
+ }
+}

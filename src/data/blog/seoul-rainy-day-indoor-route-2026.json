@@ -1,0 +1,493 @@
+{
+ "slug": "seoul-rainy-day-indoor-route-2026",
+ "category": "course",
+ "publish": "2026-12-12",
+ "updated": "2026-12-12",
+ "order": 83,
+ "cta": [
+  "live-korea",
+  "transit-card"
+ ],
+ "langs": {
+  "en": {
+   "short": "Rain route: 6 hours, ₩6,200",
+   "kicker": "K-TripKit Blog · Routes & areas",
+   "h1": "A rainy day in Seoul: six hours indoors for ₩6,200 in fares",
+   "lead": "Four indoor stops — Myeongdong's beauty floors, the Dongdaemun malls, Seongsu's concept stores and COEX — fill 360 minutes between them, and every hop is one subway fare. The same route runs on a bad-air day, which is the other half of a Seoul winter.",
+   "title": "Seoul when it rains: a six-hour indoor route for ₩6,200",
+   "headline": "The rain plan: four indoor stops, 360 minutes, four fares",
+   "description": "Four indoor stops in Myeongdong, Dongdaemun, Seongsu and COEX take 360 minutes, three subway rides at ₩1,550 plus the ride home. The AirKorea PM2.5 line that turns a dry day into a rain day. Checked 12 Dec 2026.",
+   "summary": [
+    "Four indoor stops — Myeongdong's beauty stores, the Dongdaemun malls, Seongsu's concept stores and COEX — fill 360 minutes, and every hop is one ₩1,550 subway fare.",
+    "The route costs ₩6,200 in fares for the day including the ride home, and ₩17,700 with one convenience-store lunch and one coffee.",
+    "It also runs on a bad-air day: AirKorea classes a 24-hour average above 35 ㎍/㎥ as bad, and that is when a Seoul winter keeps you indoors without rain."
+   ],
+   "keywords": [
+    "seoul rainy day itinerary",
+    "seoul indoor things to do",
+    "myeongdong dongdaemun seongsu coex route",
+    "seoul pm2.5 bad air day",
+    "seoul subway fare"
+   ],
+   "cover_alt": "Rain on a hanok eave above a Seoul street at dusk, umbrellas and warm shop windows reflected in the wet pavement",
+   "figure_alt": "Bar chart of minutes spent at each indoor stop: Myeongdong 120, Dongdaemun 90, Seongsu 90, COEX 60 minutes",
+   "figure_caption": "Minutes per stop on the indoor route, from the site's shopping course, checked 12 Dec 2026.",
+   "figure": {
+    "unit": "min",
+    "bars": [
+     {
+      "label": "Myeongdong",
+      "text": "120 min",
+      "value": 120,
+      "note": "beauty stores"
+     },
+     {
+      "label": "Dongdaemun",
+      "text": "90 min",
+      "value": 90,
+      "note": "DDP and malls"
+     },
+     {
+      "label": "Seongsu",
+      "text": "90 min",
+      "value": 90,
+      "note": "concept stores"
+     },
+     {
+      "label": "COEX",
+      "text": "60 min",
+      "value": 60,
+      "note": "mall and exhibitions",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "What is there to do in Seoul when it rains?",
+     "Stay on one line and stay indoors: Myeongdong's beauty stores, the Dongdaemun malls around DDP, Seongsu's concept stores and COEX. Four stops, 360 minutes, ₩6,200 in subway fares including the ride home."
+    ],
+    [
+     "How much does the route cost?",
+     "₩4,650 for three hops at ₩1,550 each, plus ₩1,550 home — ₩6,200. With one convenience-store lunch at ₩6,500 and one coffee at ₩5,000 the day totals ₩17,700."
+    ],
+    [
+     "Why does the same route work for bad air?",
+     "AirKorea's daily average bands put 'bad' at 36 ㎍/㎥ and above (above 35). On those days the advice in Seoul is the same as on a wet day: skip the palace and the park, and move between buildings."
+    ],
+    [
+     "Which stop should I do last?",
+     "COEX: the mall, the exhibition halls and Samseong station share one complex, so the last hour is dry even if the rain gets heavier. It also runs latest of the four."
+    ],
+    [
+     "Do I need an umbrella?",
+     "Yes, and a small one: the walking between stops is short but the subway exits are wide. Convenience stores sell them at the door, and every station has a covered exit, so the route never leaves you in the open for long."
+    ]
+   ],
+   "sources": [
+    [
+     "AirKorea — particulate matter grades and readings",
+     "https://www.airkorea.or.kr/"
+    ],
+    [
+     "Seoul Metro — fares and line information",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "COEX — exhibition calendar and opening information",
+     "https://www.coex.co.kr/en/"
+    ],
+    [
+     "Visit Seoul — shopping districts",
+     "https://english.visitseoul.net/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer</h2>\n<p>When it rains in Seoul, the answer is not a museum queue — it is one subway line and four buildings. <strong>Myeongdong</strong> (120 minutes), the <strong>Dongdaemun</strong> malls around DDP (90), <strong>Seongsu</strong> (90) and <strong>COEX</strong> (60) fill <strong>360 minutes</strong>, which is a full wet day.</p>\n<p>The fares are <strong>₩1,550</strong> per hop. Three hops and the ride home make <strong>₩6,200</strong>, and a convenience-store lunch with a coffee brings the day to <strong>₩17,700</strong>.</p>\n<p>The same route is the answer to the other Seoul winter problem: air that AirKorea calls bad, from <strong>36 ㎍/㎥</strong> up. Rain or dust, you move between roofs and stay on Line 2.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>The four stops, in order</h2>\n<p>The order matters less than the line: Line 4 starts it, Line 2 carries the rest, and every stop is a building rather than an attraction.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>The indoor route, stop by stop, from the site's shopping course, checked 12 Dec 2026</caption>\n<thead><tr><th scope='col'>Stop</th><th scope='col'>Station · line</th><th scope='col' class='num'>Time</th><th scope='col'>What is indoors</th></tr></thead>\n<tbody>\n<tr><td>Myeongdong</td><td>Myeongdong · Line 4</td><td class='num'>120 min</td><td>beauty stores and the underground shopping arcade</td></tr>\n<tr><td>Dongdaemun</td><td>Dongdaemun History &amp; Culture Park · Line 2 · 4 · 5</td><td class='num'>90 min</td><td>DDP and the malls beside it</td></tr>\n<tr><td>Seongsu</td><td>Seongsu · Line 2</td><td class='num'>90 min</td><td>concept stores and cafés in converted workshops</td></tr>\n<tr><td>COEX</td><td>Samseong · Line 2</td><td class='num'>60 min</td><td>mall, aquarium, exhibition halls</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Minutes are the site's own course estimates for each stop, not travel time between them. The four add up to 360 minutes, or six hours.</p>\n<p>The walking inside the route is small. Myeongdong to Dongdaemun is two stops on Line 4; Dongdaemun to Seongsu is six stops on Line 2; Seongsu to Samseong is six more. You come up at each stop, walk into a building, and go back down — which is what a wet day needs.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>What it costs, in fares and food</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Cost of the rain route, from published fares and shelf prices, checked 12 Dec 2026</caption>\n<thead><tr><th scope='col'>Item</th><th scope='col' class='num'>Price</th><th scope='col'>Note</th></tr></thead>\n<tbody>\n<tr><td>Subway, three hops</td><td class='num'>₩4,650</td><td>3 × ₩1,550</td></tr>\n<tr><td>Subway home</td><td class='num'>₩1,550</td><td>one more ride</td></tr>\n<tr><td>Convenience-store lunch</td><td class='num'>₩6,500</td><td>eaten indoors</td></tr>\n<tr><td>One café coffee</td><td class='num'>₩5,000</td><td>the Seongsu stop</td></tr>\n<tr><td><strong>Day total</strong></td><td class='num'><strong>₩17,700</strong></td><td></td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Fares assume you leave the paid area at each stop, so each hop is a new fare. A transfer made inside the paid area within 30 minutes stays on one fare, which is why a pure subway ride across town can cost ₩1,550.</p>\n<p>Two people double the food and keep the fares the same, because a fare is per person; a taxi between two stops is <strong>₩4,800</strong> before the meter starts moving, so it is not worth it for two hops of four stops.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='air'>The other reason to stay indoors</h2>\n<p>A Seoul winter gives you two kinds of day that ruin a walking plan: rain, and air. AirKorea grades the 24-hour average, and the grades are published as bands.</p>\n<div class='table-wrap'><table class='data'>\n<caption>AirKorea fine-dust grades, 24-hour average, checked 12 Dec 2026</caption>\n<thead><tr><th scope='col'>Grade</th><th scope='col' class='num'>PM2.5</th><th scope='col'>What to do with the plan</th></tr></thead>\n<tbody>\n<tr><td>Good</td><td class='num'>0–15 ㎍/㎥</td><td>walk the palace and the park</td></tr>\n<tr><td>Moderate</td><td class='num'>16–35 ㎍/㎥</td><td>either plan works; take the mask</td></tr>\n<tr><td>Bad</td><td class='num'>36–75 ㎍/㎥</td><td>use this indoor route</td></tr>\n<tr><td>Very bad</td><td class='num'>76 ㎍/㎥ and up</td><td>indoors only, and skip the long walks</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Bands as published by AirKorea for the daily average; hourly readings move faster and can be worse than the daily figure. Check the reading for the district you are in, not for the city as a whole.</p>\n<p>On a bad day the route above works unchanged, with one adjustment: keep the Seongsu stop short, because it is the one with the most street between shops. The site's live tool shows the current reading and the weather side by side, which is enough to decide at breakfast.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last'>The last hour at COEX</h2>\n<p>COEX is the right last stop for a practical reason: the mall, the exhibition halls and Samseong station sit in one complex, so the final hour needs no umbrella at all.</p>\n<p>Its exhibition halls also run a show most weeks, which turns sixty minutes into something better than shopping. The December programme included the Seoul Illustration Fair on <strong>24–27 December</strong>; the calendar is on the operator's site and worth a look the night before.</p>\n<p>If the rain stops while you are there, you are one stop from Bongeunsa and the Han River, and Line 2 gets you anywhere in the city without going back through Myeongdong.</p>\n{{CTA}}\n</section>"
+  },
+  "ja": {
+   "short": "雨の日の6時間・6,200ウォン",
+   "kicker": "K-TripKit ブログ・コース・街",
+   "h1": "ソウルの雨の日、6時間を屋内で過ごして運賃6,200ウォン",
+   "lead": "明洞のコスメ、東大門のモール、聖水のセレクトショップ、COEX。4つの屋内スポットで360分が埋まり、移動はすべて地下鉄1回分です。同じコースは空気の悪い日にも使えます。ソウルの冬はその2つが交互に来ます。",
+   "title": "ソウルの雨の日、6,200ウォンで回る6時間の屋内コース",
+   "headline": "雨の日のプラン：屋内4か所、360分、運賃4回分",
+   "description": "明洞・東大門・聖水・COEXの屋内4か所で360分。地下鉄3回（各1,550ウォン）と帰りの1回で6,200ウォン。空気の悪い日にも同じコースが使えます。2026年12月12日確認。",
+   "summary": [
+    "明洞のコスメ店、東大門のモール、聖水のセレクトショップ、COEXの4か所で360分が埋まり、移動はすべて地下鉄1回1,550ウォンです。",
+    "運賃は帰りまで含めて6,200ウォン、コンビニの昼食6,500ウォンとコーヒー5,000ウォンを足すと1日17,700ウォンです。",
+    "空気の悪い日にも同じコースが使えます。AirKoreaは24時間平均35㎍/㎥超を「悪い」とし、ソウルの冬は雨なしで屋内に籠る日が来ます。"
+   ],
+   "keywords": [
+    "ソウル 雨の日 観光",
+    "ソウル 屋内 スポット",
+    "明洞 東大門 聖水 コエックス コース",
+    "ソウル 微細粉塵 ひどい日",
+    "ソウル 地下鉄 運賃"
+   ],
+   "cover_alt": "夕暮れのソウルの通り、韓屋の軒先を伝う雨、傘と暖かな店の灯りが濡れた石畳に映る",
+   "figure_alt": "各屋内スポットの滞在時間の棒グラフ：明洞120分、東大門90分、聖水90分、COEX60分",
+   "figure_caption": "屋内コースの各スポットの滞在時間（サイトのショッピングコース、2026年12月12日確認）。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "明洞",
+      "text": "120分",
+      "value": 120,
+      "note": "コスメ店"
+     },
+     {
+      "label": "東大門",
+      "text": "90分",
+      "value": 90,
+      "note": "DDPとモール"
+     },
+     {
+      "label": "聖水",
+      "text": "90分",
+      "value": 90,
+      "note": "セレクトショップ"
+     },
+     {
+      "label": "COEX",
+      "text": "60分",
+      "value": 60,
+      "note": "モールと展示",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "ソウルは雨の日どこへ行けばいいですか？",
+     "1路線に乗り続けて屋内にいることです。明洞のコスメ店、DDP周辺の東大門モール、聖水のセレクトショップ、COEX。4か所で360分、帰りまで含めた運賃は6,200ウォンです。"
+    ],
+    [
+     "このコースはいくらかかりますか？",
+     "1回1,550ウォンの3回で4,650ウォン、帰りが1,550ウォンで6,200ウォン。コンビニの昼食6,500ウォンとコーヒー5,000ウォンを足すと1日17,700ウォンです。"
+    ],
+    [
+     "なぜ空気の悪い日にも使えるのですか？",
+     "AirKoreaの日平均の区分では36㎍/㎥以上が「悪い」です。そんな日は雨の日と同じで、宮殿と公園をやめて建物の間を移動します。"
+    ],
+    [
+     "最後はどのスポットがいいですか？",
+     "COEXです。モール・展示場・三成駅がひとつの施設なので、雨が強くなっても最後の1時間は濡れません。4か所でもっとも遅くまで開いています。"
+    ],
+    [
+     "傘は必要ですか？",
+     "必要です。小さめで十分。移動は短いですが駅の出口は広いです。コンビニの入口で売っていて、駅には屋根付きの出口があるので、長く外に出ることはありません。"
+    ]
+   ],
+   "sources": [
+    [
+     "AirKorea — particulate matter grades and readings",
+     "https://www.airkorea.or.kr/"
+    ],
+    [
+     "Seoul Metro — fares and line information",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "COEX — exhibition calendar and opening information",
+     "https://www.coex.co.kr/en/"
+    ],
+    [
+     "Visit Seoul — shopping districts",
+     "https://english.visitseoul.net/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>ソウルの雨の日の答えは美術館の行列ではなく、1本の地下鉄と4つの建物です。<strong>明洞</strong>（120分）、DDP周辺の<strong>東大門</strong>モール（90分）、<strong>聖水</strong>（90分）、<strong>COEX</strong>（60分）で<strong>360分</strong>、雨の1日が埋まります。</p>\n<p>運賃は1回<strong>1,550ウォン</strong>。3回と帰りの1回で<strong>6,200ウォン</strong>、コンビニの昼食とコーヒーを足すと1日<strong>17,700ウォン</strong>です。</p>\n<p>同じコースはソウルの冬のもうひとつの問題にも効きます。AirKoreaが<strong>36㎍/㎥</strong>以上を「悪い」とする空気です。雨でも黄砂でも、屋根から屋根へ移り、2号線に乗っています。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>4つのスポット、順番に</h2>\n<p>順番より路線が大事です。4号線で始め、2号線が残りを運び、どの停留所も観光地ではなく建物です。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>屋内コースの各停留所（サイトのショッピングコース、2026年12月12日確認）</caption>\n<thead><tr><th scope='col'>停留所</th><th scope='col'>駅・路線</th><th scope='col' class='num'>時間</th><th scope='col'>屋内で何があるか</th></tr></thead>\n<tbody>\n<tr><td>明洞</td><td>明洞・4号線</td><td class='num'>120分</td><td>コスメ店と地下ショッピング街</td></tr>\n<tr><td>東大門</td><td>東大門歴史文化公園・2・4・5号線</td><td class='num'>90分</td><td>DDPと周辺のモール</td></tr>\n<tr><td>聖水</td><td>聖水・2号線</td><td class='num'>90分</td><td>工場を改装したセレクトショップとカフェ</td></tr>\n<tr><td>COEX</td><td>三成・2号線</td><td class='num'>60分</td><td>モール・水族館・展示場</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>分数はサイトのコースにある各スポットの滞在時間で、移動時間ではありません。合計360分、6時間です。</p>\n<p>コース内の徒歩は短いです。明洞から東大門は4号線で2駅。東大門から聖水は2号線で6駅、聖水から三成はさらに6駅。各駅で地上に出て建物に入り、また地下に戻る。雨の日に必要なのはそれだけです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>運賃と食事でいくらか</h2>\n<div class='table-wrap'><table class='data'>\n<caption>雨の日コースの費用（公表運賃と店頭価格、2026年12月12日確認）</caption>\n<thead><tr><th scope='col'>項目</th><th scope='col' class='num'>金額</th><th scope='col'>メモ</th></tr></thead>\n<tbody>\n<tr><td>地下鉄3回</td><td class='num'>4,650ウォン</td><td>3×1,550</td></tr>\n<tr><td>帰りの地下鉄</td><td class='num'>1,550ウォン</td><td>もう1回</td></tr>\n<tr><td>コンビニの昼食</td><td class='num'>6,500ウォン</td><td>屋内で食べる</td></tr>\n<tr><td>カフェ1杯</td><td class='num'>5,000ウォン</td><td>聖水で</td></tr>\n<tr><td><strong>1日合計</strong></td><td class='num'><strong>17,700ウォン</strong></td><td></td></tr>\n</tbody></table></div>\n<p class='tbl-note'>各停留所で改札を出る前提なので、移動のたびに新しい運賃がかかります。30分以内に改札内で乗り換えれば1回分のままなので、街を横切るだけの乗車が1,550ウォンで済むのです。</p>\n<p>2人なら食事代が倍になり、運賃は人数分です。停留所間のタクシーはメーターが動く前に<strong>4,800ウォン</strong>なので、4か所のうち2区間に使う価値はありません。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='air'>屋内にいるもうひとつの理由</h2>\n<p>ソウルの冬は、歩く計画を壊す日を2種類くれます。雨と、空気です。AirKoreaは24時間平均を区分で公表しています。</p>\n<div class='table-wrap'><table class='data'>\n<caption>AirKoreaの微小粉塵の区分（24時間平均、2026年12月12日確認）</caption>\n<thead><tr><th scope='col'>区分</th><th scope='col' class='num'>PM2.5</th><th scope='col'>計画をどうするか</th></tr></thead>\n<tbody>\n<tr><td>良い</td><td class='num'>0〜15㎍/㎥</td><td>宮殿と公園を歩く</td></tr>\n<tr><td>普通</td><td class='num'>16〜35㎍/㎥</td><td>どちらでも可。マスクは持つ</td></tr>\n<tr><td>悪い</td><td class='num'>36〜75㎍/㎥</td><td>この屋内コースに切り替える</td></tr>\n<tr><td>とても悪い</td><td class='num'>76㎍/㎥以上</td><td>屋内のみ。長距離の徒歩はやめる</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>日平均の区分です。1時間値はもっと速く動き、日平均より悪いことがあります。市全体ではなく、自分がいる区の値を確認してください。</p>\n<p>空気の悪い日も上のコースはそのまま使えます。調整は1つだけ、聖水を短くすること。店と店の間で外に出る時間が最も長いスポットだからです。サイトのライブツールは現在の値と天気を並べて出すので、朝食のときに決められます。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last'>最後の1時間はCOEXで</h2>\n<p>COEXを最後にする理由は実用的です。モール、展示場、三成駅がひとつの施設なので、最後の1時間は傘が要りません。</p>\n<p>展示場はほぼ毎週なにかをやっていて、60分が買い物より良い時間になります。12月は<strong>12月24〜27日</strong>にソウルイラストレーションフェアがありました。スケジュールは運営会社のサイトにあり、前の晩に見ておく価値があります。</p>\n<p>そこで雨が上がったら、奉恩寺と漢江まで1駅です。2号線があるので明洞に戻らずに街のどこへでも行けます。</p>\n{{CTA}}\n</section>"
+  },
+  "zh-tw": {
+   "short": "雨天路線：6 小時、6,200 韓元",
+   "kicker": "K-TripKit 部落格・路線・街區",
+   "h1": "首爾下雨天：六小時室內行程，車資 6,200 韓元",
+   "lead": "明洞的美妝樓層、東大門的商場、聖水的選物店、COEX，四個室內點共 360 分鐘，每一段移動都是一趟地鐵。同一條路線在空氣不好的日子也能用，首爾的冬天這兩件事輪流來。",
+   "title": "首爾雨天：6,200 韓元的六小時室內路線",
+   "headline": "雨天方案：四個室內點、360 分鐘、四段車資",
+   "description": "明洞、東大門、聖水、COEX 四個室內點共 360 分鐘，地鐵三段各 1,550 韓元加回程。AirKorea 的空氣等級界線，讓沒有雨的日子也能用同一條路線。2026年12月12日確認。",
+   "summary": [
+    "明洞美妝店、東大門商場、聖水選物店、COEX 四個室內點共 360 分鐘，每一段移動都是 1,550 韓元的地鐵一趟。",
+    "車資含回程共 6,200 韓元，加上便利商店午餐 6,500 韓元與一杯咖啡 5,000 韓元，一天合計 17,700 韓元。",
+    "空氣不好的日子也照走：AirKorea 把 24 小時平均超過 35㎍/㎥ 列為「差」，首爾冬天不下雨也會把人關進室內。"
+   ],
+   "keywords": [
+    "首爾 雨天 行程",
+    "首爾 室內 景點",
+    "明洞 東大門 聖水 COEX 路線",
+    "首爾 細懸浮微粒 差",
+    "首爾 地鐵 票價"
+   ],
+   "cover_alt": "黃昏的首爾街道，韓屋屋簷滴著雨，傘與溫暖的店燈映在濕亮的石板上",
+   "figure_alt": "各室內點停留時間長條圖：明洞 120 分、東大門 90 分、聖水 90 分、COEX 60 分",
+   "figure_caption": "室內路線各點的停留時間（本站購物路線，2026年12月12日確認）。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "明洞",
+      "text": "120 分",
+      "value": 120,
+      "note": "美妝店"
+     },
+     {
+      "label": "東大門",
+      "text": "90 分",
+      "value": 90,
+      "note": "DDP 與商場"
+     },
+     {
+      "label": "聖水",
+      "text": "90 分",
+      "value": 90,
+      "note": "選物店"
+     },
+     {
+      "label": "COEX",
+      "text": "60 分",
+      "value": 60,
+      "note": "商場與展覽",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "首爾下雨天可以去哪裡？",
+     "待在同一條線上、待室內：明洞美妝店、DDP 周邊的東大門商場、聖水選物店、COEX。四個點 360 分鐘，含回程車資 6,200 韓元。"
+    ],
+    [
+     "這條路線要花多少錢？",
+     "三段各 1,550 韓元共 4,650，加回程 1,550，是 6,200 韓元。加上便利商店午餐 6,500 與咖啡 5,000，一天 17,700 韓元。"
+    ],
+    [
+     "為什麼空氣不好時也能用？",
+     "AirKorea 的日平均分級把 36㎍/㎥ 以上列為「差」。那種日子和雨天一樣：放棄宮殿與公園，在建築物之間移動。"
+    ],
+    [
+     "最後一站該排哪裡？",
+     "COEX。商場、展覽館與三成站同在一棟，最後一小時完全不必撐傘，也是四點中開得最晚的。"
+    ],
+    [
+     "需要帶傘嗎？",
+     "要，小支的就夠。移動很短，但車站出口很寬。便利商店門口就有賣，每個站都有有頂出口，不會長時間待在戶外。"
+    ]
+   ],
+   "sources": [
+    [
+     "AirKorea — particulate matter grades and readings",
+     "https://www.airkorea.or.kr/"
+    ],
+    [
+     "Seoul Metro — fares and line information",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "COEX — exhibition calendar and opening information",
+     "https://www.coex.co.kr/en/"
+    ],
+    [
+     "Visit Seoul — shopping districts",
+     "https://english.visitseoul.net/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>首爾下雨天的答案不是美術館的排隊，而是一條地鐵線和四棟建築。<strong>明洞</strong>（120 分）、DDP 周邊的<strong>東大門</strong>商場（90 分）、<strong>聖水</strong>（90 分）、<strong>COEX</strong>（60 分）加起來 <strong>360 分鐘</strong>，雨天一天就過完了。</p>\n<p>車資每段<strong>1,550 韓元</strong>。三段加回程是<strong>6,200 韓元</strong>，再加便利商店午餐與一杯咖啡，一天<strong>17,700 韓元</strong>。</p>\n<p>同一條路線也解決首爾冬天的另一個問題：AirKorea 從<strong>36㎍/㎥</strong>起稱為「差」的空氣。下雨或髒空氣，都是從一個屋頂移動到另一個屋頂，待在 2 號線上。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>四個點，依順序</h2>\n<p>順序不如路線重要：4 號線開場，2 號線接手，每一站都是建築而不是景點。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>室內路線各站（本站購物路線，2026年12月12日確認）</caption>\n<thead><tr><th scope='col'>停留點</th><th scope='col'>車站・路線</th><th scope='col' class='num'>時間</th><th scope='col'>室內有什麼</th></tr></thead>\n<tbody>\n<tr><td>明洞</td><td>明洞・4 號線</td><td class='num'>120 分</td><td>美妝店與地下商街</td></tr>\n<tr><td>東大門</td><td>東大門歷史文化公園・2・4・5 號線</td><td class='num'>90 分</td><td>DDP 與周邊商場</td></tr>\n<tr><td>聖水</td><td>聖水・2 號線</td><td class='num'>90 分</td><td>工廠改建的選物店與咖啡店</td></tr>\n<tr><td>COEX</td><td>三成・2 號線</td><td class='num'>60 分</td><td>商場、水族館、展覽館</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>分鐘數是本站路線中各點的停留時間，不含移動。四點合計 360 分鐘，六小時。</p>\n<p>路線內的步行很短。明洞到東大門是 4 號線兩站；東大門到聖水是 2 號線六站；聖水到三成再六站。每站出地面、走進建築、再回到地下，雨天要的就是這樣。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>車資與餐費</h2>\n<div class='table-wrap'><table class='data'>\n<caption>雨天路線的費用（依公告票價與店頭價格，2026年12月12日確認）</caption>\n<thead><tr><th scope='col'>項目</th><th scope='col' class='num'>金額</th><th scope='col'>備註</th></tr></thead>\n<tbody>\n<tr><td>地鐵三段</td><td class='num'>4,650 韓元</td><td>3×1,550</td></tr>\n<tr><td>回程地鐵</td><td class='num'>1,550 韓元</td><td>再一趟</td></tr>\n<tr><td>便利商店午餐</td><td class='num'>6,500 韓元</td><td>室內吃</td></tr>\n<tr><td>一杯咖啡</td><td class='num'>5,000 韓元</td><td>在聖水</td></tr>\n<tr><td><strong>一天合計</strong></td><td class='num'><strong>17,700 韓元</strong></td><td></td></tr>\n</tbody></table></div>\n<p class='tbl-note'>票價以每站出閘計算，所以每段都是新票價。30 分鐘內在付費區內轉乘算同一段，這也是穿過市區只收 1,550 韓元的原因。</p>\n<p>兩個人餐費加倍，車資按人頭算。兩站之間搭計程車在跳表前就是 <strong>4,800 韓元</strong>，四點中的兩段不值得。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='air'>留在室內的另一個理由</h2>\n<p>首爾的冬天給你兩種毀掉步行計畫的日子：雨，還有空氣。AirKorea 以分級公布 24 小時平均值。</p>\n<div class='table-wrap'><table class='data'>\n<caption>AirKorea 細懸浮微粒分級（24 小時平均，2026年12月12日確認）</caption>\n<thead><tr><th scope='col'>等級</th><th scope='col' class='num'>PM2.5</th><th scope='col'>行程怎麼改</th></tr></thead>\n<tbody>\n<tr><td>好</td><td class='num'>0–15㎍/㎥</td><td>走宮殿與公園</td></tr>\n<tr><td>普通</td><td class='num'>16–35㎍/㎥</td><td>兩者皆可，帶口罩</td></tr>\n<tr><td>差</td><td class='num'>36–75㎍/㎥</td><td>改用這條室內路線</td></tr>\n<tr><td>非常差</td><td class='num'>76㎍/㎥ 以上</td><td>只在室內，避開長距離步行</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>這是日平均的分級。逐時數值變動更快，也可能比日均更差。請看自己所在行政區的數值，不是整個城市。</p>\n<p>空氣不好的日子，上面路線照走，只調整一件事：聖水停留縮短，因為那是店與店之間最常走到戶外的一站。本站的即時工具會並排顯示現在的空氣與天氣，早餐時就能決定。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last'>最後一小時留給 COEX</h2>\n<p>把 COEX 放最後有實際理由：商場、展覽館與三成站同在一棟，最後一小時完全不用傘。</p>\n<p>展覽館幾乎每週都有展，60 分鐘會比購物更好用。12 月的檔期有 <strong>12 月 24–27 日</strong>的首爾插畫展；行事曆在營運單位網站上，前一晚看一下值得。</p>\n<p>如果在那裡雨停了，奉恩寺與漢江只有一站，2 號線也能不繞回明洞就到市區任何地方。</p>\n{{CTA}}\n</section>"
+  },
+  "zh-cn": {
+   "short": "雨天路线：6 小时、6,200 韩元",
+   "kicker": "K-TripKit 博客・路线・街区",
+   "h1": "首尔下雨天：六小时室内行程，车费 6,200 韩元",
+   "lead": "明洞的美妆楼层、东大门的商场、圣水的选物店、COEX，四个室内点共 360 分钟，每一段移动都是一趟地铁。同一条路线在空气不好的日子也能用，首尔的冬天这两件事轮流来。",
+   "title": "首尔雨天：6,200 韩元的六小时室内路线",
+   "headline": "雨天方案：四个室内点、360 分钟、四段车费",
+   "description": "明洞、东大门、圣水、COEX 四个室内点共 360 分钟，地铁三段各 1,550 韩元加回程。AirKorea 的空气等级界线，让没有雨的日子也能用同一条路线。2026年12月12日确认。",
+   "summary": [
+    "明洞美妆店、东大门商场、圣水选物店、COEX 四个室内点共 360 分钟，每一段移动都是 1,550 韩元的地铁一趟。",
+    "车费含回程共 6,200 韩元，加上便利店午餐 6,500 韩元与一杯咖啡 5,000 韩元，一天合计 17,700 韩元。",
+    "空气不好的日子也照走：AirKorea 把 24 小时平均超过 35㎍/㎥ 列为“差”，首尔冬天不下雨也会把人关进室内。"
+   ],
+   "keywords": [
+    "首尔 雨天 行程",
+    "首尔 室内 景点",
+    "明洞 东大门 圣水 COEX 路线",
+    "首尔 细颗粒物 差",
+    "首尔 地铁 票价"
+   ],
+   "cover_alt": "黄昏的首尔街道，韩屋屋檐滴着雨，伞与温暖的店灯映在湿亮的石板上",
+   "figure_alt": "各室内点停留时间条形图：明洞 120 分、东大门 90 分、圣水 90 分、COEX 60 分",
+   "figure_caption": "室内路线各点的停留时间（本站购物路线，2026年12月12日确认）。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "明洞",
+      "text": "120 分",
+      "value": 120,
+      "note": "美妆店"
+     },
+     {
+      "label": "东大门",
+      "text": "90 分",
+      "value": 90,
+      "note": "DDP 与商场"
+     },
+     {
+      "label": "圣水",
+      "text": "90 分",
+      "value": 90,
+      "note": "选物店"
+     },
+     {
+      "label": "COEX",
+      "text": "60 分",
+      "value": 60,
+      "note": "商场与展览",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "首尔下雨天可以去哪里？",
+     "待在同一条线上、待室内：明洞美妆店、DDP 周边的东大门商场、圣水选物店、COEX。四个点 360 分钟，含回程车费 6,200 韩元。"
+    ],
+    [
+     "这条路线要花多少钱？",
+     "三段各 1,550 韩元共 4,650，加回程 1,550，是 6,200 韩元。加上便利店午餐 6,500 与咖啡 5,000，一天 17,700 韩元。"
+    ],
+    [
+     "为什么空气不好时也能用？",
+     "AirKorea 的日平均分级把 36㎍/㎥ 以上列为“差”。那种日子和雨天一样：放弃宫殿与公园，在建筑物之间移动。"
+    ],
+    [
+     "最后一站该排哪里？",
+     "COEX。商场、展览馆与三成站同在一栋，最后一小时完全不必打伞，也是四点中开得最晚的。"
+    ],
+    [
+     "需要带伞吗？",
+     "要，小支的就够。移动很短，但车站出口很宽。便利店门口就有卖，每个站都有带顶出口，不会长时间待在户外。"
+    ]
+   ],
+   "sources": [
+    [
+     "AirKorea — particulate matter grades and readings",
+     "https://www.airkorea.or.kr/"
+    ],
+    [
+     "Seoul Metro — fares and line information",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "COEX — exhibition calendar and opening information",
+     "https://www.coex.co.kr/en/"
+    ],
+    [
+     "Visit Seoul — shopping districts",
+     "https://english.visitseoul.net/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>结论</h2>\n<p>首尔下雨天的答案不是美术馆的排队，而是一条地铁线和四栋建筑。<strong>明洞</strong>（120 分）、DDP 周边的<strong>东大门</strong>商场（90 分）、<strong>圣水</strong>（90 分）、<strong>COEX</strong>（60 分）加起来 <strong>360 分钟</strong>，雨天一天就过完了。</p>\n<p>车费每段<strong>1,550 韩元</strong>。三段加回程是<strong>6,200 韩元</strong>，再加便利店午餐与一杯咖啡，一天<strong>17,700 韩元</strong>。</p>\n<p>同一条路线也解决首尔冬天的另一个问题：AirKorea 从<strong>36㎍/㎥</strong>起称为“差”的空气。下雨或脏空气，都是从一个屋顶移动到另一个屋顶，待在 2 号线上。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>四个点，按顺序</h2>\n<p>顺序不如路线重要：4 号线开场，2 号线接手，每一站都是建筑而不是景点。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>室内路线各站（本站购物路线，2026年12月12日确认）</caption>\n<thead><tr><th scope='col'>停留点</th><th scope='col'>车站・线路</th><th scope='col' class='num'>时间</th><th scope='col'>室内有什么</th></tr></thead>\n<tbody>\n<tr><td>明洞</td><td>明洞・4 号线</td><td class='num'>120 分</td><td>美妆店与地下商街</td></tr>\n<tr><td>东大门</td><td>东大门历史文化公园・2・4・5 号线</td><td class='num'>90 分</td><td>DDP 与周边商场</td></tr>\n<tr><td>圣水</td><td>圣水・2 号线</td><td class='num'>90 分</td><td>工厂改建的选物店与咖啡店</td></tr>\n<tr><td>COEX</td><td>三成・2 号线</td><td class='num'>60 分</td><td>商场、水族馆、展览馆</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>分钟数是本站路线中各点的停留时间，不含移动。四点合计 360 分钟，六小时。</p>\n<p>路线内的步行很短。明洞到东大门是 4 号线两站；东大门到圣水是 2 号线六站；圣水到三成再六站。每站出地面、走进建筑、再回到地下，雨天要的就是这样。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>车费与餐费</h2>\n<div class='table-wrap'><table class='data'>\n<caption>雨天路线的费用（按公告票价与店头价格，2026年12月12日确认）</caption>\n<thead><tr><th scope='col'>项目</th><th scope='col' class='num'>金额</th><th scope='col'>备注</th></tr></thead>\n<tbody>\n<tr><td>地铁三段</td><td class='num'>4,650 韩元</td><td>3×1,550</td></tr>\n<tr><td>回程地铁</td><td class='num'>1,550 韩元</td><td>再一趟</td></tr>\n<tr><td>便利店午餐</td><td class='num'>6,500 韩元</td><td>室内吃</td></tr>\n<tr><td>一杯咖啡</td><td class='num'>5,000 韩元</td><td>在圣水</td></tr>\n<tr><td><strong>一天合计</strong></td><td class='num'><strong>17,700 韩元</strong></td><td></td></tr>\n</tbody></table></div>\n<p class='tbl-note'>票价以每站出闸计算，所以每段都是新票价。30 分钟内在付费区内换乘算同一段，这也是穿过市区只收 1,550 韩元的原因。</p>\n<p>两个人餐费加倍，车费按人头算。两站之间打出租车在跳表前就是 <strong>4,800 韩元</strong>，四点中的两段不值得。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='air'>留在室内的另一个理由</h2>\n<p>首尔的冬天给你两种毁掉步行计划的日子：雨，还有空气。AirKorea 以分级公布 24 小时平均值。</p>\n<div class='table-wrap'><table class='data'>\n<caption>AirKorea 细颗粒物分级（24 小时平均，2026年12月12日确认）</caption>\n<thead><tr><th scope='col'>等级</th><th scope='col' class='num'>PM2.5</th><th scope='col'>行程怎么改</th></tr></thead>\n<tbody>\n<tr><td>好</td><td class='num'>0–15㎍/㎥</td><td>走宫殿与公园</td></tr>\n<tr><td>普通</td><td class='num'>16–35㎍/㎥</td><td>两者皆可，带口罩</td></tr>\n<tr><td>差</td><td class='num'>36–75㎍/㎥</td><td>改用这条室内路线</td></tr>\n<tr><td>非常差</td><td class='num'>76㎍/㎥ 以上</td><td>只在室内，避开长距离步行</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>这是日平均的分级。逐时数值变动更快，也可能比日均更差。请查看自己所在行政区的数值，不是整个城市。</p>\n<p>空气不好的日子，上面路线照走，只调整一件事：圣水停留缩短，因为那是店与店之间最常走到户外的一站。本站的即时工具会并排显示现在的空气与天气，早餐时就能决定。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last'>最后一小时留给 COEX</h2>\n<p>把 COEX 放最后有实际理由：商场、展览馆与三成站同在一栋，最后一小时完全不用伞。</p>\n<p>展览馆几乎每周都有展，60 分钟会比购物更好用。12 月的档期有 <strong>12 月 24–27 日</strong>的首尔插画展；日历在运营单位网站上，前一晚看一下值得。</p>\n<p>如果在那里雨停了，奉恩寺与汉江只有一站，2 号线也能不绕回明洞就到市区任何地方。</p>\n{{CTA}}\n</section>"
+  },
+  "ko": {
+   "short": "비 오는 날 6시간·6,200원",
+   "kicker": "K-TripKit 블로그 · 코스·동네",
+   "h1": "서울 비 오는 날, 6시간을 실내에서 보내고 교통비 6,200원",
+   "lead": "명동 화장품 매장, 동대문 쇼핑몰, 성수 편집숍, 코엑스. 네 곳이면 360분이 채워지고 이동은 모두 지하철 한 번씩입니다. 같은 코스는 공기가 나쁜 날에도 그대로 씁니다. 서울의 겨울은 이 두 가지가 번갈아 옵니다.",
+   "title": "서울 비 오는 날, 6,200원으로 도는 6시간 실내 코스",
+   "headline": "비 오는 날 계획: 실내 네 곳, 360분, 교통비 네 번",
+   "description": "명동·동대문·성수·코엑스 실내 네 곳으로 360분. 지하철 세 번(각 1,550원)과 집에 가는 한 번으로 6,200원. 공기가 나쁜 날에도 같은 코스가 통합니다. 2026년 12월 12일 확인.",
+   "summary": [
+    "명동 화장품 매장, 동대문 쇼핑몰, 성수 편집숍, 코엑스 네 곳이면 360분이 채워지고 이동은 모두 1,550원짜리 지하철 한 번입니다.",
+    "교통비는 집에 가는 것까지 6,200원, 편의점 점심 6,500원과 커피 5,000원을 더하면 하루 17,700원입니다.",
+    "공기가 나쁜 날에도 같은 코스가 통합니다. AirKorea는 24시간 평균 35㎍/㎥ 초과를 '나쁨'으로 두고, 서울의 겨울은 비 없이도 실내로 사람을 몰아넣습니다."
+   ],
+   "keywords": [
+    "서울 비 오는 날 갈 곳",
+    "서울 실내 데이트",
+    "명동 동대문 성수 코엑스 코스",
+    "서울 미세먼지 나쁨",
+    "서울 지하철 요금"
+   ],
+   "cover_alt": "해질녘 서울 거리, 한옥 처마에 맺힌 빗방울과 우산, 젖은 돌바닥에 비친 따뜻한 가게 불빛",
+   "figure_alt": "실내 네 곳의 체류 시간 막대 차트: 명동 120분, 동대문 90분, 성수 90분, 코엑스 60분",
+   "figure_caption": "실내 코스의 지점별 체류 시간(사이트 쇼핑 코스, 2026년 12월 12일 확인).",
+   "figure": {
+    "unit": "분",
+    "bars": [
+     {
+      "label": "명동",
+      "text": "120분",
+      "value": 120,
+      "note": "화장품 매장"
+     },
+     {
+      "label": "동대문",
+      "text": "90분",
+      "value": 90,
+      "note": "DDP와 쇼핑몰"
+     },
+     {
+      "label": "성수",
+      "text": "90분",
+      "value": 90,
+      "note": "편집숍"
+     },
+     {
+      "label": "코엑스",
+      "text": "60분",
+      "value": 60,
+      "note": "몰과 전시",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "서울에서 비 오는 날 어디를 가면 되나요?",
+     "한 노선에 머물며 실내에 있는 것입니다. 명동 화장품 매장, DDP 주변 동대문 쇼핑몰, 성수 편집숍, 코엑스. 네 곳 360분, 집에 가는 것까지 교통비 6,200원입니다."
+    ],
+    [
+     "이 코스는 얼마나 드나요?",
+     "1,550원짜리 세 번이 4,650원, 집에 가는 한 번이 1,550원으로 6,200원입니다. 편의점 점심 6,500원과 커피 5,000원을 더하면 하루 17,700원입니다."
+    ],
+    [
+     "왜 공기가 나쁜 날에도 쓸 수 있나요?",
+     "AirKorea의 일평균 구간에서 36㎍/㎥ 이상이 '나쁨'입니다. 그런 날은 비 오는 날과 같습니다. 궁과 공원을 포기하고 건물 사이로만 움직입니다."
+    ],
+    [
+     "마지막은 어디가 좋나요?",
+     "코엑스입니다. 몰과 전시장, 삼성역이 한 건물이라 마지막 한 시간은 우산이 필요 없고, 네 곳 중 가장 늦게까지 엽니다."
+    ],
+    [
+     "우산이 필요한가요?",
+     "필요합니다. 작은 것으로 충분합니다. 이동은 짧지만 역 출입구가 넓습니다. 편의점 입구에서 팔고, 모든 역에 지붕 있는 출구가 있어 오래 밖에 서 있지 않습니다."
+    ]
+   ],
+   "sources": [
+    [
+     "AirKorea — particulate matter grades and readings",
+     "https://www.airkorea.or.kr/"
+    ],
+    [
+     "Seoul Metro — fares and line information",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "COEX — exhibition calendar and opening information",
+     "https://www.coex.co.kr/en/"
+    ],
+    [
+     "Visit Seoul — shopping districts",
+     "https://english.visitseoul.net/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>결론</h2>\n<p>서울 비 오는 날의 답은 미술관 줄이 아니라 지하철 한 노선과 건물 네 개입니다. <strong>명동</strong>(120분), DDP 주변 <strong>동대문</strong> 쇼핑몰(90분), <strong>성수</strong>(90분), <strong>코엑스</strong>(60분)로 <strong>360분</strong>이 차서 비 오는 하루가 다 갑니다.</p>\n<p>교통비는 한 번에 <strong>1,550원</strong>. 세 번과 집에 가는 한 번이면 <strong>6,200원</strong>이고, 편의점 점심과 커피를 더하면 하루 <strong>17,700원</strong>입니다.</p>\n<p>같은 코스가 서울 겨울의 다른 문제에도 답이 됩니다. AirKorea가 <strong>36㎍/㎥</strong>부터 '나쁨'으로 부르는 공기입니다. 비든 먼지든 지붕에서 지붕으로 옮겨 다니며 2호선에 머뭅니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>네 곳, 순서대로</h2>\n<p>순서보다 노선이 중요합니다. 4호선으로 시작하고 2호선이 나머지를 나르며, 어느 정류장도 명소가 아니라 건물입니다.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>실내 코스의 지점별 정보(사이트 쇼핑 코스, 2026년 12월 12일 확인)</caption>\n<thead><tr><th scope='col'>지점</th><th scope='col'>역·노선</th><th scope='col' class='num'>시간</th><th scope='col'>실내에 있는 것</th></tr></thead>\n<tbody>\n<tr><td>명동</td><td>명동·4호선</td><td class='num'>120분</td><td>화장품 매장과 지하 쇼핑 거리</td></tr>\n<tr><td>동대문</td><td>동대문역사문화공원·2·4·5호선</td><td class='num'>90분</td><td>DDP와 옆 쇼핑몰</td></tr>\n<tr><td>성수</td><td>성수·2호선</td><td class='num'>90분</td><td>공장을 고친 편집숍과 카페</td></tr>\n<tr><td>코엑스</td><td>삼성·2호선</td><td class='num'>60분</td><td>몰, 아쿠아리움, 전시장</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>분수는 사이트 코스의 지점별 체류 시간이고 이동 시간은 아닙니다. 네 곳을 더하면 360분, 6시간입니다.</p>\n<p>코스 안의 도보는 짧습니다. 명동에서 동대문은 4호선 두 정거장, 동대문에서 성수는 2호선 여섯 정거장, 성수에서 삼성은 다시 여섯 정거장입니다. 역마다 지상으로 올라와 건물로 들어가고 다시 내려갑니다. 비 오는 날 필요한 것이 그것입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>교통비와 식비</h2>\n<div class='table-wrap'><table class='data'>\n<caption>비 오는 날 코스의 비용(공표 요금·매장 가격, 2026년 12월 12일 확인)</caption>\n<thead><tr><th scope='col'>항목</th><th scope='col' class='num'>금액</th><th scope='col'>메모</th></tr></thead>\n<tbody>\n<tr><td>지하철 세 번</td><td class='num'>4,650원</td><td>3×1,550</td></tr>\n<tr><td>집에 가는 지하철</td><td class='num'>1,550원</td><td>한 번 더</td></tr>\n<tr><td>편의점 점심</td><td class='num'>6,500원</td><td>실내에서</td></tr>\n<tr><td>카페 커피 한 잔</td><td class='num'>5,000원</td><td>성수에서</td></tr>\n<tr><td><strong>하루 합계</strong></td><td class='num'><strong>17,700원</strong></td><td></td></tr>\n</tbody></table></div>\n<p class='tbl-note'>지점마다 개찰구를 나선다고 보고 계산했습니다. 30분 안에 개찰구 안에서 환승하면 한 번 요금으로 끝나서, 도시를 가로지르는 지하철이 1,550원이 되는 것입니다.</p>\n<p>둘이면 식비가 두 배가 되고 교통비는 사람 수대로입니다. 정류장 사이 택시는 미터기가 움직이기 전에 <strong>4,800원</strong>이라 네 곳 중 두 구간에 쓸 값은 아닙니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='air'>실내에 있어야 하는 또 하나의 이유</h2>\n<p>서울의 겨울은 도보 계획을 망치는 날을 두 가지 줍니다. 비와 공기입니다. AirKorea는 24시간 평균을 구간으로 공표합니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>AirKorea 미세먼지 구간(24시간 평균, 2026년 12월 12일 확인)</caption>\n<thead><tr><th scope='col'>등급</th><th scope='col' class='num'>PM2.5</th><th scope='col'>계획을 어떻게 바꾸나</th></tr></thead>\n<tbody>\n<tr><td>좋음</td><td class='num'>0–15㎍/㎥</td><td>궁과 공원을 걷는다</td></tr>\n<tr><td>보통</td><td class='num'>16–35㎍/㎥</td><td>둘 다 가능, 마스크는 챙긴다</td></tr>\n<tr><td>나쁨</td><td class='num'>36–75㎍/㎥</td><td>이 실내 코스로 바꾼다</td></tr>\n<tr><td>매우 나쁨</td><td class='num'>76㎍/㎥ 이상</td><td>실내만, 긴 도보는 피한다</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>일평균 구간입니다. 시간별 수치는 더 빨리 움직이고 일평균보다 나쁠 수 있습니다. 도시 전체가 아니라 내가 있는 자치구 수치를 보세요.</p>\n<p>공기가 나쁜 날에도 위 코스는 그대로 씁니다. 조정은 하나, 성수를 짧게 하는 것입니다. 가게와 가게 사이로 가장 오래 걸어야 하는 지점입니다. 사이트의 실시간 도구가 현재 수치와 날씨를 나란히 보여 주니 아침에 정하면 됩니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last'>마지막 한 시간은 코엑스</h2>\n<p>코엑스를 마지막에 두는 이유는 실용적입니다. 몰과 전시장, 삼성역이 한 단지라 마지막 한 시간은 우산이 전혀 필요 없습니다.</p>\n<p>전시장은 거의 매주 전시를 열어서 60분이 쇼핑보다 나은 시간이 됩니다. 12월 일정에는 <strong>12월 24–27일</strong> 서울일러스트레이션페어가 있었습니다. 일정은 운영사 사이트에 있으니 전날 밤에 보면 좋습니다.</p>\n<p>그곳에서 비가 그쳤다면 봉은사와 한강이 한 정거장이고, 2호선으로 명동을 거치지 않고 도시 어디로든 갈 수 있습니다.</p>\n{{CTA}}\n</section>"
+  }
+ }
+}

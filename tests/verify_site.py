@@ -52,7 +52,11 @@ BLOG_POSTS = ["incheon-airport-to-seoul-late-night-2026",
               "seoul-palace-village-walking-route-2026",
               "seoul-world-cup-stadium-concert-2026",
               "seoul-taxi-app-foreign-card-2026",
-              "korea-allergy-card-restaurant-2026"]
+              "korea-allergy-card-restaurant-2026",
+              "seoul-airport-bus-6015-vs-arex-2026",
+              "korea-kpop-ticket-drop-kst-2026",
+              "korea-cash-vs-card-2026",
+              "seoul-rainy-day-indoor-route-2026"]
 
 
 def expected_paths() -> set[str]:

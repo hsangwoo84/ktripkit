@@ -1,0 +1,489 @@
+{
+ "slug": "seoul-airport-bus-6015-vs-arex-2026",
+ "category": "transit",
+ "publish": "2026-12-12",
+ "updated": "2026-12-12",
+ "order": 80,
+ "cta": [
+  "airport-transfer",
+  "taxi-card"
+ ],
+ "langs": {
+  "en": {
+   "short": "Bus 17,000 vs train 4,750",
+   "kicker": "K-TripKit Blog · Airport & transit",
+   "h1": "Airport bus 6015 or the airport train: ₩17,000 against ₩4,750",
+   "lead": "The limousine stops at the corner of your hotel; the train stops under Seoul Station. For one person the gap is ₩12,250 and ten minutes. For four people the bus bill is ₩68,000 — more than a taxi that ends at the door.",
+   "title": "Airport bus 6015 vs the airport train: which one, by the numbers",
+   "headline": "6015 or the airport train: fares, minutes and the four-person break-even",
+   "description": "The 6015 airport bus is ₩17,000 per person and 80 minutes to Myeongdong; the all-stop airport train is ₩4,750 and 70 minutes. Where the bus wins, and when four people should split a taxi. Checked 12 Dec 2026.",
+   "summary": [
+    "The 6015 airport limousine is ₩17,000 per person and about 80 minutes to Myeongdong; the all-stop airport train is ₩4,750 from T1 and about 70 minutes.",
+    "Gangnam and Jamsil tie on time (85 and 95 minutes each way) while the bus still costs 3.6 times the train, so the extra ₩12,250 buys luggage space, not speed.",
+    "From four people the bus bill is ₩68,000 — more than a taxi to Myeongdong (₩65,000–75,000 for the whole car) — so split a taxi or the express train instead."
+   ],
+   "keywords": [
+    "airport bus 6015 myeongdong",
+    "incheon airport limousine fare",
+    "arex vs airport bus",
+    "incheon airport to myeongdong",
+    "airport bus luggage"
+   ],
+   "cover_alt": "Dusk at Incheon Airport: a white limousine bus waiting at the kerb with its door open, the airport train sliding past behind it in warm evening light",
+   "figure_alt": "Bar chart of what four people pay to reach Myeongdong from Incheon Airport: 19,000 won on the all-stop train, 52,000 won on the express, 65,000 to 75,000 won by taxi, 68,000 won on the limousine bus",
+   "figure_caption": "Cost for four people to reach Myeongdong from Incheon Airport T1, from the published fares, checked 12 Dec 2026.",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "Train, all-stop",
+      "text": "₩19,000",
+      "value": 19000,
+      "note": "4 × ₩4,750"
+     },
+     {
+      "label": "Train, express",
+      "text": "₩52,000",
+      "value": 52000,
+      "note": "4 × ₩13,000"
+     },
+     {
+      "label": "Taxi (one car)",
+      "text": "₩65,000+",
+      "value": 65000,
+      "note": "65,000–75,000",
+      "tone": "accent"
+     },
+     {
+      "label": "Bus 6015",
+      "text": "₩68,000",
+      "value": 68000,
+      "note": "4 × ₩17,000"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "Is the 6015 bus or the airport train better with a suitcase?",
+     "The bus, if you are one or two people and your hotel is on its route: your bag goes underneath, you get a seat, and no transfer is needed. The train is better if you are going to Seoul Station, Hongdae or anywhere on the airport line, or if you are four people paying ₩68,000 for the bus."
+    ],
+    [
+     "How late does the 6015 run from Incheon Airport?",
+     "The last 6015 leaves Terminal 1 at 23:19 and Terminal 2 at 22:59. The all-stop airport train runs later — 23:38 from T1 and 23:32 from T2 — and the express train stops earlier, at 22:48."
+    ],
+    [
+     "Can I pay the airport bus with a foreign card?",
+     "At Terminal 1 the driver takes cash, a transit card or a paper ticket, so a foreign card is not required. At Terminal 2 you buy a ticket at the booth or the kiosk before boarding. Having ₩17,000 in cash removes the question entirely."
+    ],
+    [
+     "How much luggage is included on the limousine?",
+     "Two pieces per passenger, each under 28 inches and 20 kg, with the three sides adding up to 158 cm or less — the same allowance most economy tickets carry. Extra or oversized bags can be refused."
+    ],
+    [
+     "Where do I board at each terminal?",
+     "Terminal 1: first floor, stand 5B-2, outside the arrivals hall, first come first served. Terminal 2: basement 1 of the transport centre, stand 28, ticket first."
+    ]
+   ],
+   "sources": [
+    [
+     "Incheon International Airport — airport bus routes and boarding stands",
+     "https://www.airport.kr/"
+    ],
+    [
+     "Airport Railroad — all-stop train fares",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ],
+    [
+     "Airport Railroad — express train",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Seoul Metro — fares",
+     "https://www.seoulmetro.co.kr/en/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer</h2>\n<p>The limousine bus <strong>6015</strong> costs <strong>₩17,000</strong> per person and takes about <strong>80 minutes</strong> to Myeongdong. The all-stop airport train is <strong>₩4,750</strong> from Terminal 1 and about <strong>70 minutes</strong>.</p>\n<p>So the bus costs <strong>₩12,250 more</strong> — 3.6 times the fare — and is ten minutes slower to Myeongdong. What that money buys is a seat, a stop near your hotel and no staircase with a suitcase.</p>\n<p>For four people the bus bill is <strong>₩68,000</strong>, which is more than a taxi to Myeongdong (<strong>₩65,000–75,000</strong> for the car). That is the point where the bus stops being the easy answer.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>What each option costs</h2>\n<p>Fares are per person, except the taxi, which is per car.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Published fares from Incheon Airport, checked 12 Dec 2026</caption>\n<thead><tr><th scope='col'>Option</th><th scope='col' class='num'>One person</th><th scope='col' class='num'>Four people</th></tr></thead>\n<tbody>\n<tr><td>Limousine 6015 to Myeongdong</td><td class='num'>₩17,000</td><td class='num'>₩68,000</td></tr>\n<tr><td>Airport train, all-stop, from T1</td><td class='num'>₩4,750</td><td class='num'>₩19,000</td></tr>\n<tr><td>Airport train, all-stop, from T2</td><td class='num'>₩5,350</td><td class='num'>₩21,400</td></tr>\n<tr><td>Airport train, express</td><td class='num'>₩13,000</td><td class='num'>₩52,000</td></tr>\n<tr><td>Taxi to Myeongdong</td><td class='num'>₩65,000–75,000</td><td class='num'>same car</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Children ride the limousine for ₩12,000. The all-stop train charges the airport-line distance fare, which is why it is a quarter of the bus rather than a similar price.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='minutes'>What the minutes actually look like</h2>\n<p>Time is where the bus loses its reputation. Compare door to door, terminal to hotel lobby.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Door-to-door minutes from Incheon Airport, K-TripKit transfer tool estimates, checked 12 Dec 2026</caption>\n<thead><tr><th scope='col'>Where you are going</th><th scope='col' class='num'>Train</th><th scope='col'>Bus</th><th scope='col' class='num'>Bus time</th></tr></thead>\n<tbody>\n<tr><td>Myeongdong</td><td class='num'>70 min</td><td>6015</td><td class='num'>80 min</td></tr>\n<tr><td>Hongdae</td><td class='num'>55 min</td><td>6002</td><td class='num'>65 min</td></tr>\n<tr><td>Gangnam</td><td class='num'>85 min</td><td>6103</td><td class='num'>85 min</td></tr>\n<tr><td>Jamsil</td><td class='num'>95 min</td><td>6006</td><td class='num'>95 min</td></tr>\n<tr><td>Seoul Station</td><td class='num'>59 min</td><td>no direct bus</td><td class='num'>—</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Estimates for the whole trip including waiting, walking and the transfer inside Seoul. Traffic on the airport expressway can add 20–30 minutes to any bus in the evening rush.</p>\n<p>Gangnam and Jamsil are the interesting rows: the bus is exactly as fast as the train and still costs 3.6 times as much. On those routes the ₩12,250 is a luggage fee, and you should decide whether you want to pay it. To Seoul Station there is no bus at all — the train is the only direct option.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='luggage'>Luggage is the real argument</h2>\n<p>Each limousine passenger is allowed two pieces free: under 28 inches, under 20 kg, three sides adding up to 158 cm. That is the allowance most economy tickets carry, which is why the bus feels easier on arrival day.</p>\n<p>On the airport train you handle the bag yourself. The all-stop train's first Seoul stop is Seoul Station, and the walk from the airport-line platform to Line 4 or Line 1 is long with a large suitcase; Hongdae is easier because the transfer is shorter.</p>\n<p>Boarding stands: Terminal 1, first floor, <strong>5B-2</strong>, first come first served. Terminal 2, basement 1 of the transport centre, stand <strong>28</strong>, buy the ticket at the booth or the kiosk first.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='times'>First and last departures</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Departures from Incheon Airport toward Seoul, operator timetable checked 12 Dec 2026</caption>\n<thead><tr><th scope='col'>Service</th><th scope='col' class='num'>First</th><th scope='col' class='num'>Last</th></tr></thead>\n<tbody>\n<tr><td>Bus 6015 from T1</td><td class='num'>05:39</td><td class='num'>23:19</td></tr>\n<tr><td>Bus 6015 from T2</td><td class='num'>05:19</td><td class='num'>22:59</td></tr>\n<tr><td>Airport train, all-stop, from T1</td><td class='num'>—</td><td class='num'>23:38</td></tr>\n<tr><td>Airport train, all-stop, from T2</td><td class='num'>—</td><td class='num'>23:32</td></tr>\n<tr><td>Airport train, express</td><td class='num'>—</td><td class='num'>22:48</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>The express train, which is the comfortable one, finishes 19 minutes before the last all-stop train and 50 minutes before the last bus from T1. Timetables change with the season, so check the operator on the day.</p>\n<p>A late landing decides this for you. After 22:59 the 6015 has left Terminal 2; the all-stop train still runs to 23:32 from T2 and 23:38 from T1. Past midnight, nothing runs and the taxi meter takes over.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='pay'>Paying, and what not to worry about</h2>\n<p>On the 6015 at Terminal 1 the driver accepts cash, a transit card or a paper ticket, so a foreign credit card is never required. At Terminal 2 you buy the ticket at the booth or the kiosk and then board. Keep <strong>₩17,000</strong> in cash and the payment question disappears.</p>\n<p>There is no tipping on either service and no booking needed for the bus at T1. If you are travelling with more than two large bags, or landing after 22:59, the honest answer is a taxi: the airport transfer tool prices the ride to five Seoul areas before you land.</p>\n{{CTA}}\n</section>"
+  },
+  "ja": {
+   "short": "バス17,000 vs 電車4,750",
+   "kicker": "K-TripKit ブログ・交通・空港",
+   "h1": "空港バス6015か空港鉄道か、17,000ウォンと4,750ウォン",
+   "lead": "リムジンはホテルの角に止まり、電車はソウル駅の地下に着きます。1人なら差は12,250ウォンと10分。4人ならバス代は68,000ウォンで、ドアまで行くタクシーより高くなります。",
+   "title": "空港バス6015と空港鉄道、数字で選ぶならどちらか",
+   "headline": "6015か空港鉄道か：運賃、所要時間、4人の分岐点",
+   "description": "6015リムジンは1人17,000ウォンで明洞まで約80分、各駅停車の空港鉄道は4,750ウォンで約70分。バスが勝つ場面と負ける場面、4人ならタクシーにすべき金額の境目を整理しました。2026年12月12日確認。",
+   "summary": [
+    "6015リムジンは1人17,000ウォンで明洞まで約80分。各駅停車の空港鉄道は第1ターミナルから4,750ウォンで約70分です。",
+    "江南と蚕室は時間で並び（85分・95分）、それでもバスは電車の3.6倍の運賃です。12,250ウォンの差額が買うのは速さではなく荷物の余裕です。",
+    "4人になるとバス代は68,000ウォンで、明洞までのタクシー（1台65,000〜75,000ウォン）より高くなります。タクシーを分けるか、急行に切り替えてください。"
+   ],
+   "keywords": [
+    "空港バス 6015 明洞",
+    "仁川空港 リムジン 運賃",
+    "空港鉄道 バス どっち",
+    "仁川空港 明洞 行き方"
+   ],
+   "cover_alt": "夕暮れの仁川空港、ドアを開けて止まる白いリムジンバスの脇を空港鉄道が暖かな光の中ですべっていく",
+   "figure_alt": "4人で明洞まで行く費用の棒グラフ：各駅停車19,000ウォン、急行52,000ウォン、タクシー65,000〜75,000ウォン、リムジン68,000ウォン",
+   "figure_caption": "仁川空港第1ターミナルから明洞まで4人分の費用（公表運賃、2026年12月12日確認）。",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "各駅停車",
+      "text": "19,000",
+      "value": 19000,
+      "note": "4×4,750"
+     },
+     {
+      "label": "急行",
+      "text": "52,000",
+      "value": 52000,
+      "note": "4×13,000"
+     },
+     {
+      "label": "タクシー",
+      "text": "65,000〜",
+      "value": 65000,
+      "note": "1台65,000〜75,000",
+      "tone": "accent"
+     },
+     {
+      "label": "6015バス",
+      "text": "68,000",
+      "value": 68000,
+      "note": "4×17,000"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "スーツケースなら6015バスと空港鉄道のどちらが楽ですか？",
+     "1〜2人でホテルが路線沿いならバスです。荷物は下に入り、座れて、乗り換えもありません。ソウル駅・弘大・空港鉄道沿いへ行くなら電車、4人でバス68,000ウォンなら電車かタクシーが合理的です。"
+    ],
+    [
+     "6015の仁川空港発の最終は何時ですか？",
+     "第1ターミナル23:19、第2ターミナル22:59です。各駅停車の空港鉄道はもっと遅く、第1ターミナル23:38、第2ターミナル23:32。急行は22:48で終わります。"
+    ],
+    [
+     "空港バスは海外カードで払えますか？",
+     "第1ターミナルでは現金・交通カード・紙の乗車券のどれでも乗れ、海外カードは必須ではありません。第2ターミナルは窓口か券売機で先に購入します。現金17,000ウォンがあれば迷いません。"
+    ],
+    [
+     "荷物はどこまで無料ですか？",
+     "1人2個まで無料で、28インチ・20kg未満、三辺の合計158cm以下です。エコノミークラスの手荷物許容量とほぼ同じです。超過や大型は断られることがあります。"
+    ],
+    [
+     "乗り場はどこですか？",
+     "第1ターミナルは1階5B-2、到着ホールを出てすぐ、先着順。第2ターミナルは交通センター地下1階28番で、先に乗車券を買います。"
+    ]
+   ],
+   "sources": [
+    [
+     "Incheon International Airport — airport bus routes and boarding stands",
+     "https://www.airport.kr/"
+    ],
+    [
+     "Airport Railroad — all-stop train fares",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ],
+    [
+     "Airport Railroad — express train",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Seoul Metro — fares",
+     "https://www.seoulmetro.co.kr/en/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>リムジンバス<strong>6015</strong>は1人<strong>17,000ウォン</strong>、明洞まで約<strong>80分</strong>。各駅停車の空港鉄道は第1ターミナルから<strong>4,750ウォン</strong>、約<strong>70分</strong>です。</p>\n<p>つまりバスは<strong>12,250ウォン高い</strong>（運賃の3.6倍）うえ、明洞までは10分遅い。その差額が買うのは席、ホテルの近くに止まること、そしてスーツケースで階段を上らなくていいことです。</p>\n<p>4人ならバス代は<strong>68,000ウォン</strong>で、明洞までのタクシー（1台<strong>65,000〜75,000ウォン</strong>）より高くなります。ここから先は、バスが楽な答えではなくなります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>それぞれいくらか</h2>\n<p>運賃はタクシー以外は1人分、タクシーは1台分です。</p>\n<div class='table-wrap'><table class='data'>\n<caption>仁川空港の公表運賃（2026年12月12日確認）</caption>\n<thead><tr><th scope='col'>手段</th><th scope='col' class='num'>1人</th><th scope='col' class='num'>4人</th></tr></thead>\n<tbody>\n<tr><td>6015リムジン（明洞）</td><td class='num'>17,000ウォン</td><td class='num'>68,000ウォン</td></tr>\n<tr><td>空港鉄道 各駅停車（第1ターミナル）</td><td class='num'>4,750ウォン</td><td class='num'>19,000ウォン</td></tr>\n<tr><td>空港鉄道 各駅停車（第2ターミナル）</td><td class='num'>5,350ウォン</td><td class='num'>21,400ウォン</td></tr>\n<tr><td>空港鉄道 直通（急行）</td><td class='num'>13,000ウォン</td><td class='num'>52,000ウォン</td></tr>\n<tr><td>タクシー（明洞）</td><td class='num'>65,000〜75,000ウォン</td><td class='num'>同じ車</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>リムジンの子ども運賃は12,000ウォン。各駅停車は空港鉄道の距離運賃なので、バスの4分の1になります。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='minutes'>時間は実際どうなのか</h2>\n<p>バスの評判が悪くなるのは時間です。ターミナルからホテルのロビーまでで比べます。</p>\n<div class='table-wrap'><table class='data'>\n<caption>仁川空港からのドア・ツー・ドア所要時間（K-TripKit 乗換ツールの推計、2026年12月12日確認）</caption>\n<thead><tr><th scope='col'>行き先</th><th scope='col' class='num'>電車</th><th scope='col'>バス</th><th scope='col' class='num'>バス所要</th></tr></thead>\n<tbody>\n<tr><td>明洞</td><td class='num'>70分</td><td>6015</td><td class='num'>80分</td></tr>\n<tr><td>弘大</td><td class='num'>55分</td><td>6002</td><td class='num'>65分</td></tr>\n<tr><td>江南</td><td class='num'>85分</td><td>6103</td><td class='num'>85分</td></tr>\n<tr><td>蚕室</td><td class='num'>95分</td><td>6006</td><td class='num'>95分</td></tr>\n<tr><td>ソウル駅</td><td class='num'>59分</td><td>直通バスなし</td><td class='num'>—</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>待ち時間・徒歩・市内での乗り換えを含む推計です。空港高速道路の渋滞は夕方のバスに20〜30分を足すことがあります。</p>\n<p>江南と蚕室が面白い行です。バスは電車とまったく同じ速さで、運賃は3.6倍。この区間では12,250ウォンは荷物料で、払う価値があるかを自分で決めることになります。ソウル駅には直通バスがなく、電車が唯一の直行手段です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='luggage'>本当の決め手は荷物</h2>\n<p>リムジンは1人2個まで無料です。28インチ未満、20kg未満、三辺の合計158cm以下。エコノミーの手荷物許容量とほぼ同じで、到着日にバスが楽に感じる理由がここにあります。</p>\n<p>空港鉄道では荷物は自分で運びます。各駅停車の最初のソウル停車駅はソウル駅で、空港鉄道のホームから4号線・1号線までの徒歩はスーツケースがあると長く感じます。弘大は乗り換えが短いぶん楽です。</p>\n<p>乗り場は、第1ターミナルが1階<strong>5B-2</strong>で先着順、第2ターミナルが交通センター地下1階<strong>28番</strong>で、先に窓口か券売機で乗車券を買います。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='times'>始発と最終</h2>\n<div class='table-wrap'><table class='data'>\n<caption>仁川空港からソウル方面の出発（運営会社の時刻表、2026年12月12日確認）</caption>\n<thead><tr><th scope='col'>便</th><th scope='col' class='num'>始発</th><th scope='col' class='num'>最終</th></tr></thead>\n<tbody>\n<tr><td>6015バス（第1ターミナル）</td><td class='num'>05:39</td><td class='num'>23:19</td></tr>\n<tr><td>6015バス（第2ターミナル）</td><td class='num'>05:19</td><td class='num'>22:59</td></tr>\n<tr><td>空港鉄道 各駅停車（第1ターミナル）</td><td class='num'>—</td><td class='num'>23:38</td></tr>\n<tr><td>空港鉄道 各駅停車（第2ターミナル）</td><td class='num'>—</td><td class='num'>23:32</td></tr>\n<tr><td>空港鉄道 直通</td><td class='num'>—</td><td class='num'>22:48</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>快適な直通は、各駅停車の最終より19分早く、第1ターミナルのバス最終より50分早く終わります。時刻は季節で変わるので当日に運営会社で確認してください。</p>\n<p>遅い到着なら答えは決まります。22:59を過ぎると第2ターミナルの6015は行ってしまい、各駅停車は23:32（第2）・23:38（第1）まで残ります。日付が変われば何も動かず、タクシーのメーターに代わります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='pay'>支払いと、心配しなくていいこと</h2>\n<p>第1ターミナルの6015は現金・交通カード・紙の乗車券のどれでも乗れるので、海外カードは必須ではありません。第2ターミナルは窓口か券売機で乗車券を買ってから乗ります。現金<strong>17,000ウォン</strong>を持っておけば支払いで迷うことはありません。</p>\n<p>どちらもチップは不要で、第1ターミナルのバスに予約は要りません。大きな荷物が3個以上ある、または22:59以降の到着なら、正直な答えはタクシーです。乗換ツールは着陸前にソウル5エリアの運賃を出します。</p>\n{{CTA}}\n</section>"
+  },
+  "zh-tw": {
+   "short": "巴士 17,000 對 電車 4,750",
+   "kicker": "K-TripKit 部落格・交通・機場",
+   "h1": "機場巴士 6015 還是機場鐵道：17,000 韓元對 4,750 韓元",
+   "lead": "利木津停在飯店轉角，電車停在首爾站地下。一個人的差距是 12,250 韓元和十分鐘；四個人的巴士錢是 68,000 韓元，比直達門口的計程車還貴。",
+   "title": "機場巴士 6015 與機場鐵道：用數字選一次",
+   "headline": "6015 或機場鐵道：票價、時間，以及四個人的分界點",
+   "description": "6015 利木津每人 17,000 韓元、到明洞約 80 分鐘；各站停車的機場鐵道 4,750 韓元、約 70 分鐘。巴士贏在哪、輸在哪，以及四個人該改搭計程車的金額。2026年12月12日確認。",
+   "summary": [
+    "6015 機場利木津每人 17,000 韓元、到明洞約 80 分鐘；各站停車的機場鐵道第一航廈上車 4,750 韓元、約 70 分鐘。",
+    "江南與蠶室的時間打平（各 85、95 分鐘），巴士票價仍是電車的 3.6 倍，多付的 12,250 韓元買的是行李空間，不是速度。",
+    "四個人時巴士要 68,000 韓元，比到明洞的計程車（整車 65,000–75,000 韓元）還貴，改分一台計程車或搭直達車更合理。"
+   ],
+   "keywords": [
+    "機場巴士 6015 明洞",
+    "仁川機場 利木津 票價",
+    "機場鐵道 巴士 比較",
+    "仁川機場 到 明洞"
+   ],
+   "cover_alt": "黃昏的仁川機場，白色利木津巴士開著門停在路邊，後方機場鐵道滑過暖色的光",
+   "figure_alt": "四個人到明洞的費用長條圖：各站停車 19,000 韓元、直達車 52,000 韓元、計程車 65,000 至 75,000 韓元、利木津 68,000 韓元",
+   "figure_caption": "從仁川機場第一航廈到明洞、四個人的費用（依公告票價，2026年12月12日確認）。",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "各站停車",
+      "text": "19,000",
+      "value": 19000,
+      "note": "4×4,750"
+     },
+     {
+      "label": "直達車",
+      "text": "52,000",
+      "value": 52000,
+      "note": "4×13,000"
+     },
+     {
+      "label": "計程車",
+      "text": "65,000+",
+      "value": 65000,
+      "note": "一車 65,000–75,000",
+      "tone": "accent"
+     },
+     {
+      "label": "6015 巴士",
+      "text": "68,000",
+      "value": 68000,
+      "note": "4×17,000"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "帶行李箱該搭 6015 還是機場鐵道？",
+     "一到兩個人、飯店在路線上的話搭巴士：行李放行李艙、有座位、不必轉乘。要去首爾站、弘大或機場鐵道沿線就搭電車；四個人付 68,000 韓元的巴士錢時，電車或計程車更合理。"
+    ],
+    [
+     "6015 從仁川機場最晚幾點發車？",
+     "第一航廈 23:19、第二航廈 22:59。各站停車的機場鐵道更晚，第一航廈 23:38、第二航廈 23:32；直達車 22:48 就結束。"
+    ],
+    [
+     "機場巴士可以用海外信用卡嗎？",
+     "第一航廈上車可付現金、交通卡或紙本車票，不必用海外卡。第二航廈要先在櫃檯或售票機買票再上車。身上有 17,000 韓元現金就沒有這個問題。"
+    ],
+    [
+     "行李額度是多少？",
+     "每人兩件免費：28 吋以下、20 公斤以下，三邊合計 158 公分以內，和經濟艙的託運額度差不多。超額或過大可能被拒載。"
+    ],
+    [
+     "各航廈在哪裡上車？",
+     "第一航廈一樓 5B-2，出境大廳外，先到先上；第二航廈交通中心地下一樓 28 號，先買票。"
+    ]
+   ],
+   "sources": [
+    [
+     "Incheon International Airport — airport bus routes and boarding stands",
+     "https://www.airport.kr/"
+    ],
+    [
+     "Airport Railroad — all-stop train fares",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ],
+    [
+     "Airport Railroad — express train",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Seoul Metro — fares",
+     "https://www.seoulmetro.co.kr/en/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>利木津巴士 <strong>6015</strong> 每人 <strong>17,000 韓元</strong>，到明洞約 <strong>80 分鐘</strong>；各站停車的機場鐵道從第一航廈 <strong>4,750 韓元</strong>、約 <strong>70 分鐘</strong>。</p>\n<p>也就是說巴士<strong>貴 12,250 韓元</strong>（票價的 3.6 倍），到明洞還慢十分鐘。那筆錢買的是座位、離飯店近的站牌，以及不必提著行李箱走樓梯。</p>\n<p>四個人時巴士要 <strong>68,000 韓元</strong>，比到明洞的計程車（整車 <strong>65,000–75,000 韓元</strong>）更貴。到這裡，巴士就不再是輕鬆的答案。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>各自多少錢</h2>\n<p>除計程車以整車計價，其餘都是每人。</p>\n<div class='table-wrap'><table class='data'>\n<caption>仁川機場公告票價（2026年12月12日確認）</caption>\n<thead><tr><th scope='col'>方式</th><th scope='col' class='num'>一人</th><th scope='col' class='num'>四人</th></tr></thead>\n<tbody>\n<tr><td>6015 利木津（明洞）</td><td class='num'>17,000 韓元</td><td class='num'>68,000 韓元</td></tr>\n<tr><td>機場鐵道 各站停車（第一航廈）</td><td class='num'>4,750 韓元</td><td class='num'>19,000 韓元</td></tr>\n<tr><td>機場鐵道 各站停車（第二航廈）</td><td class='num'>5,350 韓元</td><td class='num'>21,400 韓元</td></tr>\n<tr><td>機場鐵道 直達車</td><td class='num'>13,000 韓元</td><td class='num'>52,000 韓元</td></tr>\n<tr><td>計程車（明洞）</td><td class='num'>65,000–75,000 韓元</td><td class='num'>同一台車</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>利木津兒童票 12,000 韓元。各站停車用的是機場鐵道里程票價，所以只要巴士的四分之一。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='minutes'>時間到底差多少</h2>\n<p>巴士吃虧的地方是時間。以下從航廈比到飯店大廳。</p>\n<div class='table-wrap'><table class='data'>\n<caption>從仁川機場的門到門時間（K-TripKit 轉乘工具估算，2026年12月12日確認）</caption>\n<thead><tr><th scope='col'>目的地</th><th scope='col' class='num'>電車</th><th scope='col'>巴士</th><th scope='col' class='num'>巴士時間</th></tr></thead>\n<tbody>\n<tr><td>明洞</td><td class='num'>70 分</td><td>6015</td><td class='num'>80 分</td></tr>\n<tr><td>弘大</td><td class='num'>55 分</td><td>6002</td><td class='num'>65 分</td></tr>\n<tr><td>江南</td><td class='num'>85 分</td><td>6103</td><td class='num'>85 分</td></tr>\n<tr><td>蠶室</td><td class='num'>95 分</td><td>6006</td><td class='num'>95 分</td></tr>\n<tr><td>首爾站</td><td class='num'>59 分</td><td>無直達巴士</td><td class='num'>—</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>含候車、步行與市內轉乘的估算。機場高速道路在傍晚尖峰可能讓任何巴士多花 20–30 分鐘。</p>\n<p>江南與蠶室是最有意思的兩列：巴士和電車一樣快，票價卻是 3.6 倍。這兩條路線上的 12,250 韓元等於行李費，值不值得由你決定。往首爾站沒有直達巴士，電車是唯一的直達選項。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='luggage'>真正的關鍵是行李</h2>\n<p>利木津每位乘客可免費帶兩件：28 吋以下、20 公斤以下、三邊合計 158 公分以內，與經濟艙的託運額度接近，這也是抵達當天巴士讓人覺得輕鬆的原因。</p>\n<p>機場鐵道要自己提行李。各站停車在首爾的第一站是首爾站，從機場鐵道月台走到 4 號線或 1 號線，帶著大行李箱會覺得很遠；弘大的轉乘较短，輕鬆一些。</p>\n<p>上車位置：第一航廈一樓 <strong>5B-2</strong>，先到先上；第二航廈交通中心地下一樓 <strong>28 號</strong>，先在櫃檯或售票機買票。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='times'>首班與末班</h2>\n<div class='table-wrap'><table class='data'>\n<caption>仁川機場往首爾方向的發車（營運單位時刻表，2026年12月12日確認）</caption>\n<thead><tr><th scope='col'>班次</th><th scope='col' class='num'>首班</th><th scope='col' class='num'>末班</th></tr></thead>\n<tbody>\n<tr><td>6015 巴士（第一航廈）</td><td class='num'>05:39</td><td class='num'>23:19</td></tr>\n<tr><td>6015 巴士（第二航廈）</td><td class='num'>05:19</td><td class='num'>22:59</td></tr>\n<tr><td>機場鐵道 各站停車（第一航廈）</td><td class='num'>—</td><td class='num'>23:38</td></tr>\n<tr><td>機場鐵道 各站停車（第二航廈）</td><td class='num'>—</td><td class='num'>23:32</td></tr>\n<tr><td>機場鐵道 直達車</td><td class='num'>—</td><td class='num'>22:48</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>舒適的直達車比各站停車的末班早 19 分鐘結束，比第一航廈的巴士末班早 50 分鐘。時刻隨季節調整，當天請向營運單位確認。</p>\n<p>晚到就等於幫你決定。22:59 之後第二航廈的 6015 已經開走，各站停車還到 23:32（第二航廈）與 23:38（第一航廈）。過了午夜什麼都沒有，只剩計程車跳表。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='pay'>付款，以及不必擔心的事</h2>\n<p>第一航廈的 6015 可付現金、交通卡或紙本車票，不必用海外信用卡；第二航廈要先在櫃檯或售票機買票。身上帶著 <strong>17,000 韓元</strong>現金，付款就不成問題。</p>\n<p>兩者都不用給小費，第一航廈的巴士也不必預約。若你有三件以上大行李，或 22:59 之後才落地，誠實的答案是計程車：轉乘工具會在你落地前算出到首爾五個區域的車資。</p>\n{{CTA}}\n</section>"
+  },
+  "zh-cn": {
+   "short": "巴士 17,000 对 电车 4,750",
+   "kicker": "K-TripKit 博客・交通・机场",
+   "h1": "机场巴士 6015 还是机场铁道：17,000 韩元对 4,750 韩元",
+   "lead": "利木津停在酒店转角，电车停在首尔站地下。一个人的差距是 12,250 韩元和十分钟；四个人的巴士钱是 68,000 韩元，比直达门口的出租车还贵。",
+   "title": "机场巴士 6015 与机场铁道：用数字选一次",
+   "headline": "6015 或机场铁道：票价、时间，以及四个人的分界点",
+   "description": "6015 利木津每人 17,000 韩元、到明洞约 80 分钟；各站停车的机场铁道 4,750 韩元、约 70 分钟。巴士赢在哪、输在哪，以及四个人该改坐出租车的金额。2026年12月12日确认。",
+   "summary": [
+    "6015 机场利木津每人 17,000 韩元、到明洞约 80 分钟；各站停车的机场铁道第一航站楼上车 4,750 韩元、约 70 分钟。",
+    "江南与蚕室的时间打平（各 85、95 分钟），巴士票价仍是电车的 3.6 倍，多付的 12,250 韩元买的是行李空间，不是速度。",
+    "四个人时巴士要 68,000 韩元，比到明洞的出租车（整车 65,000–75,000 韩元）还贵，改分一台出租车或坐直达车更合理。"
+   ],
+   "keywords": [
+    "机场巴士 6015 明洞",
+    "仁川机场 利木津 票价",
+    "机场铁道 巴士 比较",
+    "仁川机场 到 明洞"
+   ],
+   "cover_alt": "黄昏的仁川机场，白色利木津巴士开着门停在路边，后方机场铁道滑过暖色的光",
+   "figure_alt": "四个人到明洞的费用条形图：各站停车 19,000 韩元、直达车 52,000 韩元、出租车 65,000 至 75,000 韩元、利木津 68,000 韩元",
+   "figure_caption": "从仁川机场第一航站楼到明洞、四个人的费用（按公告票价，2026年12月12日确认）。",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "各站停车",
+      "text": "19,000",
+      "value": 19000,
+      "note": "4×4,750"
+     },
+     {
+      "label": "直达车",
+      "text": "52,000",
+      "value": 52000,
+      "note": "4×13,000"
+     },
+     {
+      "label": "出租车",
+      "text": "65,000+",
+      "value": 65000,
+      "note": "一车 65,000–75,000",
+      "tone": "accent"
+     },
+     {
+      "label": "6015 巴士",
+      "text": "68,000",
+      "value": 68000,
+      "note": "4×17,000"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "带行李箱该坐 6015 还是机场铁道？",
+     "一到两个人、酒店在线路上就坐巴士：行李放行李舱、有座位、不必换乘。要去首尔站、弘大或机场铁道沿线就坐电车；四个人付 68,000 韩元的巴士钱时，电车或出租车更合理。"
+    ],
+    [
+     "6015 从仁川机场最晚几点发车？",
+     "第一航站楼 23:19、第二航站楼 22:59。各站停车的机场铁道更晚，第一航站楼 23:38、第二航站楼 23:32；直达车 22:48 就结束。"
+    ],
+    [
+     "机场巴士能用海外信用卡吗？",
+     "第一航站楼上车可付现金、交通卡或纸质车票，不必用海外卡。第二航站楼要先在柜台或售票机买票再上车。身上有 17,000 韩元现金就没有这个问题。"
+    ],
+    [
+     "行李额度是多少？",
+     "每人两件免费：28 寸以下、20 公斤以下，三边合计 158 厘米以内，和经济舱的托运额度差不多。超额或过大可能被拒载。"
+    ],
+    [
+     "各航站楼在哪里上车？",
+     "第一航站楼一楼 5B-2，到达大厅外，先到先上；第二航站楼交通中心地下一层 28 号，先买票。"
+    ]
+   ],
+   "sources": [
+    [
+     "Incheon International Airport — airport bus routes and boarding stands",
+     "https://www.airport.kr/"
+    ],
+    [
+     "Airport Railroad — all-stop train fares",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ],
+    [
+     "Airport Railroad — express train",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Seoul Metro — fares",
+     "https://www.seoulmetro.co.kr/en/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>结论</h2>\n<p>利木津巴士 <strong>6015</strong> 每人 <strong>17,000 韩元</strong>，到明洞约 <strong>80 分钟</strong>；各站停车的机场铁道从第一航站楼 <strong>4,750 韩元</strong>、约 <strong>70 分钟</strong>。</p>\n<p>也就是巴士<strong>贵 12,250 韩元</strong>（票价的 3.6 倍），到明洞还慢十分钟。那笔钱买的是座位、离酒店近的站牌，以及不必提着行李箱走楼梯。</p>\n<p>四个人时巴士要 <strong>68,000 韩元</strong>，比到明洞的出租车（整车 <strong>65,000–75,000 韩元</strong>）更贵。到这里，巴士就不再是轻松的答案。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>各自多少钱</h2>\n<p>除出租车按整车计价，其余都是每人。</p>\n<div class='table-wrap'><table class='data'>\n<caption>仁川机场公告票价（2026年12月12日确认）</caption>\n<thead><tr><th scope='col'>方式</th><th scope='col' class='num'>一人</th><th scope='col' class='num'>四人</th></tr></thead>\n<tbody>\n<tr><td>6015 利木津（明洞）</td><td class='num'>17,000 韩元</td><td class='num'>68,000 韩元</td></tr>\n<tr><td>机场铁道 各站停车（第一航站楼）</td><td class='num'>4,750 韩元</td><td class='num'>19,000 韩元</td></tr>\n<tr><td>机场铁道 各站停车（第二航站楼）</td><td class='num'>5,350 韩元</td><td class='num'>21,400 韩元</td></tr>\n<tr><td>机场铁道 直达车</td><td class='num'>13,000 韩元</td><td class='num'>52,000 韩元</td></tr>\n<tr><td>出租车（明洞）</td><td class='num'>65,000–75,000 韩元</td><td class='num'>同一辆车</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>利木津儿童票 12,000 韩元。各站停车用的是机场铁道里程票价，所以只要巴士的四分之一。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='minutes'>时间到底差多少</h2>\n<p>巴士吃亏的地方是时间。以下从航站楼比到酒店大堂。</p>\n<div class='table-wrap'><table class='data'>\n<caption>从仁川机场的门到门时间（K-TripKit 换乘工具估算，2026年12月12日确认）</caption>\n<thead><tr><th scope='col'>目的地</th><th scope='col' class='num'>电车</th><th scope='col'>巴士</th><th scope='col' class='num'>巴士时间</th></tr></thead>\n<tbody>\n<tr><td>明洞</td><td class='num'>70 分</td><td>6015</td><td class='num'>80 分</td></tr>\n<tr><td>弘大</td><td class='num'>55 分</td><td>6002</td><td class='num'>65 分</td></tr>\n<tr><td>江南</td><td class='num'>85 分</td><td>6103</td><td class='num'>85 分</td></tr>\n<tr><td>蚕室</td><td class='num'>95 分</td><td>6006</td><td class='num'>95 分</td></tr>\n<tr><td>首尔站</td><td class='num'>59 分</td><td>无直达巴士</td><td class='num'>—</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>含候车、步行与市内换乘的估算。机场高速道路在傍晚高峰可能让任何巴士多花 20–30 分钟。</p>\n<p>江南与蚕室是最有意思的两行：巴士和电车一样快，票价却是 3.6 倍。这两条线上的 12,250 韩元等于行李费，值不值得由你决定。往首尔站没有直达巴士，电车是唯一的直达选择。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='luggage'>真正的关键是行李</h2>\n<p>利木津每位乘客可免费带两件：28 寸以下、20 公斤以下、三边合计 158 厘米以内，与经济舱的托运额度接近，这也是到达当天巴士让人觉得轻松的原因。</p>\n<p>机场铁道要自己提行李。各站停车在首尔的第一站是首尔站，从机场铁道月台走到 4 号线或 1 号线，带着大行李箱会觉得很远；弘大的换乘较短，轻松一些。</p>\n<p>上车位置：第一航站楼一楼 <strong>5B-2</strong>，先到先上；第二航站楼交通中心地下一层 <strong>28 号</strong>，先在柜台或售票机买票。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='times'>首班与末班</h2>\n<div class='table-wrap'><table class='data'>\n<caption>仁川机场往首尔方向的发车（运营单位时刻表，2026年12月12日确认）</caption>\n<thead><tr><th scope='col'>班次</th><th scope='col' class='num'>首班</th><th scope='col' class='num'>末班</th></tr></thead>\n<tbody>\n<tr><td>6015 巴士（第一航站楼）</td><td class='num'>05:39</td><td class='num'>23:19</td></tr>\n<tr><td>6015 巴士（第二航站楼）</td><td class='num'>05:19</td><td class='num'>22:59</td></tr>\n<tr><td>机场铁道 各站停车（第一航站楼）</td><td class='num'>—</td><td class='num'>23:38</td></tr>\n<tr><td>机场铁道 各站停车（第二航站楼）</td><td class='num'>—</td><td class='num'>23:32</td></tr>\n<tr><td>机场铁道 直达车</td><td class='num'>—</td><td class='num'>22:48</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>舒适的直达车比各站停车的末班早 19 分钟结束，比第一航站楼的巴士末班早 50 分钟。时刻随季节调整，当天请向运营单位确认。</p>\n<p>晚到就等于帮你决定。22:59 之后第二航站楼的 6015 已经开走，各站停车还到 23:32（第二航站楼）和 23:38（第一航站楼）。过了午夜什么都没有，只剩出租车跳表。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='pay'>付款，以及不必担心的事</h2>\n<p>第一航站楼的 6015 可付现金、交通卡或纸质车票，不必用海外信用卡；第二航站楼要先在柜台或售票机买票。身上带着 <strong>17,000 韩元</strong>现金，付款就不成问题。</p>\n<p>两者都不用给小费，第一航站楼的巴士也不必预约。若你有三件以上大行李，或 22:59 之后才落地，诚实的答案是出租车：换乘工具会在你落地前算出到首尔五个区域的车费。</p>\n{{CTA}}\n</section>"
+  },
+  "ko": {
+   "short": "버스 17,000 vs 철도 4,750",
+   "kicker": "K-TripKit 블로그 · 교통·공항",
+   "h1": "공항버스 6015와 공항철도, 17,000원과 4,750원",
+   "lead": "리무진은 호텔 모퉁이에 서고 철도는 서울역 지하에 닿습니다. 한 사람이면 차이는 12,250원과 10분. 네 사람이면 버스값이 68,000원으로, 문 앞까지 가는 택시보다 비쌉니다.",
+   "title": "공항버스 6015와 공항철도, 숫자로 고르는 법",
+   "headline": "6015냐 공항철도냐: 요금·소요 시간·네 사람의 분기점",
+   "description": "6015 리무진은 1인 17,000원에 명동까지 약 80분, 각역정차 공항철도는 4,750원에 약 70분입니다. 버스가 이기는 경우와 지는 경우, 네 사람이면 택시로 바꿔야 하는 금액을 정리했습니다. 2026년 12월 12일 확인.",
+   "summary": [
+    "6015 공항 리무진은 1인 17,000원에 명동까지 약 80분, 각역정차 공항철도는 T1 기준 4,750원에 약 70분입니다.",
+    "강남과 잠실은 시간이 같고(85분·95분) 버스 요금은 3.6배입니다. 12,250원의 차액이 사는 것은 속도가 아니라 짐 공간입니다.",
+    "네 사람이면 버스값이 68,000원으로 명동까지 택시(차 한 대 65,000~75,000원)보다 비쌉니다. 택시를 나눠 타거나 직통열차로 바꾸세요."
+   ],
+   "keywords": [
+    "공항버스 6015 명동",
+    "인천공항 리무진 요금",
+    "공항철도 버스 비교",
+    "인천공항 명동 가는 법"
+   ],
+   "cover_alt": "해질녘 인천공항, 문을 연 흰 리무진 버스가 인도에 서 있고 뒤로 공항철도가 따뜻한 빛 속을 지나간다",
+   "figure_alt": "네 사람이 명동까지 가는 비용 막대 차트: 각역정차 19,000원, 직통열차 52,000원, 택시 65,000~75,000원, 리무진 68,000원",
+   "figure_caption": "인천공항 T1에서 명동까지 네 사람 기준 비용(공표 요금, 2026년 12월 12일 확인).",
+   "figure": {
+    "unit": "원",
+    "bars": [
+     {
+      "label": "각역정차",
+      "text": "19,000",
+      "value": 19000,
+      "note": "4×4,750"
+     },
+     {
+      "label": "직통열차",
+      "text": "52,000",
+      "value": 52000,
+      "note": "4×13,000"
+     },
+     {
+      "label": "택시",
+      "text": "65,000~",
+      "value": 65000,
+      "note": "한 대 65,000~75,000",
+      "tone": "accent"
+     },
+     {
+      "label": "6015 버스",
+      "text": "68,000",
+      "value": 68000,
+      "note": "4×17,000"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "캐리어가 있으면 6015와 공항철도 중 어느 쪽이 편한가요?",
+     "1~2명이고 숙소가 노선 위에 있으면 버스입니다. 짐은 아래에 실리고 앉아서 가며 갈아타지 않습니다. 서울역·홍대·공항철도 연선으로 가거나 네 명이 버스값 68,000원을 낼 상황이면 철도나 택시가 낫습니다."
+    ],
+    [
+     "6015는 인천공항에서 몇 시까지 다니나요?",
+     "T1 23:19, T2 22:59에 막차가 출발합니다. 각역정차 공항철도는 더 늦게까지 다녀 T1 23:38, T2 23:32이고, 직통열차는 22:48에 끝납니다."
+    ],
+    [
+     "공항버스에 해외 카드를 쓸 수 있나요?",
+     "T1에서는 현금, 교통카드, 종이 승차권 중 아무거나 되므로 해외 카드가 필요 없습니다. T2는 매표소나 무인발권기에서 먼저 표를 삽니다. 현금 17,000원이 있으면 고민이 사라집니다."
+    ],
+    [
+     "짐은 얼마나 무료인가요?",
+     "1인 2개까지 무료이고 28인치·20kg 미만, 세 변의 합 158cm 이하여야 합니다. 일반석 위탁 수하물 허용량과 비슷합니다. 초과하거나 너무 크면 탑승을 거절당할 수 있습니다."
+    ],
+    [
+     "터미널별로 어디서 타나요?",
+     "T1은 1층 5B-2, 도착홀 밖에서 선착순으로 탑니다. T2는 교통센터 지하 1층 28번이고 표를 먼저 사야 합니다."
+    ]
+   ],
+   "sources": [
+    [
+     "Incheon International Airport — airport bus routes and boarding stands",
+     "https://www.airport.kr/"
+    ],
+    [
+     "Airport Railroad — all-stop train fares",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ],
+    [
+     "Airport Railroad — express train",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Seoul Metro — fares",
+     "https://www.seoulmetro.co.kr/en/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>결론</h2>\n<p>리무진 버스 <strong>6015</strong>는 1인 <strong>17,000원</strong>, 명동까지 약 <strong>80분</strong>입니다. 각역정차 공항철도는 T1에서 <strong>4,750원</strong>, 약 <strong>70분</strong>입니다.</p>\n<p>버스가 <strong>12,250원 더 비싸고</strong>(요금의 3.6배) 명동까지는 10분 더 걸립니다. 그 돈이 사는 것은 좌석, 호텔 가까운 정류장, 그리고 캐리어를 들고 계단을 오르지 않아도 되는 편함입니다.</p>\n<p>네 사람이면 버스값이 <strong>68,000원</strong>으로, 명동까지 택시(차 한 대 <strong>65,000~75,000원</strong>)보다 비쌉니다. 여기서부터 버스는 쉬운 답이 아닙니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>각각 얼마인가</h2>\n<p>택시만 차 한 대 기준이고 나머지는 1인 요금입니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>인천공항 공표 요금(2026년 12월 12일 확인)</caption>\n<thead><tr><th scope='col'>수단</th><th scope='col' class='num'>한 사람</th><th scope='col' class='num'>네 사람</th></tr></thead>\n<tbody>\n<tr><td>6015 리무진(명동)</td><td class='num'>17,000원</td><td class='num'>68,000원</td></tr>\n<tr><td>공항철도 각역정차(T1)</td><td class='num'>4,750원</td><td class='num'>19,000원</td></tr>\n<tr><td>공항철도 각역정차(T2)</td><td class='num'>5,350원</td><td class='num'>21,400원</td></tr>\n<tr><td>공항철도 직통열차</td><td class='num'>13,000원</td><td class='num'>52,000원</td></tr>\n<tr><td>택시(명동)</td><td class='num'>65,000~75,000원</td><td class='num'>같은 차</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>리무진 어린이 요금은 12,000원입니다. 각역정차는 공항철도 거리 요금이라 버스의 4분의 1 수준입니다.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='minutes'>시간은 실제로 얼마나 다른가</h2>\n<p>버스의 평판이 나빠지는 지점은 시간입니다. 터미널에서 호텔 로비까지로 비교합니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>인천공항에서 문 앞까지 걸리는 시간(K-TripKit 환승 도구 추정, 2026년 12월 12일 확인)</caption>\n<thead><tr><th scope='col'>목적지</th><th scope='col' class='num'>철도</th><th scope='col'>버스</th><th scope='col' class='num'>버스 소요</th></tr></thead>\n<tbody>\n<tr><td>명동</td><td class='num'>70분</td><td>6015</td><td class='num'>80분</td></tr>\n<tr><td>홍대</td><td class='num'>55분</td><td>6002</td><td class='num'>65분</td></tr>\n<tr><td>강남</td><td class='num'>85분</td><td>6103</td><td class='num'>85분</td></tr>\n<tr><td>잠실</td><td class='num'>95분</td><td>6006</td><td class='num'>95분</td></tr>\n<tr><td>서울역</td><td class='num'>59분</td><td>직통 버스 없음</td><td class='num'>—</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>대기·도보·시내 환승을 포함한 추정치입니다. 공항고속도로 정체는 저녁 시간대 버스에 20~30분을 더할 수 있습니다.</p>\n<p>강남과 잠실이 흥미로운 줄입니다. 버스가 철도와 똑같이 빠른데 요금은 3.6배입니다. 이 노선에서 12,250원은 짐값이고, 낼지 말지는 본인이 정할 일입니다. 서울역으로는 직통 버스가 없어 철도가 유일한 직행 수단입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='luggage'>진짜 결정은 짐</h2>\n<p>리무진은 1인 2개까지 무료입니다. 28인치 미만, 20kg 미만, 세 변의 합 158cm 이하로 일반석 위탁 수하물과 비슷합니다. 도착일에 버스가 편하게 느껴지는 이유가 여기 있습니다.</p>\n<p>공항철도에서는 짐을 직접 듭니다. 각역정차의 첫 서울 정차역이 서울역이고, 공항철도 승강장에서 4호선·1호선까지는 큰 캐리어가 있으면 멀게 느껴집니다. 홍대는 환승이 짧아 조금 낫습니다.</p>\n<p>타는 곳은 T1 1층 <strong>5B-2</strong>에서 선착순, T2는 교통센터 지하 1층 <strong>28번</strong>에서 표를 먼저 사고 탑니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='times'>첫차와 막차</h2>\n<div class='table-wrap'><table class='data'>\n<caption>인천공항에서 서울 방면 출발(운수사 시각표, 2026년 12월 12일 확인)</caption>\n<thead><tr><th scope='col'>편</th><th scope='col' class='num'>첫차</th><th scope='col' class='num'>막차</th></tr></thead>\n<tbody>\n<tr><td>6015 버스(T1)</td><td class='num'>05:39</td><td class='num'>23:19</td></tr>\n<tr><td>6015 버스(T2)</td><td class='num'>05:19</td><td class='num'>22:59</td></tr>\n<tr><td>공항철도 각역정차(T1)</td><td class='num'>—</td><td class='num'>23:38</td></tr>\n<tr><td>공항철도 각역정차(T2)</td><td class='num'>—</td><td class='num'>23:32</td></tr>\n<tr><td>공항철도 직통열차</td><td class='num'>—</td><td class='num'>22:48</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>편한 직통열차는 각역정차 막차보다 19분 먼저, T1 버스 막차보다 50분 먼저 끝납니다. 시각은 계절에 따라 바뀌니 당일 운수사에 확인하세요.</p>\n<p>늦게 도착하면 답이 정해집니다. 22:59가 지나면 T2의 6015는 떠났고, 각역정차는 23:32(T2)·23:38(T1)까지 남아 있습니다. 자정이 지나면 아무것도 다니지 않고 택시 미터기가 그 역할을 대신합니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='pay'>결제와, 걱정하지 않아도 되는 것</h2>\n<p>T1의 6015는 현금·교통카드·종이 승차권이 모두 되므로 해외 카드가 필수는 아닙니다. T2는 매표소나 발권기에서 표를 먼저 삽니다. 현금 <strong>17,000원</strong>을 챙기면 결제로 막힐 일이 없습니다.</p>\n<p>두 수단 모두 팁이 없고 T1 버스는 예약도 필요 없습니다. 큰 짐이 세 개 이상이거나 22:59 이후에 도착한다면 정직한 답은 택시입니다. 환승 도구가 착륙 전에 서울 다섯 권역까지의 요금을 계산해 줍니다.</p>\n{{CTA}}\n</section>"
+  }
+ }
+}

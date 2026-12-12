@@ -460,6 +460,66 @@ for _word, _ko in (("soy", "대두"), ("buckwheat", "메밀"), ("shellfish", "�
     check(_ko in ALLERGY, f"allergy post: Korean word for {_word} missing")
 check("1330" in ALLERGY, "allergy post: 1330 hotline missing")
 
+# --- 2026-12-12 batch -------------------------------------------------------
+# Airport bus 6015 vs the all-stop train: fares and door-to-door minutes come
+# from data.py; the 6015 timetable is the operator's, checked as strings.
+BUS615 = POSTS["seoul-airport-bus-6015-vs-arex-2026"]["langs"]["en"]["body"]
+check(f"{data.AIRPORT_BUS_FARE:,}" in BUS615, "6015 post: limousine fare drifted")
+check(f"{4 * data.AIRPORT_BUS_FARE:,}" in BUS615, "6015 post: four-person bus total drifted")
+check(f"{data.AREX_T1_SEOUL:,}" in BUS615 and f"{data.AREX_T2_SEOUL:,}" in BUS615,
+      "6015 post: airport train fares drifted")
+check(f"{data.AREX_EXPRESS:,}" in BUS615, "6015 post: express fare drifted")
+for _fare in (data.AREX_T1_SEOUL, data.AREX_T2_SEOUL, data.AREX_EXPRESS):
+    check(f"{4 * _fare:,}" in BUS615, f"6015 post: four-person total {4 * _fare:,} missing")
+for _a in data.AIRPORT_AREAS:
+    check(f"{_a['arex_min']} min" in BUS615, f"6015 post: {_a['id']} train minutes drifted")
+    if _a["bus"]:
+        check(_a["bus"] in BUS615 and f"{_a['bus_min']} min" in BUS615,
+              f"6015 post: {_a['id']} bus {_a['bus']} drifted")
+_taxi = AREAS["myeongdong"]["taxi"]
+check(f"{_taxi[0]:,}" in BUS615 and f"{_taxi[1]:,}" in BUS615, "6015 post: taxi range drifted")
+check(data.AREX_LAST["T1"] in BUS615 and data.AREX_LAST["T2"] in BUS615,
+      "6015 post: airport train last departures drifted")
+check(data.AREX_EXPRESS_LAST in BUS615, "6015 post: express last departure drifted")
+check("23:19" in BUS615 and "22:59" in BUS615, "6015 post: bus last departures drifted")
+
+# Ticket drop: the local clock in the table must follow from KST = UTC+9.
+DROP = POSTS["korea-kpop-ticket-drop-kst-2026"]["langs"]["en"]["body"]
+for _off, _clock in ((9, "20:00"), (8, "19:00"), (7, "18:00"), (4, "15:00"), (3, "14:00"),
+                     (1, "12:00"), (0, "11:00"), (-3, "08:00"), (-5, "06:00"), (-6, "05:00"),
+                     (-7, "04:00"), (-8, "03:00"), (-10, "01:00"), (11, "22:00")):
+    _local = (20 * 60 - (9 - _off) * 60) % (24 * 60)
+    check(f"{_local // 60:02d}:{_local % 60:02d}" == _clock, f"ticket post: UTC{_off:+d} conversion")
+    check(_clock in DROP, f"ticket post: local time {_clock} for UTC{_off:+d} missing")
+
+# Cash post: the five cash items must add up to the total the article prints.
+CASH = POSTS["korea-cash-vs-card-2026"]["langs"]["en"]["body"]
+_S = data.TAXI_CITIES["seoul"]
+_cash_steps = -(-(5000 - int(_S["base_km"] * 1000)) // _S["per_m"])
+_night5 = 6700 + _cash_steps * 140
+DAY_CASH = (data.AREX_T1_SEOUL + data.TMONEY_CARD_PRICE + PRICES["convenience_lunch"]
+            + PRICES["coffee"] + _night5)
+check(DAY_CASH == 29_590, f"cash post: five items add up to {DAY_CASH:,}, not 29,590")
+for _v in (data.AREX_T1_SEOUL, data.TMONEY_CARD_PRICE, PRICES["convenience_lunch"],
+           PRICES["coffee"], _night5, DAY_CASH):
+    check(f"{_v:,}" in CASH, f"cash post: {_v:,} missing")
+check("30,000" in CASH and "50,000" in CASH, "cash post: the float figures drifted")
+check(f"{data.SUBWAY_FARE:,}" in CASH and f"{data.BUS_FARE:,}" in CASH, "cash post: transit fares drifted")
+check("90,000" in CASH and "500,000" in CASH, "cash post: top-up limits drifted")
+
+# Rain route: stop minutes come from data.COURSES, the fares from data.py.
+RAIN = POSTS["seoul-rainy-day-indoor-route-2026"]["langs"]["en"]["body"]
+SHOP = {c["id"]: c for c in data.COURSES}["seoul-beauty-day"]
+for _s in SHOP["stops"]:
+    check(f"{_s[4]} min" in RAIN, f"rain post: {_s[4]}-minute stop missing")
+check(sum(s[4] for s in SHOP["stops"]) == 360, "rain post: stops no longer add up to 360 minutes")
+check("360 minutes" in RAIN, "rain post: the six-hour total drifted")
+for _v in (data.SUBWAY_FARE, 3 * data.SUBWAY_FARE, 4 * data.SUBWAY_FARE,
+           4 * data.SUBWAY_FARE + PRICES["convenience_lunch"] + PRICES["coffee"]):
+    check(f"{_v:,}" in RAIN, f"rain post: fare {_v:,} missing")
+check(data.PM25_GRADES[1][0] == 35 and "35 ㎍/㎥" in RAIN and "36 ㎍/㎥" in RAIN,
+      "rain post: PM2.5 grade boundary drifted")
+
 # the hub must feature exactly one post
 check(sum(1 for p in POSTS.values() if p.get("featured")) == 1,
       "blog: more than one featured post")

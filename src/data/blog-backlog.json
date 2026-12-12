@@ -6,7 +6,7 @@
     "Rotate categories: never three posts in the same category in a row.",
     "Every schema field below is required: slug, category, priority, intent, query, tool, angle."
   ],
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "queue": [
     {
       "slug": "gimpo-airport-to-seoul-arrival-guide-2026",
@@ -131,7 +131,8 @@
       "intent": "Airport comparison",
       "query": "airport bus 6015 myeongdong vs arex",
       "tool": "airport-transfer",
-      "angle": "17,000 bus vs 4,750 train, door-to-door times from AIRPORT_AREAS, and luggage trade-offs."
+      "angle": "17,000 bus vs 4,750 train, door-to-door times from AIRPORT_AREAS, and luggage trade-offs.",
+      "published": "2026-12-12"
     },
     {
       "slug": "korea-vegan-restaurant-card-phrases-2026",
@@ -149,7 +150,9 @@
       "intent": "Ticketing",
       "query": "kpop ticket global interpark time kst",
       "tool": "ticketing-clock",
-      "angle": "Convert the drop time to your timezone, the countdown checklist, and what to have open at 20:00 KST."
+      "angle": "Convert the drop time to your timezone, the countdown checklist, and what to have open at 20:00 KST.",
+      "published": "2026-12-12",
+      "note": "published as korea-kpop-ticket-drop-kst-2026"
     },
     {
       "slug": "korea-cash-vs-card-2026",
@@ -158,7 +161,8 @@
       "intent": "Payment logistics",
       "query": "do i need cash in korea",
       "tool": "live-korea",
-      "angle": "Where cards fail (markets, some taxis) and how much cash to carry, with the exchange-rate source."
+      "angle": "Where cards fail (markets, some taxis) and how much cash to carry, with the exchange-rate source.",
+      "published": "2026-12-12"
     },
     {
       "slug": "seoul-night-market-gwangjang-budget-2026",
@@ -223,7 +227,8 @@
       "intent": "Weather-dependent",
       "query": "seoul rainy day indoor itinerary",
       "tool": "live-korea",
-      "angle": "A rain route built on the same course data, plus the PM2.5 reading that changes the plan."
+      "angle": "A rain route built on the same course data, plus the PM2.5 reading that changes the plan.",
+      "published": "2026-12-12"
     },
     {
       "slug": "korea-vat-refund-cosmetics-vs-fashion-2026",
