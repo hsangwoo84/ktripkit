@@ -493,6 +493,23 @@ for _off, _clock in ((9, "20:00"), (8, "19:00"), (7, "18:00"), (4, "15:00"), (3,
     check(f"{_local // 60:02d}:{_local % 60:02d}" == _clock, f"ticket post: UTC{_off:+d} conversion")
     check(_clock in DROP, f"ticket post: local time {_clock} for UTC{_off:+d} missing")
 
+# Ticket clock: the offsets above are the December ones. A DST rule change moves
+# two of them, so pin a winter and a summer row for the same city, and fail if
+# tzdata no longer agrees with the printed table.
+try:
+    from zoneinfo import ZoneInfo
+    import datetime as _dt
+
+    for _tz, _dec, _jun in (("Australia/Sydney", 11, 10), ("America/New_York", -5, -4)):
+        _w = _dt.datetime(2026, 12, 15, 12, 0, tzinfo=_dt.timezone.utc).astimezone(ZoneInfo(_tz))
+        _s = _dt.datetime(2026, 6, 15, 12, 0, tzinfo=_dt.timezone.utc).astimezone(ZoneInfo(_tz))
+        check(int(_w.utcoffset().total_seconds() // 3600) == _dec,
+              f"ticket clock: {_tz} winter offset is not UTC{_dec:+d}")
+        check(int(_s.utcoffset().total_seconds() // 3600) == _jun,
+              f"ticket clock: {_tz} summer offset is not UTC{_jun:+d}")
+except Exception as _e:  # tzdata absent in this environment
+    print(f"  (skipped DST pair: {_e})")
+
 # Cash post: the five cash items must add up to the total the article prints.
 CASH = POSTS["korea-cash-vs-card-2026"]["langs"]["en"]["body"]
 _S = data.TAXI_CITIES["seoul"]

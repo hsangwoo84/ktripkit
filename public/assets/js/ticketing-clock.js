@@ -59,7 +59,8 @@
   function fmtIn(ts, tz) {
     try {
       return new Intl.DateTimeFormat(K.locale || 'en-US', {
-        dateStyle: 'medium', timeStyle: 'short', timeZone: tz
+        weekday: 'short', month: 'short', day: 'numeric',
+        hour: '2-digit', minute: '2-digit', timeZone: tz
       }).format(new Date(ts));
     } catch (e) { return ''; }
   }
