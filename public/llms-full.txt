@@ -610,6 +610,86 @@ Stops: 불국사 (불국사, 100 min); 대릉원 (대릉원, 60 min); 첨성대 
 Palaces, K-pop, shopping and the river — one city, four days, no wasted transfers.
 Stops: 1일차 · 경복궁 · 북촌 (경복궁역, 240 min); 2일차 · 케이팝 코스 (삼성역, 300 min); 3일차 · 명동 · 성수 (명동역, 240 min); 4일차 · 한강 · 야시장 (여의나루역, 180 min)
 
+## Blog: Sick at 23:00 in Korea: where the medicine is, hour by hour
+Korean pharmacies shut around 19:00 and most close on Sunday. Seoul's 39 public late-night pharmacies run 22:00–01:00 (28 daily), registered convenience stores sell 13 basics, and 1330 answers 24 h. Checked 13 Dec 2026.
+
+Answer:
+- Pharmacies run about 09:00–19:00 on weekdays and most close on Sunday; Seoul's 39 public late-night pharmacies open 22:00–01:00, and 28 of those open every day of the year.
+- After 01:00 a 24-hour pharmacy is rare: a district-registered convenience store sells 13 government-listed basics — fever and pain relief, cold medicine, digestive tablets, patches — one pack per person and not to under-12s.
+- 1330 (24 h, English, Japanese, Chinese) and 119 (interpreter on the call) cover the rest, and the twelve Korean sentences below are what the counter reads.
+
+FAQ:
+Q: What time do pharmacies close in Korea?
+A: Weekday hours are usually around 09:00–19:00, Saturday is often shorter and most branches close on Sunday. The exception is a public late-night pharmacy: 22:00–01:00, 39 of them in Seoul.
+Q: Can I buy medicine in a convenience store?
+A: Only the 13 government-listed basics — fever and pain relief, cold medicine, digestive tablets, patches among them — and only at stores registered with the district office. One pack per person, not sold to children under 12.
+Q: What do I do at 2 a.m.?
+A: Call 1330 if you need someone who speaks English, or 119 if it is serious: 119 keeps an interpreter on the call. At that hour the pharmacy options are the 24-hour branches near a university hospital, and E-gen says which emergency rooms are taking patients.
+Q: Do I need ID or insurance at a pharmacy?
+A: No. You pay the shelf price, and there is no consultation fee. Prescription medicine needs a clinic visit first, and the receipt from the pharmacy is what you claim on travel insurance.
+Q: How much is a taxi to a pharmacy at night?
+A: Seoul's meter starts at 4,800 for 1.6 km; from 23:00 to 02:00 the night band adds 40%, so a 5 km ride that costs 7,400 by day is 10,340 then.
+
+## Blog: The same 10 km costs 10,600–11,200 won outside Seoul
+A 10 km daytime taxi is 11,200 in Seoul, 11,000 in Incheon, 10,900 in Busan and 10,600 in Jeju. Who includes 2 km in the base fare, whose night band is 40%, and what a midnight ride really adds. Checked 13 Dec 2026.
+
+Answer:
+- A 10 km daytime ride is 11,200 in Seoul, 11,000 in Incheon, 10,900 in Busan and 10,600 in Jeju — the base fare and the step distance make the difference, not the city's reputation.
+- Busan and Jeju include 2 km in the base fare (4,800 and 4,300); Seoul and Incheon include 1.6 km, so a 3 km ride is 5,900 in Seoul and 5,100 in Jeju.
+- Night is where the cities separate: Seoul and Incheon add 40% from 23:00 to 02:00, Busan adds 30% only from midnight to 02:00, and Jeju stays at 20% from 23:00 to 04:00.
+
+FAQ:
+Q: Is a taxi cheaper in Busan than in Seoul?
+A: Slightly, and mostly because of the base fare: Busan includes 2 km for 4,800 where Seoul includes 1.6 km for the same 4,800. On 10 km the difference is 300 won by day, but at midnight it is wider — Busan's highest band is 30%, Seoul's is 40%.
+Q: What hours count as night?
+A: Seoul and Incheon: 20% from 22:00 to 23:00, 40% from 23:00 to 02:00, then 20% to 04:00. Busan: 20% from 23:00 to midnight, 30% from midnight to 02:00, 20% to 04:00. Jeju: a single 20% band from 23:00 to 04:00.
+Q: Why is Jeju's day fare the lowest of the four?
+A: Jeju starts at 4,300 for the first 2 km and charges 100 won per 126 m after that. The base is lower and the step is slightly longer than Seoul's 131 m.
+Q: Can I pay by card?
+A: Most taxis take cards and the meter prints a receipt, but keep 30,000–50,000 won in cash for the one that does not. The Korean address on the taxi card is what avoids a conversation about spelling.
+Q: Are these figures what the meter will show?
+A: They are the published distance fare with no waiting time. Traffic adds: the meter charges 100 won per 30 seconds in Seoul and per 33 seconds in Busan and Incheon when the car is crawling.
+
+## Blog: A 74,999 receipt refunds 3,000; a 75,000 receipt refunds 5,000
+74,999 returns 3,000 and 75,000 returns 5,000. Refunds by basket size, the 300,000 receipt that pays 2,000 more split into three, and the caps: 15,000 minimum, 1,000,000 instant, 75,000 customs. Checked 13 Dec 2026.
+
+Answer:
+- The table is stepped, so a receipt of 74,999 returns 3,000 and one of 75,000 returns 5,000 — one more won, 2,000 more back; the same cliff sits at 30,000, 50,000 and 100,000.
+- A 300,000 basket in one receipt returns 19,000; three receipts of 100,000 return 21,000. At 500,000 splitting changes nothing, and from 750,000 a single receipt wins.
+- The caps decide the rest: 15,000 minimum per receipt, instant refund only under 1,000,000 per receipt and 5,000,000 per trip, and a customs check once the refund reaches 75,000.
+
+FAQ:
+Q: How much refund do I get on a 100,000 won receipt?
+A: 7,000 won, which is 7.0% of what you paid. A 50,000 receipt returns 3,000 and a 200,000 receipt returns 12,000.
+Q: Is the refund a percentage of the price?
+A: No. It is a table with 80 bands, published by the operator; the effective percentage moves between about 5% and 7.5% depending on where in the table your receipt lands.
+Q: Should I split my shopping into separate receipts?
+A: Only between roughly 150,000 and 400,000. Three receipts of 100,000 return 21,000 against 19,000 for one receipt of 300,000. At 500,000 it makes no difference, and at 750,000 one receipt returns 3,000 more.
+Q: What are the limits?
+A: 15,000 minimum per receipt, instant refund only under 1,000,000 per receipt and 5,000,000 per trip, and at the airport a customs check once the refund reaches 75,000.
+Q: Is spending more to reach the next band worth it?
+A: Only if you were going to spend it anyway and the extra refund is larger than the extra spend — which it is at the 75,000 and 100,000 cliffs, where 1 won more returns 2,000 more.
+
+## Blog: Three stops, 195 minutes, 4,650 won: a Seoul evening that ends at the river
+Hongdae 90 minutes, Mangwon market 60, Yeouinaru and the Han River 45 — 195 minutes on Line 2, 6 and 5. Three fares at 1,550, the 30-minute transfer rule, and why the order matters in December. Checked 13 Dec 2026.
+
+Answer:
+- Hongdae (Line 2) 90 minutes, Mangwon market (Line 6) 60 and Yeouinaru on the Han River (Line 5) 45 add up to 195 minutes — three hours fifteen from an 18:00 start.
+- The evening costs 4,650 won in fares: 1,550 per ride, and each transfer inside 30 minutes stays on one fare, so the route is three fares and not five.
+- In December the order is the point — eat inside at Mangwon first, because the river is the coldest stop and the wind comes straight off the water.
+
+FAQ:
+Q: What time should I start?
+A: 18:00 works in any season: 195 minutes of stops plus about 25 minutes of moving puts you at the river around 21:00 and back on the subway before the last train.
+Q: How does the evening cost 4,650 when I change lines twice?
+A: Because a transfer made inside the paid area within 30 minutes — 60 minutes between 21:00 and 07:00 — counts as the same ride. Two lines changed still make one fare of 1,550.
+Q: Is this route sensible in December?
+A: Yes, in this order: Hongdae and the market are streets with food and shelter, and the river is the last stop and the shortest. Reverse it and you stand on the riverbank at the coldest hour with nowhere warm to go.
+Q: Can I eat at Mangwon market at night?
+A: The food alleys keep going into the evening and close stall by stall, so earlier is safer. Prices are on each stall's board; there is no single market price list to quote.
+Q: What if I miss the last subway?
+A: Then a taxi: the metre starts at 4,800 for 1.6 km, and from 22:00 a 20% night band applies, rising to 40% between 23:00 and 02:00. From Yeouido to Hongdae that is a short ride, not a long one.
+
 ## Blog: A rainy day in Seoul: six hours indoors for ₩6,200 in fares
 Four indoor stops in Myeongdong, Dongdaemun, Seongsu and COEX take 360 minutes, three subway rides at ₩1,550 plus the ride home. The AirKorea PM2.5 line that turns a dry day into a rain day. Checked 12 Dec 2026.
 

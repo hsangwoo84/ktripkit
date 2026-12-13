@@ -521,6 +521,74 @@ for _v in (data.SUBWAY_FARE, 3 * data.SUBWAY_FARE, 4 * data.SUBWAY_FARE,
 check(data.PM25_GRADES[1][0] == 35 and "35 ㎍/㎥" in RAIN and "36 ㎍/㎥" in RAIN,
       "rain post: PM2.5 grade boundary drifted")
 
+# --- 2026-12-13 batch -------------------------------------------------------
+# Pharmacy post: the hotline numbers, the hours and the night taxi figures come
+# from data.py / the operator lists quoted in the post.
+PHARM = POSTS["korea-pharmacy-open-late-night-2026"]["langs"]["en"]["body"]
+for _num in data.EMERGENCY_NUMBERS:
+    check(_num["tel"] in PHARM, f"pharmacy post: {_num['tel']} missing")
+for _v in ("39", "28", "13", "22:00", "01:00", "09:00", "19:00", "08:00", "12"):
+    check(_v in PHARM, f"pharmacy post: {_v} missing")
+_S = data.TAXI_CITIES["seoul"]
+_ph_steps = -(-(5000 - int(_S["base_km"] * 1000)) // _S["per_m"])
+for _v in (f"{_S['base']:,}", f"{data.SUBWAY_FARE:,}", f"{data.BUS_FARE:,}",
+           f"{6700 + _ph_steps * 140:,}", f"{_S['base'] + _ph_steps * _S['per_won']:,}"):
+    check(_v in PHARM, f"pharmacy post: {_v} missing")
+
+# Taxi post: every distance fare must fall out of TAXI_CITIES, and the night
+# estimates must follow from the published night percentages.
+TAXICITY = POSTS["busan-jeju-incheon-taxi-fare-2026"]["langs"]["en"]["body"]
+
+def _fare(city, km):
+    c = data.TAXI_CITIES[city]
+    extra = max(0, km - c["base_km"])
+    return c["base"] + round(extra * 1000 / c["per_m"]) * c["per_won"]
+
+for _city in ("seoul", "incheon", "busan", "jeju"):
+    _c = data.TAXI_CITIES[_city]
+    check(f"{_c['base']:,}" in TAXICITY, f"taxi-cities post: {_city} base fare missing")
+    check(f"{_c['per_m']} m" in TAXICITY, f"taxi-cities post: {_city} step {_c['per_m']} m missing")
+    for _km in (3, 5, 10):
+        check(f"{_fare(_city, _km):,}" in TAXICITY,
+              f"taxi-cities post: {_city} {_km} km fare {_fare(_city, _km):,} missing")
+check(_fare("jeju", 10) < _fare("busan", 10) < _fare("incheon", 10) < _fare("seoul", 10) + 1,
+      "taxi-cities post: the day order Seoul >= Incheon >= Busan >= Jeju no longer holds")
+for _city, _pct in (("seoul", 0.4), ("incheon", 0.4), ("busan", 0.2), ("busan", 0.3), ("jeju", 0.2)):
+    _est = round(_fare(_city, 10) * (1 + _pct) / 100) * 100
+    check(f"{_est:,}" in TAXICITY, f"taxi-cities post: {_city} 10 km at +{int(_pct*100)}% ({_est:,}) missing")
+
+# Refund post: every bracket, split and cap printed must follow from the table.
+BRACKET = POSTS["korea-tax-refund-brackets-thresholds-2026"]["langs"]["en"]["body"]
+for _amount in (15_000, 20_000, 30_000, 50_000, 75_000, 100_000, 200_000, 300_000, 500_000, 1_000_000):
+    check(f"{refund_for(_amount):,}" in BRACKET, f"bracket post: refund for {_amount:,} missing")
+for _under, _over in ((29_999, 30_000), (49_999, 50_000), (74_999, 75_000), (99_999, 100_000)):
+    check(refund_for(_over) - refund_for(_under) > 0,
+          f"bracket post: {_under:,} -> {_over:,} is no longer a rise")
+    check(f"{refund_for(_under):,}" in BRACKET and f"{refund_for(_over):,}" in BRACKET,
+          f"bracket post: the {_over:,} cliff figures drifted")
+for _total, _parts in ((200_000, 2), (300_000, 3), (400_000, 4), (500_000, 5)):
+    _each = (_total // _parts // 1000) * 1000
+    _split = refund_for(_each) * _parts
+    check(f"{_split:,}" in BRACKET, f"bracket post: {_parts} x {_each:,} split refund {_split:,} missing")
+check(refund_for(300_000) + 2_000 == refund_for(100_000) * 3, "bracket post: 300,000 split maths")
+check(refund_for(1_000_000) - 5_000 == refund_for(500_000) * 2, "bracket post: 1,000,000 split maths")
+for _v in (data.REFUND_MIN, data.INSTANT_MAX_RECEIPT, data.INSTANT_MAX_TRIP,
+           data.DOWNTOWN_MAX_RECEIPT, data.CUSTOMS_CHECK_REFUND):
+    check(f"{_v:,}" in BRACKET, f"bracket post: cap {_v:,} missing")
+
+# Evening route: stop minutes come from data.COURSES, fares from data.py.
+EVENING = POSTS["seoul-evening-route-hongdae-mangwon-hangang-2026"]["langs"]["en"]["body"]
+NIGHT = {c["id"]: c for c in data.COURSES}["seoul-night-half"]
+for _s in NIGHT["stops"]:
+    check(f"{_s[4]} min" in EVENING, f"evening post: {_s[4]}-minute stop missing")
+check(sum(s[4] for s in NIGHT["stops"]) == 195, "evening post: stops no longer add up to 195 minutes")
+check("195 minutes" in EVENING, "evening post: the three-hour total drifted")
+for _v in (data.SUBWAY_FARE, 3 * data.SUBWAY_FARE,
+           3 * data.SUBWAY_FARE + PRICES["coffee"]):
+    check(f"{_v:,}" in EVENING, f"evening post: fare {_v:,} missing")
+check(f"{PRICES['coffee']:,}" in EVENING, "evening post: coffee price drifted")
+check(f"{data.TAXI_CITIES['seoul']['base']:,}" in EVENING, "evening post: taxi base drifted")
+
 # the hub must feature exactly one post
 check(sum(1 for p in POSTS.values() if p.get("featured")) == 1,
       "blog: more than one featured post")

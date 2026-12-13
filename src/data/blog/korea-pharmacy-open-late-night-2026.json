@@ -1,0 +1,493 @@
+{
+ "slug": "korea-pharmacy-open-late-night-2026",
+ "category": "food",
+ "publish": "2026-12-13",
+ "updated": "2026-12-13",
+ "order": 87,
+ "cta": [
+  "emergency",
+  "diet-card"
+ ],
+ "langs": {
+  "en": {
+   "short": "Night pharmacy: 39 counters",
+   "kicker": "K-TripKit Blog · Food & daily life",
+   "h1": "Sick at 23:00 in Korea: where the medicine is, hour by hour",
+   "lead": "Korean pharmacies keep shop hours — about 09:00–19:00 on weekdays, and most close on Sunday. What is left after that is a public late-night pharmacy (22:00–01:00, 39 of them in Seoul, 28 every day), a district-registered convenience store with 13 listed basics, or 119. This is the order to try them in.",
+   "title": "A pharmacy after dark in Korea: 39 night counters, 13 shop basics",
+   "headline": "The pharmacy clock: 09:00–19:00, then 39 late counters",
+   "description": "Korean pharmacies shut around 19:00 and most close on Sunday. Seoul's 39 public late-night pharmacies run 22:00–01:00 (28 daily), registered convenience stores sell 13 basics, and 1330 answers 24 h. Checked 13 Dec 2026.",
+   "summary": [
+    "Pharmacies run about 09:00–19:00 on weekdays and most close on Sunday; Seoul's 39 public late-night pharmacies open 22:00–01:00, and 28 of those open every day of the year.",
+    "After 01:00 a 24-hour pharmacy is rare: a district-registered convenience store sells 13 government-listed basics — fever and pain relief, cold medicine, digestive tablets, patches — one pack per person and not to under-12s.",
+    "1330 (24 h, English, Japanese, Chinese) and 119 (interpreter on the call) cover the rest, and the twelve Korean sentences below are what the counter reads."
+   ],
+   "keywords": [
+    "korea pharmacy hours",
+    "late night pharmacy seoul",
+    "buy medicine korea convenience store",
+    "korea 1330 hotline",
+    "pharmacy open on sunday korea"
+   ],
+   "cover_alt": "A small Korean neighbourhood pharmacy at night, a green cross glowing above the counter where an older pharmacist hands a paper packet to a traveler, snow in the narrow alley",
+   "figure_alt": "Bar chart of opening hours per option: a weekday pharmacy 10 hours, a late-night pharmacy 3 hours, the 1330 hotline 24 hours, 119 24 hours",
+   "figure_caption": "Hours covered per option, from the Seoul late-night pharmacy list, the Ministry of Health and Welfare list and the hotline hours, checked 13 Dec 2026.",
+   "figure": {
+    "unit": "h",
+    "bars": [
+     {
+      "label": "Weekday pharmacy",
+      "text": "10 h",
+      "value": 10,
+      "note": "09:00–19:00"
+     },
+     {
+      "label": "Late-night pharmacy",
+      "text": "3 h",
+      "value": 3,
+      "note": "22:00–01:00"
+     },
+     {
+      "label": "1330 hotline",
+      "text": "24 h",
+      "value": 24,
+      "note": "EN · JA · ZH"
+     },
+     {
+      "label": "119",
+      "text": "24 h",
+      "value": 24,
+      "note": "interpreter on the call",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "What time do pharmacies close in Korea?",
+     "Weekday hours are usually around 09:00–19:00, Saturday is often shorter and most branches close on Sunday. The exception is a public late-night pharmacy: 22:00–01:00, 39 of them in Seoul."
+    ],
+    [
+     "Can I buy medicine in a convenience store?",
+     "Only the 13 government-listed basics — fever and pain relief, cold medicine, digestive tablets, patches among them — and only at stores registered with the district office. One pack per person, not sold to children under 12."
+    ],
+    [
+     "What do I do at 2 a.m.?",
+     "Call 1330 if you need someone who speaks English, or 119 if it is serious: 119 keeps an interpreter on the call. At that hour the pharmacy options are the 24-hour branches near a university hospital, and E-gen says which emergency rooms are taking patients."
+    ],
+    [
+     "Do I need ID or insurance at a pharmacy?",
+     "No. You pay the shelf price, and there is no consultation fee. Prescription medicine needs a clinic visit first, and the receipt from the pharmacy is what you claim on travel insurance."
+    ],
+    [
+     "How much is a taxi to a pharmacy at night?",
+     "Seoul's meter starts at 4,800 for 1.6 km; from 23:00 to 02:00 the night band adds 40%, so a 5 km ride that costs 7,400 by day is 10,340 then."
+    ]
+   ],
+   "sources": [
+    [
+     "Seoul Metropolitan Government — public late-night pharmacies (39 branches, 22:00–01:00)",
+     "https://news.seoul.go.kr/welfare/archives/567003"
+    ],
+    [
+     "Ministry of Health and Welfare — medicines sold outside a pharmacy",
+     "https://www.mohw.go.kr/menu.es?mid=a10702040200"
+    ],
+    [
+     "Korea Tourism Organization — 1330 Korea Travel Helpline",
+     "https://english1.visitkorea.or.kr/enu/TRV/TV_ENG_3_1.jsp"
+    ],
+    [
+     "National Fire Agency — 119 call and interpretation",
+     "https://www.nfa.go.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer</h2>\n<p>In Korea a pharmacy is a shop with a pharmacist behind the counter, and it keeps shop hours: about <strong>09:00–19:00</strong> on weekdays, shorter on Saturday, and closed on Sunday at most branches.</p>\n<p>What saves the evening is the <strong>public late-night pharmacy</strong> (심야약국): open <strong>22:00–01:00</strong>, <strong>39</strong> of them across Seoul's 25 districts, and <strong>28</strong> of those open every day of the year.</p>\n<p>After 01:00 the realistic answers are a district-registered convenience store with <strong>13</strong> government-listed basics, or <strong>119</strong> if it is serious — 119 keeps an interpreter on the call.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='hours'>The clock, hour by hour</h2>\n<p>The plan depends on the time, not on the symptom. This is the order to try.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Where to go, by the hour, checked 13 Dec 2026</caption>\n<thead><tr><th scope='col'>Time</th><th scope='col'>What is open</th><th scope='col'>What to expect</th></tr></thead>\n<tbody>\n<tr><td>09:00–19:00</td><td>any pharmacy</td><td>the full range; bring the Korean sentence you need to say</td></tr>\n<tr><td>19:00–22:00</td><td>late-closing neighbourhood pharmacies</td><td>a few stay open past 20:00; the door sign gives the day's hours</td></tr>\n<tr><td>22:00–01:00</td><td>public late-night pharmacies</td><td>39 in Seoul, 28 of them every day of the year</td></tr>\n<tr><td>01:00–09:00</td><td>registered convenience stores, 119, hospital ER</td><td>13 listed basics only; E-gen for emergency rooms</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Hours are the common pattern, not a promise for one branch: a neighbourhood pharmacy can close at 18:30 on a weekday, and Sunday closing is the norm rather than a rule for every shop.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>The 39 counters that stay open late</h2>\n<p>Seoul publishes a list of public late-night pharmacies: <strong>39</strong> branches across the 25 districts, open <strong>22:00–01:00</strong>, with <strong>28</strong> of them on duty every day. They are ordinary pharmacies that took the public duty, so the sign outside is the same green cross as any other.</p>\n{{FIGURE}}\n<p>Finding one is a map search, not a phone book: type <strong>심야약국</strong> into Naver Map or Kakao Map with your location on. Because the list follows a duty roster, call before you walk: the branch that was open last week may be off duty tonight.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='after-one'>After 01:00: thirteen items behind a shop counter</h2>\n<p>Convenience stores registered with the district office may sell <strong>13</strong> government-listed basics — fever and pain relief, cold medicine, digestive tablets, patches and a few more. The rules are printed at the till: one pack per person, and nothing is sold to children under 12.</p>\n<p>That covers a headache, a cold or a grazed knee. It does not cover anything that needs a diagnosis — for that, <strong>E-gen</strong> lists which emergency rooms in the city are taking patients right now, university hospitals run international clinics with English-speaking staff, and <strong>119</strong> sends an ambulance with an interpreter on the line.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='words'>What to show at the counter</h2>\n<p>The person behind the counter speaks Korean, and a symptom described in English at 23:00 is a guessing game. Show one sentence in Korean instead; each of these asks for a product without naming a dose.</p>\n<div class='table-wrap'><table class='data'>\n<caption>The Korean sentences to show, from the site's pharmacy card</caption>\n<thead><tr><th scope='col'>Situation</th><th scope='col'>Korean to show</th><th scope='col'>Meaning</th></tr></thead>\n<tbody>\n<tr><td>Fever</td><td>열이 38도 이상 나고 몸살 기운이 있습니다. 해열진통제를 사고 싶습니다.</td><td>fever over 38 and aching; wants a fever and pain reliever</td></tr>\n<tr><td>Stomach</td><td>어제부터 설사와 복통이 있습니다. 지사제와 소화제를 사고 싶습니다.</td><td>diarrhoea and stomach pain since yesterday</td></tr>\n<tr><td>Cold</td><td>기침과 콧물이 나고 목이 아픕니다. 감기약을 사고 싶습니다.</td><td>cough, runny nose, sore throat</td></tr>\n<tr><td>Rash</td><td>피부에 두드러기가 나고 가렵습니다. 알레르기 약이 필요합니다.</td><td>hives and itching; wants an allergy medicine</td></tr>\n<tr><td>Injury</td><td>넘어져서 다쳐 부었습니다. 소독약과 밴드, 파스를 사고 싶습니다.</td><td>fell and it is swollen; wants antiseptic, bandage, patch</td></tr>\n<tr><td>Tooth</td><td>이가 아파서 잠을 못 잤습니다. 치통에 듣는 진통제가 필요합니다.</td><td>toothache kept them awake</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>The sentences ask for a product; they do not name a medicine or a dose. What you take is the pharmacist's call, and a pharmacist can refuse to sell when it looks wrong.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cost'>Getting there, and what it costs</h2>\n<p>At the counter you pay the shelf price. There is no consultation fee and no ID for an over-the-counter item, so a pharmacy stop is usually cheaper than the taxi that gets you there.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Night transport to a pharmacy, published fares, checked 13 Dec 2026</caption>\n<thead><tr><th scope='col'>Option</th><th scope='col' class='num'>Fare</th><th scope='col'>When it works</th></tr></thead>\n<tbody>\n<tr><td>Subway</td><td class='num'>₩1,550</td><td>until roughly midnight, depending on the line</td></tr>\n<tr><td>Bus</td><td class='num'>₩1,500</td><td>night buses run after the subway stops</td></tr>\n<tr><td>Taxi, 5 km, evening</td><td class='num'>₩7,400</td><td>before 22:00</td></tr>\n<tr><td>Taxi, 5 km, 23:00–02:00</td><td class='num'>₩10,340</td><td>the 40% night band; base 6,700, 140 per 131 m</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Taxi figures are the Seoul mid-size meter (base 4,800 for 1.6 km, 100 per 131 m), with the published night surcharge applied to the base and the distance step. Traffic adds to both.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='phones'>The four numbers</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Numbers that work from any Korean phone, checked 13 Dec 2026</caption>\n<thead><tr><th scope='col' class='num'>Number</th><th scope='col'>Who answers</th><th scope='col'>Hours</th></tr></thead>\n<tbody>\n<tr><td class='num'>119</td><td>fire and ambulance, interpreter on the call</td><td>24 h</td></tr>\n<tr><td class='num'>112</td><td>police</td><td>24 h</td></tr>\n<tr><td class='num'>1330</td><td>Korea Travel Helpline — English, Japanese, Chinese</td><td>24 h; Russian, Vietnamese, Thai, Malay 08:00–19:00</td></tr>\n<tr><td class='num'>1345</td><td>immigration and visa questions</td><td>Mon–Fri 09:00–22:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>1330 can pass you to 119 or 1345, and it is the one number that will talk a pharmacist through your problem for you. From a foreign SIM, add +82-2.</p>\n{{CTA}}\n</section>\n"
+  },
+  "ja": {
+   "short": "深夜薬局は39店",
+   "kicker": "K-TripKit ブログ · グルメ・生活",
+   "h1": "韓国で23時に具合が悪くなったら：時間帯ごとの行き先",
+   "lead": "韓国の薬局は店の営業時間で動きます。平日はおおむね09:00〜19:00、日曜はほとんどが休みです。それ以降に残るのは、公共深夜薬局（22:00〜01:00、ソウルに39店、うち28店は毎日）、地区に登録されたコンビニの13品目、そして119です。試す順番をまとめました。",
+   "title": "韓国の夜の薬局：深夜39店とコンビニ13品目",
+   "headline": "薬局の時計：09:00〜19:00、そのあと39店",
+   "description": "韓国の薬局は19時ごろに閉まり、日曜はほとんど休みです。ソウルの公共深夜薬局は39店が22:00〜01:00（28店は毎日）、登録コンビニは13品目、1330は24時間。確認日 2026年12月13日。",
+   "summary": [
+    "薬局は平日おおむね09:00〜19:00、日曜はほとんどが休みです。ソウルの公共深夜薬局39店は22:00〜01:00で、うち28店は年中毎日開いています。",
+    "01:00を過ぎると24時間薬局はまれです。地区に登録されたコンビニが、国が定めた13品目（解熱鎮痛剤・風邪薬・消化剤・湿布など）を1人1個、12歳未満には販売しません。",
+    "残りは1330（24時間・英語／日本語／中国語）と119（通話に通訳）が埋めます。カウンターで見せる韓国語の文12個も下に載せています。"
+   ],
+   "keywords": [
+    "韓国 薬局 営業時間",
+    "ソウル 深夜薬局",
+    "韓国 コンビニ 薬",
+    "1330 観光ホットライン",
+    "韓国 日曜 薬局"
+   ],
+   "cover_alt": "夜の韓国の町の小さな薬局。カウンターの上に緑の十字が光り、白衣の薬剤師が紙包みを旅行者に手渡している。細い路地に雪",
+   "figure_alt": "選択肢ごとの対応時間の棒グラフ：平日の薬局10時間、深夜薬局3時間、1330は24時間、119は24時間",
+   "figure_caption": "各手段が対応する時間。ソウル市の深夜薬局リスト、保健福祉部の品目リスト、ホットラインの受付時間より（2026年12月13日確認）。",
+   "figure": {
+    "unit": "時間",
+    "bars": [
+     {
+      "label": "平日の薬局",
+      "text": "10時間",
+      "value": 10,
+      "note": "09:00〜19:00"
+     },
+     {
+      "label": "深夜薬局",
+      "text": "3時間",
+      "value": 3,
+      "note": "22:00〜01:00"
+     },
+     {
+      "label": "1330",
+      "text": "24時間",
+      "value": 24,
+      "note": "英・日・中"
+     },
+     {
+      "label": "119",
+      "text": "24時間",
+      "value": 24,
+      "note": "通話に通訳",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "韓国の薬局は何時に閉まりますか？",
+     "平日はおおむね09:00〜19:00、土曜は短く、日曜はほとんどが休みです。例外が公共深夜薬局で、22:00〜01:00、ソウルに39店あります。"
+    ],
+    [
+     "コンビニで薬は買えますか？",
+     "国が定めた13品目（解熱鎮痛剤・風邪薬・消化剤・湿布など）だけで、しかも地区に登録された店に限ります。1人1個、12歳未満には売れません。"
+    ],
+    [
+     "深夜2時はどうすればいいですか？",
+     "英語で相談したいなら1330、緊急なら119です。119は通話に通訳が入ります。その時間に開いている薬局は大学病院周辺の24時間店で、救急外来はE-genで受け入れ状況を確認できます。"
+    ],
+    [
+     "保険証や身分証は必要ですか？",
+     "不要です。棚の値段を払うだけで、相談料はかかりません。処方薬は先に診療所へ。薬局のレシートは旅行保険の請求に使えます。"
+    ],
+    [
+     "夜に薬局までタクシーで行くといくらですか？",
+     "ソウルの初乗りは1.6kmまで4,800ウォン。23:00〜02:00は40%の深夜割増で、昼なら7,400ウォンの5kmが10,340ウォンになります。"
+    ]
+   ],
+   "sources": [
+    [
+     "ソウル市 — 公共深夜薬局（39店・22:00〜01:00）",
+     "https://news.seoul.go.kr/welfare/archives/567003"
+    ],
+    [
+     "保健福祉部 — 薬局以外で買える医薬品",
+     "https://www.mohw.go.kr/menu.es?mid=a10702040200"
+    ],
+    [
+     "韓国観光公社 — 1330 韓国旅行ホットライン",
+     "https://english1.visitkorea.or.kr/enu/TRV/TV_ENG_3_1.jsp"
+    ],
+    [
+     "消防庁 — 119 通報と通訳",
+     "https://www.nfa.go.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>まず結論</h2>\n<p>韓国の薬局はカウンター越しに薬剤師がいる「店」で、店の時間で動きます。平日はおおむね<strong>09:00〜19:00</strong>、土曜は短く、日曜はほとんどの店が休みです。</p>\n<p>夜を救うのが<strong>公共深夜薬局</strong>（심야약국）。<strong>22:00〜01:00</strong>で、ソウル25区に<strong>39</strong>店、うち<strong>28</strong>店は年中毎日開いています。</p>\n<p>01:00を過ぎたら現実的な選択肢は、地区に登録されたコンビニの<strong>13</strong>品目か、深刻なら<strong>119</strong>です。119は通話に通訳が入ります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='hours'>時計で決まる行き先</h2>\n<p>決め手は症状ではなく時刻です。試す順番は次のとおりです。</p>\n<div class='table-wrap'><table class='data'>\n<caption>時間帯ごとの行き先（2026年12月13日確認）</caption>\n<thead><tr><th scope='col'>時間</th><th scope='col'>開いている場所</th><th scope='col'>補足</th></tr></thead>\n<tbody>\n<tr><td>09:00〜19:00</td><td>どの薬局でも</td><td>品揃えは一番。韓国語の文を用意して行く</td></tr>\n<tr><td>19:00〜22:00</td><td>遅くまで開ける町の薬局</td><td>20時を過ぎても開く店は少数。ドアの表示がその日の営業時間</td></tr>\n<tr><td>22:00〜01:00</td><td>公共深夜薬局</td><td>ソウルに39店、うち28店は年中毎日</td></tr>\n<tr><td>01:00〜09:00</td><td>登録コンビニ、119、病院の救急外来</td><td>コンビニは13品目のみ。救急外来はE-genで確認</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>営業時間はあくまで一般的な傾向で、店ごとの約束ではありません。平日18:30に閉まる町の薬局もあり、日曜休みもすべての店に当てはまる規則ではありません。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>遅くまで開いている39のカウンター</h2>\n<p>ソウル市は公共深夜薬局のリストを公開しています。25区で<strong>39</strong>店、<strong>22:00〜01:00</strong>、うち<strong>28</strong>店が毎日当番です。特別な薬局ではなく、公共の当番を引き受けた普通の薬局なので、店先の看板はどこにでもある緑の十字です。</p>\n{{FIGURE}}\n<p>探すのは電話帳ではなく地図です。現在地を入れたNaverマップかKakaoマップに<strong>심야약국</strong>と打ちます。当番表で回っているので、行く前に電話を。先週開いていた店が今日は休み、ということが普通にあります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='after-one'>01:00を過ぎたら：カウンターの後ろの13品目</h2>\n<p>地区に登録されたコンビニは、国が定めた<strong>13</strong>品目を売れます。解熱鎮痛剤、風邪薬、消化剤、湿布などです。レジに規則が貼ってあります。1人1個、12歳未満には販売しません。</p>\n<p>これで足りるのは頭痛、風邪、すり傷までです。診断が要るものは対象外で、その場合は<strong>E-gen</strong>でいま受け入れている救急外来を調べ、大学病院の国際診療科（英語可）を使い、<strong>119</strong>に救急車を頼みます。通訳は電話で入ります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='words'>カウンターで見せるもの</h2>\n<p>カウンターの人は韓国語で話します。23時に英語で症状を説明するのは当てずっぽうになります。代わりに韓国語の1文を見せてください。どれも商品を求める文で、用量は指定しません。</p>\n<div class='table-wrap'><table class='data'>\n<caption>見せる韓国語（当サイトの薬局カードより）</caption>\n<thead><tr><th scope='col'>状況</th><th scope='col'>見せる韓国語</th><th scope='col'>意味</th></tr></thead>\n<tbody>\n<tr><td>熱</td><td>열이 38도 이상 나고 몸살 기운이 있습니다. 해열진통제를 사고 싶습니다.</td><td>38度以上の熱と体の痛み。解熱鎮痛剤が欲しい</td></tr>\n<tr><td>お腹</td><td>어제부터 설사와 복통이 있습니다. 지사제와 소화제를 사고 싶습니다.</td><td>昨日から下痢と腹痛。下痢止めと消化剤が欲しい</td></tr>\n<tr><td>風邪</td><td>기침과 콧물이 나고 목이 아픕니다. 감기약을 사고 싶습니다.</td><td>咳、鼻水、喉の痛み。風邪薬が欲しい</td></tr>\n<tr><td>発疹</td><td>피부에 두드러기가 나고 가렵습니다. 알레르기 약이 필요합니다.</td><td>じんましんとかゆみ。アレルギー薬が必要</td></tr>\n<tr><td>けが</td><td>넘어져서 다쳐 부었습니다. 소독약과 밴드, 파스를 사고 싶습니다.</td><td>転んで腫れた。消毒薬と絆創膏、湿布が欲しい</td></tr>\n<tr><td>歯</td><td>이가 아파서 잠을 못 잤습니다. 치통에 듣는 진통제가 필요합니다.</td><td>歯痛で眠れなかった。歯痛に効く鎮痛剤が必要</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>文は商品を求めるだけで、薬の名前や用量は指定しません。何を飲むかは薬剤師の判断で、合わないと判断すれば販売を断ることもあります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cost'>行き方と費用</h2>\n<p>カウンターでは棚の値段を払います。相談料はなく、市販薬に身分証も要りません。薬局に寄る費用は、そこまでのタクシー代より安く済むのが普通です。</p>\n<div class='table-wrap'><table class='data'>\n<caption>夜に薬局へ行く手段と運賃（公式運賃、2026年12月13日確認）</caption>\n<thead><tr><th scope='col'>手段</th><th scope='col' class='num'>運賃</th><th scope='col'>使える時間</th></tr></thead>\n<tbody>\n<tr><td>地下鉄</td><td class='num'>1,550ウォン</td><td>路線にもよるが24時前後まで</td></tr>\n<tr><td>バス</td><td class='num'>1,500ウォン</td><td>地下鉄が止まった後の深夜バス</td></tr>\n<tr><td>タクシー 5km・夜</td><td class='num'>7,400ウォン</td><td>22:00より前</td></tr>\n<tr><td>タクシー 5km・23:00〜02:00</td><td class='num'>10,340ウォン</td><td>40%の深夜割増。初乗り6,700、131mごと140</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>タクシーはソウルの中型メーター（初乗り1.6kmまで4,800、131mごと100）に、公表されている深夜割増を初乗りと距離運賃に適用した数字です。渋滞はどちらにも加算されます。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='phones'>4つの番号</h2>\n<div class='table-wrap'><table class='data'>\n<caption>韓国の電話からそのまま掛けられる番号（2026年12月13日確認）</caption>\n<thead><tr><th scope='col' class='num'>番号</th><th scope='col'>誰が出るか</th><th scope='col'>時間</th></tr></thead>\n<tbody>\n<tr><td class='num'>119</td><td>消防・救急、通話に通訳</td><td>24時間</td></tr>\n<tr><td class='num'>112</td><td>警察</td><td>24時間</td></tr>\n<tr><td class='num'>1330</td><td>韓国観光ホットライン（英・日・中）</td><td>24時間。露・越・タイ・マレー語は08:00〜19:00</td></tr>\n<tr><td class='num'>1345</td><td>出入国・ビザの相談</td><td>月〜金 09:00〜22:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>1330は119や1345につないでもらえます。薬剤師に症状を伝えてほしいときに頼る番号です。海外SIMからは+82-2を付けます。</p>\n{{CTA}}\n</section>\n"
+  },
+  "zh-tw": {
+   "short": "深夜藥局 39 家",
+   "kicker": "K-TripKit 部落格 · 美食・生活",
+   "h1": "在韓國晚上 11 點不舒服：按時間找藥局",
+   "lead": "韓國的藥局照店家的時間營業，平日大約 09:00–19:00，週日多數休息。之後還能依靠的是公共深夜藥局（22:00–01:00，首爾 39 家，其中 28 家每天開）、地區登記的便利商店 13 項成藥，或 119。以下是嘗試順序。",
+   "title": "韓國夜裡的藥局：39 家深夜店與 13 項成藥",
+   "headline": "藥局的時鐘：09:00–19:00，之後剩 39 家",
+   "description": "韓國藥局約 19:00 關門，週日大多休息。首爾公共深夜藥局 39 家營業 22:00–01:00（28 家每天開），登記便利商店可賣 13 項成藥，1330 為 24 小時。查核日 2026 年 12 月 13 日。",
+   "summary": [
+    "藥局平日約 09:00–19:00 營業，週日幾乎都休息；首爾 39 家公共深夜藥局 22:00–01:00 開門，其中 28 家全年每天開。",
+    "01:00 之後 24 小時藥局很少：地區登記的便利商店可賣政府指定的 13 項成藥（退燒止痛、感冒藥、腸胃藥、貼布等），一人一份，不賣給 12 歲以下。",
+    "其餘交給 1330（24 小時，英日中文）與 119（通話中有翻譯），下方 12 句韓文就是櫃檯要看的話。"
+   ],
+   "keywords": [
+    "韓國 藥局 營業時間",
+    "首爾 深夜藥局",
+    "韓國 便利商店 藥",
+    "1330 旅遊熱線",
+    "韓國 週日 藥局"
+   ],
+   "cover_alt": "夜裡韓國社區的小藥局，櫃檯上方亮著綠色十字，穿白衣的藥劑師把紙包遞給旅人，窄巷裡有積雪",
+   "figure_alt": "各選項的服務時數長條圖：平日藥局 10 小時、深夜藥局 3 小時、1330 為 24 小時、119 為 24 小時",
+   "figure_caption": "各選項涵蓋的時數。來源為首爾市深夜藥局名單、保健福祉部品項與熱線服務時間（2026 年 12 月 13 日查核）。",
+   "figure": {
+    "unit": "小時",
+    "bars": [
+     {
+      "label": "平日藥局",
+      "text": "10 小時",
+      "value": 10,
+      "note": "09:00–19:00"
+     },
+     {
+      "label": "深夜藥局",
+      "text": "3 小時",
+      "value": 3,
+      "note": "22:00–01:00"
+     },
+     {
+      "label": "1330 熱線",
+      "text": "24 小時",
+      "value": 24,
+      "note": "英・日・中"
+     },
+     {
+      "label": "119",
+      "text": "24 小時",
+      "value": 24,
+      "note": "通話中有翻譯",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "韓國藥局幾點關門？",
+     "平日約 09:00–19:00，週六較短，週日幾乎都休息。例外是公共深夜藥局：22:00–01:00，首爾有 39 家。"
+    ],
+    [
+     "便利商店買得到藥嗎？",
+     "只限政府指定的 13 項成藥（退燒止痛、感冒藥、腸胃藥、貼布等），而且只在地區登記的門市。一人一份，不賣給 12 歲以下。"
+    ],
+    [
+     "凌晨 2 點該怎麼辦？",
+     "需要說英語的人就打 1330，情況緊急就打 119（通話中有翻譯）。那個時間還開的藥局是大學醫院周邊的 24 小時店，急診室收治情況可在 E-gen 查。"
+    ],
+    [
+     "藥局需要證件或保險嗎？",
+     "不用。付架上的價格即可，沒有問診費。處方藥得先看診，藥局的收據可拿去申請旅遊保險。"
+    ],
+    [
+     "夜裡搭計程車去藥局多少錢？",
+     "首爾起跳 1.6 公里 4,800 韓元；23:00–02:00 夜間加成 40%，白天 7,400 韓元的 5 公里，此時是 10,340 韓元。"
+    ]
+   ],
+   "sources": [
+    [
+     "首爾市 — 公共深夜藥局（39 家，22:00–01:00）",
+     "https://news.seoul.go.kr/welfare/archives/567003"
+    ],
+    [
+     "保健福祉部 — 藥局以外可購買的醫藥品",
+     "https://www.mohw.go.kr/menu.es?mid=a10702040200"
+    ],
+    [
+     "韓國觀光公社 — 1330 旅遊熱線",
+     "https://english1.visitkorea.or.kr/enu/TRV/TV_ENG_3_1.jsp"
+    ],
+    [
+     "消防廳 — 119 報案與通譯",
+     "https://www.nfa.go.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>先說結論</h2>\n<p>韓國的藥局是「店」，櫃檯後有藥劑師，營業時間也照店家走：平日大約 <strong>09:00–19:00</strong>，週六更短，週日多數店休息。</p>\n<p>撐過夜晚的是<strong>公共深夜藥局</strong>（심야약국）：<strong>22:00–01:00</strong>，首爾 25 個區共 <strong>39</strong> 家，其中 <strong>28</strong> 家全年每天開。</p>\n<p>01:00 之後，務實的選擇是地區登記便利商店的 <strong>13</strong> 項成藥，情況嚴重就打 <strong>119</strong>——119 通話中配有翻譯。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='hours'>用時鐘決定去哪裡</h2>\n<p>決定順序的是時間，不是症狀。下面照時間排。</p>\n<div class='table-wrap'><table class='data'>\n<caption>按時間決定的去處（2026 年 12 月 13 日查核）</caption>\n<thead><tr><th scope='col'>時間</th><th scope='col'>開著的地方</th><th scope='col'>要注意</th></tr></thead>\n<tbody>\n<tr><td>09:00–19:00</td><td>任何藥局</td><td>品項最完整，帶著韓文句子去</td></tr>\n<tr><td>19:00–22:00</td><td>開得晚的社區藥局</td><td>過 20:00 還開的是少數，當天時間看門口標示</td></tr>\n<tr><td>22:00–01:00</td><td>公共深夜藥局</td><td>首爾 39 家，其中 28 家全年每天</td></tr>\n<tr><td>01:00–09:00</td><td>登記便利商店、119、醫院急診</td><td>便利商店只賣 13 項；急診用 E-gen 查</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>營業時間是常見型態，不是單一店家的保證：社區藥局可能平日 18:30 就關，週日休息也不是每一家都一樣。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>營業到深夜的 39 個櫃檯</h2>\n<p>首爾市公開公共深夜藥局名單：25 個區共 <strong>39</strong> 家，<strong>22:00–01:00</strong> 營業，其中 <strong>28</strong> 家每天輪值。它們不是特殊藥局，只是接下公共值班的普通藥局，所以門口掛的仍是同樣的綠色十字。</p>\n{{FIGURE}}\n<p>找它靠地圖而不是電話簿：在 Naver Map 或 Kakao Map 打開定位，輸入 <strong>심야약국</strong>。名單照輪值表走，出發前先打電話——上週開的那家，今晚可能不當班。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='after-one'>01:00 之後：櫃檯後的 13 項</h2>\n<p>在地區登記的便利商店可以賣政府指定的 <strong>13</strong> 項成藥：退燒止痛、感冒藥、腸胃藥、貼布等。收銀台貼著規則：一人一份，不賣給 12 歲以下。</p>\n<p>這足以處理頭痛、感冒或擦傷，但不處理需要診斷的情況。那種時候用 <strong>E-gen</strong> 查哪間急診室正在收治，大學醫院的國際門診有英語人員，<strong>119</strong> 會派救護車並在電話中提供翻譯。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='words'>在櫃檯要出示什麼</h2>\n<p>櫃檯的人說韓語。晚上 11 點用英語描述症狀，等於讓對方猜。直接出示一句韓文，下面每句都只是要買東西，不指定劑量。</p>\n<div class='table-wrap'><table class='data'>\n<caption>可出示的韓文句子（取自本站藥局卡）</caption>\n<thead><tr><th scope='col'>狀況</th><th scope='col'>韓文</th><th scope='col'>意思</th></tr></thead>\n<tbody>\n<tr><td>發燒</td><td>열이 38도 이상 나고 몸살 기운이 있습니다. 해열진통제를 사고 싶습니다.</td><td>燒到 38 度以上、全身痠痛，想買退燒止痛藥</td></tr>\n<tr><td>腸胃</td><td>어제부터 설사와 복통이 있습니다. 지사제와 소화제를 사고 싶습니다.</td><td>昨天開始拉肚子與腹痛，想買止瀉與腸胃藥</td></tr>\n<tr><td>感冒</td><td>기침과 콧물이 나고 목이 아픕니다. 감기약을 사고 싶습니다.</td><td>咳嗽、流鼻水、喉嚨痛，想買感冒藥</td></tr>\n<tr><td>起疹</td><td>피부에 두드러기가 나고 가렵습니다. 알레르기 약이 필요합니다.</td><td>皮膚起蕁麻疹又癢，需要抗過敏藥</td></tr>\n<tr><td>外傷</td><td>넘어져서 다쳐 부었습니다. 소독약과 밴드, 파스를 사고 싶습니다.</td><td>跌倒腫起來，想買消毒藥、OK 繃、貼布</td></tr>\n<tr><td>牙痛</td><td>이가 아파서 잠을 못 잤습니다. 치통에 듣는 진통제가 필요합니다.</td><td>牙痛到睡不著，需要治牙痛的止痛藥</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>句子只是要買東西，不指定藥名或劑量。吃什麼由藥劑師判斷，覺得不合適也可以拒賣。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cost'>怎麼去、多少錢</h2>\n<p>櫃檯付的是架上的價格，沒有問診費，買成藥也不用證件。跑一趟藥局的錢，通常比載你去的計程車便宜。</p>\n<div class='table-wrap'><table class='data'>\n<caption>夜裡去藥局的交通與票價（官方票價，2026 年 12 月 13 日查核）</caption>\n<thead><tr><th scope='col'>方式</th><th scope='col' class='num'>票價</th><th scope='col'>可用時段</th></tr></thead>\n<tbody>\n<tr><td>地鐵</td><td class='num'>1,550 韓元</td><td>依路線，約到午夜</td></tr>\n<tr><td>公車</td><td class='num'>1,500 韓元</td><td>地鐵收班後的深夜公車</td></tr>\n<tr><td>計程車 5 公里・晚間</td><td class='num'>7,400 韓元</td><td>22:00 之前</td></tr>\n<tr><td>計程車 5 公里・23:00–02:00</td><td class='num'>10,340 韓元</td><td>40% 夜間加成：起跳 6,700、每 131 公尺 140</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>計程車數字是首爾中型車跳表（起跳 1.6 公里 4,800、每 131 公尺 100），加上公告的夜間加成套用在起跳與里程上。塞車會再往上加。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='phones'>四個號碼</h2>\n<div class='table-wrap'><table class='data'>\n<caption>韓國手機可直接撥打的號碼（2026 年 12 月 13 日查核）</caption>\n<thead><tr><th scope='col' class='num'>號碼</th><th scope='col'>接聽單位</th><th scope='col'>時間</th></tr></thead>\n<tbody>\n<tr><td class='num'>119</td><td>消防與救護，通話中有翻譯</td><td>24 小時</td></tr>\n<tr><td class='num'>112</td><td>警察</td><td>24 小時</td></tr>\n<tr><td class='num'>1330</td><td>韓國旅遊熱線（英・日・中）</td><td>24 小時；俄・越・泰・馬來語 08:00–19:00</td></tr>\n<tr><td class='num'>1345</td><td>出入境與簽證諮詢</td><td>週一至週五 09:00–22:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>1330 可以幫你轉接 119 或 1345，也是能替你向藥劑師說明狀況的號碼。用外國 SIM 卡時前面加 +82-2。</p>\n{{CTA}}\n</section>\n"
+  },
+  "zh-cn": {
+   "short": "深夜药局 39 家",
+   "kicker": "K-TripKit 博客 · 美食与生活",
+   "h1": "在韩国晚上 11 点不舒服：按时间找药局",
+   "lead": "韩国的药局按店铺时间营业，平日大约 09:00–19:00，周日多数休息。之后还能依靠的是公共深夜药局（22:00–01:00，首尔 39 家，其中 28 家每天开）、地区登记的便利店 13 项非处方药，或 119。以下是尝试顺序。",
+   "title": "韩国夜里的药局：39 家深夜店与 13 项常备药",
+   "headline": "药局的时钟：09:00–19:00，之后剩 39 家",
+   "description": "韩国药局约 19:00 关门，周日大多休息。首尔公共深夜药局 39 家营业 22:00–01:00（28 家每天开），登记便利店可卖 13 项常备药，1330 为 24 小时。核对日 2026 年 12 月 13 日。",
+   "summary": [
+    "药局平日约 09:00–19:00 营业，周日几乎都休息；首尔 39 家公共深夜药局 22:00–01:00 开门，其中 28 家全年每天开。",
+    "01:00 之后 24 小时药局很少：地区登记的便利店可卖政府指定的 13 项常备药（退烧止痛、感冒药、肠胃药、贴布等），一人一份，不卖给 12 岁以下。",
+    "其余交给 1330（24 小时，英日中）与 119（通话中有翻译），下方 12 句韩文就是柜台要看的话。"
+   ],
+   "keywords": [
+    "韩国 药局 营业时间",
+    "首尔 深夜药局",
+    "韩国 便利店 药",
+    "1330 旅游热线",
+    "韩国 周日 药局"
+   ],
+   "cover_alt": "夜里韩国社区的小药局，柜台上方亮着绿色十字，穿白衣的药剂师把纸包递给旅人，窄巷里有积雪",
+   "figure_alt": "各选项服务时数的条形图：平日药局 10 小时、深夜药局 3 小时、1330 为 24 小时、119 为 24 小时",
+   "figure_caption": "各选项覆盖的时数。来源为首尔市深夜药局名单、保健福祉部品项与热线服务时间（2026 年 12 月 13 日核对）。",
+   "figure": {
+    "unit": "小时",
+    "bars": [
+     {
+      "label": "平日药局",
+      "text": "10 小时",
+      "value": 10,
+      "note": "09:00–19:00"
+     },
+     {
+      "label": "深夜药局",
+      "text": "3 小时",
+      "value": 3,
+      "note": "22:00–01:00"
+     },
+     {
+      "label": "1330 热线",
+      "text": "24 小时",
+      "value": 24,
+      "note": "英・日・中"
+     },
+     {
+      "label": "119",
+      "text": "24 小时",
+      "value": 24,
+      "note": "通话中有翻译",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "韩国药局几点关门？",
+     "平日约 09:00–19:00，周六较短，周日几乎都休息。例外是公共深夜药局：22:00–01:00，首尔有 39 家。"
+    ],
+    [
+     "便利店能买到药吗？",
+     "只限政府指定的 13 项常备药（退烧止痛、感冒药、肠胃药、贴布等），而且只在地区登记的店铺。一人一份，不卖给 12 岁以下。"
+    ],
+    [
+     "凌晨 2 点该怎么办？",
+     "需要说英语的人就打 1330，情况紧急就打 119（通话中有翻译）。那个时间还开的药局是大学医院周边的 24 小时店，急诊室收治情况可在 E-gen 查。"
+    ],
+    [
+     "药局需要证件或保险吗？",
+     "不用。付货架上的价格即可，没有问诊费。处方药得先看诊，药局的收据可以拿去申请旅行保险。"
+    ],
+    [
+     "夜里打车去药局多少钱？",
+     "首尔起步 1.6 公里 4,800 韩元；23:00–02:00 夜间加成 40%，白天 7,400 韩元的 5 公里，此时是 10,340 韩元。"
+    ]
+   ],
+   "sources": [
+    [
+     "首尔市 — 公共深夜药局（39 家，22:00–01:00）",
+     "https://news.seoul.go.kr/welfare/archives/567003"
+    ],
+    [
+     "保健福祉部 — 药局以外可购买的医药品",
+     "https://www.mohw.go.kr/menu.es?mid=a10702040200"
+    ],
+    [
+     "韩国观光公社 — 1330 旅游热线",
+     "https://english1.visitkorea.or.kr/enu/TRV/TV_ENG_3_1.jsp"
+    ],
+    [
+     "消防厅 — 119 报警与翻译",
+     "https://www.nfa.go.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>先说结论</h2>\n<p>韩国的药局是“店”，柜台后有药剂师，营业时间也跟店铺走：平日大约 <strong>09:00–19:00</strong>，周六更短，周日多数店休息。</p>\n<p>撑过夜晚的是<strong>公共深夜药局</strong>（심야약국）：<strong>22:00–01:00</strong>，首尔 25 个区共 <strong>39</strong> 家，其中 <strong>28</strong> 家全年每天开。</p>\n<p>01:00 之后，现实的选择是地区登记便利店的 <strong>13</strong> 项常备药，情况严重就打 <strong>119</strong>——119 通话中配有翻译。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='hours'>用时钟决定去哪里</h2>\n<p>决定顺序的是时间，不是症状。下面按时间排。</p>\n<div class='table-wrap'><table class='data'>\n<caption>按时间决定的去处（2026 年 12 月 13 日核对）</caption>\n<thead><tr><th scope='col'>时间</th><th scope='col'>开着的地方</th><th scope='col'>要注意</th></tr></thead>\n<tbody>\n<tr><td>09:00–19:00</td><td>任何药局</td><td>品项最全，带着韩文句子去</td></tr>\n<tr><td>19:00–22:00</td><td>关得晚的社区药局</td><td>20:00 后还开的是少数，当天时间看门口标示</td></tr>\n<tr><td>22:00–01:00</td><td>公共深夜药局</td><td>首尔 39 家，其中 28 家全年每天</td></tr>\n<tr><td>01:00–09:00</td><td>登记便利店、119、医院急诊</td><td>便利店只卖 13 项；急诊用 E-gen 查</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>营业时间是常见型态，不是某家店的保证：社区药局可能平日 18:30 就关，周日休息也不是每家都一样。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>营业到深夜的 39 个柜台</h2>\n<p>首尔市公开公共深夜药局名单：25 个区共 <strong>39</strong> 家，<strong>22:00–01:00</strong> 营业，其中 <strong>28</strong> 家每天值班。它们不是特殊药局，只是接下公共值班的普通药局，所以门口挂的仍是同样的绿色十字。</p>\n{{FIGURE}}\n<p>找它靠地图而不是电话簿：在 Naver Map 或 Kakao Map 打开定位，输入 <strong>심야약국</strong>。名单按值班表走，出发前先打电话——上周开的那家，今晚可能不值班。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='after-one'>01:00 之后：柜台后的 13 项</h2>\n<p>在地区登记的便利店可以卖政府指定的 <strong>13</strong> 项常备药：退烧止痛、感冒药、肠胃药、贴布等。收银台贴着规则：一人一份，不卖给 12 岁以下。</p>\n<p>这足以处理头痛、感冒或擦伤，但不处理需要诊断的情况。那种时候用 <strong>E-gen</strong> 查哪间急诊室正在收治，大学医院的国际门诊有会英语的人员，<strong>119</strong> 会派救护车并在电话中提供翻译。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='words'>在柜台要出示什么</h2>\n<p>柜台的人说韩语。晚上 11 点用英语描述症状，等于让对方猜。直接出示一句韩文，下面每句都只是要买东西，不指定剂量。</p>\n<div class='table-wrap'><table class='data'>\n<caption>可出示的韩文句子（取自本站药局卡）</caption>\n<thead><tr><th scope='col'>状况</th><th scope='col'>韩文</th><th scope='col'>意思</th></tr></thead>\n<tbody>\n<tr><td>发烧</td><td>열이 38도 이상 나고 몸살 기운이 있습니다. 해열진통제를 사고 싶습니다.</td><td>烧到 38 度以上、全身酸痛，想买退烧止痛药</td></tr>\n<tr><td>肠胃</td><td>어제부터 설사와 복통이 있습니다. 지사제와 소화제를 사고 싶습니다.</td><td>昨天开始腹泻与腹痛，想买止泻与肠胃药</td></tr>\n<tr><td>感冒</td><td>기침과 콧물이 나고 목이 아픕니다. 감기약을 사고 싶습니다.</td><td>咳嗽、流鼻涕、喉咙痛，想买感冒药</td></tr>\n<tr><td>起疹</td><td>피부에 두드러기가 나고 가렵습니다. 알레르기 약이 필요합니다.</td><td>皮肤起荨麻疹又痒，需要抗过敏药</td></tr>\n<tr><td>外伤</td><td>넘어져서 다쳐 부었습니다. 소독약과 밴드, 파스를 사고 싶습니다.</td><td>摔倒肿起来，想买消毒药、创可贴、贴布</td></tr>\n<tr><td>牙痛</td><td>이가 아파서 잠을 못 잤습니다. 치통에 듣는 진통제가 필요합니다.</td><td>牙痛到睡不着，需要治牙痛的止痛药</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>句子只是要买东西，不指定药名或剂量。吃什么由药剂师判断，觉得不合适也可以拒卖。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cost'>怎么去、多少钱</h2>\n<p>柜台付的是货架上的价格，没有问诊费，买非处方药也不用证件。跑一趟药局的钱，通常比载你去的出租车便宜。</p>\n<div class='table-wrap'><table class='data'>\n<caption>夜里去药局的交通与票价（官方票价，2026 年 12 月 13 日核对）</caption>\n<thead><tr><th scope='col'>方式</th><th scope='col' class='num'>票价</th><th scope='col'>可用时段</th></tr></thead>\n<tbody>\n<tr><td>地铁</td><td class='num'>1,550 韩元</td><td>依线路，约到午夜</td></tr>\n<tr><td>公交</td><td class='num'>1,500 韩元</td><td>地铁收班后的深夜公交</td></tr>\n<tr><td>出租车 5 公里・晚间</td><td class='num'>7,400 韩元</td><td>22:00 之前</td></tr>\n<tr><td>出租车 5 公里・23:00–02:00</td><td class='num'>10,340 韩元</td><td>40% 夜间加成：起步 6,700、每 131 米 140</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>出租车数字是首尔中型车计价（起步 1.6 公里 4,800、每 131 米 100），加上公告的夜间加成套用在起步与里程上。堵车会再往上加。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='phones'>四个号码</h2>\n<div class='table-wrap'><table class='data'>\n<caption>韩国手机可直接拨打的号码（2026 年 12 月 13 日核对）</caption>\n<thead><tr><th scope='col' class='num'>号码</th><th scope='col'>接听单位</th><th scope='col'>时间</th></tr></thead>\n<tbody>\n<tr><td class='num'>119</td><td>消防与救护，通话中有翻译</td><td>24 小时</td></tr>\n<tr><td class='num'>112</td><td>警察</td><td>24 小时</td></tr>\n<tr><td class='num'>1330</td><td>韩国旅游热线（英・日・中）</td><td>24 小时；俄・越・泰・马来语 08:00–19:00</td></tr>\n<tr><td class='num'>1345</td><td>出入境与签证咨询</td><td>周一至周五 09:00–22:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>1330 可以帮你转接 119 或 1345，也是能替你向药剂师说明状况的号码。用外国 SIM 卡时前面加 +82-2。</p>\n{{CTA}}\n</section>\n"
+  },
+  "ko": {
+   "short": "심야약국 39곳",
+   "kicker": "K-TripKit 블로그 · 맛집·생활",
+   "h1": "한국에서 밤 11시에 아플 때: 시간대별로 갈 곳",
+   "lead": "한국 약국은 가게 시간을 지킵니다. 평일 09:00–19:00 무렵, 일요일은 대부분 문을 닫습니다. 그 뒤에 남는 것은 공공 심야약국(22:00–01:00, 서울 39곳, 그중 28곳은 매일), 지자체에 등록된 편의점의 13개 상비약, 그리고 119입니다. 시도할 순서를 정리했습니다.",
+   "title": "한국 밤의 약국: 심야 39곳과 편의점 13개 상비약",
+   "headline": "약국의 시계: 09:00–19:00, 그다음 39곳",
+   "description": "한국 약국은 19시 무렵 닫고 일요일엔 대부분 쉽니다. 서울 공공 심야약국 39곳이 22:00–01:00(28곳은 매일), 등록 편의점은 13개 상비약, 1330은 24시간. 기준 2026년 12월 13일.",
+   "summary": [
+    "약국은 평일 09:00–19:00 무렵, 일요일은 대부분 문을 닫습니다. 서울 공공 심야약국 39곳은 22:00–01:00에 열고, 그중 28곳은 연중 매일 엽니다.",
+    "01:00이 지나면 24시간 약국은 드뭅니다. 지자체에 등록된 편의점이 정부 고시 13개 상비약(해열진통제·감기약·소화제·파스 등)을 1인 1포장, 12세 미만에는 팔지 않습니다.",
+    "나머지는 1330(24시간·영어·일본어·중국어)과 119(통화에 통역)가 메웁니다. 계산대에서 보여줄 한국어 문장 12개도 아래에 있습니다."
+   ],
+   "keywords": [
+    "한국 약국 영업시간",
+    "서울 심야약국",
+    "한국 편의점 상비약",
+    "1330 관광통역안내",
+    "일요일 약국"
+   ],
+   "cover_alt": "밤의 한국 동네 약국, 계산대 위 초록 십자 표시가 빛나고 흰 가운의 약사가 종이 봉투를 여행자에게 건네는 좁은 골목, 눈이 쌓인 길",
+   "figure_alt": "선택지별 대응 시간 막대 차트: 평일 약국 10시간, 심야약국 3시간, 1330 24시간, 119 24시간",
+   "figure_caption": "선택지별로 열려 있는 시간. 서울시 심야약국 목록, 복지부 상비약 품목, 상담 전화 운영시간 기준(2026년 12월 13일 확인).",
+   "figure": {
+    "unit": "시간",
+    "bars": [
+     {
+      "label": "평일 약국",
+      "text": "10시간",
+      "value": 10,
+      "note": "09:00–19:00"
+     },
+     {
+      "label": "심야약국",
+      "text": "3시간",
+      "value": 3,
+      "note": "22:00–01:00"
+     },
+     {
+      "label": "1330",
+      "text": "24시간",
+      "value": 24,
+      "note": "영·일·중"
+     },
+     {
+      "label": "119",
+      "text": "24시간",
+      "value": 24,
+      "note": "통화에 통역",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "한국 약국은 몇 시에 닫나요?",
+     "평일은 대개 09:00–19:00, 토요일은 더 짧고 일요일은 대부분 쉽니다. 예외가 공공 심야약국으로 22:00–01:00, 서울에 39곳 있습니다."
+    ],
+    [
+     "편의점에서 약을 살 수 있나요?",
+     "정부 고시 13개 상비약(해열진통제·감기약·소화제·파스 등)만, 그것도 지자체에 등록된 점포에서만 됩니다. 1인 1포장, 12세 미만에는 팔지 않습니다."
+    ],
+    [
+     "새벽 2시에는 어떻게 하나요?",
+     "영어로 상담하려면 1330, 급하면 119입니다. 119는 통화에 통역이 붙습니다. 그 시간에 문을 여는 약국은 대학병원 주변 24시간 점포이고, 응급실 수용 여부는 E-gen에서 확인합니다."
+    ],
+    [
+     "약국에 신분증이나 보험이 필요한가요?",
+     "필요 없습니다. 진열 가격만 내면 되고 상담료가 없습니다. 처방약은 진료를 먼저 받아야 하고, 약국 영수증은 여행자 보험 청구에 씁니다."
+    ],
+    [
+     "밤에 약국까지 택시비는 얼마인가요?",
+     "서울 기본요금은 1.6km까지 4,800원이고 23:00–02:00에는 40% 할증이 붙습니다. 낮에 7,400원인 5km가 그 시간에는 10,340원입니다."
+    ]
+   ],
+   "sources": [
+    [
+     "서울시 — 공공 심야약국 39곳, 22:00–01:00",
+     "https://news.seoul.go.kr/welfare/archives/567003"
+    ],
+    [
+     "보건복지부 — 약국 외 판매 의약품",
+     "https://www.mohw.go.kr/menu.es?mid=a10702040200"
+    ],
+    [
+     "한국관광공사 — 1330 관광통역안내",
+     "https://english1.visitkorea.or.kr/enu/TRV/TV_ENG_3_1.jsp"
+    ],
+    [
+     "소방청 — 119 신고와 통역",
+     "https://www.nfa.go.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>먼저 결론</h2>\n<p>한국의 약국은 계산대 뒤에 약사가 있는 '가게'이고, 가게 시간을 지킵니다. 평일 <strong>09:00–19:00</strong> 무렵, 토요일은 더 짧고, 일요일은 대부분 문을 닫습니다.</p>\n<p>밤을 건지는 것은 <strong>공공 심야약국</strong>(심야약국)입니다. <strong>22:00–01:00</strong>에 열고, 서울 25개 자치구에 <strong>39</strong>곳, 그중 <strong>28</strong>곳은 연중 매일 엽니다.</p>\n<p>01:00이 지나면 현실적인 답은 지자체에 등록된 편의점의 <strong>13</strong>개 상비약, 급하면 <strong>119</strong>입니다. 119는 통화에 통역을 붙입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='hours'>시계가 정하는 목적지</h2>\n<p>순서를 정하는 것은 증상이 아니라 시각입니다. 시도할 차례는 이렇습니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>시간대별로 갈 곳 (2026년 12월 13일 확인)</caption>\n<thead><tr><th scope='col'>시간</th><th scope='col'>열려 있는 곳</th><th scope='col'>유의할 점</th></tr></thead>\n<tbody>\n<tr><td>09:00–19:00</td><td>아무 약국</td><td>품목이 가장 많음. 한국어 문장을 준비해 갈 것</td></tr>\n<tr><td>19:00–22:00</td><td>늦게 닫는 동네 약국</td><td>20시를 넘겨 여는 곳은 드묾. 그날 영업시간은 문에 붙은 표시</td></tr>\n<tr><td>22:00–01:00</td><td>공공 심야약국</td><td>서울 39곳, 그중 28곳은 연중 매일</td></tr>\n<tr><td>01:00–09:00</td><td>등록 편의점, 119, 병원 응급실</td><td>편의점은 13개 품목만. 응급실은 E-gen에서 확인</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>영업시간은 흔한 패턴이지 특정 점포의 약속이 아닙니다. 평일 18:30에 닫는 동네 약국도 있고, 일요일 휴무도 모든 가게에 해당하는 규칙은 아닙니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>늦게까지 여는 39개의 계산대</h2>\n<p>서울시는 공공 심야약국 목록을 공개합니다. 25개 자치구에 <strong>39</strong>곳, <strong>22:00–01:00</strong> 영업, 그중 <strong>28</strong>곳이 매일 당번입니다. 특별한 약국이 아니라 공공 당번을 맡은 평범한 약국이라, 문 앞 간판은 어디서나 보는 초록 십자입니다.</p>\n{{FIGURE}}\n<p>찾는 방법은 전화번호부가 아니라 지도입니다. 현재 위치를 켠 Naver 지도나 Kakao 지도에 <strong>심야약국</strong>을 입력하세요. 당번표로 돌아가므로 가기 전에 전화하는 편이 좋습니다. 지난주에 열었던 곳이 오늘은 쉬는 일이 흔합니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='after-one'>01:00 이후: 계산대 뒤의 13개 품목</h2>\n<p>지자체에 등록된 편의점은 정부 고시 <strong>13</strong>개 상비약을 팔 수 있습니다. 해열진통제, 감기약, 소화제, 파스 같은 품목입니다. 계산대에 규칙이 붙어 있습니다. 1인 1포장, 12세 미만에는 판매하지 않습니다.</p>\n<p>이걸로 되는 것은 두통, 감기, 긁힌 상처까지입니다. 진단이 필요한 일은 여기서 끝나지 않습니다. 그럴 때는 <strong>E-gen</strong>에서 지금 환자를 받는 응급실을 확인하고, 대학병원 국제진료센터(영어 가능)를 쓰고, <strong>119</strong>에 구급차를 요청합니다. 통역은 전화로 붙습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='words'>계산대에서 보여줄 것</h2>\n<p>계산대에 있는 사람은 한국어로 말합니다. 밤 11시에 영어로 증상을 설명하면 서로 짐작하는 수밖에 없습니다. 대신 한국어 한 문장을 보여주세요. 아래 문장은 모두 물건을 사겠다는 말이고, 용량은 정하지 않습니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>계산대에서 보여줄 한국어 (사이트의 약국 카드에서)</caption>\n<thead><tr><th scope='col'>상황</th><th scope='col'>보여줄 한국어</th><th scope='col'>뜻</th></tr></thead>\n<tbody>\n<tr><td>열</td><td>열이 38도 이상 나고 몸살 기운이 있습니다. 해열진통제를 사고 싶습니다.</td><td>38도 이상 열과 몸살, 해열진통제를 삼</td></tr>\n<tr><td>배</td><td>어제부터 설사와 복통이 있습니다. 지사제와 소화제를 사고 싶습니다.</td><td>어제부터 설사와 복통, 지사제와 소화제를 삼</td></tr>\n<tr><td>감기</td><td>기침과 콧물이 나고 목이 아픕니다. 감기약을 사고 싶습니다.</td><td>기침, 콧물, 인후통, 감기약을 삼</td></tr>\n<tr><td>발진</td><td>피부에 두드러기가 나고 가렵습니다. 알레르기 약이 필요합니다.</td><td>두드러기와 가려움, 알레르기약이 필요함</td></tr>\n<tr><td>부상</td><td>넘어져서 다쳐 부었습니다. 소독약과 밴드, 파스를 사고 싶습니다.</td><td>넘어져 부었으니 소독약, 밴드, 파스를 삼</td></tr>\n<tr><td>치통</td><td>이가 아파서 잠을 못 잤습니다. 치통에 듣는 진통제가 필요합니다.</td><td>치통에 잠을 못 잤으니 치통용 진통제가 필요함</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>문장은 물건을 청할 뿐, 약 이름이나 용량을 정하지 않습니다. 무엇을 먹을지는 약사의 판단이고, 맞지 않으면 판매를 거절할 수도 있습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cost'>가서 얼마인가</h2>\n<p>계산대에서는 진열된 가격만 냅니다. 상담료가 없고, 일반의약품에 신분증도 필요 없습니다. 약국에 들르는 값은 데려다주는 택시비보다 보통 쌉니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>밤에 약국까지 가는 수단과 요금 (공표 요금, 2026년 12월 13일 확인)</caption>\n<thead><tr><th scope='col'>수단</th><th scope='col' class='num'>요금</th><th scope='col'>쓸 수 있는 시간</th></tr></thead>\n<tbody>\n<tr><td>지하철</td><td class='num'>1,550원</td><td>노선에 따라 자정 무렵까지</td></tr>\n<tr><td>버스</td><td class='num'>1,500원</td><td>지하철이 끊긴 뒤의 심야버스</td></tr>\n<tr><td>택시 5km·저녁</td><td class='num'>7,400원</td><td>22:00 이전</td></tr>\n<tr><td>택시 5km·23:00–02:00</td><td class='num'>10,340원</td><td>40% 심야 할증. 기본 6,700, 131m당 140원</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>택시 숫자는 서울 중형 미터(기본 1.6km까지 4,800원, 131m당 100원)에 공표된 심야 할증을 기본요금과 거리요금에 적용한 값입니다. 정체가 있으면 둘 다 올라갑니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='phones'>네 개의 번호</h2>\n<div class='table-wrap'><table class='data'>\n<caption>한국 전화에서 바로 거는 번호 (2026년 12월 13일 확인)</caption>\n<thead><tr><th scope='col' class='num'>번호</th><th scope='col'>누가 받는가</th><th scope='col'>시간</th></tr></thead>\n<tbody>\n<tr><td class='num'>119</td><td>소방·구급, 통화에 통역</td><td>24시간</td></tr>\n<tr><td class='num'>112</td><td>경찰</td><td>24시간</td></tr>\n<tr><td class='num'>1330</td><td>관광통역안내(영·일·중)</td><td>24시간. 러·베·태·말레이어는 08:00–19:00</td></tr>\n<tr><td class='num'>1345</td><td>출입국·비자 상담</td><td>월–금 09:00–22:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>1330은 119나 1345로 연결해 주고, 약사에게 증상을 대신 설명해 달라고 할 수 있는 번호입니다. 해외 SIM으로는 앞에 +82-2를 붙입니다.</p>\n{{CTA}}\n</section>\n"
+  }
+ }
+}

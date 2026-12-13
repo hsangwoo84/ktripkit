@@ -1,0 +1,523 @@
+{
+ "slug": "korea-tax-refund-brackets-thresholds-2026",
+ "category": "money",
+ "publish": "2026-12-13",
+ "updated": "2026-12-13",
+ "order": 85,
+ "cta": [
+  "tax-refund",
+  "live-korea"
+ ],
+ "langs": {
+  "en": {
+   "short": "Refund cliffs: 75,000 → 5,000",
+   "kicker": "K-TripKit Blog · Money & refunds",
+   "h1": "A 74,999 receipt refunds 3,000; a 75,000 receipt refunds 5,000",
+   "lead": "Korea's tax refund is a stepped table of 80 bands, not a flat percentage. That creates four cliffs worth knowing, two basket sizes where splitting a purchase pays, and one where it costs you.",
+   "title": "Korea's refund table has cliffs: 1 won more can return 2,000 more",
+   "headline": "The refund table is stepped — and the steps are where the money is",
+   "description": "74,999 returns 3,000 and 75,000 returns 5,000. Refunds by basket size, the 300,000 receipt that pays 2,000 more split into three, and the caps: 15,000 minimum, 1,000,000 instant, 75,000 customs. Checked 13 Dec 2026.",
+   "summary": [
+    "The table is stepped, so a receipt of 74,999 returns 3,000 and one of 75,000 returns 5,000 — one more won, 2,000 more back; the same cliff sits at 30,000, 50,000 and 100,000.",
+    "A 300,000 basket in one receipt returns 19,000; three receipts of 100,000 return 21,000. At 500,000 splitting changes nothing, and from 750,000 a single receipt wins.",
+    "The caps decide the rest: 15,000 minimum per receipt, instant refund only under 1,000,000 per receipt and 5,000,000 per trip, and a customs check once the refund reaches 75,000."
+   ],
+   "keywords": [
+    "korea tax refund how much",
+    "tax refund 100000 won korea",
+    "split receipts tax refund",
+    "korea tax refund minimum",
+    "korea customs refund 75000"
+   ],
+   "cover_alt": "A Korean department store refund counter in low winter light, a traveler holding a long paper receipt and a passport, warm brass and paper bags on the counter",
+   "figure_alt": "Bar chart of the refund by basket size: 100,000 returns 7,000, 200,000 returns 12,000, 300,000 returns 19,000, 500,000 returns 35,000, 1,000,000 returns 75,000",
+   "figure_caption": "Refund per receipt against the receipt total, from the published 80-band table, checked 13 Dec 2026.",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "100,000",
+      "text": "₩7,000",
+      "value": 7000,
+      "note": "7.0%"
+     },
+     {
+      "label": "200,000",
+      "text": "₩12,000",
+      "value": 12000,
+      "note": "6.0%"
+     },
+     {
+      "label": "300,000",
+      "text": "₩19,000",
+      "value": 19000,
+      "note": "6.3%"
+     },
+     {
+      "label": "500,000",
+      "text": "₩35,000",
+      "value": 35000,
+      "note": "7.0%"
+     },
+     {
+      "label": "1,000,000",
+      "text": "₩75,000",
+      "value": 75000,
+      "note": "7.5%",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "How much refund do I get on a 100,000 won receipt?",
+     "7,000 won, which is 7.0% of what you paid. A 50,000 receipt returns 3,000 and a 200,000 receipt returns 12,000."
+    ],
+    [
+     "Is the refund a percentage of the price?",
+     "No. It is a table with 80 bands, published by the operator; the effective percentage moves between about 5% and 7.5% depending on where in the table your receipt lands."
+    ],
+    [
+     "Should I split my shopping into separate receipts?",
+     "Only between roughly 150,000 and 400,000. Three receipts of 100,000 return 21,000 against 19,000 for one receipt of 300,000. At 500,000 it makes no difference, and at 750,000 one receipt returns 3,000 more."
+    ],
+    [
+     "What are the limits?",
+     "15,000 minimum per receipt, instant refund only under 1,000,000 per receipt and 5,000,000 per trip, and at the airport a customs check once the refund reaches 75,000."
+    ],
+    [
+     "Is spending more to reach the next band worth it?",
+     "Only if you were going to spend it anyway and the extra refund is larger than the extra spend — which it is at the 75,000 and 100,000 cliffs, where 1 won more returns 2,000 more."
+    ]
+   ],
+   "sources": [
+    [
+     "Global Tax Free — published refund table (80 bands)",
+     "https://www.global-taxfree.com/"
+    ],
+    [
+     "Korea Customs Service — tax refund and customs confirmation",
+     "https://www.customs.go.kr/kcs/main.do"
+    ],
+    [
+     "National Tax Service — VAT refund for foreign tourists",
+     "https://www.nts.go.kr/"
+    ],
+    [
+     "Korea Tourism Organization — shopping and tax refund",
+     "https://english.visitkorea.or.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer</h2>\n<p>Korea's tax refund is not a percentage of your receipt. It is a table of <strong>80 bands</strong>, and each band pays a fixed amount, so the line between two bands is where money appears and disappears.</p>\n<p>The clearest example: a receipt of <strong>74,999</strong> returns <strong>3,000</strong>, and a receipt of <strong>75,000</strong> returns <strong>5,000</strong>. One more won, two thousand more back. The same cliff sits at <strong>30,000</strong>, <strong>50,000</strong> and <strong>100,000</strong>.</p>\n<p>The table also decides whether one big receipt or several small ones pays: at <strong>300,000</strong> three receipts of 100,000 return <strong>21,000</strong> against <strong>19,000</strong> for one, while at <strong>750,000</strong> a single receipt is <strong>3,000</strong> ahead.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cliffs'>The four cliffs</h2>\n<p>These are the boundaries where the refund jumps by more than the extra spending. Each one is a place a basket can sit just under, and lose money for it.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Refund at each threshold, published 80-band table, checked 13 Dec 2026</caption>\n<thead><tr><th scope='col' class='num'>Just under</th><th scope='col' class='num'>Refund</th><th scope='col' class='num'>At the line</th><th scope='col' class='num'>Refund</th><th scope='col' class='num'>Gain</th></tr></thead>\n<tbody>\n<tr><td class='num'>29,999</td><td class='num'>1,000</td><td class='num'>30,000</td><td class='num'>2,000</td><td class='num'>+1,000</td></tr>\n<tr><td class='num'>49,999</td><td class='num'>2,000</td><td class='num'>50,000</td><td class='num'>3,000</td><td class='num'>+1,000</td></tr>\n<tr><td class='num'>74,999</td><td class='num'>3,000</td><td class='num'>75,000</td><td class='num'>5,000</td><td class='num'>+2,000</td></tr>\n<tr><td class='num'>99,999</td><td class='num'>5,000</td><td class='num'>100,000</td><td class='num'>7,000</td><td class='num'>+2,000</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Amounts are per receipt, VAT included, from the operator's published table. Other operators publish their own tables and can differ by a few thousand won at the same receipt total.</p>\n<p>The 75,000 line has a second meaning: it is also the point where the airport wants a customs stamp before you check in. Below it, the refund counter after security handles the paperwork alone.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='size'>What a basket actually returns</h2>\n<p>Spread across the whole table, the refund runs from about <strong>5%</strong> to <strong>7.5%</strong> of what you paid. It is not a fixed rate, so a bigger basket is not always a better rate.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>Refund by receipt total, with the effective rate, checked 13 Dec 2026</caption>\n<thead><tr><th scope='col' class='num'>Receipt</th><th scope='col' class='num'>Refund</th><th scope='col' class='num'>Effective</th><th scope='col'>Reading</th></tr></thead>\n<tbody>\n<tr><td class='num'>15,000</td><td class='num'>₩1,000</td><td class='num'>6.7%</td><td>the minimum that qualifies</td></tr>\n<tr><td class='num'>20,000</td><td class='num'>₩1,000</td><td class='num'>5.0%</td><td>the worst rate in the table</td></tr>\n<tr><td class='num'>50,000</td><td class='num'>₩3,000</td><td class='num'>6.0%</td><td></td></tr>\n<tr><td class='num'>100,000</td><td class='num'>₩7,000</td><td class='num'>7.0%</td><td>the first strong band</td></tr>\n<tr><td class='num'>200,000</td><td class='num'>₩12,000</td><td class='num'>6.0%</td><td>dips back below 100,000's rate</td></tr>\n<tr><td class='num'>300,000</td><td class='num'>₩19,000</td><td class='num'>6.3%</td><td></td></tr>\n<tr><td class='num'>500,000</td><td class='num'>₩35,000</td><td class='num'>7.0%</td><td></td></tr>\n<tr><td class='num'>1,000,000</td><td class='num'>₩75,000</td><td class='num'>7.5%</td><td>the top band</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Effective rate is the refund divided by the receipt total, rounded to one decimal. Because the table is stepped, the rate rises and falls between rows instead of climbing steadily.</p>\n<p>Note the 200,000 row: it returns <strong>6.0%</strong>, less than the <strong>7.0%</strong> a 100,000 receipt returns. A basket that lands just above a step pays for the whole step, which is why the cliffs in the section above matter more than the size of the purchase.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='split'>One receipt or three</h2>\n<p>Since the table is per receipt, the number of receipts is a lever — but only between certain totals.</p>\n<div class='table-wrap'><table class='data'>\n<caption>One receipt against equal smaller receipts, checked 13 Dec 2026</caption>\n<thead><tr><th scope='col' class='num'>Basket</th><th scope='col' class='num'>One receipt</th><th scope='col' class='num'>Split</th><th scope='col' class='num'>Difference</th></tr></thead>\n<tbody>\n<tr><td class='num'>200,000</td><td class='num'>₩12,000</td><td class='num'>₩14,000 (2 × 100,000)</td><td class='num'>+2,000</td></tr>\n<tr><td class='num'>300,000</td><td class='num'>₩19,000</td><td class='num'>₩21,000 (3 × 100,000)</td><td class='num'>+2,000</td></tr>\n<tr><td class='num'>400,000</td><td class='num'>₩27,000</td><td class='num'>₩28,000 (4 × 100,000)</td><td class='num'>+1,000</td></tr>\n<tr><td class='num'>500,000</td><td class='num'>₩35,000</td><td class='num'>₩35,000 (5 × 100,000)</td><td class='num'>0</td></tr>\n<tr><td class='num'>750,000</td><td class='num'>₩53,000</td><td class='num'>₩50,000 (2 × 375,000)</td><td class='num'>−3,000</td></tr>\n<tr><td class='num'>1,000,000</td><td class='num'>₩75,000</td><td class='num'>₩70,000 (2 × 500,000)</td><td class='num'>−5,000</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Splits are equal receipts, rounded down to 1,000 won, each above the 15,000 minimum. In practice a shop may issue one receipt per transaction, so this is a reason to pay in two goes rather than a rule you can force at the till.</p>\n<p>The window is narrow and worth remembering: <strong>150,000 to 400,000</strong>, split into receipts of about 100,000, returns 1,000–2,000 more. Above <strong>500,000</strong> the table rewards the single large receipt, because the upper bands pay better than the small ones.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='caps'>The caps that override the table</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Refund limits, checked 13 Dec 2026</caption>\n<thead><tr><th scope='col' class='num'>Limit</th><th scope='col'>What it means</th></tr></thead>\n<tbody>\n<tr><td class='num'>₩15,000</td><td>minimum receipt for any refund — below that there is nothing to claim</td></tr>\n<tr><td class='num'>₩1,000,000</td><td>instant refund at the till only <em>under</em> this per receipt; exactly 1,000,000 does not qualify</td></tr>\n<tr><td class='num'>₩5,000,000</td><td>total instant refunds per trip, across all stores</td></tr>\n<tr><td class='num'>₩6,000,000</td><td>downtown refund counter cap per receipt</td></tr>\n<tr><td class='num'>₩75,000</td><td>refund at or above this needs a customs check at the airport before security</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>The instant-refund limits are for the refund taken at the till. Paying in full and claiming at a downtown desk or the airport has its own caps, which are the two rows below.</p>\n<p>A basket of exactly <strong>1,000,000</strong> is the awkward case: it is over the instant limit because the rule is “under 1,000,000”, so you pay in full, keep the documents and claim at a desk or at the airport.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='worth'>Spending to reach a line</h2>\n<p>The cliffs are only useful if you were near them. At the 75,000 line, 1 won more returns 2,000 more — but spending 5,000 more to get 2,000 back is a loss.</p>\n<p>The rule is simple: <strong>the extra refund must be larger than the extra spend</strong>. Add a 1,000 won item to a 74,000 basket and you gain 2,000; add a 6,000 won item and you pay 4,000 net for it.</p>\n{{CTA}}\n</section>\n"
+  },
+  "ja": {
+   "short": "還付の崖：75,000→5,000",
+   "kicker": "K-TripKit ブログ · 支払い・免税",
+   "h1": "74,999のレシートは3,000、75,000のレシートは5,000",
+   "lead": "韓国の免税還付は率ではなく80区間の表です。だから知っておくべき崖が4つあり、買い物を分けると得する金額帯と、損する金額帯があります。",
+   "title": "韓国の還付表には崖がある：1ウォン増で2,000ウォン戻る",
+   "headline": "還付は階段。段の境目にお金がある",
+   "description": "74,999は3,000、75,000は5,000ウォン。金額別の還付表、30万を10万三枚に分けると2,000ウォン増える理由、そして下限15,000・即時100万・税関75,000の上限まで。確認日 2026年12月13日。",
+   "summary": [
+    "表は階段なので、74,999のレシートは3,000、75,000のレシートは5,000ウォン。1ウォン多く払って2,000多く戻ります。同じ崖が30,000、50,000、100,000にもあります。",
+    "30万を1枚で出すと19,000、10万を3枚なら21,000ウォン。50万では分けても変わらず、75万からは1枚のほうが得です。",
+    "残りは上限が決めます。1枚あたり下限15,000、即時還付は1枚100万未満・旅行中500万まで、還付額75,000以上は税関確認が必要です。"
+   ],
+   "keywords": [
+    "韓国 免税 還付 いくら",
+    "免税 還付 10万ウォン",
+    "レシート 分割 免税",
+    "韓国 免税 最低金額",
+    "税関 75,000 免税"
+   ],
+   "cover_alt": "冬の低い日差しが差す韓国の百貨店の免税還付カウンター、長いレシートとパスポートを持つ旅行者、真鍮のカウンターと紙袋",
+   "figure_alt": "金額別の還付額の棒グラフ：10万で7,000、20万で12,000、30万で19,000、50万で35,000、100万で75,000ウォン",
+   "figure_caption": "レシート金額に対する還付額。公表された80区間の表より（2026年12月13日確認）。",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "100,000",
+      "text": "7,000",
+      "value": 7000,
+      "note": "7.0%"
+     },
+     {
+      "label": "200,000",
+      "text": "12,000",
+      "value": 12000,
+      "note": "6.0%"
+     },
+     {
+      "label": "300,000",
+      "text": "19,000",
+      "value": 19000,
+      "note": "6.3%"
+     },
+     {
+      "label": "500,000",
+      "text": "35,000",
+      "value": 35000,
+      "note": "7.0%"
+     },
+     {
+      "label": "1,000,000",
+      "text": "75,000",
+      "value": 75000,
+      "note": "7.5%",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "10万ウォンのレシートでいくら戻りますか？",
+     "7,000ウォンで、支払額の7.0%です。5万なら3,000、20万なら12,000ウォンです。"
+    ],
+    [
+     "還付は金額の何パーセントですか？",
+     "いいえ。事業者が公表する80区間の表で、実効率は表のどこに落ちるかで5%前後から7.5%まで動きます。"
+    ],
+    [
+     "買い物をレシート分割したほうが得ですか？",
+     "およそ15万から40万の間だけです。10万を3枚なら21,000ウォンで、30万1枚の19,000より得です。50万では変わらず、75万では1枚のほうが3,000多いです。"
+    ],
+    [
+     "上限は何ですか？",
+     "1枚あたり下限15,000、即時還付は1枚100万未満・旅行中500万まで、空港では還付額75,000以上で税関確認が必要です。"
+    ],
+    [
+     "次の段まで買い足す価値はありますか？",
+     "もともと買う予定があり、増える還付が増える支出より大きいときだけです。75,000と100,000の崖は1ウォンで2,000増えるので該当します。"
+    ]
+   ],
+   "sources": [
+    [
+     "Global Tax Free — 公表還付表（80区間）",
+     "https://www.global-taxfree.com/"
+    ],
+    [
+     "関税庁 — 免税還付と税関確認",
+     "https://www.customs.go.kr/kcs/main.do"
+    ],
+    [
+     "国税庁 — 外国人観光客の付加価値税還付",
+     "https://www.nts.go.kr/"
+    ],
+    [
+     "韓国観光公社 — ショッピングと免税還付",
+     "https://english.visitkorea.or.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>まず結論</h2>\n<p>韓国の免税還付はレシート金額の率ではありません。<strong>80区間</strong>の表で、区間ごとに金額が決まっています。だから区間の境目でお金が現れ、消えます。</p>\n<p>分かりやすい例：<strong>74,999</strong>のレシートは<strong>3,000</strong>、<strong>75,000</strong>のレシートは<strong>5,000</strong>ウォン。1ウォン多く払って2,000多く戻ります。同じ崖が<strong>30,000</strong>、<strong>50,000</strong>、<strong>100,000</strong>にもあります。</p>\n<p>1枚か複数枚かも表が決めます。<strong>30万</strong>なら10万3枚で<strong>21,000</strong>、1枚なら<strong>19,000</strong>。ところが<strong>75万</strong>では1枚のほうが<strong>3,000</strong>多いのです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cliffs'>4つの崖</h2>\n<p>還付が支出の増加分より大きく跳ねる境目です。ここは、買い物かごが直前で止まると損をする場所でもあります。</p>\n<div class='table-wrap'><table class='data'>\n<caption>各境目での還付額（公表80区間の表、2026年12月13日確認）</caption>\n<thead><tr><th scope='col' class='num'>直前</th><th scope='col' class='num'>還付</th><th scope='col' class='num'>境目</th><th scope='col' class='num'>還付</th><th scope='col' class='num'>増分</th></tr></thead>\n<tbody>\n<tr><td class='num'>29,999</td><td class='num'>1,000</td><td class='num'>30,000</td><td class='num'>2,000</td><td class='num'>+1,000</td></tr>\n<tr><td class='num'>49,999</td><td class='num'>2,000</td><td class='num'>50,000</td><td class='num'>3,000</td><td class='num'>+1,000</td></tr>\n<tr><td class='num'>74,999</td><td class='num'>3,000</td><td class='num'>75,000</td><td class='num'>5,000</td><td class='num'>+2,000</td></tr>\n<tr><td class='num'>99,999</td><td class='num'>5,000</td><td class='num'>100,000</td><td class='num'>7,000</td><td class='num'>+2,000</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>金額は1枚あたり、税金込み、事業者の公表表によります。他の事業者は独自の表を出しており、同じレシート金額でも数千ウォン違うことがあります。</p>\n<p>75,000にはもう一つ意味があります。空港でチェックイン前に税関の確認印が要る境目です。これ未満なら、保安検査後の還付カウンターだけで手続きが終わります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='size'>かごは実際いくら戻るか</h2>\n<p>表全体では、還付は支払額のおよそ<strong>5%</strong>から<strong>7.5%</strong>です。固定の率ではないので、大きく買えば必ず率が良くなるわけではありません。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>レシート金額別の還付と実効率（2026年12月13日確認）</caption>\n<thead><tr><th scope='col' class='num'>レシート</th><th scope='col' class='num'>還付</th><th scope='col' class='num'>実効率</th><th scope='col'>読み方</th></tr></thead>\n<tbody>\n<tr><td class='num'>15,000</td><td class='num'>1,000</td><td class='num'>6.7%</td><td>対象になる最低額</td></tr>\n<tr><td class='num'>20,000</td><td class='num'>1,000</td><td class='num'>5.0%</td><td>表で最も悪い率</td></tr>\n<tr><td class='num'>50,000</td><td class='num'>3,000</td><td class='num'>6.0%</td><td></td></tr>\n<tr><td class='num'>100,000</td><td class='num'>7,000</td><td class='num'>7.0%</td><td>最初の強い区間</td></tr>\n<tr><td class='num'>200,000</td><td class='num'>12,000</td><td class='num'>6.0%</td><td>10万の率より下がる</td></tr>\n<tr><td class='num'>300,000</td><td class='num'>19,000</td><td class='num'>6.3%</td><td></td></tr>\n<tr><td class='num'>500,000</td><td class='num'>35,000</td><td class='num'>7.0%</td><td></td></tr>\n<tr><td class='num'>1,000,000</td><td class='num'>75,000</td><td class='num'>7.5%</td><td>最上位の区間</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>実効率は還付をレシート金額で割り、小数第1位に丸めました。表が階段なので、率は少しずつ上がらず、行によって上下します。</p>\n<p>20万の行に注目してください。還付は<strong>6.0%</strong>で、10万の<strong>7.0%</strong>より低いのです。段のすぐ上に落ちたかごは、その段全体の分を負担します。だから購入額より上の節の崖のほうが重要なのです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='split'>1枚か3枚か</h2>\n<p>表は1枚ごとなので、枚数は操作できる変数です。ただし効くのは一定の金額帯だけです。</p>\n<div class='table-wrap'><table class='data'>\n<caption>1枚と均等分割の比較（2026年12月13日確認）</caption>\n<thead><tr><th scope='col' class='num'>かご</th><th scope='col' class='num'>1枚</th><th scope='col' class='num'>分割</th><th scope='col' class='num'>差</th></tr></thead>\n<tbody>\n<tr><td class='num'>200,000</td><td class='num'>12,000</td><td class='num'>14,000（10万×2）</td><td class='num'>+2,000</td></tr>\n<tr><td class='num'>300,000</td><td class='num'>19,000</td><td class='num'>21,000（10万×3）</td><td class='num'>+2,000</td></tr>\n<tr><td class='num'>400,000</td><td class='num'>27,000</td><td class='num'>28,000（10万×4）</td><td class='num'>+1,000</td></tr>\n<tr><td class='num'>500,000</td><td class='num'>35,000</td><td class='num'>35,000（10万×5）</td><td class='num'>0</td></tr>\n<tr><td class='num'>750,000</td><td class='num'>53,000</td><td class='num'>50,000（37.5万×2）</td><td class='num'>−3,000</td></tr>\n<tr><td class='num'>1,000,000</td><td class='num'>75,000</td><td class='num'>70,000（50万×2）</td><td class='num'>−5,000</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>分割は均等なレシートで、1,000ウォン単位に切り捨て、それぞれ15,000以上です。実際の店では1取引1枚が多いので、これはレジで強制できる規則ではなく「2回に分けて払う理由」です。</p>\n<p>覚えておく価値があるのは狭い範囲です。<strong>15万〜40万</strong>を10万前後のレシートに分けると1,000〜2,000ウォン増えます。<strong>50万</strong>を超えると表は1枚の大きなレシートを優遇します。上の区間のほうが下の区間より率が良いからです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='caps'>表より優先する上限</h2>\n<div class='table-wrap'><table class='data'>\n<caption>還付の上限（2026年12月13日確認）</caption>\n<thead><tr><th scope='col' class='num'>上限</th><th scope='col'>意味</th></tr></thead>\n<tbody>\n<tr><td class='num'>15,000</td><td>還付を受けられる最低レシート金額。これ未満は対象外</td></tr>\n<tr><td class='num'>1,000,000</td><td>レジでの即時還付は1枚これ<em>未満</em>。ちょうど100万は対象外</td></tr>\n<tr><td class='num'>5,000,000</td><td>旅行中の即時還付の合計（全店舗）</td></tr>\n<tr><td class='num'>6,000,000</td><td>市内還付カウンターの1枚あたり上限</td></tr>\n<tr><td class='num'>75,000</td><td>還付額がこれ以上なら、空港の保安検査前に税関確認</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>即時還付の上限はレジで受け取る場合の話です。全額払って市内カウンターや空港で請求する場合は、下の2行の上限が適用されます。</p>\n<p>ちょうど<strong>100万</strong>のかごは厄介です。規則が「100万未満」なので即時還付の対象外になり、全額払って書類を持ち、カウンターか空港で請求することになります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='worth'>段に届かせるために買い足す</h2>\n<p>崖は近くにいたときだけ役に立ちます。75,000の境目では1ウォンで2,000戻りますが、5,000ウォン買い足して2,000戻るのは損です。</p>\n<p>規則は単純です。<strong>増える還付が増える支出より大きいこと</strong>。74,000のかごに1,000ウォンの品を足せば2,000得ですが、6,000ウォンの品を足せば差し引き4,000ウォンの出費になります。</p>\n{{CTA}}\n</section>\n"
+  },
+  "zh-tw": {
+   "short": "退稅斷崖：75,000→5,000",
+   "kicker": "K-TripKit 部落格 · 付款・退稅",
+   "h1": "74,999 的收據退 3,000，75,000 的收據退 5,000",
+   "lead": "韓國的退稅不是比例，而是 80 個級距的表。因此有四個值得記住的斷點，有兩個金額帶拆單會多拿，也有一個金額帶拆單會少拿。",
+   "title": "韓國退稅表有斷崖：多付 1 韓元可多退 2,000",
+   "headline": "退稅是階梯，階梯的接縫就是錢",
+   "description": "74,999 退 3,000、75,000 退 5,000 韓元。各金額的退稅額、30 萬拆成三張 10 萬多拿 2,000 的理由，以及下限 15,000、即時 100 萬、海關 75,000 的上限。查核日 2026 年 12 月 13 日。",
+   "summary": [
+    "退稅表是階梯，所以 74,999 的收據退 3,000、75,000 的收據退 5,000 韓元——多付 1 韓元，多退 2,000。同樣的斷點在 30,000、50,000、100,000。",
+    "30 萬一張退 19,000，三張 10 萬退 21,000 韓元；50 萬拆不拆都一樣，75 萬以上則是一張較多。",
+    "其餘由上限決定：每張最低 15,000、即時退稅每張未滿 100 萬且每趟 500 萬、退稅額達 75,000 需海關確認。"
+   ],
+   "keywords": [
+    "韓國 退稅 多少錢",
+    "退稅 10 萬韓元",
+    "收據 拆單 退稅",
+    "韓國 退稅 最低金額",
+    "海關 75,000 退稅"
+   ],
+   "cover_alt": "冬日低角度陽光下的韓國百貨公司退稅櫃檯，旅客拿著長收據與護照，黃銅櫃檯與紙袋",
+   "figure_alt": "各金額退稅額長條圖：10 萬退 7,000、20 萬退 12,000、30 萬退 19,000、50 萬退 35,000、100 萬退 75,000 韓元",
+   "figure_caption": "依收據金額對照退稅額，取自公告的 80 級距表（2026 年 12 月 13 日查核）。",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "100,000",
+      "text": "7,000",
+      "value": 7000,
+      "note": "7.0%"
+     },
+     {
+      "label": "200,000",
+      "text": "12,000",
+      "value": 12000,
+      "note": "6.0%"
+     },
+     {
+      "label": "300,000",
+      "text": "19,000",
+      "value": 19000,
+      "note": "6.3%"
+     },
+     {
+      "label": "500,000",
+      "text": "35,000",
+      "value": 35000,
+      "note": "7.0%"
+     },
+     {
+      "label": "1,000,000",
+      "text": "75,000",
+      "value": 75000,
+      "note": "7.5%",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "10 萬韓元的收據退多少？",
+     "7,000 韓元，等於實付的 7.0%。5 萬退 3,000，20 萬退 12,000 韓元。"
+    ],
+    [
+     "退稅是價格的百分比嗎？",
+     "不是。那是業者公告的 80 級距表，實質比例會依收據落在哪一格，在約 5% 到 7.5% 之間移動。"
+    ],
+    [
+     "購物拆成多張收據比較划算嗎？",
+     "只有大約 15 萬到 40 萬之間。三張 10 萬退 21,000 韓元，比一張 30 萬的 19,000 多。50 萬沒有差別，75 萬則是一張多 3,000。"
+    ],
+    [
+     "上限是什麼？",
+     "每張最低 15,000、即時退稅每張未滿 100 萬且每趟 500 萬，機場在退稅額達 75,000 時需海關確認。"
+    ],
+    [
+     "為了進到下一格多花錢值得嗎？",
+     "只有本來就要買、而且多退的金額大於多花的金額時才值得。75,000 與 100,000 的斷點是多付 1 韓元多退 2,000，剛好符合。"
+    ]
+   ],
+   "sources": [
+    [
+     "Global Tax Free — 公告退稅表（80 級距）",
+     "https://www.global-taxfree.com/"
+    ],
+    [
+     "韓國關稅廳 — 退稅與海關確認",
+     "https://www.customs.go.kr/kcs/main.do"
+    ],
+    [
+     "國稅廳 — 外國旅客加值稅退稅",
+     "https://www.nts.go.kr/"
+    ],
+    [
+     "韓國觀光公社 — 購物與退稅",
+     "https://english.visitkorea.or.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>先說結論</h2>\n<p>韓國的退稅不是你收據金額的比例，而是 <strong>80 個級距</strong>的表，每一格退固定金額。所以級距的接縫，就是錢出現與消失的地方。</p>\n<p>最清楚的例子：<strong>74,999</strong> 的收據退 <strong>3,000</strong>，<strong>75,000</strong> 的收據退 <strong>5,000</strong> 韓元。多付 1 韓元，多退 2,000。同樣的斷點在 <strong>30,000</strong>、<strong>50,000</strong>、<strong>100,000</strong>。</p>\n<p>一張還是多張，也由表決定：<strong>30 萬</strong>拆成三張 10 萬退 <strong>21,000</strong>，一張只退 <strong>19,000</strong>；但 <strong>75 萬</strong>的時候，一張反而多 <strong>3,000</strong>。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cliffs'>四個斷崖</h2>\n<p>這些是退稅跳升幅度大於多花金額的界線，也是購物籃停在界線前一格就吃虧的地方。</p>\n<div class='table-wrap'><table class='data'>\n<caption>各斷點的退稅額（公告 80 級距表，2026 年 12 月 13 日查核）</caption>\n<thead><tr><th scope='col' class='num'>差 1 元</th><th scope='col' class='num'>退稅</th><th scope='col' class='num'>剛好到</th><th scope='col' class='num'>退稅</th><th scope='col' class='num'>增加</th></tr></thead>\n<tbody>\n<tr><td class='num'>29,999</td><td class='num'>1,000</td><td class='num'>30,000</td><td class='num'>2,000</td><td class='num'>+1,000</td></tr>\n<tr><td class='num'>49,999</td><td class='num'>2,000</td><td class='num'>50,000</td><td class='num'>3,000</td><td class='num'>+1,000</td></tr>\n<tr><td class='num'>74,999</td><td class='num'>3,000</td><td class='num'>75,000</td><td class='num'>5,000</td><td class='num'>+2,000</td></tr>\n<tr><td class='num'>99,999</td><td class='num'>5,000</td><td class='num'>100,000</td><td class='num'>7,000</td><td class='num'>+2,000</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>金額為每張收據、含稅，取自業者公告的表。其他業者另有自己的表，同樣金額可能差幾千韓元。</p>\n<p>75,000 還有第二層意思：那是機場要求先辦海關確認的分界。低於它，過安檢後的退稅櫃檯就能獨自處理。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='size'>購物籃實際退多少</h2>\n<p>整張表看下來，退稅約是實付金額的 <strong>5%</strong> 到 <strong>7.5%</strong>。不是固定比例，所以買得多不一定比例更好。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>收據金額對應退稅與實質比例（2026 年 12 月 13 日查核）</caption>\n<thead><tr><th scope='col' class='num'>收據</th><th scope='col' class='num'>退稅</th><th scope='col' class='num'>實質比例</th><th scope='col'>怎麼讀</th></tr></thead>\n<tbody>\n<tr><td class='num'>15,000</td><td class='num'>1,000</td><td class='num'>6.7%</td><td>可退稅的最低金額</td></tr>\n<tr><td class='num'>20,000</td><td class='num'>1,000</td><td class='num'>5.0%</td><td>整張表最差的比例</td></tr>\n<tr><td class='num'>50,000</td><td class='num'>3,000</td><td class='num'>6.0%</td><td></td></tr>\n<tr><td class='num'>100,000</td><td class='num'>7,000</td><td class='num'>7.0%</td><td>第一個好用的級距</td></tr>\n<tr><td class='num'>200,000</td><td class='num'>12,000</td><td class='num'>6.0%</td><td>反而低於 10 萬的比例</td></tr>\n<tr><td class='num'>300,000</td><td class='num'>19,000</td><td class='num'>6.3%</td><td></td></tr>\n<tr><td class='num'>500,000</td><td class='num'>35,000</td><td class='num'>7.0%</td><td></td></tr>\n<tr><td class='num'>1,000,000</td><td class='num'>75,000</td><td class='num'>7.5%</td><td>最高級距</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>實質比例是退稅除以收據金額，四捨五入到小數第一位。因為表是階梯，比例不會一路往上，而是一格一格上下。</p>\n<p>注意 20 萬那一列：實質 <strong>6.0%</strong>，比 10 萬的 <strong>7.0%</strong> 還低。落在級距剛上方一點的購物籃，等於替整個級距付費，所以上面那些斷點比買多買少更重要。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='split'>一張還是三張</h2>\n<p>表是每張收據計算，所以張數是可以操作的變數，但只在某些金額帶有用。</p>\n<div class='table-wrap'><table class='data'>\n<caption>一張與平均拆單的比較（2026 年 12 月 13 日查核）</caption>\n<thead><tr><th scope='col' class='num'>金額</th><th scope='col' class='num'>一張</th><th scope='col' class='num'>拆單</th><th scope='col' class='num'>差額</th></tr></thead>\n<tbody>\n<tr><td class='num'>200,000</td><td class='num'>12,000</td><td class='num'>14,000（10 萬 × 2）</td><td class='num'>+2,000</td></tr>\n<tr><td class='num'>300,000</td><td class='num'>19,000</td><td class='num'>21,000（10 萬 × 3）</td><td class='num'>+2,000</td></tr>\n<tr><td class='num'>400,000</td><td class='num'>27,000</td><td class='num'>28,000（10 萬 × 4）</td><td class='num'>+1,000</td></tr>\n<tr><td class='num'>500,000</td><td class='num'>35,000</td><td class='num'>35,000（10 萬 × 5）</td><td class='num'>0</td></tr>\n<tr><td class='num'>750,000</td><td class='num'>53,000</td><td class='num'>50,000（37.5 萬 × 2）</td><td class='num'>−3,000</td></tr>\n<tr><td class='num'>1,000,000</td><td class='num'>75,000</td><td class='num'>70,000（50 萬 × 2）</td><td class='num'>−5,000</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>拆單指平均金額、向下取到 1,000 韓元、每張都在 15,000 以上。實務上一筆交易常只開一張，所以這是「分兩次結帳」的理由，而不是能在櫃檯強制執行的規則。</p>\n<p>值得記住的區間很窄：<strong>15 萬到 40 萬</strong>拆成約 10 萬的收據，會多 1,000–2,000 韓元。超過 <strong>50 萬</strong>，表反而優待一張大收據，因為上面幾格的比例比下面好。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='caps'>壓過表格的上限</h2>\n<div class='table-wrap'><table class='data'>\n<caption>退稅上限（2026 年 12 月 13 日查核）</caption>\n<thead><tr><th scope='col' class='num'>上限</th><th scope='col'>意思</th></tr></thead>\n<tbody>\n<tr><td class='num'>15,000</td><td>可退稅的最低收據金額，低於此無可申請</td></tr>\n<tr><td class='num'>1,000,000</td><td>櫃檯即時退稅每張須<em>未滿</em>此金額；剛好 100 萬不符合</td></tr>\n<tr><td class='num'>5,000,000</td><td>每趟旅程的即時退稅合計（所有店家）</td></tr>\n<tr><td class='num'>6,000,000</td><td>市區退稅櫃檯每張上限</td></tr>\n<tr><td class='num'>75,000</td><td>退稅額達此數，須在機場安檢前辦海關確認</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>即時退稅的上限是「在櫃檯先拿」的情況。全額付款後到市區櫃檯或機場申請，適用的是下面兩列的上限。</p>\n<p>剛好 <strong>100 萬</strong>最尷尬：規則寫「未滿 100 萬」，所以不能即時退稅，得全額付款、留好文件，到櫃檯或機場申請。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='worth'>為了到達級距而多買</h2>\n<p>斷點只在你就快到的時候有用。75,000 的界線是多付 1 韓元多退 2,000；但多花 5,000 只多退 2,000 就是虧。</p>\n<p>規則很簡單：<strong>多退的金額必須大於多花的金額</strong>。在 74,000 的購物籃加一件 1,000 韓元的東西，多賺 2,000；加一件 6,000 韓元的東西，等於淨付 4,000。</p>\n{{CTA}}\n</section>\n"
+  },
+  "zh-cn": {
+   "short": "退税断崖：75,000→5,000",
+   "kicker": "K-TripKit 博客 · 支付·退税",
+   "h1": "74,999 的收据退 3,000，75,000 的收据退 5,000",
+   "lead": "韩国的退税不是比例，而是 80 个级距的表。因此有四个值得记住的断点，有两个金额带拆单会多拿，也有一个金额带拆单会少拿。",
+   "title": "韩国退税表有断崖：多付 1 韩元可多退 2,000",
+   "headline": "退税是阶梯，阶梯的接缝就是钱",
+   "description": "74,999 退 3,000、75,000 退 5,000 韩元。各金额的退税额、30 万拆成三张 10 万多拿 2,000 的理由，以及下限 15,000、即时 100 万、海关 75,000 的上限。核对日 2026 年 12 月 13 日。",
+   "summary": [
+    "退税表是阶梯，所以 74,999 的收据退 3,000、75,000 的收据退 5,000 韩元——多付 1 韩元，多退 2,000。同样的断点在 30,000、50,000、100,000。",
+    "30 万一张退 19,000，三张 10 万退 21,000 韩元；50 万拆不拆都一样，75 万以上则是一张更多。",
+    "其余由上限决定：每张最低 15,000、即时退税每张未满 100 万且每趟 500 万、退税额达 75,000 需海关确认。"
+   ],
+   "keywords": [
+    "韩国 退税 多少钱",
+    "退税 10 万韩元",
+    "收据 拆单 退税",
+    "韩国 退税 最低金额",
+    "海关 75,000 退税"
+   ],
+   "cover_alt": "冬日低角度阳光下的韩国百货公司退税柜台，旅客拿着长收据与护照，黄铜柜台与纸袋",
+   "figure_alt": "各金额退税额条形图：10 万退 7,000、20 万退 12,000、30 万退 19,000、50 万退 35,000、100 万退 75,000 韩元",
+   "figure_caption": "按收据金额对照退税额，取自公告的 80 级距表（2026 年 12 月 13 日核对）。",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "100,000",
+      "text": "7,000",
+      "value": 7000,
+      "note": "7.0%"
+     },
+     {
+      "label": "200,000",
+      "text": "12,000",
+      "value": 12000,
+      "note": "6.0%"
+     },
+     {
+      "label": "300,000",
+      "text": "19,000",
+      "value": 19000,
+      "note": "6.3%"
+     },
+     {
+      "label": "500,000",
+      "text": "35,000",
+      "value": 35000,
+      "note": "7.0%"
+     },
+     {
+      "label": "1,000,000",
+      "text": "75,000",
+      "value": 75000,
+      "note": "7.5%",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "10 万韩元的收据退多少？",
+     "7,000 韩元，等于实付的 7.0%。5 万退 3,000，20 万退 12,000 韩元。"
+    ],
+    [
+     "退税是价格的百分比吗？",
+     "不是。那是业者公告的 80 级距表，实质比例会依收据落在哪一格，在约 5% 到 7.5% 之间移动。"
+    ],
+    [
+     "购物拆成多张收据更划算吗？",
+     "只有大约 15 万到 40 万之间。三张 10 万退 21,000 韩元，比一张 30 万的 19,000 多。50 万没有差别，75 万则是一张多 3,000。"
+    ],
+    [
+     "上限是什么？",
+     "每张最低 15,000、即时退税每张未满 100 万且每趟 500 万，机场在退税额达 75,000 时需海关确认。"
+    ],
+    [
+     "为了进到下一格多花钱值得吗？",
+     "只有本来就要买、而且多退的金额大于多花的金额时才值得。75,000 与 100,000 的断点是多付 1 韩元多退 2,000，刚好符合。"
+    ]
+   ],
+   "sources": [
+    [
+     "Global Tax Free — 公告退税表（80 级距）",
+     "https://www.global-taxfree.com/"
+    ],
+    [
+     "韩国关税厅 — 退税与海关确认",
+     "https://www.customs.go.kr/kcs/main.do"
+    ],
+    [
+     "国税厅 — 外国旅客增值税退税",
+     "https://www.nts.go.kr/"
+    ],
+    [
+     "韩国观光公社 — 购物与退税",
+     "https://english.visitkorea.or.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>先说结论</h2>\n<p>韩国的退税不是你收据金额的比例，而是 <strong>80 个级距</strong>的表，每一格退固定金额。所以级距的接缝，就是钱出现与消失的地方。</p>\n<p>最清楚的例子：<strong>74,999</strong> 的收据退 <strong>3,000</strong>，<strong>75,000</strong> 的收据退 <strong>5,000</strong> 韩元。多付 1 韩元，多退 2,000。同样的断点在 <strong>30,000</strong>、<strong>50,000</strong>、<strong>100,000</strong>。</p>\n<p>一张还是多张，也由表决定：<strong>30 万</strong>拆成三张 10 万退 <strong>21,000</strong>，一张只退 <strong>19,000</strong>；但 <strong>75 万</strong>时，一张反而多 <strong>3,000</strong>。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cliffs'>四个断崖</h2>\n<p>这些是退税跳升幅度大于多花金额的界线，也是购物篮停在界线前一格就吃亏的地方。</p>\n<div class='table-wrap'><table class='data'>\n<caption>各断点的退税额（公告 80 级距表，2026 年 12 月 13 日核对）</caption>\n<thead><tr><th scope='col' class='num'>差 1 元</th><th scope='col' class='num'>退税</th><th scope='col' class='num'>刚到</th><th scope='col' class='num'>退税</th><th scope='col' class='num'>增加</th></tr></thead>\n<tbody>\n<tr><td class='num'>29,999</td><td class='num'>1,000</td><td class='num'>30,000</td><td class='num'>2,000</td><td class='num'>+1,000</td></tr>\n<tr><td class='num'>49,999</td><td class='num'>2,000</td><td class='num'>50,000</td><td class='num'>3,000</td><td class='num'>+1,000</td></tr>\n<tr><td class='num'>74,999</td><td class='num'>3,000</td><td class='num'>75,000</td><td class='num'>5,000</td><td class='num'>+2,000</td></tr>\n<tr><td class='num'>99,999</td><td class='num'>5,000</td><td class='num'>100,000</td><td class='num'>7,000</td><td class='num'>+2,000</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>金额为每张收据、含税，取自业者公告的表。其他业者另有自己的表，同样金额可能差几千韩元。</p>\n<p>75,000 还有第二层意思：那是机场要求先办海关确认的分界。低于它，过安检后的退税柜台就能独自处理。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='size'>购物篮实际退多少</h2>\n<p>整张表看下来，退税约是实付金额的 <strong>5%</strong> 到 <strong>7.5%</strong>。不是固定比例，所以买得多不一定比例更好。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>收据金额对应退税与实质比例（2026 年 12 月 13 日核对）</caption>\n<thead><tr><th scope='col' class='num'>收据</th><th scope='col' class='num'>退税</th><th scope='col' class='num'>实质比例</th><th scope='col'>怎么读</th></tr></thead>\n<tbody>\n<tr><td class='num'>15,000</td><td class='num'>1,000</td><td class='num'>6.7%</td><td>可退税的最低金额</td></tr>\n<tr><td class='num'>20,000</td><td class='num'>1,000</td><td class='num'>5.0%</td><td>整张表最差的比例</td></tr>\n<tr><td class='num'>50,000</td><td class='num'>3,000</td><td class='num'>6.0%</td><td></td></tr>\n<tr><td class='num'>100,000</td><td class='num'>7,000</td><td class='num'>7.0%</td><td>第一个好用的级距</td></tr>\n<tr><td class='num'>200,000</td><td class='num'>12,000</td><td class='num'>6.0%</td><td>反而低于 10 万的比例</td></tr>\n<tr><td class='num'>300,000</td><td class='num'>19,000</td><td class='num'>6.3%</td><td></td></tr>\n<tr><td class='num'>500,000</td><td class='num'>35,000</td><td class='num'>7.0%</td><td></td></tr>\n<tr><td class='num'>1,000,000</td><td class='num'>75,000</td><td class='num'>7.5%</td><td>最高级距</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>实质比例是退税除以收据金额，四舍五入到小数第一位。因为表是阶梯，比例不会一路上升，而是一格一格上下。</p>\n<p>注意 20 万那一行：实质 <strong>6.0%</strong>，比 10 万的 <strong>7.0%</strong> 还低。落在级距刚上方一点的购物篮，等于替整个级距付费，所以上面那些断点比买多买少更重要。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='split'>一张还是三张</h2>\n<p>表是每张收据计算，所以张数是可以操作的变量，但只在某些金额带有用。</p>\n<div class='table-wrap'><table class='data'>\n<caption>一张与平均拆单的比较（2026 年 12 月 13 日核对）</caption>\n<thead><tr><th scope='col' class='num'>金额</th><th scope='col' class='num'>一张</th><th scope='col' class='num'>拆单</th><th scope='col' class='num'>差额</th></tr></thead>\n<tbody>\n<tr><td class='num'>200,000</td><td class='num'>12,000</td><td class='num'>14,000（10 万 × 2）</td><td class='num'>+2,000</td></tr>\n<tr><td class='num'>300,000</td><td class='num'>19,000</td><td class='num'>21,000（10 万 × 3）</td><td class='num'>+2,000</td></tr>\n<tr><td class='num'>400,000</td><td class='num'>27,000</td><td class='num'>28,000（10 万 × 4）</td><td class='num'>+1,000</td></tr>\n<tr><td class='num'>500,000</td><td class='num'>35,000</td><td class='num'>35,000（10 万 × 5）</td><td class='num'>0</td></tr>\n<tr><td class='num'>750,000</td><td class='num'>53,000</td><td class='num'>50,000（37.5 万 × 2）</td><td class='num'>−3,000</td></tr>\n<tr><td class='num'>1,000,000</td><td class='num'>75,000</td><td class='num'>70,000（50 万 × 2）</td><td class='num'>−5,000</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>拆单指平均金额、向下取到 1,000 韩元、每张都在 15,000 以上。实务上一笔交易常只开一张，所以这是“分两次结账”的理由，而不是能在柜台强制执行的规则。</p>\n<p>值得记住的区间很窄：<strong>15 万到 40 万</strong>拆成约 10 万的收据，会多 1,000–2,000 韩元。超过 <strong>50 万</strong>，表反而优待一张大收据，因为上面几格的比例比下面好。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='caps'>压过表格的上限</h2>\n<div class='table-wrap'><table class='data'>\n<caption>退税上限（2026 年 12 月 13 日核对）</caption>\n<thead><tr><th scope='col' class='num'>上限</th><th scope='col'>意思</th></tr></thead>\n<tbody>\n<tr><td class='num'>15,000</td><td>可退税的最低收据金额，低于此无可申请</td></tr>\n<tr><td class='num'>1,000,000</td><td>柜台即时退税每张须<em>未满</em>此金额；刚好 100 万不符合</td></tr>\n<tr><td class='num'>5,000,000</td><td>每趟旅程的即时退税合计（所有店家）</td></tr>\n<tr><td class='num'>6,000,000</td><td>市区退税柜台每张上限</td></tr>\n<tr><td class='num'>75,000</td><td>退税额达此数，须在机场安检前办海关确认</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>即时退税的上限是“在柜台先拿”的情况。全额付款后到市区柜台或机场申请，适用的是下面两列的上限。</p>\n<p>刚好 <strong>100 万</strong>最尴尬：规则写“未满 100 万”，所以不能即时退税，得全额付款、留好文件，到柜台或机场申请。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='worth'>为了到达级距而多买</h2>\n<p>断点只在你就快到时候有用。75,000 的界线是多付 1 韩元多退 2,000；但多花 5,000 只多退 2,000 就是亏。</p>\n<p>规则很简单：<strong>多退的金额必须大于多花的金额</strong>。在 74,000 的购物篮加一件 1,000 韩元的东西，多赚 2,000；加一件 6,000 韩元的东西，等于净付 4,000。</p>\n{{CTA}}\n</section>\n"
+  },
+  "ko": {
+   "short": "환급 구간의 절벽",
+   "kicker": "K-TripKit 블로그 · 결제·환급",
+   "h1": "74,999원 영수증은 3,000원, 75,000원 영수증은 5,000원",
+   "lead": "한국 세금환급은 비율이 아니라 80구간 표입니다. 그래서 알아 둘 절벽이 네 곳 있고, 영수증을 쪼개면 이득인 구간과 손해인 구간이 갈립니다.",
+   "title": "한국 환급표에는 절벽이 있다: 1원 더 쓰면 2,000원 더",
+   "headline": "환급은 계단이다. 계단의 이음새에 돈이 있다",
+   "description": "74,999원은 3,000원, 75,000원은 5,000원. 금액별 환급액, 30만 원을 10만 원 세 장으로 나누면 2,000원 더 받는 이유, 그리고 최저 15,000·즉시 100만·세관 75,000의 한도까지. 기준 2026년 12월 13일.",
+   "summary": [
+    "환급표가 계단이라 74,999원 영수증은 3,000원, 75,000원 영수증은 5,000원입니다. 1원 더 쓰고 2,000원 더 받습니다. 같은 절벽이 30,000·50,000·100,000원에도 있습니다.",
+    "30만 원을 한 장으로 내면 19,000원, 10만 원 세 장이면 21,000원입니다. 50만 원은 나눠도 같고, 75만 원부터는 한 장이 유리합니다.",
+    "나머지는 한도가 정합니다. 영수증당 최저 15,000원, 즉시환급은 장당 100만 원 미만·여행당 500만 원, 환급액 75,000원부터 세관 확인입니다."
+   ],
+   "keywords": [
+    "한국 세금환급 얼마",
+    "세금환급 10만원",
+    "영수증 분할 환급",
+    "세금환급 최저금액",
+    "세관 75,000 환급"
+   ],
+   "cover_alt": "겨울 낮은 햇빛이 드는 한국 백화점 환급 카운터, 긴 영수증과 여권을 든 여행자, 놋쇠 카운터와 종이봉투",
+   "figure_alt": "금액별 환급액 막대 차트: 10만 원 7,000원, 20만 원 12,000원, 30만 원 19,000원, 50만 원 35,000원, 100만 원 75,000원",
+   "figure_caption": "영수증 금액에 따른 환급액. 공표된 80구간 표 기준(2026년 12월 13일 확인).",
+   "figure": {
+    "unit": "원",
+    "bars": [
+     {
+      "label": "10만 원",
+      "text": "7,000원",
+      "value": 7000,
+      "note": "7.0%"
+     },
+     {
+      "label": "20만 원",
+      "text": "12,000원",
+      "value": 12000,
+      "note": "6.0%"
+     },
+     {
+      "label": "30만 원",
+      "text": "19,000원",
+      "value": 19000,
+      "note": "6.3%"
+     },
+     {
+      "label": "50만 원",
+      "text": "35,000원",
+      "value": 35000,
+      "note": "7.0%"
+     },
+     {
+      "label": "100만 원",
+      "text": "75,000원",
+      "value": 75000,
+      "note": "7.5%",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "10만 원 영수증이면 얼마 돌려받나요?",
+     "7,000원으로 결제액의 7.0%입니다. 5만 원은 3,000원, 20만 원은 12,000원입니다."
+    ],
+    [
+     "환급은 금액의 몇 퍼센트인가요?",
+     "아닙니다. 사업자가 공표한 80구간 표이고, 실제 비율은 영수증이 표의 어디에 놓이느냐에 따라 5% 안팎에서 7.5%까지 움직입니다."
+    ],
+    [
+     "영수증을 쪼개는 게 유리한가요?",
+     "대략 15만 원에서 40만 원 사이만 그렇습니다. 10만 원 세 장이면 21,000원으로 30만 원 한 장의 19,000원보다 많습니다. 50만 원은 차이가 없고, 75만 원은 한 장이 3,000원 더 많습니다."
+    ],
+    [
+     "한도는 무엇인가요?",
+     "영수증당 최저 15,000원, 즉시환급은 장당 100만 원 미만·여행당 500만 원, 공항에서는 환급액 75,000원부터 세관 확인이 필요합니다."
+    ],
+    [
+     "다음 구간에 맞추려고 더 사는 게 낫나요?",
+     "원래 살 물건이고, 늘어나는 환급이 늘어나는 지출보다 클 때만입니다. 75,000원과 100,000원 절벽은 1원으로 2,000원이 늘어 해당합니다."
+    ]
+   ],
+   "sources": [
+    [
+     "Global Tax Free — 공표 환급표(80구간)",
+     "https://www.global-taxfree.com/"
+    ],
+    [
+     "관세청 — 세금환급과 세관 확인",
+     "https://www.customs.go.kr/kcs/main.do"
+    ],
+    [
+     "국세청 — 외국인 관광객 부가가치세 환급",
+     "https://www.nts.go.kr/"
+    ],
+    [
+     "한국관광공사 — 쇼핑과 세금환급",
+     "https://english.visitkorea.or.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>먼저 결론</h2>\n<p>한국의 세금환급은 영수증 금액의 비율이 아닙니다. <strong>80구간</strong> 표이고, 구간마다 정해진 금액을 돌려줍니다. 그래서 구간의 경계에서 돈이 생기고 사라집니다.</p>\n<p>가장 선명한 예는 <strong>74,999</strong>원 영수증이 <strong>3,000</strong>원, <strong>75,000</strong>원 영수증이 <strong>5,000</strong>원이라는 것입니다. 1원 더 쓰고 2,000원을 더 받습니다. 같은 절벽이 <strong>30,000</strong>·<strong>50,000</strong>·<strong>100,000</strong>원에도 있습니다.</p>\n<p>한 장이냐 여러 장이냐도 표가 정합니다. <strong>30만</strong> 원은 10만 원 세 장이면 <strong>21,000</strong>원, 한 장이면 <strong>19,000</strong>원입니다. 반대로 <strong>75만</strong> 원은 한 장이 <strong>3,000</strong>원 더 많습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cliffs'>네 개의 절벽</h2>\n<p>환급이 더 쓴 돈보다 크게 뛰는 경계입니다. 장바구니가 바로 아래에서 멈추면 손해가 나는 지점이기도 합니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>경계별 환급액(공표 80구간 표, 2026년 12월 13일 확인)</caption>\n<thead><tr><th scope='col' class='num'>1원 전</th><th scope='col' class='num'>환급</th><th scope='col' class='num'>경계</th><th scope='col' class='num'>환급</th><th scope='col' class='num'>증가</th></tr></thead>\n<tbody>\n<tr><td class='num'>29,999</td><td class='num'>1,000</td><td class='num'>30,000</td><td class='num'>2,000</td><td class='num'>+1,000</td></tr>\n<tr><td class='num'>49,999</td><td class='num'>2,000</td><td class='num'>50,000</td><td class='num'>3,000</td><td class='num'>+1,000</td></tr>\n<tr><td class='num'>74,999</td><td class='num'>3,000</td><td class='num'>75,000</td><td class='num'>5,000</td><td class='num'>+2,000</td></tr>\n<tr><td class='num'>99,999</td><td class='num'>5,000</td><td class='num'>100,000</td><td class='num'>7,000</td><td class='num'>+2,000</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>금액은 영수증 1장 기준, 부가세 포함, 사업자 공표표에 따릅니다. 다른 사업자는 자체 표를 쓰므로 같은 금액에서도 수천 원 차이가 날 수 있습니다.</p>\n<p>75,000원에는 두 번째 의미가 있습니다. 공항에서 체크인 전에 세관 확인을 받아야 하는 기준입니다. 그 아래는 보안검색 뒤 환급 카운터에서 서류만으로 끝납니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='size'>장바구니는 실제로 얼마 돌려받나</h2>\n<p>표 전체로 보면 환급은 결제액의 <strong>5%</strong>에서 <strong>7.5%</strong> 사이입니다. 고정 비율이 아니라서 많이 산다고 비율이 좋아지지는 않습니다.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>영수증 금액별 환급액과 실효 비율(2026년 12월 13일 확인)</caption>\n<thead><tr><th scope='col' class='num'>영수증</th><th scope='col' class='num'>환급</th><th scope='col' class='num'>실효</th><th scope='col'>읽는 법</th></tr></thead>\n<tbody>\n<tr><td class='num'>15,000</td><td class='num'>1,000</td><td class='num'>6.7%</td><td>환급되는 최저 금액</td></tr>\n<tr><td class='num'>20,000</td><td class='num'>1,000</td><td class='num'>5.0%</td><td>표에서 가장 나쁜 비율</td></tr>\n<tr><td class='num'>50,000</td><td class='num'>3,000</td><td class='num'>6.0%</td><td></td></tr>\n<tr><td class='num'>100,000</td><td class='num'>7,000</td><td class='num'>7.0%</td><td>처음 만나는 좋은 구간</td></tr>\n<tr><td class='num'>200,000</td><td class='num'>12,000</td><td class='num'>6.0%</td><td>10만 원보다 낮아짐</td></tr>\n<tr><td class='num'>300,000</td><td class='num'>19,000</td><td class='num'>6.3%</td><td></td></tr>\n<tr><td class='num'>500,000</td><td class='num'>35,000</td><td class='num'>7.0%</td><td></td></tr>\n<tr><td class='num'>1,000,000</td><td class='num'>75,000</td><td class='num'>7.5%</td><td>가장 위 구간</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>실효 비율은 환급액을 영수증 금액으로 나눠 소수 첫째 자리로 반올림했습니다. 표가 계단이라 비율은 꾸준히 오르지 않고 줄마다 오르내립니다.</p>\n<p>20만 원 줄을 보세요. 실효가 <strong>6.0%</strong>로 10만 원의 <strong>7.0%</strong>보다 낮습니다. 구간 바로 위에 걸친 장바구니는 그 구간 전체 값을 치르는 셈입니다. 그래서 구매 금액보다 위 절벽들이 더 중요합니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='split'>한 장이냐 세 장이냐</h2>\n<p>표가 영수증 단위라서 장수는 조절할 수 있는 변수입니다. 다만 특정 금액대에서만 효과가 있습니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>한 장과 균등 분할의 비교(2026년 12월 13일 확인)</caption>\n<thead><tr><th scope='col' class='num'>장바구니</th><th scope='col' class='num'>한 장</th><th scope='col' class='num'>분할</th><th scope='col' class='num'>차이</th></tr></thead>\n<tbody>\n<tr><td class='num'>200,000</td><td class='num'>12,000</td><td class='num'>14,000(10만 원 × 2)</td><td class='num'>+2,000</td></tr>\n<tr><td class='num'>300,000</td><td class='num'>19,000</td><td class='num'>21,000(10만 원 × 3)</td><td class='num'>+2,000</td></tr>\n<tr><td class='num'>400,000</td><td class='num'>27,000</td><td class='num'>28,000(10만 원 × 4)</td><td class='num'>+1,000</td></tr>\n<tr><td class='num'>500,000</td><td class='num'>35,000</td><td class='num'>35,000(10만 원 × 5)</td><td class='num'>0</td></tr>\n<tr><td class='num'>750,000</td><td class='num'>53,000</td><td class='num'>50,000(37만 5,000 × 2)</td><td class='num'>−3,000</td></tr>\n<tr><td class='num'>1,000,000</td><td class='num'>75,000</td><td class='num'>70,000(50만 × 2)</td><td class='num'>−5,000</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>분할은 금액을 균등하게, 1,000원 단위로 내림, 각각 15,000원 이상으로 나눈 경우입니다. 실제 매장은 거래 1건에 1장을 발급하므로, 계산대에서 강요할 수 있는 규칙이 아니라 '두 번에 나눠 결제할 이유'입니다.</p>\n<p>기억할 구간은 좁습니다. <strong>15만~40만 원</strong>을 10만 원 안팎 영수증으로 나누면 1,000~2,000원이 늘어납니다. <strong>50만 원</strong>을 넘으면 표는 큰 영수증 한 장을 우대합니다. 위쪽 구간이 아래보다 비율이 좋기 때문입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='caps'>표보다 우선하는 한도</h2>\n<div class='table-wrap'><table class='data'>\n<caption>환급 한도(2026년 12월 13일 확인)</caption>\n<thead><tr><th scope='col' class='num'>한도</th><th scope='col'>의미</th></tr></thead>\n<tbody>\n<tr><td class='num'>15,000원</td><td>환급되는 최저 영수증 금액. 이보다 적으면 대상이 아님</td></tr>\n<tr><td class='num'>1,000,000원</td><td>계산대 즉시환급은 장당 이 금액 <em>미만</em>. 정확히 100만 원은 해당 없음</td></tr>\n<tr><td class='num'>5,000,000원</td><td>여행 중 즉시환급 합계(모든 매장)</td></tr>\n<tr><td class='num'>6,000,000원</td><td>시내 환급 데스크의 장당 한도</td></tr>\n<tr><td class='num'>75,000원</td><td>환급액이 이 이상이면 공항 보안검색 전 세관 확인</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>즉시환급 한도는 계산대에서 먼저 받는 경우입니다. 전액 결제하고 시내 데스크나 공항에서 청구하면 아래 두 줄의 한도가 적용됩니다.</p>\n<p>정확히 <strong>100만</strong> 원이 애매합니다. 규정이 '100만 원 미만'이라 즉시환급이 안 되므로, 전액 결제하고 서류를 챙겨 데스크나 공항에서 청구해야 합니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='worth'>구간에 맞추려고 더 사기</h2>\n<p>절벽은 이미 근처에 있을 때만 쓸모가 있습니다. 75,000원 경계는 1원으로 2,000원이 늘지만, 5,000원을 더 쓰고 2,000원을 받으면 손해입니다.</p>\n<p>규칙은 간단합니다. <strong>늘어나는 환급이 늘어나는 지출보다 커야 합니다.</strong> 74,000원 장바구니에 1,000원짜리를 더하면 2,000원 이득이지만, 6,000원짜리를 더하면 4,000원을 낸 셈입니다.</p>\n{{CTA}}\n</section>\n"
+  }
+ }
+}

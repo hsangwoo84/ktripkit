@@ -48,6 +48,7 @@ BLOG = {
             "diet-card": "Korean allergy card",
             "transit-card": "Climate Card vs T-money",
             "ticketing-clock": "Ticket drop countdown",
+            "emergency": "Emergency numbers + pharmacy card",
         },
     },
     "ja": {
@@ -87,6 +88,7 @@ BLOG = {
             "diet-card": "韓国語アレルギーカード",
             "transit-card": "気候同行カード vs T-money",
             "ticketing-clock": "チケット発売カウントダウン",
+            "emergency": "緊急電話と薬局カード",
         },
     },
     "zh-tw": {
@@ -125,6 +127,7 @@ BLOG = {
             "diet-card": "韓文過敏卡",
             "transit-card": "氣候同行卡 vs T-money",
             "ticketing-clock": "售票倒數計時",
+            "emergency": "緊急電話與藥局卡",
         },
     },
     "zh-cn": {
@@ -163,6 +166,7 @@ BLOG = {
             "diet-card": "韩文过敏卡",
             "transit-card": "气候同行卡 vs T-money",
             "ticketing-clock": "售票倒计时",
+            "emergency": "紧急电话与药局卡",
         },
     },
     "ko": {
@@ -201,6 +205,7 @@ BLOG = {
             "diet-card": "한국어 알레르기 카드",
             "transit-card": "기후동행카드 vs 티머니",
             "ticketing-clock": "티켓 오픈 카운트다운",
+            "emergency": "긴급 전화와 약국 카드",
         },
     },
 }

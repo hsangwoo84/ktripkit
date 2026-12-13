@@ -1,0 +1,463 @@
+{
+ "slug": "seoul-evening-route-hongdae-mangwon-hangang-2026",
+ "category": "course",
+ "publish": "2026-12-13",
+ "updated": "2026-12-13",
+ "order": 84,
+ "cta": [
+  "live-korea",
+  "transit-card"
+ ],
+ "langs": {
+  "en": {
+   "short": "Evening route: 195 minutes",
+   "kicker": "K-TripKit Blog · Routes & areas",
+   "h1": "Three stops, 195 minutes, 4,650 won: a Seoul evening that ends at the river",
+   "lead": "Hongdae for the first 90 minutes, Mangwon market for 60, the Han River at Yeouinaru for 45 — three hours fifteen in total, on two lines and 4,650 won of fares, because two rides inside the transfer window stay on one fare.",
+   "title": "A Seoul evening in 195 minutes: Hongdae, Mangwon, the Han River",
+   "headline": "90 + 60 + 45 minutes, three rides, 4,650 won",
+   "description": "Hongdae 90 minutes, Mangwon market 60, Yeouinaru and the Han River 45 — 195 minutes on Line 2, 6 and 5. Three fares at 1,550, the 30-minute transfer rule, and why the order matters in December. Checked 13 Dec 2026.",
+   "summary": [
+    "Hongdae (Line 2) 90 minutes, Mangwon market (Line 6) 60 and Yeouinaru on the Han River (Line 5) 45 add up to 195 minutes — three hours fifteen from an 18:00 start.",
+    "The evening costs 4,650 won in fares: 1,550 per ride, and each transfer inside 30 minutes stays on one fare, so the route is three fares and not five.",
+    "In December the order is the point — eat inside at Mangwon first, because the river is the coldest stop and the wind comes straight off the water."
+   ],
+   "keywords": [
+    "seoul evening itinerary",
+    "hongdae mangwon market route",
+    "yeouido hangang park night",
+    "seoul subway transfer 30 minutes",
+    "seoul night walk"
+   ],
+   "cover_alt": "A Seoul winter evening: a market alley of steaming stalls and hanging bulbs with people eating at small stools, and a river bridge lit up beyond the stalls",
+   "figure_alt": "Bar chart of minutes per stop: Hongdae 90, Mangwon market 60, Yeouinaru and the Han River 45",
+   "figure_caption": "Minutes per stop, from the site's evening course, checked 13 Dec 2026.",
+   "figure": {
+    "unit": "min",
+    "bars": [
+     {
+      "label": "Hongdae",
+      "text": "90 min",
+      "value": 90,
+      "note": "street food and busking"
+     },
+     {
+      "label": "Mangwon market",
+      "text": "60 min",
+      "value": 60,
+      "note": "eat standing or sitting"
+     },
+     {
+      "label": "Yeouinaru",
+      "text": "45 min",
+      "value": 45,
+      "note": "Han River park",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "What time should I start?",
+     "18:00 works in any season: 195 minutes of stops plus about 25 minutes of moving puts you at the river around 21:00 and back on the subway before the last train."
+    ],
+    [
+     "How does the evening cost 4,650 when I change lines twice?",
+     "Because a transfer made inside the paid area within 30 minutes — 60 minutes between 21:00 and 07:00 — counts as the same ride. Two lines changed still make one fare of 1,550."
+    ],
+    [
+     "Is this route sensible in December?",
+     "Yes, in this order: Hongdae and the market are streets with food and shelter, and the river is the last stop and the shortest. Reverse it and you stand on the riverbank at the coldest hour with nowhere warm to go."
+    ],
+    [
+     "Can I eat at Mangwon market at night?",
+     "The food alleys keep going into the evening and close stall by stall, so earlier is safer. Prices are on each stall's board; there is no single market price list to quote."
+    ],
+    [
+     "What if I miss the last subway?",
+     "Then a taxi: the metre starts at 4,800 for 1.6 km, and from 22:00 a 20% night band applies, rising to 40% between 23:00 and 02:00. From Yeouido to Hongdae that is a short ride, not a long one."
+    ]
+   ],
+   "sources": [
+    [
+     "Seoul Metro — fares, lines and transfer rules",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "Visit Seoul — Hongdae, Mangwon and the Han River parks",
+     "https://english.visitseoul.net/"
+    ],
+    [
+     "Hangang Project Headquarters — Yeouido Hangang Park",
+     "https://hangang.seoul.go.kr/"
+    ],
+    [
+     "Korea Tourism Organization — markets and street food",
+     "https://english.visitkorea.or.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer</h2>\n<p>An evening in Seoul does not need four neighbourhoods. It needs three stops in a straight line: <strong>Hongdae</strong> for 90 minutes, <strong>Mangwon market</strong> for 60, and the <strong>Han River at Yeouinaru</strong> for 45.</p>\n<p>That is <strong>195 minutes</strong>, three hours and a quarter. Start at 18:00 and you are at the water around 21:00.</p>\n<p>Transport is <strong>4,650 won</strong>. Three rides at 1,550, because each transfer inside the paid area within 30 minutes stays on one fare.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='stops'>The three stops</h2>\n<p>The route runs west to east on Lines 2, 6 and 5, and never doubles back.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>The evening route, stop by stop, from the site's night course, checked 13 Dec 2026</caption>\n<thead><tr><th scope='col'>Stop</th><th scope='col'>Station · line</th><th scope='col' class='num'>Time</th><th scope='col'>What happens here</th></tr></thead>\n<tbody>\n<tr><td>Hongdae</td><td>Hongik Univ. · Line 2</td><td class='num'>90 min</td><td>street food, busking, the alleys behind the main road</td></tr>\n<tr><td>Mangwon market</td><td>Mangwon · Line 6</td><td class='num'>60 min</td><td>a real neighbourhood market, food eaten at the stall</td></tr>\n<tr><td>Yeouinaru</td><td>Yeouinaru · Line 5</td><td class='num'>45 min</td><td>the Han River park, the bridge lights, the wind</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Minutes are the site's own estimates for time spent at each stop, not travel time between them. Moving between stops adds about 25 minutes in total.</p>\n<p>Hongdae first is deliberate: it is the busiest of the three and the one that thins out last, so nothing is lost by arriving early. Mangwon is twenty minutes away and much quieter, which is the point of going there at all.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>What it costs</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Fares and one optional coffee, published prices, checked 13 Dec 2026</caption>\n<thead><tr><th scope='col'>Item</th><th scope='col' class='num'>Price</th><th scope='col'>Note</th></tr></thead>\n<tbody>\n<tr><td>Hongdae → Mangwon</td><td class='num'>₩1,550</td><td>one fare, one transfer at Hapjeong</td></tr>\n<tr><td>Mangwon → Yeouinaru</td><td class='num'>₩1,550</td><td>one fare, one transfer at Gongdeok</td></tr>\n<tr><td>Yeouinaru → home</td><td class='num'>₩1,550</td><td>one more ride</td></tr>\n<tr><td>One coffee</td><td class='num'>₩5,000</td><td>the Mangwon stop</td></tr>\n<tr><td><strong>Evening total</strong></td><td class='num'><strong>₩9,650</strong></td><td>with one coffee</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Fares are the single subway fare of 1,550. Food at Mangwon is priced per stall and is not included; the coffee is the site's reference shelf price.</p>\n<p>Four people in a taxi instead of the subway is not the saving it looks like: the metre starts at <strong>4,800</strong> for the first 1.6 km and restarts at every hop, and from 22:00 a 20% night band applies to a fare that is already moving.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='transfer'>Why two line changes are one fare</h2>\n<p>The route changes lines twice — Line 2 to Line 6 at <strong>Hapjeong</strong>, Line 6 to Line 5 at <strong>Gongdeok</strong> — and pays for neither.</p>\n<p>Seoul's transfer rule gives you <strong>30 minutes</strong> between taps when you stay inside the paid area, and <strong>60 minutes</strong> between 21:00 and 07:00. Hapjeong is one stop from Hongdae and Gongdeok is five stops from Mangwon, so both transfers happen well inside the window.</p>\n<p>The catch is at the gate: step out to the street and the discount is gone. Buy the coffee inside the station complex, or at the stop, not by leaving and re-entering.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='winter'>December, in this order</h2>\n<p>The reason to put the river last is temperature. The Han River park is open and lit all evening, but it is an open riverbank: the wind crosses the water with nothing to stop it.</p>\n<p>Mangwon market is the opposite — narrow aisles, hot food, people standing at stalls — so it works as the warm middle of the evening. Then the river is a 45-minute walk at the end, with the subway station 200 m behind you when the cold wins.</p>\n<p>The lights on the bridges and the 63 Building are the reason to go at all: they come on before 18:00 in December and stay on until late.</p>\n{{CTA}}\n</section>\n"
+  },
+  "ja": {
+   "short": "夜コース：195分",
+   "kicker": "K-TripKit ブログ · コース・街歩き",
+   "h1": "3か所、195分、4,650ウォン：川で終わるソウルの夜",
+   "lead": "弘大で90分、望遠市場で60分、汝矣ナルで漢江を45分。合計3時間15分、2路線、運賃4,650ウォン。30分以内の乗り換えは1回分の運賃で済むからです。",
+   "title": "195分のソウルの夜：弘大・望遠市場・漢江",
+   "headline": "90＋60＋45分、3回の乗車、4,650ウォン",
+   "description": "弘大90分、望遠市場60分、汝矣ナル45分で195分。2号線・6号線・5号線を乗り継ぎ、運賃は1,550ウォン×3。30分の乗換ルールと、12月に順番が大事な理由。確認日 2026年12月13日。",
+   "summary": [
+    "弘大（2号線）90分、望遠市場（6号線）60分、汝矣ナル（5号線）45分で195分。18時に始めれば夜9時15分に終わります。",
+    "運賃は4,650ウォン。1回1,550ウォンで、30分以内の乗り換えは同じ運賃なので、5回ではなく3回分で済みます。",
+    "12月は順番が要点です。先に望遠市場で温かいものを食べ、川は最後に。川辺は風が水面を渡ってくる一番寒い場所です。"
+   ],
+   "keywords": [
+    "ソウル 夜 コース",
+    "弘大 望遠市場 ルート",
+    "汝矣島 漢江公園 夜",
+    "ソウル 地下鉄 乗換 30分",
+    "ソウル 夜さんぽ"
+   ],
+   "cover_alt": "冬のソウルの夜、湯気の立つ屋台と電球が並ぶ市場の路地、小さな椅子で食べる人々、その奥にライトアップされた川の橋",
+   "figure_alt": "滞在時間の棒グラフ：弘大90分、望遠市場60分、汝矣ナル45分",
+   "figure_caption": "各地点の滞在時間。当サイトの夜コースより（2026年12月13日確認）。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "弘大",
+      "text": "90分",
+      "value": 90,
+      "note": "屋台と路上ライブ"
+     },
+     {
+      "label": "望遠市場",
+      "text": "60分",
+      "value": 60,
+      "note": "立食い・店内で食事"
+     },
+     {
+      "label": "汝矣ナル",
+      "text": "45分",
+      "value": 45,
+      "note": "漢江公園",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "何時に始めればいいですか？",
+     "18時ならどの季節でも合います。滞在195分と移動約25分で、21時ごろ川に着き、終電前に地下鉄へ戻れます。"
+    ],
+    [
+     "2回乗り換えて、なぜ4,650ウォンなのですか？",
+     "改札内で30分以内（21:00〜07:00は60分以内）の乗り換えは同じ乗車として扱われるからです。2回乗り換えても運賃は1,550ウォンです。"
+    ],
+    [
+     "12月でも無理のないコースですか？",
+     "この順番なら大丈夫です。弘大と市場は食べ物と屋根のある街、川は最後で一番短い時間です。逆にすると、一番寒い時間に川辺に立つことになります。"
+    ],
+    [
+     "望遠市場は夜も食べられますか？",
+     "food横丁は夜まで続きますが、店ごとに閉まるので早めが安全です。値段は各店の表示にあり、市場共通の価格表はありません。"
+    ],
+    [
+     "終電を逃したら？",
+     "タクシーです。初乗り1.6kmまで4,800ウォン、22時から20%、23:00〜02:00は40%の深夜割増。汝矣島から弘大なら短い距離です。"
+    ]
+   ],
+   "sources": [
+    [
+     "ソウル交通公社 — 運賃・路線・乗換ルール",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "Visit Seoul — 弘大・望遠・漢江公園",
+     "https://english.visitseoul.net/"
+    ],
+    [
+     "漢江事業本部 — 汝矣島漢江公園",
+     "https://hangang.seoul.go.kr/"
+    ],
+    [
+     "韓国観光公社 — 市場と屋台",
+     "https://english.visitkorea.or.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>まず結論</h2>\n<p>ソウルの夜に4つの街は要りません。一直線に3か所で足ります。<strong>弘大</strong>90分、<strong>望遠市場</strong>60分、<strong>汝矣ナルの漢江</strong>45分です。</p>\n<p>合計<strong>195分</strong>、3時間15分。18時に始めれば21時ごろ川の前に立てます。</p>\n<p>交通費は<strong>4,650ウォン</strong>。1回1,550ウォンの3回分です。改札内で30分以内の乗り換えは同じ運賃だからです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='stops'>3つの停留点</h2>\n<p>2号線・6号線・5号線を西から東へ進み、戻りません。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>夜コースの各地点（当サイトの夜コースより、2026年12月13日確認）</caption>\n<thead><tr><th scope='col'>地点</th><th scope='col'>駅・路線</th><th scope='col' class='num'>時間</th><th scope='col'>ここで何をするか</th></tr></thead>\n<tbody>\n<tr><td>弘大</td><td>弘大入口・2号線</td><td class='num'>90分</td><td>屋台、路上ライブ、大通り裏の路地</td></tr>\n<tr><td>望遠市場</td><td>望遠・6号線</td><td class='num'>60分</td><td>生活の市場。屋台の横で食べる</td></tr>\n<tr><td>汝矣ナル</td><td>汝矣ナル・5号線</td><td class='num'>45分</td><td>漢江公園、橋の灯り、風</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>時間は各地点での滞在の目安で、移動時間ではありません。地点間の移動は合計でおよそ25分です。</p>\n<p>弘大を最初にするのは意図的です。3か所で最も人が多く、最後まで賑わうので、早く着いて損がありません。望遠は20分ほどで、ぐっと静かになります。そこへ行く理由がそれです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>いくらかかるか</h2>\n<div class='table-wrap'><table class='data'>\n<caption>運賃とコーヒー1杯（公表価格、2026年12月13日確認）</caption>\n<thead><tr><th scope='col'>項目</th><th scope='col' class='num'>価格</th><th scope='col'>補足</th></tr></thead>\n<tbody>\n<tr><td>弘大 → 望遠</td><td class='num'>1,550ウォン</td><td>합정で1回乗り換え、運賃1回</td></tr>\n<tr><td>望遠 → 汝矣ナル</td><td class='num'>1,550ウォン</td><td>孔徳で1回乗り換え、運賃1回</td></tr>\n<tr><td>汝矣ナル → 宿</td><td class='num'>1,550ウォン</td><td>もう1回</td></tr>\n<tr><td>コーヒー1杯</td><td class='num'>5,000ウォン</td><td>望遠で</td></tr>\n<tr><td><strong>夜の合計</strong></td><td class='num'><strong>9,650ウォン</strong></td><td>コーヒー込み</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>運賃は地下鉄1回1,550ウォンです。望遠の食事は店ごとの価格で含みません。コーヒーは当サイトの参考棚価格です。</p>\n<p>4人でタクシーに乗るのは得に見えて得ではありません。初乗り1.6kmまで<strong>4,800</strong>ウォンで、乗るたびにリセット。22時からは20%の深夜割増がすでに動いている運賃に乗ります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='transfer'>2回乗り換えても1回分の理由</h2>\n<p>このコースは<strong>合井</strong>で2号線から6号線、<strong>孔徳</strong>で6号線から5号線へ乗り換えます。どちらも運賃は増えません。</p>\n<p>ソウルの乗換ルールは、改札内にいる限り<strong>30分</strong>、21:00〜07:00は<strong>60分</strong>まで同じ乗車とみなします。合井は弘大から1駅、孔徳は望遠から5駅なので、どちらも余裕で収まります。</p>\n<p>落とし穴は改札です。一度外に出ると割引は消えます。コーヒーは駅構内か目的地で買い、出て入り直さないことです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='winter'>12月はこの順番で</h2>\n<p>川を最後にする理由は気温です。漢江公園は夜も開いていて灯りもありますが、遮るもののない川辺で、風は水面を渡ってきます。</p>\n<p>望遠市場は逆で、狭い通路、熱い食べ物、屋台に立つ人。夜の温かい中間地点になります。そのあと川は最後の45分、寒くなったら駅は200m後ろです。</p>\n<p>橋の灯りと63ビルが見えるのが行く理由そのものです。12月は18時前に点き、遅くまで残ります。</p>\n{{CTA}}\n</section>\n"
+  },
+  "zh-tw": {
+   "short": "夜間路線：195 分鐘",
+   "kicker": "K-TripKit 部落格 · 路線・街區",
+   "h1": "三個點、195 分鐘、4,650 韓元：在漢江結束的首爾夜晚",
+   "lead": "弘大 90 分鐘、望遠市場 60 分鐘、汝矣渡口漢江 45 分鐘，共 3 小時 15 分，兩條線、4,650 韓元車資——因為付費區內 30 分鐘內的轉乘算同一段。",
+   "title": "195 分鐘的首爾夜晚：弘大、望遠市場、漢江",
+   "headline": "90＋60＋45 分鐘，三段車資，4,650 韓元",
+   "description": "弘大 90 分鐘、望遠市場 60 分鐘、汝矣渡口 45 分鐘，共 195 分鐘，走 2、6、5 號線。三段 1,550 韓元、30 分鐘轉乘規則，以及 12 月為何順序很重要。查核日 2026 年 12 月 13 日。",
+   "summary": [
+    "弘大（2 號線）90 分鐘、望遠市場（6 號線）60 分鐘、汝矣渡口（5 號線）45 分鐘，合計 195 分鐘；18:00 出發，21:15 結束。",
+    "車資 4,650 韓元：每段 1,550，付費區內 30 分鐘內的轉乘算同一段，所以是三段而不是五段。",
+    "12 月的重點是順序——先在望遠市場吃熱的，漢江放最後，因為江邊是全程最冷、風直接從水面吹來的地方。"
+   ],
+   "keywords": [
+    "首爾 夜間 行程",
+    "弘大 望遠市場 路線",
+    "汝矣島 漢江公園 夜晚",
+    "首爾 地鐵 轉乘 30 分鐘",
+    "首爾 夜遊"
+   ],
+   "cover_alt": "冬夜的首爾，冒著熱氣的攤位與燈泡沿著市場小巷排列，人們坐在小凳上吃東西，遠處是打亮的跨江橋樑",
+   "figure_alt": "各點停留時間長條圖：弘大 90 分鐘、望遠市場 60 分鐘、汝矣渡口 45 分鐘",
+   "figure_caption": "各點停留時間，取自本站夜間路線（2026 年 12 月 13 日查核）。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "弘大",
+      "text": "90 分",
+      "value": 90,
+      "note": "小吃與街頭表演"
+     },
+     {
+      "label": "望遠市場",
+      "text": "60 分",
+      "value": 60,
+      "note": "站著或坐著吃"
+     },
+     {
+      "label": "汝矣渡口",
+      "text": "45 分",
+      "value": 45,
+      "note": "漢江公園",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "幾點開始比較好？",
+     "18:00 在任何季節都合適。停留 195 分鐘加上約 25 分鐘移動，21:00 左右到江邊，末班車前回到地鐵。"
+    ],
+    [
+     "換兩次線，為什麼只要 4,650 韓元？",
+     "因為付費區內 30 分鐘內（21:00–07:00 為 60 分鐘）的轉乘算同一段。換兩次線，車資仍是 1,550 韓元。"
+    ],
+    [
+     "12 月走這條路線合適嗎？",
+     "照這個順序可以。弘大與市場是有食物、有遮蔽的街道，漢江是最後且最短的一段。反過來，就會在最冷的時候站在江邊。"
+    ],
+    [
+     "望遠市場晚上還吃得到嗎？",
+     "food 巷會營業到晚上，但攤位陸續收，早一點比較安全。價格寫在各攤位，沒有全市場統一的價目表。"
+    ],
+    [
+     "錯過末班車怎麼辦？",
+     "搭計程車。起跳 1.6 公里 4,800 韓元，22:00 起加 20%，23:00–02:00 加 40%。汝矣島到弘大是短程，不是長程。"
+    ]
+   ],
+   "sources": [
+    [
+     "首爾交通公社 — 票價、路線與轉乘規則",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "Visit Seoul — 弘大、望遠與漢江公園",
+     "https://english.visitseoul.net/"
+    ],
+    [
+     "漢江事業本部 — 汝矣島漢江公園",
+     "https://hangang.seoul.go.kr/"
+    ],
+    [
+     "韓國觀光公社 — 市場與小吃",
+     "https://english.visitkorea.or.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>先說結論</h2>\n<p>首爾的夜晚不需要四個街區，只要一直線上的三個點：<strong>弘大</strong> 90 分鐘、<strong>望遠市場</strong> 60 分鐘、<strong>汝矣渡口漢江</strong> 45 分鐘。</p>\n<p>合計 <strong>195 分鐘</strong>，三小時十五分。18:00 出發，21:00 左右就在水邊。</p>\n<p>交通費 <strong>4,650 韓元</strong>。三段 1,550，因為付費區內 30 分鐘內的轉乘算同一段。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='stops'>三個停留點</h2>\n<p>路線由西向東，走 2 號、6 號、5 號線，不回頭。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>夜間路線各點（取自本站夜間路線，2026 年 12 月 13 日查核）</caption>\n<thead><tr><th scope='col'>地點</th><th scope='col'>車站・路線</th><th scope='col' class='num'>時間</th><th scope='col'>在這裡做什麼</th></tr></thead>\n<tbody>\n<tr><td>弘大</td><td>弘大入口・2 號線</td><td class='num'>90 分</td><td>小吃、街頭表演、大馬路後面的巷子</td></tr>\n<tr><td>望遠市場</td><td>望遠・6 號線</td><td class='num'>60 分</td><td>生活型市場，在攤位旁吃</td></tr>\n<tr><td>汝矣渡口</td><td>汝矣渡口・5 號線</td><td class='num'>45 分</td><td>漢江公園、橋上燈光、風</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>時間是本站在各點的估計停留時間，不含移動。點與點之間的移動合計約 25 分鐘。</p>\n<p>先排弘大是刻意的：三個點裡它最熱鬧、也最晚散，早到不會吃虧。望遠在二十分鐘外，安靜得多，那正是去那裡的理由。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>花多少錢</h2>\n<div class='table-wrap'><table class='data'>\n<caption>車資與一杯咖啡（公告價格，2026 年 12 月 13 日查核）</caption>\n<thead><tr><th scope='col'>項目</th><th scope='col' class='num'>價格</th><th scope='col'>說明</th></tr></thead>\n<tbody>\n<tr><td>弘大 → 望遠</td><td class='num'>1,550 韓元</td><td>在合井轉一次，一段車資</td></tr>\n<tr><td>望遠 → 汝矣渡口</td><td class='num'>1,550 韓元</td><td>在孔德轉一次，一段車資</td></tr>\n<tr><td>汝矣渡口 → 住處</td><td class='num'>1,550 韓元</td><td>再一段</td></tr>\n<tr><td>一杯咖啡</td><td class='num'>5,000 韓元</td><td>望遠這一站</td></tr>\n<tr><td><strong>夜晚合計</strong></td><td class='num'><strong>9,650 韓元</strong></td><td>含一杯咖啡</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>車資為地鐵單段 1,550 韓元。望遠的餐費依各攤位標價，不列入；咖啡沿用本站參考價格。</p>\n<p>四個人改搭計程車並不划算：起跳 1.6 公里 <strong>4,800</strong>，每換一段就重新起跳，而且 22:00 起 20% 夜間加成會加在本來就在跳的車資上。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='transfer'>為什麼換兩次線只算一段</h2>\n<p>路線在<strong>合井</strong>由 2 號線換 6 號線，在<strong>孔德</strong>由 6 號線換 5 號線，兩次都不另付。</p>\n<p>首爾的轉乘規則是付費區內 <strong>30 分鐘</strong>，21:00–07:00 則為 <strong>60 分鐘</strong>。合井距弘大只有一站，孔德距望遠五站，兩次都在時限內。</p>\n<p>陷阱在閘門：一出站到街上，折扣就沒了。咖啡在站內或目的地買，不要出站再進站。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='winter'>12 月就照這個順序</h2>\n<p>把漢江放最後的理由是溫度。漢江公園整晚開放也有燈，但那是沒有遮蔽的河岸，風直接從水面吹來。</p>\n<p>望遠市場相反：窄巷、熱食、站在攤位前的人，正好是夜裡溫暖的中段。之後的漢江是最後 45 分鐘，冷到受不了時，車站就在身後 200 公尺。</p>\n<p>橋上的燈與 63 大樓才是去的理由：12 月 18:00 前就點亮，一直亮到很晚。</p>\n{{CTA}}\n</section>\n"
+  },
+  "zh-cn": {
+   "short": "夜间路线：195 分钟",
+   "kicker": "K-TripKit 博客 · 路线·街区",
+   "h1": "三个点、195 分钟、4,650 韩元：在汉江结束的首尔夜晚",
+   "lead": "弘大 90 分钟、望远市场 60 分钟、汝矣渡口汉江 45 分钟，共 3 小时 15 分，两条线、4,650 韩元车费——因为付费区内 30 分钟内的换乘算同一段。",
+   "title": "195 分钟的首尔夜晚：弘大、望远市场、汉江",
+   "headline": "90＋60＋45 分钟，三段车费，4,650 韩元",
+   "description": "弘大 90 分钟、望远市场 60 分钟、汝矣渡口 45 分钟，共 195 分钟，走 2、6、5 号线。三段 1,550 韩元、30 分钟换乘规则，以及 12 月为何顺序很重要。核对日 2026 年 12 月 13 日。",
+   "summary": [
+    "弘大（2 号线）90 分钟、望远市场（6 号线）60 分钟、汝矣渡口（5 号线）45 分钟，合计 195 分钟；18:00 出发，21:15 结束。",
+    "车费 4,650 韩元：每段 1,550，付费区内 30 分钟内的换乘算同一段，所以是三段而不是五段。",
+    "12 月的重点是顺序——先在望远市场吃热的，汉江放最后，因为江边是全程最冷、风直接从水面吹来的地方。"
+   ],
+   "keywords": [
+    "首尔 夜间 行程",
+    "弘大 望远市场 路线",
+    "汝矣岛 汉江公园 夜晚",
+    "首尔 地铁 换乘 30 分钟",
+    "首尔 夜游"
+   ],
+   "cover_alt": "冬夜的首尔，冒着热气的摊位和灯泡沿着市场小巷排开，人们坐在小凳上吃东西，远处是亮起的跨江大桥",
+   "figure_alt": "各点停留时间条形图：弘大 90 分钟、望远市场 60 分钟、汝矣渡口 45 分钟",
+   "figure_caption": "各点停留时间，取自本站夜间路线（2026 年 12 月 13 日核对）。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "弘大",
+      "text": "90 分",
+      "value": 90,
+      "note": "小吃与街头表演"
+     },
+     {
+      "label": "望远市场",
+      "text": "60 分",
+      "value": 60,
+      "note": "站着或坐着吃"
+     },
+     {
+      "label": "汝矣渡口",
+      "text": "45 分",
+      "value": 45,
+      "note": "汉江公园",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "几点开始比较好？",
+     "18:00 在任何季节都合适。停留 195 分钟加上约 25 分钟移动，21:00 左右到江边，末班车前回到地铁。"
+    ],
+    [
+     "换两次线，为什么只要 4,650 韩元？",
+     "因为付费区内 30 分钟内（21:00–07:00 为 60 分钟）的换乘算同一段。换两次线，车费仍是 1,550 韩元。"
+    ],
+    [
+     "12 月走这条路线合适吗？",
+     "按这个顺序可以。弘大和市场是有食物、有遮蔽的街道，汉江是最后且最短的一段。反过来，就会在最冷的时候站在江边。"
+    ],
+    [
+     "望远市场晚上还吃得到吗？",
+     "小吃巷会营业到晚上，但摊位陆续收，早一点比较稳妥。价格写在各摊位，没有全市场统一的价目表。"
+    ],
+    [
+     "错过末班车怎么办？",
+     "打车。起步 1.6 公里 4,800 韩元，22:00 起加 20%，23:00–02:00 加 40%。汝矣岛到弘大是短程，不是长途。"
+    ]
+   ],
+   "sources": [
+    [
+     "首尔交通公社 — 票价、线路与换乘规则",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "Visit Seoul — 弘大、望远与汉江公园",
+     "https://english.visitseoul.net/"
+    ],
+    [
+     "汉江事业本部 — 汝矣岛汉江公园",
+     "https://hangang.seoul.go.kr/"
+    ],
+    [
+     "韩国观光公社 — 市场与小吃",
+     "https://english.visitkorea.or.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>先说结论</h2>\n<p>首尔的夜晚不需要四个街区，只要一条直线上的三个点：<strong>弘大</strong> 90 分钟、<strong>望远市场</strong> 60 分钟、<strong>汝矣渡口汉江</strong> 45 分钟。</p>\n<p>合计 <strong>195 分钟</strong>，三小时十五分。18:00 出发，21:00 左右就在水边。</p>\n<p>交通费 <strong>4,650 韩元</strong>。三段 1,550，因为付费区内 30 分钟内的换乘算同一段。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='stops'>三个停留点</h2>\n<p>路线由西向东，走 2 号、6 号、5 号线，不回头。</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>夜间路线各点（取自本站夜间路线，2026 年 12 月 13 日核对）</caption>\n<thead><tr><th scope='col'>地点</th><th scope='col'>车站・线路</th><th scope='col' class='num'>时间</th><th scope='col'>在这里做什么</th></tr></thead>\n<tbody>\n<tr><td>弘大</td><td>弘大入口・2 号线</td><td class='num'>90 分</td><td>小吃、街头表演、大路后面的巷子</td></tr>\n<tr><td>望远市场</td><td>望远・6 号线</td><td class='num'>60 分</td><td>生活型市场，在摊位旁吃</td></tr>\n<tr><td>汝矣渡口</td><td>汝矣渡口・5 号线</td><td class='num'>45 分</td><td>汉江公园、桥上灯光、风</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>时间是本站在各点的估计停留时间，不含移动。点与点之间的移动合计约 25 分钟。</p>\n<p>先排弘大是刻意的：三个点里它最热闹、散得最晚，早到不会吃亏。望远在二十分钟外，安静得多，那正是去那里的理由。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>花多少钱</h2>\n<div class='table-wrap'><table class='data'>\n<caption>车费与一杯咖啡（公告价格，2026 年 12 月 13 日核对）</caption>\n<thead><tr><th scope='col'>项目</th><th scope='col' class='num'>价格</th><th scope='col'>说明</th></tr></thead>\n<tbody>\n<tr><td>弘大 → 望远</td><td class='num'>1,550 韩元</td><td>在合井换一次，一段车费</td></tr>\n<tr><td>望远 → 汝矣渡口</td><td class='num'>1,550 韩元</td><td>在孔德换一次，一段车费</td></tr>\n<tr><td>汝矣渡口 → 住处</td><td class='num'>1,550 韩元</td><td>再一段</td></tr>\n<tr><td>一杯咖啡</td><td class='num'>5,000 韩元</td><td>望远这一站</td></tr>\n<tr><td><strong>夜晚合计</strong></td><td class='num'><strong>9,650 韩元</strong></td><td>含一杯咖啡</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>车费为地铁单段 1,550 韩元。望远的餐费按各摊位标价，不列入；咖啡沿用本站参考价格。</p>\n<p>四个人改坐出租车并不划算：起步 1.6 公里 <strong>4,800</strong>，每换一段就重新起步，而且 22:00 起 20% 夜间加成会加在本来就在跳的车费上。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='transfer'>为什么换两次线只算一段</h2>\n<p>路线在<strong>合井</strong>由 2 号线换 6 号线，在<strong>孔德</strong>由 6 号线换 5 号线，两次都不另付。</p>\n<p>首尔的换乘规则是付费区内 <strong>30 分钟</strong>，21:00–07:00 则为 <strong>60 分钟</strong>。合井距弘大只有一站，孔德距望远五站，两次都在时限内。</p>\n<p>陷阱在闸机：一出站到街上，折扣就没了。咖啡在站内或目的地买，不要出站再进站。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='winter'>12 月就按这个顺序</h2>\n<p>把汉江放最后的理由是温度。汉江公园整晚开放也有灯，但那是没有遮挡的河岸，风直接从水面吹来。</p>\n<p>望远市场相反：窄巷、热食、站在摊位前的人，正好是夜里温暖的中段。之后的汉江是最后 45 分钟，冷到受不了时，车站就在身后 200 米。</p>\n<p>桥上的灯与 63 大楼才是去的理由：12 月 18:00 前就点亮，一直亮到很晚。</p>\n{{CTA}}\n</section>\n"
+  },
+  "ko": {
+   "short": "저녁 코스 195분",
+   "kicker": "K-TripKit 블로그 · 코스·동네",
+   "h1": "세 정거장, 195분, 4,650원: 강에서 끝나는 서울의 저녁",
+   "lead": "홍대 90분, 망원시장 60분, 여의나루 한강 45분. 합계 3시간 15분, 두 노선, 교통비 4,650원입니다. 30분 안의 환승은 한 번 운임으로 끝나기 때문입니다.",
+   "title": "195분의 서울 저녁: 홍대·망원시장·한강",
+   "headline": "90＋60＋45분, 세 번의 승차, 4,650원",
+   "description": "홍대 90분, 망원시장 60분, 여의나루 45분으로 195분. 2·6·5호선을 타고, 운임은 1,550원 세 번. 30분 환승 규칙과 12월에 순서가 중요한 이유. 기준 2026년 12월 13일.",
+   "summary": [
+    "홍대(2호선) 90분, 망원시장(6호선) 60분, 여의나루(5호선) 45분을 더하면 195분입니다. 18시에 시작하면 21시 15분에 끝납니다.",
+    "교통비는 4,650원입니다. 한 번에 1,550원이고, 30분 안의 환승은 같은 승차로 계산돼 다섯 번이 아니라 세 번으로 끝납니다.",
+    "12월에는 순서가 핵심입니다. 망원시장에서 따뜻한 것을 먼저 먹고 강을 마지막에 두세요. 강변은 바람이 물 위로 불어오는 가장 추운 곳입니다."
+   ],
+   "keywords": [
+    "서울 저녁 코스",
+    "홍대 망원시장 코스",
+    "여의도 한강공원 밤",
+    "서울 지하철 환승 30분",
+    "서울 야경 산책"
+   ],
+   "cover_alt": "겨울밤 서울, 김이 오르는 노점과 전구가 늘어선 시장 골목, 작은 의자에 앉아 먹는 사람들, 그 너머로 불 밝힌 다리",
+   "figure_alt": "지점별 체류 시간 막대 차트: 홍대 90분, 망원시장 60분, 여의나루 45분",
+   "figure_caption": "지점별 체류 시간. 사이트의 저녁 코스 기준(2026년 12월 13일 확인).",
+   "figure": {
+    "unit": "분",
+    "bars": [
+     {
+      "label": "홍대",
+      "text": "90분",
+      "value": 90,
+      "note": "길거리 음식과 버스킹"
+     },
+     {
+      "label": "망원시장",
+      "text": "60분",
+      "value": 60,
+      "note": "서서 또는 앉아서 식사"
+     },
+     {
+      "label": "여의나루",
+      "text": "45분",
+      "value": 45,
+      "note": "한강공원",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "몇 시에 시작하면 되나요?",
+     "18시면 어느 계절에나 맞습니다. 체류 195분에 이동 25분을 더하면 21시 무렵 강에 도착하고 막차 전에 지하철로 돌아옵니다."
+    ],
+    [
+     "두 번 갈아타는데 왜 4,650원인가요?",
+     "개찰구 안에서 30분(21:00–07:00는 60분) 안에 갈아타면 같은 승차로 보기 때문입니다. 두 번 갈아타도 운임은 1,550원입니다."
+    ],
+    [
+     "12월에도 무리 없는 코스인가요?",
+     "이 순서라면 괜찮습니다. 홍대와 시장은 음식과 지붕이 있는 거리이고, 한강은 마지막에 짧게 봅니다. 순서를 뒤집으면 가장 추운 시간에 강변에 서게 됩니다."
+    ],
+    [
+     "망원시장은 밤에도 먹을 수 있나요?",
+     "음식 골목은 저녁까지 이어지지만 가게마다 문을 닫으므로 이른 편이 안전합니다. 값은 가게마다 붙은 가격표를 보세요. 시장 공통 가격표는 없습니다."
+    ],
+    [
+     "막차를 놓치면 어떻게 하나요?",
+     "택시입니다. 기본요금 1.6km까지 4,800원이고 22시부터 20%, 23:00–02:00에는 40%가 붙습니다. 여의도에서 홍대는 짧은 거리입니다."
+    ]
+   ],
+   "sources": [
+    [
+     "서울교통공사 — 운임·노선·환승 규칙",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "Visit Seoul — 홍대·망원·한강공원",
+     "https://english.visitseoul.net/"
+    ],
+    [
+     "한강사업본부 — 여의도 한강공원",
+     "https://hangang.seoul.go.kr/"
+    ],
+    [
+     "한국관광공사 — 시장과 길거리 음식",
+     "https://english.visitkorea.or.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>먼저 결론</h2>\n<p>서울의 저녁에 동네 네 곳은 필요 없습니다. 한 줄로 이어지는 세 곳이면 됩니다. <strong>홍대</strong> 90분, <strong>망원시장</strong> 60분, <strong>여의나루 한강</strong> 45분입니다.</p>\n<p>합계 <strong>195분</strong>, 3시간 15분입니다. 18시에 시작하면 21시 무렵 물가에 서 있습니다.</p>\n<p>교통비는 <strong>4,650원</strong>. 1,550원짜리 세 번입니다. 개찰구 안에서 30분 안에 갈아타면 같은 승차로 계산되기 때문입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='stops'>세 정거장</h2>\n<p>2호선·6호선·5호선으로 서에서 동으로 가고, 되돌아오지 않습니다.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>저녁 코스의 지점별 정리(사이트의 야간 코스 기준, 2026년 12월 13일 확인)</caption>\n<thead><tr><th scope='col'>지점</th><th scope='col'>역·노선</th><th scope='col' class='num'>시간</th><th scope='col'>여기서 하는 일</th></tr></thead>\n<tbody>\n<tr><td>홍대</td><td>홍대입구·2호선</td><td class='num'>90분</td><td>길거리 음식, 버스킹, 큰길 뒤 골목</td></tr>\n<tr><td>망원시장</td><td>망원·6호선</td><td class='num'>60분</td><td>생활 시장, 노점 옆에서 먹기</td></tr>\n<tr><td>여의나루</td><td>여의나루·5호선</td><td class='num'>45분</td><td>한강공원, 다리 조명, 바람</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>시간은 각 지점에서 보내는 시간의 추정치이고 이동 시간은 아닙니다. 지점 사이 이동은 합쳐서 약 25분입니다.</p>\n<p>홍대를 처음에 두는 것은 의도입니다. 세 곳 중 가장 붐비고 가장 늦게까지 이어지므로 일찍 도착해서 손해가 없습니다. 망원은 20분 거리에서 훨씬 조용합니다. 거기 갈 이유가 그것입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>얼마 드나</h2>\n<div class='table-wrap'><table class='data'>\n<caption>운임과 커피 한 잔(공표 가격, 2026년 12월 13일 확인)</caption>\n<thead><tr><th scope='col'>항목</th><th scope='col' class='num'>가격</th><th scope='col'>비고</th></tr></thead>\n<tbody>\n<tr><td>홍대 → 망원</td><td class='num'>1,550원</td><td>합정에서 한 번 환승, 운임 한 번</td></tr>\n<tr><td>망원 → 여의나루</td><td class='num'>1,550원</td><td>공덕에서 한 번 환승, 운임 한 번</td></tr>\n<tr><td>여의나루 → 숙소</td><td class='num'>1,550원</td><td>한 번 더</td></tr>\n<tr><td>커피 한 잔</td><td class='num'>5,000원</td><td>망원에서</td></tr>\n<tr><td><strong>저녁 합계</strong></td><td class='num'><strong>9,650원</strong></td><td>커피 포함</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>운임은 지하철 한 번 1,550원입니다. 망원의 식사는 가게마다 값이 달라 넣지 않았고, 커피는 사이트의 참고 가격입니다.</p>\n<p>네 명이 택시를 타는 것은 이득처럼 보이지 않습니다. 기본요금이 1.6km까지 <strong>4,800원</strong>이고 구간마다 새로 시작하며, 22시부터는 20% 할증이 이미 움직이는 요금에 붙습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='transfer'>두 번 갈아타도 한 번인 이유</h2>\n<p>이 코스는 <strong>합정</strong>에서 2호선에서 6호선으로, <strong>공덕</strong>에서 6호선에서 5호선으로 갈아탑니다. 두 번 모두 운임이 늘지 않습니다.</p>\n<p>서울의 환승 규칙은 개찰구 안에 있는 한 <strong>30분</strong>, 21:00–07:00에는 <strong>60분</strong>까지 같은 승차로 봅니다. 합정은 홍대에서 한 정거장, 공덕은 망원에서 다섯 정거장이라 둘 다 여유 있게 들어갑니다.</p>\n<p>함정은 개찰구입니다. 한 번 나가서 길로 나오면 할인이 사라집니다. 커피는 역 안이나 목적지에서 사고, 나갔다 다시 들어오지 마세요.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='winter'>12월에는 이 순서로</h2>\n<p>강을 마지막에 두는 이유는 기온입니다. 한강공원은 밤에도 열려 있고 불도 켜져 있지만, 가릴 것이 없는 강변이라 바람이 물을 건너옵니다.</p>\n<p>망원시장은 반대입니다. 좁은 통로, 뜨거운 음식, 노점 앞에 선 사람들. 저녁의 따뜻한 중간 지점이 됩니다. 그다음 강은 마지막 45분이고, 추워지면 역이 등 뒤 200m에 있습니다.</p>\n<p>다리 조명과 63빌딩이 보이는 것이 갈 이유입니다. 12월에는 18시 전에 켜지고 늦게까지 남습니다.</p>\n{{CTA}}\n</section>\n"
+  }
+ }
+}

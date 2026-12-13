@@ -6,7 +6,7 @@
     "Rotate categories: never three posts in the same category in a row.",
     "Every schema field below is required: slug, category, priority, intent, query, tool, angle."
   ],
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "queue": [
     {
       "slug": "gimpo-airport-to-seoul-arrival-guide-2026",
@@ -200,7 +200,9 @@
       "intent": "City comparison",
       "query": "busan taxi fare night surcharge",
       "tool": "taxi-card",
-      "angle": "Busan's 4,800/2 km meter, 20–30% night bands and why the same ride is cheaper than Seoul."
+      "angle": "Busan's 4,800/2 km meter, 20–30% night bands and why the same ride is cheaper than Seoul.",
+      "published": "2026-12-13",
+      "note": "published as busan-jeju-incheon-taxi-fare-2026, combined with the Jeju entry"
     },
     {
       "slug": "jeju-taxi-fare-airport-2026",
@@ -351,13 +353,36 @@
     },
     {
       "slug": "korea-pharmacy-open-late-night-2026",
-      "category": "daily",
+      "category": "food",
       "priority": 4,
       "intent": "Practical help, on the ground",
       "query": "pharmacy open late seoul where to buy medicine at night",
       "tool": "emergency",
       "angle": "What to do when something hurts after the pharmacy shuts: weekday 09:00-19:00, most shut on Sunday, public late-night pharmacies 22:00-01:00 (39 in Seoul, 28 daily), registered convenience stores sell 13 listed basics, and 119 takes the call when it is serious.",
-      "published": null
+      "published": "2026-12-13",
+      "note": "published in the food category (맛집·생활), links to /tools/emergency/"
+    },
+    {
+      "slug": "korea-tax-refund-brackets-thresholds-2026",
+      "category": "money",
+      "priority": 38,
+      "intent": "Refund mechanics",
+      "query": "korea tax refund how much will i get back",
+      "tool": "tax-refund",
+      "angle": "The table is stepped: the 30,000 / 50,000 / 75,000 / 100,000 cliffs, split receipts between 150,000 and 400,000, and the caps.",
+      "published": "2026-12-13",
+      "note": "written off-queue on 13 Dec 2026 (the bracket-table angle was not in the list)"
+    },
+    {
+      "slug": "seoul-evening-route-hongdae-mangwon-hangang-2026",
+      "category": "course",
+      "priority": 39,
+      "intent": "Evening route",
+      "query": "seoul evening itinerary hongdae mangwon han river",
+      "tool": "live-korea",
+      "angle": "Three stops, 195 minutes, three fares: the transfer window that keeps two line changes on one fare, and why the river comes last in December.",
+      "published": "2026-12-13",
+      "note": "written off-queue from COURSES seoul-night-half on 13 Dec 2026"
     }
   ]
 }
