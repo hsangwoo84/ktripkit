@@ -1,614 +1,856 @@
 {
- "slug": "korea-kpop-ticket-drop-kst-2026",
- "category": "kpop",
- "publish": "2026-12-12",
- "updated": "2026-12-12",
- "order": 81,
- "cta": [
-  "ticketing-clock",
-  "concert-venues"
- ],
- "langs": {
-  "en": {
-   "short": "20:00 KST = 03:00 in LA",
-   "kicker": "K-TripKit Blog · K-pop & shows",
-   "h1": "The ticket drop is 20:00 KST — which is 06:00 in New York and 03:00 in Los Angeles",
-   "lead": "Korean ticketing sites publish the sale time in KST, and KST never moves: it is UTC+9 all year. Your clock moves instead. Here is what a 20:00 KST drop is in fifteen cities, and the five things to have open when it arrives.",
-   "title": "K-pop ticket drops in KST: the clock conversion that decides your alarm",
-   "headline": "A 20:00 KST ticket drop, converted — and what to have ready",
-   "description": "Korean ticketing sites sell in KST, which is UTC+9 all year with no daylight saving. A 20:00 KST drop is 19:00 in Taipei, 12:00 in Berlin, 06:00 in New York and 03:00 in Los Angeles. Checked 12 Dec 2026.",
-   "summary": [
-    "Korean ticketing sites publish the sale time in KST, which is UTC+9 every day of the year — Korea has no daylight saving, so the offset never shifts on this side.",
-    "A 20:00 KST drop is 19:00 in Taipei and Singapore, 18:00 in Bangkok, 22:00 in Sydney, 12:00 in Berlin, 06:00 in New York and 03:00 in Los Angeles.",
-    "Set the alarm from the table rather than from memory, and have the card, the passport spelling and the event page open before your clock reaches the hour."
-   ],
-   "keywords": [
-    "kpop ticket sale time kst",
-    "melon ticket global time",
-    "interpark ticket drop kst",
-    "korea time zone utc+9",
-    "kpop concert ticket overseas fan"
-   ],
-   "cover_alt": "A quiet Korean apartment at dawn: a laptop glowing on a low desk, a city skyline with a tower in the window and warm lamp light",
-   "figure_alt": "Bar chart of the local clock when a 20:00 KST ticket drop happens: Tokyo 20:00, Taipei 19:00, Bangkok 18:00, Sydney 22:00, Berlin 12:00, London 11:00, New York 06:00, Los Angeles 03:00",
-   "figure_caption": "Local clock time at a 20:00 KST ticket drop, calculated from each city's UTC offset in December 2026.",
-   "figure": {
-    "unit": "",
-    "bars": [
-     {
-      "label": "Tokyo",
-      "text": "20:00",
-      "value": 20,
-      "note": "same as Seoul"
-     },
-     {
-      "label": "Taipei · Singapore",
-      "text": "19:00",
-      "value": 19,
-      "note": "UTC+8"
-     },
-     {
-      "label": "Bangkok",
-      "text": "18:00",
-      "value": 18,
-      "note": "UTC+7"
-     },
-     {
-      "label": "Sydney",
-      "text": "22:00",
-      "value": 22,
-      "note": "UTC+11 in December"
-     },
-     {
-      "label": "Berlin",
-      "text": "12:00",
-      "value": 12,
-      "note": "UTC+1 in December"
-     },
-     {
-      "label": "London",
-      "text": "11:00",
-      "value": 11,
-      "note": "UTC+0 in December"
-     },
-     {
-      "label": "New York",
-      "text": "06:00",
-      "value": 6,
-      "note": "UTC−5 in December",
-      "tone": "accent"
-     },
-     {
-      "label": "Los Angeles",
-      "text": "03:00",
-      "value": 3,
-      "note": "UTC−8 in December",
-      "tone": "accent"
-     }
-    ]
-   },
-   "read_minutes": 5,
-   "faq": [
-    [
-     "What time is a K-pop ticket sale in my country?",
-     "Take the KST time, subtract nine hours to get UTC, then add your own offset. A 20:00 KST sale is 11:00 UTC, so 06:00 in New York (UTC−5), 12:00 in Berlin (UTC+1) and 03:00 in Los Angeles (UTC−8) in December."
-    ],
-    [
-     "Does Korea use daylight saving time?",
-     "No. Korea Standard Time is UTC+9 all year, and the country has not observed daylight saving since 1988. When your own clocks change in March or October, the gap between you and Seoul changes with them — that is the trap."
-    ],
-    [
-     "Why do sales often open at 20:00 KST?",
-     "The promoter chooses, and the Korean evening is the common choice because domestic fans are off work and the Korean box office is at its busiest hour. For North America that same hour is the small hours of the morning."
-    ],
-    [
-     "What should I have ready before the drop?",
-     "An account on the platform the event actually links to, a card that passes your issuer's app confirmation, the passport spelling of your name, the fan-club membership if there is a presale, and the event page already open. Five minutes before is not enough for the first three."
-    ],
-    [
-     "What if the page is Korean-only and I cannot read it?",
-     "Use your browser's translation for the layout, but never translate the buttons you pay with — pay on the page as it is. The 1330 Korea Travel Hotline is free, 24 hours, and can read a Korean page or a message to you in English, Japanese or Chinese."
-    ]
-   ],
-   "sources": [
-    [
-     "Korea Astronomy and Space Science Institute — Korea Standard Time",
-     "https://www.kasi.re.kr/"
-    ],
-    [
-     "Melon Ticket — Korean ticketing platform",
-     "https://ticket.melon.com/"
-    ],
-    [
-     "Interpark Ticket — Korean ticketing platform",
-     "https://tickets.interpark.com/"
-    ],
-    [
-     "VisitKorea — 1330 Korea Travel Hotline",
-     "https://english.visitkorea.or.kr/"
-    ]
-   ],
-   "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer</h2>\n<p>Korean ticketing sites publish the sale time in <strong>KST</strong>. Korea Standard Time is <strong>UTC+9</strong> all year, with no daylight saving — so the Korean side of the conversion never moves. Yours does.</p>\n<p>A <strong>20:00 KST</strong> drop is <strong>11:00 UTC</strong>. That makes it <strong>19:00 in Taipei</strong>, <strong>18:00 in Bangkok</strong>, <strong>22:00 in Sydney</strong>, <strong>12:00 in Berlin</strong>, <strong>11:00 in London</strong>, <strong>06:00 in New York</strong> and <strong>03:00 in Los Angeles</strong>.</p>\n<p>For Europe it is a lunchtime sale. For North America it is an alarm, and that is the part people get wrong: the ticket page is not early or late, it simply runs on Seoul's clock.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rule'>The one rule that does the work</h2>\n<p><strong>Subtract nine hours, add your offset.</strong> 20:00 KST minus 9 is 11:00 UTC; then add whatever your city is from UTC in that month.</p>\n<p>Two things make this worth writing down. Korea does not change its clocks, ever — the last daylight saving period ended in 1988. And your country's offset in the same month is not the one you memorised in summer: in December, Europe is on standard time (Berlin UTC+1, London UTC+0) while Sydney is on summer time (UTC+11).</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='table'>Twenty hundred in Seoul, in fifteen cities</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Local time at a 20:00 KST ticket drop, by UTC offset in December 2026</caption>\n<thead><tr><th scope='col'>City</th><th scope='col' class='num'>UTC offset</th><th scope='col' class='num'>Your clock</th></tr></thead>\n<tbody>\n<tr><td>Seoul · Tokyo</td><td class='num'>+9</td><td class='num'>20:00</td></tr>\n<tr><td>Taipei · Hong Kong · Singapore · Beijing</td><td class='num'>+8</td><td class='num'>19:00</td></tr>\n<tr><td>Bangkok · Jakarta · Hanoi</td><td class='num'>+7</td><td class='num'>18:00</td></tr>\n<tr><td>Dubai</td><td class='num'>+4</td><td class='num'>15:00</td></tr>\n<tr><td>Moscow</td><td class='num'>+3</td><td class='num'>14:00</td></tr>\n<tr><td>Berlin · Paris · Rome</td><td class='num'>+1</td><td class='num'>12:00</td></tr>\n<tr><td>London</td><td class='num'>0</td><td class='num'>11:00</td></tr>\n<tr><td>São Paulo</td><td class='num'>−3</td><td class='num'>08:00</td></tr>\n<tr><td>New York</td><td class='num'>−5</td><td class='num'>06:00</td></tr>\n<tr><td>Chicago</td><td class='num'>−6</td><td class='num'>05:00</td></tr>\n<tr><td>Denver</td><td class='num'>−7</td><td class='num'>04:00</td></tr>\n<tr><td>Los Angeles</td><td class='num'>−8</td><td class='num'>03:00</td></tr>\n<tr><td>Honolulu</td><td class='num'>−10</td><td class='num'>01:00</td></tr>\n<tr><td>Sydney</td><td class='num'>+11</td><td class='num'>22:00</td></tr>\n<tr><td>Auckland</td><td class='num'>+13</td><td class='num'>00:00 next day</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Offsets as they stand in December 2026, when Europe and North America are on standard time and Australia and New Zealand on summer time. Sydney is 22:00 the same evening; Auckland has already crossed midnight into the next day.</p>\n<p>Auckland is the row that catches people: the sale is on a different date there. If your city is east of Seoul, check the date, not only the hour.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='ready'>What to have open at that hour</h2>\n<p>Conversion is only useful if the account is already working. Five things, in the order they bite:</p>\n<p><strong>1. The right site.</strong> Korean platforms run both a Korean page and a global page, and the event links to one of them. Follow the promoter's own link rather than searching the platform, because the two pages can take different cards and different currencies.</p>\n<p><strong>2. A card that clears the issuer check.</strong> Korean checkout sends a confirmation request to your bank's app; if you have never used that card for an international purchase, do a small one beforehand so the approval path exists.</p>\n<p><strong>3. The name exactly as printed in your passport.</strong> Tickets carry the buyer's name, and venues check ID at collection for many shows; a nickname is a refund argument you do not want in a foreign language.</p>\n<p><strong>4. The membership, if there is a presale.</strong> Fan-club presales verify membership before the queue opens, and joining on the day usually does not count.</p>\n<p><strong>5. The event page, open and logged in.</strong> Not the app store, not a search result.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='queue'>The ten minutes after 20:00</h2>\n<p>A drop is not one moment; it is a queue, then a seat map, then a payment window that is short by design. The screen you want is the seat map, and the way to lose a seat is to discover at payment that the card needs an approval you did not set up.</p>\n<p>Two habits help. Open the event page ten minutes early and leave it alone — reloading does not move you up a queue. And if the seat you want is gone, take the section next to it rather than refreshing: in a 15,000-seat arena the difference between two neighbouring blocks is smaller than the difference between a ticket and none.</p>\n<p>If the page is Korean-only and something is unclear, the <strong>1330 Korea Travel Hotline</strong> is free and answered 24 hours in English, Japanese and Chinese; it will read a message or a page with you. That is faster than a payment screen timing out.</p>\n{{CTA}}\n</section>"
-  },
-  "ja": {
-   "short": "20:00 KST = LA 03:00",
-   "kicker": "K-TripKit ブログ・K-POP・公演",
-   "h1": "チケット発売は20:00 KST、ニューヨークで06:00、ロサンゼルスで03:00",
-   "lead": "韓国のチケットサイトは発売時刻をKSTで出します。KSTは一年中UTC+9で動きません。動くのはあなたの時計のほうです。20:00 KSTが15都市で何時になるか、そしてその時刻に開いておくべきものをまとめました。",
-   "title": "K-POPチケット発売とKST、目覚ましを決める時差の計算",
-   "headline": "20:00 KSTの発売を各地の時刻に直す",
-   "description": "韓国のチケット販売はKST（一年中UTC+9、夏時間なし）。20:00 KSTは台北19:00、ベルリン12:00、ニューヨーク06:00、ロサンゼルス03:00です。2026年12月12日確認。",
-   "summary": [
-    "韓国のチケットサイトは発売時刻をKSTで表記します。KSTは一年中UTC+9で、韓国に夏時間はないため、韓国側の時差は動きません。",
-    "20:00 KSTは台北・シンガポール19:00、バンコク18:00、シドニー22:00、ベルリン12:00、ニューヨーク06:00、ロサンゼルス03:00です。",
-    "記憶ではなく表で目覚ましをかけ、カード・パスポート表記の氏名・イベントページを、その時刻が来る前に用意しておいてください。"
-   ],
-   "keywords": [
-    "K-POP チケット 発売時間 KST",
-    "メロンチケット 海外 時差",
-    "インター パーク チケット 発売",
-    "韓国 標準時 UTC+9"
-   ],
-   "cover_alt": "夜明け前の静かな韓国の部屋、低い机で光るノートPC、窓の外に塔のある街並みと暖かいランプの光",
-   "figure_alt": "20:00 KSTの発売が各地で何時になるかの棒グラフ：東京20:00、台北19:00、バンコク18:00、シドニー22:00、ベルリン12:00、ロンドン11:00、ニューヨーク06:00、ロサンゼルス03:00",
-   "figure_caption": "20:00 KST発売時の各地の時計（2026年12月のUTCオフセットで計算）。",
-   "figure": {
-    "unit": "",
-    "bars": [
-     {
-      "label": "東京",
-      "text": "20:00",
-      "value": 20,
-      "note": "ソウルと同じ"
-     },
-     {
-      "label": "台北・シンガポール",
-      "text": "19:00",
-      "value": 19,
-      "note": "UTC+8"
-     },
-     {
-      "label": "バンコク",
-      "text": "18:00",
-      "value": 18,
-      "note": "UTC+7"
-     },
-     {
-      "label": "シドニー",
-      "text": "22:00",
-      "value": 22,
-      "note": "12月はUTC+11"
-     },
-     {
-      "label": "ベルリン",
-      "text": "12:00",
-      "value": 12,
-      "note": "12月はUTC+1"
-     },
-     {
-      "label": "ロンドン",
-      "text": "11:00",
-      "value": 11,
-      "note": "12月はUTC+0"
-     },
-     {
-      "label": "ニューヨーク",
-      "text": "06:00",
-      "value": 6,
-      "note": "12月はUTC−5",
-      "tone": "accent"
-     },
-     {
-      "label": "ロサンゼルス",
-      "text": "03:00",
-      "value": 3,
-      "note": "12月はUTC−8",
-      "tone": "accent"
-     }
-    ]
-   },
-   "read_minutes": 5,
-   "faq": [
-    [
-     "K-POPチケットの発売は自分の国で何時ですか？",
-     "KSTの時刻から9時間引いてUTCにし、自分のオフセットを足します。20:00 KSTは11:00 UTCなので、12月ならニューヨーク06:00（UTC−5）、ベルリン12:00（UTC+1）、ロサンゼルス03:00（UTC−8）です。"
-    ],
-    [
-     "韓国に夏時間はありますか？",
-     "ありません。韓国標準時は一年中UTC+9で、1988年以降サマータイムは実施していません。3月や10月に自分の国の時計が動くと、ソウルとの差も一緒に変わります。ここが落とし穴です。"
-    ],
-    [
-     "なぜ20:00 KSTが多いのですか？",
-     "主催者が決めることですが、韓国の夜は国内のファンが仕事を終えており、国内の販売が最も動く時間帯です。北米から見ると同じ時刻が深夜になります。"
-    ],
-    [
-     "発売前に何を用意しますか？",
-     "イベントが実際にリンクしているサイトのアカウント、カード会社のアプリ承認が通るカード、パスポート表記の氏名、先行販売がある場合はファンクラブ会員資格、そして開いてログインしたイベントページ。最初の3つは5分前では間に合いません。"
-    ],
-    [
-     "韓国語だけのページで読めないときは？",
-     "レイアウトはブラウザの翻訳で構いませんが、支払いに使うボタンは翻訳せず、そのままの画面で決済してください。1330観光通訳案内は24時間無料で、英語・日本語・中国語で案内します。"
-    ]
-   ],
-   "sources": [
-    [
-     "Korea Astronomy and Space Science Institute — Korea Standard Time",
-     "https://www.kasi.re.kr/"
-    ],
-    [
-     "Melon Ticket — Korean ticketing platform",
-     "https://ticket.melon.com/"
-    ],
-    [
-     "Interpark Ticket — Korean ticketing platform",
-     "https://tickets.interpark.com/"
-    ],
-    [
-     "VisitKorea — 1330 Korea Travel Hotline",
-     "https://english.visitkorea.or.kr/"
-    ]
-   ],
-   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>韓国のチケットサイトは発売時刻を<strong>KST</strong>で出します。韓国標準時は一年中<strong>UTC+9</strong>で、夏時間はありません。つまり換算の韓国側は動かず、動くのはあなたの側です。</p>\n<p><strong>20:00 KST</strong>は<strong>11:00 UTC</strong>。したがって<strong>台北19:00</strong>、<strong>バンコク18:00</strong>、<strong>シドニー22:00</strong>、<strong>ベルリン12:00</strong>、<strong>ロンドン11:00</strong>、<strong>ニューヨーク06:00</strong>、<strong>ロサンゼルス03:00</strong>です。</p>\n<p>ヨーロッパなら昼の販売、北米なら目覚まし時計の販売です。ここを取り違えます。チケットページが早い遅いのではなく、ソウルの時計で動いているだけです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rule'>この一本のルール</h2>\n<p><strong>9時間引いてUTCにし、自分のオフセットを足す。</strong>20:00 KSTから9時間引くと11:00 UTC、そこにその月の自分の都市のオフセットを足します。</p>\n<p>書き留める価値がある理由は2つ。韓国は時計を動かしません（最後の夏時間は1988年に終了）。そして同じ月の自分の国のオフセットは、夏に覚えたものとは違います。12月のヨーロッパは標準時（ベルリンUTC+1、ロンドンUTC+0）、シドニーは夏時間（UTC+11）です。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='table'>ソウルの20時は、15都市で何時か</h2>\n<div class='table-wrap'><table class='data'>\n<caption>20:00 KST発売時の各地の時刻（2026年12月のUTCオフセット）</caption>\n<thead><tr><th scope='col'>都市</th><th scope='col' class='num'>UTCオフセット</th><th scope='col' class='num'>現地時刻</th></tr></thead>\n<tbody>\n<tr><td>ソウル・東京</td><td class='num'>+9</td><td class='num'>20:00</td></tr>\n<tr><td>台北・香港・シンガポール・北京</td><td class='num'>+8</td><td class='num'>19:00</td></tr>\n<tr><td>バンコク・ジャカルタ・ハノイ</td><td class='num'>+7</td><td class='num'>18:00</td></tr>\n<tr><td>ドバイ</td><td class='num'>+4</td><td class='num'>15:00</td></tr>\n<tr><td>モスクワ</td><td class='num'>+3</td><td class='num'>14:00</td></tr>\n<tr><td>ベルリン・パリ・ローマ</td><td class='num'>+1</td><td class='num'>12:00</td></tr>\n<tr><td>ロンドン</td><td class='num'>0</td><td class='num'>11:00</td></tr>\n<tr><td>サンパウロ</td><td class='num'>−3</td><td class='num'>08:00</td></tr>\n<tr><td>ニューヨーク</td><td class='num'>−5</td><td class='num'>06:00</td></tr>\n<tr><td>シカゴ</td><td class='num'>−6</td><td class='num'>05:00</td></tr>\n<tr><td>デンバー</td><td class='num'>−7</td><td class='num'>04:00</td></tr>\n<tr><td>ロサンゼルス</td><td class='num'>−8</td><td class='num'>03:00</td></tr>\n<tr><td>ホノルル</td><td class='num'>−10</td><td class='num'>01:00</td></tr>\n<tr><td>シドニー</td><td class='num'>+11</td><td class='num'>22:00</td></tr>\n<tr><td>オークランド</td><td class='num'>+13</td><td class='num'>翌日00:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>2026年12月時点のオフセットです。ヨーロッパと北米は標準時、オーストラリアとニュージーランドは夏時間。シドニーは同じ日の22:00、オークランドはすでに日付が変わっています。</p>\n<p>引っかかるのはオークランドの行です。そこでは発売日そのものが違います。ソウルより東の都市は、時刻だけでなく日付も確認してください。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='ready'>その時刻に開いておくもの</h2>\n<p>換算はアカウントが動いて初めて役に立ちます。刺さる順に5つ。</p>\n<p><strong>1. 正しいサイト。</strong>韓国のプラットフォームは韓国語ページとグローバルページの両方を運営し、イベントはどちらかにリンクします。検索ではなく主催者のリンクをたどってください。使えるカードも通貨も違うことがあります。</p>\n<p><strong>2. カード会社の承認が通るカード。</strong>韓国の決済は銀行アプリへ確認を送ります。そのカードで海外決済をしたことがないなら、事前に少額で一度通しておくと承認経路ができます。</p>\n<p><strong>3. パスポート表記どおりの氏名。</strong>チケットには購入者名が印字され、受け取り時に本人確認をする公演も多くあります。ニックネームは外国語での返金交渉になります。</p>\n<p><strong>4. 先行販売がある場合の会員資格。</strong>ファンクラブ先行は列に並ぶ前に資格を確認します。当日入会では間に合わないことが普通です。</p>\n<p><strong>5. 開いてログインしたイベントページ。</strong>アプリストアでも検索結果でもありません。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='queue'>20:00からの10分</h2>\n<p>発売は一瞬ではなく、列、座席表、そして短い支払い時間の順に進みます。欲しい画面は座席表で、席を失う原因は支払い画面でカードの承認設定がないことに気づくことです。</p>\n<p>習慣は2つ。10分前にイベントページを開いてそのままにしておくこと（再読み込みでは列は進みません）。そして欲しい席が消えていたら、更新ではなく隣のブロックを取ること。1万5千席のアリーナなら、隣り合うブロックの差は、チケットがあるかないかの差より小さいものです。</p>\n<p>韓国語だけのページで分からないときは、<strong>1330観光通訳案内</strong>が24時間無料で英語・日本語・中国語に対応します。メッセージやページを一緒に読んでくれます。支払い画面が時間切れになるより速い方法です。</p>\n{{CTA}}\n</section>"
-  },
-  "zh-tw": {
-   "short": "20:00 KST = LA 03:00",
-   "kicker": "K-TripKit 部落格・K-POP・演出",
-   "h1": "售票時間是 20:00 KST，紐約 06:00、洛杉磯 03:00",
-   "lead": "韓國售票網站一律以 KST 公布開賣時間。KST 全年 UTC+9，不會變動；變動的是你的時鐘。以下把 20:00 KST 換算成十五個城市，以及那個時間該先開好的東西。",
-   "title": "K-POP 售票與 KST：決定鬧鐘的那道時差",
-   "headline": "把 20:00 KST 的開賣換算成你的時間",
-   "description": "韓國售票以 KST 公布（全年 UTC+9，無夏令時間）。20:00 KST 是台北 19:00、柏林 12:00、紐約 06:00、洛杉磯 03:00。2026年12月12日確認。",
-   "summary": [
-    "韓國售票網站以 KST 標示開賣時間。KST 全年 UTC+9，韓國不實施夏令時間，所以換算的韓國端永遠不動。",
-    "20:00 KST 是台北與新加坡 19:00、曼谷 18:00、雪梨 22:00、柏林 12:00、紐約 06:00、洛杉磯 03:00。",
-    "別靠記憶，照表設鬧鐘，並在時間到之前把信用卡、護照英文姓名與活動頁面都準備好。"
-   ],
-   "keywords": [
-    "K-POP 售票時間 KST",
-    "Melon Ticket 海外 時差",
-    "Interpark 售票 開賣",
-    "韓國標準時間 UTC+9"
-   ],
-   "cover_alt": "黎明前安靜的韓國房間，矮桌上亮著的筆電，窗外有高塔的城市與暖色檯燈",
-   "figure_alt": "20:00 KST 開賣時各地時鐘的長條圖：東京 20:00、台北 19:00、曼谷 18:00、雪梨 22:00、柏林 12:00、倫敦 11:00、紐約 06:00、洛杉磯 03:00",
-   "figure_caption": "20:00 KST 開賣時各地的時鐘（依 2026 年 12 月的 UTC 時差計算）。",
-   "figure": {
-    "unit": "",
-    "bars": [
-     {
-      "label": "東京",
-      "text": "20:00",
-      "value": 20,
-      "note": "與首爾相同"
-     },
-     {
-      "label": "台北・新加坡",
-      "text": "19:00",
-      "value": 19,
-      "note": "UTC+8"
-     },
-     {
-      "label": "曼谷",
-      "text": "18:00",
-      "value": 18,
-      "note": "UTC+7"
-     },
-     {
-      "label": "雪梨",
-      "text": "22:00",
-      "value": 22,
-      "note": "12月為 UTC+11"
-     },
-     {
-      "label": "柏林",
-      "text": "12:00",
-      "value": 12,
-      "note": "12月為 UTC+1"
-     },
-     {
-      "label": "倫敦",
-      "text": "11:00",
-      "value": 11,
-      "note": "12月為 UTC+0"
-     },
-     {
-      "label": "紐約",
-      "text": "06:00",
-      "value": 6,
-      "note": "12月為 UTC−5",
-      "tone": "accent"
-     },
-     {
-      "label": "洛杉磯",
-      "text": "03:00",
-      "value": 3,
-      "note": "12月為 UTC−8",
-      "tone": "accent"
-     }
-    ]
-   },
-   "read_minutes": 5,
-   "faq": [
-    [
-     "K-POP 售票在我國家是幾點？",
-     "把 KST 時間減九小時得到 UTC，再加上自己的時差。20:00 KST 是 11:00 UTC，所以 12 月是紐約 06:00（UTC−5）、柏林 12:00（UTC+1）、洛杉磯 03:00（UTC−8）。"
-    ],
-    [
-     "韓國有夏令時間嗎？",
-     "沒有。韓國標準時間全年 UTC+9，1988 年之後就沒有實施夏令時間。當你自己的時鐘在三月或十月調整時，與首爾的差距也跟著改變，這才是陷阱。"
-    ],
-    [
-     "為什麼常常是 20:00 KST？",
-     "由主辦方決定，韓國晚上是常見選擇，因為國內粉絲已下班、韓國售票最熱。對北美來說同一個時間是凌晨。"
-    ],
-    [
-     "開賣前要準備什麼？",
-     "活動實際連結的那個網站的帳號、能通過發卡行 App 驗證的信用卡、護照上的英文姓名、若有先行售票則需粉絲會員資格，以及已登入的活動頁面。前三項五分鐘前才開始就來不及。"
-    ],
-    [
-     "頁面只有韓文、看不懂怎麼辦？",
-     "版面可以用瀏覽器翻譯，但付款用的按鈕不要翻，照原畫面付款。1330 旅遊熱線 24 小時免費，可用英語、日語、中文協助。"
-    ]
-   ],
-   "sources": [
-    [
-     "Korea Astronomy and Space Science Institute — Korea Standard Time",
-     "https://www.kasi.re.kr/"
-    ],
-    [
-     "Melon Ticket — Korean ticketing platform",
-     "https://ticket.melon.com/"
-    ],
-    [
-     "Interpark Ticket — Korean ticketing platform",
-     "https://tickets.interpark.com/"
-    ],
-    [
-     "VisitKorea — 1330 Korea Travel Hotline",
-     "https://english.visitkorea.or.kr/"
-    ]
-   ],
-   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>韓國售票網站以 <strong>KST</strong> 公布開賣時間。韓國標準時間全年 <strong>UTC+9</strong>，沒有夏令時間，所以換算的韓國端永遠不動，動的是你這一端。</p>\n<p><strong>20:00 KST</strong> 就是 <strong>11:00 UTC</strong>，因此是<strong>台北 19:00</strong>、<strong>曼谷 18:00</strong>、<strong>雪梨 22:00</strong>、<strong>柏林 12:00</strong>、<strong>倫敦 11:00</strong>、<strong>紐約 06:00</strong>、<strong>洛杉磯 03:00</strong>。</p>\n<p>對歐洲是中午開賣，對北美是鬧鐘開賣，這裡最常出錯：售票頁沒有提早或延後，它只是照首爾的時鐘走。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rule'>一條規則就夠</h2>\n<p><strong>先減九小時換成 UTC，再加上自己的時差。</strong>20:00 KST 減九小時是 11:00 UTC，再加上你所在城市那個月的時差。</p>\n<p>兩個值得寫下來的原因。韓國不改時鐘，最後一次夏令時間在 1988 年結束。而你國家同一個月的時差，往往不是你夏天記下的那個：12 月的歐洲是標準時間（柏林 UTC+1、倫敦 UTC+0），雪梨則是夏令時間（UTC+11）。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='table'>首爾的晚上八點，在十五個城市</h2>\n<div class='table-wrap'><table class='data'>\n<caption>20:00 KST 開賣時各地的時間（依 2026 年 12 月的 UTC 時差）</caption>\n<thead><tr><th scope='col'>城市</th><th scope='col' class='num'>UTC 時差</th><th scope='col' class='num'>當地時鐘</th></tr></thead>\n<tbody>\n<tr><td>首爾・東京</td><td class='num'>+9</td><td class='num'>20:00</td></tr>\n<tr><td>台北・香港・新加坡・北京</td><td class='num'>+8</td><td class='num'>19:00</td></tr>\n<tr><td>曼谷・雅加達・河內</td><td class='num'>+7</td><td class='num'>18:00</td></tr>\n<tr><td>杜拜</td><td class='num'>+4</td><td class='num'>15:00</td></tr>\n<tr><td>莫斯科</td><td class='num'>+3</td><td class='num'>14:00</td></tr>\n<tr><td>柏林・巴黎・羅馬</td><td class='num'>+1</td><td class='num'>12:00</td></tr>\n<tr><td>倫敦</td><td class='num'>0</td><td class='num'>11:00</td></tr>\n<tr><td>聖保羅</td><td class='num'>−3</td><td class='num'>08:00</td></tr>\n<tr><td>紐約</td><td class='num'>−5</td><td class='num'>06:00</td></tr>\n<tr><td>芝加哥</td><td class='num'>−6</td><td class='num'>05:00</td></tr>\n<tr><td>丹佛</td><td class='num'>−7</td><td class='num'>04:00</td></tr>\n<tr><td>洛杉磯</td><td class='num'>−8</td><td class='num'>03:00</td></tr>\n<tr><td>檀香山</td><td class='num'>−10</td><td class='num'>01:00</td></tr>\n<tr><td>雪梨</td><td class='num'>+11</td><td class='num'>22:00</td></tr>\n<tr><td>奧克蘭</td><td class='num'>+13</td><td class='num'>隔日 00:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>2026 年 12 月的時差：歐洲與北美為標準時間，澳洲與紐西蘭為夏令時間。雪梨是同日 22:00，奧克蘭已經跨到隔天。</p>\n<p>最容易漏看的是奧克蘭那一列：那裡連開賣日期都不同。位於首爾以東的城市，請連日期一起確認。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='ready'>那個時間要開好的東西</h2>\n<p>換算只有在帳號能動時才有用。按會咬人的順序列出五項。</p>\n<p><strong>1. 正確的網站。</strong>韓國平台同時有韓文頁與全球頁，活動只連結其中一個。請跟著主辦方的連結走，不要自己搜尋；兩邊可用的卡與幣別可能不同。</p>\n<p><strong>2. 能通過發卡行驗證的卡。</strong>韓國結帳會向銀行 App 送出確認。這張卡若沒刷過海外交易，先小額刷一次，讓核准路徑存在。</p>\n<p><strong>3. 護照上的英文姓名。</strong>票面印購買人姓名，許多演出取票時核對身分。用暱稱等於用外語吵一場退款。</p>\n<p><strong>4. 先行售票的會員資格。</strong>粉絲俱樂部先行在排隊前就驗資格，當天入會通常不算。</p>\n<p><strong>5. 已登入的活動頁面。</strong>不是應用程式商店，也不是搜尋結果。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='queue'>20:00 之後的十分鐘</h2>\n<p>開賣不是一瞬間，而是排隊、座位圖、然後一段刻意很短的付款時間。你要的畫面是座位圖，而丟掉位子最常見的原因，是到付款才發現卡片需要一個沒設定的驗證。</p>\n<p>兩個習慣。提早十分鐘開好活動頁然後不要動它——重新整理不會讓你在隊伍裡前進。想要的位子沒了就選隔壁區，不要一直重整：一萬五千席的場館裡，相鄰兩區的差別比有票沒票的差別小得多。</p>\n<p>若頁面只有韓文而看不明白，<strong>1330 旅遊熱線</strong> 24 小時免費，提供英語、日語、中文，可以陪你看一則訊息或一個頁面。這比讓付款頁逾時快得多。</p>\n{{CTA}}\n</section>"
-  },
-  "zh-cn": {
-   "short": "20:00 KST = LA 03:00",
-   "kicker": "K-TripKit 博客・K-POP・演出",
-   "h1": "售票时间是 20:00 KST，纽约 06:00、洛杉矶 03:00",
-   "lead": "韩国售票网站一律以 KST 公布开卖时间。KST 全年 UTC+9，不会变动；变动的是你的时钟。以下把 20:00 KST 换算成十五个城市，以及那个时间该先开好的东西。",
-   "title": "K-POP 售票与 KST：决定闹钟的那道时差",
-   "headline": "把 20:00 KST 的开卖换算成你的时间",
-   "description": "韩国售票以 KST 公布（全年 UTC+9，无夏令时）。20:00 KST 是台北 19:00、柏林 12:00、纽约 06:00、洛杉矶 03:00。2026年12月12日确认。",
-   "summary": [
-    "韩国售票网站以 KST 标示开卖时间。KST 全年 UTC+9，韩国不实行夏令时，所以换算的韩国端永远不动。",
-    "20:00 KST 是台北与新加坡 19:00、曼谷 18:00、悉尼 22:00、柏林 12:00、纽约 06:00、洛杉矶 03:00。",
-    "别靠记忆，照表设闹钟，并在时间到之前把信用卡、护照英文姓名与活动页面都准备好。"
-   ],
-   "keywords": [
-    "K-POP 售票时间 KST",
-    "Melon Ticket 海外 时差",
-    "Interpark 售票 开卖",
-    "韩国标准时间 UTC+9"
-   ],
-   "cover_alt": "黎明前安静的韩国房间，矮桌上亮着的笔记本，窗外有高塔的城市与暖色台灯",
-   "figure_alt": "20:00 KST 开卖时各地时钟的条形图：东京 20:00、台北 19:00、曼谷 18:00、悉尼 22:00、柏林 12:00、伦敦 11:00、纽约 06:00、洛杉矶 03:00",
-   "figure_caption": "20:00 KST 开卖时各地的时钟（按 2026 年 12 月的 UTC 时差计算）。",
-   "figure": {
-    "unit": "",
-    "bars": [
-     {
-      "label": "东京",
-      "text": "20:00",
-      "value": 20,
-      "note": "与首尔相同"
-     },
-     {
-      "label": "台北・新加坡",
-      "text": "19:00",
-      "value": 19,
-      "note": "UTC+8"
-     },
-     {
-      "label": "曼谷",
-      "text": "18:00",
-      "value": 18,
-      "note": "UTC+7"
-     },
-     {
-      "label": "悉尼",
-      "text": "22:00",
-      "value": 22,
-      "note": "12月为 UTC+11"
-     },
-     {
-      "label": "柏林",
-      "text": "12:00",
-      "value": 12,
-      "note": "12月为 UTC+1"
-     },
-     {
-      "label": "伦敦",
-      "text": "11:00",
-      "value": 11,
-      "note": "12月为 UTC+0"
-     },
-     {
-      "label": "纽约",
-      "text": "06:00",
-      "value": 6,
-      "note": "12月为 UTC−5",
-      "tone": "accent"
-     },
-     {
-      "label": "洛杉矶",
-      "text": "03:00",
-      "value": 3,
-      "note": "12月为 UTC−8",
-      "tone": "accent"
-     }
-    ]
-   },
-   "read_minutes": 5,
-   "faq": [
-    [
-     "K-POP 售票在我国是几点？",
-     "把 KST 时间减九小时得到 UTC，再加上自己的时差。20:00 KST 是 11:00 UTC，所以 12 月是纽约 06:00（UTC−5）、柏林 12:00（UTC+1）、洛杉矶 03:00（UTC−8）。"
-    ],
-    [
-     "韩国有夏令时吗？",
-     "没有。韩国标准时间全年 UTC+9，1988 年之后就没有实行夏令时。当你自己的时钟在三月或十月调整时，与首尔的差距也跟着改变，这才是陷阱。"
-    ],
-    [
-     "为什么常常是 20:00 KST？",
-     "由主办方决定，韩国晚上是常见选择，因为国内粉丝已下班、韩国售票最热。对北美来说同一个时间是凌晨。"
-    ],
-    [
-     "开卖前要准备什么？",
-     "活动实际链接的那个网站的账号、能通过发卡行 App 验证的信用卡、护照上的英文姓名、若有预售则需粉丝会员资格，以及已登录的活动页面。前三项五分钟前才开始就来不及。"
-    ],
-    [
-     "页面只有韩文、看不懂怎么办？",
-     "版面可以用浏览器翻译，但付款用的按钮不要翻，照原页面付款。1330 旅游热线 24 小时免费，可用英语、日语、中文协助。"
-    ]
-   ],
-   "sources": [
-    [
-     "Korea Astronomy and Space Science Institute — Korea Standard Time",
-     "https://www.kasi.re.kr/"
-    ],
-    [
-     "Melon Ticket — Korean ticketing platform",
-     "https://ticket.melon.com/"
-    ],
-    [
-     "Interpark Ticket — Korean ticketing platform",
-     "https://tickets.interpark.com/"
-    ],
-    [
-     "VisitKorea — 1330 Korea Travel Hotline",
-     "https://english.visitkorea.or.kr/"
-    ]
-   ],
-   "body": "<section class='section prose'>\n<h2 id='short-answer'>结论</h2>\n<p>韩国售票网站以 <strong>KST</strong> 公布开卖时间。韩国标准时间全年 <strong>UTC+9</strong>，没有夏令时，所以换算的韩国端永远不动，动的是你这一端。</p>\n<p><strong>20:00 KST</strong> 就是 <strong>11:00 UTC</strong>，因此是<strong>台北 19:00</strong>、<strong>曼谷 18:00</strong>、<strong>悉尼 22:00</strong>、<strong>柏林 12:00</strong>、<strong>伦敦 11:00</strong>、<strong>纽约 06:00</strong>、<strong>洛杉矶 03:00</strong>。</p>\n<p>对欧洲是中午开卖，对北美是闹钟开卖，这里最常出错：售票页没有提前或延后，它只是照首尔的时钟走。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rule'>一条规则就够</h2>\n<p><strong>先减九小时换成 UTC，再加上自己的时差。</strong>20:00 KST 减九小时是 11:00 UTC，再加上你所在城市那个月的时差。</p>\n<p>两个值得写下来的原因。韩国不改时钟，最后一次夏令时在 1988 年结束。而你国家同一个月的时差，往往不是你夏天记下的那个：12 月的欧洲是标准时间（柏林 UTC+1、伦敦 UTC+0），悉尼则是夏令时（UTC+11）。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='table'>首尔的晚上八点，在十五个城市</h2>\n<div class='table-wrap'><table class='data'>\n<caption>20:00 KST 开卖时各地的时间（按 2026 年 12 月的 UTC 时差）</caption>\n<thead><tr><th scope='col'>城市</th><th scope='col' class='num'>UTC 时差</th><th scope='col' class='num'>当地时钟</th></tr></thead>\n<tbody>\n<tr><td>首尔・东京</td><td class='num'>+9</td><td class='num'>20:00</td></tr>\n<tr><td>台北・香港・新加坡・北京</td><td class='num'>+8</td><td class='num'>19:00</td></tr>\n<tr><td>曼谷・雅加达・河内</td><td class='num'>+7</td><td class='num'>18:00</td></tr>\n<tr><td>迪拜</td><td class='num'>+4</td><td class='num'>15:00</td></tr>\n<tr><td>莫斯科</td><td class='num'>+3</td><td class='num'>14:00</td></tr>\n<tr><td>柏林・巴黎・罗马</td><td class='num'>+1</td><td class='num'>12:00</td></tr>\n<tr><td>伦敦</td><td class='num'>0</td><td class='num'>11:00</td></tr>\n<tr><td>圣保罗</td><td class='num'>−3</td><td class='num'>08:00</td></tr>\n<tr><td>纽约</td><td class='num'>−5</td><td class='num'>06:00</td></tr>\n<tr><td>芝加哥</td><td class='num'>−6</td><td class='num'>05:00</td></tr>\n<tr><td>丹佛</td><td class='num'>−7</td><td class='num'>04:00</td></tr>\n<tr><td>洛杉矶</td><td class='num'>−8</td><td class='num'>03:00</td></tr>\n<tr><td>檀香山</td><td class='num'>−10</td><td class='num'>01:00</td></tr>\n<tr><td>悉尼</td><td class='num'>+11</td><td class='num'>22:00</td></tr>\n<tr><td>奥克兰</td><td class='num'>+13</td><td class='num'>次日 00:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>2026 年 12 月的时差：欧洲与北美为标准时间，澳洲与新西兰为夏令时。悉尼是同日 22:00，奥克兰已经跨到第二天。</p>\n<p>最容易漏看的是奥克兰那一行：那里连开卖日期都不同。位于首尔以东的城市，请连日期一起确认。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='ready'>那个时间要开好的东西</h2>\n<p>换算只有在账号能动时才有用。按会咬人的顺序列出五项。</p>\n<p><strong>1. 正确的网站。</strong>韩国平台同时有韩文页与全球页，活动只链接其中一个。请跟着主办方的链接走，不要自己搜索；两边可用的卡与币种可能不同。</p>\n<p><strong>2. 能通过发卡行验证的卡。</strong>韩国结账会向银行 App 送出确认。这张卡若没刷过海外交易，先小额刷一次，让核准路径存在。</p>\n<p><strong>3. 护照上的英文姓名。</strong>票面印购买人姓名，许多演出取票时核对身份。用昵称等于用外语吵一场退款。</p>\n<p><strong>4. 预售的会员资格。</strong>粉丝俱乐部预售在排队前就验资格，当天入会通常不算。</p>\n<p><strong>5. 已登录的活动页面。</strong>不是应用商店，也不是搜索结果。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='queue'>20:00 之后的十分钟</h2>\n<p>开卖不是一瞬间，而是排队、座位图、然后一段刻意很短的付款时间。你要的画面是座位图，而丢掉位子最常见的原因，是到付款才发现卡片需要一个没设置的验证。</p>\n<p>两个习惯。提前十分钟开好活动页然后不要动它——刷新不会让你在队伍里前进。想要的位子没了就选隔壁区，不要一直重整：一万五千席的场馆里，相邻两区的差别比有票没票的差别小得多。</p>\n<p>若页面只有韩文而看不明白，<strong>1330 旅游热线</strong> 24 小时免费，提供英语、日语、中文，可以陪你看一条消息或一个页面。这比让付款页超时快得多。</p>\n{{CTA}}\n</section>"
-  },
-  "ko": {
-   "short": "20:00 KST = LA 03:00",
-   "kicker": "K-TripKit 블로그 · K-POP·공연",
-   "h1": "티켓 오픈은 20:00 KST, 뉴욕은 06:00, 로스앤젤레스는 03:00",
-   "lead": "한국 티켓 사이트는 오픈 시각을 KST로 적습니다. KST는 연중 UTC+9로 움직이지 않습니다. 움직이는 쪽은 당신의 시계입니다. 20:00 KST가 열다섯 도시에서 몇 시인지, 그 시각에 열어 둬야 할 것을 정리했습니다.",
-   "title": "K-POP 티켓 오픈과 KST, 알람을 정하는 시차 계산",
-   "headline": "20:00 KST 오픈을 내 시계로 바꾸면",
-   "description": "한국 티켓 판매는 KST(연중 UTC+9, 서머타임 없음)로 공지됩니다. 20:00 KST는 타이베이 19:00, 베를린 12:00, 뉴욕 06:00, LA 03:00입니다. 2026년 12월 12일 확인.",
-   "summary": [
-    "한국 티켓 사이트는 오픈 시각을 KST로 적습니다. KST는 연중 UTC+9이고 한국은 서머타임이 없어, 환산의 한국 쪽은 움직이지 않습니다.",
-    "20:00 KST는 타이베이·싱가포르 19:00, 방콕 18:00, 시드니 22:00, 베를린 12:00, 뉴욕 06:00, 로스앤젤레스 03:00입니다.",
-    "기억이 아니라 표를 보고 알람을 맞추고, 카드와 여권 표기 이름, 이벤트 페이지를 그 시각 전에 준비해 두세요."
-   ],
-   "keywords": [
-    "K-POP 티켓 오픈 시간 KST",
-    "멜론티켓 해외 시차",
-    "인터파크 티켓 오픈",
-    "한국 표준시 UTC+9"
-   ],
-   "cover_alt": "새벽의 조용한 한국 아파트, 낮은 책상 위에 빛나는 노트북, 창밖으로 탑이 있는 도시와 따뜻한 스탠드 불빛",
-   "figure_alt": "20:00 KST 오픈이 각 도시에서 몇 시인지 보여 주는 막대 차트: 도쿄 20:00, 타이베이 19:00, 방콕 18:00, 시드니 22:00, 베를린 12:00, 런던 11:00, 뉴욕 06:00, LA 03:00",
-   "figure_caption": "20:00 KST 오픈 시점의 각 도시 시계(2026년 12월 UTC 시차 기준).",
-   "figure": {
-    "unit": "",
-    "bars": [
-     {
-      "label": "도쿄",
-      "text": "20:00",
-      "value": 20,
-      "note": "서울과 같음"
-     },
-     {
-      "label": "타이베이·싱가포르",
-      "text": "19:00",
-      "value": 19,
-      "note": "UTC+8"
-     },
-     {
-      "label": "방콕",
-      "text": "18:00",
-      "value": 18,
-      "note": "UTC+7"
-     },
-     {
-      "label": "시드니",
-      "text": "22:00",
-      "value": 22,
-      "note": "12월 UTC+11"
-     },
-     {
-      "label": "베를린",
-      "text": "12:00",
-      "value": 12,
-      "note": "12월 UTC+1"
-     },
-     {
-      "label": "런던",
-      "text": "11:00",
-      "value": 11,
-      "note": "12월 UTC+0"
-     },
-     {
-      "label": "뉴욕",
-      "text": "06:00",
-      "value": 6,
-      "note": "12월 UTC−5",
-      "tone": "accent"
-     },
-     {
-      "label": "로스앤젤레스",
-      "text": "03:00",
-      "value": 3,
-      "note": "12월 UTC−8",
-      "tone": "accent"
-     }
-    ]
-   },
-   "read_minutes": 5,
-   "faq": [
-    [
-     "K-POP 티켓 오픈은 우리나라에서 몇 시인가요?",
-     "KST 시각에서 9시간을 빼 UTC로 만든 뒤 자기 시차를 더합니다. 20:00 KST는 11:00 UTC라서 12월 기준 뉴욕 06:00(UTC−5), 베를린 12:00(UTC+1), 로스앤젤레스 03:00(UTC−8)입니다."
-    ],
-    [
-     "한국에 서머타임이 있나요?",
-     "없습니다. 한국 표준시는 연중 UTC+9이고 1988년 이후 서머타임을 시행하지 않았습니다. 3월이나 10월에 자기 나라 시계가 움직이면 서울과의 차이도 함께 바뀝니다. 함정이 여기 있습니다."
-    ],
-    [
-     "왜 20:00 KST가 많은가요?",
-     "주최자가 정하는 일이지만, 한국의 저녁은 국내 팬이 퇴근한 뒤이고 국내 판매가 가장 활발한 시간대입니다. 북미에서는 같은 시각이 새벽입니다."
-    ],
-    [
-     "오픈 전에 무엇을 준비하나요?",
-     "이벤트가 실제로 연결한 사이트의 계정, 카드사 앱 승인이 통과되는 카드, 여권 표기 그대로의 이름, 선예매가 있으면 팬클럽 자격, 그리고 로그인해 둔 이벤트 페이지입니다. 앞의 세 가지는 5분 전에 시작하면 늦습니다."
-    ],
-    [
-     "한국어 페이지만 있어 읽을 수 없으면?",
-     "화면 구성은 브라우저 번역으로 봐도 되지만 결제 버튼은 번역하지 말고 화면 그대로 결제하세요. 1330 관광 통역은 24시간 무료로 영어·일본어·중국어를 지원합니다."
-    ]
-   ],
-   "sources": [
-    [
-     "Korea Astronomy and Space Science Institute — Korea Standard Time",
-     "https://www.kasi.re.kr/"
-    ],
-    [
-     "Melon Ticket — Korean ticketing platform",
-     "https://ticket.melon.com/"
-    ],
-    [
-     "Interpark Ticket — Korean ticketing platform",
-     "https://tickets.interpark.com/"
-    ],
-    [
-     "VisitKorea — 1330 Korea Travel Hotline",
-     "https://english.visitkorea.or.kr/"
-    ]
-   ],
-   "body": "<section class='section prose'>\n<h2 id='short-answer'>결론</h2>\n<p>한국 티켓 사이트는 오픈 시각을 <strong>KST</strong>로 적습니다. 한국 표준시는 연중 <strong>UTC+9</strong>이고 서머타임이 없어서, 환산의 한국 쪽은 움직이지 않습니다. 움직이는 것은 당신 쪽입니다.</p>\n<p><strong>20:00 KST</strong>는 <strong>11:00 UTC</strong>입니다. 그래서 <strong>타이베이 19:00</strong>, <strong>방콕 18:00</strong>, <strong>시드니 22:00</strong>, <strong>베를린 12:00</strong>, <strong>런던 11:00</strong>, <strong>뉴욕 06:00</strong>, <strong>로스앤젤레스 03:00</strong>입니다.</p>\n<p>유럽에서는 점심 판매, 북미에서는 알람 판매입니다. 여기서 많이 틀립니다. 티켓 페이지가 빠르거나 늦은 것이 아니라 서울 시계로 도는 것뿐입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rule'>규칙 하나면 끝</h2>\n<p><strong>9시간을 빼서 UTC로 만들고, 자기 시차를 더합니다.</strong> 20:00 KST에서 9시간을 빼면 11:00 UTC, 거기에 그 달 자기 도시의 시차를 더합니다.</p>\n<p>적어 둘 이유가 두 가지입니다. 한국은 시계를 바꾸지 않습니다(마지막 서머타임은 1988년에 끝났습니다). 그리고 같은 달 자기 나라 시차는 여름에 외운 값과 다릅니다. 12월 유럽은 표준시(베를린 UTC+1, 런던 UTC+0), 시드니는 서머타임(UTC+11)입니다.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='table'>서울의 저녁 8시, 열다섯 도시에서</h2>\n<div class='table-wrap'><table class='data'>\n<caption>20:00 KST 오픈 시점의 도시별 시각(2026년 12월 UTC 시차)</caption>\n<thead><tr><th scope='col'>도시</th><th scope='col' class='num'>UTC 시차</th><th scope='col' class='num'>현지 시계</th></tr></thead>\n<tbody>\n<tr><td>서울·도쿄</td><td class='num'>+9</td><td class='num'>20:00</td></tr>\n<tr><td>타이베이·홍콩·싱가포르·베이징</td><td class='num'>+8</td><td class='num'>19:00</td></tr>\n<tr><td>방콕·자카르타·하노이</td><td class='num'>+7</td><td class='num'>18:00</td></tr>\n<tr><td>두바이</td><td class='num'>+4</td><td class='num'>15:00</td></tr>\n<tr><td>모스크바</td><td class='num'>+3</td><td class='num'>14:00</td></tr>\n<tr><td>베를린·파리·로마</td><td class='num'>+1</td><td class='num'>12:00</td></tr>\n<tr><td>런던</td><td class='num'>0</td><td class='num'>11:00</td></tr>\n<tr><td>상파울루</td><td class='num'>−3</td><td class='num'>08:00</td></tr>\n<tr><td>뉴욕</td><td class='num'>−5</td><td class='num'>06:00</td></tr>\n<tr><td>시카고</td><td class='num'>−6</td><td class='num'>05:00</td></tr>\n<tr><td>덴버</td><td class='num'>−7</td><td class='num'>04:00</td></tr>\n<tr><td>로스앤젤레스</td><td class='num'>−8</td><td class='num'>03:00</td></tr>\n<tr><td>호놀룰루</td><td class='num'>−10</td><td class='num'>01:00</td></tr>\n<tr><td>시드니</td><td class='num'>+11</td><td class='num'>22:00</td></tr>\n<tr><td>오클랜드</td><td class='num'>+13</td><td class='num'>다음 날 00:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>2026년 12월 기준 시차입니다. 유럽과 북미는 표준시, 호주와 뉴질랜드는 서머타임입니다. 시드니는 같은 날 22:00이고 오클랜드는 이미 날짜가 바뀌었습니다.</p>\n<p>걸리는 줄은 오클랜드입니다. 그곳은 오픈 날짜 자체가 다릅니다. 서울보다 동쪽 도시는 시각뿐 아니라 날짜도 확인하세요.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='ready'>그 시각에 열어 둘 것</h2>\n<p>환산은 계정이 살아 있어야 쓸모가 있습니다. 아픈 순서로 다섯 가지입니다.</p>\n<p><strong>1. 맞는 사이트.</strong> 한국 플랫폼은 한국어 페이지와 글로벌 페이지를 함께 운영하고, 이벤트는 둘 중 하나로 연결합니다. 검색이 아니라 주최자가 준 링크를 따라가세요. 쓸 수 있는 카드와 통화가 다를 수 있습니다.</p>\n<p><strong>2. 카드사 승인이 통과되는 카드.</strong> 한국 결제는 은행 앱으로 확인 요청을 보냅니다. 그 카드로 해외 결제를 해 본 적이 없다면 미리 소액으로 한 번 긁어 승인 경로를 만들어 두세요.</p>\n<p><strong>3. 여권 표기 그대로의 이름.</strong> 티켓에는 구매자 이름이 찍히고, 수령할 때 신분을 확인하는 공연이 많습니다. 닉네임은 외국어로 하는 환불 협상이 됩니다.</p>\n<p><strong>4. 선예매가 있다면 팬클럽 자격.</strong> 팬클럽 선예매는 줄을 서기 전에 자격을 확인하고, 당일 가입은 대개 인정되지 않습니다.</p>\n<p><strong>5. 로그인해 둔 이벤트 페이지.</strong> 앱스토어도 검색 결과도 아닙니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='queue'>20:00 이후의 10분</h2>\n<p>오픈은 한순간이 아니라 줄, 좌석표, 그리고 일부러 짧은 결제 시간으로 이어집니다. 원하는 화면은 좌석표이고, 좌석을 놓치는 가장 흔한 이유는 결제 화면에서 카드 승인을 설정하지 않은 것을 알게 되는 것입니다.</p>\n<p>습관 두 가지. 10분 전에 이벤트 페이지를 열고 그대로 두세요. 새로고침으로는 줄이 줄지 않습니다. 원하는 좌석이 사라졌다면 새로고침 대신 옆 블록을 잡으세요. 1만 5천 석 아레나에서 이웃한 두 블록의 차이는 티켓이 있고 없고의 차이보다 작습니다.</p>\n<p>한국어 페이지만 있어 막막하면 <strong>1330 관광 통역</strong>이 24시간 무료로 영어·일본어·중국어를 지원합니다. 문자나 페이지를 함께 읽어 줍니다. 결제 화면이 시간 초과되는 것보다 빠릅니다.</p>\n{{CTA}}\n</section>"
+  "slug": "korea-kpop-ticket-drop-kst-2026",
+  "category": "kpop",
+  "publish": "2026-12-12",
+  "updated": "2026-12-12",
+  "order": 81,
+  "cta": [
+    "ticketing-clock",
+    "concert-venues"
+  ],
+  "langs": {
+    "en": {
+      "short": "20:00 KST = 03:00 in LA",
+      "kicker": "K-TripKit Blog · K-pop & shows",
+      "h1": "The ticket drop is 20:00 KST — which is 06:00 in New York and 03:00 in Los Angeles",
+      "lead": "Korean ticketing sites publish the sale time in KST, and KST never moves: it is UTC+9 all year. Your clock moves instead. Here is what a 20:00 KST drop is in fifteen cities, and the five things to have open when it arrives.",
+      "title": "K-pop ticket drops in KST: the clock conversion that decides your alarm",
+      "headline": "A 20:00 KST ticket drop, converted — and what to have ready",
+      "description": "Korean ticketing sites sell in KST, which is UTC+9 all year with no daylight saving. A 20:00 KST drop is 19:00 in Taipei, 12:00 in Berlin, 06:00 in New York and 03:00 in Los Angeles. Checked 12 Dec 2026.",
+      "summary": [
+        "Korean ticketing sites publish the sale time in KST, which is UTC+9 every day of the year — Korea has no daylight saving, so the offset never shifts on this side.",
+        "A 20:00 KST drop is 19:00 in Taipei and Singapore, 18:00 in Bangkok, 22:00 in Sydney, 12:00 in Berlin, 06:00 in New York and 03:00 in Los Angeles.",
+        "Set the alarm from the table rather than from memory, and have the card, the passport spelling and the event page open before your clock reaches the hour."
+      ],
+      "keywords": [
+        "kpop ticket sale time kst",
+        "melon ticket global time",
+        "interpark ticket drop kst",
+        "korea time zone utc+9",
+        "kpop concert ticket overseas fan"
+      ],
+      "cover_alt": "A quiet Korean apartment at dawn: a laptop glowing on a low desk, a city skyline with a tower in the window and warm lamp light",
+      "figure_alt": "Bar chart of the local clock when a 20:00 KST ticket drop happens: Tokyo 20:00, Taipei 19:00, Bangkok 18:00, Sydney 22:00, Berlin 12:00, London 11:00, New York 06:00, Los Angeles 03:00",
+      "figure_caption": "Local clock time at a 20:00 KST ticket drop, calculated from each city's UTC offset in December 2026.",
+      "figure": {
+        "unit": "",
+        "bars": [
+          {
+            "label": "Tokyo",
+            "text": "20:00",
+            "value": 20,
+            "note": "same as Seoul"
+          },
+          {
+            "label": "Taipei · Singapore",
+            "text": "19:00",
+            "value": 19,
+            "note": "UTC+8"
+          },
+          {
+            "label": "Bangkok",
+            "text": "18:00",
+            "value": 18,
+            "note": "UTC+7"
+          },
+          {
+            "label": "Sydney",
+            "text": "22:00",
+            "value": 22,
+            "note": "UTC+11 in December"
+          },
+          {
+            "label": "Berlin",
+            "text": "12:00",
+            "value": 12,
+            "note": "UTC+1 in December"
+          },
+          {
+            "label": "London",
+            "text": "11:00",
+            "value": 11,
+            "note": "UTC+0 in December"
+          },
+          {
+            "label": "New York",
+            "text": "06:00",
+            "value": 6,
+            "note": "UTC−5 in December",
+            "tone": "accent"
+          },
+          {
+            "label": "Los Angeles",
+            "text": "03:00",
+            "value": 3,
+            "note": "UTC−8 in December",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 5,
+      "faq": [
+        [
+          "What time is a K-pop ticket sale in my country?",
+          "Take the KST time, subtract nine hours to get UTC, then add your own offset. A 20:00 KST sale is 11:00 UTC, so 06:00 in New York (UTC−5), 12:00 in Berlin (UTC+1) and 03:00 in Los Angeles (UTC−8) in December."
+        ],
+        [
+          "Does Korea use daylight saving time?",
+          "No. Korea Standard Time is UTC+9 all year, and the country has not observed daylight saving since 1988. When your own clocks change in March or October, the gap between you and Seoul changes with them — that is the trap."
+        ],
+        [
+          "Why do sales often open at 20:00 KST?",
+          "The promoter chooses, and the Korean evening is the common choice because domestic fans are off work and the Korean box office is at its busiest hour. For North America that same hour is the small hours of the morning."
+        ],
+        [
+          "What should I have ready before the drop?",
+          "An account on the platform the event actually links to, a card that passes your issuer's app confirmation, the passport spelling of your name, the fan-club membership if there is a presale, and the event page already open. Five minutes before is not enough for the first three."
+        ],
+        [
+          "What if the page is Korean-only and I cannot read it?",
+          "Use your browser's translation for the layout, but never translate the buttons you pay with — pay on the page as it is. The 1330 Korea Travel Hotline is free, 24 hours, and can read a Korean page or a message to you in English, Japanese or Chinese."
+        ]
+      ],
+      "sources": [
+        [
+          "Korea Astronomy and Space Science Institute — Korea Standard Time",
+          "https://www.kasi.re.kr/"
+        ],
+        [
+          "Melon Ticket — Korean ticketing platform",
+          "https://ticket.melon.com/"
+        ],
+        [
+          "Interpark Ticket — Korean ticketing platform",
+          "https://tickets.interpark.com/"
+        ],
+        [
+          "VisitKorea — 1330 Korea Travel Hotline",
+          "https://english.visitkorea.or.kr/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer</h2>\n<p>Korean ticketing sites publish the sale time in <strong>KST</strong>. Korea Standard Time is <strong>UTC+9</strong> all year, with no daylight saving — so the Korean side of the conversion never moves. Yours does.</p>\n<p>A <strong>20:00 KST</strong> drop is <strong>11:00 UTC</strong>. That makes it <strong>19:00 in Taipei</strong>, <strong>18:00 in Bangkok</strong>, <strong>22:00 in Sydney</strong>, <strong>12:00 in Berlin</strong>, <strong>11:00 in London</strong>, <strong>06:00 in New York</strong> and <strong>03:00 in Los Angeles</strong>.</p>\n<p>For Europe it is a lunchtime sale. For North America it is an alarm, and that is the part people get wrong: the ticket page is not early or late, it simply runs on Seoul's clock.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rule'>The one rule that does the work</h2>\n<p><strong>Subtract nine hours, add your offset.</strong> 20:00 KST minus 9 is 11:00 UTC; then add whatever your city is from UTC in that month.</p>\n<p>Two things make this worth writing down. Korea does not change its clocks, ever — the last daylight saving period ended in 1988. And your country's offset in the same month is not the one you memorised in summer: in December, Europe is on standard time (Berlin UTC+1, London UTC+0) while Sydney is on summer time (UTC+11).</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='table'>Twenty hundred in Seoul, in fifteen cities</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Local time at a 20:00 KST ticket drop, by UTC offset in December 2026</caption>\n<thead><tr><th scope='col'>City</th><th scope='col' class='num'>UTC offset</th><th scope='col' class='num'>Your clock</th></tr></thead>\n<tbody>\n<tr><td>Seoul · Tokyo</td><td class='num'>+9</td><td class='num'>20:00</td></tr>\n<tr><td>Taipei · Hong Kong · Singapore · Beijing</td><td class='num'>+8</td><td class='num'>19:00</td></tr>\n<tr><td>Bangkok · Jakarta · Hanoi</td><td class='num'>+7</td><td class='num'>18:00</td></tr>\n<tr><td>Dubai</td><td class='num'>+4</td><td class='num'>15:00</td></tr>\n<tr><td>Moscow</td><td class='num'>+3</td><td class='num'>14:00</td></tr>\n<tr><td>Berlin · Paris · Rome</td><td class='num'>+1</td><td class='num'>12:00</td></tr>\n<tr><td>London</td><td class='num'>0</td><td class='num'>11:00</td></tr>\n<tr><td>São Paulo</td><td class='num'>−3</td><td class='num'>08:00</td></tr>\n<tr><td>New York</td><td class='num'>−5</td><td class='num'>06:00</td></tr>\n<tr><td>Chicago</td><td class='num'>−6</td><td class='num'>05:00</td></tr>\n<tr><td>Denver</td><td class='num'>−7</td><td class='num'>04:00</td></tr>\n<tr><td>Los Angeles</td><td class='num'>−8</td><td class='num'>03:00</td></tr>\n<tr><td>Honolulu</td><td class='num'>−10</td><td class='num'>01:00</td></tr>\n<tr><td>Sydney</td><td class='num'>+11</td><td class='num'>22:00</td></tr>\n<tr><td>Auckland</td><td class='num'>+13</td><td class='num'>00:00 next day</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Offsets as they stand in December 2026, when Europe and North America are on standard time and Australia and New Zealand on summer time. Sydney is 22:00 the same evening; Auckland has already crossed midnight into the next day.</p>\n<p>Auckland is the row that catches people: the sale is on a different date there. If your city is east of Seoul, check the date, not only the hour.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='ready'>What to have open at that hour</h2>\n<p>Conversion is only useful if the account is already working. Five things, in the order they bite:</p>\n<p><strong>1. The right site.</strong> Korean platforms run both a Korean page and a global page, and the event links to one of them. Follow the promoter's own link rather than searching the platform, because the two pages can take different cards and different currencies.</p>\n<p><strong>2. A card that clears the issuer check.</strong> Korean checkout sends a confirmation request to your bank's app; if you have never used that card for an international purchase, do a small one beforehand so the approval path exists.</p>\n<p><strong>3. The name exactly as printed in your passport.</strong> Tickets carry the buyer's name, and venues check ID at collection for many shows; a nickname is a refund argument you do not want in a foreign language.</p>\n<p><strong>4. The membership, if there is a presale.</strong> Fan-club presales verify membership before the queue opens, and joining on the day usually does not count.</p>\n<p><strong>5. The event page, open and logged in.</strong> Not the app store, not a search result.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='queue'>The ten minutes after 20:00</h2>\n<p>A drop is not one moment; it is a queue, then a seat map, then a payment window that is short by design. The screen you want is the seat map, and the way to lose a seat is to discover at payment that the card needs an approval you did not set up.</p>\n<p>Two habits help. Open the event page ten minutes early and leave it alone — reloading does not move you up a queue. And if the seat you want is gone, take the section next to it rather than refreshing: in a 15,000-seat arena the difference between two neighbouring blocks is smaller than the difference between a ticket and none.</p>\n<p>If the page is Korean-only and something is unclear, the <strong>1330 Korea Travel Hotline</strong> is free and answered 24 hours in English, Japanese and Chinese; it will read a message or a page with you. That is faster than a payment screen timing out.</p>\n{{CTA}}\n</section>"
+    },
+    "ja": {
+      "short": "20:00 KST = LA 03:00",
+      "kicker": "K-TripKit ブログ・K-POP・公演",
+      "h1": "チケット発売は20:00 KST、ニューヨークで06:00、ロサンゼルスで03:00",
+      "lead": "韓国のチケットサイトは発売時刻をKSTで出します。KSTは一年中UTC+9で動きません。動くのはあなたの時計のほうです。20:00 KSTが15都市で何時になるか、そしてその時刻に開いておくべきものをまとめました。",
+      "title": "K-POPチケット発売とKST、目覚ましを決める時差の計算",
+      "headline": "20:00 KSTの発売を各地の時刻に直す",
+      "description": "韓国のチケット販売はKST（一年中UTC+9、夏時間なし）。20:00 KSTは台北19:00、ベルリン12:00、ニューヨーク06:00、ロサンゼルス03:00です。2026年12月12日確認。",
+      "summary": [
+        "韓国のチケットサイトは発売時刻をKSTで表記します。KSTは一年中UTC+9で、韓国に夏時間はないため、韓国側の時差は動きません。",
+        "20:00 KSTは台北・シンガポール19:00、バンコク18:00、シドニー22:00、ベルリン12:00、ニューヨーク06:00、ロサンゼルス03:00です。",
+        "記憶ではなく表で目覚ましをかけ、カード・パスポート表記の氏名・イベントページを、その時刻が来る前に用意しておいてください。"
+      ],
+      "keywords": [
+        "K-POP チケット 発売時間 KST",
+        "メロンチケット 海外 時差",
+        "インター パーク チケット 発売",
+        "韓国 標準時 UTC+9"
+      ],
+      "cover_alt": "夜明け前の静かな韓国の部屋、低い机で光るノートPC、窓の外に塔のある街並みと暖かいランプの光",
+      "figure_alt": "20:00 KSTの発売が各地で何時になるかの棒グラフ：東京20:00、台北19:00、バンコク18:00、シドニー22:00、ベルリン12:00、ロンドン11:00、ニューヨーク06:00、ロサンゼルス03:00",
+      "figure_caption": "20:00 KST発売時の各地の時計（2026年12月のUTCオフセットで計算）。",
+      "figure": {
+        "unit": "",
+        "bars": [
+          {
+            "label": "東京",
+            "text": "20:00",
+            "value": 20,
+            "note": "ソウルと同じ"
+          },
+          {
+            "label": "台北・シンガポール",
+            "text": "19:00",
+            "value": 19,
+            "note": "UTC+8"
+          },
+          {
+            "label": "バンコク",
+            "text": "18:00",
+            "value": 18,
+            "note": "UTC+7"
+          },
+          {
+            "label": "シドニー",
+            "text": "22:00",
+            "value": 22,
+            "note": "12月はUTC+11"
+          },
+          {
+            "label": "ベルリン",
+            "text": "12:00",
+            "value": 12,
+            "note": "12月はUTC+1"
+          },
+          {
+            "label": "ロンドン",
+            "text": "11:00",
+            "value": 11,
+            "note": "12月はUTC+0"
+          },
+          {
+            "label": "ニューヨーク",
+            "text": "06:00",
+            "value": 6,
+            "note": "12月はUTC−5",
+            "tone": "accent"
+          },
+          {
+            "label": "ロサンゼルス",
+            "text": "03:00",
+            "value": 3,
+            "note": "12月はUTC−8",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 5,
+      "faq": [
+        [
+          "K-POPチケットの発売は自分の国で何時ですか？",
+          "KSTの時刻から9時間引いてUTCにし、自分のオフセットを足します。20:00 KSTは11:00 UTCなので、12月ならニューヨーク06:00（UTC−5）、ベルリン12:00（UTC+1）、ロサンゼルス03:00（UTC−8）です。"
+        ],
+        [
+          "韓国に夏時間はありますか？",
+          "ありません。韓国標準時は一年中UTC+9で、1988年以降サマータイムは実施していません。3月や10月に自分の国の時計が動くと、ソウルとの差も一緒に変わります。ここが落とし穴です。"
+        ],
+        [
+          "なぜ20:00 KSTが多いのですか？",
+          "主催者が決めることですが、韓国の夜は国内のファンが仕事を終えており、国内の販売が最も動く時間帯です。北米から見ると同じ時刻が深夜になります。"
+        ],
+        [
+          "発売前に何を用意しますか？",
+          "イベントが実際にリンクしているサイトのアカウント、カード会社のアプリ承認が通るカード、パスポート表記の氏名、先行販売がある場合はファンクラブ会員資格、そして開いてログインしたイベントページ。最初の3つは5分前では間に合いません。"
+        ],
+        [
+          "韓国語だけのページで読めないときは？",
+          "レイアウトはブラウザの翻訳で構いませんが、支払いに使うボタンは翻訳せず、そのままの画面で決済してください。1330観光通訳案内は24時間無料で、英語・日本語・中国語で案内します。"
+        ]
+      ],
+      "sources": [
+        [
+          "Korea Astronomy and Space Science Institute — Korea Standard Time",
+          "https://www.kasi.re.kr/"
+        ],
+        [
+          "Melon Ticket — Korean ticketing platform",
+          "https://ticket.melon.com/"
+        ],
+        [
+          "Interpark Ticket — Korean ticketing platform",
+          "https://tickets.interpark.com/"
+        ],
+        [
+          "VisitKorea — 1330 Korea Travel Hotline",
+          "https://english.visitkorea.or.kr/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>韓国のチケットサイトは発売時刻を<strong>KST</strong>で出します。韓国標準時は一年中<strong>UTC+9</strong>で、夏時間はありません。つまり換算の韓国側は動かず、動くのはあなたの側です。</p>\n<p><strong>20:00 KST</strong>は<strong>11:00 UTC</strong>。したがって<strong>台北19:00</strong>、<strong>バンコク18:00</strong>、<strong>シドニー22:00</strong>、<strong>ベルリン12:00</strong>、<strong>ロンドン11:00</strong>、<strong>ニューヨーク06:00</strong>、<strong>ロサンゼルス03:00</strong>です。</p>\n<p>ヨーロッパなら昼の販売、北米なら目覚まし時計の販売です。ここを取り違えます。チケットページが早い遅いのではなく、ソウルの時計で動いているだけです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rule'>この一本のルール</h2>\n<p><strong>9時間引いてUTCにし、自分のオフセットを足す。</strong>20:00 KSTから9時間引くと11:00 UTC、そこにその月の自分の都市のオフセットを足します。</p>\n<p>書き留める価値がある理由は2つ。韓国は時計を動かしません（最後の夏時間は1988年に終了）。そして同じ月の自分の国のオフセットは、夏に覚えたものとは違います。12月のヨーロッパは標準時（ベルリンUTC+1、ロンドンUTC+0）、シドニーは夏時間（UTC+11）です。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='table'>ソウルの20時は、15都市で何時か</h2>\n<div class='table-wrap'><table class='data'>\n<caption>20:00 KST発売時の各地の時刻（2026年12月のUTCオフセット）</caption>\n<thead><tr><th scope='col'>都市</th><th scope='col' class='num'>UTCオフセット</th><th scope='col' class='num'>現地時刻</th></tr></thead>\n<tbody>\n<tr><td>ソウル・東京</td><td class='num'>+9</td><td class='num'>20:00</td></tr>\n<tr><td>台北・香港・シンガポール・北京</td><td class='num'>+8</td><td class='num'>19:00</td></tr>\n<tr><td>バンコク・ジャカルタ・ハノイ</td><td class='num'>+7</td><td class='num'>18:00</td></tr>\n<tr><td>ドバイ</td><td class='num'>+4</td><td class='num'>15:00</td></tr>\n<tr><td>モスクワ</td><td class='num'>+3</td><td class='num'>14:00</td></tr>\n<tr><td>ベルリン・パリ・ローマ</td><td class='num'>+1</td><td class='num'>12:00</td></tr>\n<tr><td>ロンドン</td><td class='num'>0</td><td class='num'>11:00</td></tr>\n<tr><td>サンパウロ</td><td class='num'>−3</td><td class='num'>08:00</td></tr>\n<tr><td>ニューヨーク</td><td class='num'>−5</td><td class='num'>06:00</td></tr>\n<tr><td>シカゴ</td><td class='num'>−6</td><td class='num'>05:00</td></tr>\n<tr><td>デンバー</td><td class='num'>−7</td><td class='num'>04:00</td></tr>\n<tr><td>ロサンゼルス</td><td class='num'>−8</td><td class='num'>03:00</td></tr>\n<tr><td>ホノルル</td><td class='num'>−10</td><td class='num'>01:00</td></tr>\n<tr><td>シドニー</td><td class='num'>+11</td><td class='num'>22:00</td></tr>\n<tr><td>オークランド</td><td class='num'>+13</td><td class='num'>翌日00:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>2026年12月時点のオフセットです。ヨーロッパと北米は標準時、オーストラリアとニュージーランドは夏時間。シドニーは同じ日の22:00、オークランドはすでに日付が変わっています。</p>\n<p>引っかかるのはオークランドの行です。そこでは発売日そのものが違います。ソウルより東の都市は、時刻だけでなく日付も確認してください。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='ready'>その時刻に開いておくもの</h2>\n<p>換算はアカウントが動いて初めて役に立ちます。刺さる順に5つ。</p>\n<p><strong>1. 正しいサイト。</strong>韓国のプラットフォームは韓国語ページとグローバルページの両方を運営し、イベントはどちらかにリンクします。検索ではなく主催者のリンクをたどってください。使えるカードも通貨も違うことがあります。</p>\n<p><strong>2. カード会社の承認が通るカード。</strong>韓国の決済は銀行アプリへ確認を送ります。そのカードで海外決済をしたことがないなら、事前に少額で一度通しておくと承認経路ができます。</p>\n<p><strong>3. パスポート表記どおりの氏名。</strong>チケットには購入者名が印字され、受け取り時に本人確認をする公演も多くあります。ニックネームは外国語での返金交渉になります。</p>\n<p><strong>4. 先行販売がある場合の会員資格。</strong>ファンクラブ先行は列に並ぶ前に資格を確認します。当日入会では間に合わないことが普通です。</p>\n<p><strong>5. 開いてログインしたイベントページ。</strong>アプリストアでも検索結果でもありません。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='queue'>20:00からの10分</h2>\n<p>発売は一瞬ではなく、列、座席表、そして短い支払い時間の順に進みます。欲しい画面は座席表で、席を失う原因は支払い画面でカードの承認設定がないことに気づくことです。</p>\n<p>習慣は2つ。10分前にイベントページを開いてそのままにしておくこと（再読み込みでは列は進みません）。そして欲しい席が消えていたら、更新ではなく隣のブロックを取ること。1万5千席のアリーナなら、隣り合うブロックの差は、チケットがあるかないかの差より小さいものです。</p>\n<p>韓国語だけのページで分からないときは、<strong>1330観光通訳案内</strong>が24時間無料で英語・日本語・中国語に対応します。メッセージやページを一緒に読んでくれます。支払い画面が時間切れになるより速い方法です。</p>\n{{CTA}}\n</section>"
+    },
+    "zh-tw": {
+      "short": "20:00 KST = LA 03:00",
+      "kicker": "K-TripKit 部落格・K-POP・演出",
+      "h1": "售票時間是 20:00 KST，紐約 06:00、洛杉磯 03:00",
+      "lead": "韓國售票網站一律以 KST 公布開賣時間。KST 全年 UTC+9，不會變動；變動的是你的時鐘。以下把 20:00 KST 換算成十五個城市，以及那個時間該先開好的東西。",
+      "title": "K-POP 售票與 KST：決定鬧鐘的那道時差",
+      "headline": "把 20:00 KST 的開賣換算成你的時間",
+      "description": "韓國售票以 KST 公布（全年 UTC+9，無夏令時間）。20:00 KST 是台北 19:00、柏林 12:00、紐約 06:00、洛杉磯 03:00。2026年12月12日確認。",
+      "summary": [
+        "韓國售票網站以 KST 標示開賣時間。KST 全年 UTC+9，韓國不實施夏令時間，所以換算的韓國端永遠不動。",
+        "20:00 KST 是台北與新加坡 19:00、曼谷 18:00、雪梨 22:00、柏林 12:00、紐約 06:00、洛杉磯 03:00。",
+        "別靠記憶，照表設鬧鐘，並在時間到之前把信用卡、護照英文姓名與活動頁面都準備好。"
+      ],
+      "keywords": [
+        "K-POP 售票時間 KST",
+        "Melon Ticket 海外 時差",
+        "Interpark 售票 開賣",
+        "韓國標準時間 UTC+9"
+      ],
+      "cover_alt": "黎明前安靜的韓國房間，矮桌上亮著的筆電，窗外有高塔的城市與暖色檯燈",
+      "figure_alt": "20:00 KST 開賣時各地時鐘的長條圖：東京 20:00、台北 19:00、曼谷 18:00、雪梨 22:00、柏林 12:00、倫敦 11:00、紐約 06:00、洛杉磯 03:00",
+      "figure_caption": "20:00 KST 開賣時各地的時鐘（依 2026 年 12 月的 UTC 時差計算）。",
+      "figure": {
+        "unit": "",
+        "bars": [
+          {
+            "label": "東京",
+            "text": "20:00",
+            "value": 20,
+            "note": "與首爾相同"
+          },
+          {
+            "label": "台北・新加坡",
+            "text": "19:00",
+            "value": 19,
+            "note": "UTC+8"
+          },
+          {
+            "label": "曼谷",
+            "text": "18:00",
+            "value": 18,
+            "note": "UTC+7"
+          },
+          {
+            "label": "雪梨",
+            "text": "22:00",
+            "value": 22,
+            "note": "12月為 UTC+11"
+          },
+          {
+            "label": "柏林",
+            "text": "12:00",
+            "value": 12,
+            "note": "12月為 UTC+1"
+          },
+          {
+            "label": "倫敦",
+            "text": "11:00",
+            "value": 11,
+            "note": "12月為 UTC+0"
+          },
+          {
+            "label": "紐約",
+            "text": "06:00",
+            "value": 6,
+            "note": "12月為 UTC−5",
+            "tone": "accent"
+          },
+          {
+            "label": "洛杉磯",
+            "text": "03:00",
+            "value": 3,
+            "note": "12月為 UTC−8",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 5,
+      "faq": [
+        [
+          "K-POP 售票在我國家是幾點？",
+          "把 KST 時間減九小時得到 UTC，再加上自己的時差。20:00 KST 是 11:00 UTC，所以 12 月是紐約 06:00（UTC−5）、柏林 12:00（UTC+1）、洛杉磯 03:00（UTC−8）。"
+        ],
+        [
+          "韓國有夏令時間嗎？",
+          "沒有。韓國標準時間全年 UTC+9，1988 年之後就沒有實施夏令時間。當你自己的時鐘在三月或十月調整時，與首爾的差距也跟著改變，這才是陷阱。"
+        ],
+        [
+          "為什麼常常是 20:00 KST？",
+          "由主辦方決定，韓國晚上是常見選擇，因為國內粉絲已下班、韓國售票最熱。對北美來說同一個時間是凌晨。"
+        ],
+        [
+          "開賣前要準備什麼？",
+          "活動實際連結的那個網站的帳號、能通過發卡行 App 驗證的信用卡、護照上的英文姓名、若有先行售票則需粉絲會員資格，以及已登入的活動頁面。前三項五分鐘前才開始就來不及。"
+        ],
+        [
+          "頁面只有韓文、看不懂怎麼辦？",
+          "版面可以用瀏覽器翻譯，但付款用的按鈕不要翻，照原畫面付款。1330 旅遊熱線 24 小時免費，可用英語、日語、中文協助。"
+        ]
+      ],
+      "sources": [
+        [
+          "Korea Astronomy and Space Science Institute — Korea Standard Time",
+          "https://www.kasi.re.kr/"
+        ],
+        [
+          "Melon Ticket — Korean ticketing platform",
+          "https://ticket.melon.com/"
+        ],
+        [
+          "Interpark Ticket — Korean ticketing platform",
+          "https://tickets.interpark.com/"
+        ],
+        [
+          "VisitKorea — 1330 Korea Travel Hotline",
+          "https://english.visitkorea.or.kr/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>結論</h2>\n<p>韓國售票網站以 <strong>KST</strong> 公布開賣時間。韓國標準時間全年 <strong>UTC+9</strong>，沒有夏令時間，所以換算的韓國端永遠不動，動的是你這一端。</p>\n<p><strong>20:00 KST</strong> 就是 <strong>11:00 UTC</strong>，因此是<strong>台北 19:00</strong>、<strong>曼谷 18:00</strong>、<strong>雪梨 22:00</strong>、<strong>柏林 12:00</strong>、<strong>倫敦 11:00</strong>、<strong>紐約 06:00</strong>、<strong>洛杉磯 03:00</strong>。</p>\n<p>對歐洲是中午開賣，對北美是鬧鐘開賣，這裡最常出錯：售票頁沒有提早或延後，它只是照首爾的時鐘走。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rule'>一條規則就夠</h2>\n<p><strong>先減九小時換成 UTC，再加上自己的時差。</strong>20:00 KST 減九小時是 11:00 UTC，再加上你所在城市那個月的時差。</p>\n<p>兩個值得寫下來的原因。韓國不改時鐘，最後一次夏令時間在 1988 年結束。而你國家同一個月的時差，往往不是你夏天記下的那個：12 月的歐洲是標準時間（柏林 UTC+1、倫敦 UTC+0），雪梨則是夏令時間（UTC+11）。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='table'>首爾的晚上八點，在十五個城市</h2>\n<div class='table-wrap'><table class='data'>\n<caption>20:00 KST 開賣時各地的時間（依 2026 年 12 月的 UTC 時差）</caption>\n<thead><tr><th scope='col'>城市</th><th scope='col' class='num'>UTC 時差</th><th scope='col' class='num'>當地時鐘</th></tr></thead>\n<tbody>\n<tr><td>首爾・東京</td><td class='num'>+9</td><td class='num'>20:00</td></tr>\n<tr><td>台北・香港・新加坡・北京</td><td class='num'>+8</td><td class='num'>19:00</td></tr>\n<tr><td>曼谷・雅加達・河內</td><td class='num'>+7</td><td class='num'>18:00</td></tr>\n<tr><td>杜拜</td><td class='num'>+4</td><td class='num'>15:00</td></tr>\n<tr><td>莫斯科</td><td class='num'>+3</td><td class='num'>14:00</td></tr>\n<tr><td>柏林・巴黎・羅馬</td><td class='num'>+1</td><td class='num'>12:00</td></tr>\n<tr><td>倫敦</td><td class='num'>0</td><td class='num'>11:00</td></tr>\n<tr><td>聖保羅</td><td class='num'>−3</td><td class='num'>08:00</td></tr>\n<tr><td>紐約</td><td class='num'>−5</td><td class='num'>06:00</td></tr>\n<tr><td>芝加哥</td><td class='num'>−6</td><td class='num'>05:00</td></tr>\n<tr><td>丹佛</td><td class='num'>−7</td><td class='num'>04:00</td></tr>\n<tr><td>洛杉磯</td><td class='num'>−8</td><td class='num'>03:00</td></tr>\n<tr><td>檀香山</td><td class='num'>−10</td><td class='num'>01:00</td></tr>\n<tr><td>雪梨</td><td class='num'>+11</td><td class='num'>22:00</td></tr>\n<tr><td>奧克蘭</td><td class='num'>+13</td><td class='num'>隔日 00:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>2026 年 12 月的時差：歐洲與北美為標準時間，澳洲與紐西蘭為夏令時間。雪梨是同日 22:00，奧克蘭已經跨到隔天。</p>\n<p>最容易漏看的是奧克蘭那一列：那裡連開賣日期都不同。位於首爾以東的城市，請連日期一起確認。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='ready'>那個時間要開好的東西</h2>\n<p>換算只有在帳號能動時才有用。按會咬人的順序列出五項。</p>\n<p><strong>1. 正確的網站。</strong>韓國平台同時有韓文頁與全球頁，活動只連結其中一個。請跟著主辦方的連結走，不要自己搜尋；兩邊可用的卡與幣別可能不同。</p>\n<p><strong>2. 能通過發卡行驗證的卡。</strong>韓國結帳會向銀行 App 送出確認。這張卡若沒刷過海外交易，先小額刷一次，讓核准路徑存在。</p>\n<p><strong>3. 護照上的英文姓名。</strong>票面印購買人姓名，許多演出取票時核對身分。用暱稱等於用外語吵一場退款。</p>\n<p><strong>4. 先行售票的會員資格。</strong>粉絲俱樂部先行在排隊前就驗資格，當天入會通常不算。</p>\n<p><strong>5. 已登入的活動頁面。</strong>不是應用程式商店，也不是搜尋結果。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='queue'>20:00 之後的十分鐘</h2>\n<p>開賣不是一瞬間，而是排隊、座位圖、然後一段刻意很短的付款時間。你要的畫面是座位圖，而丟掉位子最常見的原因，是到付款才發現卡片需要一個沒設定的驗證。</p>\n<p>兩個習慣。提早十分鐘開好活動頁然後不要動它——重新整理不會讓你在隊伍裡前進。想要的位子沒了就選隔壁區，不要一直重整：一萬五千席的場館裡，相鄰兩區的差別比有票沒票的差別小得多。</p>\n<p>若頁面只有韓文而看不明白，<strong>1330 旅遊熱線</strong> 24 小時免費，提供英語、日語、中文，可以陪你看一則訊息或一個頁面。這比讓付款頁逾時快得多。</p>\n{{CTA}}\n</section>"
+    },
+    "zh-cn": {
+      "short": "20:00 KST = LA 03:00",
+      "kicker": "K-TripKit 博客・K-POP・演出",
+      "h1": "售票时间是 20:00 KST，纽约 06:00、洛杉矶 03:00",
+      "lead": "韩国售票网站一律以 KST 公布开卖时间。KST 全年 UTC+9，不会变动；变动的是你的时钟。以下把 20:00 KST 换算成十五个城市，以及那个时间该先开好的东西。",
+      "title": "K-POP 售票与 KST：决定闹钟的那道时差",
+      "headline": "把 20:00 KST 的开卖换算成你的时间",
+      "description": "韩国售票以 KST 公布（全年 UTC+9，无夏令时）。20:00 KST 是台北 19:00、柏林 12:00、纽约 06:00、洛杉矶 03:00。2026年12月12日确认。",
+      "summary": [
+        "韩国售票网站以 KST 标示开卖时间。KST 全年 UTC+9，韩国不实行夏令时，所以换算的韩国端永远不动。",
+        "20:00 KST 是台北与新加坡 19:00、曼谷 18:00、悉尼 22:00、柏林 12:00、纽约 06:00、洛杉矶 03:00。",
+        "别靠记忆，照表设闹钟，并在时间到之前把信用卡、护照英文姓名与活动页面都准备好。"
+      ],
+      "keywords": [
+        "K-POP 售票时间 KST",
+        "Melon Ticket 海外 时差",
+        "Interpark 售票 开卖",
+        "韩国标准时间 UTC+9"
+      ],
+      "cover_alt": "黎明前安静的韩国房间，矮桌上亮着的笔记本，窗外有高塔的城市与暖色台灯",
+      "figure_alt": "20:00 KST 开卖时各地时钟的条形图：东京 20:00、台北 19:00、曼谷 18:00、悉尼 22:00、柏林 12:00、伦敦 11:00、纽约 06:00、洛杉矶 03:00",
+      "figure_caption": "20:00 KST 开卖时各地的时钟（按 2026 年 12 月的 UTC 时差计算）。",
+      "figure": {
+        "unit": "",
+        "bars": [
+          {
+            "label": "东京",
+            "text": "20:00",
+            "value": 20,
+            "note": "与首尔相同"
+          },
+          {
+            "label": "台北・新加坡",
+            "text": "19:00",
+            "value": 19,
+            "note": "UTC+8"
+          },
+          {
+            "label": "曼谷",
+            "text": "18:00",
+            "value": 18,
+            "note": "UTC+7"
+          },
+          {
+            "label": "悉尼",
+            "text": "22:00",
+            "value": 22,
+            "note": "12月为 UTC+11"
+          },
+          {
+            "label": "柏林",
+            "text": "12:00",
+            "value": 12,
+            "note": "12月为 UTC+1"
+          },
+          {
+            "label": "伦敦",
+            "text": "11:00",
+            "value": 11,
+            "note": "12月为 UTC+0"
+          },
+          {
+            "label": "纽约",
+            "text": "06:00",
+            "value": 6,
+            "note": "12月为 UTC−5",
+            "tone": "accent"
+          },
+          {
+            "label": "洛杉矶",
+            "text": "03:00",
+            "value": 3,
+            "note": "12月为 UTC−8",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 5,
+      "faq": [
+        [
+          "K-POP 售票在我国是几点？",
+          "把 KST 时间减九小时得到 UTC，再加上自己的时差。20:00 KST 是 11:00 UTC，所以 12 月是纽约 06:00（UTC−5）、柏林 12:00（UTC+1）、洛杉矶 03:00（UTC−8）。"
+        ],
+        [
+          "韩国有夏令时吗？",
+          "没有。韩国标准时间全年 UTC+9，1988 年之后就没有实行夏令时。当你自己的时钟在三月或十月调整时，与首尔的差距也跟着改变，这才是陷阱。"
+        ],
+        [
+          "为什么常常是 20:00 KST？",
+          "由主办方决定，韩国晚上是常见选择，因为国内粉丝已下班、韩国售票最热。对北美来说同一个时间是凌晨。"
+        ],
+        [
+          "开卖前要准备什么？",
+          "活动实际链接的那个网站的账号、能通过发卡行 App 验证的信用卡、护照上的英文姓名、若有预售则需粉丝会员资格，以及已登录的活动页面。前三项五分钟前才开始就来不及。"
+        ],
+        [
+          "页面只有韩文、看不懂怎么办？",
+          "版面可以用浏览器翻译，但付款用的按钮不要翻，照原页面付款。1330 旅游热线 24 小时免费，可用英语、日语、中文协助。"
+        ]
+      ],
+      "sources": [
+        [
+          "Korea Astronomy and Space Science Institute — Korea Standard Time",
+          "https://www.kasi.re.kr/"
+        ],
+        [
+          "Melon Ticket — Korean ticketing platform",
+          "https://ticket.melon.com/"
+        ],
+        [
+          "Interpark Ticket — Korean ticketing platform",
+          "https://tickets.interpark.com/"
+        ],
+        [
+          "VisitKorea — 1330 Korea Travel Hotline",
+          "https://english.visitkorea.or.kr/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>结论</h2>\n<p>韩国售票网站以 <strong>KST</strong> 公布开卖时间。韩国标准时间全年 <strong>UTC+9</strong>，没有夏令时，所以换算的韩国端永远不动，动的是你这一端。</p>\n<p><strong>20:00 KST</strong> 就是 <strong>11:00 UTC</strong>，因此是<strong>台北 19:00</strong>、<strong>曼谷 18:00</strong>、<strong>悉尼 22:00</strong>、<strong>柏林 12:00</strong>、<strong>伦敦 11:00</strong>、<strong>纽约 06:00</strong>、<strong>洛杉矶 03:00</strong>。</p>\n<p>对欧洲是中午开卖，对北美是闹钟开卖，这里最常出错：售票页没有提前或延后，它只是照首尔的时钟走。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rule'>一条规则就够</h2>\n<p><strong>先减九小时换成 UTC，再加上自己的时差。</strong>20:00 KST 减九小时是 11:00 UTC，再加上你所在城市那个月的时差。</p>\n<p>两个值得写下来的原因。韩国不改时钟，最后一次夏令时在 1988 年结束。而你国家同一个月的时差，往往不是你夏天记下的那个：12 月的欧洲是标准时间（柏林 UTC+1、伦敦 UTC+0），悉尼则是夏令时（UTC+11）。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='table'>首尔的晚上八点，在十五个城市</h2>\n<div class='table-wrap'><table class='data'>\n<caption>20:00 KST 开卖时各地的时间（按 2026 年 12 月的 UTC 时差）</caption>\n<thead><tr><th scope='col'>城市</th><th scope='col' class='num'>UTC 时差</th><th scope='col' class='num'>当地时钟</th></tr></thead>\n<tbody>\n<tr><td>首尔・东京</td><td class='num'>+9</td><td class='num'>20:00</td></tr>\n<tr><td>台北・香港・新加坡・北京</td><td class='num'>+8</td><td class='num'>19:00</td></tr>\n<tr><td>曼谷・雅加达・河内</td><td class='num'>+7</td><td class='num'>18:00</td></tr>\n<tr><td>迪拜</td><td class='num'>+4</td><td class='num'>15:00</td></tr>\n<tr><td>莫斯科</td><td class='num'>+3</td><td class='num'>14:00</td></tr>\n<tr><td>柏林・巴黎・罗马</td><td class='num'>+1</td><td class='num'>12:00</td></tr>\n<tr><td>伦敦</td><td class='num'>0</td><td class='num'>11:00</td></tr>\n<tr><td>圣保罗</td><td class='num'>−3</td><td class='num'>08:00</td></tr>\n<tr><td>纽约</td><td class='num'>−5</td><td class='num'>06:00</td></tr>\n<tr><td>芝加哥</td><td class='num'>−6</td><td class='num'>05:00</td></tr>\n<tr><td>丹佛</td><td class='num'>−7</td><td class='num'>04:00</td></tr>\n<tr><td>洛杉矶</td><td class='num'>−8</td><td class='num'>03:00</td></tr>\n<tr><td>檀香山</td><td class='num'>−10</td><td class='num'>01:00</td></tr>\n<tr><td>悉尼</td><td class='num'>+11</td><td class='num'>22:00</td></tr>\n<tr><td>奥克兰</td><td class='num'>+13</td><td class='num'>次日 00:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>2026 年 12 月的时差：欧洲与北美为标准时间，澳洲与新西兰为夏令时。悉尼是同日 22:00，奥克兰已经跨到第二天。</p>\n<p>最容易漏看的是奥克兰那一行：那里连开卖日期都不同。位于首尔以东的城市，请连日期一起确认。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='ready'>那个时间要开好的东西</h2>\n<p>换算只有在账号能动时才有用。按会咬人的顺序列出五项。</p>\n<p><strong>1. 正确的网站。</strong>韩国平台同时有韩文页与全球页，活动只链接其中一个。请跟着主办方的链接走，不要自己搜索；两边可用的卡与币种可能不同。</p>\n<p><strong>2. 能通过发卡行验证的卡。</strong>韩国结账会向银行 App 送出确认。这张卡若没刷过海外交易，先小额刷一次，让核准路径存在。</p>\n<p><strong>3. 护照上的英文姓名。</strong>票面印购买人姓名，许多演出取票时核对身份。用昵称等于用外语吵一场退款。</p>\n<p><strong>4. 预售的会员资格。</strong>粉丝俱乐部预售在排队前就验资格，当天入会通常不算。</p>\n<p><strong>5. 已登录的活动页面。</strong>不是应用商店，也不是搜索结果。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='queue'>20:00 之后的十分钟</h2>\n<p>开卖不是一瞬间，而是排队、座位图、然后一段刻意很短的付款时间。你要的画面是座位图，而丢掉位子最常见的原因，是到付款才发现卡片需要一个没设置的验证。</p>\n<p>两个习惯。提前十分钟开好活动页然后不要动它——刷新不会让你在队伍里前进。想要的位子没了就选隔壁区，不要一直重整：一万五千席的场馆里，相邻两区的差别比有票没票的差别小得多。</p>\n<p>若页面只有韩文而看不明白，<strong>1330 旅游热线</strong> 24 小时免费，提供英语、日语、中文，可以陪你看一条消息或一个页面。这比让付款页超时快得多。</p>\n{{CTA}}\n</section>"
+    },
+    "ko": {
+      "short": "20:00 KST = LA 03:00",
+      "kicker": "K-TripKit 블로그 · K-POP·공연",
+      "h1": "티켓 오픈은 20:00 KST, 뉴욕은 06:00, 로스앤젤레스는 03:00",
+      "lead": "한국 티켓 사이트는 오픈 시각을 KST로 적습니다. KST는 연중 UTC+9로 움직이지 않습니다. 움직이는 쪽은 당신의 시계입니다. 20:00 KST가 열다섯 도시에서 몇 시인지, 그 시각에 열어 둬야 할 것을 정리했습니다.",
+      "title": "K-POP 티켓 오픈과 KST, 알람을 정하는 시차 계산",
+      "headline": "20:00 KST 오픈을 내 시계로 바꾸면",
+      "description": "한국 티켓 판매는 KST(연중 UTC+9, 서머타임 없음)로 공지됩니다. 20:00 KST는 타이베이 19:00, 베를린 12:00, 뉴욕 06:00, LA 03:00입니다. 2026년 12월 12일 확인.",
+      "summary": [
+        "한국 티켓 사이트는 오픈 시각을 KST로 적습니다. KST는 연중 UTC+9이고 한국은 서머타임이 없어, 환산의 한국 쪽은 움직이지 않습니다.",
+        "20:00 KST는 타이베이·싱가포르 19:00, 방콕 18:00, 시드니 22:00, 베를린 12:00, 뉴욕 06:00, 로스앤젤레스 03:00입니다.",
+        "기억이 아니라 표를 보고 알람을 맞추고, 카드와 여권 표기 이름, 이벤트 페이지를 그 시각 전에 준비해 두세요."
+      ],
+      "keywords": [
+        "K-POP 티켓 오픈 시간 KST",
+        "멜론티켓 해외 시차",
+        "인터파크 티켓 오픈",
+        "한국 표준시 UTC+9"
+      ],
+      "cover_alt": "새벽의 조용한 한국 아파트, 낮은 책상 위에 빛나는 노트북, 창밖으로 탑이 있는 도시와 따뜻한 스탠드 불빛",
+      "figure_alt": "20:00 KST 오픈이 각 도시에서 몇 시인지 보여 주는 막대 차트: 도쿄 20:00, 타이베이 19:00, 방콕 18:00, 시드니 22:00, 베를린 12:00, 런던 11:00, 뉴욕 06:00, LA 03:00",
+      "figure_caption": "20:00 KST 오픈 시점의 각 도시 시계(2026년 12월 UTC 시차 기준).",
+      "figure": {
+        "unit": "",
+        "bars": [
+          {
+            "label": "도쿄",
+            "text": "20:00",
+            "value": 20,
+            "note": "서울과 같음"
+          },
+          {
+            "label": "타이베이·싱가포르",
+            "text": "19:00",
+            "value": 19,
+            "note": "UTC+8"
+          },
+          {
+            "label": "방콕",
+            "text": "18:00",
+            "value": 18,
+            "note": "UTC+7"
+          },
+          {
+            "label": "시드니",
+            "text": "22:00",
+            "value": 22,
+            "note": "12월 UTC+11"
+          },
+          {
+            "label": "베를린",
+            "text": "12:00",
+            "value": 12,
+            "note": "12월 UTC+1"
+          },
+          {
+            "label": "런던",
+            "text": "11:00",
+            "value": 11,
+            "note": "12월 UTC+0"
+          },
+          {
+            "label": "뉴욕",
+            "text": "06:00",
+            "value": 6,
+            "note": "12월 UTC−5",
+            "tone": "accent"
+          },
+          {
+            "label": "로스앤젤레스",
+            "text": "03:00",
+            "value": 3,
+            "note": "12월 UTC−8",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 5,
+      "faq": [
+        [
+          "K-POP 티켓 오픈은 우리나라에서 몇 시인가요?",
+          "KST 시각에서 9시간을 빼 UTC로 만든 뒤 자기 시차를 더합니다. 20:00 KST는 11:00 UTC라서 12월 기준 뉴욕 06:00(UTC−5), 베를린 12:00(UTC+1), 로스앤젤레스 03:00(UTC−8)입니다."
+        ],
+        [
+          "한국에 서머타임이 있나요?",
+          "없습니다. 한국 표준시는 연중 UTC+9이고 1988년 이후 서머타임을 시행하지 않았습니다. 3월이나 10월에 자기 나라 시계가 움직이면 서울과의 차이도 함께 바뀝니다. 함정이 여기 있습니다."
+        ],
+        [
+          "왜 20:00 KST가 많은가요?",
+          "주최자가 정하는 일이지만, 한국의 저녁은 국내 팬이 퇴근한 뒤이고 국내 판매가 가장 활발한 시간대입니다. 북미에서는 같은 시각이 새벽입니다."
+        ],
+        [
+          "오픈 전에 무엇을 준비하나요?",
+          "이벤트가 실제로 연결한 사이트의 계정, 카드사 앱 승인이 통과되는 카드, 여권 표기 그대로의 이름, 선예매가 있으면 팬클럽 자격, 그리고 로그인해 둔 이벤트 페이지입니다. 앞의 세 가지는 5분 전에 시작하면 늦습니다."
+        ],
+        [
+          "한국어 페이지만 있어 읽을 수 없으면?",
+          "화면 구성은 브라우저 번역으로 봐도 되지만 결제 버튼은 번역하지 말고 화면 그대로 결제하세요. 1330 관광 통역은 24시간 무료로 영어·일본어·중국어를 지원합니다."
+        ]
+      ],
+      "sources": [
+        [
+          "Korea Astronomy and Space Science Institute — Korea Standard Time",
+          "https://www.kasi.re.kr/"
+        ],
+        [
+          "Melon Ticket — Korean ticketing platform",
+          "https://ticket.melon.com/"
+        ],
+        [
+          "Interpark Ticket — Korean ticketing platform",
+          "https://tickets.interpark.com/"
+        ],
+        [
+          "VisitKorea — 1330 Korea Travel Hotline",
+          "https://english.visitkorea.or.kr/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>결론</h2>\n<p>한국 티켓 사이트는 오픈 시각을 <strong>KST</strong>로 적습니다. 한국 표준시는 연중 <strong>UTC+9</strong>이고 서머타임이 없어서, 환산의 한국 쪽은 움직이지 않습니다. 움직이는 것은 당신 쪽입니다.</p>\n<p><strong>20:00 KST</strong>는 <strong>11:00 UTC</strong>입니다. 그래서 <strong>타이베이 19:00</strong>, <strong>방콕 18:00</strong>, <strong>시드니 22:00</strong>, <strong>베를린 12:00</strong>, <strong>런던 11:00</strong>, <strong>뉴욕 06:00</strong>, <strong>로스앤젤레스 03:00</strong>입니다.</p>\n<p>유럽에서는 점심 판매, 북미에서는 알람 판매입니다. 여기서 많이 틀립니다. 티켓 페이지가 빠르거나 늦은 것이 아니라 서울 시계로 도는 것뿐입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rule'>규칙 하나면 끝</h2>\n<p><strong>9시간을 빼서 UTC로 만들고, 자기 시차를 더합니다.</strong> 20:00 KST에서 9시간을 빼면 11:00 UTC, 거기에 그 달 자기 도시의 시차를 더합니다.</p>\n<p>적어 둘 이유가 두 가지입니다. 한국은 시계를 바꾸지 않습니다(마지막 서머타임은 1988년에 끝났습니다). 그리고 같은 달 자기 나라 시차는 여름에 외운 값과 다릅니다. 12월 유럽은 표준시(베를린 UTC+1, 런던 UTC+0), 시드니는 서머타임(UTC+11)입니다.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='table'>서울의 저녁 8시, 열다섯 도시에서</h2>\n<div class='table-wrap'><table class='data'>\n<caption>20:00 KST 오픈 시점의 도시별 시각(2026년 12월 UTC 시차)</caption>\n<thead><tr><th scope='col'>도시</th><th scope='col' class='num'>UTC 시차</th><th scope='col' class='num'>현지 시계</th></tr></thead>\n<tbody>\n<tr><td>서울·도쿄</td><td class='num'>+9</td><td class='num'>20:00</td></tr>\n<tr><td>타이베이·홍콩·싱가포르·베이징</td><td class='num'>+8</td><td class='num'>19:00</td></tr>\n<tr><td>방콕·자카르타·하노이</td><td class='num'>+7</td><td class='num'>18:00</td></tr>\n<tr><td>두바이</td><td class='num'>+4</td><td class='num'>15:00</td></tr>\n<tr><td>모스크바</td><td class='num'>+3</td><td class='num'>14:00</td></tr>\n<tr><td>베를린·파리·로마</td><td class='num'>+1</td><td class='num'>12:00</td></tr>\n<tr><td>런던</td><td class='num'>0</td><td class='num'>11:00</td></tr>\n<tr><td>상파울루</td><td class='num'>−3</td><td class='num'>08:00</td></tr>\n<tr><td>뉴욕</td><td class='num'>−5</td><td class='num'>06:00</td></tr>\n<tr><td>시카고</td><td class='num'>−6</td><td class='num'>05:00</td></tr>\n<tr><td>덴버</td><td class='num'>−7</td><td class='num'>04:00</td></tr>\n<tr><td>로스앤젤레스</td><td class='num'>−8</td><td class='num'>03:00</td></tr>\n<tr><td>호놀룰루</td><td class='num'>−10</td><td class='num'>01:00</td></tr>\n<tr><td>시드니</td><td class='num'>+11</td><td class='num'>22:00</td></tr>\n<tr><td>오클랜드</td><td class='num'>+13</td><td class='num'>다음 날 00:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>2026년 12월 기준 시차입니다. 유럽과 북미는 표준시, 호주와 뉴질랜드는 서머타임입니다. 시드니는 같은 날 22:00이고 오클랜드는 이미 날짜가 바뀌었습니다.</p>\n<p>걸리는 줄은 오클랜드입니다. 그곳은 오픈 날짜 자체가 다릅니다. 서울보다 동쪽 도시는 시각뿐 아니라 날짜도 확인하세요.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='ready'>그 시각에 열어 둘 것</h2>\n<p>환산은 계정이 살아 있어야 쓸모가 있습니다. 아픈 순서로 다섯 가지입니다.</p>\n<p><strong>1. 맞는 사이트.</strong> 한국 플랫폼은 한국어 페이지와 글로벌 페이지를 함께 운영하고, 이벤트는 둘 중 하나로 연결합니다. 검색이 아니라 주최자가 준 링크를 따라가세요. 쓸 수 있는 카드와 통화가 다를 수 있습니다.</p>\n<p><strong>2. 카드사 승인이 통과되는 카드.</strong> 한국 결제는 은행 앱으로 확인 요청을 보냅니다. 그 카드로 해외 결제를 해 본 적이 없다면 미리 소액으로 한 번 긁어 승인 경로를 만들어 두세요.</p>\n<p><strong>3. 여권 표기 그대로의 이름.</strong> 티켓에는 구매자 이름이 찍히고, 수령할 때 신분을 확인하는 공연이 많습니다. 닉네임은 외국어로 하는 환불 협상이 됩니다.</p>\n<p><strong>4. 선예매가 있다면 팬클럽 자격.</strong> 팬클럽 선예매는 줄을 서기 전에 자격을 확인하고, 당일 가입은 대개 인정되지 않습니다.</p>\n<p><strong>5. 로그인해 둔 이벤트 페이지.</strong> 앱스토어도 검색 결과도 아닙니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='queue'>20:00 이후의 10분</h2>\n<p>오픈은 한순간이 아니라 줄, 좌석표, 그리고 일부러 짧은 결제 시간으로 이어집니다. 원하는 화면은 좌석표이고, 좌석을 놓치는 가장 흔한 이유는 결제 화면에서 카드 승인을 설정하지 않은 것을 알게 되는 것입니다.</p>\n<p>습관 두 가지. 10분 전에 이벤트 페이지를 열고 그대로 두세요. 새로고침으로는 줄이 줄지 않습니다. 원하는 좌석이 사라졌다면 새로고침 대신 옆 블록을 잡으세요. 1만 5천 석 아레나에서 이웃한 두 블록의 차이는 티켓이 있고 없고의 차이보다 작습니다.</p>\n<p>한국어 페이지만 있어 막막하면 <strong>1330 관광 통역</strong>이 24시간 무료로 영어·일본어·중국어를 지원합니다. 문자나 페이지를 함께 읽어 줍니다. 결제 화면이 시간 초과되는 것보다 빠릅니다.</p>\n{{CTA}}\n</section>"
+    },
+    "es": {
+      "short": "20:00 KST = 03:00 en LA",
+      "kicker": "Blog de K-TripKit · K-pop y conciertos",
+      "h1": "La venta abre a las 20:00 KST: son las 06:00 en Nueva York y las 03:00 en Los Ángeles",
+      "lead": "Las webs de entradas coreanas publican la hora de venta en KST, y KST no se mueve: es UTC+9 todo el año. El que se mueve es tu reloj. Aquí tienes qué son las 20:00 KST en quince ciudades y las cinco cosas que conviene tener abiertas cuando llegue.",
+      "title": "Entradas de K-pop en KST: la conversión que decide tu alarma",
+      "headline": "Una venta a las 20:00 KST, convertida, y lo que hay que tener listo",
+      "description": "Las webs de tiquets coreanas venden en KST, UTC+9 todo el año sin horario de verano. Las 20:00 KST son las 19:00 en Taipéi, 12:00 en Berlín, 06:00 en Nueva York y 03:00 en Los Ángeles.",
+      "summary": [
+        "Las webs de entradas coreanas publican la hora en KST, que es UTC+9 los 365 días: Corea no cambia la hora, así que ese lado de la conversión no se mueve.",
+        "Una venta a las 20:00 KST son las 19:00 en Taipéi y Singapur, las 18:00 en Bangkok y Yakarta, las 22:00 en Sídney, las 12:00 en Berlín, las 06:00 en Nueva York y las 03:00 en Los Ángeles.",
+        "Pon la alarma con la tabla, no con la memoria, y ten la tarjeta, tu nombre tal como está en el pasaporte y la página del concierto abiertos antes de la hora."
+      ],
+      "keywords": [
+        "hora venta entradas kpop kst",
+        "melon ticket global hora",
+        "interpark venta kst",
+        "zona horaria corea utc+9",
+        "entradas concierto kpop fans extranjeros"
+      ],
+      "cover_alt": "Un apartamento coreano en silencio al amanecer: un portátil encendido sobre un escritorio bajo, la silueta de la ciudad con una torre en la ventana y la luz cálida de una lámpara",
+      "figure_alt": "Gráfico de barras con la hora local de una venta a las 20:00 KST: Tokio 20:00, Taipéi 19:00, Bangkok 18:00, Sídney 22:00, Berlín 12:00, Londres 11:00, Nueva York 06:00, Los Ángeles 03:00",
+      "figure_caption": "Hora local de una venta a las 20:00 KST, calculada con el desfase UTC de cada ciudad en diciembre de 2026.",
+      "figure": {
+        "unit": "",
+        "bars": [
+          {
+            "label": "Tokio",
+            "text": "20:00",
+            "value": 20,
+            "note": "igual que Seúl"
+          },
+          {
+            "label": "Taipéi · Singapur",
+            "text": "19:00",
+            "value": 19,
+            "note": "UTC+8"
+          },
+          {
+            "label": "Bangkok",
+            "text": "18:00",
+            "value": 18,
+            "note": "UTC+7"
+          },
+          {
+            "label": "Sídney",
+            "text": "22:00",
+            "value": 22,
+            "note": "UTC+11 en diciembre"
+          },
+          {
+            "label": "Berlín",
+            "text": "12:00",
+            "value": 12,
+            "note": "UTC+1 en diciembre"
+          },
+          {
+            "label": "Londres",
+            "text": "11:00",
+            "value": 11,
+            "note": "UTC+0 en diciembre"
+          },
+          {
+            "label": "Nueva York",
+            "text": "06:00",
+            "value": 6,
+            "note": "UTC−5 en diciembre",
+            "tone": "accent"
+          },
+          {
+            "label": "Los Ángeles",
+            "text": "03:00",
+            "value": 3,
+            "note": "UTC−8 en diciembre",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 5,
+      "faq": [
+        [
+          "¿A qué hora es la venta en mi país?",
+          "Toma la hora KST, réstale nueve para tener UTC y suma tu desfase. Una venta a las 20:00 KST son las 11:00 UTC: las 06:00 en Nueva York (UTC−5), las 12:00 en Berlín (UTC+1) y las 03:00 en Los Ángeles (UTC−8) en diciembre."
+        ],
+        [
+          "¿Corea cambia la hora en verano?",
+          "No. La hora estándar coreana es UTC+9 todo el año y el país no aplica horario de verano desde 1988. Cuando tu país cambia la hora en marzo o en octubre, la diferencia con Seúl cambia contigo: ahí está la trampa."
+        ],
+        [
+          "¿Por qué muchas ventas abren a las 20:00 KST?",
+          "Lo elige el promotor, y la noche coreana es la opción habitual porque los fans locales ya han salido del trabajo y la taquilla coreana está en su hora punta. Para Norteamérica esa misma hora es la madrugada."
+        ],
+        [
+          "¿Qué tengo que tener listo antes?",
+          "Una cuenta en la plataforma a la que enlaza el propio concierto, una tarjeta que pase la confirmación de la app de tu banco, tu nombre escrito como en el pasaporte, la membresía del fan club si hay preventa y la página del concierto ya abierta. Cinco minutos antes no bastan para las tres primeras."
+        ],
+        [
+          "¿Y si la página está solo en coreano?",
+          "Usa la traducción del navegador para entender la estructura, pero nunca traduzcas los botones con los que pagas: paga en la página tal como está. La línea 1330 de turismo es gratis, 24 horas, y puede leerte una página o un mensaje en inglés, japonés o chino."
+        ]
+      ],
+      "sources": [
+        [
+          "Instituto de Astronomía y Ciencia Espacial de Corea — hora estándar coreana",
+          "https://www.kasi.re.kr/"
+        ],
+        [
+          "Melon Ticket — plataforma coreana de entradas",
+          "https://ticket.melon.com/"
+        ],
+        [
+          "Interpark Ticket — plataforma coreana de entradas",
+          "https://tickets.interpark.com/"
+        ],
+        [
+          "VisitKorea — línea 1330",
+          "https://english.visitkorea.or.kr/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>La respuesta corta</h2>\n<p>Las webs de entradas coreanas publican la hora en <strong>KST</strong>. La hora estándar coreana es <strong>UTC+9</strong> todo el año, sin horario de verano, así que el lado coreano de la conversión nunca se mueve. El tuyo sí.</p>\n<p>Una venta a las <strong>20:00 KST</strong> son las <strong>11:00 UTC</strong>. Eso la pone a las <strong>19:00 en Taipéi</strong>, <strong>18:00 en Bangkok</strong>, <strong>22:00 en Sídney</strong>, <strong>12:00 en Berlín</strong>, <strong>11:00 en Londres</strong>, <strong>06:00 en Nueva York</strong> y <strong>03:00 en Los Ángeles</strong>.</p>\n<p>Para Europa es una venta a la hora de comer. Para Norteamérica es una alarma, y ahí está el error habitual: la página de entradas no va ni pronto ni tarde, simplemente va con el reloj de Seúl.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rule'>La única regla que hace el trabajo</h2>\n<p><strong>Resta nueve horas y suma tu desfase.</strong> 20:00 KST menos 9 son 11:00 UTC; luego suma lo que tu ciudad esté de UTC ese mes.</p>\n<p>Dos cosas hacen que merezca la pena apuntarlo. Corea no cambia la hora, nunca: el último periodo de horario de verano acabó en 1988. Y el desfase de tu país en ese mismo mes no es el que memorizaste en verano: en diciembre Europa está en hora estándar (Berlín UTC+1, Londres UTC+0) mientras Sídney está en hora de verano (UTC+11).</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='table'>Las ocho de la tarde en Seúl, en quince ciudades</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Hora local de una venta a las 20:00 KST, según el desfase UTC en diciembre de 2026</caption>\n<thead><tr><th scope='col'>Ciudad</th><th scope='col' class='num'>Desfase UTC</th><th scope='col' class='num'>Tu reloj</th></tr></thead>\n<tbody>\n<tr><td>Seúl · Tokio</td><td class='num'>+9</td><td class='num'>20:00</td></tr>\n<tr><td>Taipéi · Hong Kong · Singapur · Pekín</td><td class='num'>+8</td><td class='num'>19:00</td></tr>\n<tr><td>Bangkok · Yakarta · Hanói</td><td class='num'>+7</td><td class='num'>18:00</td></tr>\n<tr><td>Dubái</td><td class='num'>+4</td><td class='num'>15:00</td></tr>\n<tr><td>Moscú</td><td class='num'>+3</td><td class='num'>14:00</td></tr>\n<tr><td>Berlín · París · Roma</td><td class='num'>+1</td><td class='num'>12:00</td></tr>\n<tr><td>Londres</td><td class='num'>0</td><td class='num'>11:00</td></tr>\n<tr><td>São Paulo</td><td class='num'>−3</td><td class='num'>08:00</td></tr>\n<tr><td>Nueva York</td><td class='num'>−5</td><td class='num'>06:00</td></tr>\n<tr><td>Chicago</td><td class='num'>−6</td><td class='num'>05:00</td></tr>\n<tr><td>Denver</td><td class='num'>−7</td><td class='num'>04:00</td></tr>\n<tr><td>Los Ángeles</td><td class='num'>−8</td><td class='num'>03:00</td></tr>\n<tr><td>Honolulu</td><td class='num'>−10</td><td class='num'>01:00</td></tr>\n<tr><td>Sídney</td><td class='num'>+11</td><td class='num'>22:00</td></tr>\n<tr><td>Auckland</td><td class='num'>+13</td><td class='num'>00:00 del día siguiente</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Desfases tal como están en diciembre de 2026, cuando Europa y Norteamérica van en hora estándar y Australia y Nueva Zelanda en hora de verano. Sídney son las 22:00 de esa misma tarde; Auckland ya ha pasado la medianoche al día siguiente.</p>\n<p>Auckland es la fila que pilla a la gente: allí la venta es otro día. Si tu ciudad está al este de Seúl, mira la fecha, no solo la hora.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='ready'>Qué tener abierto a esa hora</h2>\n<p>La conversión solo sirve si la cuenta ya funciona. Cinco cosas, en el orden en que muerden:</p>\n<p><strong>1. La web correcta.</strong> Las plataformas coreanas tienen una página coreana y una global, y el concierto enlaza a una de ellas. Sigue el enlace del promotor en vez de buscar la plataforma: las dos páginas pueden aceptar tarjetas y monedas distintas.</p>\n<p><strong>2. Una tarjeta que pase la confirmación del banco.</strong> El pago coreano manda una solicitud a la app de tu banco; si nunca has usado esa tarjeta para una compra internacional, haz una pequeña antes para que la ruta de aprobación exista.</p>\n<p><strong>3. El nombre exactamente como figura en tu pasaporte.</strong> La entrada lleva el nombre del comprador y muchos recintos comprueban la identidad al recoger: un apodo es una discusión de reembolso que no quieres tener en un idioma extranjero.</p>\n<p><strong>4. La membresía, si hay preventa.</strong> Las preventas de fan club verifican la membresía antes de abrir la cola, y apuntarse el mismo día normalmente no cuenta.</p>\n<p><strong>5. La página del concierto, abierta y con la sesión iniciada.</strong> No la tienda de apps, no un resultado de búsqueda.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='queue'>Los diez minutos después de las 20:00</h2>\n<p>Una venta no es un instante: es una cola, luego un mapa de butacas y luego una ventana de pago corta a propósito. La pantalla que quieres es el mapa de butacas, y la forma de perder una butaca es descubrir al pagar que la tarjeta necesita una aprobación que no configuraste.</p>\n<p>Dos costumbres ayudan. Abre la página del concierto diez minutos antes y no la toques: recargar no te adelanta en una cola. Y si la butaca que querías ya no está, coge el sector de al lado en vez de refrescar: en un recinto de 15.000 plazas la diferencia entre dos bloques vecinos es menor que la diferencia entre una entrada y ninguna.</p>\n<p>Si la página está solo en coreano y algo no queda claro, la <strong>línea 1330 de turismo</strong> es gratis y contesta 24 horas en inglés, japonés y chino; leerán contigo un mensaje o una página. Eso es más rápido que una pantalla de pago que caduca.</p>\n{{CTA}}\n</section>\n"
+    },
+    "id": {
+      "short": "20:00 KST = 03:00 di LA",
+      "kicker": "Blog K-TripKit · K-pop & konser",
+      "h1": "Penjualan dibuka 20:00 KST — itu 06:00 di New York dan 03:00 di Los Angeles",
+      "lead": "Situs tiket Korea menulis jam penjualan dalam KST, dan KST tidak bergerak: selalu UTC+9 sepanjang tahun. Jam Andalah yang bergerak. Ini arti 20:00 KST di lima belas kota, dan lima hal yang harus siap saat jamnya tiba.",
+      "title": "Tiket K-pop dalam KST: konversi jam yang menentukan alarm Anda",
+      "headline": "Penjualan 20:00 KST, dikonversi — dan apa yang harus siap",
+      "description": "Situs tiket Korea menjual dalam KST, UTC+9 sepanjang tahun tanpa daylight saving. Pukul 20:00 KST adalah 19:00 di Taipei, 18:00 di Jakarta, 06:00 di New York, dan 03:00 di Los Angeles.",
+      "summary": [
+        "Situs tiket Korea menulis jam penjualan dalam KST, yaitu UTC+9 setiap hari sepanjang tahun — Korea tidak memakai daylight saving, jadi sisi Korea dari konversinya tidak pernah bergeser.",
+        "Penjualan 20:00 KST berarti 19:00 di Taipei dan Singapura, 18:00 di Jakarta dan Bangkok, 22:00 di Sydney, 12:00 di Berlin, 06:00 di New York, dan 03:00 di Los Angeles.",
+        "Setel alarm dari tabelnya, bukan dari ingatan, dan siapkan kartu, ejaan nama sesuai paspor, serta halaman konsernya sebelum jam Anda mencapai angka itu."
+      ],
+      "keywords": [
+        "jam penjualan tiket kpop kst",
+        "melon ticket global waktu",
+        "penjualan tiket interpark kst",
+        "zona waktu korea utc+9",
+        "tiket konser kpop penggemar luar negeri"
+      ],
+      "cover_alt": "Apartemen Korea yang tenang saat fajar: laptop menyala di meja rendah, siluet kota dengan menara di jendela dan cahaya lampu yang hangat",
+      "figure_alt": "Grafik batang jam lokal saat penjualan tiket 20:00 KST: Tokyo 20:00, Taipei 19:00, Jakarta 18:00, Sydney 22:00, Berlin 12:00, London 11:00, New York 06:00, Los Angeles 03:00",
+      "figure_caption": "Jam lokal saat penjualan 20:00 KST, dihitung dari selisih UTC tiap kota pada Desember 2026.",
+      "figure": {
+        "unit": "",
+        "bars": [
+          {
+            "label": "Tokyo",
+            "text": "20:00",
+            "value": 20,
+            "note": "sama dengan Seoul"
+          },
+          {
+            "label": "Taipei · Singapura",
+            "text": "19:00",
+            "value": 19,
+            "note": "UTC+8"
+          },
+          {
+            "label": "Jakarta",
+            "text": "18:00",
+            "value": 18,
+            "note": "UTC+7"
+          },
+          {
+            "label": "Sydney",
+            "text": "22:00",
+            "value": 22,
+            "note": "UTC+11 pada Desember"
+          },
+          {
+            "label": "Berlin",
+            "text": "12:00",
+            "value": 12,
+            "note": "UTC+1 pada Desember"
+          },
+          {
+            "label": "London",
+            "text": "11:00",
+            "value": 11,
+            "note": "UTC+0 pada Desember"
+          },
+          {
+            "label": "New York",
+            "text": "06:00",
+            "value": 6,
+            "note": "UTC−5 pada Desember",
+            "tone": "accent"
+          },
+          {
+            "label": "Los Angeles",
+            "text": "03:00",
+            "value": 3,
+            "note": "UTC−8 pada Desember",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 5,
+      "faq": [
+        [
+          "Jam berapa penjualan tiket K-pop di negara saya?",
+          "Ambil jam KST, kurangi sembilan untuk mendapat UTC, lalu tambahkan selisih kota Anda. Penjualan 20:00 KST adalah 11:00 UTC: 06:00 di New York (UTC−5), 12:00 di Berlin (UTC+1), dan 03:00 di Los Angeles (UTC−8) pada Desember."
+        ],
+        [
+          "Apakah Korea memakai daylight saving?",
+          "Tidak. Waktu Standar Korea adalah UTC+9 sepanjang tahun dan negara ini tidak menerapkan daylight saving sejak 1988. Saat jam di negara Anda berubah pada Maret atau Oktober, selisih dengan Seoul ikut berubah — di situlah jebakannya."
+        ],
+        [
+          "Kenapa penjualan sering dibuka 20:00 KST?",
+          "Promotor yang memilih, dan malam hari Korea jadi pilihan umum karena penggemar lokal sudah pulang kerja dan loket Korea sedang paling sibuk. Bagi Amerika Utara, jam yang sama berarti dini hari."
+        ],
+        [
+          "Apa yang harus siap sebelum penjualan?",
+          "Akun di platform yang benar-benar ditautkan konsernya, kartu yang lolos konfirmasi aplikasi bank Anda, ejaan nama sesuai paspor, keanggotaan fan club kalau ada presale, dan halaman konser yang sudah terbuka. Lima menit sebelum tidak cukup untuk tiga hal pertama."
+        ],
+        [
+          "Bagaimana kalau halamannya hanya bahasa Korea?",
+          "Pakai terjemahan peramban untuk memahami tata letaknya, tetapi jangan pernah menerjemahkan tombol yang Anda pakai membayar — bayar di halaman apa adanya. Hotline wisata 1330 gratis, 24 jam, dan bisa membacakan halaman atau pesan Korea dalam bahasa Inggris, Jepang, atau Tionghoa."
+        ]
+      ],
+      "sources": [
+        [
+          "Institut Astronomi dan Ilmu Antariksa Korea — Waktu Standar Korea",
+          "https://www.kasi.re.kr/"
+        ],
+        [
+          "Melon Ticket — platform tiket Korea",
+          "https://ticket.melon.com/"
+        ],
+        [
+          "Interpark Ticket — platform tiket Korea",
+          "https://tickets.interpark.com/"
+        ],
+        [
+          "VisitKorea — hotline wisata 1330",
+          "https://english.visitkorea.or.kr/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>Jawaban singkat</h2>\n<p>Situs tiket Korea menulis jam penjualan dalam <strong>KST</strong>. Waktu Standar Korea adalah <strong>UTC+9</strong> sepanjang tahun, tanpa daylight saving — jadi sisi Korea dari konversinya tidak pernah bergeser. Sisi Anda yang bergeser.</p>\n<p>Penjualan <strong>20:00 KST</strong> adalah <strong>11:00 UTC</strong>. Itu berarti <strong>19:00 di Taipei</strong>, <strong>18:00 di Jakarta</strong>, <strong>22:00 di Sydney</strong>, <strong>12:00 di Berlin</strong>, <strong>11:00 di London</strong>, <strong>06:00 di New York</strong>, dan <strong>03:00 di Los Angeles</strong>.</p>\n<p>Bagi Eropa ini penjualan saat makan siang. Bagi Amerika Utara ini alarm, dan itulah yang sering salah dipahami: halaman tikernya tidak lebih awal atau lebih lambat, ia hanya berjalan dengan jam Seoul.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rule'>Satu aturan yang menyelesaikan semuanya</h2>\n<p><strong>Kurangi sembilan jam, tambahkan selisih Anda.</strong> 20:00 KST dikurangi 9 adalah 11:00 UTC; lalu tambahkan posisi kota Anda terhadap UTC pada bulan itu.</p>\n<p>Dua hal membuat ini layak dicatat. Korea tidak pernah mengubah jamnya — periode daylight saving terakhir berakhir pada 1988. Dan selisih negara Anda pada bulan yang sama bukan yang Anda hafal di musim panas: pada Desember, Eropa memakai waktu standar (Berlin UTC+1, London UTC+0) sementara Sydney memakai waktu musim panas (UTC+11).</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='table'>Pukul delapan malam di Seoul, di lima belas kota</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Jam lokal saat penjualan 20:00 KST, menurut selisih UTC pada Desember 2026</caption>\n<thead><tr><th scope='col'>Kota</th><th scope='col' class='num'>Selisih UTC</th><th scope='col' class='num'>Jam Anda</th></tr></thead>\n<tbody>\n<tr><td>Seoul · Tokyo</td><td class='num'>+9</td><td class='num'>20:00</td></tr>\n<tr><td>Taipei · Hong Kong · Singapura · Beijing</td><td class='num'>+8</td><td class='num'>19:00</td></tr>\n<tr><td>Bangkok · Jakarta · Hanoi</td><td class='num'>+7</td><td class='num'>18:00</td></tr>\n<tr><td>Dubai</td><td class='num'>+4</td><td class='num'>15:00</td></tr>\n<tr><td>Moskow</td><td class='num'>+3</td><td class='num'>14:00</td></tr>\n<tr><td>Berlin · Paris · Roma</td><td class='num'>+1</td><td class='num'>12:00</td></tr>\n<tr><td>London</td><td class='num'>0</td><td class='num'>11:00</td></tr>\n<tr><td>São Paulo</td><td class='num'>−3</td><td class='num'>08:00</td></tr>\n<tr><td>New York</td><td class='num'>−5</td><td class='num'>06:00</td></tr>\n<tr><td>Chicago</td><td class='num'>−6</td><td class='num'>05:00</td></tr>\n<tr><td>Denver</td><td class='num'>−7</td><td class='num'>04:00</td></tr>\n<tr><td>Los Angeles</td><td class='num'>−8</td><td class='num'>03:00</td></tr>\n<tr><td>Honolulu</td><td class='num'>−10</td><td class='num'>01:00</td></tr>\n<tr><td>Sydney</td><td class='num'>+11</td><td class='num'>22:00</td></tr>\n<tr><td>Auckland</td><td class='num'>+13</td><td class='num'>00:00 hari berikutnya</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Selisih per Desember 2026, saat Eropa dan Amerika Utara memakai waktu standar dan Australia serta Selandia Baru memakai waktu musim panas. Sydney pukul 22:00 malam yang sama; Auckland sudah melewati tengah malam ke hari berikutnya.</p>\n<p>Auckland baris yang sering mengecoh: di sana penjualannya jatuh di tanggal berbeda. Kalau kota Anda di timur Seoul, periksa tanggalnya, bukan hanya jamnya.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='ready'>Apa yang harus terbuka pada jam itu</h2>\n<p>Konversi hanya berguna kalau akunnya sudah berfungsi. Lima hal, sesuai urutan masalahnya:</p>\n<p><strong>1. Situs yang benar.</strong> Platform Korea punya halaman Korea dan halaman global, dan konsernya menautkan salah satunya. Ikuti tautan promotor, bukan hasil pencarian, karena dua halaman itu bisa menerima kartu dan mata uang berbeda.</p>\n<p><strong>2. Kartu yang lolos verifikasi bank.</strong> Pembayaran Korea mengirim permintaan konfirmasi ke aplikasi bank Anda; kalau kartu itu belum pernah dipakai untuk pembelian internasional, lakukan pembelian kecil lebih dulu supaya jalur persetujuannya ada.</p>\n<p><strong>3. Nama persis seperti di paspor.</strong> Tiket membawa nama pembeli, dan banyak venue memeriksa identitas saat pengambilan; nama panggilan adalah perdebatan pengembalian dana yang tidak Anda inginkan dalam bahasa asing.</p>\n<p><strong>4. Keanggotaan, kalau ada presale.</strong> Presale fan club memverifikasi keanggotaan sebelum antrean dibuka, dan mendaftar pada hari itu biasanya tidak dihitung.</p>\n<p><strong>5. Halaman konser, terbuka dan sudah masuk.</strong> Bukan toko aplikasi, bukan hasil pencarian.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='queue'>Sepuluh menit setelah pukul 20:00</h2>\n<p>Penjualan bukan satu momen: ia antrean, lalu peta kursi, lalu jendela pembayaran yang sengaja dibuat singkat. Layar yang Anda inginkan adalah peta kursi, dan cara kehilangan kursi adalah baru menyadari saat membayar bahwa kartu butuh persetujuan yang belum Anda siapkan.</p>\n<p>Dua kebiasaan membantu. Buka halaman konser sepuluh menit lebih awal dan jangan diutak-atik — memuat ulang tidak memajukan posisi antrean. Dan kalau kursi yang Anda mau sudah habis, ambil seksi sebelahnya daripada menyegarkan halaman: di venue 15.000 kursi, selisih dua blok bersebelahan lebih kecil daripada selisih antara dapat tiket dan tidak.</p>\n<p>Kalau halamannya hanya bahasa Korea dan ada yang tidak jelas, <strong>hotline wisata 1330</strong> gratis dan menjawab 24 jam dalam bahasa Inggris, Jepang, dan Tionghoa; mereka akan membaca pesan atau halaman bersama Anda. Itu lebih cepat daripada layar pembayaran yang kedaluwarsa.</p>\n{{CTA}}\n</section>\n"
+    }
   }
- }
 }
