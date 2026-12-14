@@ -28,7 +28,7 @@ Summary:
 
 FAQ:
 Q: Why is 25,000 이만 오천 and not 이십오천?
-A: Korean groups digits by four, so 만 is 10,000. A price is read as so many 만 plus what is left: 이(2)만 오천(5,000). 이십오천 is understood but nobody says it at a counter.
+A: Korean groups digits by four, so 만 is 10,000. A price is read as so many 만 plus what is left: 이(2)만 오천(5,000). 이십오천 is understood, but the counter says 이만 오천.
 Q: Sino-Korean or native numbers — which do shops use?
 A: Money, prices, phone numbers, dates and minutes use the Sino-Korean set: 일, 이, 삼. Native numbers (하나, 둘) come before a counter only — 한 개, 두 명, 세 시 — and stop being natural above 99.
 Q: The driver said 십오천 — is that 15,000?
