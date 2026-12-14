@@ -220,19 +220,53 @@ EMERGENCY_FOOTER_KO = "부탁드립니다. 감사합니다."
 
 # Pages whose facts were re-checked after the site-wide CHECKED date; used for
 # the sitemap lastmod so a new or revised page is not dated in the past.
-PAGE_UPDATED = {"emergency": "2026-12-12"}
+PAGE_UPDATED = {"emergency": "2026-12-12", "korean-numbers": "2026-12-14"}
+
+# ---------------------------------------------------------------- numbers
+# Prices a visitor meets first, read in the Sino-Korean numerals the counter
+# uses. Every amount is the same value its own tool quotes (subway fare, the
+# T-money card price, AREX, the Seoul taxi flag, Climate Card, the refund
+# minimum, the airport limousine), so the reading table cannot drift.
+# `ko` is the standard spoken form for that amount, checked syllable by
+# syllable against the unit table below.
+NUMBER_PRICES = [
+    {"won": 1_550, "key": "subway", "ko": "천오백오십 원"},
+    {"won": 3_000, "key": "tmoney", "ko": "삼천 원"},
+    {"won": 4_750, "key": "arex", "ko": "사천칠백오십 원"},
+    {"won": 4_800, "key": "taxi", "ko": "사천팔백 원"},
+    {"won": 5_000, "key": "climate1", "ko": "오천 원"},
+    {"won": 15_000, "key": "refund_min", "ko": "만 오천 원"},
+    {"won": 17_000, "key": "bus", "ko": "만 칠천 원"},
+    {"won": 20_000, "key": "climate7", "ko": "이만 원"},
+]
+# Unit words, largest last: Korean counts in fours, not threes, so 100,000 is
+# 십만 (ten 만) and 1,000,000 is 백만 (a hundred 만), never "one hundred thousand".
+NUMBER_UNITS = [
+    {"ko": "십", "rom": "sip", "won": 10},
+    {"ko": "백", "rom": "baek", "won": 100},
+    {"ko": "천", "rom": "cheon", "won": 1_000},
+    {"ko": "만", "rom": "man", "won": 10_000},
+    {"ko": "억", "rom": "eok", "won": 100_000_000},
+]
+# Native numerals, used before a counter (개 items, 명 people, 시 o'clock).
+# 1-4 and 20 swap their ending; 5 and up keep the plain form.
+NUMBER_COUNTING = [
+    {"n": 1, "ko": "한"}, {"n": 2, "ko": "두"}, {"n": 3, "ko": "세"},
+    {"n": 4, "ko": "네"}, {"n": 5, "ko": "다섯"}, {"n": 10, "ko": "열"},
+    {"n": 20, "ko": "스무"},
+]
 
 # ---------------------------------------------------------------- categories
-# Top-level menu is Tools · Courses · Guides. Inside Tools the eight tools are
+# Top-level menu is Tools · Courses · Guides. Inside Tools the ten tools are
 # grouped into five plain categories, each with the guides that belong to it.
 CATEGORIES = [
-    {"id": "money", "tools": ["tax-refund"], "guides": ["olive-young-tax-refund", "money-payments-korea"]},
+    {"id": "money", "tools": ["tax-refund", "korean-numbers"], "guides": ["olive-young-tax-refund", "money-payments-korea"]},
     {"id": "transit", "tools": ["transit-card", "airport-transfer"], "guides": ["climate-card-vs-tmoney"]},
     {"id": "daily", "tools": ["live-korea", "taxi-card"], "guides": ["google-maps-korea"]},
     {"id": "kpop", "tools": ["ticketing-clock", "concert-venues"], "guides": ["seoul-kpop-concert-survival"]},
     {"id": "food", "tools": ["diet-card", "emergency"], "guides": ["korea-essentials-1330"]},
 ]
-ALL_TOOLS = ["tax-refund", "transit-card", "airport-transfer", "taxi-card",
+ALL_TOOLS = ["tax-refund", "korean-numbers", "transit-card", "airport-transfer", "taxi-card",
              "live-korea", "ticketing-clock", "concert-venues", "diet-card", "emergency"]
 ALL_GUIDES = ["olive-young-tax-refund", "money-payments-korea", "climate-card-vs-tmoney",
               "google-maps-korea", "seoul-kpop-concert-survival", "korea-essentials-1330"]

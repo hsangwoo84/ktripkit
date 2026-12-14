@@ -272,12 +272,16 @@ def sources_html(lang: str, entry: dict) -> str:
     return (f'<section class="sources-block"><h2>{e(L("sources", lang))}</h2><ul>{items}</ul></section>')
 
 
-def tool_posts_html(lang: str, tool_slug: str, posts: list[dict] | None = None, limit: int = 3) -> str:
+def tool_posts_html(lang: str, tool_slug: str, posts: list[dict] | None = None, limit: int = 3,
+                    wrapper: bool = True) -> str:
     """Reverse of the article CTA: the posts that send readers to this tool.
 
     Tool pages had no way into the blog, so a visitor who just got a number out
     of a calculator could not read the reasoning behind it, and the articles got
     no internal links from the pages that already receive traffic.
+
+    `wrapper=False` returns just the list, for a page that already has a
+    "Related" section and would otherwise stack two link blocks on a phone.
     """
     copy = BLOG[lang]
     rows = [p for p in (posts if posts is not None else published())
@@ -287,12 +291,14 @@ def tool_posts_html(lang: str, tool_slug: str, posts: list[dict] | None = None, 
     items = "".join(
         f'<li><a href="{post_path(lang, p["slug"])}" data-tool-post="{p["slug"]}">'
         f'<b>{e(p["langs"][lang]["short"])}</b>'
-        f'<span>{e(p["langs"][lang]["summary"][0])}</span>'
         f'<span class="tool-blog-meta">{e(CATEGORIES[p["category"]][lang])}'
         f' · {read_minutes(p["langs"][lang])} {e(copy["read"])}</span></a></li>'
         for p in rows[:limit])
+    ul = f'<ul class="tool-blog-list">{items}</ul>'
+    if not wrapper:
+        return ul
     return (f'<section class="related tool-blog"><h2>{e(L("from_tool", lang))}</h2>'
-            f'<ul class="tool-blog-list">{items}</ul></section>')
+            f'{ul}</section>')
 
 
 def related_html(lang: str, slug: str, category: str, posts: list[dict]) -> str:

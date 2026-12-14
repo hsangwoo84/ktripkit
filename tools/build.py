@@ -32,6 +32,7 @@ from content.additions import ADD  # noqa: E402
 from content.additions_zh import ADD_ZH  # noqa: E402
 from content.newtools import NT  # noqa: E402
 from content.emergency_tool import EMG  # noqa: E402
+from content.numbers_tool import NUM  # noqa: E402
 from content.slim import SLIM  # noqa: E402
 from content.trim import TRIM  # noqa: E402
 import widgets  # noqa: E402
@@ -52,7 +53,7 @@ def deep_merge(base: dict, extra: dict) -> dict:
 
 
 ADD_ALL = {"en": ADD["en"], "ja": ADD["ja"], "zh-tw": ADD_ZH["zh-tw"], "zh-cn": ADD_ZH["zh-cn"], "ko": {}}
-CONTENT = {code: deep_merge(deep_merge(deep_merge(deep_merge(deep_merge(RAW[code], ADD_ALL[code]), NT[code]), EMG[code]), TRIM[code]), {"slim": SLIM[code]}) for code in RAW}
+CONTENT = {code: deep_merge(deep_merge(deep_merge(deep_merge(deep_merge(deep_merge(RAW[code], ADD_ALL[code]), NT[code]), EMG[code]), TRIM[code]), NUM[code]), {"slim": SLIM[code]}) for code in RAW}
 LANGS = [l[0] for l in data.LANGS]
 LANG_META = {l[0]: {"html": l[1], "native": l[2], "short": l[3], "og": l[4]} for l in data.LANGS}
 BASE = data.BASE_URL
@@ -79,6 +80,7 @@ TOOL_SCRIPT = {
     "taxi-card": "taxi-card.js",
     "live-korea": "live-korea.js",
     "emergency": "emergency.js",
+    "korean-numbers": "korean-numbers.js",
 }
 CHECKED = data.CHECKED
 NOW = datetime(2026, 12, 8, 9, 0, tzinfo=timezone(timedelta(hours=9)))
@@ -155,6 +157,7 @@ ICONS = {
     "map": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6.5v14L9 18l6 2.5 6-2.5v-14L15 6.5 9 4z"/><path d="M9 4v14"/><path d="M15 6.5v14"/></svg>',
     "phone": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h4l2 5-2.5 1.5a12 12 0 0 0 5 5L16 12l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2z"/></svg>',
     "shop": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>',
+    "cash": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6.5 9.5v.01"/><path d="M17.5 14.5v.01"/></svg>',
     "star": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.7l5.9-.8z"/></svg>',
 }
 # Bottom tab bar icons (24 px stroke glyphs, currentColor via CSS)
@@ -168,10 +171,12 @@ TAB_ICONS = {
 
 TOOL_ICON = {"ticketing-clock": "clock", "concert-venues": "pin", "diet-card": "fork",
              "tax-refund": "receipt", "transit-card": "bus", "airport-transfer": "plane",
-             "taxi-card": "taxi", "live-korea": "sun", "emergency": "phone"}
+             "taxi-card": "taxi", "live-korea": "sun", "emergency": "phone",
+             "korean-numbers": "cash"}
 TOOL_TINT = {"tax-refund": "blue", "transit-card": "green", "airport-transfer": "teal",
              "taxi-card": "amber", "live-korea": "orange", "ticketing-clock": "purple",
-             "concert-venues": "rose", "diet-card": "rose", "emergency": "rose"}
+             "concert-venues": "rose", "diet-card": "rose", "emergency": "rose",
+             "korean-numbers": "blue"}
 GUIDE_ICON = {"olive-young-tax-refund": "receipt", "money-payments-korea": "card",
               "climate-card-vs-tmoney": "bus", "google-maps-korea": "map",
               "seoul-kpop-concert-survival": "ticket", "korea-essentials-1330": "phone"}
@@ -183,6 +188,7 @@ TOOL_IMAGE = {
     "tax-refund": "tool-tax-refund", "transit-card": "tool-transit", "airport-transfer": "tool-airport",
     "taxi-card": "tool-taxi", "live-korea": "tool-live", "ticketing-clock": "tool-ticketing",
     "concert-venues": "tool-venues", "diet-card": "tool-diet", "emergency": "tool-emergency",
+    "korean-numbers": "tool-numbers",
 }
 COURSE_IMAGE = {"kpop": "course-kpop", "food": "course-food", "palace": "course-palace",
                 "shopping": "course-shopping"}
@@ -301,6 +307,18 @@ def source_list(C: dict, sources, checked: str | None = None) -> str:
 def related_block(C: dict, lang: str, slugs) -> str:
     cards = "".join(tool_card(C, lang, s) if s in TOOLS else guide_card(C, lang, s) for s in slugs if s in C["tools"] or s in C["guides"])
     return f'<section class="related"><h2>{e(C["common"]["related"])}</h2><div class="grid grid-2">{cards}</div></section>'
+
+
+def related_section(C: dict, lang: str, t: dict, slug: str) -> str:
+    """One "Related" block: the tools and guides beside this one, then the
+    posts that point here. Two stacked link blocks made every tool page carry
+    the same weight twice at the bottom.
+    """
+    cards = "".join(tool_card(C, lang, s) if s in TOOLS else guide_card(C, lang, s)
+                    for s in t["related"] if s in C["tools"] or s in C["guides"])
+    posts = blog.tool_posts_html(lang, slug, wrapper=False)
+    return (f'<section class="related"><h2>{e(C["common"]["related"])}</h2>'
+            f'<div class="grid grid-2">{cards}</div>{posts}</section>')
 
 
 def breadcrumb_ld(C: dict, lang: str, items) -> dict:
@@ -638,6 +656,7 @@ def tool_page(C: dict, lang: str, slug: str) -> str:
     how = "".join(f'<li><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b in t["how"])
     faq = "".join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in t["faq"])
     widget = widgets.build_widget(slug, C, lang)
+    extra = widgets.numbers_tables(C) if slug == "korean-numbers" else ""
     i18n = {"lang": lang, "common": {"share": C["common"]["share"], "copy": C["common"]["copy"],
                                      "copied": C["common"]["copied"], "share_copied": C["common"]["share_copied"]},
             "ui": ui}
@@ -651,6 +670,7 @@ def tool_page(C: dict, lang: str, slug: str) -> str:
     {tldr(C, t['summary'])}
   </header>
   <div class="tool-slot">{widget}</div>
+  {extra}
   <section class="prose">
     <h2>{e(C['common']['how_to'])}</h2>
     <ol class="steps">{how}</ol>
@@ -659,8 +679,7 @@ def tool_page(C: dict, lang: str, slug: str) -> str:
     <h2>{e(C['common']['faq'])}</h2>
     {faq}
   </section>
-  {related_block(C, lang, t['related'])}
-  {blog.tool_posts_html(lang, slug)}
+  {related_section(C, lang, t, slug)}
   {source_list(C, t['sources'], t.get('checked'))}
   <p class="disclaimer">{e(C['common']['disclaimer'])}</p>
 </div>
@@ -946,6 +965,7 @@ def write_llms():
               "- Google Maps has no walking or driving directions in Korea as of December 2026; use Naver Map.",
               "- Emergency: 119 fire and ambulance (24 h, interpreter on the call; web/app reports in English, Japanese or Chinese since 10 December 2026), 112 police, 1330 travel hotline (24 h in EN/JA/ZH), 1345 immigration contact centre (Mon-Fri 09:00-22:00).",
               "- Pharmacies: weekday hours about 09:00-19:00, most closed on Sunday; Seoul public late-night pharmacies stay open 22:00-01:00 (39 of them). Registered convenience stores sell 13 listed basics only.",
+              "- Korean prices are read in Sino-Korean numerals and count in 만 (10,000): 25,000원 is 이만 오천 원, and 150,000원 is 십오만 원.",
               "- Live rates and weather: exchange rate from open.er-api.com (daily), weather and PM2.5 from Open-Meteo, cached 15 minutes at the edge.",
               "", "## Contact", "Independent site. No accounts or newsletter."]
     (PUBLIC / "llms.txt").write_text("\n".join(lines) + "\n")
@@ -1059,6 +1079,7 @@ def write_sw():
             "/assets/js/app.js", "/assets/js/ticketing-clock.js", "/assets/js/concert-venues.js",
             "/assets/js/diet-card.js", "/assets/js/tax-refund.js", "/assets/js/transit-card.js",
             "/assets/js/taxi-card.js", "/assets/js/live-korea.js", "/assets/js/emergency.js",
+            "/assets/js/korean-numbers.js",
             "/assets/img/icon-192.png", "/assets/img/icon.svg", "/en/manifest.webmanifest"]
     version = hashlib.md5(("".join(sorted(core)) + CHECKED).encode()).hexdigest()[:10]
     js = f"""/* K-TripKit service worker — offline shell for the tools. */

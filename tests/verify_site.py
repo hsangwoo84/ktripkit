@@ -20,8 +20,8 @@ PUBLIC = ROOT / "public"
 BASE = "https://ktripkit.com"
 LANGS = ["en", "ja", "zh-tw", "zh-cn", "ko"]
 HTML_LANG = {"en": "en", "ja": "ja", "zh-tw": "zh-Hant", "zh-cn": "zh-Hans", "ko": "ko"}
-TOOLS = ["tax-refund", "transit-card", "airport-transfer", "taxi-card", "live-korea",
-         "ticketing-clock", "concert-venues", "diet-card", "emergency"]
+TOOLS = ["tax-refund", "korean-numbers", "transit-card", "airport-transfer", "taxi-card",
+         "live-korea", "ticketing-clock", "concert-venues", "diet-card", "emergency"]
 GUIDES = ["olive-young-tax-refund", "money-payments-korea", "climate-card-vs-tmoney",
           "google-maps-korea", "seoul-kpop-concert-survival", "korea-essentials-1330"]
 

@@ -16,6 +16,7 @@ from content.additions import ADD  # noqa: E402
 from content.additions_zh import ADD_ZH  # noqa: E402
 from content.newtools import NT  # noqa: E402
 from content.emergency_tool import EMG  # noqa: E402
+from content.numbers_tool import NUM  # noqa: E402
 from content.slim import SLIM  # noqa: E402
 from content.trim import TRIM  # noqa: E402
 
@@ -133,11 +134,11 @@ for c in data.COURSES:
 
 # ---------------------------------------------------------------- content parity
 MERGED = {
-    "en": deep_merge(deep_merge(deep_merge(deep_merge(en.C, ADD["en"]), NT["en"]), EMG["en"]), TRIM["en"]),
-    "ja": deep_merge(deep_merge(deep_merge(deep_merge(ja.C, ADD["ja"]), NT["ja"]), EMG["ja"]), TRIM["ja"]),
-    "zh-tw": deep_merge(deep_merge(deep_merge(deep_merge(zh_tw.C, ADD_ZH["zh-tw"]), NT["zh-tw"]), EMG["zh-tw"]), TRIM["zh-tw"]),
-    "zh-cn": deep_merge(deep_merge(deep_merge(deep_merge(zh_cn.C, ADD_ZH["zh-cn"]), NT["zh-cn"]), EMG["zh-cn"]), TRIM["zh-cn"]),
-    "ko": deep_merge(deep_merge(deep_merge(ko.C, NT["ko"]), EMG["ko"]), TRIM["ko"]),
+    "en": deep_merge(deep_merge(deep_merge(deep_merge(deep_merge(en.C, ADD["en"]), NT["en"]), EMG["en"]), TRIM["en"]), NUM["en"]),
+    "ja": deep_merge(deep_merge(deep_merge(deep_merge(deep_merge(ja.C, ADD["ja"]), NT["ja"]), EMG["ja"]), TRIM["ja"]), NUM["ja"]),
+    "zh-tw": deep_merge(deep_merge(deep_merge(deep_merge(deep_merge(zh_tw.C, ADD_ZH["zh-tw"]), NT["zh-tw"]), EMG["zh-tw"]), TRIM["zh-tw"]), NUM["zh-tw"]),
+    "zh-cn": deep_merge(deep_merge(deep_merge(deep_merge(deep_merge(zh_cn.C, ADD_ZH["zh-cn"]), NT["zh-cn"]), EMG["zh-cn"]), TRIM["zh-cn"]), NUM["zh-cn"]),
+    "ko": deep_merge(deep_merge(deep_merge(deep_merge(ko.C, NT["ko"]), EMG["ko"]), TRIM["ko"]), NUM["ko"]),
 }
 for _code, _merged in MERGED.items():
     _merged["slim"] = SLIM[_code]

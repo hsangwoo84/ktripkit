@@ -188,6 +188,9 @@ def main() -> int:
              "/en/tools/airport-transfer/", "/ja/tools/airport-transfer/", "/en/tools/taxi-card/",
              "/ko/tools/taxi-card/", "/en/tools/live-korea/", "/zh-tw/tools/live-korea/", "/en/courses/",
              "/en/tools/emergency/", "/ko/tools/emergency/",
+             "/en/tools/korean-numbers/", "/ko/tools/korean-numbers/",
+             "/ja/tools/korean-numbers/", "/zh-tw/tools/korean-numbers/",
+             "/zh-cn/tools/korean-numbers/",
              "/zh-tw/courses/", "/en/guides/", "/en/guides/seoul-kpop-concert-survival/",
              "/ja/guides/climate-card-vs-tmoney/", "/zh-cn/guides/google-maps-korea/",
              "/zh-tw/guides/olive-young-tax-refund/", "/en/guides/money-payments-korea/",
@@ -884,6 +887,37 @@ def main() -> int:
         page.wait_for_timeout(150)
         if page.is_visible("#dc-overlay"):
             fail("diet card overlay did not close on Escape")
+
+        # ---------- korean numbers: Sino-Korean reading, pieces, card, deep link
+        page.goto(f"http://127.0.0.1:{PORT}/en/tools/korean-numbers/", wait_until="networkidle")
+        for n, want in ((1550, "천오백오십 원"), (4800, "사천팔백 원"), (15000, "만 오천 원"),
+                        (21000, "이만 천 원"), (100000, "십만 원"), (1000000, "백만 원")):
+            page.fill("#num-amount", str(n))
+            page.wait_for_timeout(60)
+            got = page.inner_text("#num-ko").strip()
+            if got != want:
+                fail(f"numbers {n}: {got!r} (want {want!r})")
+        page.fill("#num-amount", "25000")
+        page.wait_for_timeout(80)
+        if "20,000" not in page.inner_text("#num-parts") or "5,000" not in page.inner_text("#num-parts"):
+            fail(f"numbers pieces {page.inner_text('#num-parts')!r}")
+        page.click("#num-show")
+        page.wait_for_timeout(200)
+        if page.is_hidden("#num-overlay"):
+            fail("numbers card did not open")
+        if page.inner_text("#num-card-ko").strip() != "이만 오천 원":
+            fail(f"numbers card Korean {page.inner_text('#num-card-ko')!r}")
+        if "25,000" not in page.inner_text("#num-card-num"):
+            fail(f"numbers card amount {page.inner_text('#num-card-num')!r}")
+        page.keyboard.press("Escape")
+        page.wait_for_timeout(150)
+        if page.is_visible("#num-overlay"):
+            fail("numbers card did not close on Escape")
+        page.goto(f"http://127.0.0.1:{PORT}/en/tools/korean-numbers/?n=4800", wait_until="networkidle")
+        page.wait_for_timeout(150)
+        if page.input_value("#num-amount") != "4,800" or page.inner_text("#num-ko").strip() != "사천팔백 원":
+            fail(f"numbers deep link {page.input_value('#num-amount')!r} / {page.inner_text('#num-ko')!r}")
+        page.screenshot(path=str(DOWN / "ktripkit-korean-numbers-2026-12-14.png"))
 
         # ---------- emergency: tel links, Korean card, hotel line
         page.goto(f"http://127.0.0.1:{PORT}/ja/tools/emergency/", wait_until="networkidle")

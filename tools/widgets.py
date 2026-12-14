@@ -268,6 +268,8 @@ def build_widget(slug: str, C: dict, lang: str) -> str:
         return taxi_card(C)
     if slug == "live-korea":
         return live_korea(C)
+    if slug == "korean-numbers":
+        return korean_numbers(C)
     raise KeyError(slug)
 
 
@@ -557,4 +559,87 @@ def live_korea(C: dict) -> str:
   </section>
 </div>
 <script type="application/json" id="live-data">{_j(payload)}</script>
+"""
+
+
+def korean_numbers(C: dict) -> str:
+    """Amount in, Korean out: the spoken form, its pieces, and a card.
+
+    The conversion lives in assets/js/korean-numbers.js so it runs offline; the widget
+    only carries the controls and the starting value. Korean readings follow
+    data.py's NUMBER_PRICES, which the table below reuses.
+    """
+    ui = C["tools"]["korean-numbers"]["ui"]
+    chips = "".join(
+        f'<button class="chip" type="button" data-amount="{n}">{n:,}</button>'
+        for n in (1_000, 4_800, 10_000, 15_000, 25_000, 50_000))
+    return f"""
+<div class="widget num" data-widget="numbers" id="tool-numbers">
+  <div class="wform">
+    <label class="field">
+      <span class="flabel">{escape(ui['amount'])}</span>
+      <input id="num-amount" type="text" inputmode="numeric" autocomplete="off"
+        maxlength="13" placeholder="25,000" value="25000" aria-describedby="num-hint">
+      <span class="tiny muted" id="num-hint">{escape(ui['amount_hint'])}</span>
+    </label>
+    <div class="chips num-chips">{chips}</div>
+  </div>
+  <div class="num-out" aria-live="polite">
+    <p class="flabel">{escape(ui['said'])}</p>
+    <p class="num-ko" id="num-ko">이만 오천 원</p>
+    <p class="num-parts" id="num-parts"></p>
+    <div class="btnrow btnrow-wrap">
+      <button class="btn btn-primary" type="button" id="num-show">{escape(ui['show'])}</button>
+      <button class="btn btn-ghost" type="button" id="num-speak">{escape(ui['speak'])}</button>
+      <button class="btn btn-ghost btn-sm" type="button" id="num-copy">{escape(ui['copy'])}</button>
+    </div>
+  </div>
+</div>
+<div class="card-overlay" id="num-overlay" hidden>
+  <div class="card-screen" role="dialog" aria-modal="true" aria-label="{escape(ui['card_title'])}">
+    <p class="card-kicker">{escape(ui['card_title'])}</p>
+    <p class="card-sub">이 금액이 맞나요?</p>
+    <p class="num-ko-xl" id="num-card-ko">이만 오천 원</p>
+    <p class="num-card-num" id="num-card-num">₩25,000</p>
+    <p class="card-foot">{escape(ui['card_foot'])}</p>
+    <div class="card-actions">
+      <button class="btn btn-light" type="button" id="num-close">{escape(ui['close'])}</button>
+      <button class="btn btn-light" type="button" id="num-card-speak">{escape(ui['speak'])}</button>
+      <button class="btn btn-light" type="button" id="num-card-copy">{escape(ui['copy'])}</button>
+    </div>
+  </div>
+</div>
+"""
+
+
+def numbers_tables(C: dict) -> str:
+    """Two reference tables under the widget, built from data.py so the Korean
+    can never disagree with the prices the other tools quote."""
+    t = C["tools"]["korean-numbers"]["tables"]
+    units = "".join(
+        f'<tr><td><b lang="ko">{escape(u["ko"])}</b></td><td class="num-cell">{u["won"]:,}</td>'
+        f'<td>{escape(u["rom"])}</td></tr>' for u in data.NUMBER_UNITS)
+    prices = "".join(
+        f'<tr><td>{escape(t["labels"][p["key"]])}</td>'
+        f'<td><b lang="ko">{escape(p["ko"])}</b></td><td class="num-cell">₩{p["won"]:,}</td></tr>'
+        for p in data.NUMBER_PRICES)
+    cols = t["units_cols"]
+    pcols = t["prices_cols"]
+    return f"""
+<section class="prose num-tables">
+  <h2>{escape(t['units_head'])}</h2>
+  <table class="num-table">
+    <caption class="sr-only">{escape(t['units_head'])}</caption>
+    <thead><tr><th scope="col">{escape(cols[0])}</th><th scope="col">{escape(cols[1])}</th><th scope="col">{escape(cols[2])}</th></tr></thead>
+    <tbody>{units}</tbody>
+  </table>
+  <h2>{escape(t['prices_head'])}</h2>
+  <table class="num-table">
+    <caption class="sr-only">{escape(t['prices_head'])}</caption>
+    <thead><tr><th scope="col">{escape(pcols[0])}</th><th scope="col">{escape(pcols[1])}</th><th scope="col">{escape(pcols[2])}</th></tr></thead>
+    <tbody>{prices}</tbody>
+  </table>
+  <h2>{escape(t['count_head'])}</h2>
+  <p>{escape(t['count_body'])}</p>
+</section>
 """

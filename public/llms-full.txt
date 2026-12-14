@@ -18,6 +18,24 @@ A: No. The minimum and the bracket apply per transaction. If you are buying seve
 Q: Do I need my passport?
 A: Yes, the physical passport. Instant refunds are reported to Korea Customs against your passport number.
 
+## Tool: Korean numbers & money
+Type any amount and see how the counter says it in Korean — 25,000 is 이만 오천 원 — with the unit words decoded, a card to hold up and Korean audio.
+
+Summary:
+- Koreans read prices in Sino-Korean numerals — 일, 이, 삼 — and never 하나, 둘.
+- 십 10, 백 100, 천 1,000, 만 10,000: 25,000 is 이만 오천, not 이십오천.
+- Big prices count in 만: 100,000 is 십만 and 1,000,000 is 백만.
+
+FAQ:
+Q: Why is 25,000 이만 오천 and not 이십오천?
+A: Korean groups digits by four, so 만 is 10,000. A price is read as so many 만 plus what is left: 이(2)만 오천(5,000). 이십오천 is understood but nobody says it at a counter.
+Q: Sino-Korean or native numbers — which do shops use?
+A: Money, prices, phone numbers, dates and minutes use the Sino-Korean set: 일, 이, 삼. Native numbers (하나, 둘) come before a counter only — 한 개, 두 명, 세 시 — and stop being natural above 99.
+Q: The driver said 십오천 — is that 15,000?
+A: Yes. Some people read 15,000 as 십오천 (ten thousand, five thousand) instead of 만 오천. Both are 15,000 won, so listen for 만 as the marker for 10,000.
+Q: Does it work without a signal?
+A: Everything is in the page: the conversion runs in your browser and the audio uses the Korean voice already on your phone. Opened once, it keeps working in a subway tunnel.
+
 ## Tool: Climate Card vs T-money
 Compare Seoul's 2026 Climate Card short-term pass with T-money for 1–7 days. Real fares, the 1 October 2026 scope change, card cost and airport trips included.
 

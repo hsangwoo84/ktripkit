@@ -162,6 +162,8 @@ img.card-icon { object-fit: cover; background: #fff; }
 .guide-card .card-icon { margin-bottom: 7px; }
 .guide-card .card-tag { font-size: 10.5px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--accent); }
 .guide-card .card-name { font-size: 16.5px; }
+/* the arrow sits in the corner, so a guide card is as tall as its text */
+.guide-card .card-go { position: absolute; top: 15px; right: 16px; margin: 0; }
 .why-item { padding: 18px; background: #fff; border: 1px solid var(--border); border-radius: var(--radius); }
 .why-item h3 { font-size: 15px; margin-bottom: 4px; }
 .why-item p { margin: 0; color: var(--muted); font-size: 13.5px; }
@@ -846,3 +848,20 @@ table.data tbody tr:hover { background: #fcfcfd; }
 .emg-overlay .card-foot { margin: 6px 0 0; }
 .more-row-emergency { border-color: rgba(212, 56, 44, .35) !important; }
 .more-row-emergency .more-ico { background: rgba(212, 56, 44, .1); color: var(--accent-ink); }
+
+/* korean numbers & money */
+.num-chips { margin-top: 2px; }
+.num-out { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--border); }
+.num-ko { margin: 6px 0 8px; font-size: clamp(1.9rem, 7vw, 2.7rem); font-weight: 800; line-height: 1.15; letter-spacing: -.02em; color: var(--ink); word-break: keep-all; }
+.num-ko.is-empty { font-size: 1rem; font-weight: 500; color: var(--muted); }
+.num-parts { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }
+.num-parts span { background: var(--alt); border: 1px solid var(--border); border-radius: 999px; padding: 4px 10px; font-size: 12.5px; color: var(--body); font-variant-numeric: tabular-nums; }
+.num-ko-xl { margin: 6px 0 0; font-size: clamp(2.4rem, 9vw, 3.6rem); font-weight: 800; line-height: 1.1; letter-spacing: -.02em; word-break: keep-all; }
+.num-card-num { margin: 6px 0 0; font-family: var(--mono); font-size: 1.05rem; color: rgba(255,255,255,.72); font-variant-numeric: tabular-nums; }
+.num-tables table { width: 100%; border-collapse: collapse; margin: 0 0 6px; font-size: 14.5px; }
+.num-tables th { text-align: left; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 700; padding: 0 0 8px; border-bottom: 1px solid var(--border-2); }
+.num-tables td { padding: 9px 0; border-bottom: 1px solid var(--border); vertical-align: top; }
+.num-tables td b { font-weight: 700; }
+.num-tables .num-cell { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--body); }
+@media (max-width: 420px) { .num-tables table { font-size: 13.5px; } .num-tables td, .num-tables th { padding-right: 8px; } }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }

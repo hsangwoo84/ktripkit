@@ -15,6 +15,7 @@ Checked: 2026-12-08
 
 ## Tools
 - [Tax refund calculator](https://ktripkit.com/en/tools/tax-refund/): Calculate the actual VAT refund for a Korean receipt using Global Tax Free's 2026 bracket table. Minimum ₩15,000, instant-refund limits, and the top-up that pays.
+- [Korean numbers & money](https://ktripkit.com/en/tools/korean-numbers/): Type any amount and see how the counter says it in Korean — 25,000 is 이만 오천 원 — with the unit words decoded, a card to hold up and Korean audio.
 - [Climate Card vs T-money](https://ktripkit.com/en/tools/transit-card/): Compare Seoul's 2026 Climate Card short-term pass with T-money for 1–7 days. Real fares, the 1 October 2026 scope change, card cost and airport trips included.
 - [Airport transfer](https://ktripkit.com/en/tools/airport-transfer/): Compare AREX train, airport limousine and taxi from Incheon T1/T2 or Gimpo to Myeongdong, Hongdae, Gangnam, Jamsil or Seoul Station — cost, time and last train.
 - [Taxi card & fare](https://ktripkit.com/en/tools/taxi-card/): Hand a taxi driver a full-screen Korean name and road address for 50 places in Seoul, Busan, Jeju and Incheon, and see the expected 2026 meter fare by distance and time of night.
@@ -82,6 +83,7 @@ Checked: 2026-12-08
 - Google Maps has no walking or driving directions in Korea as of December 2026; use Naver Map.
 - Emergency: 119 fire and ambulance (24 h, interpreter on the call; web/app reports in English, Japanese or Chinese since 10 December 2026), 112 police, 1330 travel hotline (24 h in EN/JA/ZH), 1345 immigration contact centre (Mon-Fri 09:00-22:00).
 - Pharmacies: weekday hours about 09:00-19:00, most closed on Sunday; Seoul public late-night pharmacies stay open 22:00-01:00 (39 of them). Registered convenience stores sell 13 listed basics only.
+- Korean prices are read in Sino-Korean numerals and count in 만 (10,000): 25,000원 is 이만 오천 원, and 150,000원 is 십오만 원.
 - Live rates and weather: exchange rate from open.er-api.com (daily), weather and PM2.5 from Open-Meteo, cached 15 minutes at the edge.
 
 ## Contact
