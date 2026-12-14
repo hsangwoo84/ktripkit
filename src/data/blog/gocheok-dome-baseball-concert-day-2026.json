@@ -1,0 +1,458 @@
+{
+ "slug": "gocheok-dome-baseball-concert-day-2026",
+ "category": "kpop",
+ "publish": "2026-12-14",
+ "updated": "2026-12-14",
+ "order": 89,
+ "cta": [
+  "concert-venues",
+  "taxi-card"
+ ],
+ "langs": {
+  "en": {
+   "short": "16,000 or 25,000 at one exit",
+   "kicker": "K-TripKit Blog · K-pop & shows",
+   "h1": "Gocheok Sky Dome: 16,000 on a baseball night, 25,000 on a concert night, one exit",
+   "lead": "One dome, one subway line, three minutes from exit 2 — and then an 80-minute spread in the last train depending on which way you go. What actually changes between the two kinds of night.",
+   "title": "Gocheok Sky Dome: one exit, two kinds of night",
+   "headline": "Same gate, 16,000 or 25,000 people behind you",
+   "description": "About 16,000 seats for baseball and 25,000 people for a concert, three minutes from Guil exit 2 on Line 1. Last trains 23:07–00:27 weekday and 23:10–00:19 weekend, and why express trains skip Guil. Checked 14 Dec 2026.",
+   "summary": [
+    "Gocheok Sky Dome is on Line 1 only: Guil station, exit 2, three minutes on foot. The operator lists about 16,000 seats for baseball and about 25,000 people for a cultural event.",
+    "The last train is not one number: on weekdays the published window runs 23:07–00:27 and at weekends 23:10–00:19, depending on direction — and express trains skip Guil entirely.",
+    "Walking 15 minutes to Gaebong often beats the queue at Guil; from the dome it is 35 minutes to Hongdae and 45 to Gangnam or Myeongdong, each with one transfer."
+   ],
+   "keywords": [
+    "gocheok sky dome how to get there",
+    "gocheok dome concert exit",
+    "guil station exit 2 gocheok",
+    "gocheok last train line 1",
+    "gocheok baseball kbo night"
+   ],
+   "cover_alt": "A dome stadium glowing over a low Seoul street at dusk, a crowd in winter coats walking toward a subway entrance, warm street lamps and a single overhead train line",
+   "figure_alt": "Bar chart of travel time from Gocheok Sky Dome: Hongdae 35 minutes, Gangnam 45, Myeongdong 45",
+   "figure_caption": "Travel time from the dome by subway, each route with one transfer; checked 14 Dec 2026.",
+   "figure": {
+    "unit": "min",
+    "bars": [
+     {
+      "label": "Hongdae",
+      "text": "35 min",
+      "value": 35,
+      "note": "1 transfer"
+     },
+     {
+      "label": "Gangnam",
+      "text": "45 min",
+      "value": 45,
+      "note": "1 transfer"
+     },
+     {
+      "label": "Myeongdong",
+      "text": "45 min",
+      "value": 45,
+      "note": "1 transfer"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "How do I get to Gocheok Sky Dome by subway?",
+     "Line 1 to Guil station, exit 2, then three minutes on foot. There is no second line at the dome, so every route ends on Line 1."
+    ],
+    [
+     "What time is the last train from Guil station?",
+     "On weekdays the published window is 23:07–00:27 and at weekends 23:10–00:19, depending on direction. Check the direction of your own last train before the show, not after."
+    ],
+    [
+     "Why does the time vary so much?",
+     "Line 1 runs several branches and directions from the same platform area. Express trains also skip Guil, so the last train you can actually board depends on where you are going."
+    ],
+    [
+     "Where can I leave a bag?",
+     "Guil, Gaebong and Guro stations have lockers. The dome's own lockers are unreliable on event days, so use the station before the show starts."
+    ],
+    [
+     "Is a taxi faster after a concert?",
+     "Often not at the dome itself: the Guil rank jams. Walking 15 minutes to Gaebong, or ordering a car to a side street, usually beats queueing. The meter starts at 4,800 won and adds 40% between 23:00 and 02:00."
+    ]
+   ],
+   "sources": [
+    [
+     "Seoul Facilities Corporation — Gocheok Sky Dome",
+     "https://www.sisul.or.kr/open_content/skydome/"
+    ],
+    [
+     "Seoul Metro — Line 1 timetable and fares",
+     "https://www.seoulmetro.co.kr/"
+    ],
+    [
+     "Korail — Line 1 sections and express stops",
+     "https://www.korail.com/"
+    ],
+    [
+     "Visit Seoul — Gocheok Sky Dome",
+     "https://korean.visitseoul.net/"
+    ]
+   ],
+   "body": "<section class=\"section prose\">\n<h2 id=\"short-answer\">The short answer</h2>\n<p>Gocheok Sky Dome has one station, one line and one useful exit: <strong>Guil, Line 1, exit 2</strong>, then <strong>3 minutes</strong> on foot. That does not change whether you are going to a baseball game or a concert.</p>\n<p>What changes is the number of people behind you. The operator lists about <strong>16,000 seats</strong> for baseball and about <strong>25,000 people</strong> for a cultural event — the same bowl, roughly <strong>9,000 more</strong> people on the way out.</p>\n<p>And what decides your night is the last train: not a single time, but a window from <strong>23:07 to 00:27</strong> on weekdays, depending on direction.</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"two-nights\">Two nights in the same bowl</h2>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>Gocheok Sky Dome by event type, operator figures, checked 14 Dec 2026</caption>\n<thead><tr><th scope=\"col\">Night</th><th scope=\"col\" class=\"num\">People</th><th scope=\"col\">What that means at exit 2</th></tr></thead>\n<tbody>\n<tr><td>Baseball</td><td class=\"num\">≈16,000</td><td>steady flow, families, the crowd thins in 20 minutes</td></tr>\n<tr><td>Concert</td><td class=\"num\">≈25,000</td><td>everyone leaves at the same second; exit 2 becomes a queue</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">Seat and attendance figures are the operator's (Seoul Facilities Corporation). The venue table on this site rounds the baseball capacity to ≈17,000 for the route comparison.</p>\n<p>A baseball crowd drifts out between the eighth inning and the final out, so by the time you reach the street the platform is busy but moving. A concert ends once. If the show finishes at 22:30, the first wave is still on the stairs at 22:50, and the train you wanted is the one they are on.</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"last-train\">The last train has a direction</h2>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>Last trains from Guil station, published window, checked 14 Dec 2026</caption>\n<thead><tr><th scope=\"col\">Day</th><th scope=\"col\">Last train window</th><th scope=\"col\">Why it is a window</th></tr></thead>\n<tbody>\n<tr><td>Weekday</td><td class=\"num\">23:07–00:27</td><td>different directions and branches</td></tr>\n<tr><td>Saturday, Sunday, holiday</td><td class=\"num\">23:10–00:19</td><td>same, on the weekend timetable</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">Values are the published last-train range for the station; the actual time depends on the line and direction you need. Express trains on Line 1 skip Guil, which is why a train that stops at the next station may not stop here.</p>\n<p>Read it as an 80-minute spread, not a single deadline. Someone heading one way can leave at 00:27; someone heading the other way has to be on the platform at 23:07. Before the show, look up your own direction and write the time down — after the encore is the wrong moment to be reading a timetable.</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"gaebong\">The 15-minute walk that skips the queue</h2>\n<p>When Guil jams, <strong>Gaebong</strong> is the release valve: about <strong>15 minutes</strong> on foot, also on Line 1, and served by express trains that skip Guil. The same walk also applies in reverse on the way in, if the platform at Guil is too crowded to board.</p>\n<p>Lockers belong to the stations, not the dome: use <strong>Guil, Gaebong or Guro</strong>. The dome's own lockers are unreliable on event days, and a bag is the one thing that will keep you in the crowd instead of ahead of it.</p>\n{{FIGURE}}\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"onward\">Where you can be, and when</h2>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>From Gocheok Sky Dome by subway, checked 14 Dec 2026</caption>\n<thead><tr><th scope=\"col\">Destination</th><th scope=\"col\" class=\"num\">Time</th><th scope=\"col\" class=\"num\">Transfers</th></tr></thead>\n<tbody>\n<tr><td>Hongdae</td><td class=\"num\">35 min</td><td class=\"num\">1</td></tr>\n<tr><td>Gangnam</td><td class=\"num\">45 min</td><td class=\"num\">1</td></tr>\n<tr><td>Myeongdong</td><td class=\"num\">45 min</td><td class=\"num\">1</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">Times are door-to-door estimates from the venue table used by the concert-venue tool, including the walk and one transfer. A concert that ends at 23:00 makes Myeongdong and Gangnam tight on a weekday and impossible on a weekend.</p>\n<p>That is the practical consequence of living on one line: three destinations that look similar on a map split into 35 and 45 minutes, and the difference decides whether you catch the last train or watch it leave.</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"taxi\">If you miss it</h2>\n<p>The taxi rank at Guil is the worst place to be after a sold-out show — the road in front of the station fills with cars and the queue does not move in step with it. Two better options: walk to Gaebong and call a car from there, or set the pickup point one block away from the dome.</p>\n<p>The meter starts at <strong>4,800 won</strong> for the first 1.6 km, and the <strong>40%</strong> night surcharge runs <strong>23:00–02:00</strong>, exactly the window a concert ends in. Budget for the surcharge rather than being surprised by it.</p>\n{{CTA}}\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"checklist\">Before the show</h2>\n<ol>\n<li>Check the direction and time of your own last train, not the station's earliest one.</li>\n<li>Leave the bag at Guil, Gaebong or Guro on the way in.</li>\n<li>If the show ends after 23:15 on a weekend, plan the Gaebong walk or a taxi from the start.</li>\n<li>Heading to Hongdae is 10 minutes shorter than Gangnam or Myeongdong — that gap is your buffer.</li>\n</ol>\n</section>"
+  },
+  "ja": {
+   "short": "1.6万人か2.5万人、出口は一つ",
+   "kicker": "K-TripKit ブログ · K-POP・公演",
+   "h1": "高尺スカイドーム：野球の夜は1万6千人、公演の夜は2万5千人、出口は同じ2番",
+   "lead": "ドームも地下鉄も1本、2番出口から3分。なのに終電は方向によって80分も幅があります。2種類の夜で何が変わるのか。",
+   "title": "高尺スカイドーム：出口は一つ、夜は二種類",
+   "headline": "同じ出口の後ろに1万6千人か2万5千人",
+   "description": "野球は約1万6千席、公演は約2万5千人。1号線クイル駅2番出口から3分。終電は平日23:07〜00:27、週末23:10〜00:19で、急行はクイルを通過します。2026年12月14日確認。",
+   "summary": [
+    "高尺スカイドームは1号線だけ。クイル駅2番出口から徒歩3分です。運営者は野球で約1万6千席、文化イベントで約2万5千人と案内しています。",
+    "終電は一つではありません。平日は23:07〜00:27、週末は23:10〜00:19と方向で幅があり、急行はクイルに止まりません。",
+    "カボン駅まで15分歩くとクイルの列を避けられます。ドームから弘大35分、江南・明洞45分で、いずれも乗り換え1回です。"
+   ],
+   "keywords": [
+    "高尺スカイドーム 行き方",
+    "コチョクドーム 公演 出口",
+    "クイル駅 2番出口 スカイドーム",
+    "高尺 終電 1号線",
+    "高尺 野球 ナイター"
+   ],
+   "cover_alt": "夕暮れのソウルの低い街並みの上に光るドーム球場、コート姿で地下鉄入口へ歩く人々、暖色の街灯と高架の線路",
+   "figure_alt": "高尺スカイドームからの所要時間の棒グラフ：弘大35分、江南45分、明洞45分",
+   "figure_caption": "ドームからの地下鉄所要時間。いずれも乗り換え1回（2026年12月14日確認）。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "弘大",
+      "text": "35分",
+      "value": 35,
+      "note": "乗換1"
+     },
+     {
+      "label": "江南",
+      "text": "45分",
+      "value": 45,
+      "note": "乗換1"
+     },
+     {
+      "label": "明洞",
+      "text": "45分",
+      "value": 45,
+      "note": "乗換1"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "高尺スカイドームへ地下鉄でどう行きますか？",
+     "1号線クイル駅の2番出口から徒歩3分です。ドームに2本目の路線はないので、どの経路も1号線で終わります。"
+    ],
+    [
+     "クイル駅の終電は何時ですか？",
+     "平日は23:07〜00:27、週末は23:10〜00:19と、方向によって幅があります。公演の後ではなく前に、自分の方向の終電を確認してください。"
+    ],
+    [
+     "なぜそんなに幅があるのですか？",
+     "1号線は同じ駅でも方面と支線が分かれます。急行はクイルを通過するため、実際に乗れる最後の列車は行き先で変わります。"
+    ],
+    [
+     "荷物はどこに預けられますか？",
+     "クイル・カボン・クロ駅にロッカーがあります。ドーム内のロッカーは催しの日に当てにならないので、開演前に駅で預けてください。"
+    ],
+    [
+     "公演後はタクシーが速いですか？",
+     "ドーム前はたいてい違います。クイルの乗り場は詰まります。カボンまで15分歩くか、一本裏の道で配車を呼ぶほうが早いことが多いです。初乗り4,800ウォン、23:00〜02:00は40%割増です。"
+    ]
+   ],
+   "sources": [
+    [
+     "ソウル施設公団 — 高尺スカイドーム",
+     "https://www.sisul.or.kr/open_content/skydome/"
+    ],
+    [
+     "ソウル交通公社 — 1号線の時刻表と運賃",
+     "https://www.seoulmetro.co.kr/"
+    ],
+    [
+     "Korail — 1号線の区間と急行停車駅",
+     "https://www.korail.com/"
+    ],
+    [
+     "Visit Seoul — 高尺スカイドーム",
+     "https://korean.visitseoul.net/"
+    ]
+   ],
+   "body": "<section class=\"section prose\">\n<h2 id=\"short-answer\">まず結論</h2>\n<p>高尺スカイドームの駅も路線も出口も一つです。<strong>1号線クイル駅、2番出口</strong>から<strong>3分</strong>。野球でも公演でも、この部分は変わりません。</p>\n<p>変わるのは後ろに並ぶ人の数です。運営者は野球で約<strong>1万6千席</strong>、文化イベントで約<strong>2万5千人</strong>と案内しています。同じ器で、帰りは<strong>9千人</strong>ほど多いということです。</p>\n<p>そして夜を決めるのは終電です。<strong>23:07から00:27</strong>まで、方向によって幅があります。</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"two-nights\">同じ器の二つの夜</h2>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>高尺スカイドームの催し別（運営者資料、2026年12月14日確認）</caption>\n<thead><tr><th scope=\"col\">夜</th><th scope=\"col\" class=\"num\">人数</th><th scope=\"col\">2番出口で起きること</th></tr></thead>\n<tbody>\n<tr><td>野球</td><td class=\"num\">約16,000</td><td>流れが続く。家族連れが多く、20分で引く</td></tr>\n<tr><td>公演</td><td class=\"num\">約25,000</td><td>全員が同じ瞬間に帰る。2番出口が列になる</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">席数・収容人数は運営者（ソウル施設公団）の公表値です。当サイトの会場表は経路比較のため野球の収容を約17,000と丸めています。</p>\n<p>野球は8回から最終回の間に少しずつ人が出るので、外に出るころにはホームは混んでいても動いています。公演は一度に終わります。22:30に終われば、22:50には最初の波が階段にいて、乗りたかった列車はその人たちの列車です。</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"last-train\">終電には方向がある</h2>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>クイル駅の終電（公表値の幅、2026年12月14日確認）</caption>\n<thead><tr><th scope=\"col\">曜日</th><th scope=\"col\">終電の幅</th><th scope=\"col\">幅がある理由</th></tr></thead>\n<tbody>\n<tr><td>平日</td><td class=\"num\">23:07 – 00:27</td><td>方面と支線が分かれる</td></tr>\n<tr><td>土日・祝日</td><td class=\"num\">23:10 – 00:19</td><td>同じ理由で、週末ダイヤ</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">値は駅の公表する終電の範囲で、実際の時刻は必要な路線と方向で変わります。1号線の急行はクイルを通過するため、次の駅に止まる列車がここには止まらないことがあります。</p>\n<p>締め切りではなく80分の幅として読んでください。ある方向なら00:27まで残り、逆方向なら23:07のホームにいなければなりません。開演前に自分の方向を調べて時刻をメモしておく。アンコールの後は、時刻表を読む時間ではありません。</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"gaebong\">列を避ける15分の徒歩</h2>\n<p>クイルが詰まったときの逃げ道が<strong>カボン</strong>です。徒歩約<strong>15分</strong>、同じ1号線で、クイルを通過する急行も止まります。行きにも使えます。クイルのホームが混みすぎて乗れないときです。</p>\n<p>ロッカーは駅のものです。<strong>クイル・カボン・クロ</strong>を使いましょう。ドーム内のロッカーは催しの日に当てにならず、荷物は人混みの前に出るのを妨げる唯一のものです。</p>\n{{FIGURE}}\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"onward\">どこに、いつ着けるか</h2>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>高尺スカイドームからの地下鉄（2026年12月14日確認）</caption>\n<thead><tr><th scope=\"col\">行き先</th><th scope=\"col\" class=\"num\">時間</th><th scope=\"col\" class=\"num\">乗換</th></tr></thead>\n<tbody>\n<tr><td>弘大</td><td class=\"num\">35分</td><td class=\"num\">1</td></tr>\n<tr><td>江南</td><td class=\"num\">45分</td><td class=\"num\">1</td></tr>\n<tr><td>明洞</td><td class=\"num\">45分</td><td class=\"num\">1</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">時間は会場ツールの表による徒歩・乗換込みの目安です。23:00に終わる公演なら、明洞と江南は平日でも厳しく、週末は無理です。</p>\n<p>1本の路線に生きる現実です。地図では同じに見える3か所が35分と45分に分かれ、その差が終電に乗れるかを見て送るかを決めます。</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"taxi\">乗れなかったら</h2>\n<p>完売公演の後のクイルの乗り場は最悪です。駅前の道が車で埋まり、列はそれに合わせて進みません。代わりは2つ。カボンまで歩いてそこで配車を呼ぶ、ドームから一本離れた場所を乗車地点にする。</p>\n<p>初乗りは1.6kmまで<strong>4,800ウォン</strong>、<strong>40%</strong>の深夜割増は<strong>23:00〜02:00</strong>。公演が終わる時間帯そのものです。驚くのではなく、最初から見込んでおきましょう。</p>\n{{CTA}}\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"checklist\">開演前に</h2>\n<ol>\n<li>駅のいちばん早い終電ではなく、自分の方向の終電を確認する。</li>\n<li>荷物は行きにクイル・カボン・クロで預ける。</li>\n<li>週末に23:15以降に終わるなら、最初からカボン徒歩かタクシーを計画する。</li>\n<li>弘大は江南・明洞より10分短い。その差が余裕になります。</li>\n</ol>\n</section>"
+  },
+  "zh-tw": {
+   "short": "1.6 萬或 2.5 萬人，同一個出口",
+   "kicker": "K-TripKit 部落格 · K-POP・演出",
+   "h1": "高尺天空巨蛋：棒球夜 1.6 萬人、演唱會夜 2.5 萬人，出口都是 2 號",
+   "lead": "一座巨蛋、一條地鐵線、2 號出口走 3 分鐘。但末班車依方向差了 80 分鐘。兩種夜晚到底差在哪裡。",
+   "title": "高尺天空巨蛋：一個出口，兩種夜晚",
+   "headline": "同一個出口，身後是 1.6 萬或 2.5 萬人",
+   "description": "棒球約 1.6 萬席、演出約 2.5 萬人，1 號線九一站 2 號出口走 3 分鐘。末班車平日 23:07–00:27、週末 23:10–00:19，急行列車不停九一。2026 年 12 月 14 日查核。",
+   "summary": [
+    "高尺天空巨蛋只有 1 號線：九一站 2 號出口走 3 分鐘。營運單位標示棒球約 1.6 萬席、文化活動約 2.5 萬人。",
+    "末班車不只一個時間：平日 23:07–00:27、週末 23:10–00:19，依方向而定，而急行列車完全不停九一。",
+    "走到梧柳站約 15 分鐘，常比在九一排隊快；從巨蛋到弘大 35 分鐘，江南、明洞各 45 分鐘，都是轉乘一次。"
+   ],
+   "keywords": [
+    "高尺天空巨蛋 怎麼去",
+    "高尺巨蛋 演唱會 出口",
+    "九一站 2 號出口 巨蛋",
+    "高尺 末班車 1 號線",
+    "高尺 棒球 夜間比賽"
+   ],
+   "cover_alt": "黃昏時分低矮首爾街區上方發光的巨蛋球場，穿大衣的人群走向地鐵入口，暖色路燈與高架鐵道",
+   "figure_alt": "從高尺天空巨蛋出發的時間長條圖：弘大 35 分、江南 45 分、明洞 45 分",
+   "figure_caption": "從巨蛋搭地鐵的時間，各路線皆轉乘一次（2026 年 12 月 14 日查核）。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "弘大",
+      "text": "35 分",
+      "value": 35,
+      "note": "轉乘 1"
+     },
+     {
+      "label": "江南",
+      "text": "45 分",
+      "value": 45,
+      "note": "轉乘 1"
+     },
+     {
+      "label": "明洞",
+      "text": "45 分",
+      "value": 45,
+      "note": "轉乘 1"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "高尺天空巨蛋怎麼搭地鐵去？",
+     "1 號線九一站 2 號出口，步行 3 分鐘。巨蛋沒有第二條線，所以每條路線最後都回到 1 號線。"
+    ],
+    [
+     "九一站的末班車幾點？",
+     "平日 23:07–00:27、週末 23:10–00:19，依方向不同。請在演出前查好自己方向的末班車，不是散場後才查。"
+    ],
+    [
+     "為什麼時間差這麼多？",
+     "1 號線在同一站有不同方向和支線，急行列車也不停九一，所以你真正能搭上的末班車取決於目的地。"
+    ],
+    [
+     "行李可以寄放在哪？",
+     "九一、梧柳、九老站有置物櫃。巨蛋內的置物櫃在活動日不可靠，開演前先在車站寄放。"
+    ],
+    [
+     "散場後計程車比較快嗎？",
+     "在巨蛋前通常不會，九一的排班點會塞住。走到梧柳，或在隔一條街叫車通常更快。起跳 4,800 韓元，23:00–02:00 加成 40%。"
+    ]
+   ],
+   "sources": [
+    [
+     "首爾設施公團 — 高尺天空巨蛋",
+     "https://www.sisul.or.kr/open_content/skydome/"
+    ],
+    [
+     "首爾交通公社 — 1 號線時刻表與票價",
+     "https://www.seoulmetro.co.kr/"
+    ],
+    [
+     "Korail — 1 號線區間與急行停靠站",
+     "https://www.korail.com/"
+    ],
+    [
+     "Visit Seoul — 高尺天空巨蛋",
+     "https://korean.visitseoul.net/"
+    ]
+   ],
+   "body": "<section class=\"section prose\">\n<h2 id=\"short-answer\">先說結論</h2>\n<p>高尺天空巨蛋的車站、路線、出口都只有一個：<strong>1 號線九一站，2 號出口</strong>，步行<strong>3 分鐘</strong>。這一點不論是棒球還是演唱會都一樣。</p>\n<p>變的是你後面的人數。營運單位標示棒球約<strong>1.6 萬席</strong>、文化活動約<strong>2.5 萬人</strong>。同一個碗，散場時多了大約<strong>9 千人</strong>。</p>\n<p>決定這一晚的是末班車，而且不是一個時間：平日從<strong>23:07 到 00:27</strong>，依方向而定。</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"two-nights\">同一個碗，兩種夜晚</h2>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>高尺天空巨蛋依活動類型（營運單位資料，2026 年 12 月 14 日查核）</caption>\n<thead><tr><th scope=\"col\">夜晚</th><th scope=\"col\" class=\"num\">人數</th><th scope=\"col\">2 號出口會發生什麼</th></tr></thead>\n<tbody>\n<tr><td>棒球</td><td class=\"num\">約 16,000</td><td>人潮陸續流出，家庭多，20 分鐘就散</td></tr>\n<tr><td>演唱會</td><td class=\"num\">約 25,000</td><td>所有人同一秒離場，2 號出口變成隊伍</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">席位與人數為營運單位（首爾設施公團）公告值。本站的場館表為路線比較，把棒球容量取整為約 17,000。</p>\n<p>棒球從八局到最後一個出局之間人會慢慢走，所以你走到街上時月台雖滿但還在動。演唱會一次結束：22:30 散場，22:50 第一波人還在樓梯上，而你想搭的那班車就是他們搭的那班。</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"last-train\">末班車有方向</h2>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>九一站末班車（公告區間，2026 年 12 月 14 日查核）</caption>\n<thead><tr><th scope=\"col\">日別</th><th scope=\"col\">末班車區間</th><th scope=\"col\">為什麼是區間</th></tr></thead>\n<tbody>\n<tr><td>平日</td><td class=\"num\">23:07 – 00:27</td><td>方向與支線不同</td></tr>\n<tr><td>週六日與假日</td><td class=\"num\">23:10 – 00:19</td><td>同樣原因，週末時刻表</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">數值是車站公告的末班車範圍，實際時刻取決於你要的路線與方向。1 號線急行不停九一，所以停下一站的車不一定停這裡。</p>\n<p>請當成 80 分鐘的區間，而不是一個截止時間。往一邊的人可以 00:27 走，往另一邊的人 23:07 就得在月台上。開演前查好自己的方向並記下來——安可之後不是讀時刻表的時候。</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"gaebong\">避開隊伍的 15 分鐘步行</h2>\n<p>九一塞住時的出口是<strong>梧柳</strong>：步行約 <strong>15 分鐘</strong>，同樣在 1 號線，而且急行列車會停。去程也能用——九一月台擠到上不去的時候。</p>\n<p>置物櫃屬於車站：用<strong>九一、梧柳、九老</strong>。巨蛋自己的置物櫃在活動日不可靠，而行李正是唯一會讓你留在人群裡、走不到前面的東西。</p>\n{{FIGURE}}\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"onward\">能到哪裡，幾點到</h2>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>從高尺天空巨蛋搭地鐵（2026 年 12 月 14 日查核）</caption>\n<thead><tr><th scope=\"col\">目的地</th><th scope=\"col\" class=\"num\">時間</th><th scope=\"col\" class=\"num\">轉乘</th></tr></thead>\n<tbody>\n<tr><td>弘大</td><td class=\"num\">35 分</td><td class=\"num\">1</td></tr>\n<tr><td>江南</td><td class=\"num\">45 分</td><td class=\"num\">1</td></tr>\n<tr><td>明洞</td><td class=\"num\">45 分</td><td class=\"num\">1</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">時間為場館工具表格的含步行、一次轉乘的估計。23:00 結束的演唱會，明洞與江南在平日很緊，週末則不可能。</p>\n<p>這就是住在單一路線上的現實：地圖上看起來相同的三個地方分成 35 分與 45 分，而這個差距決定你搭得上末班車，還是看著它走。</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"taxi\">沒搭上怎麼辦</h2>\n<p>完售演出後的九一計程車站是最糟的位置：站前道路塞滿車，隊伍卻不跟著前進。兩個替代方案：走到梧柳再叫車，或把上車點設在離巨蛋一條街的地方。</p>\n<p>起跳 <strong>4,800 韓元</strong>（1.6 公里），<strong>40%</strong> 夜間加成是 <strong>23:00–02:00</strong>，正好是演唱會結束的時間。把它算進預算，而不是被它嚇到。</p>\n{{CTA}}\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"checklist\">開演前</h2>\n<ol>\n<li>查自己方向的末班車，不是車站最早的那一班。</li>\n<li>去程就在九一、梧柳或九老寄放行李。</li>\n<li>週末若 23:15 之後才結束，一開始就規劃梧柳步行或計程車。</li>\n<li>弘大比江南、明洞少 10 分鐘，那 10 分鐘就是你的緩衝。</li>\n</ol>\n</section>"
+  },
+  "zh-cn": {
+   "short": "1.6 万或 2.5 万人，同一个出口",
+   "kicker": "K-TripKit 博客 · K-POP·演出",
+   "h1": "高尺天空巨蛋：棒球夜 1.6 万人、演唱会夜 2.5 万人，出口都是 2 号",
+   "lead": "一座巨蛋、一条地铁线、2 号出口走 3 分钟。但末班车按方向差了 80 分钟。两种夜晚到底差在哪里。",
+   "title": "高尺天空巨蛋：一个出口，两种夜晚",
+   "headline": "同一个出口，身后是 1.6 万或 2.5 万人",
+   "description": "棒球约 1.6 万席、演出约 2.5 万人，1 号线九一站 2 号出口走 3 分钟。末班车平日 23:07–00:27、周末 23:10–00:19，急行列车不停九一。2026 年 12 月 14 日核对。",
+   "summary": [
+    "高尺天空巨蛋只有 1 号线：九一站 2 号出口走 3 分钟。运营方标注棒球约 1.6 万席、文化活动约 2.5 万人。",
+    "末班车不止一个时间：平日 23:07–00:27、周末 23:10–00:19，按方向而定，而急行列车完全不停九一。",
+    "走到梧柳站约 15 分钟，常比在九一排队快；从巨蛋到弘大 35 分钟，江南、明洞各 45 分钟，都是换乘一次。"
+   ],
+   "keywords": [
+    "高尺天空巨蛋 怎么去",
+    "高尺巨蛋 演唱会 出口",
+    "九一站 2 号出口 巨蛋",
+    "高尺 末班车 1 号线",
+    "高尺 棒球 夜间比赛"
+   ],
+   "cover_alt": "黄昏时分低矮首尔街区上方发光的巨蛋球场，穿大衣的人群走向地铁入口，暖色路灯与高架铁道",
+   "figure_alt": "从高尺天空巨蛋出发的时间条形图：弘大 35 分、江南 45 分、明洞 45 分",
+   "figure_caption": "从巨蛋坐地铁的时间，各路线均换乘一次（2026 年 12 月 14 日核对）。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "弘大",
+      "text": "35 分",
+      "value": 35,
+      "note": "换乘 1"
+     },
+     {
+      "label": "江南",
+      "text": "45 分",
+      "value": 45,
+      "note": "换乘 1"
+     },
+     {
+      "label": "明洞",
+      "text": "45 分",
+      "value": 45,
+      "note": "换乘 1"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "高尺天空巨蛋怎么坐地铁去？",
+     "1 号线九一站 2 号出口，步行 3 分钟。巨蛋没有第二条线，所以每条路线最后都回到 1 号线。"
+    ],
+    [
+     "九一站的末班车几点？",
+     "平日 23:07–00:27、周末 23:10–00:19，按方向不同。请在演出前查好自己方向的末班车，不是散场后才查。"
+    ],
+    [
+     "为什么时间差这么多？",
+     "1 号线在同一站有不同方向和支线，急行列车也不停九一，所以你真正能赶上的末班车取决于目的地。"
+    ],
+    [
+     "行李可以寄存在哪？",
+     "九一、梧柳、九老站有储物柜。巨蛋内的储物柜在活动日不可靠，开演前先在车站寄存。"
+    ],
+    [
+     "散场后出租车更快吗？",
+     "在巨蛋前通常不会，九一的排队点会堵住。走到梧柳，或在隔一条街叫车通常更快。起步 4,800 韩元，23:00–02:00 加收 40%。"
+    ]
+   ],
+   "sources": [
+    [
+     "首尔设施公团 — 高尺天空巨蛋",
+     "https://www.sisul.or.kr/open_content/skydome/"
+    ],
+    [
+     "首尔交通公社 — 1 号线时刻表与票价",
+     "https://www.seoulmetro.co.kr/"
+    ],
+    [
+     "Korail — 1 号线区间与急行停靠站",
+     "https://www.korail.com/"
+    ],
+    [
+     "Visit Seoul — 高尺天空巨蛋",
+     "https://korean.visitseoul.net/"
+    ]
+   ],
+   "body": "<section class=\"section prose\">\n<h2 id=\"short-answer\">先说结论</h2>\n<p>高尺天空巨蛋的车站、路线、出口都只有一个：<strong>1 号线九一站，2 号出口</strong>，步行<strong>3 分钟</strong>。这一点不论棒球还是演唱会都一样。</p>\n<p>变的是你身后的人数。运营方标注棒球约<strong>1.6 万席</strong>、文化活动约<strong>2.5 万人</strong>。同一个碗，散场时多了大约<strong>9 千人</strong>。</p>\n<p>决定这一晚的是末班车，而且不是一个时间：平日从<strong>23:07 到 00:27</strong>，按方向而定。</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"two-nights\">同一个碗，两种夜晚</h2>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>高尺天空巨蛋按活动类型（运营方资料，2026 年 12 月 14 日核对）</caption>\n<thead><tr><th scope=\"col\">夜晚</th><th scope=\"col\" class=\"num\">人数</th><th scope=\"col\">2 号出口会发生什么</th></tr></thead>\n<tbody>\n<tr><td>棒球</td><td class=\"num\">约 16,000</td><td>人流陆续流出，家庭多，20 分钟就散</td></tr>\n<tr><td>演唱会</td><td class=\"num\">约 25,000</td><td>所有人同一秒离场，2 号出口变成队伍</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">席位与人数为运营方（首尔设施公团）公告值。本站的场馆表为路线比较，把棒球容量取整为约 17,000。</p>\n<p>棒球从八局到最后一个出局之间人会慢慢走，所以你走到街上时站台虽满但还在动。演唱会一次结束：22:30 散场，22:50 第一波人还在楼梯上，而你想坐的那班车就是他们坐的那班。</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"last-train\">末班车有方向</h2>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>九一站末班车（公告区间，2026 年 12 月 14 日核对）</caption>\n<thead><tr><th scope=\"col\">日别</th><th scope=\"col\">末班车区间</th><th scope=\"col\">为什么是区间</th></tr></thead>\n<tbody>\n<tr><td>平日</td><td class=\"num\">23:07 – 00:27</td><td>方向与支线不同</td></tr>\n<tr><td>周六日与假日</td><td class=\"num\">23:10 – 00:19</td><td>同样原因，周末时刻表</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">数值是车站公告的末班车范围，实际时刻取决于你要的路线与方向。1 号线急行不停九一，所以停下一站的车不一定停这里。</p>\n<p>请当成 80 分钟的区间，而不是一个截止时间。往一边的人可以 00:27 走，往另一边的人 23:07 就得在站台。开演前查好自己的方向并记下来——安可之后不是读时刻表的时候。</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"gaebong\">避开队伍的 15 分钟步行</h2>\n<p>九一堵住时的出口是<strong>梧柳</strong>：步行约 <strong>15 分钟</strong>，同样在 1 号线，而且急行列车会停。去程也能用——九一站台挤到上不去的时候。</p>\n<p>储物柜属于车站：用<strong>九一、梧柳、九老</strong>。巨蛋自己的储物柜在活动日不可靠，而行李正是唯一会让你留在人群里、走不到前面的东西。</p>\n{{FIGURE}}\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"onward\">能到哪里，几点到</h2>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>从高尺天空巨蛋坐地铁（2026 年 12 月 14 日核对）</caption>\n<thead><tr><th scope=\"col\">目的地</th><th scope=\"col\" class=\"num\">时间</th><th scope=\"col\" class=\"num\">换乘</th></tr></thead>\n<tbody>\n<tr><td>弘大</td><td class=\"num\">35 分</td><td class=\"num\">1</td></tr>\n<tr><td>江南</td><td class=\"num\">45 分</td><td class=\"num\">1</td></tr>\n<tr><td>明洞</td><td class=\"num\">45 分</td><td class=\"num\">1</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">时间为场馆工具表格的含步行、一次换乘的估计。23:00 结束的演唱会，明洞与江南在平日很紧，周末则不可能。</p>\n<p>这就是住在单一路线上的现实：地图上看起来相同的三个地方分成 35 分与 45 分，而这个差距决定你赶得上末班车，还是看着它走。</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"taxi\">没赶上的时候</h2>\n<p>售罄演出后的九一出租车点是最糟的位置：站前道路塞满车，队伍却不跟着前进。两个替代方案：走到梧柳再叫车，或把上车点设在离巨蛋一条街的地方。</p>\n<p>起步 <strong>4,800 韩元</strong>（1.6 公里），<strong>40%</strong> 夜间加收是 <strong>23:00–02:00</strong>，正好是演唱会结束的时间。把它算进预算，而不是被它吓到。</p>\n{{CTA}}\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"checklist\">开演前</h2>\n<ol>\n<li>查自己方向的末班车，不是车站最早的那一班。</li>\n<li>去程就在九一、梧柳或九老寄存行李。</li>\n<li>周末若 23:15 之后才结束，一开始就规划梧柳步行或出租车。</li>\n<li>弘大比江南、明洞少 10 分钟，那 10 分钟就是你的缓冲。</li>\n</ol>\n</section>"
+  },
+  "ko": {
+   "short": "1만6천 또는 2만5천, 출구는 하나",
+   "kicker": "K-TripKit 블로그 · K-POP·공연",
+   "h1": "고척스카이돔: 야구의 밤 1만6천, 공연의 밤 2만5천, 나오는 출구는 같다",
+   "lead": "돔도 노선도 하나, 2번 출구에서 3분. 그런데 막차는 방향에 따라 80분이 벌어집니다. 두 종류의 밤에서 실제로 달라지는 것.",
+   "title": "고척스카이돔: 출구는 하나, 밤은 두 가지",
+   "headline": "같은 출구 뒤에 1만6천 명, 아니면 2만5천 명",
+   "description": "야구 약 1만6천 석, 공연 약 2만5천 명. 1호선 구일역 2번 출구에서 3분. 막차는 평일 23:07~00:27, 주말 23:10~00:19이고 급행은 구일을 지나칩니다. 2026년 12월 14일 확인.",
+   "summary": [
+    "고척스카이돔은 1호선 하나입니다. 구일역 2번 출구에서 도보 3분. 운영기관은 야구 약 1만6천 석, 문화행사 약 2만5천 명으로 안내합니다.",
+    "막차는 하나의 시각이 아닙니다. 평일 23:07~00:27, 주말 23:10~00:19로 방향에 따라 갈리고, 급행열차는 구일역에 서지 않습니다.",
+    "개봉역까지 15분 걸으면 구일의 줄을 피할 수 있습니다. 돔에서 홍대 35분, 강남·명동 45분이고 모두 환승 한 번입니다."
+   ],
+   "keywords": [
+    "고척스카이돔 가는법",
+    "고척돔 공연 출구",
+    "구일역 2번 출구 고척",
+    "고척 막차 1호선",
+    "고척 야구 나이트"
+   ],
+   "cover_alt": "해질 무렵 낮은 서울 골목 위로 빛나는 돔 경기장, 코트를 입은 인파가 지하철 입구로 걷는 모습, 따뜻한 가로등과 고가 철로",
+   "figure_alt": "고척스카이돔에서 걸리는 시간 막대 차트: 홍대 35분, 강남 45분, 명동 45분",
+   "figure_caption": "돔에서 지하철로 가는 시간. 세 경로 모두 환승 한 번(2026년 12월 14일 확인).",
+   "figure": {
+    "unit": "분",
+    "bars": [
+     {
+      "label": "홍대",
+      "text": "35분",
+      "value": 35,
+      "note": "환승 1"
+     },
+     {
+      "label": "강남",
+      "text": "45분",
+      "value": 45,
+      "note": "환승 1"
+     },
+     {
+      "label": "명동",
+      "text": "45분",
+      "value": 45,
+      "note": "환승 1"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "고척스카이돔에 지하철로 어떻게 가나요?",
+     "1호선 구일역 2번 출구에서 도보 3분입니다. 돔에 두 번째 노선이 없어서 어떤 경로든 1호선으로 끝납니다."
+    ],
+    [
+     "구일역 막차는 몇 시인가요?",
+     "평일 23:07~00:27, 주말 23:10~00:19로 방향에 따라 다릅니다. 공연이 끝난 뒤가 아니라 시작 전에 자기 방향 막차를 확인하세요."
+    ],
+    [
+     "왜 시간 차가 이렇게 큰가요?",
+     "1호선은 같은 역에서도 방면과 지선이 갈립니다. 급행은 구일을 지나치므로 실제로 탈 수 있는 마지막 열차는 목적지에 따라 달라집니다."
+    ],
+    [
+     "짐은 어디에 맡기나요?",
+     "구일·개봉·구로역에 물품보관함이 있습니다. 돔 안 보관함은 행사 날 믿기 어려우니 공연 전에 역에서 맡기세요."
+    ],
+    [
+     "공연 끝나고 택시가 빠른가요?",
+     "돔 앞에서는 대개 아닙니다. 구일 승강장은 막힙니다. 개봉까지 15분 걸어가거나 한 블록 옆에서 호출하는 편이 빠릅니다. 기본 4,800원, 23:00~02:00은 40% 할증입니다."
+    ]
+   ],
+   "sources": [
+    [
+     "서울시설공단 — 고척스카이돔",
+     "https://www.sisul.or.kr/open_content/skydome/"
+    ],
+    [
+     "서울교통공사 — 1호선 시각표와 운임",
+     "https://www.seoulmetro.co.kr/"
+    ],
+    [
+     "Korail — 1호선 구간과 급행 정차역",
+     "https://www.korail.com/"
+    ],
+    [
+     "Visit Seoul — 고척스카이돔",
+     "https://korean.visitseoul.net/"
+    ]
+   ],
+   "body": "<section class=\"section prose\">\n<h2 id=\"short-answer\">먼저 결론</h2>\n<p>고척스카이돔은 역도 노선도 출구도 하나입니다. <strong>1호선 구일역, 2번 출구</strong>에서 <strong>3분</strong>. 야구든 공연이든 이 부분은 같습니다.</p>\n<p>달라지는 것은 등 뒤의 사람 수입니다. 운영기관은 야구 약 <strong>1만6천 석</strong>, 문화행사 약 <strong>2만5천 명</strong>으로 안내합니다. 같은 그릇인데 나올 때 <strong>9천 명</strong>쯤이 더 붙는 셈입니다.</p>\n<p>그리고 밤을 가르는 것은 막차입니다. 하나의 시각이 아니라 <strong>23:07에서 00:27</strong>까지, 방향에 따라 벌어집니다.</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"two-nights\">같은 그릇의 두 밤</h2>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>고척스카이돔 행사 유형별(운영기관 자료, 2026년 12월 14일 확인)</caption>\n<thead><tr><th scope=\"col\">밤</th><th scope=\"col\" class=\"num\">인원</th><th scope=\"col\">2번 출구에서 벌어지는 일</th></tr></thead>\n<tbody>\n<tr><td>야구</td><td class=\"num\">약 16,000</td><td>흐름이 이어진다. 가족 단위가 많고 20분이면 빠진다</td></tr>\n<tr><td>공연</td><td class=\"num\">약 25,000</td><td>모두가 같은 순간에 나온다. 2번 출구가 줄이 된다</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">좌석·수용 인원은 운영기관(서울시설공단) 공표값입니다. 이 사이트의 공연장 표는 경로 비교를 위해 야구 수용을 약 17,000으로 반올림합니다.</p>\n<p>야구는 8회부터 마지막 아웃까지 사람이 조금씩 빠지므로, 거리로 나설 때 승강장은 붐비지만 움직입니다. 공연은 한 번에 끝납니다. 22:30에 끝나면 22:50에도 첫 물결이 계단에 있고, 타려던 열차가 그들이 타는 열차입니다.</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"last-train\">막차에는 방향이 있다</h2>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>구일역 막차(공표 구간, 2026년 12월 14일 확인)</caption>\n<thead><tr><th scope=\"col\">요일</th><th scope=\"col\">막차 구간</th><th scope=\"col\">구간인 이유</th></tr></thead>\n<tbody>\n<tr><td>평일</td><td class=\"num\">23:07 – 00:27</td><td>방면과 지선이 갈린다</td></tr>\n<tr><td>토·일·공휴일</td><td class=\"num\">23:10 – 00:19</td><td>같은 이유, 주말 시각표</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">값은 역의 공표 막차 범위이고, 실제 시각은 필요한 노선과 방향에 따라 다릅니다. 1호선 급행은 구일을 지나치므로 옆 역에 서는 열차가 여기에는 서지 않을 수 있습니다.</p>\n<p>마감이 아니라 80분의 폭으로 읽으세요. 한쪽 방향은 00:27까지 남고, 반대 방향은 23:07에 승강장에 있어야 합니다. 공연 전에 자기 방향을 확인해 시각을 적어 두세요. 앙코르가 끝난 뒤는 시각표를 읽을 때가 아닙니다.</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"gaebong\">줄을 피하는 15분 걷기</h2>\n<p>구일이 막힐 때의 배출구는 <strong>개봉</strong>입니다. 도보 약 <strong>15분</strong>, 같은 1호선이고 급행열차도 섭니다. 들어올 때도 씁니다. 구일 승강장이 너무 붐벼 타지 못할 때입니다.</p>\n<p>물품보관함은 역의 것입니다. <strong>구일·개봉·구로</strong>를 쓰세요. 돔 안 보관함은 행사 날 믿기 어렵고, 짐은 사람들 앞으로 나가는 것을 막는 유일한 물건입니다.</p>\n{{FIGURE}}\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"onward\">어디까지, 몇 시에</h2>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>고척스카이돔에서 지하철로(2026년 12월 14일 확인)</caption>\n<thead><tr><th scope=\"col\">목적지</th><th scope=\"col\" class=\"num\">시간</th><th scope=\"col\" class=\"num\">환승</th></tr></thead>\n<tbody>\n<tr><td>홍대</td><td class=\"num\">35분</td><td class=\"num\">1</td></tr>\n<tr><td>강남</td><td class=\"num\">45분</td><td class=\"num\">1</td></tr>\n<tr><td>명동</td><td class=\"num\">45분</td><td class=\"num\">1</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">시간은 공연장 도구의 표에 따른 도보·환승 포함 추정입니다. 23:00에 끝나는 공연이면 명동과 강남은 평일에도 빠듯하고 주말에는 불가능합니다.</p>\n<p>노선 하나에 사는 현실입니다. 지도에서 비슷해 보이는 세 곳이 35분과 45분으로 갈리고, 그 차이가 막차를 타느냐 보내느냐를 정합니다.</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"taxi\">놓쳤을 때</h2>\n<p>매진 공연 뒤 구일 택시 승강장은 최악의 자리입니다. 역 앞 도로가 차로 차는데 줄은 그만큼 빠지지 않습니다. 대안은 둘입니다. 개봉까지 걸어가 거기서 차를 부르거나, 승차 지점을 돔에서 한 블록 떨어진 곳으로 잡는 것.</p>\n<p>기본요금은 1.6km까지 <strong>4,800원</strong>, <strong>40%</strong> 심야 할증은 <strong>23:00~02:00</strong>입니다. 공연이 끝나는 시간대 그대로입니다. 놀라지 말고 처음부터 계산에 넣으세요.</p>\n{{CTA}}\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"checklist\">공연 전에</h2>\n<ol>\n<li>역의 가장 이른 막차가 아니라 내 방향 막차를 확인하세요.</li>\n<li>짐은 들어갈 때 구일·개봉·구로에 맡기세요.</li>\n<li>주말에 23:15 이후 끝난다면 처음부터 개봉 도보나 택시를 계획하세요.</li>\n<li>홍대는 강남·명동보다 10분 짧습니다. 그 10분이 여유입니다.</li>\n</ol>\n</section>"
+  }
+ }
+}

@@ -606,6 +606,54 @@ for _v in (data.SUBWAY_FARE, 3 * data.SUBWAY_FARE,
 check(f"{PRICES['coffee']:,}" in EVENING, "evening post: coffee price drifted")
 check(f"{data.TAXI_CITIES['seoul']['base']:,}" in EVENING, "evening post: taxi base drifted")
 
+# Airport to Seoul Station: fares, journey time and last trains come from data.py.
+STATION = POSTS["incheon-airport-to-seoul-station-2026"]["langs"]["en"]["body"]
+for _v in (data.AREX_T1_SEOUL, data.AREX_T2_SEOUL, data.AREX_EXPRESS,
+           data.SUBWAY_FARE):
+    check(f"{_v:,}" in STATION, f"station post: fare {_v:,} missing")
+for _t in (data.AREX_LAST["T1"], data.AREX_LAST["T2"], data.AREX_EXPRESS_LAST):
+    check(_t in STATION, f"station post: last train {_t} drifted")
+_SEOUL_STN = {a["id"]: a for a in data.AIRPORT_AREAS}["seoul-station"]
+check(f"{_SEOUL_STN['arex_min']} minutes" in STATION,
+      f"station post: {_SEOUL_STN['arex_min']}-minute AREX time drifted")
+check(f"{_SEOUL_STN['taxi'][0]:,}" in STATION and f"{_SEOUL_STN['taxi'][1]:,}" in STATION,
+      "station post: the taxi range drifted")
+check(f"{4 * data.AREX_T1_SEOUL:,}" in STATION, "station post: four-ticket total drifted")
+
+# Gocheok: station, walk, last-train windows and route times come from VENUES.
+GOCHEOK_POST = POSTS["gocheok-dome-baseball-concert-day-2026"]["langs"]["en"]["body"]
+_G = V["gocheok"]
+for _t in (_G["last_wd"], _G["last_we"]):
+    check(_t in GOCHEOK_POST, f"gocheok post: last-train window {_t} drifted")
+check(f"{_G['walk']} minutes" in GOCHEOK_POST, "gocheok post: walk time drifted")
+for _area, (_mins, _x) in _G["routes"].items():
+    check(f"{_mins} min" in GOCHEOK_POST, f"gocheok post: {_area} route time drifted")
+check(_G["last_wd"] == "23:07–00:27" and _G["last_we"] == "23:10–00:19",
+      "gocheok post: the windows the article calls 80 minutes changed")
+check("16,000" in GOCHEOK_POST and "25,000" in GOCHEOK_POST,
+      "gocheok post: operator attendance figures missing")
+
+# Diet card: the article counts the sentences in data.DIET_ITEMS.
+VEGAN = POSTS["korea-vegan-restaurant-card-phrases-2026"]["langs"]["en"]["body"]
+check(len(data.DIET_ITEMS) == 12, f"vegan post: card now has {len(data.DIET_ITEMS)} lines, article says 12")
+check("12" in VEGAN, "vegan post: the sentence count drifted")
+for _key, _want in (("allergy", 5), ("diet", 5)):
+    _groups = {"allergy": {"shellfish", "peanut", "dairy", "egg", "gluten"},
+               "diet": {"pork", "beef", "vegan", "halal", "nofish"}}[_key]
+    check(_groups <= {i["key"] for i in data.DIET_ITEMS}, f"vegan post: {_key} keys went missing")
+    check(_want == len(_groups), f"vegan post: {_key} group count changed")
+
+# Four-day course: minutes and fares come from data.COURSES and data.py.
+FOURDAY = POSTS["seoul-4-day-first-itinerary-2026"]["langs"]["en"]["body"]
+_FOUR = {c["id"]: c for c in data.COURSES}["seoul-4day-first"]
+for _s in _FOUR["stops"]:
+    check(f"{_s[4]}" in FOURDAY, f"four-day post: {_s[4]}-minute day missing")
+check(sum(s[4] for s in _FOUR["stops"]) == 960, "four-day post: the days no longer add up to 960")
+check("960 minutes" in FOURDAY, "four-day post: the total drifted")
+for _v in (data.SUBWAY_FARE, 2 * data.SUBWAY_FARE, 8 * data.SUBWAY_FARE,
+           4 * (2 * data.SUBWAY_FARE + PRICES["coffee"] + PRICES["convenience_lunch"])):
+    check(f"{_v:,}" in FOURDAY, f"four-day post: figure {_v:,} missing")
+
 # the hub must feature exactly one post
 check(sum(1 for p in POSTS.values() if p.get("featured")) == 1,
       "blog: more than one featured post")

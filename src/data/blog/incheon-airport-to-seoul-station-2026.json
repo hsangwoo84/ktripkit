@@ -1,0 +1,523 @@
+{
+ "slug": "incheon-airport-to-seoul-station-2026",
+ "category": "transit",
+ "publish": "2026-12-14",
+ "updated": "2026-12-14",
+ "order": 88,
+ "cta": [
+  "airport-transfer",
+  "taxi-card"
+ ],
+ "langs": {
+  "en": {
+   "short": "4,750 or 13,000 to Seoul Station",
+   "kicker": "K-TripKit Blog · Airport & transit",
+   "h1": "Incheon Airport to Seoul Station: 4,750 won in 59 minutes, or 13,000 in 43",
+   "lead": "Two trains leave the same airport for the same station, and the gap between them is 8,250 won and 16 minutes. Which one to take, when the last one goes, and what is waiting when you arrive.",
+   "title": "Incheon Airport to Seoul Station: 4,750 won, 59 minutes",
+   "headline": "Two trains, one station, 8,250 won apart",
+   "description": "The all-stop AREX is 4,750 won from T1 and 59 minutes to Seoul Station; the non-stop express is 13,000 won and 43 minutes. Last trains 23:38, 23:32 and 22:48, taxi 65,000–75,000. Checked 14 Dec 2026.",
+   "summary": [
+    "Two trains run to Seoul Station: the all-stop at 4,750 won from T1 (5,350 from T2) in 59 minutes, and the non-stop express at 13,000 won in 43 minutes.",
+    "The last all-stop leaves T1 at 23:38 and T2 at 23:32, while the last express goes at 22:48 — an evening landing usually means the cheaper train.",
+    "Seoul Station puts you on Line 1, Line 4 and the KTX to Busan; any onward subway ride inside 10 km costs another 1,550 won, and a taxi from the airport is 65,000–75,000 won."
+   ],
+   "keywords": [
+    "incheon airport to seoul station",
+    "arex express vs all stop",
+    "seoul station airport train fare",
+    "last train incheon airport seoul",
+    "incheon airport taxi to seoul price"
+   ],
+   "cover_alt": "An evening train platform under Incheon Airport, a traveller with a suitcase watching a warm-lit Korean railway departure board, city lights beyond the glass",
+   "figure_alt": "Bar chart of the cost to reach Seoul Station: all-stop 4,750 from T1, 5,350 from T2, express 13,000, four people all-stop 19,000, taxi 65,000",
+   "figure_caption": "Cost to Seoul Station by mode, per person except the four-person row and the taxi; checked 14 Dec 2026.",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "All-stop T1",
+      "text": "₩4,750",
+      "value": 4750,
+      "note": "59 min"
+     },
+     {
+      "label": "All-stop T2",
+      "text": "₩5,350",
+      "value": 5350,
+      "note": "59 min"
+     },
+     {
+      "label": "Express",
+      "text": "₩13,000",
+      "value": 13000,
+      "note": "43 min"
+     },
+     {
+      "label": "4 people, all-stop",
+      "text": "₩19,000",
+      "value": 19000,
+      "note": "4 tickets"
+     },
+     {
+      "label": "Taxi",
+      "text": "₩65,000+",
+      "value": 65000,
+      "note": "60 min",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "How much is the train from Incheon Airport to Seoul Station?",
+     "4,750 won from Terminal 1 and 5,350 won from Terminal 2 on the all-stop train, paid with a transit card. The non-stop express is 13,000 won."
+    ],
+    [
+     "How long does it take?",
+     "59 minutes to Seoul Station on the all-stop. The express takes 43 minutes from Terminal 1 and 51 minutes from Terminal 2."
+    ],
+    [
+     "What time is the last train?",
+     "The last all-stop toward Seoul leaves Terminal 1 at 23:38 and Terminal 2 at 23:32. The last express leaves at 22:48, so after that the choice is the all-stop or a taxi."
+    ],
+    [
+     "Is the express worth 8,250 won more?",
+     "It buys 16 minutes and a guaranteed seat. Worth it if you have a fixed check-in or a connection at Seoul Station; the all-stop is the better buy for a normal arrival."
+    ],
+    [
+     "Can I use a T-money card on the express?",
+     "No. The express needs its own ticket, bought at the counter or online. T-money works on the all-stop and on every subway ride after Seoul Station."
+    ]
+   ],
+   "sources": [
+    [
+     "AREX — express train: journey time and fare",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Visit Seoul — Incheon Airport to downtown",
+     "https://korean.visitseoul.net/airport-to-seoul"
+    ],
+    [
+     "Seoul Metro — fares and transfer rules",
+     "https://www.seoulmetro.co.kr/"
+    ],
+    [
+     "Korail — Seoul Station trains",
+     "https://www.korail.com/"
+    ]
+   ],
+   "body": "<section class=\"section prose\">\n<h2 id=\"short-answer\">The short answer</h2>\n<p>One station, two trains, and a gap of <strong>8,250 won</strong> between them. The all-stop train costs <strong>4,750 won</strong> from Terminal 1 and <strong>5,350 won</strong> from Terminal 2, and takes <strong>59 minutes</strong> to Seoul Station. The non-stop express costs <strong>13,000 won</strong> and takes <strong>43 minutes</strong> from Terminal 1, <strong>51 minutes</strong> from Terminal 2.</p>\n<p>Both end at the same place: Seoul Station, under the KTX hall, on Line 1 and Line 4. So the decision is not about where you arrive but what the extra 8,250 won buys you: 16 minutes and a seat you do not have to fight for.</p>\n<p>If you are four people with luggage, the sums stay on the all-stop side: four tickets are <strong>19,000 won</strong> against <strong>65,000–75,000 won</strong> for a taxi. The taxi buys a door and 60 minutes of your own, not a cheaper ride.</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"two-trains\">The two trains, side by side</h2>\n<p>They share the track and the station but almost nothing else — not the ticket, not the stops, not the seat.</p>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>All-stop and express to Seoul Station, checked 14 Dec 2026</caption>\n<thead><tr><th scope=\"col\"></th><th scope=\"col\">All-stop</th><th scope=\"col\">Express</th></tr></thead>\n<tbody>\n<tr><td>Fare from Terminal 1</td><td class=\"num\">₩4,750</td><td class=\"num\">₩13,000</td></tr>\n<tr><td>Fare from Terminal 2</td><td class=\"num\">₩5,350</td><td class=\"num\">₩13,000</td></tr>\n<tr><td>Journey to Seoul Station</td><td class=\"num\">59 min</td><td class=\"num\">43 min (T1) · 51 min (T2)</td></tr>\n<tr><td>Stops</td><td>Gimpo Airport, DMC, Hongdae, Gongdeok and more</td><td>none</td></tr>\n<tr><td>Seat</td><td>free seating, like the subway</td><td>assigned seat</td></tr>\n<tr><td>Ticket</td><td>transit card or ticket machine at the gate</td><td>separate ticket, counter or online</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">Fares and journey times are the operator's published values; the express fare is the adult fare. Boarding the express without its own ticket is not possible, so the 13,000 won is the price of the whole option, not a surcharge.</p>\n<p>The all-stop is also the more useful train if you are staying in Hongdae or near Gongdeok: it stops there, the express does not, and you would otherwise double back from Seoul Station.</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"last-trains\">The last train, and the 50 minutes that decide your evening</h2>\n<p>This is the number that matters most on a late landing, and the three departures are not close together.</p>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>Last departures toward Seoul, checked 14 Dec 2026</caption>\n<thead><tr><th scope=\"col\">Train</th><th scope=\"col\">From</th><th scope=\"col\">Departs</th></tr></thead>\n<tbody>\n<tr><td>All-stop</td><td>Terminal 1</td><td class=\"num\">23:38</td></tr>\n<tr><td>All-stop</td><td>Terminal 2</td><td class=\"num\">23:32</td></tr>\n<tr><td>Express</td><td>Airport</td><td class=\"num\">22:48</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">Timetables change with the season and with airport works — check the operator on the day. Times are departures, not the last moment to reach the platform.</p>\n<p>The practical reading: land at 21:30, clear immigration by 22:30, and the express is already gone while the all-stop still runs for another hour. Land after 23:30 and it is a taxi (<strong>65,000–75,000 won</strong>, about <strong>60 minutes</strong>) or a night bus.</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"seoul-station\">What Seoul Station gives you</h2>\n<p>Seoul Station is the reason the airport train is worth taking over a bus even when the bus is door-to-door. It is a junction, not a stop.</p>\n<ul>\n<li><strong>KTX</strong> to Busan, Dongdaegu and Gangneung — the reason many travellers choose this station at all.</li>\n<li><strong>Line 1</strong> and <strong>Line 4</strong>, plus the Gyeongui–Jungang line along the Han.</li>\n<li><strong>Myeongdong</strong> is two stops on Line 4; <strong>Hongdae</strong> is one stop back toward the airport.</li>\n</ul>\n<p>Any onward subway ride within 10 km is <strong>1,550 won</strong>, so airport to Myeongdong by train is <strong>6,300 won</strong> in total and about 65 minutes. A taxi from the airport to Myeongdong is quoted at <strong>65,000–75,000 won</strong> and 65 minutes — the same clock, a different order of magnitude.</p>\n{{FIGURE}}\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"taxi\">When the taxi is the right answer anyway</h2>\n<p>Three cases: you land after the last train, you are carrying more than you can wheel, or the address you are going to is not near a station. Otherwise the meter is a luxury, not a saving.</p>\n<p>At Seoul Station, the taxi rank is on the station forecourt and the queue moves faster than at the airport. From there the meter starts at <strong>4,800 won</strong> for the first 1.6 km, and the 40% night surcharge runs <strong>23:00–02:00</strong> — the window a late airport arrival lands in.</p>\n{{CTA}}\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"checklist\">Before you get on</h2>\n<ol>\n<li>Buy or top up a transit card at the airport: the all-stop gate takes it, a paper ticket does not exist.</li>\n<li>If you want the express, buy the ticket first — the counter is in the transport centre below the arrivals hall.</li>\n<li>Keep the last departure in mind when you book the flight, not when you land.</li>\n<li>If you are heading to Hongdae or Gongdeok, take the all-stop and skip the Seoul Station transfer entirely.</li>\n</ol>\n</section>"
+  },
+  "ja": {
+   "short": "ソウル駅まで4,750か13,000",
+   "kicker": "K-TripKit ブログ · 空港・交通",
+   "h1": "仁川空港からソウル駅へ：4,750ウォンで59分、13,000ウォンで43分",
+   "lead": "同じ空港から同じ駅へ、2本の列車が出ています。違いは8,250ウォンと16分。どちらに乗るか、終電はいつか、着いた先に何があるか。",
+   "title": "仁川空港からソウル駅まで4,750ウォン・59分",
+   "headline": "同じ駅へ、8,250ウォン差の2本",
+   "description": "一般列車は第1ターミナルから4,750ウォン・59分、直通は13,000ウォン・43分。終電は23:38・23:32・22:48、タクシーは65,000〜75,000ウォン。2026年12月14日確認。",
+   "summary": [
+    "ソウル駅へは2本。一般列車は第1ターミナル4,750ウォン（第2は5,350）で59分、直通は13,000ウォンで43分です。",
+    "終電は一般列車が第1ターミナル23:38・第2ターミナル23:32、直通は22:48。夜の到着は安い列車に残ります。",
+    "ソウル駅は1号線・4号線・KTX乗り換えの拠点。10km以内の地下鉄は追加1,550ウォン、空港からのタクシーは65,000〜75,000ウォンです。"
+   ],
+   "keywords": [
+    "仁川空港 ソウル駅 行き方",
+    "空港鉄道 直通 一般 違い",
+    "ソウル駅 空港鉄道 運賃",
+    "仁川空港 終電 ソウル",
+    "仁川空港 タクシー 料金"
+   ],
+   "cover_alt": "夕暮れの仁川空港のホーム、スーツケースを引く旅行者と暖色に光る韓国の発車案内板、ガラスの向こうに街の灯り",
+   "figure_alt": "ソウル駅までの費用の棒グラフ：一般列車4,750、第2ターミナル5,350、直通13,000、4人なら19,000、タクシー65,000ウォン",
+   "figure_caption": "ソウル駅までの移動手段別の費用。4人分とタクシー以外は1人分（2026年12月14日確認）。",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "一般 T1",
+      "text": "4,750",
+      "value": 4750,
+      "note": "59分"
+     },
+     {
+      "label": "一般 T2",
+      "text": "5,350",
+      "value": 5350,
+      "note": "59分"
+     },
+     {
+      "label": "直通",
+      "text": "13,000",
+      "value": 13000,
+      "note": "43分"
+     },
+     {
+      "label": "4人・一般",
+      "text": "19,000",
+      "value": 19000,
+      "note": "4枚"
+     },
+     {
+      "label": "タクシー",
+      "text": "65,000〜",
+      "value": 65000,
+      "note": "60分",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "仁川空港からソウル駅までいくらですか？",
+     "一般列車は第1ターミナル4,750ウォン、第2ターミナル5,350ウォン（交通カード払い）。直通は13,000ウォンです。"
+    ],
+    [
+     "所要時間はどのくらいですか？",
+     "一般列車はソウル駅まで59分、直通は第1ターミナルから43分、第2ターミナルから51分です。"
+    ],
+    [
+     "終電は何時ですか？",
+     "ソウル方面の一般列車は第1ターミナル23:38、第2ターミナル23:32。直通は22:48なので、それ以降は一般列車かタクシーです。"
+    ],
+    [
+     "直通は8,250ウォン高い価値がありますか？",
+     "16分と確実な座席を買うことになります。チェックインや乗り継ぎの時刻が決まっているなら価値があります。普通の到着なら一般列車が得です。"
+    ],
+    [
+     "直通にT-moneyは使えますか？",
+     "使えません。直通は窓口かオンラインで別の切符が必要です。T-moneyは一般列車と、ソウル駅以降の地下鉄で使えます。"
+    ]
+   ],
+   "sources": [
+    [
+     "AREX — 直通列車の所要時間と運賃",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Visit Seoul — 仁川空港から市内へ",
+     "https://korean.visitseoul.net/airport-to-seoul"
+    ],
+    [
+     "ソウル交通公社 — 運賃と乗り換え",
+     "https://www.seoulmetro.co.kr/"
+    ],
+    [
+     "Korail — ソウル駅の列車",
+     "https://www.korail.com/"
+    ]
+   ],
+   "body": "<section class=\"section prose\">\n<h2 id=\"short-answer\">まず結論</h2>\n<p>同じ駅へ2本、差は<strong>8,250ウォン</strong>。一般列車は第1ターミナル<strong>4,750ウォン</strong>、第2ターミナル<strong>5,350ウォン</strong>で、ソウル駅まで<strong>59分</strong>。直通は<strong>13,000ウォン</strong>で、第1ターミナルから<strong>43分</strong>、第2ターミナルから<strong>51分</strong>です。</p>\n<p>着く場所は同じソウル駅、KTXのホールの下、1号線と4号線の上です。だから判断は「どこに着くか」ではなく、8,250ウォンで何を買うかになります。16分と、取り合いにならない座席です。</p>\n<p>4人で荷物が多い場合も計算は一般列車側です。4枚で<strong>19,000ウォン</strong>、タクシーは<strong>65,000〜75,000ウォン</strong>。タクシーが買うのはドア・トゥ・ドアと60分で、安い移動ではありません。</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"two-trains\">2本を並べる</h2>\n<p>線路と駅は同じでも、切符も停車駅も座席も別です。</p>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>ソウル駅までの一般列車と直通（2026年12月14日確認）</caption>\n<thead><tr><th scope=\"col\"></th><th scope=\"col\">一般列車</th><th scope=\"col\">直通</th></tr></thead>\n<tbody>\n<tr><td>第1ターミナルからの運賃</td><td class=\"num\">4,750ウォン</td><td class=\"num\">13,000ウォン</td></tr>\n<tr><td>第2ターミナルからの運賃</td><td class=\"num\">5,350ウォン</td><td class=\"num\">13,000ウォン</td></tr>\n<tr><td>ソウル駅まで</td><td class=\"num\">59分</td><td class=\"num\">43分（T1）・51分（T2）</td></tr>\n<tr><td>停車駅</td><td>金浦空港・DMC・弘大入口・孔徳など</td><td>なし</td></tr>\n<tr><td>座席</td><td>自由席（地下鉄と同じ）</td><td>指定席</td></tr>\n<tr><td>切符</td><td>交通カード、または改札の券売機</td><td>窓口かオンラインで別途</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">運賃と所要時間は運行会社の公表値、直通は大人運賃です。直通は専用の切符がないと乗車できないので、13,000ウォンは追加料金ではなく選択肢全体の値段です。</p>\n<p>弘大や孔徳に泊まるなら一般列車のほうが便利です。停車するからで、直通だとソウル駅から戻ることになります。</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"last-trains\">終電と、夜を決める50分</h2>\n<p>遅い時間の到着でいちばん効く数字です。3本の出発は近くありません。</p>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>ソウル方面の終電（2026年12月14日確認）</caption>\n<thead><tr><th scope=\"col\">列車</th><th scope=\"col\">出発地</th><th scope=\"col\">出発</th></tr></thead>\n<tbody>\n<tr><td>一般列車</td><td>第1ターミナル</td><td class=\"num\">23:38</td></tr>\n<tr><td>一般列車</td><td>第2ターミナル</td><td class=\"num\">23:32</td></tr>\n<tr><td>直通</td><td>空港</td><td class=\"num\">22:48</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">時刻表は季節や空港工事で変わります。当日は運行会社の案内を確認してください。時刻は出発時刻で、ホームに着く締め切りではありません。</p>\n<p>実務的には、21:30着陸・22:30入境なら直通はすでに終わり、一般列車はあと1時間残っています。23:30を過ぎたらタクシー（<strong>65,000〜75,000ウォン</strong>、約<strong>60分</strong>）か夜行バスです。</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"seoul-station\">ソウル駅で何ができるか</h2>\n<p>空港バスより列車を選ぶ理由はこの駅にあります。停車駅ではなく、分岐点です。</p>\n<ul>\n<li><strong>KTX</strong>：釜山・東大邱・江陵方面。この駅を選ぶ最大の理由。</li>\n<li><strong>1号線</strong>と<strong>4号線</strong>、そして漢江沿いの京義・中央線。</li>\n<li><strong>明洞</strong>は4号線で2駅、<strong>弘大</strong>は空港方向へ1駅。</li>\n</ul>\n<p>10km以内の地下鉄は<strong>1,550ウォン</strong>なので、空港から明洞まで列車なら合計<strong>6,300ウォン</strong>・約65分。空港から明洞のタクシーは<strong>65,000〜75,000ウォン</strong>・65分で、時間は同じでも桁が違います。</p>\n{{FIGURE}}\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"taxi\">それでもタクシーが正解のとき</h2>\n<p>終電を逃した、荷物が転がせない、行き先が駅から遠い。この3つです。それ以外ではメーターは節約ではなく贅沢になります。</p>\n<p>ソウル駅のタクシー乗り場は駅前で、空港より列が進みます。初乗りは<strong>4,800ウォン</strong>（1.6km）、深夜40%割増は<strong>23:00〜02:00</strong>。遅い到着がちょうど重なる時間帯です。</p>\n{{CTA}}\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"checklist\">乗る前の確認</h2>\n<ol>\n<li>空港で交通カードを買うかチャージ。一般列車の改札はカード専用で、紙の切符はありません。</li>\n<li>直通にするなら先に切符を買う。カウンターは到着ホール下の交通センターにあります。</li>\n<li>終電は着陸時ではなく、航空券を取るときに確認する。</li>\n<li>弘大・孔徳方面なら一般列車で、ソウル駅での乗り換えを省く。</li>\n</ol>\n</section>"
+  },
+  "zh-tw": {
+   "short": "到首爾站 4,750 或 13,000",
+   "kicker": "K-TripKit 部落格 · 機場・交通",
+   "h1": "仁川機場到首爾站：4,750 韓元 59 分鐘，或 13,000 韓元 43 分鐘",
+   "lead": "同一個機場、同一個終點，兩班車相差 8,250 韓元與 16 分鐘。該搭哪一班、末班幾點、到了首爾站之後有什麼。",
+   "title": "仁川機場到首爾站：4,750 韓元、59 分鐘",
+   "headline": "同一站，兩班車，差 8,250 韓元",
+   "description": "一般列車第一航廈 4,750 韓元、59 分鐘；直達車 13,000 韓元、43 分鐘。末班 23:38、23:32、22:48，計程車 65,000–75,000 韓元。2026 年 12 月 14 日查核。",
+   "summary": [
+    "到首爾站有兩班車：一般列車第一航廈 4,750 韓元（第二航廈 5,350）、59 分鐘；直達車 13,000 韓元、43 分鐘。",
+    "末班一般列車是第一航廈 23:38、第二航廈 23:32，直達車 22:48 就開走，晚上抵達通常只剩便宜的這班。",
+    "首爾站可轉 1 號線、4 號線與 KTX；10 公里內的後續地鐵再加 1,550 韓元，機場計程車 65,000–75,000 韓元。"
+   ],
+   "keywords": [
+    "仁川機場 到 首爾站",
+    "機場鐵路 直達車 一般車 差別",
+    "首爾站 機場鐵路 票價",
+    "仁川機場 末班車",
+    "仁川機場 計程車 費用"
+   ],
+   "cover_alt": "傍晚的仁川機場月台，拉著行李箱的旅客看著暖色燈光的韓國發車看板，玻璃外是城市燈火",
+   "figure_alt": "到首爾站各方式的費用長條圖：一般車 4,750、第二航廈 5,350、直達 13,000、四人共 19,000、計程車 65,000 韓元",
+   "figure_caption": "到首爾站各方式的費用，除四人合計與計程車外為每人（2026 年 12 月 14 日查核）。",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "一般 T1",
+      "text": "4,750",
+      "value": 4750,
+      "note": "59 分"
+     },
+     {
+      "label": "一般 T2",
+      "text": "5,350",
+      "value": 5350,
+      "note": "59 分"
+     },
+     {
+      "label": "直達",
+      "text": "13,000",
+      "value": 13000,
+      "note": "43 分"
+     },
+     {
+      "label": "四人・一般",
+      "text": "19,000",
+      "value": 19000,
+      "note": "4 張"
+     },
+     {
+      "label": "計程車",
+      "text": "65,000+",
+      "value": 65000,
+      "note": "60 分",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "仁川機場到首爾站多少錢？",
+     "一般列車第一航廈 4,750 韓元、第二航廈 5,350 韓元（交通卡支付）。直達車 13,000 韓元。"
+    ],
+    [
+     "要坐多久？",
+     "一般列車到首爾站 59 分鐘；直達車第一航廈 43 分鐘、第二航廈 51 分鐘。"
+    ],
+    [
+     "末班車幾點？",
+     "往首爾的一般列車第一航廈 23:38、第二航廈 23:32；直達車 22:48，之後只能搭一般列車或計程車。"
+    ],
+    [
+     "多花 8,250 韓元搭直達值得嗎？",
+     "買到的是 16 分鐘和保證有座。行程有固定入住或轉乘時間就值得，一般抵達則是一般列車更划算。"
+    ],
+    [
+     "直達車可以用 T-money 嗎？",
+     "不行。直達車要在櫃檯或線上另買車票，T-money 適用一般列車與首爾站之後的地鐵。"
+    ]
+   ],
+   "sources": [
+    [
+     "AREX — 直達車時間與票價",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Visit Seoul — 仁川機場到市區",
+     "https://korean.visitseoul.net/airport-to-seoul"
+    ],
+    [
+     "首爾交通公社 — 票價與轉乘",
+     "https://www.seoulmetro.co.kr/"
+    ],
+    [
+     "Korail — 首爾站列車",
+     "https://www.korail.com/"
+    ]
+   ],
+   "body": "<section class=\"section prose\">\n<h2 id=\"short-answer\">先說結論</h2>\n<p>同一個站、兩班車，中間隔著 <strong>8,250 韓元</strong>。一般列車第一航廈 <strong>4,750 韓元</strong>、第二航廈 <strong>5,350 韓元</strong>，到首爾站 <strong>59 分鐘</strong>；直達車 <strong>13,000 韓元</strong>，第一航廈 <strong>43 分鐘</strong>、第二航廈 <strong>51 分鐘</strong>。</p>\n<p>終點相同：首爾站，KTX 大廳下方，1 號線與 4 號線之上。所以問題不是「到哪裡」，而是這 8,250 韓元買到什麼——16 分鐘，和一個不用搶的座位。</p>\n<p>四個人帶行李，算下來還是一般列車：四張 <strong>19,000 韓元</strong>，計程車 <strong>65,000–75,000 韓元</strong>。計程車買的是門口到門口和 60 分鐘，不是更便宜的移動。</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"two-trains\">兩班車並排看</h2>\n<p>同一條軌道、同一個車站，但車票、停靠站、座位幾乎都不同。</p>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>到首爾站的一般列車與直達車（2026 年 12 月 14 日查核）</caption>\n<thead><tr><th scope=\"col\"></th><th scope=\"col\">一般列車</th><th scope=\"col\">直達車</th></tr></thead>\n<tbody>\n<tr><td>第一航廈票價</td><td class=\"num\">4,750 韓元</td><td class=\"num\">13,000 韓元</td></tr>\n<tr><td>第二航廈票價</td><td class=\"num\">5,350 韓元</td><td class=\"num\">13,000 韓元</td></tr>\n<tr><td>到首爾站</td><td class=\"num\">59 分</td><td class=\"num\">43 分（T1）・51 分（T2）</td></tr>\n<tr><td>停靠</td><td>金浦機場、DMC、弘大入口、孔德等</td><td>無</td></tr>\n<tr><td>座位</td><td>自由座（與地鐵相同）</td><td>對號座</td></tr>\n<tr><td>車票</td><td>交通卡或閘口售票機</td><td>櫃檯或線上另購</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">票價與時間為營運單位公告值，直達車為成人票價。直達車沒有專用車票不能上車，所以 13,000 韓元是整個選項的價格，不是加價。</p>\n<p>住弘大或孔德，一般列車更實用：它有停，直達車不停，否則你得從首爾站折返。</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"last-trains\">末班車，與決定一晚的 50 分鐘</h2>\n<p>晚班機最該記住的數字，而三個發車時間並不接近。</p>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>往首爾的末班車（2026 年 12 月 14 日查核）</caption>\n<thead><tr><th scope=\"col\">列車</th><th scope=\"col\">出發地</th><th scope=\"col\">發車</th></tr></thead>\n<tbody>\n<tr><td>一般列車</td><td>第一航廈</td><td class=\"num\">23:38</td></tr>\n<tr><td>一般列車</td><td>第二航廈</td><td class=\"num\">23:32</td></tr>\n<tr><td>直達車</td><td>機場</td><td class=\"num\">22:48</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">時刻表會隨季節與機場工程調整，當天請以營運單位公告為準。這裡是發車時刻，不是你抵達月台的最後期限。</p>\n<p>實務上：21:30 落地、22:30 通關，直達車已經開走，一般列車還有一小時。超過 23:30 就只剩計程車（<strong>65,000–75,000 韓元</strong>、約 <strong>60 分鐘</strong>）或夜間巴士。</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"seoul-station\">首爾站能給你什麼</h2>\n<p>比起機場巴士仍選機場鐵路，理由就在這一站：它不是停靠點，是轉運點。</p>\n<ul>\n<li><strong>KTX</strong>：釜山、東大邱、江陵方向，很多人選這個站就是為了它。</li>\n<li><strong>1 號線</strong>、<strong>4 號線</strong>，以及沿漢江的京義中央線。</li>\n<li><strong>明洞</strong>是 4 號線兩站，<strong>弘大</strong>往機場方向一站。</li>\n</ul>\n<p>10 公里內的後續地鐵 <strong>1,550 韓元</strong>，所以機場到明洞搭車總共 <strong>6,300 韓元</strong>、約 65 分鐘。機場到明洞的計程車 <strong>65,000–75,000 韓元</strong>、65 分鐘——時間一樣，位數不一樣。</p>\n{{FIGURE}}\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"taxi\">什麼時候計程車才是對的</h2>\n<p>三種情況：錯過末班車、行李多到推不動、目的地離地鐵站很遠。其餘時候，跳表是奢侈，不是省錢。</p>\n<p>首爾站的計程車排在車站前，隊伍比機場快。起跳 <strong>4,800 韓元</strong>（1.6 公里），夜間加收 40% 是 <strong>23:00–02:00</strong>，正好是晚班機落地的時間帶。</p>\n{{CTA}}\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"checklist\">上車前的確認</h2>\n<ol>\n<li>在機場買好或充值交通卡。一般列車閘口只收卡，沒有紙本車票。</li>\n<li>要搭直達車就先買票，櫃檯在入境大廳下方的交通中心。</li>\n<li>末班車要在訂機票時看，不是落地時才看。</li>\n<li>往弘大、孔德方向就搭一般列車，省掉首爾站轉乘。</li>\n</ol>\n</section>"
+  },
+  "zh-cn": {
+   "short": "到首尔站 4,750 或 13,000",
+   "kicker": "K-TripKit 博客 · 机场·交通",
+   "h1": "仁川机场到首尔站：4,750 韩元 59 分钟，或 13,000 韩元 43 分钟",
+   "lead": "同一个机场、同一个终点，两班车相差 8,250 韩元和 16 分钟。该坐哪班、末班几点、到了首尔站之后有什么。",
+   "title": "仁川机场到首尔站：4,750 韩元、59 分钟",
+   "headline": "同一站，两班车，差 8,250 韩元",
+   "description": "普通车第一航站楼 4,750 韩元、59 分钟；直达车 13,000 韩元、43 分钟。末班 23:38、23:32、22:48，出租车 65,000–75,000 韩元。2026 年 12 月 14 日核对。",
+   "summary": [
+    "到首尔站有两班车：普通车第一航站楼 4,750 韩元（第二航站楼 5,350）、59 分钟；直达车 13,000 韩元、43 分钟。",
+    "末班普通车是第一航站楼 23:38、第二航站楼 23:32，直达车 22:48 就开走，晚上到达通常只剩便宜这班。",
+    "首尔站可换乘 1 号线、4 号线和 KTX；10 公里内的后续地铁再加 1,550 韩元，机场出租车 65,000–75,000 韩元。"
+   ],
+   "keywords": [
+    "仁川机场 到 首尔站",
+    "机场铁路 直达车 普通车 区别",
+    "首尔站 机场铁路 票价",
+    "仁川机场 末班车",
+    "仁川机场 出租车 费用"
+   ],
+   "cover_alt": "傍晚的仁川机场月台，拉着行李箱的旅客看着暖色灯光的韩国发车看板，玻璃外是城市灯火",
+   "figure_alt": "到首尔站各方式费用的条形图：普通车 4,750、第二航站楼 5,350、直达 13,000、四人 19,000、出租车 65,000 韩元",
+   "figure_caption": "到首尔站各方式的费用，除四人和出租车外为每人（2026 年 12 月 14 日核对）。",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "普通 T1",
+      "text": "4,750",
+      "value": 4750,
+      "note": "59 分"
+     },
+     {
+      "label": "普通 T2",
+      "text": "5,350",
+      "value": 5350,
+      "note": "59 分"
+     },
+     {
+      "label": "直达",
+      "text": "13,000",
+      "value": 13000,
+      "note": "43 分"
+     },
+     {
+      "label": "四人·普通",
+      "text": "19,000",
+      "value": 19000,
+      "note": "4 张"
+     },
+     {
+      "label": "出租车",
+      "text": "65,000+",
+      "value": 65000,
+      "note": "60 分",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "仁川机场到首尔站多少钱？",
+     "普通车第一航站楼 4,750 韩元、第二航站楼 5,350 韩元（交通卡支付）。直达车 13,000 韩元。"
+    ],
+    [
+     "要坐多久？",
+     "普通车到首尔站 59 分钟；直达车第一航站楼 43 分钟、第二航站楼 51 分钟。"
+    ],
+    [
+     "末班车几点？",
+     "往首尔的普通车第一航站楼 23:38、第二航站楼 23:32；直达车 22:48，之后只能坐普通车或出租车。"
+    ],
+    [
+     "多花 8,250 韩元坐直达值吗？",
+     "买到的是 16 分钟和保证有座。有固定入住或换乘时间就值，普通到达则普通车更划算。"
+    ],
+    [
+     "直达车能用 T-money 吗？",
+     "不能。直达车要在柜台或线上另买车票，T-money 适用于普通车和首尔站之后的地铁。"
+    ]
+   ],
+   "sources": [
+    [
+     "AREX — 直达车时间与票价",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Visit Seoul — 仁川机场到市区",
+     "https://korean.visitseoul.net/airport-to-seoul"
+    ],
+    [
+     "首尔交通公社 — 票价与换乘",
+     "https://www.seoulmetro.co.kr/"
+    ],
+    [
+     "Korail — 首尔站列车",
+     "https://www.korail.com/"
+    ]
+   ],
+   "body": "<section class=\"section prose\">\n<h2 id=\"short-answer\">先说结论</h2>\n<p>同一个站、两班车，中间差 <strong>8,250 韩元</strong>。普通车第一航站楼 <strong>4,750 韩元</strong>、第二航站楼 <strong>5,350 韩元</strong>，到首尔站 <strong>59 分钟</strong>；直达车 <strong>13,000 韩元</strong>，第一航站楼 <strong>43 分钟</strong>、第二航站楼 <strong>51 分钟</strong>。</p>\n<p>终点一样：首尔站，KTX 大厅地下，1 号线和 4 号线之上。所以问题不是“到哪”，而是这 8,250 韩元买到什么——16 分钟，和一个不用抢的座位。</p>\n<p>四个人带行李，算下来还是普通车：四张 <strong>19,000 韩元</strong>，出租车 <strong>65,000–75,000 韩元</strong>。出租车买的是门到门和 60 分钟，不是更便宜的移动。</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"two-trains\">两班车并排看</h2>\n<p>同一条轨道、同一个车站，但车票、停靠站、座位几乎都不同。</p>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>到首尔站的普通车与直达车（2026 年 12 月 14 日核对）</caption>\n<thead><tr><th scope=\"col\"></th><th scope=\"col\">普通车</th><th scope=\"col\">直达车</th></tr></thead>\n<tbody>\n<tr><td>第一航站楼票价</td><td class=\"num\">4,750 韩元</td><td class=\"num\">13,000 韩元</td></tr>\n<tr><td>第二航站楼票价</td><td class=\"num\">5,350 韩元</td><td class=\"num\">13,000 韩元</td></tr>\n<tr><td>到首尔站</td><td class=\"num\">59 分</td><td class=\"num\">43 分（T1）· 51 分（T2）</td></tr>\n<tr><td>停靠</td><td>金浦机场、DMC、弘大入口、孔德等</td><td>无</td></tr>\n<tr><td>座位</td><td>自由座（与地铁相同）</td><td>对号座</td></tr>\n<tr><td>车票</td><td>交通卡或闸机售票机</td><td>柜台或线上另购</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">票价与时间为运营单位公告值，直达车为成人票价。直达车没有专用车票不能上车，所以 13,000 韩元是整个选项的价格，不是加价。</p>\n<p>住弘大或孔德，普通车更实用：它停，直达车不停，否则你得从首尔站折返。</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"last-trains\">末班车，与决定一晚的 50 分钟</h2>\n<p>晚班机最该记住的数字，而三个发车时间并不接近。</p>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>往首尔的末班车（2026 年 12 月 14 日核对）</caption>\n<thead><tr><th scope=\"col\">列车</th><th scope=\"col\">出发地</th><th scope=\"col\">发车</th></tr></thead>\n<tbody>\n<tr><td>普通车</td><td>第一航站楼</td><td class=\"num\">23:38</td></tr>\n<tr><td>普通车</td><td>第二航站楼</td><td class=\"num\">23:32</td></tr>\n<tr><td>直达车</td><td>机场</td><td class=\"num\">22:48</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">时刻表会随季节和机场工程调整，当天请以运营单位公告为准。这里是发车时刻，不是你到月台的最后期限。</p>\n<p>实务上：21:30 落地、22:30 通关，直达车已经开走，普通车还有一小时。超过 23:30 就只剩出租车（<strong>65,000–75,000 韩元</strong>、约 <strong>60 分钟</strong>）或夜间巴士。</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"seoul-station\">首尔站能给你什么</h2>\n<p>比起机场巴士仍选机场铁路，理由就在这一站：它不是停靠点，是换乘点。</p>\n<ul>\n<li><strong>KTX</strong>：釜山、东大邱、江陵方向，很多人选这个站就是为了它。</li>\n<li><strong>1 号线</strong>、<strong>4 号线</strong>，以及沿汉江的京义中央线。</li>\n<li><strong>明洞</strong>是 4 号线两站，<strong>弘大</strong>往机场方向一站。</li>\n</ul>\n<p>10 公里内的后续地铁 <strong>1,550 韩元</strong>，所以机场到明洞坐车共 <strong>6,300 韩元</strong>、约 65 分钟。机场到明洞的出租车 <strong>65,000–75,000 韩元</strong>、65 分钟——时间一样，位数不一样。</p>\n{{FIGURE}}\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"taxi\">什么时候出租车才是对的</h2>\n<p>三种情况：错过末班车、行李多到推不动、目的地离地铁站很远。其余时候，跳表是奢侈，不是省钱。</p>\n<p>首尔站的出租车站在车站前，队伍比机场快。起步价 <strong>4,800 韩元</strong>（1.6 公里），夜间加收 40% 是 <strong>23:00–02:00</strong>，正是晚班机落地的时间段。</p>\n{{CTA}}\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"checklist\">上车前的确认</h2>\n<ol>\n<li>在机场买好或充值交通卡。普通车闸机只收卡，没有纸质车票。</li>\n<li>要坐直达车就先买票，柜台在入境大厅下方的交通中心。</li>\n<li>末班车要在订机票时看，不是落地时才看。</li>\n<li>往弘大、孔德方向就坐普通车，省掉首尔站换乘。</li>\n</ol>\n</section>"
+  },
+  "ko": {
+   "short": "서울역까지 4,750원·59분",
+   "kicker": "K-TripKit 블로그 · 교통·공항",
+   "h1": "인천공항에서 서울역까지: 4,750원에 59분, 13,000원에 43분",
+   "lead": "같은 공항에서 같은 역으로 두 대의 열차가 갑니다. 차이는 8,250원과 16분입니다. 어느 쪽을 타야 하는지, 막차는 언제인지, 도착한 서울역에서 무엇이 기다리는지.",
+   "title": "인천공항에서 서울역까지 4,750원, 59분",
+   "headline": "같은 역으로 가는 두 열차, 8,250원 차이",
+   "description": "일반열차는 1터미널 4,750원·59분, 2터미널 5,350원. 직통열차는 13,000원·43분. 막차 23:38·23:32·22:48, 택시 65,000~75,000원. 2026년 12월 14일 확인.",
+   "summary": [
+    "서울역까지 두 열차가 있습니다. 일반열차는 1터미널 4,750원(2터미널 5,350원)에 59분, 직통열차는 13,000원에 43분입니다.",
+    "막차는 일반열차가 1터미널 23:38·2터미널 23:32, 직통은 22:48입니다. 저녁 도착이면 보통 싼 열차가 남습니다.",
+    "서울역은 1호선·4호선·KTX 환승 거점입니다. 10km 안 지하철은 1,550원이 더 들고, 공항에서 택시는 65,000~75,000원입니다."
+   ],
+   "keywords": [
+    "인천공항 서울역 가는법",
+    "공항철도 직통 일반 차이",
+    "서울역 공항철도 요금",
+    "인천공항 막차",
+    "인천공항 택시 요금"
+   ],
+   "cover_alt": "해질 무렵 인천공항 승강장, 캐리어를 끄는 여행자와 따뜻한 조명의 출발 안내판, 유리 너머 도시 불빛",
+   "figure_alt": "서울역까지 드는 비용 막대 차트: 일반열차 4,750, 2터미널 5,350, 직통 13,000, 4인이면 19,000, 택시 65,000원",
+   "figure_caption": "서울역까지 수단별 비용. 4인 합계와 택시를 뺀 나머지는 1인 기준(2026년 12월 14일 확인).",
+   "figure": {
+    "unit": "원",
+    "bars": [
+     {
+      "label": "일반 T1",
+      "text": "4,750원",
+      "value": 4750,
+      "note": "59분"
+     },
+     {
+      "label": "일반 T2",
+      "text": "5,350원",
+      "value": 5350,
+      "note": "59분"
+     },
+     {
+      "label": "직통",
+      "text": "13,000원",
+      "value": 13000,
+      "note": "43분"
+     },
+     {
+      "label": "4인·일반",
+      "text": "19,000원",
+      "value": 19000,
+      "note": "4장"
+     },
+     {
+      "label": "택시",
+      "text": "65,000원~",
+      "value": 65000,
+      "note": "60분",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "인천공항에서 서울역까지 얼마인가요?",
+     "일반열차는 1터미널 4,750원, 2터미널 5,350원이고 교통카드로 결제합니다. 직통열차는 13,000원입니다."
+    ],
+    [
+     "얼마나 걸리나요?",
+     "일반열차는 서울역까지 59분, 직통열차는 1터미널에서 43분, 2터미널에서 51분입니다."
+    ],
+    [
+     "막차는 몇 시인가요?",
+     "서울 방면 일반열차는 1터미널 23:38, 2터미널 23:32입니다. 직통열차는 22:48에 끊기므로 그 뒤에는 일반열차나 택시입니다."
+    ],
+    [
+     "직통열차가 8,250원 더 낼 값이 있나요?",
+     "16분과 확실한 좌석을 사는 셈입니다. 체크인이나 환승 시간이 정해져 있으면 값이 있고, 보통 도착이면 일반열차가 낫습니다."
+    ],
+    [
+     "직통열차에 T-money를 쓸 수 있나요?",
+     "안 됩니다. 직통열차는 창구나 온라인에서 따로 표를 사야 합니다. T-money는 일반열차와 서울역 이후 지하철에서 씁니다."
+    ]
+   ],
+   "sources": [
+    [
+     "AREX — 직통열차 소요시간과 운임",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Visit Seoul — 인천공항에서 시내로",
+     "https://korean.visitseoul.net/airport-to-seoul"
+    ],
+    [
+     "서울교통공사 — 운임과 환승",
+     "https://www.seoulmetro.co.kr/"
+    ],
+    [
+     "Korail — 서울역 열차",
+     "https://www.korail.com/"
+    ]
+   ],
+   "body": "<section class=\"section prose\">\n<h2 id=\"short-answer\">먼저 결론</h2>\n<p>같은 역으로 두 대, 그 사이에 <strong>8,250원</strong>이 있습니다. 일반열차는 1터미널 <strong>4,750원</strong>, 2터미널 <strong>5,350원</strong>이고 서울역까지 <strong>59분</strong>입니다. 직통열차는 <strong>13,000원</strong>에 1터미널 <strong>43분</strong>, 2터미널 <strong>51분</strong>입니다.</p>\n<p>도착지는 같습니다. 서울역, KTX 대합실 아래, 1호선과 4호선 위입니다. 그래서 판단은 '어디에 닿느냐'가 아니라 8,250원으로 무엇을 사느냐가 됩니다. 16분과, 다투지 않아도 되는 좌석입니다.</p>\n<p>네 명에 짐이 많아도 계산은 일반열차 쪽입니다. 네 장이 <strong>19,000원</strong>, 택시는 <strong>65,000~75,000원</strong>입니다. 택시가 사는 것은 문 앞까지와 60분이지, 싼 이동이 아닙니다.</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"two-trains\">두 열차를 나란히</h2>\n<p>선로와 역은 같지만 표도, 정차역도, 좌석도 다릅니다.</p>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>서울역까지 일반열차와 직통열차(2026년 12월 14일 확인)</caption>\n<thead><tr><th scope=\"col\"></th><th scope=\"col\">일반열차</th><th scope=\"col\">직통열차</th></tr></thead>\n<tbody>\n<tr><td>1터미널 요금</td><td class=\"num\">4,750원</td><td class=\"num\">13,000원</td></tr>\n<tr><td>2터미널 요금</td><td class=\"num\">5,350원</td><td class=\"num\">13,000원</td></tr>\n<tr><td>서울역까지</td><td class=\"num\">59분</td><td class=\"num\">43분(T1)·51분(T2)</td></tr>\n<tr><td>정차역</td><td>김포공항·DMC·홍대입구·공덕 등</td><td>없음</td></tr>\n<tr><td>좌석</td><td>자유석(지하철과 같음)</td><td>지정석</td></tr>\n<tr><td>표</td><td>교통카드 또는 개찰구 발매기</td><td>창구·온라인 별도 발권</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">요금과 소요시간은 운영기관 공표값이고, 직통 요금은 성인 기준입니다. 직통열차는 전용 표가 없으면 탈 수 없으므로 13,000원은 할증이 아니라 선택지 전체의 값입니다.</p>\n<p>홍대나 공덕에 묵는다면 일반열차가 더 쓸모 있습니다. 그 역에 서기 때문입니다. 직통을 타면 서울역에서 되돌아와야 합니다.</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"last-trains\">막차, 그리고 저녁을 가르는 50분</h2>\n<p>늦은 도착에서 가장 중요한 숫자입니다. 세 출발은 서로 가깝지 않습니다.</p>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>서울 방면 막차(2026년 12월 14일 확인)</caption>\n<thead><tr><th scope=\"col\">열차</th><th scope=\"col\">출발지</th><th scope=\"col\">출발</th></tr></thead>\n<tbody>\n<tr><td>일반열차</td><td>1터미널</td><td class=\"num\">23:38</td></tr>\n<tr><td>일반열차</td><td>2터미널</td><td class=\"num\">23:32</td></tr>\n<tr><td>직통열차</td><td>공항</td><td class=\"num\">22:48</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">시각표는 계절과 공항 공사로 바뀝니다. 당일에는 운영기관 안내를 확인하세요. 여기 적힌 것은 출발 시각이지, 승강장에 닿아야 하는 마감이 아닙니다.</p>\n<p>실제로는 이렇습니다. 21:30에 착륙해 22:30에 입국을 마치면 직통은 이미 끊겼고 일반열차는 한 시간 더 있습니다. 23:30을 넘기면 택시(<strong>65,000~75,000원</strong>, 약 <strong>60분</strong>)나 심야버스입니다.</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"seoul-station\">서울역이 주는 것</h2>\n<p>공항버스 대신 공항철도를 고르는 이유가 이 역에 있습니다. 정차역이 아니라 분기점입니다.</p>\n<ul>\n<li><strong>KTX</strong>: 부산·동대구·강릉 방면. 이 역을 고르는 가장 큰 이유입니다.</li>\n<li><strong>1호선</strong>과 <strong>4호선</strong>, 한강을 따라가는 경의·중앙선.</li>\n<li><strong>명동</strong>은 4호선 두 정거장, <strong>홍대</strong>는 공항 방향으로 한 정거장.</li>\n</ul>\n<p>10km 안 지하철은 <strong>1,550원</strong>이라 공항에서 명동까지 열차로 <strong>6,300원</strong>, 약 65분입니다. 공항에서 명동까지 택시는 <strong>65,000~75,000원</strong>에 65분입니다. 시간은 같고 자릿수가 다릅니다.</p>\n{{FIGURE}}\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"taxi\">그래도 택시가 답인 경우</h2>\n<p>세 가지입니다. 막차를 놓쳤거나, 짐이 끌 수 없을 만큼 많거나, 갈 주소가 역에서 멀 때입니다. 나머지 경우 미터기는 절약이 아니라 사치입니다.</p>\n<p>서울역 택시 승강장은 역 앞 광장에 있고 줄이 공항보다 빨리 빠집니다. 기본요금은 1.6km에 <strong>4,800원</strong>, 40% 심야 할증은 <strong>23:00~02:00</strong>입니다. 늦은 공항 도착이 딱 그 시간대입니다.</p>\n{{CTA}}\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"checklist\">타기 전에 확인할 것</h2>\n<ol>\n<li>공항에서 교통카드를 사거나 충전하세요. 일반열차 개찰구는 카드만 받고 종이승차권은 없습니다.</li>\n<li>직통을 타려면 표부터 사세요. 창구는 입국장 아래 교통센터에 있습니다.</li>\n<li>막차는 착륙할 때가 아니라 항공권을 끊을 때 확인하세요.</li>\n<li>홍대·공덕 방면이면 일반열차로 서울역 환승을 아끼세요.</li>\n</ol>\n</section>"
+  }
+ }
+}
