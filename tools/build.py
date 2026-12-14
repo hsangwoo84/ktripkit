@@ -304,11 +304,6 @@ def source_list(C: dict, sources, checked: str | None = None) -> str:
             f'<p class="tiny muted">{e(checked or C["common"]["updated"])}</p></section>')
 
 
-def related_block(C: dict, lang: str, slugs) -> str:
-    cards = "".join(tool_card(C, lang, s) if s in TOOLS else guide_card(C, lang, s) for s in slugs if s in C["tools"] or s in C["guides"])
-    return f'<section class="related"><h2>{e(C["common"]["related"])}</h2><div class="grid grid-2">{cards}</div></section>'
-
-
 def related_section(C: dict, lang: str, t: dict, slug: str) -> str:
     """One "Related" block: the tools and guides beside this one, then the
     posts that point here. Two stacked link blocks made every tool page carry
