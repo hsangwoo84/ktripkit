@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Python unit tests: refund table, transit math, airport data, course data,
-and content key parity across the five languages."""
+and content key parity across the seven languages."""
 from __future__ import annotations
 
 import math
@@ -12,6 +12,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 import data  # noqa: E402
 from content import en, ja, zh_tw, zh_cn, ko  # noqa: E402
+from content import es, id as id_c  # noqa: E402
 from content.additions import ADD  # noqa: E402
 from content.additions_zh import ADD_ZH  # noqa: E402
 from content.newtools import NT  # noqa: E402
@@ -19,6 +20,7 @@ from content.emergency_tool import EMG  # noqa: E402
 from content.numbers_tool import NUM  # noqa: E402
 from content.slim import SLIM  # noqa: E402
 from content.trim import TRIM  # noqa: E402
+from content.kpop_hub import HUB  # noqa: E402
 
 fails: list[str] = []
 
@@ -142,9 +144,54 @@ MERGED = {
 }
 for _code, _merged in MERGED.items():
     _merged["slim"] = SLIM[_code]
-for code in ("ja", "zh-tw", "zh-cn", "ko"):
+    _merged["kpop"] = HUB[_code]
+
+
+def localize(base, table):
+    """Same dotted-path copy build.py makes: es/id are written as a path → copy
+    table over the English tree."""
+    import copy
+    out = copy.deepcopy(base)
+    for dotted, value in table.items():
+        parts = dotted.split(".")
+        cur = out
+        for part in parts[:-1]:
+            cur = cur[int(part)] if isinstance(cur, list) else cur[part]
+        last = parts[-1]
+        if isinstance(cur, list):
+            cur[int(last)] = value
+        else:
+            cur[last] = value
+    return out
+
+
+MERGED["es"] = localize(MERGED["en"], es.T)
+MERGED["id"] = localize(MERGED["en"], id_c.T)
+for code in ("es", "id", "ja", "zh-tw", "zh-cn", "ko"):
     missing = diff_keys(MERGED["en"], MERGED[code])
     check(not missing, f"{code}: {len(missing)} missing keys, first: {missing[:5]}")
+
+
+def leaf_paths(obj, prefix=""):
+    out = []
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            out += leaf_paths(v, f"{prefix}.{k}" if prefix else str(k))
+    elif isinstance(obj, (list, tuple)):
+        out.append(prefix)
+    else:
+        out.append(prefix)
+    return out
+
+
+# es / id: every English leaf has to be written, not left in English. A missing
+# path silently falls back to English at build time, so it fails here instead.
+for code, table in (("es", es.T), ("id", id_c.T)):
+    base_paths = [p for p in leaf_paths(MERGED["en"])
+                  if p not in ("lang", "html_lang", "native", "og_locale")]
+    untranslated = [p for p in base_paths if p not in table]
+    check(not untranslated,
+          f"{code}: {len(untranslated)} paths left in English, first: {untranslated[:6]}")
 
 for code, C in MERGED.items():
     for t in data.ALL_TOOLS:
@@ -162,7 +209,7 @@ for code, C in MERGED.items():
 
 # card copy must stay short enough to scan: one line, no full sentences
 for code, C in MERGED.items():
-    limit = 46 if code == "en" else 28
+    limit = 46 if code == "en" else (34 if code in ("es", "id") else 28)
     for t in data.ALL_TOOLS:
         line = C["tools"][t]["oneline"]
         check(len(line) <= limit, f"{code}/{t}: oneline {len(line)} chars > {limit}: {line!r}")
@@ -268,7 +315,8 @@ for path in sorted(glob.glob(str(ROOT / "src" / "data" / "blog" / "*.json"))):
 check(len(POSTS) >= 4, f"blog: {len(POSTS)} posts (want 4+)")
 for slug, post in POSTS.items():
     check(re.fullmatch(r"\d{4}-\d{2}-\d{2}", post["publish"]), f"blog {slug}: publish date")
-    check(set(post["langs"]) == {"en", "ja", "zh-tw", "zh-cn", "ko"}, f"blog {slug}: five languages")
+    check({"en", "ja", "zh-tw", "zh-cn", "ko"} <= set(post["langs"]), f"blog {slug}: core languages")
+    check(set(post["langs"]) <= {"en", "es", "id", "ja", "zh-tw", "zh-cn", "ko"}, f"blog {slug}: unknown language")
     urls = {tuple(u for _, u in post["langs"][code]["sources"]) for code in post["langs"]}
     check(len(urls) == 1, f"blog {slug}: source URLs differ between languages")
     for code, entry in post["langs"].items():
@@ -665,15 +713,17 @@ sys.path.insert(0, str(ROOT / "tools"))
 import blog  # noqa: E402
 
 PUBLIC = ROOT / "public"
-TOOLS_WITH_POSTS: dict[str, list[str]] = {}
-for post in blog.published():
-    for tool in post.get("cta") or []:
-        TOOLS_WITH_POSTS.setdefault(tool, []).append(post["slug"])
-for tool, slugs in TOOLS_WITH_POSTS.items():
-    expected = slugs[:3]  # the tool page shows the three newest posts
-    for lang in ("en", "ja", "zh-tw", "zh-cn", "ko"):
+for lang in blog.BLOG:
+    TOOLS_WITH_POSTS: dict[str, list[str]] = {}
+    for post in blog.published():
+        if lang not in post["langs"]:
+            continue
+        for tool in post.get("cta") or []:
+            TOOLS_WITH_POSTS.setdefault(tool, []).append(post["slug"])
+    for tool, slugs in TOOLS_WITH_POSTS.items():
+        expected = slugs[:3]  # the tool page shows the three newest posts in that language
         page = PUBLIC / lang / "tools" / tool / "index.html"
-        check(page.exists(), f"tool page missing: {lang}/tools/{tool}/")
+        check(page.exists(), f"tool page missing: {lang}/tools/=={tool}/")
         if page.exists():
             html_text = page.read_text(encoding="utf-8")
             for slug in expected:

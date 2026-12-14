@@ -12,7 +12,7 @@
  *    A manual language choice is stored in the `ktk_lang` cookie by the switcher.
  *    Search and social crawlers always get the language chooser page.
  */
-const LANGS = new Set(['en', 'ja', 'zh-tw', 'zh-cn', 'ko']);
+const LANGS = new Set(['en', 'es', 'id', 'ja', 'zh-tw', 'zh-cn', 'ko']);
 const BY_COUNTRY = {
   JP: 'ja',
   TW: 'zh-tw',
@@ -20,6 +20,11 @@ const BY_COUNTRY = {
   MO: 'zh-tw',
   CN: 'zh-cn',
   KR: 'ko',
+  // Spanish-speaking markets, then Indonesia and the K-pop audience around it.
+  ES: 'es', MX: 'es', CO: 'es', AR: 'es', CL: 'es', PE: 'es', EC: 'es',
+  VE: 'es', UY: 'es', PY: 'es', BO: 'es', CR: 'es', GT: 'es', PA: 'es',
+  DO: 'es', PR: 'es', SV: 'es', HN: 'es', NI: 'es', CU: 'es',
+  ID: 'id',
 };
 const BOT = /bot|crawler|spider|crawling|bingpreview|google-inspectiontool|facebookexternalhit|slurp|yeti|daum|kakaotalk-scrap|twitterbot|linkedinbot|embedly|pinterest|applebot|petalbot|bytespider/i;
 

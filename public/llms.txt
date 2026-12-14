@@ -1,13 +1,16 @@
 # K-TripKit
 
-> Korea, Unlocked. Free, source-linked tools and guides for visitors to Korea, in English, Japanese,
-> Traditional Chinese, Simplified Chinese and Korean. No login; calculations run in the browser.
+> Korea, Unlocked. Free, source-linked tools and guides for visitors to Korea, in English,
+> Spanish, Indonesian, Japanese, Traditional Chinese, Simplified Chinese and Korean. No login;
+> calculations run in the browser.
 
 Site: https://ktripkit.com/
 Checked: 2026-12-08
 
 ## Languages
 - English: https://ktripkit.com/en/
+- Español: https://ktripkit.com/es/
+- Bahasa Indonesia: https://ktripkit.com/id/
 - 日本語: https://ktripkit.com/ja/
 - 繁體中文: https://ktripkit.com/zh-tw/
 - 简体中文: https://ktripkit.com/zh-cn/
@@ -21,7 +24,7 @@ Checked: 2026-12-08
 - [Taxi card & fare](https://ktripkit.com/en/tools/taxi-card/): Hand a taxi driver a full-screen Korean name and road address for 50 places in Seoul, Busan, Jeju and Incheon, and see the expected 2026 meter fare by distance and time of night.
 - [Live rates & weather](https://ktripkit.com/en/tools/live-korea/): Convert KRW to USD, JPY, TWD, CNY, EUR, THB and VND at today's reference rate, see what everyday items cost, and check weather and PM2.5 in Seoul, Busan, Jeju and Incheon.
 - [K-POP ticket clock](https://ktripkit.com/en/tools/ticketing-clock/): Convert a Korean ticket open time (KST) to your local time and count down to it live. Checklist for Interpark/NOL, Melon and Yes24 global sales.
-- [Venue & last train](https://ktripkit.com/en/tools/concert-venues/): KSPO DOME, Gocheok Sky Dome, Inspire Arena, Jamsil Indoor Stadium and Seoul World Cup Stadium: nearest station, route from Myeongdong/Hongdae/Gangnam, lockers and last-train times.
+- [Venue & last train](https://ktripkit.com/en/tools/concert-venues/): KSPO DOME, Gocheok Sky Dome, Inspire Arena and Seoul World Cup Stadium: nearest station, route from Myeongdong/Hongdae/Gangnam, lockers and last-train times. Jamsil Indoor Stadium has been closed since 21 September 2026.
 - [Allergy & diet card](https://ktripkit.com/en/tools/diet-card/): Make a full-screen Korean card for shellfish, peanut, pork, beef, dairy, egg or gluten allergies, vegan and halal diets. Copy the Korean text or show it at the restaurant.
 - [Emergency & pharmacy](https://ktripkit.com/en/tools/emergency/): Call 119, 112, 1330 or 1345 in one tap, find the nearest open pharmacy or emergency room, and show twelve Korean sentences to a pharmacist, a doctor or a police officer.
 

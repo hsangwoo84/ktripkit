@@ -123,7 +123,7 @@ Q: Does the countdown work offline?
 A: Once the page has loaded, yes. The timezone list comes from your browser, not a server.
 
 ## Tool: Venue & last train
-KSPO DOME, Gocheok Sky Dome, Inspire Arena, Jamsil Indoor Stadium and Seoul World Cup Stadium: nearest station, route from Myeongdong/Hongdae/Gangnam, lockers and last-train times.
+KSPO DOME, Gocheok Sky Dome, Inspire Arena and Seoul World Cup Stadium: nearest station, route from Myeongdong/Hongdae/Gangnam, lockers and last-train times. Jamsil Indoor Stadium has been closed since 21 September 2026.
 
 Summary:
 - Weekend last trains leave 45–60 minutes earlier than weekday ones.
@@ -497,7 +497,7 @@ The short answer
 
  Gocheok Sky Dome Guil (Line 1), Exit 2 23:10–00:19 
 
- Jamsil Indoor Stadium Jamsil (Line 2/8), Exit 7 23:50–23:54 
+ Jamsil Indoor Stadium — closed since 21 Sep 2026 Jamsil (Line 2/8), Exit 7 · shows moved to Jamsil Students' Gymnasium (Sports Complex, Line 2/9) 23:50–23:54 
 
  Seoul World Cup Stadium World Cup Stadium (Line 6), Exit 1 23:49–23:57 
 

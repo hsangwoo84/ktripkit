@@ -1,7 +1,7 @@
 # K-TripKit — Korea, Unlocked.
 
-Free, source-linked tools and guides for visitors to Korea, in five languages
-(English, Japanese, Traditional Chinese, Simplified Chinese, Korean).
+Free, source-linked tools and guides for visitors to Korea, in seven languages
+(English, Spanish, Indonesian, Japanese, Traditional Chinese, Simplified Chinese, Korean).
 
 **Live:** https://ktripkit.com (Pages preview: https://ktripkit.pages.dev)
 
@@ -13,7 +13,7 @@ Free, source-linked tools and guides for visitors to Korea, in five languages
 | Tools | `/{lang}/tools/` | ten tools grouped into Money, Transit, Daily, K-pop, Food |
 | Courses | `/{lang}/courses/` | 9 routes, filter by length / region / theme / text |
 | Guides | `/{lang}/guides/` | six long-form guides |
-| Blog | `/{lang}/blog/` | hub + articles: fares, timetables and refund tables, 5 languages |
+| Blog | `/{lang}/blog/` | hub + articles: fares, timetables and refund tables, five core languages; es/id articles added one by one |
 | K-POP | `/{lang}/kpop/` | stages on sale, NOL World ticket steps, pop-ups, D-day card generator |
 | Feedback | `/{lang}/feedback/` | private 1:1 form (Pages Function) |
 
@@ -79,7 +79,8 @@ Bing and Naver after a content change.
 - `/` is a language chooser for crawlers and an entry point; for people,
   `functions/_middleware.js` redirects by `request.cf.country` unless the
   `ktk_lang` cookie is set. The switcher writes that cookie.
-- Every page carries `hreflang` for all five languages plus `x-default` (en).
+- Every page carries `hreflang` for all seven languages plus `x-default` (en); a blog
+  article only lists the languages it is actually written in.
 
 ## Privacy
 

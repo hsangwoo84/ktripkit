@@ -423,7 +423,7 @@ def main() -> int:
         blog_row = page.eval_on_selector_all("#more-sheet .more-row", "e => e[1].getAttribute('href')")
         if not str(blog_row).endswith("/blog/"):
             fail(f"more sheet second row {blog_row} (want the blog)")
-        if page.eval_on_selector_all("#more-sheet .more-langs a", "e => e.length") != 5:
+        if page.eval_on_selector_all("#more-sheet .more-langs a", "e => e.length") != 7:
             fail("more sheet language links missing")
         page.keyboard.press("Escape")
         page.wait_for_timeout(250)
@@ -825,7 +825,7 @@ def main() -> int:
         page.screenshot(path=str(DOWN / "ktripkit-home-mobile-visual.png"), full_page=True)
 
         # the slim home: under half the previous scroll length on a phone
-        for lang in ("en", "ja", "zh-tw", "zh-cn", "ko"):
+        for lang in ("en", "es", "id", "ja", "zh-tw", "zh-cn", "ko"):
             page.goto(f"http://127.0.0.1:{PORT}/{lang}/", wait_until="networkidle")
             page.wait_for_timeout(350)
             height = page.evaluate("document.documentElement.scrollHeight")

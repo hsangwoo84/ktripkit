@@ -35,16 +35,35 @@ AUTHOR = "K-TripKit"
 REQUIRED = ("short", "kicker", "h1", "lead", "title", "headline", "description",
             "summary", "keywords", "faq", "body")
 
+# A post has to exist in the five languages the daily publisher writes. Spanish
+# and Indonesian are added post by post, so a post without them still builds
+# everywhere else and the /es/ and /id/ hub sends readers to the English one.
+CORE_LANGS = ("en", "ja", "zh-tw", "zh-cn", "ko")
+
+
+def post_langs(post: dict) -> list[str]:
+    """Languages this post is actually written in, in menu order."""
+    return [code for code in BLOG if code in (post.get("langs") or {})]
+
+
 LABELS = {
-    "summary": {"en": "In 3 lines", "ja": "3行まとめ", "zh-tw": "3 行總結", "zh-cn": "3 行总结", "ko": "3줄 요약"},
-    "faq": {"en": "FAQ", "ja": "よくある質問", "zh-tw": "常見問題", "zh-cn": "常见问题", "ko": "자주 묻는 질문"},
-    "next": {"en": "Read next", "ja": "次に読む", "zh-tw": "接著讀", "zh-cn": "接着读", "ko": "이어서 보기"},
-    "from_tool": {"en": "The guide behind this tool", "ja": "このツールの詳しい解説", "zh-tw": "這個工具的完整說明",
-                 "zh-cn": "这个工具的完整说明", "ko": "이 도구의 자세한 설명"},
-    "home": {"en": "Home", "ja": "ホーム", "zh-tw": "首頁", "zh-cn": "首页", "ko": "홈"},
-    "sources": {"en": "Sources", "ja": "出典", "zh-tw": "資料來源", "zh-cn": "资料来源", "ko": "출처"},
+    "summary": {"en": "In 3 lines", "es": "En 3 líneas", "id": "Dalam 3 baris",
+                "ja": "3行まとめ", "zh-tw": "3 行總結", "zh-cn": "3 行总结", "ko": "3줄 요약"},
+    "faq": {"en": "FAQ", "es": "Preguntas frecuentes", "id": "Pertanyaan umum",
+            "ja": "よくある質問", "zh-tw": "常見問題", "zh-cn": "常见问题", "ko": "자주 묻는 질문"},
+    "next": {"en": "Read next", "es": "Para seguir leyendo", "id": "Baca berikutnya",
+             "ja": "次に読む", "zh-tw": "接著讀", "zh-cn": "接着读", "ko": "이어서 보기"},
+    "from_tool": {"en": "The guide behind this tool", "es": "La guía detrás de esta herramienta",
+                  "id": "Panduan di balik alat ini", "ja": "このツールの詳しい解説", "zh-tw": "這個工具的完整說明",
+                  "zh-cn": "这个工具的完整说明", "ko": "이 도구의 자세한 설명"},
+    "home": {"en": "Home", "es": "Inicio", "id": "Beranda",
+             "ja": "ホーム", "zh-tw": "首頁", "zh-cn": "首页", "ko": "홈"},
+    "sources": {"en": "Sources", "es": "Fuentes", "id": "Sumber",
+                "ja": "出典", "zh-tw": "資料來源", "zh-cn": "资料来源", "ko": "출처"},
     "disclaimer": {
         "en": "Independent guide. Fares, timetables and refund schedules change — check the operator on the day.",
+        "es": "Guía independiente. Las tarifas, los horarios y las tablas de devolución cambian: confirma con el operador el mismo día.",
+        "id": "Panduan independen. Tarif, jadwal, dan tabel pengembalian pajak bisa berubah — periksa lagi ke operator pada hari itu.",
         "ja": "独立系のガイドです。運賃・時刻表・還付表は変わります。当日は運行会社の案内を確認してください。",
         "zh-tw": "獨立指南。票價、時刻表與退稅級距會變動，當天請以營運單位公告為準。",
         "zh-cn": "独立指南。票价、时刻表与退税级距会变动，当天请以运营单位公告为准。",
@@ -82,10 +101,9 @@ def load_posts() -> list[dict]:
         if not data.get("publish"):
             raise SystemExit(f"blog: publish date missing in {path.name}")
         langs = data.get("langs") or {}
-        for code in BLOG:
-            if code not in langs:
-                raise SystemExit(f"blog: {path.name} misses language {code}")
-            entry = langs[code]
+        for code, entry in langs.items():
+            if code not in BLOG:
+                raise SystemExit(f"blog: {path.name} has an unknown language {code!r}")
             missing = [k for k in REQUIRED if not entry.get(k)]
             if missing:
                 raise SystemExit(f"blog: {path.name} [{code}] missing {missing}")
@@ -101,6 +119,9 @@ def load_posts() -> list[dict]:
                 raise SystemExit(f"blog: {path.name} [{code}] title {len(entry['title'])} chars")
             if not (40 <= len(entry["description"]) <= 225):
                 raise SystemExit(f"blog: {path.name} [{code}] description {len(entry['description'])} chars")
+        for code in CORE_LANGS:
+            if code not in langs:
+                raise SystemExit(f"blog: {path.name} misses language {code}")
         urls = {code: [u for _, u in langs[code].get("sources") or []] for code in langs}
         if len({tuple(v) for v in urls.values()}) != 1:
             raise SystemExit(f"blog: {path.name} source URLs differ between languages")
@@ -129,6 +150,23 @@ def post_path(lang: str, slug: str) -> str:
     return path(lang, f"/blog/{slug}/")
 
 
+def card_entry(post: dict, lang: str) -> dict:
+    """The post's text in `lang`, or the English text when it is not translated
+    yet — the hub still lists every article, marked EN."""
+    return post["langs"].get(lang) or post["langs"]["en"]
+
+
+def card_path(post: dict, lang: str) -> str:
+    """Where a card goes: its own translation, or the English article."""
+    return post_path(lang if lang in post["langs"] else "en", post["slug"])
+
+
+def en_tag(post: dict, lang: str) -> str:
+    if lang in post["langs"] or lang == "en":
+        return ""
+    return '<span class="blog-meta">EN</span>'
+
+
 def cover_url(slug: str) -> str:
     return f"/assets/blog/{slug}-cover.webp"
 
@@ -150,6 +188,10 @@ def fmt_date(iso: str, lang: str) -> str:
         return f"{d} {('Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec')[m - 1]} {y}"
     if lang == "ko":
         return f"{y}년 {m}월 {d}일"
+    if lang == "es":
+        return f"{d} {('ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic')[m - 1]} {y}"
+    if lang == "id":
+        return f"{d} {('Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des')[m - 1]} {y}"
     return f"{y}年{m}月{d}日"
 
 
@@ -285,7 +327,7 @@ def tool_posts_html(lang: str, tool_slug: str, posts: list[dict] | None = None, 
     """
     copy = BLOG[lang]
     rows = [p for p in (posts if posts is not None else published())
-            if tool_slug in (p.get("cta") or [])]
+            if tool_slug in (p.get("cta") or []) and lang in p["langs"]]
     if not rows:
         return ""
     items = "".join(
@@ -303,7 +345,7 @@ def tool_posts_html(lang: str, tool_slug: str, posts: list[dict] | None = None, 
 
 def related_html(lang: str, slug: str, category: str, posts: list[dict]) -> str:
     copy = BLOG[lang]
-    others = [p for p in posts if p["slug"] != slug]
+    others = [p for p in posts if p["slug"] != slug and lang in p["langs"]]
     others.sort(key=lambda p: (p["category"] != category, p["publish"]), reverse=True)
     cards = []
     for p in others[:3]:
@@ -341,14 +383,14 @@ def hub_render(lang: str, posts: list[dict] | None = None) -> dict:
     feat = featured(posts)
     feat_html = ""
     if feat:
-        t = feat["langs"][lang]
+        t = card_entry(feat, lang)
         feat_html = (
             f'<section class="blog-featured" aria-labelledby="blogFeatTitle">'
-            f'<a class="bf-card" href="{post_path(lang, feat["slug"])}" data-cat="{feat["category"]}">'
+            f'<a class="bf-card" href="{card_path(feat, lang)}" data-cat="{feat["category"]}">'
             f'<span class="bf-thumb"><img src="{cover_url(feat["slug"])}" alt="{e(t.get("cover_alt", ""))}" '
             f'width="1600" height="900" fetchpriority="high" decoding="async"></span>'
             f'<span class="bf-body"><span class="bf-top">{badge(lang, feat["category"])}'
-            f'<span class="bf-lab">{e(copy["featured"])}</span></span>'
+            f'<span class="bf-lab">{e(copy["featured"])}</span>{en_tag(feat, lang)}</span>'
             f'<b class="bf-title" id="blogFeatTitle">{e(t["h1"])}</b>'
             f'<span class="bf-sum">{e(t["summary"][0])}</span>'
             f'<span class="bf-meta">{fmt_date(feat["publish"], lang)}<span class="bf-sep" aria-hidden="true">·</span>'
@@ -358,12 +400,13 @@ def hub_render(lang: str, posts: list[dict] | None = None) -> dict:
     for p in posts:
         if feat and p["slug"] == feat["slug"]:
             continue
-        t = p["langs"][lang]
+        t = card_entry(p, lang)
         cards.append(
-            f'<a class="blog-card" href="{post_path(lang, p["slug"])}" data-cat="{p["category"]}">'
+            f'<a class="blog-card" href="{card_path(p, lang)}" data-cat="{p["category"]}">'
             f'<span class="blog-card-thumb"><img src="{cover_url(p["slug"])}" alt="" aria-hidden="true" '
             f'width="1600" height="900" loading="lazy" decoding="async"></span>'
             f'<span class="blog-card-body"><span class="blog-card-top">{badge(lang, p["category"])}'
+            f'{en_tag(p, lang)}'
             f'<span class="blog-meta">{read_minutes(t)} {e(copy["read"])}</span></span>'
             f'<b>{e(t["h1"])}</b>'
             f'<span class="blog-answer">{e(t["summary"][0])}</span>'
@@ -395,13 +438,13 @@ def hub_render(lang: str, posts: list[dict] | None = None) -> dict:
          "description": copy["hub_desc"], "isAccessibleForFree": True,
          "publisher": {"@type": "Organization", "name": SITE, "url": "{{BASE}}/",
                        "logo": {"@type": "ImageObject", "url": "{{BASE}}/assets/img/icon-512.png"}},
-         "blogPost": [{"@type": "BlogPosting", "headline": p["langs"][lang]["headline"],
-                       "url": "{{BASE}}" + post_path(lang, p["slug"]),
+         "blogPost": [{"@type": "BlogPosting", "headline": card_entry(p, lang)["headline"],
+                       "url": "{{BASE}}" + card_path(p, lang),
                        "datePublished": p["publish"] + "T09:00:00+09:00"} for p in posts]},
         {"@context": "https://schema.org", "@type": "ItemList",
          "name": f"{SITE} blog — {n} articles", "numberOfItems": n,
-         "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": p["langs"][lang]["h1"],
-                              "url": "{{BASE}}" + post_path(lang, p["slug"])} for i, p in enumerate(posts)]},
+         "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": card_entry(p, lang)["h1"],
+                              "url": "{{BASE}}" + card_path(p, lang)} for i, p in enumerate(posts)]},
     ]
     return {"suffix": HUB_SUFFIX, "page": "blog", "title": copy["hub_title"], "desc": copy["hub_desc"],
             "body": body, "jsonld": jsonld, "og_type": "website", "og_image": None,
@@ -488,6 +531,7 @@ def article_render(lang: str, post: dict, posts: list[dict]) -> dict:
     ]
     return {"suffix": f"/blog/{slug}/", "page": "blog", "title": t["title"], "desc": t["description"],
             "body": body, "jsonld": jsonld, "og_type": "article", "og_image": cover_og(slug),
+            "langs": post_langs(post),
             "breadcrumb": [("home", path(lang, "/")), ("blog", path(lang, HUB_SUFFIX))],
             "article": {"title": t["h1"], "category": cat, "slug": slug}}
 
@@ -497,7 +541,7 @@ def _home_label(lang: str) -> str:
 
 
 def _html_lang(lang: str) -> str:
-    return {"en": "en", "ja": "ja", "zh-tw": "zh-Hant", "zh-cn": "zh-Hans", "ko": "ko"}[lang]
+    return {"en": "en", "es": "es", "id": "id", "ja": "ja", "zh-tw": "zh-Hant", "zh-cn": "zh-Hans", "ko": "ko"}[lang]
 
 
 def _v() -> str:
@@ -510,6 +554,8 @@ def render_all(lang: str) -> list[dict]:
     posts = published()
     out = [hub_render(lang, posts)]
     for p in posts:
+        if lang not in post_langs(p):
+            continue
         out.append(article_render(lang, p, posts))
     return out
 
@@ -519,14 +565,15 @@ def sitemap_rows(lang: str, base: str) -> list[tuple[str, str, str, str]]:
     """(suffix, lastmod, changefreq, priority) for the hub and every post."""
     rows = [(HUB_SUFFIX, today(), "daily" if today() else "weekly", "0.9")]
     for p in published():
-        rows.append((f"/blog/{p['slug']}/", p.get("updated") or p["publish"], "monthly", "0.8"))
+        if lang in post_langs(p):
+            rows.append((f"/blog/{p['slug']}/", p.get("updated") or p["publish"], "monthly", "0.8"))
     return rows
 
 
 def rss_xml(lang: str, base: str) -> str:
     from xml.sax.saxutils import escape as xe
     copy = BLOG[lang]
-    posts = published()
+    posts = [p for p in published() if lang in post_langs(p)]
     items = []
     for p in posts:
         t = p["langs"][lang]

@@ -3,7 +3,7 @@
   'use strict';
   var body = document.body;
   var lang = body.getAttribute('data-lang') || 'en';
-  var LOCALES = { en: 'en-US', ja: 'ja-JP', 'zh-tw': 'zh-TW', 'zh-cn': 'zh-CN', ko: 'ko-KR' };
+  var LOCALES = { en: 'en-US', es: 'es-ES', id: 'id-ID', ja: 'ja-JP', 'zh-tw': 'zh-TW', 'zh-cn': 'zh-CN', ko: 'ko-KR' };
   var locale = LOCALES[lang] || 'en-US';
   var i18nEl = document.getElementById('page-i18n');
   var I18N = {};

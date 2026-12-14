@@ -1,4 +1,4 @@
-"""Blog UI copy for the five languages.
+"""Blog UI copy for the seven languages.
 
 Everything the `/blog/` hub and article template print that is not part of a
 post's own text lives here, so `tools/blog.py` stays language-agnostic.
@@ -49,6 +49,90 @@ BLOG = {
             "transit-card": "Climate Card vs T-money",
             "ticketing-clock": "Ticket drop countdown",
             "emergency": "Emergency numbers + pharmacy card",
+        },
+    },
+    "es": {
+        "nav": "Blog",
+        "more_note": "Tarifas, horarios y tablas de devolución con su fecha de revisión",
+        "kicker": "Blog de K-TripKit",
+        "hub_h1": "Corea con los números a la vista",
+        "hub_title": "Blog de K-TripKit — guías de Corea con tarifas y horarios reales",
+        "hub_desc": ("Traslados nocturnos desde Incheon, reglas de devolución de IVA, últimos trenes después de un concierto "
+                     "y lo que cuesta un día en Seúl: todo sale de tarifas y horarios oficiales, con fecha y con una "
+                     "herramienta gratis al lado."),
+        "hub_lede": ("Los números que deciden un viaje por Corea —el último AREX, la devolución que te van a dar, el "
+                     "taxi después del bis— revisados en la fuente del operador y convertidos en una tabla que puedes "
+                     "mirar mientras haces cola."),
+        "featured": "Destacado",
+        "all": "Todo",
+        "filter_label": "Filtrar por tema",
+        "published": "Publicado",
+        "updated": "Actualizado",
+        "read": "min de lectura",
+        "author": "Redacción de K-TripKit",
+        "author_note": ("Redacción de viajes independiente. Las tarifas, los horarios y las tablas de devolución salen de "
+                        "la fuente oficial o del operador que cita cada página, con su fecha de revisión."),
+        "toc": "Contenido",
+        "landing_kicker": "Hazlo con tus propios números",
+        "landing_note": "Gratis · sin registro · lo que escribes no sale de tu navegador",
+        "hub_note": ("Revisado el 8 de diciembre de 2026. Las tarifas, los horarios y las tablas de devolución cambian: "
+                     "cada artículo indica su fuente y el día en que se comprobó. Sin vínculo con ningún operador."),
+        "empty": "Todavía no hay artículos en este tema.",
+        "count": "{n} artículos",
+        "cta_inline": "{tool}",
+        "cta_landing": "{tool}",
+        "cta_tool": {
+            "airport-transfer": "Calcula tu traslado desde el aeropuerto",
+            "taxi-card": "Tarifa de taxi + tarjeta con la dirección en coreano",
+            "tax-refund": "Calcula mi devolución de IVA",
+            "concert-venues": "Rutas a los recintos y últimos trenes",
+            "live-korea": "Precios, cambio y clima de hoy",
+            "diet-card": "Tarjeta de alergias en coreano",
+            "transit-card": "Climate Card o T-money",
+            "ticketing-clock": "Cuenta atrás para la venta de entradas",
+            "emergency": "Teléfonos de emergencia y tarjeta de farmacia",
+        },
+    },
+    "id": {
+        "nav": "Blog",
+        "more_note": "Tarif, jadwal, dan tabel pengembalian pajak dengan tanggal pengecekan",
+        "kicker": "Blog K-TripKit",
+        "hub_h1": "Korea dengan angka yang jelas",
+        "hub_title": "Blog K-TripKit — panduan wisata Korea dengan tarif dan jadwal asli",
+        "hub_desc": ("Transfer malam dari Bandara Incheon, aturan pengembalian pajak, kereta terakhir setelah konser, "
+                     "dan biaya sehari di Seoul — semuanya dari tarif dan jadwal resmi, bertanggal, dengan alat gratis "
+                     "di sebelahnya."),
+        "hub_lede": ("Angka yang menentukan perjalanan di Korea —AREX terakhir, uang pajak yang benar-benar kembali, taksi "
+                     "setelah encore— dicek ke sumber resmi operator dan disusun jadi tabel yang bisa dibaca sambil "
+                     "mengantre."),
+        "featured": "Pilihan",
+        "all": "Semua",
+        "filter_label": "Saring menurut topik",
+        "published": "Terbit",
+        "updated": "Diperbarui",
+        "read": "menit baca",
+        "author": "Redaksi K-TripKit",
+        "author_note": ("Redaksi perjalanan independen. Tarif, jadwal, dan tabel pengembalian pajak diambil dari sumber "
+                        "resmi atau operator yang disebut di tiap halaman, lengkap dengan tanggal pengecekan."),
+        "toc": "Isi",
+        "landing_kicker": "Hitung dengan angka Anda sendiri",
+        "landing_note": "Gratis · tanpa pendaftaran · yang Anda ketik tidak keluar dari peramban",
+        "hub_note": ("Dicek 8 Desember 2026. Tarif, jadwal, dan tabel pengembalian pajak berubah — setiap artikel "
+                     "menyebut sumbernya dan tanggal pengecekannya. Tidak berafiliasi dengan operator mana pun."),
+        "empty": "Belum ada artikel di topik ini.",
+        "count": "{n} artikel",
+        "cta_inline": "{tool}",
+        "cta_landing": "{tool}",
+        "cta_tool": {
+            "airport-transfer": "Hitung transfer dari bandara",
+            "taxi-card": "Tarif taksi + kartu alamat bahasa Korea",
+            "tax-refund": "Hitung pengembalian pajak saya",
+            "concert-venues": "Rute ke venue dan kereta terakhir",
+            "live-korea": "Harga, kurs, dan cuaca hari ini",
+            "diet-card": "Kartu alergi bahasa Korea",
+            "transit-card": "Climate Card vs T-money",
+            "ticketing-clock": "Hitung mundur penjualan tiket",
+            "emergency": "Nomor darurat + kartu apotek",
         },
     },
     "ja": {
@@ -211,9 +295,14 @@ BLOG = {
 }
 
 CATEGORIES = {
-    "transit": {"en": "Airport & transit", "ja": "空港・交通", "zh-tw": "機場・交通", "zh-cn": "机场·交通", "ko": "교통·공항"},
-    "money": {"en": "Money & refunds", "ja": "支払い・免税", "zh-tw": "付款・退稅", "zh-cn": "支付·退税", "ko": "결제·환급"},
-    "kpop": {"en": "K-pop & shows", "ja": "K-POP・公演", "zh-tw": "K-POP・演出", "zh-cn": "K-POP·演出", "ko": "K-POP·공연"},
-    "food": {"en": "Food & daily life", "ja": "グルメ・生活", "zh-tw": "美食・生活", "zh-cn": "美食·生活", "ko": "맛집·생활"},
-    "course": {"en": "Routes & areas", "ja": "コース・街歩き", "zh-tw": "路線・街區", "zh-cn": "路线·街区", "ko": "코스·동네"},
+    "transit": {"en": "Airport & transit", "es": "Aeropuerto y transporte", "id": "Bandara & transportasi",
+                "ja": "空港・交通", "zh-tw": "機場・交通", "zh-cn": "机场·交通", "ko": "교통·공항"},
+    "money": {"en": "Money & refunds", "es": "Dinero y devoluciones", "id": "Uang & pengembalian pajak",
+              "ja": "支払い・免税", "zh-tw": "付款・退稅", "zh-cn": "支付·退税", "ko": "결제·환급"},
+    "kpop": {"en": "K-pop & shows", "es": "K-pop y conciertos", "id": "K-pop & konser",
+             "ja": "K-POP・公演", "zh-tw": "K-POP・演出", "zh-cn": "K-POP·演出", "ko": "K-POP·공연"},
+    "food": {"en": "Food & daily life", "es": "Comida y día a día", "id": "Kuliner & keseharian",
+             "ja": "グルメ・生活", "zh-tw": "美食・生活", "zh-cn": "美食·生活", "ko": "맛집·생활"},
+    "course": {"en": "Routes & areas", "es": "Rutas y barrios", "id": "Rute & kawasan",
+               "ja": "コース・街歩き", "zh-tw": "路線・街區", "zh-cn": "路线·街区", "ko": "코스·동네"},
 }

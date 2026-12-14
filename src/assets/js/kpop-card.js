@@ -334,12 +334,23 @@
     });
   }
 
+  /* GA4: one kpop_card_create per distinct card, not one per countdown tick. */
+  var lastCardSig = '';
+  function trackCreate() {
+    if (!K.track || showMs === null) return;
+    var sig = [groupEl && groupEl.value, showMs, ticketMs].join('|');
+    if (sig === lastCardSig) return;
+    lastCardSig = sig;
+    K.track('kpop_card_create', { tool_name: 'kpop', has_ticket: ticketMs !== null ? 'yes' : 'no' });
+  }
+
   function refresh() {
     showMs = kstMs(sDate && sDate.value, sTime && sTime.value);
     ticketMs = kstMs(tDate && tDate.value, tTime && tTime.value);
     if (timer) { clearInterval(timer); timer = null; }
     tick();
     if (showMs !== null || ticketMs !== null) timer = setInterval(tick, 1000);
+    trackCreate();
   }
 
   function flash(msg) {
@@ -362,6 +373,7 @@
       a.click();
       document.body.removeChild(a);
       setTimeout(function () { URL.revokeObjectURL(a.href); }, 2500);
+      if (K.track) K.track('kpop_card_download', { tool_name: 'kpop' });
       flash(ui.download || '');
     }, 'image/png');
   }
@@ -413,6 +425,7 @@
       try {
         file = blob ? new File([blob], 'ktripkit-dday.png', { type: 'image/png' }) : null;
       } catch (e) { file = null; }
+      if (K.track) K.track('kpop_card_share', { tool_name: 'kpop', method: 'web_share' });
       if (file && navigator.canShare && navigator.canShare({ files: [file] })) {
         navigator.share({ files: [file], text: text, title: ui.dday || 'D-day' }).catch(function () {});
       } else if (navigator.share) {
@@ -420,6 +433,7 @@
       } else if (K.share) {
         K.share({ text: text });
       } else {
+        if (K.track) K.track('kpop_card_share', { tool_name: 'kpop', method: 'copy' });
         K.copy && K.copy(text).then(function () { flash(ui.share_copied || ''); });
       }
     }, 'image/png');

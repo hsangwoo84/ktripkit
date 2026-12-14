@@ -18,8 +18,10 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parent.parent
 PUBLIC = ROOT / "public"
 BASE = "https://ktripkit.com"
-LANGS = ["en", "ja", "zh-tw", "zh-cn", "ko"]
-HTML_LANG = {"en": "en", "ja": "ja", "zh-tw": "zh-Hant", "zh-cn": "zh-Hans", "ko": "ko"}
+LANGS = ["en", "es", "id", "ja", "zh-tw", "zh-cn", "ko"]
+HTML_LANG = {"en": "en", "es": "es", "id": "id", "ja": "ja", "zh-tw": "zh-Hant",
+             "zh-cn": "zh-Hans", "ko": "ko"}
+OG_LOCALES = {"en_US", "es_ES", "id_ID", "ja_JP", "zh_TW", "zh_CN", "ko_KR"}
 TOOLS = ["tax-refund", "korean-numbers", "transit-card", "airport-transfer", "taxi-card",
          "live-korea", "ticketing-clock", "concert-venues", "diet-card", "emergency"]
 GUIDES = ["olive-young-tax-refund", "money-payments-korea", "climate-card-vs-tmoney",
@@ -67,6 +69,25 @@ BLOG_POSTS = ["incheon-airport-to-seoul-late-night-2026",
               "seoul-4-day-first-itinerary-2026"]
 
 
+def post_langs() -> dict[str, list[str]]:
+    """Which languages each blog article exists in (es/id are added post by post)."""
+    out = {}
+    for f in sorted((ROOT / "src" / "data" / "blog").glob("*.json")):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        out[d["slug"]] = [code for code in LANGS if code in d["langs"]]
+    return out
+
+
+POST_LANGS = post_langs()
+
+
+def langs_for(path: str) -> list[str]:
+    parts = path.strip("/").split("/")
+    if len(parts) == 3 and parts[1] == "blog" and parts[2] in POST_LANGS:
+        return POST_LANGS[parts[2]]
+    return LANGS
+
+
 def expected_paths() -> set[str]:
     out = set()
     for lang in LANGS:
@@ -80,7 +101,8 @@ def expected_paths() -> set[str]:
         out.add(f"/{lang}/privacy/")
         out.add(f"/{lang}/blog/")
         for slug in BLOG_POSTS:
-            out.add(f"/{lang}/blog/{slug}/")
+            if lang in POST_LANGS.get(slug, LANGS):
+                out.add(f"/{lang}/blog/{slug}/")
         for s in TOOLS:
             out.add(f"/{lang}/tools/{s}/")
         for s in GUIDES:
@@ -215,13 +237,14 @@ def check_page(path: str, lang: str) -> None:
             err(f"{where}: og:type {p.metas.get('og:type')!r} != 'article'")
     elif og_image != BASE + "/assets/img/og.png":
         err(f"{where}: og:image mismatch")
-    if p.metas.get("og:locale") not in ("en_US", "ja_JP", "zh_TW", "zh_CN", "ko_KR"):
+    if p.metas.get("og:locale") not in OG_LOCALES:
         err(f"{where}: og:locale {p.metas.get('og:locale')!r}")
 
     # hreflang
     alts = [l for l in p.links if l.get("rel") == "alternate" and l.get("hreflang")]
     codes = {l["hreflang"] for l in alts}
-    want = set(HTML_LANG.values()) | {"x-default"}
+    allow = langs_for(path)
+    want = {HTML_LANG[c] for c in allow} | {"x-default"}
     if codes != want:
         err(f"{where}: hreflang set {sorted(codes)} != {sorted(want)}")
     for l in alts:
@@ -283,10 +306,10 @@ def main() -> int:
         lang = path.split("/")[1]
         check_page(path, lang)
 
-    # language parity: every expected page exists in all four languages
+    # language parity: every expected page exists in the languages it is written in
     for path in pages:
         parts = path.split("/")
-        for lang in LANGS:
+        for lang in langs_for(path):
             alt = "/" + lang + "/" + "/".join(parts[2:])
             if not file_for(alt):
                 err(f"language parity: {alt} missing")
@@ -313,7 +336,7 @@ def main() -> int:
     suffixes = {p.split("/", 2)[2] if p.count("/") >= 3 else "" for p in pages}
     for suffix in suffixes:
         tail = ("/" + suffix) if suffix else "/"
-        for lang in LANGS:
+        for lang in langs_for("/en" + tail):
             if f"<loc>{BASE}/{lang}{tail}</loc>" not in sm:
                 err(f"sitemap: missing {lang}{tail}")
         if f'hreflang="x-default" href="{BASE}/en{tail}"' not in sm:

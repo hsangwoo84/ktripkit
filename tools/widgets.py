@@ -85,6 +85,7 @@ def concert_venues(C: dict, lang: str) -> str:
             "area": loc.get("area") or v["area"],
             "capacity": v["capacity"],
             "walk": v["walk"],
+            "closed": v.get("closed", ""),
             "routes": {k: {"m": t[0], "n": t[1]} for k, t in v["routes"].items()},
             "last_wd": v["last_wd"],
             "last_we": v["last_we"],

@@ -63,6 +63,7 @@
     });
     var wd = leaveBy(v, v.last_wd), we = leaveBy(v, v.last_we);
     panel.innerHTML =
+      (v.closed ? '<p class="venue-alert"><b>' + esc(ui.closed || 'Closed') + '</b> ' + esc(v.note) + '</p>' : '') +
       '<div class="venue-title"><h3>' + esc(v.name) + '</h3><span class="venue-ko">' + esc(v.ko) + '</span></div>' +
       '<p class="venue-meta">' + esc(v.area) + ' · ' + (ui.capacity || 'Capacity') + ' ' + esc(v.capacity) + '</p>' +
       '<div class="venue-grid">' +
@@ -79,7 +80,7 @@
         '<div class="venue-box"><h4>' + esc(ui.locker || 'Lockers') + '</h4><p>' + esc(v.tip) + '</p></div>' +
         '<div class="venue-box"><h4>' + esc(ui.taxi || 'Taxi') + '</h4><p>' + esc(v.taxi) + '</p></div>' +
       '</div>' +
-      '<p class="venue-note">' + esc(v.note) + '</p>' +
+      (v.closed ? '' : '<p class="venue-note">' + esc(v.note) + '</p>') +
       '<div class="btnrow"><a class="btn btn-ghost btn-sm" target="_blank" rel="noopener" href="https://map.naver.com/p/search/' + encodeURIComponent(v.ko) + '">' + esc(ui.map || 'Open in Naver Map') + '</a></div>' +
       '<p class="venue-note">' + esc(ui.note || '') + '</p>';
     if (K.setQuery) K.setQuery({ v: state.v, from: state.b });

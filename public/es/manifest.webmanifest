@@ -1,0 +1,71 @@
+{
+  "name": "K-TripKit — Korea, Unlocked.",
+  "short_name": "K-TripKit",
+  "description": "Herramientas gratis para Corea: cuenta atrás de entradas en hora coreana, rutas a los recintos y últimos trenes, tarjetas de alergias en coreano, calculadora de devolución de IVA y Climate Card frente a T-money.",
+  "lang": "es",
+  "start_url": "/es/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbfaf7",
+  "theme_color": "#0f172a",
+  "categories": [
+    "travel",
+    "utilities",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/assets/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Emergencias y farmacia",
+      "url": "/es/tools/emergency/"
+    },
+    {
+      "name": "Tarjeta de taxi y tarifa",
+      "url": "/es/tools/taxi-card/"
+    },
+    {
+      "name": "Cambio y clima en vivo",
+      "url": "/es/tools/live-korea/"
+    },
+    {
+      "name": "Calculadora de devolución",
+      "url": "/es/tools/tax-refund/"
+    },
+    {
+      "name": "Tarjeta de alergias y dieta",
+      "url": "/es/tools/diet-card/"
+    },
+    {
+      "name": "Climate Card o T-money",
+      "url": "/es/tools/transit-card/"
+    },
+    {
+      "name": "Rutas",
+      "url": "/es/courses/"
+    },
+    {
+      "name": "Reloj de entradas K-POP",
+      "url": "/es/tools/ticketing-clock/"
+    }
+  ]
+}

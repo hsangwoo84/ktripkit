@@ -8,6 +8,7 @@ Four languages, five tools, four guides. Standard library only.
 """
 from __future__ import annotations
 
+import copy
 import hashlib
 import html
 import json
@@ -28,6 +29,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import data  # noqa: E402
 from content import en, ja, zh_tw, zh_cn, ko  # noqa: E402
+from content import es as es_c  # noqa: E402
+from content import id as id_c  # noqa: E402
 from content.additions import ADD  # noqa: E402
 from content.additions_zh import ADD_ZH  # noqa: E402
 from content.newtools import NT  # noqa: E402
@@ -60,6 +63,33 @@ for _code in RAW:
     _c = deep_merge(deep_merge(deep_merge(deep_merge(deep_merge(deep_merge(RAW[_code], ADD_ALL[_code]), NT[_code]), EMG[_code]), TRIM[_code]), NUM[_code]), {"kpop": HUB[_code]})
     CONTENT[_code] = deep_merge(_c, {"slim": SLIM[_code]})
 LANGS = [l[0] for l in data.LANGS]
+
+
+def localize(base: dict, table: dict, meta: dict) -> dict:
+    """Copy of the English content tree with `table` applied by dotted path.
+
+    Paths that a language file does not carry keep the English string, so a
+    half-finished translation still builds; tests/test_tools.py is what makes a
+    missing path a failure.
+    """
+    out = copy.deepcopy(base)
+    for dotted, value in table.items():
+        parts = dotted.split(".")
+        cur = out
+        for part in parts[:-1]:
+            cur = cur[int(part)] if isinstance(cur, list) else cur[part]
+        last = parts[-1]
+        if isinstance(cur, list):
+            cur[int(last)] = value
+        else:
+            cur[last] = value
+    out.update(meta)
+    return out
+
+
+# es / id are written as one path → copy table each, on top of the English tree.
+for _code, _mod in (("es", es_c), ("id", id_c)):
+    CONTENT[_code] = localize(CONTENT["en"], _mod.T, _mod.META)
 LANG_META = {l[0]: {"html": l[1], "native": l[2], "short": l[3], "og": l[4]} for l in data.LANGS}
 BASE = data.BASE_URL
 
@@ -114,17 +144,20 @@ def asset_v(rel: str) -> str:
     return hashlib.md5(p.read_bytes()).hexdigest()[:8] if p.exists() else "0"
 
 
-def hreflang_block(suffix: str, current: str) -> str:
+def hreflang_block(suffix: str, current: str, langs=None) -> str:
+    """Alternates for a page. `langs` narrows them to the languages a blog post
+    is actually translated into; everything else carries all of them."""
+    codes = langs or LANGS
     out = []
-    for code in LANGS:
+    for code in codes:
         out.append(f'<link rel="alternate" hreflang="{LANG_META[code]["html"]}" href="{url(code, suffix)}">')
     out.append(f'<link rel="alternate" hreflang="x-default" href="{url("en", suffix)}">')
     return "\n".join(out)
 
 
-def lang_items(suffix: str, current: str) -> str:
+def lang_items(suffix: str, current: str, langs=None) -> str:
     out = []
-    for code in LANGS:
+    for code in (langs or LANGS):
         m = LANG_META[code]
         cur = ' aria-current="true"' if code == current else ""
         out.append(f'<li><a href="{path(code, suffix)}" hreflang="{m["html"]}" lang="{m["html"]}"{cur}>'
@@ -222,7 +255,7 @@ def guide_card(C: dict, lang: str, slug: str) -> str:
             f'<span class="card-go" aria-hidden="true">→</span></a>')
 
 
-def bottom_nav(C: dict, lang: str, suffix: str, page: str) -> str:
+def bottom_nav(C: dict, lang: str, suffix: str, page: str, langs=None) -> str:
     """Mobile bottom tab bar plus its "more" sheet, in the page's language.
 
     Rendered on every /{lang}/ page; the active tab follows the section so a
@@ -251,7 +284,7 @@ def bottom_nav(C: dict, lang: str, suffix: str, page: str) -> str:
     ])
 
     lang_links = ""
-    for code in LANGS:
+    for code in (langs or LANGS):
         m = LANG_META[code]
         cur = ' aria-current="true"' if code == lang else ""
         lang_links += (f'<a href="{path(code, "/")}" hreflang="{m["html"]}" lang="{m["html"]}"{cur}>'
@@ -355,7 +388,7 @@ HEAD_EXTRA = head_extra_html()
 
 def layout(C: dict, lang: str, *, title: str, desc: str, body: str, suffix: str,
            page: str, script: str | None = None, jsonld_objs=None, og_type: str = "website",
-           og_image: str | None = None, body_attr: str = "") -> str:
+           og_image: str | None = None, body_attr: str = "", langs=None) -> str:
     m = LANG_META[lang]
     nav = C["nav"]
     foot_tools = "".join(f'<a href="{path(lang, "/tools/" + s + "/")}">{e(C["tools"][s]["name"])}</a>' for s in TOOLS)
@@ -378,7 +411,7 @@ def layout(C: dict, lang: str, *, title: str, desc: str, body: str, suffix: str,
     return BASE_T.substitute(
         html_lang=m["html"], lang=lang, lang_short=m["short"], og_locale=m["og"], page=page,
         title=e(title), desc=e(desc), canonical=url(lang, suffix),
-        hreflang=hreflang_block(suffix, lang),
+        hreflang=hreflang_block(suffix, lang, langs),
         og_type=og_type, og_title=e(title), base=BASE, head_extra=HEAD_EXTRA,
         og_image=BASE + (og_image or "/assets/img/og.png"), body_attr=body_attr,
         nav_blog=e(BLOG_COPY[lang]["nav"]), blog_cur=cur["blog"],
@@ -389,7 +422,7 @@ def layout(C: dict, lang: str, *, title: str, desc: str, body: str, suffix: str,
         tools_cur=cur["tools"], courses_cur=cur["courses"], guides_cur=cur["guides"], about_cur=cur["about"],
         nav_tools=e(nav["tools"]), nav_courses=e(nav["courses"]), nav_guides=e(nav["guides"]), nav_about=e(nav["about"]),
         nav_menu=e(C["common"]["menu"]), nav_feedback=e(C["common"]["feedback"]),
-        lang_switch=e(C["common"]["lang_switch"]), lang_items=lang_items(suffix, lang),
+        lang_switch=e(C["common"]["lang_switch"]), lang_items=lang_items(suffix, lang, langs),
         pwa_save=e(pwa["save"]), pwa_add=e(pwa["add"]), pwa_how=e(pwa["how"]),
         pwa_sheet_title=e(pwa["sheet_title"]), pwa_confirm=e(pwa["confirm"]),
         pwa_title=e(pwa["title"]), pwa_body=e(pwa["body"]), pwa_later=e(pwa["later"]),
@@ -397,7 +430,7 @@ def layout(C: dict, lang: str, *, title: str, desc: str, body: str, suffix: str,
         footer_note=e(C["common"]["footer_note"]), updated=e(C["common"]["updated"]),
         privacy=e(C["common"]["privacy"]), disclaimer=e(C["common"]["disclaimer"]),
         foot_tools=foot_tools, foot_guides=foot_guides, body=body, scripts=script_tag,
-        bottom_nav=bottom_nav(C, lang, suffix, page),
+        bottom_nav=bottom_nav(C, lang, suffix, page, langs),
     )
 
 
@@ -935,7 +968,8 @@ def kpop_hub_page(C: dict, lang: str) -> str:
     # repeats, four at most.
     kp_seen, kp_rows = set(), []
     for p in blog.published():
-        if not (set(p.get("cta") or []) & {"ticketing-clock", "concert-venues"}) or p["slug"] in kp_seen:
+        if (not (set(p.get("cta") or []) & {"ticketing-clock", "concert-venues"})
+                or p["slug"] in kp_seen or lang not in p["langs"]):
             continue
         kp_seen.add(p["slug"])
         kp_rows.append(
@@ -1094,7 +1128,7 @@ def root_page() -> str:
         head_extra=HEAD_EXTRA, css_v=asset_v("css/style.css"), app_v=asset_v("js/app.js"), ga_v=asset_v("js/ga.js"),
         jsonld=jsonld([{"@context": "https://schema.org", "@type": "WebSite", "name": "K-TripKit",
                         "alternateName": "Korea, Unlocked.", "url": BASE + "/",
-                        "inLanguage": ["en", "ja", "zh-Hant", "zh-Hans", "ko"]}]),
+                        "inLanguage": [LANG_META[c]["html"] for c in LANGS]}]),
         skip=e(C["common"]["skip"]), tools_cur="", courses_cur="", guides_cur="", about_cur="",
         nav_tools=e(nav["tools"]), nav_courses=e(nav["courses"]), nav_guides=e(nav["guides"]), nav_about=e(nav["about"]),
         nav_menu=e(C["common"]["menu"]), nav_feedback=e(C["common"]["feedback"]),
@@ -1111,6 +1145,15 @@ def root_page() -> str:
 
 
 # ------------------------------------------------------------------ outputs
+def alt_langs(suffix: str):
+    """Languages a given suffix exists in. Blog articles only exist where they
+    have been translated; every other page exists in all of them."""
+    for p in blog.published():
+        if suffix == f"/blog/{p['slug']}/":
+            return blog.post_langs(p)
+    return LANGS
+
+
 def page_list():
     """(lang, suffix, kind, lastmod) for every built page, sitemap order."""
     out = []
@@ -1128,7 +1171,8 @@ def page_list():
         out.append((lang, "/about/", "about", CHECKED))
         out.append((lang, "/privacy/", "privacy", CHECKED))
         for p in blog.published():
-            out.append((lang, f"/blog/{p['slug']}/", "blogpost", p.get("updated") or p["publish"]))
+            if lang in blog.post_langs(p):
+                out.append((lang, f"/blog/{p['slug']}/", "blogpost", p.get("updated") or p["publish"]))
         out.append((lang, "/blog/", "blog", blog.published()[0]["publish"] if blog.published() else CHECKED))
     return out
 
@@ -1139,7 +1183,8 @@ def write_sitemap():
     FREQ = {"home": "monthly", "blog": "daily", "blogpost": "monthly"}
     for lang, suffix, kind, lastmod in page_list():
         loc = url(lang, suffix)
-        links = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{LANG_META[c]["html"]}" href="{url(c, suffix)}"/>' for c in LANGS)
+        codes = alt_langs(suffix)
+        links = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{LANG_META[c]["html"]}" href="{url(c, suffix)}"/>' for c in codes)
         links += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{url("en", suffix)}"/>'
         pri = PRI.get(kind, "0.7")
         rows.append(f'  <url>\n    <loc>{loc}</loc>\n    <lastmod>{lastmod}</lastmod>'
@@ -1165,8 +1210,9 @@ def write_robots():
 
 def write_llms():
     lines = ["# K-TripKit", "",
-             "> Korea, Unlocked. Free, source-linked tools and guides for visitors to Korea, in English, Japanese,",
-             "> Traditional Chinese, Simplified Chinese and Korean. No login; calculations run in the browser.",
+             "> Korea, Unlocked. Free, source-linked tools and guides for visitors to Korea, in English,",
+             "> Spanish, Indonesian, Japanese, Traditional Chinese, Simplified Chinese and Korean. No login;",
+             "> calculations run in the browser.",
              "", f"Site: {BASE}/", f"Checked: {CHECKED}", "", "## Languages"]
     for code in LANGS:
         lines.append(f"- {LANG_META[code]['native']}: {BASE}/{code}/")
@@ -1305,7 +1351,8 @@ def write_manifests():
 
 
 def write_sw():
-    core = ["/", "/en/", "/ja/", "/zh-tw/", "/zh-cn/", "/ko/", "/assets/css/style.css",
+    core = ["/"] + [f"/{lang}/" for lang in LANGS] + [
+            "/assets/css/style.css",
             "/assets/js/app.js", "/assets/js/ticketing-clock.js", "/assets/js/concert-venues.js",
             "/assets/js/diet-card.js", "/assets/js/tax-refund.js", "/assets/js/transit-card.js",
             "/assets/js/taxi-card.js", "/assets/js/live-korea.js", "/assets/js/emergency.js",
@@ -1315,7 +1362,7 @@ def write_sw():
     js = f"""/* K-TripKit service worker — offline shell for the tools. */
 const V = 'ktk-{version}';
 const CORE = {json.dumps(core)};
-const LANGS = ['en', 'ja', 'zh-tw', 'zh-cn', 'ko'];
+const LANGS = {json.dumps(LANGS)};
 self.addEventListener('install', (e) => {{
   e.waitUntil(caches.open(V).then((c) => c.addAll(CORE)).catch(() => null).then(() => self.skipWaiting()));
 }});
@@ -1486,7 +1533,8 @@ def main(check: bool = False) -> int:
             (out / "index.html").write_text(
                 layout(C, lang, title=item["title"], desc=item["desc"], body=item["body"],
                        suffix=item["suffix"], page="blog", jsonld_objs=filled,
-                       og_type=item["og_type"], og_image=item["og_image"], body_attr=attr),
+                       og_type=item["og_type"], og_image=item["og_image"], body_attr=attr,
+                       langs=item.get("langs")),
                 encoding="utf-8")
     (PUBLIC / "index.html").write_text(root_page(), encoding="utf-8")
     write_sitemap()

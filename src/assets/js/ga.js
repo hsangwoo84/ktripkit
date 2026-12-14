@@ -15,7 +15,7 @@
   var articleCategory = body.getAttribute('data-article-category') || '';
   var articleSlug = body.getAttribute('data-article-slug') || '';
   var path = location.pathname;
-  var LANGS = { en: 1, ja: 1, 'zh-tw': 1, 'zh-cn': 1, ko: 1 };
+  var LANGS = { en: 1, es: 1, id: 1, ja: 1, 'zh-tw': 1, 'zh-cn': 1, ko: 1 };
 
   function track(name, params) {
     if (typeof window.gtag !== 'function') return;

@@ -205,7 +205,7 @@ C = {
             "name": "Venue & last train",
             "oneline": "Routes to five K-pop venues from Myeongdong, Hongdae and Gangnam — plus the last train that will actually get you home.",
             "title": "Seoul Concert Venues, Routes & Last Trains (2026) | K-TripKit",
-            "desc": "KSPO DOME, Gocheok Sky Dome, Inspire Arena, Jamsil Indoor Stadium and Seoul World Cup Stadium: nearest station, route from Myeongdong/Hongdae/Gangnam, lockers and last-train times.",
+            "desc": "KSPO DOME, Gocheok Sky Dome, Inspire Arena and Seoul World Cup Stadium: nearest station, route from Myeongdong/Hongdae/Gangnam, lockers and last-train times. Jamsil Indoor Stadium has been closed since 21 September 2026.",
             "summary": [
                 "Weekend last trains leave 45–60 minutes earlier than weekday ones.",
                 "Inspire Arena is beside Incheon Airport, not Seoul; its last shuttle is 23:30.",
@@ -226,6 +226,7 @@ C = {
                 "weekend": "Sat–Sun & holidays",
                 "leave_by": "Leave the venue by",
                 "shuttle": "shuttle",
+                "closed": "Closed",
                 "locker": "Lockers",
                 "convenience": "Convenience stores",
                 "taxi": "Taxi",
@@ -686,7 +687,7 @@ C = {
   <tbody>
     <tr><td>KSPO DOME</td><td>Olympic Park (Line 5/9), Exit 3</td><td>23:49</td></tr>
     <tr><td>Gocheok Sky Dome</td><td>Guil (Line 1), Exit 2</td><td>23:10–00:19</td></tr>
-    <tr><td>Jamsil Indoor Stadium</td><td>Jamsil (Line 2/8), Exit 7</td><td>23:50–23:54</td></tr>
+    <tr><td>Jamsil Indoor Stadium — closed since 21 Sep 2026</td><td>Jamsil (Line 2/8), Exit 7 · shows moved to Jamsil Students' Gymnasium (Sports Complex, Line 2/9)</td><td>23:50–23:54</td></tr>
     <tr><td>Seoul World Cup Stadium</td><td>World Cup Stadium (Line 6), Exit 1</td><td>23:49–23:57</td></tr>
     <tr><td>Inspire Arena</td><td>AREX Cargo Terminal + shuttle</td><td>Shuttle 23:30 to T2</td></tr>
   </tbody>
@@ -761,10 +762,10 @@ C = {
             "taxi": "₩70,000–90,000 to Seoul and 60–80 min; book a call van for 3–4 people."
         },
         "jamsil": {
-            "name": "Jamsil Indoor Stadium",
+            "name": "Jamsil Indoor Stadium (closed)",
             "station": "Jamsil Stn (Line 2 & 8), Exit 7",
             "area": "Songpa-gu",
-            "note": "Line 2 inner/outer circle; weekend last train is ~1 h earlier.",
+            "note": "Closed to bookings and use since 21 September 2026 (remodelling). Concerts moved to Jamsil Students' Gymnasium — 5,400 seats, Sports Complex station (Line 2 & 9), about 8 min on foot.",
             "tip": "Station lockers fill early; Lotte World Mall has paid lockers.",
             "taxi": "Walk to Samjeon or Songpa; the Exit 7 rank is the worst spot."
         },
