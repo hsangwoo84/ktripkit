@@ -61,6 +61,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/guides/"/>
   </url>
   <url>
+    <loc>https://ktripkit.com/en/kpop/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ktripkit.com/en/kpop/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/kpop/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/kpop/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/kpop/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/kpop/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/kpop/"/>
+  </url>
+  <url>
     <loc>https://ktripkit.com/en/tools/tax-refund/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
@@ -683,6 +695,18 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/guides/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/guides/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/guides/"/>
+  </url>
+  <url>
+    <loc>https://ktripkit.com/ja/kpop/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ktripkit.com/en/kpop/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/kpop/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/kpop/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/kpop/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/kpop/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/kpop/"/>
   </url>
   <url>
     <loc>https://ktripkit.com/ja/tools/tax-refund/</loc>
@@ -1309,6 +1333,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/guides/"/>
   </url>
   <url>
+    <loc>https://ktripkit.com/zh-tw/kpop/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ktripkit.com/en/kpop/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/kpop/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/kpop/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/kpop/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/kpop/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/kpop/"/>
+  </url>
+  <url>
     <loc>https://ktripkit.com/zh-tw/tools/tax-refund/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
@@ -1933,6 +1969,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/guides/"/>
   </url>
   <url>
+    <loc>https://ktripkit.com/zh-cn/kpop/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ktripkit.com/en/kpop/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/kpop/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/kpop/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/kpop/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/kpop/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/kpop/"/>
+  </url>
+  <url>
     <loc>https://ktripkit.com/zh-cn/tools/tax-refund/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
@@ -2555,6 +2603,18 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/guides/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/guides/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/guides/"/>
+  </url>
+  <url>
+    <loc>https://ktripkit.com/ko/kpop/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ktripkit.com/en/kpop/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/kpop/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/kpop/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/kpop/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/kpop/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/kpop/"/>
   </url>
   <url>
     <loc>https://ktripkit.com/ko/tools/tax-refund/</loc>

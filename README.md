@@ -10,10 +10,11 @@ Free, source-linked tools and guides for visitors to Korea, in five languages
 | Area | Path | Notes |
 | --- | --- | --- |
 | Home | `/{lang}/` | slim hero, 8-tile launcher, compact course/guide links |
-| Tools | `/{lang}/tools/` | nine tools grouped into Money, Transit, Daily, K-pop, Food |
+| Tools | `/{lang}/tools/` | ten tools grouped into Money, Transit, Daily, K-pop, Food |
 | Courses | `/{lang}/courses/` | 9 routes, filter by length / region / theme / text |
 | Guides | `/{lang}/guides/` | six long-form guides |
 | Blog | `/{lang}/blog/` | hub + articles: fares, timetables and refund tables, 5 languages |
+| K-POP | `/{lang}/kpop/` | stages on sale, NOL World ticket steps, pop-ups, D-day card generator |
 | Feedback | `/{lang}/feedback/` | private 1:1 form (Pages Function) |
 
 On phones (≤768 px) every language page carries a fixed bottom tab bar —
@@ -33,6 +34,14 @@ Tools:
 7. `concert-venues` — five venues, routes, last trains, facilities
 8. `diet-card` — Korean allergy / vegan / halal card, fullscreen + copy/share
 9. `emergency` — 119/112/1330/1345 one-tap, open pharmacy & ER (Naver Map, E-gen), 12 Korean cards (2026-12-12)
+10. `korean-numbers` — read Korean prices in Sino-Korean numerals, 만 units, table + card
+
+The K-POP hub at `/{lang}/kpop/` (2026-12-14) carries the D-day & ticketing card
+generator (`assets/js/kpop-card.js`), the stage calendar from each venue's own
+page, the NOL World sale steps and this week's pop-ups. Rows live in
+`src/data_kpop.py` with their source URL; copy lives in `src/content/kpop_hub.py`.
+A stage is only listed with a link to the page it came from — `tests/verify_site.py`
+fails if the table loses them.
 
 ## Build
 
@@ -41,7 +50,7 @@ python3 tools/make_assets.py   # icons + og.png (only when changing artwork)
 python3 tools/make_blog_covers.py  # blog covers (only when adding a post)
 python3 tools/build.py         # writes public/
 python3 tests/test_tools.py    # data + Python unit tests
-python3 tests/verify_site.py   # 217 pages: SEO, hreflang, links, JSON-LD
+python3 tests/verify_site.py   # 267 pages: SEO, hreflang, links, JSON-LD
 python3 tests/browser_test.py  # Playwright: 1280/390, console 0, CLS, tools
 ```
 

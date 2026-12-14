@@ -17,7 +17,7 @@ import sys
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from string import Template
-from urllib.parse import quote
+from urllib.parse import quote, urlparse
 from xml.sax.saxutils import escape as xml_escape
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -35,6 +35,8 @@ from content.emergency_tool import EMG  # noqa: E402
 from content.numbers_tool import NUM  # noqa: E402
 from content.slim import SLIM  # noqa: E402
 from content.trim import TRIM  # noqa: E402
+from content.kpop_hub import HUB  # noqa: E402
+import data_kpop  # noqa: E402
 import widgets  # noqa: E402
 import blog  # noqa: E402
 from content.blogcopy import BLOG as BLOG_COPY  # noqa: E402
@@ -53,7 +55,10 @@ def deep_merge(base: dict, extra: dict) -> dict:
 
 
 ADD_ALL = {"en": ADD["en"], "ja": ADD["ja"], "zh-tw": ADD_ZH["zh-tw"], "zh-cn": ADD_ZH["zh-cn"], "ko": {}}
-CONTENT = {code: deep_merge(deep_merge(deep_merge(deep_merge(deep_merge(deep_merge(RAW[code], ADD_ALL[code]), NT[code]), EMG[code]), TRIM[code]), NUM[code]), {"slim": SLIM[code]}) for code in RAW}
+CONTENT = {}
+for _code in RAW:
+    _c = deep_merge(deep_merge(deep_merge(deep_merge(deep_merge(deep_merge(RAW[_code], ADD_ALL[_code]), NT[_code]), EMG[_code]), TRIM[_code]), NUM[_code]), {"kpop": HUB[_code]})
+    CONTENT[_code] = deep_merge(_c, {"slim": SLIM[_code]})
 LANGS = [l[0] for l in data.LANGS]
 LANG_META = {l[0]: {"html": l[1], "native": l[2], "short": l[3], "og": l[4]} for l in data.LANGS}
 BASE = data.BASE_URL
@@ -236,7 +241,7 @@ def bottom_nav(C: dict, lang: str, suffix: str, page: str) -> str:
 
     tabs = "".join([
         tab("home", path(lang, "/"), n["home"], suffix == "/"),
-        tab("tools", path(lang, "/tools/"), n["tools"], suffix.startswith("/tools")),
+        tab("tools", path(lang, "/tools/"), n["tools"], suffix.startswith("/tools") or page == "kpop"),
         tab("courses", path(lang, "/courses/"), n["courses"], suffix.startswith("/courses")),
         tab("guides", path(lang, "/guides/"), n["guides"], suffix.startswith("/guides")),
         f'<button class="tab{" is-cur" if more_cur else ""}" type="button" id="more-tab" '
@@ -356,7 +361,7 @@ def layout(C: dict, lang: str, *, title: str, desc: str, body: str, suffix: str,
     foot_tools = "".join(f'<a href="{path(lang, "/tools/" + s + "/")}">{e(C["tools"][s]["name"])}</a>' for s in TOOLS)
     foot_guides = "".join(f'<a href="{path(lang, "/guides/" + s + "/")}">{e(C["guides"][s]["name"])}</a>' for s in GUIDES)
     cur = {"tools": "", "courses": "", "guides": "", "about": "", "blog": ""}
-    if page.startswith("tool") or page == "tools":
+    if page.startswith("tool") or page == "tools" or page == "kpop":
         cur["tools"] = ' class="is-cur" aria-current="page"'
     elif page == "courses":
         cur["courses"] = ' class="is-cur" aria-current="page"'
@@ -506,6 +511,11 @@ def home_page(C: dict, lang: str) -> str:
     <header class="sec-head sec-head-sm"><h2>{e(h['quick_title'])}</h2><p>{e(h['quick_sub'])}</p></header>
     <div class="quick-grid">{tiles}</div>
     <p class="home-more-row"><a class="btn btn-link" href="{path(lang, "/tools/")}">{e(C['common']['all_tools'])} <span aria-hidden="true">→</span></a></p>
+    <a class="home-kpop" href="{path(lang, "/kpop/")}">
+      <span class="home-kpop-badge" aria-hidden="true">K-POP</span>
+      <span class="home-kpop-body"><b>{e(C['kpop']['home_kpop_title'])}</b><span>{e(C['kpop']['home_kpop_line'])}</span></span>
+      <span class="card-go" aria-hidden="true">→</span>
+    </a>
   </div>
 </section>
 
@@ -549,6 +559,13 @@ def tools_index(C: dict, lang: str) -> str:
         info = C["categories"][cat["id"]]
         cards = "".join(tool_card(C, lang, s) for s in cat["tools"])
         cards += "".join(guide_card(C, lang, s) for s in cat["guides"])
+        if cat["id"] == "kpop":
+            cards += (f'<a class="card hub-card" href="{path(lang, "/kpop/")}">'
+                      f'<span class="card-icon tint-purple">{ICONS["star"]}</span>'
+                      f'<span class="card-tag">K-TripKit · K-POP</span>'
+                      f'<span class="card-name">{e(C["kpop"]["hub_card_title"])}</span>'
+                      f'<span class="card-line">{e(C["kpop"]["hub_card_line"])}</span>'
+                      f'<span class="card-go" aria-hidden="true">→</span></a>')
         blocks += (f'<section class="cat-block"><div class="cat-head"><h2>{e(info["name"])}</h2>'
                    f'<p>{e(info["desc"])}</p></div><div class="grid grid-2">{cards}</div></section>')
     body = f"""
@@ -823,6 +840,221 @@ def plain_page(C: dict, lang: str, key: str) -> str:
     return layout(C, lang, title=p["title"], desc=p["desc"], body=body, suffix=f"/{key}/", page=key, jsonld_objs=ld)
 
 
+def _kpop_date_cell(C: dict, shows) -> str:
+    """12/18, 12/18–12/20 or 2027/1/22–1/24 — the year only when it changes."""
+    def p(iso):
+        y, m, d = (int(x) for x in iso.split("-"))
+        return y, m, d
+    y1, m1, d1 = p(shows[0][0])
+    y2, m2, d2 = p(shows[-1][0])
+    head = f"{y1}/" if y1 != 2026 else ""
+    if shows[0][0] == shows[-1][0]:
+        return f"{head}{m1}/{d1}"
+    if (y1, m1) == (y2, m2):
+        return f"{head}{m1}/{d1}–{d2}"
+    tail = f"{y2}/" if y2 != y1 else ""
+    return f"{head}{m1}/{d1}–{tail}{m2}/{d2}"
+
+
+def _kpop_start_cell(C: dict, shows) -> str:
+    """Fri 19:00 · Sat 18:00 · Sun 17:00, in the page's language."""
+    wd = C["kpop"]["weekdays"]
+    out = []
+    for iso, t in shows:
+        y, m, d = (int(x) for x in iso.split("-"))
+        if t == "tba":
+            out.append(C["kpop"]["ui"]["tba"])
+        else:
+            out.append(f"{wd[datetime(y, m, d).weekday()]} {t}")
+    return " · ".join(out)
+
+
+_KPOP_SRC = {"ksponco.or.kr": "KSPO", "nuggets.kr": "KOPIS", "inspireresorts.com": "Inspire"}
+
+
+def kpop_hub_page(C: dict, lang: str) -> str:
+    """`/{lang}/kpop/` — the stage calendar, the ticket queue, the pop-ups and
+    the D-day card generator, in one page the five-tab bar does not have to
+    grow for.
+
+    The generator is the only interactive part; everything else is a link out
+    to the venue or seller whose page the row came from.
+    """
+    k = C["kpop"]
+    ui = k["ui"]
+    kw = data_kpop
+
+    # --- stages table
+    rows = ""
+    for s in kw.STAGES:
+        host = urlparse(s["source"][1]).netloc.replace("www.", "")
+        src = _KPOP_SRC.get(host, host)
+        artist = s["artist_ko"] if lang == "ko" else s["artist"]
+        hall = s["venue_ko"] if lang == "ko" else s["venue_text"]
+        extra = ""
+        if s.get("price"):
+            extra = f'<span class="kp-price">{e(s["price"])} · {e(s.get("ticket", ""))}</span>'
+        rows += (f'<tr><td class="kp-date">{e(_kpop_date_cell(C, s["shows"]))}</td>'
+                 f'<td><b>{e(artist)}</b><span class="kp-title">{e(s["title"])}</span></td>'
+                 f'<td>{e(hall)}{extra}</td>'
+                 f'<td class="kp-start">{e(_kpop_start_cell(C, s["shows"]))}</td>'
+                 f'<td><a href="{e(s["source"][1])}" rel="noopener" target="_blank">{e(src)}<span class="ext" aria-hidden="true">↗</span></a></td></tr>')
+
+    venue_notes = "".join(
+        f'<li><span class="kp-vn-ico" aria-hidden="true">{ICONS["pin"]}</span>{e(k["venue_notes"][v])}</li>'
+        for v in ("kspo", "gocheok", "inspire", "jamsil-students") if k["venue_notes"].get(v))
+
+    # --- ticket steps
+    steps = "".join(f'<li><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b in k["tickets"])
+
+    # --- pop-ups
+    pop_rows = ""
+    for p in kw.POPUPS:
+        place = p["place_ko"] if lang == "ko" else p["place"]
+        dates = _kpop_date_kp(p["dates"][0]) + " – " + _kpop_date_kp(p["dates"][1])
+        entry = k["entry"].get(p["entry"], "")
+        hours = k["note"].get("dept", "") if p["hours"] == "dept" else p["hours"]
+        note = k["note"].get(p["note"], "") if p.get("note") else ""
+        note_html = f'<span class="kp-title">{e(note)}</span>' if note else ""
+        pop_rows += (f'<tr><td><b>{e(p["name"])}</b><span class="kp-title">{e(p["by"])}</span></td>'
+                     f'<td>{e(place)}<span class="kp-title">{e(p["area"])}</span></td>'
+                     f'<td class="kp-date">{e(dates)}<span class="kp-title">{e(hours)}</span></td>'
+                     f'<td><a href="{e(p["source"][1])}" rel="noopener" target="_blank">{e(entry)}'
+                     f'<span class="ext" aria-hidden="true">↗</span></a>{note_html}</td></tr>')
+
+    calendars = "".join(
+        f'<li><a href="{e(u)}" rel="noopener" target="_blank">{e(t)}<span class="ext" aria-hidden="true">↗</span></a></li>'
+        for t, u in kw.POPUP_CALENDARS)
+
+    # --- tool + guide cards this hub owns
+    tool_cards = tool_card(C, lang, "ticketing-clock") + tool_card(C, lang, "concert-venues")
+    guide_cards = guide_card(C, lang, "seoul-kpop-concert-survival")
+    course = next(c for c in data.COURSES if c["id"] == "seoul-kpop-day")
+    course_item = C["courses"]["items"]["seoul-kpop-day"]
+    # The two K-POP tools share posts, so build one list: newest first, no
+    # repeats, four at most.
+    kp_seen, kp_rows = set(), []
+    for p in blog.published():
+        if not (set(p.get("cta") or []) & {"ticketing-clock", "concert-venues"}) or p["slug"] in kp_seen:
+            continue
+        kp_seen.add(p["slug"])
+        kp_rows.append(
+            f'<li><a href="{blog.post_path(lang, p["slug"])}" data-tool-post="{p["slug"]}">'
+            f'<b>{e(p["langs"][lang]["short"])}</b>'
+            f'<span class="tool-blog-meta">{e(blog.CATEGORIES[p["category"]][lang])}'
+            f' · {blog.read_minutes(p["langs"][lang])} {e(BLOG_COPY[lang]["read"])}</span></a></li>')
+        if len(kp_rows) == 4:
+            break
+    kpop_posts = "".join(kp_rows)
+
+    faq = "".join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in k["faq"])
+
+    # --- every source once, in the order a reader meets them
+    seen, srcs = set(), []
+    for pair in ([s["source"] for s in kw.STAGES] + [p["source"] for p in kw.POPUPS] +
+                 list(kw.POPUP_CALENDARS) + list(kw.TICKET_SOURCES)):
+        if pair[1] in seen:
+            continue
+        seen.add(pair[1])
+        srcs.append(pair)
+
+    body = f"""
+<div class="wrap page page-kpop">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{path(lang)}">{e(C['common']['home'])}</a><span aria-hidden="true">/</span><span aria-current="page">K-POP</span></nav>
+  <header class="page-head page-head-kpop">
+    <p class="kicker">{e(k['kicker'])}</p>
+    <h1>{e(k['h1'])}</h1>
+    <p class="lede">{e(k['lede'])}</p>
+    {tldr(C, k['summary'])}
+  </header>
+
+  <section class="kp-jump" aria-label="{e(k['guides_h'])}">
+    <a class="kp-jump-a" href="#dday"><span class="kp-jump-ico" aria-hidden="true">{ICONS['ticket']}</span><b>{e(k['card_h'])}</b></a>
+    <a class="kp-jump-a" href="#stages"><span class="kp-jump-ico" aria-hidden="true">{ICONS['star']}</span><b>{e(k['stages_h'])}</b></a>
+    <a class="kp-jump-a" href="#popups"><span class="kp-jump-ico" aria-hidden="true">{ICONS['shop']}</span><b>{e(k['popup_h'])}</b></a>
+  </section>
+
+  <section class="kp-sec" id="dday">
+    <header class="kp-head"><h2>{e(k['card_h'])}</h2><p>{e(k['card_sub'])}</p></header>
+    {widgets.kpop_dday(C)}
+  </section>
+
+  <section class="kp-sec" id="stages">
+    <header class="kp-head"><h2>{e(k['stages_h'])}</h2><p>{e(k['stages_sub'])}</p></header>
+    <div class="table-wrap"><table class="data kp-table">
+      <thead><tr>{''.join(f'<th>{e(x)}</th>' for x in k['stage_cols'])}</tr></thead>
+      <tbody>{rows}</tbody>
+    </table></div>
+    <p class="kp-alert"><b>{e(k['alert_title'])}</b> {e(k['jamsil_alert'])}</p>
+    <ul class="kp-venues">{venue_notes}</ul>
+  </section>
+
+  <section class="kp-sec" id="tickets">
+    <header class="kp-head"><h2>{e(k['ticket_h'])}</h2><p>{e(k['ticket_sub'])}</p></header>
+    <ol class="steps kp-steps">{steps}</ol>
+    <p class="tiny muted">{e(k['ticket_note'])}</p>
+  </section>
+
+  <section class="kp-sec" id="popups">
+    <header class="kp-head"><h2>{e(k['popup_h'])}</h2><p>{e(k['popup_sub'])}</p></header>
+    <div class="table-wrap"><table class="data kp-table kp-table-pop">
+      <thead><tr>{''.join(f'<th>{e(x)}</th>' for x in k['popup_cols'])}</tr></thead>
+      <tbody>{pop_rows}</tbody>
+    </table></div>
+    <p class="tiny muted">{e(k['popup_note'])}</p>
+    <h3 class="kp-sub-h">{e(k['calendars_h'])}</h3>
+    <ul class="kp-cal">{calendars}</ul>
+  </section>
+
+  <section class="kp-sec" id="more">
+    <header class="kp-head"><h2>{e(k['guides_h'])}</h2><p>{e(k['guides_sub'])}</p></header>
+    <div class="grid grid-2">{tool_cards}{guide_cards}</div>
+    <p class="kp-course-row"><a class="btn btn-ghost btn-sm" href="{path(lang, '/courses/')}#seoul-kpop-day">{e(course_item['title'])} · {e(C['courses']['duration'][course['days']])} <span aria-hidden="true">→</span></a></p>
+    <h3 class="kp-sub-h">{e(k['posts_h'])}</h3>
+    <ul class="tool-blog-list kp-posts">{kpop_posts}</ul>
+  </section>
+
+  <section class="prose faq-block" id="faq">
+    <h2>{e(C['common']['faq'])}</h2>
+    {faq}
+  </section>
+
+  {source_list(C, srcs, k['checked'])}
+  <p class="disclaimer">{e(C['common']['disclaimer'])}</p>
+</div>
+<script type="application/json" id="page-i18n">{json.dumps({'lang': lang, 'ui': ui, 'sample': _kpop_sample(), 'common': {'share_copied': C['common']['share_copied'], 'copied': C['common']['copied'], 'copy': C['common']['copy']}}, ensure_ascii=False).replace('</', '<\\/')}</script>
+"""
+    ld = [breadcrumb_ld(C, lang, [(C["common"]["home"], url(lang, "/")), ("K-POP", url(lang, "/kpop/"))]),
+          {"@context": "https://schema.org", "@type": "CollectionPage", "name": k["h1"],
+           "url": url(lang, "/kpop/"), "inLanguage": LANG_META[lang]["html"], "description": k["desc"],
+           "about": ["K-pop concerts in Seoul", "ticketing", "pop-up stores"]},
+          {"@context": "https://schema.org", "@type": "WebApplication", "name": k["card_h"],
+           "url": url(lang, "/kpop/") + "#dday", "description": k["card_sub"],
+           "applicationCategory": "TravelApplication", "operatingSystem": "Any (web browser)",
+           "browserRequirements": "Requires JavaScript", "inLanguage": LANG_META[lang]["html"],
+           "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
+           "isPartOf": {"@type": "WebSite", "name": "K-TripKit", "url": BASE + "/"}},
+          {"@context": "https://schema.org", "@type": "FAQPage",
+           "mainEntity": [{"@type": "Question", "name": q,
+                           "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in k["faq"]]}]
+    return layout(C, lang, title=k["title"], desc=k["desc"], body=body, suffix="/kpop/",
+                  page="kpop", script="kpop-card.js", jsonld_objs=ld)
+
+
+def _kpop_date_kp(iso: str) -> str:
+    """2026-12-10 -> 12/10 (2027-01-03 -> 2027/1/3)."""
+    y, m, d = (int(x) for x in iso.split("-"))
+    return f"{m}/{d}" if y == 2026 else f"{y}/{m}/{d}"
+
+
+def _kpop_sample() -> dict:
+    """The example the card fills in: a real show from the table above."""
+    s = next((x for x in data_kpop.STAGES if x["id"] == "theboyz"), data_kpop.STAGES[0])
+    date, time = s["shows"][0]
+    return {"g": s["artist"], "n": s["title"], "v": s["venue_text"],
+            "s": f"{date}T{time}", "t": ""}
+
+
 def root_page() -> str:
     C = CONTENT["en"]
     cards = ""
@@ -887,6 +1119,7 @@ def page_list():
         out.append((lang, "/tools/", "tools", CHECKED))
         out.append((lang, "/courses/", "courses", CHECKED))
         out.append((lang, "/guides/", "guides", CHECKED))
+        out.append((lang, "/kpop/", "kpop", data_kpop.CHECKED_KPOP))
         for s in TOOLS:
             out.append((lang, f"/tools/{s}/", "tool", data.PAGE_UPDATED.get(s, CHECKED)))
         for s in GUIDES:
@@ -902,7 +1135,7 @@ def page_list():
 
 def write_sitemap():
     rows = []
-    PRI = {"home": "1.0", "tool": "0.9", "guide": "0.9", "blog": "0.9", "blogpost": "0.8"}
+    PRI = {"home": "1.0", "tool": "0.9", "guide": "0.9", "blog": "0.9", "blogpost": "0.8", "kpop": "0.9"}
     FREQ = {"home": "monthly", "blog": "daily", "blogpost": "monthly"}
     for lang, suffix, kind, lastmod in page_list():
         loc = url(lang, suffix)
@@ -945,6 +1178,8 @@ def write_llms():
     for s in GUIDES:
         g = CONTENT["en"]["guides"][s]
         lines.append(f"- [{g['h1']}]({BASE}/en/guides/{s}/): {g['desc']}")
+    lines += ["", "## K-POP hub",
+              f"- [K-POP in Seoul]({BASE}/en/kpop/): {CONTENT['en']['kpop']['desc']}"]
     lines += ["", "## Courses"]
     for c in data.COURSES:
         item = CONTENT["en"]["courses"]["items"][c["id"]]
@@ -1212,7 +1447,7 @@ def main(check: bool = False) -> int:
     for lang in LANGS:
         C = CONTENT[lang]
         for suffix, kind in (("/", "home"), ("/tools/", "tools"), ("/courses/", "courses"),
-                             ("/guides/", "guides"), ("/feedback/", "feedback"),
+                             ("/guides/", "guides"), ("/kpop/", "kpop"), ("/feedback/", "feedback"),
                              ("/about/", "about"), ("/privacy/", "privacy")):
             out = PUBLIC / lang / suffix.strip("/")
             out.mkdir(parents=True, exist_ok=True)
@@ -1224,6 +1459,8 @@ def main(check: bool = False) -> int:
                 page = courses_page(C, lang)
             elif kind == "guides":
                 page = guides_index(C, lang)
+            elif kind == "kpop":
+                page = kpop_hub_page(C, lang)
             elif kind == "feedback":
                 page = feedback_page(C, lang)
             else:

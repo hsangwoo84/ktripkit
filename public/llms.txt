@@ -33,6 +33,9 @@ Checked: 2026-12-08
 - [Seoul K-POP concert survival guide](https://ktripkit.com/en/guides/seoul-kpop-concert-survival/): How to buy tickets on Korean sites, survive the show day at KSPO DOME or Gocheok, and get home after the encore. Timings, venues and last trains.
 - [When something goes wrong in Korea](https://ktripkit.com/en/guides/korea-essentials-1330/): Korea travel emergencies: 1330 travel hotline, 112 police, 119 ambulance, 1345 immigration, lost items, pharmacies and the five apps to install before you fly.
 
+## K-POP hub
+- [K-POP in Seoul](https://ktripkit.com/en/kpop/): Seoul K-pop concerts on sale now, how the NOL World ticket queue works, pop-up stores open this week, and a free card that turns KST into your own time.
+
 ## Courses
 - [Seoul K-POP day: HYBE to Hongdae to Jamsil](https://ktripkit.com/en/courses/#seoul-kpop-day): Agency HQ, COEX, busking streets, merch and a concert venue at the end — one day across Seoul's K-pop geography.
 - [Half-day palaces: Gyeongbokgung to Cheonggyecheon](https://ktripkit.com/en/courses/#seoul-palace-half): Four hours, one hanok village and a stream walk — the classic first-morning route, no backtracking.

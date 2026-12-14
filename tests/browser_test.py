@@ -192,6 +192,7 @@ def main() -> int:
              "/ja/tools/korean-numbers/", "/zh-tw/tools/korean-numbers/",
              "/zh-cn/tools/korean-numbers/",
              "/zh-tw/courses/", "/en/guides/", "/en/guides/seoul-kpop-concert-survival/",
+             "/en/kpop/", "/ja/kpop/", "/zh-tw/kpop/", "/zh-cn/kpop/", "/ko/kpop/",
              "/ja/guides/climate-card-vs-tmoney/", "/zh-cn/guides/google-maps-korea/",
              "/zh-tw/guides/olive-young-tax-refund/", "/en/guides/money-payments-korea/",
              "/ja/guides/korea-essentials-1330/", "/ko/tools/tax-refund/", "/ko/courses/",
@@ -639,6 +640,64 @@ def main() -> int:
         page.wait_for_timeout(600)
         page.screenshot(path=str(DOWN / "ktripkit-home-desktop.png"), full_page=True)
         page.screenshot(path=str(DOWN / "ktripkit-slim-home-desktop.png"), full_page=True)
+        # ---------- K-POP hub: the D-day card really converts, draws and exports
+        page.goto(f"http://127.0.0.1:{PORT}/en/kpop/", wait_until="networkidle")
+        page.select_option("#kd-tz", "America/New_York")
+        page.fill("#kd-group", "IVE")
+        page.fill("#kd-show-date", "2027-01-30")
+        page.fill("#kd-show-time", "18:00")
+        page.fill("#kd-ticket-date", "2026-12-20")
+        page.fill("#kd-ticket-time", "20:00")
+        page.wait_for_timeout(900)
+        dd = page.inner_text("#kd-dday")
+        if not (dd.startswith("D-") or dd == "D-DAY"):
+            fail(f"kpop dday text {dd!r}")
+        times = page.inner_text("#kd-times")
+        if "KST" not in times or "New York" not in times:
+            fail(f"kpop times not converted: {times!r}")
+        if "6:00" not in times and "18:00" not in times:
+            fail(f"kpop local time wrong (want 04:00 EST of 18:00 KST): {times!r}")
+        cap = page.input_value("#kd-caption")
+        if "IVE" not in cap or "ktripkit.com/en/kpop" not in cap:
+            fail(f"kpop caption {cap!r}")
+        if "g=IVE" not in page.url or "s=2027-01-30" not in page.url:
+            fail(f"kpop share url not written: {page.url}")
+        sec = page.inner_text("#kd-cd-s")
+        if not sec.isdigit():
+            fail(f"kpop countdown did not run: {sec!r}")
+        px = page.evaluate("""() => { const c = document.getElementById('kd-canvas');
+          const d = c.getContext('2d').getImageData(1050, 700, 1, 1).data; return [d[0], d[1], d[2]]; }""")
+        if px != [15, 23, 42]:
+            fail(f"kpop card canvas background missing (pixel {px})")
+        ink = page.evaluate("""() => { const c = document.getElementById('kd-canvas');
+          const d = c.getContext('2d').getImageData(0, 220, 1080, 1).data; let n = 0;
+          for (let i = 0; i < d.length; i += 4) { if (d[i] > 200 && d[i + 1] > 200 && d[i + 2] > 200) n++; }
+          return n; }""")
+        if ink < 20:
+            fail(f"kpop card has no title text drawn ({ink} light pixels)")
+        try:
+            with page.expect_download(timeout=15000) as dl:
+                page.click("#kd-download")
+            path = dl.value.path()
+            if not path or os.path.getsize(path) < 20000:
+                fail(f"kpop PNG too small: {path}")
+        except Exception as ex:  # noqa: BLE001
+            fail(f"kpop PNG download failed: {ex}")
+
+        # a shared link reopens the same card
+        page.goto(f"http://127.0.0.1:{PORT}/en/kpop/?g=DAY6&s=2027-02-06T18:00&t=2027-01-05T20:00&tz=Asia/Tokyo",
+                  wait_until="networkidle")
+        page.wait_for_timeout(600)
+        if page.input_value("#kd-group") != "DAY6":
+            fail("kpop shared link did not prefill the group")
+        if "D-" not in page.inner_text("#kd-dday"):
+            fail("kpop shared link did not render the D-day")
+        kp_html = page.content()
+        if "Jamsil Indoor Gymnasium" not in kp_html or "21 Sep 2026" not in kp_html:
+            fail("kpop page does not say the Jamsil gym is closed")
+        if kp_html.count('class="kp-date"') < 10:
+            fail("kpop stage table lost rows")
+
         page.goto(f"http://127.0.0.1:{PORT}/en/tools/tax-refund/", wait_until="networkidle")
         page.fill("#tr-amount", "120000")
         page.wait_for_timeout(400)

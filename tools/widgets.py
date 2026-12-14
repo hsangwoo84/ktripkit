@@ -643,3 +643,78 @@ def numbers_tables(C: dict) -> str:
   <p>{escape(t['count_body'])}</p>
 </section>
 """
+
+
+def kpop_dday(C: dict) -> str:
+    """`/{lang}/kpop/` — the D-day & ticketing card generator.
+
+    Nine fields in, one card out. The JavaScript fills every value; this shell
+    only carries the labels, so a visitor with JS off still sees what the tool
+    would ask for and the two KST times behind the page.
+    """
+    ui = C["kpop"]["ui"]
+
+    def field(key: str, kind: str, ph: str = "", extra: str = "") -> str:
+        p = f' placeholder="{escape(ph)}"' if ph else ""
+        return (f'<label class="field"><span class="flabel">{escape(ui[key])}</span>'
+                f'<input id="kd-{key.replace("_", "-")}" type="{kind}"{p}{extra}></label>')
+
+    return f"""
+<div class="widget kd" data-widget="kd" id="kd">
+  <div class="kd-grid">
+    <div class="kd-form wform">
+      {field('group', 'text', ui['group_ph'], ' maxlength="40" autocomplete="off"')}
+      {field('show', 'text', ui['show_ph'], ' maxlength="60" autocomplete="off"')}
+      <div class="frow">
+        {field('show_date', 'date')}
+        {field('show_time', 'time', '', ' step="60"')}
+      </div>
+      <div class="frow">
+        {field('ticket_date', 'date')}
+        {field('ticket_time', 'time', '', ' step="60"')}
+      </div>
+      {field('venue', 'text', ui['venue_ph'], ' maxlength="40" autocomplete="off"')}
+      <label class="field"><span class="flabel">{escape(ui['tz'])}</span>
+        <select id="kd-tz"></select></label>
+      <div class="btnrow btnrow-wrap">
+        <button class="btn btn-ghost btn-sm" type="button" id="kd-detect">{escape(ui['detect'])}</button>
+        <button class="btn btn-ghost btn-sm" type="button" id="kd-sample">{escape(ui['sample'])}</button>
+      </div>
+    </div>
+
+    <div class="kd-out" aria-live="polite">
+      <p class="cd-label">{escape(ui['dday'])}</p>
+      <p class="kd-dday is-empty" id="kd-dday">—</p>
+      <p class="cd-status" id="kd-status">{escape(ui['not_set'])}</p>
+      <dl class="kv" id="kd-times"></dl>
+      <p class="cd-label kd-count-label" id="kd-count-label">{escape(ui['until_ticket'])}</p>
+      <div class="cd kd-count" id="kd-count">
+        <div class="cd-unit"><span class="cd-num" id="kd-cd-d">--</span><span class="cd-suf">{escape(ui['days'])}</span></div>
+        <div class="cd-unit"><span class="cd-num" id="kd-cd-h">--</span><span class="cd-suf">{escape(ui['hours'])}</span></div>
+        <div class="cd-unit"><span class="cd-num" id="kd-cd-m">--</span><span class="cd-suf">{escape(ui['minutes'])}</span></div>
+        <div class="cd-unit"><span class="cd-num" id="kd-cd-s">--</span><span class="cd-suf">{escape(ui['seconds'])}</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="kd-actions btnrow btnrow-wrap">
+    <button class="btn btn-primary btn-sm" type="button" id="kd-download">{escape(ui['download'])}</button>
+    <button class="btn btn-ghost btn-sm" type="button" id="kd-share">{escape(ui['share'])}</button>
+    <button class="btn btn-ghost btn-sm" type="button" id="kd-copy">{escape(ui['copy'])}</button>
+    <button class="btn btn-ghost btn-sm" type="button" id="kd-link">{escape(ui['link'])}</button>
+    <button class="btn btn-ghost btn-sm" type="button" id="kd-ics">{escape(ui['ics'])}</button>
+    <span class="tiny muted" id="kd-note" role="status"></span>
+  </div>
+
+  <div class="kd-preview">
+    <canvas id="kd-canvas" class="kd-canvas" width="1080" height="1350" role="img"
+      aria-label="{escape(ui['dday'])}"></canvas>
+  </div>
+
+  <label class="field kd-caption">
+    <span class="flabel">{escape(ui['caption'])}</span>
+    <textarea id="kd-caption" rows="4" readonly aria-live="polite"></textarea>
+  </label>
+  <p class="tiny muted">{escape(ui['note'])}</p>
+</div>
+"""

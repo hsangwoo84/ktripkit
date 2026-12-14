@@ -74,6 +74,7 @@ def expected_paths() -> set[str]:
         out.add(f"/{lang}/tools/")
         out.add(f"/{lang}/courses/")
         out.add(f"/{lang}/guides/")
+        out.add(f"/{lang}/kpop/")
         out.add(f"/{lang}/feedback/")
         out.add(f"/{lang}/about/")
         out.add(f"/{lang}/privacy/")
@@ -458,6 +459,7 @@ def main() -> int:
     # every other language page carries the bar too, with the tab of its section
     for lang in LANGS:
         for suffix, want_tab in (("/tools/", "tools"), ("/courses/", "courses"), ("/guides/", "guides"),
+                                 ("/kpop/", "tools"),
                                  ("/about/", "more"), ("/feedback/", "more"),
                                  ("/tools/tax-refund/", "tools"), ("/guides/money-payments-korea/", "guides")):
             page = (PUBLIC / lang / suffix.strip("/") / "index.html").read_text(encoding="utf-8")
@@ -621,6 +623,46 @@ def main() -> int:
             html = (PUBLIC / lang / "guides" / s / "index.html").read_text(encoding="utf-8")
             if '"Article"' not in html:
                 err(f"{lang}/{s}: Article JSON-LD missing")
+
+    # K-POP hub: the card generator, the stage table and its outbound sources
+    for lang in LANGS:
+        kp = (PUBLIC / lang / "kpop" / "index.html").read_text(encoding="utf-8")
+        for token in ('id="kd-group"', 'id="kd-show-date"', 'id="kd-show-time"', 'id="kd-ticket-date"',
+                      'id="kd-ticket-time"', 'id="kd-tz"', 'id="kd-dday"', 'id="kd-caption"',
+                      'id="kd-download"', 'id="kd-share"', 'id="kd-link"', 'id="kd-canvas"',
+                      'id="page-i18n"'):
+            if token not in kp:
+                err(f"{lang}/kpop/: generator part {token} missing")
+        if "/assets/js/kpop-card.js" not in kp:
+            err(f"{lang}/kpop/: card script not loaded")
+        if '"WebApplication"' not in kp or '"FAQPage"' not in kp:
+            err(f"{lang}/kpop/: JSON-LD types missing")
+        rows = kp.count('class="kp-date"')
+        if rows < 10:
+            err(f"{lang}/kpop/: only {rows} stage rows")
+        if kp.count('class="kp-title"') < rows:
+            err(f"{lang}/kpop/: stage rows lost their titles")
+        out_links = len(re.findall(r'<td><a href="https://[^"]+" rel="noopener" target="_blank">', kp))
+        if out_links < 10:
+            err(f"{lang}/kpop/: only {out_links} source links in the tables")
+        if not re.search(r'id="kd-caption"[^>]*readonly', kp):
+            err(f"{lang}/kpop/: caption is not read-only output")
+        m = re.search(r'<script type="application/json" id="page-i18n">(.*?)</script>', kp, re.S)
+        if not m:
+            err(f"{lang}/kpop/: page-i18n payload missing")
+        else:
+            try:
+                payload = json.loads(m.group(1))
+            except Exception as ex:  # noqa: BLE001
+                err(f"{lang}/kpop/: page-i18n invalid ({ex})")
+                payload = {}
+            for key in ("group", "show_date", "ticket_time", "dday", "download", "until_ticket"):
+                if not (payload.get("ui") or {}).get(key):
+                    err(f"{lang}/kpop/: ui.{key} missing")
+            if not (payload.get("sample") or {}).get("s"):
+                err(f"{lang}/kpop/: sample show missing")
+            if "sponsor" in json.dumps(payload.get("common") or {}):
+                err(f"{lang}/kpop/: sponsor copy leaked into the payload")
 
     print(f"pages checked: {len(pages) + 2}")
     print(f"errors: {len(errors)}")
