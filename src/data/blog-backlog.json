@@ -6,7 +6,7 @@
     "Rotate categories: never three posts in the same category in a row.",
     "Every schema field below is required: slug, category, priority, intent, query, tool, angle."
   ],
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "queue": [
     {
       "slug": "gimpo-airport-to-seoul-arrival-guide-2026",
@@ -141,7 +141,8 @@
       "intent": "Dietary needs",
       "query": "vegan in korea restaurant phrases",
       "tool": "diet-card",
-      "angle": "The card sentences that actually work, plus the three dishes that hide fish sauce."
+      "angle": "The card sentences that actually work, plus the three dishes that hide fish sauce.",
+      "published": "2026-12-14"
     },
     {
       "slug": "seoul-kpop-ticket-drop-kst-2026",
@@ -349,7 +350,9 @@
       "intent": "Venue guide",
       "query": "gocheok sky dome baseball concert same venue",
       "tool": "concert-venues",
-      "angle": "The same stadium for baseball and concerts: exit 2 vs the crowd routes, express trains skipping Guil, and the Gaebong walk."
+      "angle": "The same stadium for baseball and concerts: exit 2 vs the crowd routes, express trains skipping Guil, and the Gaebong walk.",
+      "published": "2026-12-14",
+      "note": "published as gocheok-dome-baseball-concert-day-2026 (baseball night vs concert night)"
     },
     {
       "slug": "korea-pharmacy-open-late-night-2026",
@@ -383,6 +386,28 @@
       "angle": "Three stops, 195 minutes, three fares: the transfer window that keeps two line changes on one fare, and why the river comes last in December.",
       "published": "2026-12-13",
       "note": "written off-queue from COURSES seoul-night-half on 13 Dec 2026"
+    },
+    {
+      "slug": "incheon-airport-to-seoul-station-2026",
+      "category": "transit",
+      "priority": 40,
+      "intent": "Airport arrival, route",
+      "query": "incheon airport to seoul station",
+      "tool": "airport-transfer",
+      "angle": "Seoul Station as the destination: all-stop 4,750/5,350 and 59 min against the 13,000 express and 43 min, the 23:38/23:32/22:48 last trains, and the KTX/Line 1/Line 4 junction below.",
+      "published": "2026-12-14",
+      "note": "written off-queue from the 14 Dec GSC report (仁川機場去首爾站 19.5, 仁川機場交通 28.0)"
+    },
+    {
+      "slug": "seoul-4-day-first-itinerary-2026",
+      "category": "course",
+      "priority": 41,
+      "intent": "Planning",
+      "query": "seoul 4 day itinerary",
+      "tool": "live-korea",
+      "angle": "The seoul-4day-first course in minutes (240/300/240/180 = 960), the station each day starts from, 12,400 won of fares, and which day bends when it rains or a show lands.",
+      "published": "2026-12-14",
+      "note": "written off-queue from data.COURSES seoul-4day-first"
     }
   ]
 }
