@@ -1079,6 +1079,7 @@ def kpop_hub_page(C: dict, lang: str) -> str:
       <thead><tr>{''.join(f'<th>{e(x)}</th>' for x in k['stage_cols'])}</tr></thead>
       <tbody>{rows}</tbody>
     </table></div>
+    {booking.shows(lang)}
     <p class="kp-alert"><b>{e(k['alert_title'])}</b> {e(k['jamsil_alert'])}</p>
     <ul class="kp-venues">{venue_notes}</ul>
   </section>
@@ -1087,7 +1088,6 @@ def kpop_hub_page(C: dict, lang: str) -> str:
     <header class="kp-head"><h2>{e(k['ticket_h'])}</h2><p>{e(k['ticket_sub'])}</p></header>
     <ol class="steps kp-steps">{steps}</ol>
     <p class="tiny muted">{e(k['ticket_note'])}</p>
-    {booking.shows(lang)}
   </section>
 
   <section class="kp-sec" id="popups">

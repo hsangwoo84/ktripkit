@@ -90,7 +90,7 @@ COPY = {
                       "same week, instant confirmation, mobile voucher."),
         "shows_cols": ["Where", "Works from abroad", "Needs", "Fee"],
         "shows_note": ("NOL World is the seller itself: we do not sell tickets and take nothing on those links. "
-                       "The Klook links below are affiliate links."),
+                       "The Klook links here are affiliate links."),
         "shows_cta_nol": "Tickets on NOL World",
         "shows_cta_klook": "No ticket? NANTA in Myeongdong — US$25.35",
         "shows_cta_seoul": "Browse Seoul shows & tours",
@@ -144,7 +144,7 @@ COPY = {
                       "no conseguiste entrada: misma semana, confirmación inmediata, bono móvil."),
         "shows_cols": ["Dónde", "Sirve desde el extranjero", "Necesita", "Comisión"],
         "shows_note": ("NOL World es el propio vendedor: no vendemos entradas ni cobramos por esos enlaces. "
-                       "Los enlaces a Klook son de afiliado."),
+                       "Los enlaces a Klook de esta página son de afiliado."),
         "shows_cta_nol": "Entradas en NOL World",
         "shows_cta_klook": "¿Sin entrada? NANTA en Myeongdong — US$25,35",
         "shows_cta_seoul": "Ver espectáculos y tours en Seúl",
@@ -197,7 +197,7 @@ COPY = {
                       "minggu yang sama, konfirmasi instan, voucher seluler."),
         "shows_cols": ["Di mana", "Bisa dari luar negeri", "Perlu", "Biaya"],
         "shows_note": ("NOL World adalah penjualnya sendiri: kami tidak menjual tiket dan tidak mengambil apa pun "
-                       "dari tautan itu. Tautan Klook di bawah adalah tautan afiliasi."),
+                       "dari tautan itu. Tautan Klook di halaman ini adalah tautan afiliasi."),
         "shows_cta_nol": "Tiket di NOL World",
         "shows_cta_klook": "Tidak dapat tiket? NANTA di Myeongdong — US$25,35",
         "shows_cta_seoul": "Lihat pertunjukan & tur Seoul",
@@ -248,7 +248,7 @@ COPY = {
                       "モバイルバウチャー。"),
         "shows_cols": ["販売元", "海外から可", "必要なもの", "手数料"],
         "shows_note": ("NOL Worldは販売元そのものです。当サイトはチケットを販売せず、このリンクから手数料も受け取りません。"
-                       "以下のKlookリンクはアフィリエイトリンクです。"),
+                       "このページのKlookリンクはアフィリエイトリンクです。"),
         "shows_cta_nol": "NOL Worldでチケット",
         "shows_cta_klook": "取れなかったら NANTA 明洞 — US$25.35",
         "shows_cta_seoul": "ソウルの公演・ツアーを見る",
@@ -295,7 +295,7 @@ COPY = {
         "shows_sub": ("門票由演出官方售票方販售。Klook 是給買不到票的晚上——同一週、即時確認、電子憑證。"),
         "shows_cols": ["通路", "海外可用", "需要", "手續費"],
         "shows_note": ("NOL World 本身就是售票方：我們不賣票，也不從這些連結收取任何費用。"
-                       "以下 Klook 連結為聯盟連結。"),
+                       "本頁的 Klook 連結為聯盟連結。"),
         "shows_cta_nol": "在 NOL World 購票",
         "shows_cta_klook": "買不到票？明洞 NANTA — US$25.35",
         "shows_cta_seoul": "瀏覽首爾演出與行程",
@@ -339,7 +339,7 @@ COPY = {
         "shows_sub": ("门票由演出官方售票方销售。Klook 是买不到票时的选择——同一周、即时确认、电子凭证。"),
         "shows_cols": ["渠道", "海外可用", "需要", "手续费"],
         "shows_note": ("NOL World 本身就是售票方：我们不售票，也不从这些链接取得任何费用。"
-                       "以下 Klook 链接为联盟链接。"),
+                       "本页的 Klook 链接为联盟链接。"),
         "shows_cta_nol": "在 NOL World 购票",
         "shows_cta_klook": "买不到票？明洞 NANTA — US$25.35",
         "shows_cta_seoul": "浏览首尔演出与行程",
@@ -385,7 +385,7 @@ COPY = {
                       "즉시 확정, 모바일 바우처."),
         "shows_cols": ["판매처", "해외에서 가능", "필요한 것", "수수료"],
         "shows_note": ("NOL World는 판매처 자체입니다. K-TripKit은 티켓을 팔지 않고 그 링크에서 아무것도 받지 않습니다. "
-                       "아래 Klook 링크는 제휴 링크입니다."),
+                       "이 페이지의 Klook 링크는 제휴 링크입니다."),
         "shows_cta_nol": "NOL World에서 티켓",
         "shows_cta_klook": "티켓 못 잡았으면 명동 NANTA — US$25.35",
         "shows_cta_seoul": "서울 공연·투어 보기",
