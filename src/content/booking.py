@@ -54,6 +54,11 @@ LINKS = {
                        "https://www.klook.com/en-US/destination/c13-seoul/1-things-to-do/"),
     "kal_bus": _tp("137", "4110", "k5c",
                    "https://www.klook.com/en-US/activity/1309-kal-limousine-bus-seoul/"),
+    # R63 (K5 Variant B): the early button above the fold. Same product and same
+    # campaign as "arex"; only the sub_id differs so both placements are
+    # measured apart (Travelpayouts reports per sub_id).
+    "arex_b": _tp("137", "4110", "arex_b",
+                  "https://www.klook.com/en-US/activity/1163-airport-to-seoul-city-center-arex-train-incheon/"),
 }
 
 # Not affiliate links: the seller (or operator) itself, and Korail.
@@ -646,6 +651,31 @@ def airport(lang: str) -> str:
 
 
 # ----------------------------------------------------------- one-line strips
+# R63 (K5 Variant B): one early CTA under the "In 3 lines" summary. English
+# airport-transfer page only — the rest of the page (table, existing button,
+# price note, sources) stays as it is, so position is the only variable.
+# US$8.59 is the figure already printed further down this page (checked 15 Dec
+# 2026); the station fare in the micro line was re-checked on 16 Dec 2026.
+EARLY = {
+    "en": {
+        "label": "AREX Express ticket — book early",
+        "cta": "AREX Express · US$8.59 — reserved seat",
+        "micro": "Station price ₩13,000 · same train · 43 min · checked 16 Dec 2026",
+    },
+}
+
+
+def airport_early(lang: str) -> str:
+    """K5-B: the booking CTA directly under the summary box (EN airport page)."""
+    c = EARLY.get(lang)
+    if not c:
+        return ""
+    return (f'<div class="tldr-cta" aria-label="{e(c["label"])}">'
+            f'{_btn(e(c["cta"]), LINKS["arex_b"])}'
+            f'<p class="tldr-micro">{e(c["micro"])}</p>'
+            f'<p class="aff-note">{_disc(lang)}</p></div>')
+
+
 def airport_line(lang: str) -> str:
     """K5-B: the airport leg on the transit-card page."""
     c = _c(lang)

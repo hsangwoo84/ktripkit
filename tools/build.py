@@ -756,6 +756,11 @@ def tool_page(C: dict, lang: str, slug: str) -> str:
     extra = widgets.numbers_tables(C) if slug == "korean-numbers" else ""
     book_top = "".join(fn(lang) for fn in BOOKING_TOP.get(slug, ()))
     book_faq = "".join(fn(lang) for fn in BOOKING_BEFORE_FAQ.get(slug, ()))
+    # R63: the early CTA under the summary box, airport transfer page only
+    # (and, inside that builder, English only). Folded into the summary string
+    # so every other tool page keeps byte-for-byte what it had.
+    early_cta = booking.airport_early(lang) if slug == "airport-transfer" else ""
+    summary = tldr(C, t['summary']) + ("\n    " + early_cta if early_cta else "")
     i18n = {"lang": lang, "common": {"share": C["common"]["share"], "copy": C["common"]["copy"],
                                      "copied": C["common"]["copied"], "share_copied": C["common"]["share_copied"]},
             "ui": ui}
@@ -766,7 +771,7 @@ def tool_page(C: dict, lang: str, slug: str) -> str:
     <p class="kicker">K-TripKit · {e(C['nav']['tools'])}</p>
     <h1>{e(t['h1'])}</h1>
     <p class="lede">{e(t['lede'])}</p>
-    {tldr(C, t['summary'])}
+    {summary}
   </header>
   <div class="tool-slot">{widget}</div>
   {extra}

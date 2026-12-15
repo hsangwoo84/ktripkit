@@ -214,6 +214,12 @@ img.tile-icon { object-fit: cover; background: #fff; }
 .tldr ol { margin: 0; padding-left: 1.15em; display: grid; gap: 4px; }
 .tldr li { font-size: 14px; line-height: 1.5; color: var(--body); }
 .tldr li::marker { color: var(--muted); }
+/* R63 (K5 Variant B): early booking CTA under the "In 3 lines" summary on the
+   English airport-transfer page. One button, one checked figure, one
+   disclosure line — kept to one short row so the tool below stays in view. */
+.tldr-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 12px 0 0; }
+.tldr-cta .aff-note { flex-basis: 100%; margin: 0; }
+.tldr-micro { margin: 0; font-size: 11.5px; line-height: 1.4; color: var(--muted); }
 
 /* ---------- widgets ---------- */
 .tool-slot { margin: 24px 0 38px; }
