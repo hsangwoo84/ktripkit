@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """K-TripKit static site builder.
 
-Four languages, five tools, four guides. Standard library only.
+Seven languages, ten tools, six guides. Standard library only.
 
     python3 tools/build.py          # writes public/
     python3 tools/build.py --check  # parse only
@@ -40,6 +40,7 @@ from content.slim import SLIM  # noqa: E402
 from content.trim import TRIM  # noqa: E402
 from content.kpop_hub import HUB  # noqa: E402
 from content import affiliate  # noqa: E402
+from content.r9 import R9  # noqa: E402
 import data_kpop  # noqa: E402
 import widgets  # noqa: E402
 import blog  # noqa: E402
@@ -61,7 +62,7 @@ def deep_merge(base: dict, extra: dict) -> dict:
 ADD_ALL = {"en": ADD["en"], "ja": ADD["ja"], "zh-tw": ADD_ZH["zh-tw"], "zh-cn": ADD_ZH["zh-cn"], "ko": {}}
 CONTENT = {}
 for _code in RAW:
-    _c = deep_merge(deep_merge(deep_merge(deep_merge(deep_merge(deep_merge(RAW[_code], ADD_ALL[_code]), NT[_code]), EMG[_code]), TRIM[_code]), NUM[_code]), {"kpop": HUB[_code]})
+    _c = deep_merge(deep_merge(deep_merge(deep_merge(deep_merge(deep_merge(deep_merge(RAW[_code], ADD_ALL[_code]), NT[_code]), EMG[_code]), TRIM[_code]), NUM[_code]), R9.get(_code, {})), {"kpop": HUB[_code]})
     CONTENT[_code] = deep_merge(_c, {"slim": SLIM[_code]})
 LANGS = [l[0] for l in data.LANGS]
 
@@ -112,6 +113,9 @@ AFFILIATE_TOOLS = {
     "airport-transfer": ("esim", "arex"),
     "transit-card": ("arex",),
     "concert-venues": ("seoul", "esim"),
+    # The refund counter is at the airport and the shopper is already planning
+    # the trip: the eSIM card is the one partner that fits before the flight.
+    "tax-refund": ("esim",),
 }
 
 TOOL_SCRIPT = {

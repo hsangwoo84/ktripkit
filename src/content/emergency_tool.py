@@ -18,7 +18,7 @@ officer. Hours and language facts are the official ones, checked 2026-12-12:
   (fever/pain, cold, digestive, patches), one pack per person, not to under-12s.
 
 The Korean sentences themselves live in src/data.py (EMERGENCY_LINES) so all
-five languages show exactly the same Korean to the person behind the counter.
+seven languages show exactly the same Korean to the person behind the counter.
 """
 from __future__ import annotations
 

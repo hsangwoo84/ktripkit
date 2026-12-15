@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Copy for the /{lang}/kpop/ hub, five languages.
+"""Copy for the /{lang}/kpop/ hub, seven languages.
 
 Static strings only. Stages, pop-ups and their sources live in src/data_kpop.py
 so the dates cannot drift between languages, and every number the page shows

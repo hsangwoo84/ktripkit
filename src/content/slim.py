@@ -1,6 +1,6 @@
 """Copy added for the slim home screen and the mobile bottom tab bar.
 
-Kept in one file so the five languages stay identical key for key, and merged
+Kept in one file so the seven languages stay identical key for key, and merged
 after TRIM in tools/build.py.
 """
 

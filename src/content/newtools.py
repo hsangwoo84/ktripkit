@@ -19,7 +19,7 @@ NT = {
   "stat1": "10 tools",
   "tools_title": "Ten tools in five plain groups",
   "tools_sub": "Concert logistics, money back, a taxi card, live rates and weather, and how to eat safely. Every tool works offline once the page is open.",
-  "categories_summary": ["Ten tools in five groups: money, transit, daily, K-pop, food and safety.", "Each group keeps its guides next to the tool that does the work.", "Everything runs in the browser, in all five languages."],
+  "categories_summary": ["Ten tools in five groups: money, transit, daily, K-pop, food and safety.", "Each group keeps its guides next to the tool that does the work.", "Everything runs in the browser, in all seven languages."],
   "quick_sub": "Ten tools, one tap each. The things you need at the airport, the venue, the taxi and the counter.",
   "start_4_title": "The driver does not speak English",
   "start_4_body": "Show a full-screen Korean address card and the expected fare."
@@ -28,7 +28,7 @@ NT = {
   "title": "Korea travel tools — K-TripKit",
   "desc": "All ten K-TripKit tools: tax refund, Korean numbers and prices, transit cards, airport transfer, taxi card and fare, live rates and weather, ticket countdown, venues, a Korean diet card and an emergency card.",
   "h1": "All ten tools",
-  "lede": "Each one answers a single question in under a minute. They work in all five languages and keep your inputs on your device."
+  "lede": "Each one answers a single question in under a minute. They work in all seven languages and keep your inputs on your device."
  },
  "root": {
   "lede": "Choose your language. Ten tools and six guides for K-pop concerts, tax refunds, taxis and the weather."
@@ -190,7 +190,7 @@ NT = {
   "stat1": "ツール10個",
   "tools_title": "10個のツール、5つのグループ",
   "tools_sub": "コンサートの動線、戻ってくるお金、タクシーカード、為替と天気、安全に食べる方法。ページを開けばオフラインでも動きます。",
-  "categories_summary": ["ツール10個を5グループに：お金、交通、毎日、K-POP、食事。", "各グループに、その道具と関連ガイドを並べています。", "すべてブラウザで動き、5言語に対応。"],
+  "categories_summary": ["ツール10個を5グループに：お金、交通、毎日、K-POP、食事。", "各グループに、その道具と関連ガイドを並べています。", "すべてブラウザで動き、7言語に対応。"],
   "quick_sub": "10個のツール、ワンタップ。空港・会場・タクシー・レジで必要なもの。",
   "start_4_title": "運転手と英語が通じない",
   "start_4_body": "韓国語の住所カードと運賃の目安を全画面で。"
@@ -199,7 +199,7 @@ NT = {
   "title": "韓国旅行ツール一覧 — K-TripKit",
   "desc": "K-TripKitの10個のツール：免税還付、韓国語の数字と価格、交通カード、空港移動、タクシー住所カードと運賃、為替と天気、チケット時計、会場と終電、韓国語アレルギーカード、救急カード。",
   "h1": "10個のツール",
-  "lede": "どれも1分以内に1つの問いに答えます。5言語で動き、入力内容は端末内に残ります。"
+  "lede": "どれも1分以内に1つの問いに答えます。7言語で動き、入力内容は端末内に残ります。"
  },
  "root": {
   "lede": "言語を選んでください。K-POPコンサート、免税還付、タクシー、天気のツール10個とガイド6本。"
@@ -361,7 +361,7 @@ NT = {
   "stat1": "10 個工具",
   "tools_title": "10 個工具、5 組分類",
   "tools_sub": "演唱會動線、能拿回的錢、計程車卡、即時匯率與天氣，還有怎麼吃得安全。頁面開啟後即可離線使用。",
-  "categories_summary": ["十個工具分成五組：金錢、交通、日常、K-POP、飲食。", "每組都把相關指南放在工具旁邊。", "全部在瀏覽器執行，五種語言。"],
+  "categories_summary": ["十個工具分成五組：金錢、交通、日常、K-POP、飲食。", "每組都把相關指南放在工具旁邊。", "全部在瀏覽器執行，七種語言。"],
   "quick_sub": "10 個工具，一鍵直達。機場、場館、計程車、櫃檯真正用得到的東西。",
   "start_4_title": "司機聽不懂英文",
   "start_4_body": "全螢幕韓文地址卡與預估車資。"
@@ -370,7 +370,7 @@ NT = {
   "title": "韓國旅遊工具 — K-TripKit",
   "desc": "K-TripKit 全部 10 個工具：退稅、韓文數字與價格、交通卡、機場接送、計程車地址卡與車資、即時匯率與天氣、售票時鐘、場館與末班車、韓文過敏卡與緊急電話卡。",
   "h1": "10 個工具",
-  "lede": "每一個都在一分鐘內回答一個問題。五種語言皆可用，輸入內容留在你的裝置。"
+  "lede": "每一個都在一分鐘內回答一個問題。七種語言皆可用，輸入內容留在你的裝置。"
  },
  "root": {
   "lede": "選擇語言。K-POP 演唱會、退稅、計程車與天氣的 10 個工具、6 篇指南。"
@@ -532,7 +532,7 @@ NT = {
   "stat1": "10 个工具",
   "tools_title": "10 个工具、5 组分类",
   "tools_sub": "演唱会的路线、能拿回的钱、出租车卡、实时汇率与天气，还有怎么吃得安全。页面打开后可离线使用。",
-  "categories_summary": ["十个工具分成五组：金钱、交通、日常、K-POP、饮食。", "每组都把相关指南放在工具旁边。", "全部在浏览器运行，五种语言。"],
+  "categories_summary": ["十个工具分成五组：金钱、交通、日常、K-POP、饮食。", "每组都把相关指南放在工具旁边。", "全部在浏览器运行，七种语言。"],
   "quick_sub": "10 个工具，一键直达。机场、场馆、出租车、柜台真正用得到的东西。",
   "start_4_title": "司机听不懂英文",
   "start_4_body": "全屏韩文地址卡与预估车费。"
@@ -541,7 +541,7 @@ NT = {
   "title": "韩国旅行工具 — K-TripKit",
   "desc": "K-TripKit 全部 10 个工具：退税、韩语数字与价格、交通卡、机场接送、出租车地址卡与车费、实时汇率与天气、售票时钟、场馆与末班车、韩语过敏卡与紧急电话卡。",
   "h1": "10 个工具",
-  "lede": "每一个都在一分钟内回答一个问题。五种语言都能用，输入内容留在你的设备上。"
+  "lede": "每一个都在一分钟内回答一个问题。七种语言都能用，输入内容留在你的设备上。"
  },
  "root": {
   "lede": "选择语言。K-POP 演唱会、退税、出租车和天气的 10 个工具、6 篇指南。"
@@ -703,7 +703,7 @@ NT = {
   "stat1": "도구 10개",
   "tools_title": "도구 10개, 5개 묶음",
   "tools_sub": "공연 동선, 돌려받을 돈, 택시 카드, 실시간 환율과 날씨, 안전하게 먹는 법. 페이지를 열면 오프라인에서도 작동합니다.",
-  "categories_summary": ["도구 10개를 5묶음으로: 돈, 교통, 매일, K-POP, 식사·안전.", "각 묶음에 그 도구와 맞는 가이드를 함께 두었습니다.", "모두 브라우저에서 돌고 5개 언어로 됩니다."],
+  "categories_summary": ["도구 10개를 5묶음으로: 돈, 교통, 매일, K-POP, 식사·안전.", "각 묶음에 그 도구와 맞는 가이드를 함께 두었습니다.", "모두 브라우저에서 돌고 7개 언어로 됩니다."],
   "quick_sub": "도구 10개, 한 번의 탭. 공항·공연장·택시·계산대에서 실제로 쓰는 것.",
   "start_4_title": "기사님과 영어가 안 통해요",
   "start_4_body": "한글 주소 카드와 예상 요금을 한 화면에."
@@ -712,7 +712,7 @@ NT = {
   "title": "한국 여행 도구 — K-TripKit",
   "desc": "K-TripKit 도구 10개: 부가세 환급, 한국어 숫자·금액, 교통카드, 공항 이동, 택시 한글 주소 카드와 요금, 실시간 환율·날씨, 티켓 시계, 공연장·막차, 한글 알레르기 카드, 긴급 연락 카드.",
   "h1": "도구 10개",
-  "lede": "하나씩 1분 안에 한 가지 질문에 답합니다. 5개 언어로 작동하고 입력값은 기기에 남습니다."
+  "lede": "하나씩 1분 안에 한 가지 질문에 답합니다. 7개 언어로 작동하고 입력값은 기기에 남습니다."
  },
  "root": {
   "lede": "언어를 선택하세요. K-POP 공연, 부가세 환급, 택시, 날씨의 도구 10개와 가이드 6편."
