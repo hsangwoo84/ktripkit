@@ -365,7 +365,8 @@ BASE_T = Template((SRC / "templates" / "base.html").read_text())
 
 
 def head_extra_html() -> str:
-    """GA4 tag plus the AdSense verification script for every page."""
+    """GA4 tag, the AdSense verification script and the Travelpayouts Drive tag
+    (affiliate programme, site 617709) for every page."""
     parts = []
     if GA_ID:
         parts.append(
@@ -380,6 +381,16 @@ def head_extra_html() -> str:
             f'<meta name="google-adsense-account" content="{ADSENSE_CLIENT}">\n'
             '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
             f'?client={ADSENSE_CLIENT}" crossorigin="anonymous"></script>')
+    # Travelpayouts Drive — affiliate link layer and site ownership check for
+    # ktripkit.com (project 617709). Identical snippet on every page.
+    parts.append(
+        '<!-- Travelpayouts Drive (affiliate) — project 617709 -->\n'
+        '<script nowprocket data-noptimize="1" data-cfasync="false" '
+        'data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" '
+        'data-cmp-ab="2">(function () { var script = document.createElement("script"); '
+        'script.async = 1; script.setAttribute("data-cmp-ab","2"); '
+        "script.src = 'https://emrldtp.com/NjE3NzA5.js?t=617709'; "
+        'document.head.appendChild(script); })();</script>')
     return "\n".join(parts)
 
 
