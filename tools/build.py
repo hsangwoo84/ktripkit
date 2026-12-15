@@ -1226,8 +1226,13 @@ def write_sitemap():
 
 
 def write_robots():
+    # /cdn-cgi/ is Cloudflare's own path, not ours. Cloudflare rewrites the
+    # plain email on the feedback pages into a /cdn-cgi/l/email-protection#…
+    # link, which this site answers 404; Googlebot crawled it (Search Console
+    # showed it as the only 404 on 2026-12-11) and it burns crawl budget on a
+    # young site, so keep crawlers out of the whole prefix.
     (PUBLIC / "robots.txt").write_text(
-        "User-agent: *\nAllow: /\n\n"
+        "User-agent: *\nAllow: /\nDisallow: /cdn-cgi/\n\n"
         "User-agent: GPTBot\nAllow: /\n\n"
         "User-agent: OAI-SearchBot\nAllow: /\n\n"
         "User-agent: PerplexityBot\nAllow: /\n\n"
@@ -1439,6 +1444,15 @@ def write_headers():
         "\n"
         "/sw.js\n"
         "  Cache-Control: no-cache\n"
+        "\n"
+        # Feeds are for readers, not for search results. Google crawled every
+        # language feed and listed four of them as "crawled, not indexed"; a
+        # noindex ends that without touching the feed itself.
+        "/rss.xml\n"
+        "  X-Robots-Tag: noindex\n"
+        "\n"
+        "/*/rss.xml\n"
+        "  X-Robots-Tag: noindex\n"
         "\n"
         "/*.xml\n"
         "  Cache-Control: public, max-age=3600\n"

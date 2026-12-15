@@ -789,7 +789,7 @@ for lang in blog.BLOG:
         for tool in post.get("cta") or []:
             TOOLS_WITH_POSTS.setdefault(tool, []).append(post["slug"])
     for tool, slugs in TOOLS_WITH_POSTS.items():
-        expected = slugs[:3]  # the tool page shows the three newest posts in that language
+        expected = slugs[:5]  # the tool page shows the five newest posts in that language
         page = PUBLIC / lang / "tools" / tool / "index.html"
         check(page.exists(), f"tool page missing: {lang}/tools/=={tool}/")
         if page.exists():

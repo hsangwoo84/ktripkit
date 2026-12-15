@@ -315,7 +315,7 @@ def sources_html(lang: str, entry: dict) -> str:
     return (f'<section class="sources-block"><h2>{e(L("sources", lang))}</h2><ul>{items}</ul></section>')
 
 
-def tool_posts_html(lang: str, tool_slug: str, posts: list[dict] | None = None, limit: int = 3,
+def tool_posts_html(lang: str, tool_slug: str, posts: list[dict] | None = None, limit: int = 5,
                     wrapper: bool = True) -> str:
     """Reverse of the article CTA: the posts that send readers to this tool.
 
@@ -325,6 +325,12 @@ def tool_posts_html(lang: str, tool_slug: str, posts: list[dict] | None = None, 
 
     `wrapper=False` returns just the list, for a page that already has a
     "Related" section and would otherwise stack two link blocks on a phone.
+
+    Five, not three: posts go out faster than the three slots turn over, so a
+    post that was still unindexed fell off its tool page before Google crawled
+    it again (Search Console 2026-12-11: korea-cash-vs-card-2026,
+    seoul-rainy-day-indoor-route-2026, seoul-airport-bus-6015-vs-arex-2026 sat
+    at rank 5-6 and had no inbound link except the blog hub).
     """
     copy = BLOG[lang]
     rows = [p for p in (posts if posts is not None else published())
