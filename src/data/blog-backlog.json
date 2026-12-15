@@ -6,7 +6,7 @@
     "Rotate categories: never three posts in the same category in a row.",
     "Every schema field below is required: slug, category, priority, intent, query, tool, angle."
   ],
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "queue": [
     {
       "slug": "gimpo-airport-to-seoul-arrival-guide-2026",
@@ -295,7 +295,8 @@
       "intent": "First hour",
       "query": "what to do first after landing incheon airport",
       "tool": "airport-transfer",
-      "angle": "SIM, transit card, cash, train — the order that saves the most time, using only the site's own prices."
+      "angle": "SIM, transit card, cash, train — the order that saves the most time, using only the site's own prices.",
+      "published": "2026-12-15"
     },
     {
       "slug": "korea-service-charge-vat-menu-2026",
@@ -331,7 +332,9 @@
       "intent": "Refund payout",
       "query": "tax refund korea cash or card",
       "tool": "tax-refund",
-      "angle": "Where the refund arrives as cash and where it returns to the card, and why that changes what you do with the last 20 minutes at the airport."
+      "angle": "Where the refund arrives as cash and where it returns to the card, and why that changes what you do with the last 20 minutes at the airport.",
+      "published": "2026-12-15",
+      "note": "published as korea-tax-refund-deadline-airport-order-2026: the payout channel itself (cash vs card credit) could not be sourced, so the article takes the deadline and the airport sequence instead"
     },
     {
       "slug": "seoul-palace-village-walking-route-2026",
@@ -408,6 +411,17 @@
       "angle": "The seoul-4day-first course in minutes (240/300/240/180 = 960), the station each day starts from, 12,400 won of fares, and which day bends when it rains or a show lands.",
       "published": "2026-12-14",
       "note": "written off-queue from data.COURSES seoul-4day-first"
+    },
+    {
+      "slug": "seoul-concert-night-to-airport-2026",
+      "category": "kpop",
+      "priority": 42,
+      "intent": "Post-show planning",
+      "query": "concert to incheon airport at night",
+      "tool": "concert-venues",
+      "angle": "The airport clock against the venue clock: the airport-bound trains end at Seoul Station 23:40, venue last trains only reach the city, the leave-by margin per venue from a 22:00 finish, the taxi range by district and the 05:20 first train.",
+      "published": "2026-12-15",
+      "note": "written off-queue on 15 Dec 2026 from the station timetable and the VENUES table"
     }
   ]
 }
