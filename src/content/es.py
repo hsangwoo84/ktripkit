@@ -99,7 +99,7 @@ T.update({
     "home.title": "K-TripKit — Corea sin adivinar | Herramientas de viaje en 7 idiomas",
     "home.kicker": "Kit de viaje por Corea",
     "home.desc": "Herramientas gratis para Corea: cuenta atrás de entradas en hora coreana, rutas a los recintos y últimos trenes, tarjetas de alergias en coreano, calculadora de devolución de IVA y Climate Card frente a T-money.",
-    "home.h1": "Corea, sin adivinar.",
+    "home.h1": "Korea, Unlocked.",
     "home.h1_local": "Corea sin incógnitas",
     "home.lede": "10 herramientas · 6 guías · 7 idiomas.",
     "home.cta_primary": "Abrir el reloj de entradas",

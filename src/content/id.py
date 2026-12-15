@@ -100,7 +100,7 @@ T.update({
     "home.title": "K-TripKit — Korea tanpa menebak | Alat wisata dalam 7 bahasa",
     "home.kicker": "Perangkat wisata Korea",
     "home.desc": "Alat gratis untuk Korea: hitung mundur penjualan tiket waktu KST, rute ke venue dan kereta terakhir, kartu alergi bahasa Korea, kalkulator pengembalian pajak, dan Climate Card vs T-money.",
-    "home.h1": "Korea, tanpa menebak.",
+    "home.h1": "Korea, Unlocked.",
     "home.h1_local": "Korea tanpa spekulasi",
     "home.lede": "10 alat · 6 panduan · 7 bahasa.",
     "home.cta_primary": "Buka jam tiket",
