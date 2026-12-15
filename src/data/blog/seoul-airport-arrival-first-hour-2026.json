@@ -1,0 +1,658 @@
+{
+ "slug": "seoul-airport-arrival-first-hour-2026",
+ "category": "transit",
+ "priority": null,
+ "publish": "2026-12-15",
+ "updated": "2026-12-15",
+ "order": 92,
+ "cta": [
+  "airport-transfer",
+  "transit-card"
+ ],
+ "langs": {
+  "en": {
+   "short": "T-money 3,000, then a 4,750 train — not a 65,000 taxi",
+   "kicker": "K-TripKit Blog · Airport & transit",
+   "h1": "Your first hour at Incheon Airport: the card, the train, the taxi — in that order",
+   "lead": "Four purchases decide both your fare and how long you stand in a queue. The card is 3,000 won, the train is 4,750, the taxi is 65,000–75,000 — for one minute less than the train.",
+   "title": "First hour at Incheon Airport: card, train, taxi — the order that decides the fare",
+   "headline": "Three purchases and one train: the first hour at Incheon, in the right order",
+   "description": "A T-money card costs 3,000 won and the all-stop AREX to Seoul Station is 4,750 won in 59 minutes. The express is 13,000 in 43 minutes, a taxi 65,000–75,000 in 60. The order to buy them in, checked 15 Dec 2026.",
+   "summary": [
+    "Buy the 3,000-won T-money card before the ticket machine: a single-ride ticket adds 100 won and a 500-won deposit you then have to claim back.",
+    "The all-stop AREX is 4,750 to Seoul Station in 59 minutes, the express 13,000 in 43, a taxi 65,000–75,000 in 60 — 13 to 15 times the train for one minute less.",
+    "Do the card and the train before the SIM queue, and know the two walls: the last express leaves at 22:48, the last all-stop toward Seoul at 23:38 (T1) and 23:32 (T2)."
+   ],
+   "keywords": [
+    "incheon airport to seoul first hour",
+    "buy t-money card at incheon airport",
+    "arex express vs all stop fare",
+    "incheon airport taxi to seoul price",
+    "airport railroad seoul station 4750"
+   ],
+   "cover_alt": "An airport arrival hall at dawn: a traveller with a suitcase at a transit-card machine, a plane and a peach sunrise beyond the windows",
+   "figure_alt": "Bar chart of what one person pays to reach Seoul from Incheon Airport: all-stop AREX 4,750 won, express AREX 13,000, airport bus 17,000, a taxi split four ways 16,250 to 18,750 each",
+   "figure_caption": "What one person pays to get from Incheon Airport to Seoul, cheapest first. The taxi range is the published estimate including tolls; the four-way split uses both ends of it. Checked 15 Dec 2026.",
+   "figure": {
+    "unit": "won",
+    "bars": [
+     {
+      "label": "All-stop AREX · 59 min",
+      "text": "4,750",
+      "value": 4750,
+      "note": "T1; T2 is 5,350"
+     },
+     {
+      "label": "Express AREX · 43 min",
+      "text": "13,000",
+      "value": 13000,
+      "note": "reserved seat, 516 won per minute saved"
+     },
+     {
+      "label": "Airport bus 6015 · 80 min",
+      "text": "17,000",
+      "value": 17000,
+      "note": "to Myeongdong"
+     },
+     {
+      "label": "Taxi ÷ 4 · 60 min",
+      "text": "16,250–18,750",
+      "value": 16250,
+      "note": "65,000–75,000 split four ways",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Do I need the T-money card on the first day?",
+     "No, if you are staying two days and riding four times: a single-ride ticket is 1,650 including the 100-won surcharge, and the 500-won deposit comes back from a refund machine. The card is 3,000 and only repays that after 30 single rides — buy it for the shorter queues and the transfer discount, not for the 100 won."
+    ],
+    [
+     "Is the express train worth 8,250 won more?",
+     "It buys 16 minutes (43 against 59) at 516 won a minute. Worth it when something fixed is waiting at the other end — a KTX, a tour, a check-in desk. Not worth it at 21:00 with a hotel ten minutes from Seoul Station."
+    ],
+    [
+     "How much cash should I have when I land?",
+     "About 30,000 won. A day where every card reader refuses you — airport train 4,750, transit card 3,000, coffee 5,000, convenience-store lunch 6,500, a 5 km taxi at midnight 10,340 — comes to 29,590 won."
+    ],
+    [
+     "What if I land after the last train?",
+     "The night bus is 17,000 won and runs until about 04:50. A taxi to Seoul Station or Myeongdong is then 65,000–75,000 won and about 60 minutes."
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='order'>The order, in one paragraph</h2>\n<p>Clear immigration, collect the bag, then buy things in this order: a <strong>SIM or eSIM</strong>, a <strong>T-money card (3,000 won)</strong> with a top-up, <strong>cash if your card is foreign-issued</strong>, and the <strong>train ticket</strong> last. The train is last because it is the only purchase with a departure time attached to it.</p>\n<p>Two of those are hard to undo later — the card and the fare class. Everything else can wait until you are sitting down.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='card'>The 3,000-won card, and why not a single ticket</h2>\n<p>A T-money card costs <strong>3,000 won</strong> at the convenience stores and the airport-railroad counters in the arrivals hall. Top-ups run from <strong>1,000 to 90,000 won</strong> in 1,000-won steps, and the balance can hold up to 500,000 won.</p>\n<p>The machine alternative, a single-ride ticket, costs an extra <strong>100 won</strong> — 1,650 instead of 1,550 — plus a <strong>500-won</strong> deposit you have to feed back into a refund machine at the other end. The card only repays its own 3,000 won after <strong>30 single rides</strong>, so the honest reason to buy it is not the money: it is the queue, the transfer discount that starts at 100 won, and the fact that buses take it.</p>\n<p>Two days and four rides: a single ticket is fine, and 100 won a ride is not worth a detour. A week: buy the card at the airport, because the same card works on the subway, the bus and most taxis.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>Four ways into Seoul, with the numbers</h2>\n<div class='table-wrap'><table class='data'>\n<caption>One person, Incheon Airport to Seoul, fares as published, checked 15 Dec 2026</caption>\n<thead><tr><th scope='col'>Way in</th><th scope='col' class='num'>Fare</th><th scope='col' class='num'>Time</th><th scope='col'>Buys you</th></tr></thead>\n<tbody>\n<tr><td>All-stop AREX to Seoul Station</td><td class='num'>4,750</td><td class='num'>59 min</td><td>no reservation, a train every few minutes</td></tr>\n<tr><td>Express AREX to Seoul Station</td><td class='num'>13,000</td><td class='num'>43 min</td><td>a reserved seat, 16 minutes</td></tr>\n<tr><td>Airport bus 6015 to Myeongdong</td><td class='num'>17,000</td><td class='num'>80 min</td><td>no transfer with two suitcases</td></tr>\n<tr><td>Taxi to Seoul Station</td><td class='num'>65,000–75,000</td><td class='num'>60 min</td><td>a door, at any hour</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>T2 passengers pay 5,350 on the all-stop train. The taxi figure is the published estimate including tolls, not a meter reading. Bus time is to Myeongdong, not Seoul Station.</p>\n{{FIGURE}}\n<p>The table hides the only real comparison. A taxi is <strong>60 minutes</strong> to Seoul Station; the 4,750-won train is <strong>59</strong>. One of them costs thirteen times as much for the same minute.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='minutes'>What the extra minutes cost</h2>\n<p>The express asks <strong>8,250 won more</strong> for <strong>16 minutes less</strong>. That is <strong>516 won a minute</strong>, and it is the only upgrade on the list that buys something you can measure.</p>\n<p>Split four ways, a taxi is 16,250–18,750 a head — still three to four times the train, for no time at all. It wins in exactly two cases: three or four people with heavy luggage heading somewhere off the rail line, and arrivals after the trains stop.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cutoff'>The wall at 22:48, and the second wall at 23:38</h2>\n<p>The last express leaves for the airport at <strong>22:48</strong>. The last all-stop toward Seoul leaves <strong>T1 at 23:38</strong> and <strong>T2 at 23:32</strong>. After that the choices are the night bus (<strong>17,000 won</strong>, running until about 04:50) and a taxi.</p>\n<p>Land at 21:30 and the decision is made for you: either train works. Land at 23:00 and the express is already gone — walk fast, the all-stop is 38 minutes behind it.</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "Incheon Airport official — terminal and transport information",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "Airport Railroad — express train fares and journey times",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Airport Railroad — station timetables (Seoul Station)",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "Seoul Metro — fares and transit card rules",
+     "https://www.seoulmetro.co.kr/en/"
+    ]
+   ]
+  },
+  "ja": {
+   "short": "T-money 3,000ウォン、電車4,750ウォン、タクシーは65,000ウォン",
+   "kicker": "K-TripKit Blog · 空港・交通",
+   "h1": "仁川空港の最初の1時間：カード、電車、タクシーはこの順番で",
+   "lead": "買う順番で運賃も待ち時間も変わります。カードは3,000ウォン、電車は4,750ウォン、タクシーは65,000〜75,000ウォンで所要時間は電車とほぼ同じです。",
+   "title": "仁川空港の最初の1時間：カード→電車→タクシーの順番で運賃が決まる",
+   "headline": "3つの買い物と1本の電車：仁川到着後の1時間、正しい順番",
+   "description": "T-moneyカードは3,000ウォン、ソウル駅までの一般列車は4,750ウォンで59分。直通列車は13,000ウォンで43分、タクシーは65,000〜75,000ウォンで60分。買う順番を2026年12月15日時点の運賃で整理します。",
+   "summary": [
+    "券売機より先に3,000ウォンのT-moneyカードを。1回券は100ウォン割高で、500ウォンの保証金も返金機で戻す手間があります。",
+    "一般列車はソウル駅まで4,750ウォン・59分、直通は13,000ウォン・43分、タクシーは65,000〜75,000ウォン・60分。電車の13〜15倍の料金で、時間は1分短いだけです。",
+    "SIMの列に並ぶ前にカードと切符を。直通の最終は22:48、ソウル方面の一般列車の最終はT1 23:38・T2 23:32です。"
+   ],
+   "keywords": [
+    "仁川空港 ソウル 移動 最初",
+    "T-money カード 仁川空港 購入",
+    "AREX 直通 一般 料金",
+    "仁川空港 タクシー 料金",
+    "空港鉄道 ソウル駅 4750"
+   ],
+   "cover_alt": "夜明けの空港到着ロビー。スーツケースを引く旅行者が交通カードの券売機の前に立ち、窓の外に飛行機と桃色の朝焼け",
+   "figure_alt": "仁川空港からソウルまで1人あたりの料金の棒グラフ：一般列車4,750ウォン、直通13,000ウォン、空港バス17,000ウォン、タクシー4人割り16,250〜18,750ウォン",
+   "figure_caption": "仁川空港からソウルまで、1人あたりの支払い額（安い順）。タクシーは通行料込みの公表レンジで、4人割りはその上下限を4で割った数字です。2026年12月15日確認。",
+   "figure": {
+    "unit": "ウォン",
+    "bars": [
+     {
+      "label": "一般列車 · 59分",
+      "text": "4,750",
+      "value": 4750,
+      "note": "T1。T2は5,350"
+     },
+     {
+      "label": "直通列車 · 43分",
+      "text": "13,000",
+      "value": 13000,
+      "note": "指定席、1分あたり516ウォン"
+     },
+     {
+      "label": "空港バス6015 · 80分",
+      "text": "17,000",
+      "value": 17000,
+      "note": "明洞まで"
+     },
+     {
+      "label": "タクシー4人割り · 60分",
+      "text": "16,250〜18,750",
+      "value": 16250,
+      "note": "65,000〜75,000を4人で",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "初日からT-moneyカードは必要ですか？",
+     "2日滞在で4回しか乗らないなら不要です。1回券は100ウォン増しの1,650ウォンで、500ウォンの保証金は降りた駅の返金機で戻ります。カードは3,000ウォンで、30回乗ってようやく元が取れる金額です。買う理由は100ウォンではなく、窓口の列と乗り換え割引です。"
+    ],
+    [
+     "直通列車は8,250ウォン払う価値がありますか？",
+     "16分（43分対59分）を516ウォン/分で買う計算です。KTXやツアー、チェックインの予定があるなら価値があります。ソウル駅から徒歩10分のホテルに21時に着くなら不要です。"
+    ],
+    [
+     "到着時に現金はいくら必要ですか？",
+     "3万ウォン程度。カードが全部使えない日（空港鉄道4,750＋交通カード3,000＋コーヒー5,000＋コンビニ昼6,500＋深夜の5kmタクシー10,340）で29,590ウォンです。"
+    ],
+    [
+     "最終電車に間に合わない時間に着いたら？",
+     "深夜バスが17,000ウォンで04:50ごろまで走っています。その後はタクシーでソウル駅・明洞まで65,000〜75,000ウォン、約60分です。"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='order'>結論：買う順番</h2>\n<p>入国審査と手荷物受取を済ませたら、この順番で買います。<strong>SIM（またはeSIM）</strong>、<strong>T-moneyカード（3,000ウォン）</strong>とチャージ、<strong>カードが海外発行なら現金</strong>、そして<strong>電車の切符</strong>を最後に。電車が最後なのは、出発時刻がある唯一の買い物だからです。</p>\n<p>あとから変えにくいのは2つだけ、カードと列車の種別です。残りは座ってからでも間に合います。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='card'>3,000ウォンのカード、1回券にしない理由</h2>\n<p>T-moneyカードは到着ロビーのコンビニと空港鉄道窓口で<strong>3,000ウォン</strong>。チャージは<strong>1,000〜90,000ウォン</strong>の1,000ウォン単位で、残高は最大50万ウォンまで持てます。</p>\n<p>券売機の1回券は<strong>100ウォン</strong>増しの1,650ウォンに、<strong>500ウォン</strong>の保証金が付き、降りた駅の返金機に通して戻す必要があります。カードは<strong>30回</strong>乗ってようやく3,000ウォンの元が取れる計算なので、買う理由は金額ではありません。窓口の列の短さ、100ウォンから始まる乗り換え割引、そしてバスでも使えることです。</p>\n<p>2日で4回乗るなら1回券で十分です。1週間いるなら空港でカードを買ってください。地下鉄もバスも、ほとんどのタクシーも同じカードで払えます。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>ソウルまでの4つの方法と数字</h2>\n<div class='table-wrap'><table class='data'>\n<caption>1人あたり、仁川空港からソウルまで。公表運賃・2026年12月15日確認</caption>\n<thead><tr><th scope='col'>方法</th><th scope='col' class='num'>運賃</th><th scope='col' class='num'>所要</th><th scope='col'>何を買うか</th></tr></thead>\n<tbody>\n<tr><td>一般列車（ソウル駅）</td><td class='num'>4,750</td><td class='num'>59分</td><td>予約不要、数分間隔</td></tr>\n<tr><td>直通列車（ソウル駅）</td><td class='num'>13,000</td><td class='num'>43分</td><td>指定席、16分</td></tr>\n<tr><td>空港バス6015（明洞）</td><td class='num'>17,000</td><td class='num'>80分</td><td>スーツケース2個でも乗り換えなし</td></tr>\n<tr><td>タクシー（ソウル駅）</td><td class='num'>65,000〜75,000</td><td class='num'>60分</td><td>時間を問わずドアtoドア</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>T2発の一般列車は5,350ウォン。タクシーは通行料込みの公表推定値で、メーター実測ではありません。バスの所要時間は明洞までで、ソウル駅ではありません。</p>\n{{FIGURE}}\n<p>この表で本当の比較は1行に隠れています。タクシーはソウル駅まで<strong>60分</strong>、4,750ウォンの電車は<strong>59分</strong>。同じ1分のために13倍払うのがタクシーです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='minutes'>余分な時間の値段</h2>\n<p>直通列車は<strong>8,250ウォン</strong>高くて<strong>16分</strong>短い。1分<strong>516ウォン</strong>で、この一覧で数値として測れる唯一の追加料金です。</p>\n<p>タクシーを4人で割ると1人16,250〜18,750ウォン。それでも電車の3〜4倍で、時間は短くなりません。タクシーが勝つのは2つの場合だけです。荷物の多い3〜4人で路線から離れた場所へ行くとき、そして電車が終わった後の到着です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cutoff'>22:48の壁、23:38の壁</h2>\n<p>空港方面の直通列車の最終は<strong>22:48</strong>。ソウル方面の一般列車は<strong>T1 23:38</strong>、<strong>T2 23:32</strong>が最終です。それ以降は深夜バス（<strong>17,000ウォン</strong>、04:50ごろまで）かタクシーだけになります。</p>\n<p>21:30着なら選択の余地があります。23:00着なら直通はすでにありません。一般列車はその38分後なので、早く歩いてください。</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "仁川国際空港 公式（ターミナル・交通案内）",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "空港鉄道 直通列車の運賃と所要時間",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "空港鉄道 駅別時刻表（ソウル駅）",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "ソウル交通公社 運賃・交通カード",
+     "https://www.seoulmetro.co.kr/en/"
+    ]
+   ]
+  },
+  "ko": {
+   "short": "T-money 3,000원, 열차 4,750원, 택시는 65,000원",
+   "kicker": "K-TripKit Blog · 교통·공항",
+   "h1": "인천공항 첫 1시간: 카드, 열차, 택시 — 이 순서로",
+   "lead": "사는 순서가 요금과 줄 서는 시간을 같이 정합니다. 카드는 3,000원, 열차는 4,750원, 택시는 65,000~75,000원인데 열차보다 1분 빠를 뿐입니다.",
+   "title": "인천공항 첫 1시간: 카드·열차·택시, 순서가 요금을 정한다",
+   "headline": "구매 세 번과 열차 한 번: 인천 도착 후 1시간의 순서",
+   "description": "T-money 카드는 3,000원, 서울역까지 일반열차는 4,750원에 59분입니다. 직통열차는 13,000원에 43분, 택시는 65,000~75,000원에 60분. 무엇을 어떤 순서로 사야 하는지 2026년 12월 15일 요금으로 정리했습니다.",
+   "summary": [
+    "티켓 발매기보다 3,000원짜리 T-money 카드를 먼저 사세요. 1회용 승차권은 100원이 더 붙고 500원 보증금은 도착역 반환기에서 따로 돌려받아야 합니다.",
+    "서울역까지 일반열차 4,750원·59분, 직통열차 13,000원·43분, 택시 65,000~75,000원·60분. 택시는 열차의 13~15배를 내고 1분을 아낍니다.",
+    "유심 줄보다 카드와 표를 먼저. 직통열차 막차는 22:48, 서울행 일반열차 막차는 T1 23:38·T2 23:32입니다."
+   ],
+   "keywords": [
+    "인천공항 서울 이동 첫시간",
+    "T-money 카드 인천공항 구매",
+    "공항철도 직통 일반 요금 비교",
+    "인천공항 택시 요금",
+    "공항철도 서울역 4750원"
+   ],
+   "cover_alt": "새벽 공항 도착홀, 교통카드 발매기 앞에 선 여행자와 캐리어, 창밖의 비행기와 분홍빛 일출",
+   "figure_alt": "인천공항에서 서울까지 1인 기준 요금 막대 차트: 일반열차 4,750원, 직통열차 13,000원, 공항버스 17,000원, 택시 4인 분담 16,250~18,750원",
+   "figure_caption": "인천공항에서 서울까지 1인 지불액(싼 순). 택시는 통행료 포함 공표 추정 범위이고, 4인 분담은 그 상·하한을 4로 나눈 값입니다. 2026년 12월 15일 확인.",
+   "figure": {
+    "unit": "원",
+    "bars": [
+     {
+      "label": "일반열차 · 59분",
+      "text": "4,750",
+      "value": 4750,
+      "note": "T1 기준, T2는 5,350"
+     },
+     {
+      "label": "직통열차 · 43분",
+      "text": "13,000",
+      "value": 13000,
+      "note": "지정석, 1분당 516원"
+     },
+     {
+      "label": "공항버스 6015 · 80분",
+      "text": "17,000",
+      "value": 17000,
+      "note": "명동까지"
+     },
+     {
+      "label": "택시 4인 분담 · 60분",
+      "text": "16,250~18,750",
+      "value": 16250,
+      "note": "65,000~75,000을 4로",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "첫날부터 T-money 카드가 필요한가요?",
+     "이틀 머물며 네 번 타면 없어도 됩니다. 1회용 승차권은 100원이 붙은 1,650원이고 500원 보증금은 내린 역 반환기에서 돌려받습니다. 카드는 3,000원인데 30번을 타야 그 값이 나옵니다. 카드를 사는 이유는 100원이 아니라 줄과 환승 할인입니다."
+    ],
+    [
+     "직통열차에 8,250원을 더 낼 만한가요?",
+     "16분(43분 대 59분)을 1분당 516원에 사는 셈입니다. KTX나 투어, 체크인처럼 시간이 정해진 일이 기다리면 값을 합니다. 서울역에서 걸어 10분 거리 호텔에 밤 9시에 가는 길에는 과합니다."
+    ],
+    [
+     "도착할 때 현금은 얼마나 있어야 하나요?",
+     "3만 원이면 충분합니다. 카드가 전부 막힌 하루 — 공항철도 4,750 + 교통카드 3,000 + 커피 5,000 + 편의점 점심 6,500 + 자정 5km 택시 10,340 — 가 29,590원입니다."
+    ],
+    [
+     "막차 이후에 도착하면 어떻게 하나요?",
+     "심야버스가 17,000원이고 04:50쯤까지 다닙니다. 그 뒤에는 택시로 서울역·명동까지 65,000~75,000원, 60분 정도입니다."
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='order'>결론: 사는 순서</h2>\n<p>입국심사와 수하물을 마치고 나서 이 순서로 삽니다. <strong>유심(또는 eSIM)</strong>, <strong>T-money 카드(3,000원)</strong>와 충전, <strong>카드가 해외 발급이면 현금</strong>, 그리고 <strong>열차 표</strong>가 마지막입니다. 열차가 마지막인 이유는 출발 시각이 붙은 유일한 구매이기 때문입니다.</p>\n<p>나중에 되돌리기 어려운 것은 둘입니다. 카드와 열차 등급. 나머지는 앉아서 해도 됩니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='card'>3,000원 카드, 1회용 승차권을 쓰지 않는 이유</h2>\n<p>T-money 카드는 도착홀 편의점과 공항철도 창구에서 <strong>3,000원</strong>입니다. 충전은 <strong>1,000~90,000원</strong>까지 1,000원 단위로 되고, 잔액은 50만 원까지 담깁니다.</p>\n<p>발매기의 1회용 승차권은 <strong>100원</strong>이 붙은 1,650원에 <strong>500원</strong> 보증금이 따라붙고, 내린 역의 반환기에 넣어야 돌려받습니다. 카드는 <strong>30번</strong>을 타야 3,000원이 회수되는 계산이니, 사는 이유는 금액이 아닙니다. 창구 줄이 짧고, 100원부터 환승 할인이 붙고, 버스에서도 같은 카드를 씁니다.</p>\n<p>이틀에 네 번이면 1회용 승차권으로 충분합니다. 일주일이면 공항에서 카드를 사세요. 지하철과 버스, 대부분의 택시가 같은 카드로 됩니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>서울로 들어오는 네 가지 방법과 숫자</h2>\n<div class='table-wrap'><table class='data'>\n<caption>1인 기준, 인천공항에서 서울까지. 공표 요금, 2026년 12월 15일 확인</caption>\n<thead><tr><th scope='col'>방법</th><th scope='col' class='num'>요금</th><th scope='col' class='num'>소요</th><th scope='col'>무엇을 사는가</th></tr></thead>\n<tbody>\n<tr><td>일반열차 (서울역)</td><td class='num'>4,750</td><td class='num'>59분</td><td>예약 없이, 몇 분 간격</td></tr>\n<tr><td>직통열차 (서울역)</td><td class='num'>13,000</td><td class='num'>43분</td><td>지정석, 16분</td></tr>\n<tr><td>공항버스 6015 (명동)</td><td class='num'>17,000</td><td class='num'>80분</td><td>캐리어 두 개도 환승 없이</td></tr>\n<tr><td>택시 (서울역)</td><td class='num'>65,000~75,000</td><td class='num'>60분</td><td>시간과 무관하게 문 앞까지</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>T2에서 타는 일반열차는 5,350원입니다. 택시 값은 통행료를 포함한 공표 추정치이고 미터 실측이 아닙니다. 버스 소요 시간은 명동 기준이며 서울역이 아닙니다.</p>\n{{FIGURE}}\n<p>이 표에서 진짜 비교는 한 줄에 숨어 있습니다. 택시는 서울역까지 <strong>60분</strong>, 4,750원짜리 열차는 <strong>59분</strong>입니다. 같은 1분을 13배 값으로 사는 쪽이 택시입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='minutes'>남는 시간의 값</h2>\n<p>직통열차는 <strong>8,250원</strong>을 더 내고 <strong>16분</strong>을 법니다. 1분에 <strong>516원</strong>이고, 이 목록에서 숫자로 재지는 유일한 업그레이드입니다.</p>\n<p>택시를 넷이 나누면 1인 16,250~18,750원. 그래도 열차의 3~4배인데 시간은 줄지 않습니다. 택시가 이기는 경우는 둘뿐입니다. 짐이 많은 3~4명이 철도에서 먼 곳으로 갈 때, 그리고 열차가 끊긴 뒤 도착할 때.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cutoff'>22:48의 벽, 23:38의 벽</h2>\n<p>공항 방면 직통열차 막차는 <strong>22:48</strong>입니다. 서울 방면 일반열차 막차는 <strong>T1 23:38</strong>, <strong>T2 23:32</strong>입니다. 그 뒤에는 심야버스(<strong>17,000원</strong>, 04:50쯤까지)와 택시뿐입니다.</p>\n<p>21:30에 내리면 선택은 저절로 정해집니다. 둘 다 됩니다. 23:00에 내리면 직통은 이미 없습니다. 일반열차가 38분 뒤이니 빨리 걷으세요.</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "인천국제공항 공식 (터미널·교통 안내)",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "공항철도 직통열차 운임·소요시간",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "공항철도 역별 시간표 (서울역)",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "서울교통공사 운임·교통카드",
+     "https://www.seoulmetro.co.kr/en/"
+    ]
+   ]
+  },
+  "es": {
+   "short": "3.000 wones la tarjeta, 4.750 el tren, no 65.000 el taxi",
+   "kicker": "K-TripKit Blog · Aeropuerto y transporte",
+   "h1": "Tu primera hora en Incheon: la tarjeta, el tren y el taxi, en ese orden",
+   "lead": "El orden en que compras decide la tarifa y la cola. La tarjeta cuesta 3.000 wones, el tren 4.750 y el taxi 65.000–75.000 para llegar un minuto antes que el tren.",
+   "title": "Primera hora en el aeropuerto de Incheon: tarjeta, tren y taxi en el orden correcto",
+   "headline": "Tres compras y un tren: la primera hora en Incheon, bien ordenada",
+   "description": "La tarjeta T-money cuesta 3.000 wones y el AREX ordinario al centro de Seúl 4.750 en 59 minutos. El exprés 13.000 en 43 y un taxi 65.000–75.000 en 60. El orden de compra, revisado el 15 de diciembre de 2026.",
+   "summary": [
+    "Compra primero la tarjeta T-money de 3.000 wones: el billete sencillo añade 100 wones y un depósito de 500 que hay que recuperar en una máquina.",
+    "El AREX ordinario son 4.750 wones y 59 minutos a la estación de Seúl; el exprés 13.000 y 43; el taxi 65.000–75.000 y 60, o sea 13 a 15 veces el tren para ahorrar un minuto.",
+    "Haz la tarjeta y el billete antes de la cola de la SIM, y ten en cuenta los dos muros: el último exprés sale a las 22:48 y el último ordinario hacia Seúl a las 23:38 (T1) y 23:32 (T2)."
+   ],
+   "keywords": [
+    "incheon aeropuerto a seoul primera hora",
+    "comprar tarjeta t-money incheon",
+    "arex expreso o ordinario precio",
+    "taxi incheon a seoul precio",
+    "arex estación de seúl 4750"
+   ],
+   "cover_alt": "Sala de llegadas al amanecer: un viajero con maleta ante una máquina de tarjetas de transporte, un avión y un amanecer melocotón tras los cristales",
+   "figure_alt": "Gráfico de barras de lo que paga una persona por llegar a Seúl desde Incheon: AREX ordinario 4.750 wones, exprés 13.000, autobús 17.000, taxi dividido entre cuatro 16.250–18.750",
+   "figure_caption": "Lo que paga una persona de Incheon a Seúl, de más barato a más caro. El taxi es la estimación publicada con peajes; el reparto entre cuatro usa los dos extremos. Revisado el 15 de diciembre de 2026.",
+   "figure": {
+    "unit": "wones",
+    "bars": [
+     {
+      "label": "AREX ordinario · 59 min",
+      "text": "4.750",
+      "value": 4750,
+      "note": "T1; desde T2, 5.350"
+     },
+     {
+      "label": "AREX exprés · 43 min",
+      "text": "13.000",
+      "value": 13000,
+      "note": "asiento reservado, 516 wones por minuto"
+     },
+     {
+      "label": "Autobús 6015 · 80 min",
+      "text": "17.000",
+      "value": 17000,
+      "note": "hasta Myeongdong"
+     },
+     {
+      "label": "Taxi entre 4 · 60 min",
+      "text": "16.250–18.750",
+      "value": 16250,
+      "note": "65.000–75.000 repartidos",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "¿Necesito la tarjeta T-money el primer día?",
+     "No si te quedas dos días y subes cuatro veces: el billete sencillo cuesta 1.650 con el recargo de 100 y el depósito de 500 se recupera en una máquina al salir. La tarjeta cuesta 3.000 y solo se amortiza con 30 viajes: cómprala por la cola y por el descuento de transbordo, no por los 100 wones."
+    ],
+    [
+     "¿Merece la pena el exprés por 8.250 wones más?",
+     "Compra 16 minutos (43 frente a 59) a 516 wones el minuto. Vale la pena cuando algo fijo te espera: un KTX, un tour, un mostrador de facturación. No a las 21:00 con el hotel a diez minutos de la estación de Seúl."
+    ],
+    [
+     "¿Cuánto efectivo debo llevar al aterrizar?",
+     "Unos 30.000 wones. Un día en que ningún datáfono te acepte la tarjeta — tren 4.750, tarjeta de transporte 3.000, café 5.000, comida de tienda 6.500, taxi de 5 km a medianoche 10.340 — suma 29.590 wones."
+    ],
+    [
+     "¿Y si aterrizo después del último tren?",
+     "El autobús nocturno cuesta 17.000 wones y circula hasta cerca de las 04:50. Después, un taxi a la estación de Seúl o Myeongdong son 65.000–75.000 wones y unos 60 minutos."
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='order'>El orden, en un párrafo</h2>\n<p>Pasa inmigración, recoge la maleta y compra en este orden: <strong>SIM o eSIM</strong>, <strong>tarjeta T-money (3.000 wones)</strong> con recarga, <strong>efectivo si tu tarjeta es extranjera</strong> y, al final, el <strong>billete de tren</strong>. El tren va último porque es la única compra con hora de salida.</p>\n<p>Solo dos cosas son difíciles de deshacer: la tarjeta y la clase de tren. El resto puede esperar a que estés sentado.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='card'>La tarjeta de 3.000 wones, y por qué no el billete sencillo</h2>\n<p>La tarjeta T-money cuesta <strong>3.000 wones</strong> en las tiendas de conveniencia y en las taquillas del tren del aeropuerto. La recarga va de <strong>1.000 a 90.000 wones</strong> en pasos de 1.000, y el saldo admite hasta 500.000 wones.</p>\n<p>El billete sencillo de la máquina cuesta <strong>100 wones</strong> más —1.650 en vez de 1.550— y trae un depósito de <strong>500 wones</strong> que hay que devolver a una máquina al llegar. La tarjeta solo se paga sola tras <strong>30 viajes</strong>, así que la razón honesta para comprarla no es el dinero: es la cola, el descuento de transbordo desde 100 wones y que los autobuses la aceptan.</p>\n<p>Dos días y cuatro viajes: el billete sencillo basta. Una semana: compra la tarjeta en el aeropuerto, porque sirve en metro, autobús y en casi todos los taxis.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>Cuatro maneras de entrar a Seúl, con números</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Una persona, del aeropuerto de Incheon a Seúl, tarifas publicadas, 15 de diciembre de 2026</caption>\n<thead><tr><th scope='col'>Modo</th><th scope='col' class='num'>Tarifa</th><th scope='col' class='num'>Tiempo</th><th scope='col'>Qué compras</th></tr></thead>\n<tbody>\n<tr><td>AREX ordinario a la estación de Seúl</td><td class='num'>4.750</td><td class='num'>59 min</td><td>sin reserva, un tren cada pocos minutos</td></tr>\n<tr><td>AREX exprés a la estación de Seúl</td><td class='num'>13.000</td><td class='num'>43 min</td><td>asiento reservado, 16 minutos</td></tr>\n<tr><td>Autobús 6015 a Myeongdong</td><td class='num'>17.000</td><td class='num'>80 min</td><td>ningún transbordo con dos maletas</td></tr>\n<tr><td>Taxi a la estación de Seúl</td><td class='num'>65.000–75.000</td><td class='num'>60 min</td><td>una puerta, a cualquier hora</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Desde T2 el ordinario cuesta 5.350. El taxi es la estimación publicada con peajes, no una lectura de taxímetro. El tiempo del autobús es hasta Myeongdong, no hasta la estación de Seúl.</p>\n{{FIGURE}}\n<p>La tabla esconde la única comparación real. El taxi tarda <strong>60 minutos</strong> a la estación de Seúl; el tren de 4.750 tarda <strong>59</strong>. Uno de los dos cuesta trece veces más por el mismo minuto.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='minutes'>Cuánto cuestan los minutos extra</h2>\n<p>El exprés pide <strong>8.250 wones más</strong> por <strong>16 minutos menos</strong>: <strong>516 wones el minuto</strong>, la única mejora de la lista que compra algo medible.</p>\n<p>Repartido entre cuatro, el taxi son 16.250–18.750 por cabeza, todavía tres o cuatro veces el tren y sin ahorrar tiempo. Gana en dos casos exactos: tres o cuatro personas con equipaje pesado hacia un sitio lejos del tren, y llegadas cuando los trenes ya no circulan.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cutoff'>El muro de las 22:48 y el de las 23:38</h2>\n<p>El último exprés hacia el aeropuerto sale a las <strong>22:48</strong>. El último ordinario hacia Seúl sale de <strong>T1 a las 23:38</strong> y de <strong>T2 a las 23:32</strong>. Después solo quedan el autobús nocturno (<strong>17.000 wones</strong>, hasta cerca de las 04:50) y el taxi.</p>\n<p>Si aterrizas a las 21:30 la decisión está tomada: sirven los dos. Si aterrizas a las 23:00 el exprés ya se fue; camina rápido, el ordinario sale 38 minutos después.</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "Incheon Airport, web oficial (terminales y transporte)",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "Airport Railroad — tarifas y tiempos del tren exprés",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Airport Railroad — horarios por estación (estación de Seúl)",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "Seoul Metro — tarifas y tarjeta de transporte",
+     "https://www.seoulmetro.co.kr/en/"
+    ]
+   ]
+  },
+  "id": {
+   "short": "Kartu 3.000 won, kereta 4.750 won, bukan taksi 65.000 won",
+   "kicker": "K-TripKit Blog · Bandara & transportasi",
+   "h1": "Satu jam pertama di Bandara Incheon: kartu, kereta, taksi — urutannya begitu",
+   "lead": "Urutan membeli menentukan tarif dan panjang antrean. Kartu 3.000 won, kereta 4.750 won, taksi 65.000–75.000 won untuk sampai satu menit lebih cepat dari kereta.",
+   "title": "Satu jam pertama di Bandara Incheon: kartu, kereta, taksi dalam urutan yang benar",
+   "headline": "Tiga pembelian dan satu kereta: jam pertama di Incheon dengan urutan yang tepat",
+   "description": "Kartu T-money 3.000 won dan kereta AREX biasa ke Stasiun Seoul 4.750 won dalam 59 menit. Ekspres 13.000 won dalam 43 menit, taksi 65.000–75.000 dalam 60 menit. Urutan membelinya, dicek 15 Desember 2026.",
+   "summary": [
+    "Beli kartu T-money 3.000 won sebelum mesin tiket: tiket sekali jalan menambah 100 won dan setoran 500 won yang harus diambil lagi di mesin pengembalian.",
+    "AREX biasa 4.750 won dan 59 menit ke Stasiun Seoul, ekspres 13.000 dan 43 menit, taksi 65.000–75.000 dan 60 menit — 13 sampai 15 kali kereta demi satu menit.",
+    "Urus kartu dan tiket sebelum antre SIM, dan ingat dua batas: ekspres terakhir 22:48, kereta biasa terakhir ke Seoul 23:38 (T1) dan 23:32 (T2)."
+   ],
+   "keywords": [
+    "incheon airport ke seoul pertama kali",
+    "beli kartu t-money di bandara incheon",
+    "arex ekspres atau biasa tarif",
+    "taksi incheon ke seoul harga",
+    "arex stasiun seoul 4750"
+   ],
+   "cover_alt": "Aula kedatangan bandara saat fajar: pelancong dengan koper di depan mesin kartu transportasi, pesawat dan langit oranye muda di balik jendela",
+   "figure_alt": "Grafik batang biaya per orang dari Bandara Incheon ke Seoul: AREX biasa 4.750 won, ekspres 13.000, bus bandara 17.000, taksi dibagi empat 16.250–18.750",
+   "figure_caption": "Biaya per orang dari Bandara Incheon ke Seoul, termurah dulu. Taksi memakai perkiraan resmi termasuk tol; pembagian empat memakai batas bawah dan atasnya. Dicek 15 Desember 2026.",
+   "figure": {
+    "unit": "won",
+    "bars": [
+     {
+      "label": "AREX biasa · 59 mnt",
+      "text": "4.750",
+      "value": 4750,
+      "note": "T1; dari T2 5.350"
+     },
+     {
+      "label": "AREX ekspres · 43 mnt",
+      "text": "13.000",
+      "value": 13000,
+      "note": "kursi dipesan, 516 won per menit"
+     },
+     {
+      "label": "Bus bandara 6015 · 80 mnt",
+      "text": "17.000",
+      "value": 17000,
+      "note": "sampai Myeongdong"
+     },
+     {
+      "label": "Taksi dibagi 4 · 60 mnt",
+      "text": "16.250–18.750",
+      "value": 16250,
+      "note": "65.000–75.000 dibagi empat",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Apakah kartu T-money perlu sejak hari pertama?",
+     "Tidak, kalau tinggal dua hari dan naik empat kali: tiket sekali jalan 1.650 termasuk tambahan 100 won, dan setoran 500 won kembali di mesin pengembalian. Kartu 3.000 won baru balik setelah 30 kali naik — beli karena antreannya lebih pendek dan diskon transit, bukan karena 100 won."
+    ],
+    [
+     "Apakah kereta ekspres layak 8.250 won lebih mahal?",
+     "Itu 16 menit (43 lawan 59) dengan harga 516 won per menit. Layak kalau ada jadwal tetap menunggu: KTX, tur, meja check-in. Tidak layak pukul 21:00 kalau hotel sepuluh menit dari Stasiun Seoul."
+    ],
+    [
+     "Berapa uang tunai yang perlu dibawa saat mendarat?",
+     "Sekitar 30.000 won. Sehari ketika semua mesin kartu menolak — kereta bandara 4.750, kartu transportasi 3.000, kopi 5.000, makan siang minimarket 6.500, taksi 5 km tengah malam 10.340 — totalnya 29.590 won."
+    ],
+    [
+     "Bagaimana kalau mendarat setelah kereta terakhir?",
+     "Bus malam 17.000 won dan berjalan sampai sekitar 04:50. Setelah itu taksi ke Stasiun Seoul atau Myeongdong 65.000–75.000 won dan sekitar 60 menit."
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='order'>Urutannya, dalam satu paragraf</h2>\n<p>Lewati imigrasi, ambil koper, lalu beli dengan urutan ini: <strong>SIM atau eSIM</strong>, <strong>kartu T-money (3.000 won)</strong> beserta isi ulang, <strong>uang tunai kalau kartu Anda terbitan luar negeri</strong>, dan <strong>tiket kereta</strong> paling akhir. Kereta terakhir karena hanya pembelian itu yang punya jam keberangkatan.</p>\n<p>Dua hal sulit dibatalkan nanti: jenis kartu dan kelas kereta. Sisanya bisa menunggu sampai Anda duduk.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='card'>Kartu 3.000 won, dan kenapa bukan tiket sekali jalan</h2>\n<p>Kartu T-money <strong>3.000 won</strong> di minimarket dan loket kereta bandara di aula kedatangan. Isi ulang <strong>1.000–90.000 won</strong> dengan kelipatan 1.000, dan saldo bisa menampung sampai 500.000 won.</p>\n<p>Tiket sekali jalan dari mesin lebih mahal <strong>100 won</strong> — 1.650 bukan 1.550 — ditambah setoran <strong>500 won</strong> yang harus dimasukkan lagi ke mesin pengembalian di stasiun tujuan. Kartu baru balik modal setelah <strong>30 kali naik</strong>, jadi alasan jujurnya bukan uang: antrean yang lebih pendek, diskon transit mulai 100 won, dan kartu ini diterima bus.</p>\n<p>Dua hari empat kali naik: tiket sekali jalan cukup. Seminggu: beli kartu di bandara, karena kartu yang sama berlaku di kereta bawah tanah, bus, dan hampir semua taksi.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>Empat cara masuk Seoul, dengan angkanya</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Satu orang, Bandara Incheon ke Seoul, tarif resmi, dicek 15 Desember 2026</caption>\n<thead><tr><th scope='col'>Cara</th><th scope='col' class='num'>Tarif</th><th scope='col' class='num'>Waktu</th><th scope='col'>Yang Anda dapat</th></tr></thead>\n<tbody>\n<tr><td>AREX biasa ke Stasiun Seoul</td><td class='num'>4.750</td><td class='num'>59 mnt</td><td>tanpa reservasi, tiap beberapa menit</td></tr>\n<tr><td>AREX ekspres ke Stasiun Seoul</td><td class='num'>13.000</td><td class='num'>43 mnt</td><td>kursi dipesan, 16 menit</td></tr>\n<tr><td>Bus bandara 6015 ke Myeongdong</td><td class='num'>17.000</td><td class='num'>80 mnt</td><td>tanpa transit walau dua koper</td></tr>\n<tr><td>Taksi ke Stasiun Seoul</td><td class='num'>65.000–75.000</td><td class='num'>60 mnt</td><td>sampai pintu, jam berapa pun</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Dari T2 tarif biasa 5.350. Angka taksi adalah perkiraan resmi termasuk tol, bukan hasil argo. Waktu bus dihitung sampai Myeongdong, bukan Stasiun Seoul.</p>\n{{FIGURE}}\n<p>Tabel itu menyembunyikan perbandingan yang sebenarnya. Taksi <strong>60 menit</strong> ke Stasiun Seoul; kereta 4.750 won <strong>59 menit</strong>. Salah satunya tiga belas kali lebih mahal untuk menit yang sama.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='minutes'>Harga dari menit tambahan</h2>\n<p>Ekspres minta <strong>8.250 won lebih</strong> untuk <strong>16 menit lebih cepat</strong>: <strong>516 won per menit</strong>, satu-satunya peningkatan di daftar ini yang membeli sesuatu yang bisa diukur.</p>\n<p>Dibagi empat, taksi 16.250–18.750 per orang — masih tiga sampai empat kali kereta tanpa menghemat waktu. Taksi menang tepat di dua keadaan: tiga atau empat orang dengan bagasi berat menuju tempat yang jauh dari jalur kereta, dan kedatangan setelah kereta berhenti.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cutoff'>Batas 22:48 dan batas kedua 23:38</h2>\n<p>Ekspres terakhir ke bandara pukul <strong>22:48</strong>. Kereta biasa terakhir ke Seoul dari <strong>T1 pukul 23:38</strong> dan <strong>T2 pukul 23:32</strong>. Setelah itu pilihannya bus malam (<strong>17.000 won</strong>, sampai sekitar 04:50) dan taksi.</p>\n<p>Mendarat pukul 21:30: keputusannya sudah dibuat untuk Anda, dua-duanya bisa. Mendarat pukul 23:00: ekspres sudah lewat — berjalan cepat, kereta biasa 38 menit di belakangnya.</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "Incheon Airport, situs resmi (terminal dan transportasi)",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "Airport Railroad — tarif dan waktu tempuh kereta ekspres",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Airport Railroad — jadwal per stasiun (Stasiun Seoul)",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "Seoul Metro — tarif dan kartu transportasi",
+     "https://www.seoulmetro.co.kr/en/"
+    ]
+   ]
+  },
+  "zh-tw": {
+   "short": "T-money 3,000韓元，電車4,750韓元，不是65,000韓元的計程車",
+   "kicker": "K-TripKit Blog · 機場・交通",
+   "h1": "仁川機場的第一小時：卡片、電車、計程車，照這個順序",
+   "lead": "購買的順序同時決定車資和排隊時間。卡片 3,000 韓元、電車 4,750 韓元，計程車 65,000～75,000 韓元卻只比電車快一分鐘。",
+   "title": "仁川機場第一小時：卡片、電車、計程車，順序決定車資",
+   "headline": "三次購買和一趟電車：仁川落地後一小時的正確順序",
+   "description": "T-money 卡 3,000 韓元，一般列車到首爾站 4,750 韓元、59 分鐘；直達列車 13,000 韓元、43 分鐘；計程車 65,000～75,000 韓元、60 分鐘。該用什麼順序買，以 2026 年 12 月 15 日票價整理。",
+   "summary": [
+    "先買 3,000 韓元的 T-money 卡，再走向售票機：單程票要多付 100 韓元，還有 500 韓元押金要在出站機器退回。",
+    "一般列車 4,750 韓元、59 分鐘到首爾站，直達 13,000 韓元、43 分鐘，計程車 65,000～75,000 韓元、60 分鐘——貴 13 到 15 倍，只快一分鐘。",
+    "先買卡片和車票，再去排 SIM；記住兩道門檻：直達末班 22:48，往首爾的一般列車末班 T1 23:38、T2 23:32。"
+   ],
+   "keywords": [
+    "仁川機場到首爾 第一小時",
+    "仁川機場 買 t-money 卡",
+    "arex 直達 一般 票價",
+    "仁川機場 計程車 費用",
+    "機場鐵道 首爾站 4750"
+   ],
+   "cover_alt": "清晨的機場入境大廳，旅人拉著行李箱站在交通卡售票機前，窗外有飛機和粉橘色日出",
+   "figure_alt": "仁川機場到首爾每人費用的長條圖：一般列車 4,750 韓元、直達 13,000 韓元、機場巴士 17,000 韓元、計程車四人分攤 16,250～18,750 韓元",
+   "figure_caption": "仁川機場到首爾每人支出（由便宜到貴）。計程車為含通行費的公告估算，四人分攤取上下限除以四。2026 年 12 月 15 日確認。",
+   "figure": {
+    "unit": "韓元",
+    "bars": [
+     {
+      "label": "一般列車 · 59 分",
+      "text": "4,750",
+      "value": 4750,
+      "note": "T1；T2 為 5,350"
+     },
+     {
+      "label": "直達列車 · 43 分",
+      "text": "13,000",
+      "value": 13000,
+      "note": "對號座，每分鐘 516 韓元"
+     },
+     {
+      "label": "機場巴士 6015 · 80 分",
+      "text": "17,000",
+      "value": 17000,
+      "note": "到明洞"
+     },
+     {
+      "label": "計程車四人分攤 · 60 分",
+      "text": "16,250～18,750",
+      "value": 16250,
+      "note": "65,000～75,000 除以四",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "第一天就需要 T-money 卡嗎？",
+     "如果只待兩天、搭四次，不需要。單程票是加了 100 韓元的 1,650 韓元，500 韓元押金在出站機器退回。卡片 3,000 韓元要搭 30 次才回本，買它的理由不是那 100 韓元，而是排隊短、100 韓元起跳的轉乘折扣，還有巴士也能用。"
+    ],
+    [
+     "直達列車多付 8,250 韓元值得嗎？",
+     "等於用每分鐘 516 韓元買 16 分鐘（43 分對 59 分）。後面有固定行程在等——KTX、一日遊、報到櫃檯——就值得。晚上九點回首爾站走路十分鐘的飯店，就不值得。"
+    ],
+    [
+     "落地時身上要帶多少現金？",
+     "大約 3 萬韓元。卡片全部刷不過的一天——機場鐵道 4,750＋交通卡 3,000＋咖啡 5,000＋便利商店午餐 6,500＋半夜 5 公里計程車 10,340——是 29,590 韓元。"
+    ],
+    [
+     "末班車之後才落地怎麼辦？",
+     "深夜巴士 17,000 韓元，開到約 04:50。之後搭計程車到首爾站或明洞 65,000～75,000 韓元、約 60 分鐘。"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='order'>結論：購買的順序</h2>\n<p>通關、領行李之後，照這個順序買：<strong>SIM 或 eSIM</strong>、<strong>T-money 卡（3,000 韓元）</strong>加儲值、<strong>卡片是海外發行就換點現金</strong>，最後才是<strong>車票</strong>。車票放最後，因為它是唯一有發車時間的購買。</p>\n<p>之後難以更改的只有兩項：卡片和列車等級。其他都可以坐下再說。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='card'>3,000 韓元的卡片，為什麼不買單程票</h2>\n<p>T-money 卡在入境大廳的便利商店和機場鐵道櫃檯賣 <strong>3,000 韓元</strong>。儲值從 <strong>1,000 到 90,000 韓元</strong>、以 1,000 韓元為單位，餘額上限 50 萬韓元。</p>\n<p>售票機的單程票多收 <strong>100 韓元</strong>（1,650 而非 1,550），再加 <strong>500 韓元</strong>押金，出站還要投回退還機。卡片要搭滿 <strong>30 次</strong>才賺回 3,000 韓元，所以買它的理由不是錢：是櫃檯排得短、100 韓元起跳的轉乘折扣，以及巴士也收同一張卡。</p>\n<p>兩天搭四次，單程票就夠。待一週，就在機場買卡：地鐵、巴士和大部分計程車都能用。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>進首爾的四種方式與數字</h2>\n<div class='table-wrap'><table class='data'>\n<caption>每人、仁川機場到首爾，公告票價，2026 年 12 月 15 日確認</caption>\n<thead><tr><th scope='col'>方式</th><th scope='col' class='num'>票價</th><th scope='col' class='num'>時間</th><th scope='col'>買到什麼</th></tr></thead>\n<tbody>\n<tr><td>一般列車（首爾站）</td><td class='num'>4,750</td><td class='num'>59 分</td><td>免預約，幾分鐘一班</td></tr>\n<tr><td>直達列車（首爾站）</td><td class='num'>13,000</td><td class='num'>43 分</td><td>對號座、16 分鐘</td></tr>\n<tr><td>機場巴士 6015（明洞）</td><td class='num'>17,000</td><td class='num'>80 分</td><td>兩件行李也不用轉乘</td></tr>\n<tr><td>計程車（首爾站）</td><td class='num'>65,000～75,000</td><td class='num'>60 分</td><td>任何時間都送到門口</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>從 T2 出發的一般列車是 5,350 韓元。計程車是含通行費的公告估算，不是跳錶實測。巴士時間算到明洞，不是首爾站。</p>\n{{FIGURE}}\n<p>表裡藏著真正的比較：計程車到首爾站 <strong>60 分鐘</strong>，4,750 韓元的電車 <strong>59 分鐘</strong>。同樣一分鐘，一邊付 13 倍。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='minutes'>多出來的分鐘值多少錢</h2>\n<p>直達列車多付 <strong>8,250 韓元</strong>、少 <strong>16 分鐘</strong>，等於每分鐘 <strong>516 韓元</strong>，是這張表上唯一能用數字衡量的升級。</p>\n<p>計程車四人分攤每人 16,250～18,750 韓元，仍是電車的三到四倍，時間卻沒省。計程車只在兩種情況贏：三、四個人帶著重行李去離鐵道遠的地方，以及電車收班後的抵達。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cutoff'>22:48 的牆，和 23:38 的第二道牆</h2>\n<p>往機場的直達末班是 <strong>22:48</strong>。往首爾的一般列車末班是 <strong>T1 23:38</strong>、<strong>T2 23:32</strong>。之後只剩深夜巴士（<strong>17,000 韓元</strong>，開到約 04:50）和計程車。</p>\n<p>21:30 落地，選擇題自動消失：兩班都搭得到。23:00 落地，直達已經開走——走快一點，一般列車在 38 分鐘後。</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "仁川國際機場 官方（航廈與交通資訊）",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "機場鐵道 直達列車票價與所需時間",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "機場鐵道 各站時刻表（首爾站）",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "首爾交通公社 票價與交通卡",
+     "https://www.seoulmetro.co.kr/en/"
+    ]
+   ]
+  },
+  "zh-cn": {
+   "short": "T-money 3,000韩元，电车4,750韩元，不是65,000韩元的出租车",
+   "kicker": "K-TripKit Blog · 机场·交通",
+   "h1": "仁川机场的第一小时：卡片、电车、出租车，按这个顺序",
+   "lead": "购买的顺序同时决定车资和排队时间。卡片 3,000 韩元、电车 4,750 韩元，出租车 65,000～75,000 韩元却只比电车快一分钟。",
+   "title": "仁川机场第一小时：卡片、电车、出租车，顺序决定车资",
+   "headline": "三次购买和一趟电车：仁川落地后一小时的正确顺序",
+   "description": "T-money 卡 3,000 韩元，普通列车到首尔站 4,750 韩元、59 分钟；直达列车 13,000 韩元、43 分钟；出租车 65,000～75,000 韩元、60 分钟。该用什么顺序买，以 2026 年 12 月 15 日票价整理。",
+   "summary": [
+    "先买 3,000 韩元的 T-money 卡，再走向售票机：单程票要多付 100 韩元，还有 500 韩元押金要在出站机器退回。",
+    "普通列车 4,750 韩元、59 分钟到首尔站，直达 13,000 韩元、43 分钟，出租车 65,000～75,000 韩元、60 分钟——贵 13 到 15 倍，只快一分钟。",
+    "先买卡片和车票，再去排 SIM；记住两道门槛：直达末班 22:48，往首尔的普通列车末班 T1 23:38、T2 23:32。"
+   ],
+   "keywords": [
+    "仁川机场到首尔 第一小时",
+    "仁川机场 买 t-money 卡",
+    "arex 直达 普通 票价",
+    "仁川机场 出租车 费用",
+    "机场铁道 首尔站 4750"
+   ],
+   "cover_alt": "清晨的机场入境大厅，旅人拉着行李箱站在交通卡售票机前，窗外有飞机和粉橘色日出",
+   "figure_alt": "仁川机场到首尔每人费用的条形图：普通列车 4,750 韩元、直达 13,000 韩元、机场巴士 17,000 韩元、出租车四人分摊 16,250～18,750 韩元",
+   "figure_caption": "仁川机场到首尔每人支出（由便宜到贵）。出租车为含通行费的公布估算，四人分摊取上下限除以四。2026 年 12 月 15 日确认。",
+   "figure": {
+    "unit": "韩元",
+    "bars": [
+     {
+      "label": "普通列车 · 59 分",
+      "text": "4,750",
+      "value": 4750,
+      "note": "T1；T2 为 5,350"
+     },
+     {
+      "label": "直达列车 · 43 分",
+      "text": "13,000",
+      "value": 13000,
+      "note": "对号座，每分钟 516 韩元"
+     },
+     {
+      "label": "机场巴士 6015 · 80 分",
+      "text": "17,000",
+      "value": 17000,
+      "note": "到明洞"
+     },
+     {
+      "label": "出租车四人分摊 · 60 分",
+      "text": "16,250～18,750",
+      "value": 16250,
+      "note": "65,000～75,000 除以四",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "第一天就需要 T-money 卡吗？",
+     "如果只待两天、坐四次，不需要。单程票是加了 100 韩元的 1,650 韩元，500 韩元押金在出站机器退回。卡片 3,000 韩元要坐 30 次才回本，买它的理由不是那 100 韩元，而是排队短、100 韩元起跳的换乘折扣，还有巴士也能用。"
+    ],
+    [
+     "直达列车多付 8,250 韩元值得吗？",
+     "等于用每分钟 516 韩元买 16 分钟（43 分对 59 分）。后面有固定行程在等——KTX、一日游、值机柜台——就值得。晚上九点回首尔站走路十分钟的酒店，就不值得。"
+    ],
+    [
+     "落地时身上要带多少现金？",
+     "大约 3 万韩元。卡片全部刷不过的一天——机场铁道 4,750＋交通卡 3,000＋咖啡 5,000＋便利店午餐 6,500＋半夜 5 公里出租车 10,340——是 29,590 韩元。"
+    ],
+    [
+     "末班车之后才落地怎么办？",
+     "深夜巴士 17,000 韩元，开到约 04:50。之后打车到首尔站或明洞 65,000～75,000 韩元、约 60 分钟。"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='order'>结论：购买的顺序</h2>\n<p>通关、取行李之后，按这个顺序买：<strong>SIM 或 eSIM</strong>、<strong>T-money 卡（3,000 韩元）</strong>加充值、<strong>卡片是海外发行就换点现金</strong>，最后才是<strong>车票</strong>。车票放最后，因为它是唯一有发车时间的购买。</p>\n<p>之后难以更改的只有两项：卡片和列车等级。其他都可以坐下再说。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='card'>3,000 韩元的卡片，为什么不买单程票</h2>\n<p>T-money 卡在入境大厅的便利店和机场铁道柜台卖 <strong>3,000 韩元</strong>。充值从 <strong>1,000 到 90,000 韩元</strong>、以 1,000 韩元为单位，余额上限 50 万韩元。</p>\n<p>售票机的单程票多收 <strong>100 韩元</strong>（1,650 而非 1,550），再加 <strong>500 韩元</strong>押金，出站还要投回退还机。卡片要坐满 <strong>30 次</strong>才赚回 3,000 韩元，所以买它的理由不是钱：是柜台排得短、100 韩元起跳的换乘折扣，以及巴士也收同一张卡。</p>\n<p>两天坐四次，单程票就够。待一周，就在机场买卡：地铁、巴士和大部分出租车都能用。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>进首尔的四种方式与数字</h2>\n<div class='table-wrap'><table class='data'>\n<caption>每人、仁川机场到首尔，公布票价，2026 年 12 月 15 日确认</caption>\n<thead><tr><th scope='col'>方式</th><th scope='col' class='num'>票价</th><th scope='col' class='num'>时间</th><th scope='col'>买到什么</th></tr></thead>\n<tbody>\n<tr><td>普通列车（首尔站）</td><td class='num'>4,750</td><td class='num'>59 分</td><td>免预约，几分钟一班</td></tr>\n<tr><td>直达列车（首尔站）</td><td class='num'>13,000</td><td class='num'>43 分</td><td>对号座、16 分钟</td></tr>\n<tr><td>机场巴士 6015（明洞）</td><td class='num'>17,000</td><td class='num'>80 分</td><td>两件行李也不用换乘</td></tr>\n<tr><td>出租车（首尔站）</td><td class='num'>65,000～75,000</td><td class='num'>60 分</td><td>任何时间都送到门口</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>从 T2 出发的普通列车是 5,350 韩元。出租车是含通行费的公布估算，不是打表实测。巴士时间算到明洞，不是首尔站。</p>\n{{FIGURE}}\n<p>表里藏着真正的比较：出租车到首尔站 <strong>60 分钟</strong>，4,750 韩元的电车 <strong>59 分钟</strong>。同样一分钟，一边付 13 倍。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='minutes'>多出来的分钟值多少钱</h2>\n<p>直达列车多付 <strong>8,250 韩元</strong>、少 <strong>16 分钟</strong>，等于每分钟 <strong>516 韩元</strong>，是这张表上唯一能用数字衡量的升级。</p>\n<p>出租车四人分摊每人 16,250～18,750 韩元，仍是电车三到四倍，时间却没省。出租车只在两种情况赢：三、四个人带着重行李去离铁道远的地方，以及电车收班后的抵达。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cutoff'>22:48 的墙，以及 23:38 的第二道墙</h2>\n<p>往机场的直达末班是 <strong>22:48</strong>。往首尔的普通列车末班是 <strong>T1 23:38</strong>、<strong>T2 23:32</strong>。之后只剩深夜巴士（<strong>17,000 韩元</strong>，开到约 04:50）和出租车。</p>\n<p>21:30 落地，选择题自动消失：两班都坐得到。23:00 落地，直达已经开走——走快一点，普通列车在 38 分钟后。</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "仁川国际机场 官方（航站楼与交通信息）",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "机场铁道 直达列车票价与所需时间",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "机场铁道 各站时刻表（首尔站）",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "首尔交通公社 票价与交通卡",
+     "https://www.seoulmetro.co.kr/en/"
+    ]
+   ]
+  }
+ }
+}

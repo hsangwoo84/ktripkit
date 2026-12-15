@@ -1,0 +1,699 @@
+{
+ "slug": "seoul-concert-night-to-airport-2026",
+ "category": "kpop",
+ "publish": "2026-12-15",
+ "updated": "2026-12-15",
+ "order": 94,
+ "cta": [
+  "concert-venues",
+  "airport-transfer"
+ ],
+ "langs": {
+  "en": {
+   "short": "Show ends 22:00, last airport train 23:40",
+   "kicker": "K-TripKit Blog · K-pop & shows",
+   "h1": "The concert ends at 22:00: the last train leaves the venue, but the last airport train is 23:40",
+   "lead": "Every Seoul venue's last train gets you into the city, not out of it. If the flight is the next morning, the arithmetic that matters is venue door to Seoul Station by 23:40 — and a show that ends on time leaves you 0 to 50 minutes of margin.",
+   "title": "After the concert: the last train to Incheon Airport leaves Seoul Station at 23:40",
+   "headline": "The show, the last train, and the airport version of midnight",
+   "description": "Venue last trains run 23:07 to 00:54 into Seoul, but the last airport-bound train leaves Seoul Station at 23:40. Margins per venue, taxi ranges and the 05:20 first train, checked 15 Dec 2026.",
+   "summary": [
+    "The airport-bound trains from Seoul Station end at 23:40, and the 00:00 after it stops at Geomam, short of the airport; venue last trains only carry you into the city.",
+    "With a 22:00 show end, the margin to catch 23:40 is 50 minutes at the World Cup Stadium, 42 at Gocheok, 30 at KSPO DOME and effectively none at Inspire Arena.",
+    "If the flight leaves before about 08:00, plan the night at the airport side: a taxi is 55,000–95,000 won by district, and the first train at 05:20 only puts you in the terminal around 06:20."
+   ],
+   "keywords": [
+    "concert to incheon airport at night",
+    "seoul concert last train airport",
+    "kspo dome to incheon airport taxi",
+    "airport train last departure seoul station",
+    "kpop concert next morning flight korea"
+   ],
+   "cover_alt": "Night outside a domed arena: a crowd with light sticks spilling down the steps toward a taxi rank, warm street lights and an airport rail viaduct in the distance",
+   "figure_alt": "Bar chart of the published taxi range to Incheon Airport by district: Hongdae 55,000, Myeongdong 65,000, Gangnam 75,000, Jamsil 80,000 won, against the 4,750-won airport train",
+   "figure_caption": "Published taxi estimates from each district to Incheon Airport, lower bound of the range, against the all-stop airport train fare. Between 23:00 and 02:00 the Seoul meter runs 40% higher, so a post-show ride lands at the top of these ranges. Checked 15 Dec 2026.",
+   "figure": {
+    "unit": "won",
+    "bars": [
+     {
+      "label": "All-stop airport train",
+      "text": "4,750",
+      "value": 4750,
+      "note": "from Seoul Station, 59 min"
+     },
+     {
+      "label": "Taxi from Hongdae",
+      "text": "55,000–65,000",
+      "value": 55000,
+      "note": "about 50 min"
+     },
+     {
+      "label": "Taxi from Myeongdong",
+      "text": "65,000–75,000",
+      "value": 65000,
+      "note": "about 65 min"
+     },
+     {
+      "label": "Taxi from Gangnam",
+      "text": "75,000–90,000",
+      "value": 75000,
+      "note": "about 75 min"
+     },
+     {
+      "label": "Taxi from Jamsil",
+      "text": "80,000–95,000",
+      "value": 80000,
+      "note": "about 80 min",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Can I get to Incheon Airport after a concert?",
+     "Only by taxi, or by being fast. The airport-bound trains from Seoul Station end at 23:40, and the last express is 22:48 — before any show ends. With a 22:00 finish you have 30 to 50 minutes to reach Seoul Station from most venues, and none from Inspire Arena."
+    ],
+    [
+     "What is the last train from the venue itself?",
+     "It depends on the line and the day, and none of them go to the airport: KSPO DOME 00:38 on weekdays and 23:49 at weekends, Gocheok Sky Dome 23:07–00:27 weekday and 23:10–00:19 weekend, the World Cup Stadium 00:45 / 00:49 weekday and 23:49 / 23:57 weekend, and a 23:30 shuttle at Inspire Arena — which runs to T2 only."
+    ],
+    [
+     "How much is a taxi from the venue to the airport?",
+     "By district: 55,000–65,000 from Hongdae, 65,000–75,000 from Myeongdong or Seoul Station, 75,000–90,000 from Gangnam, 80,000–95,000 from Jamsil. Between 23:00 and 02:00 the meter adds 40%, so a ride straight after a show is at the top of the range."
+    ],
+    [
+     "Is a morning flight the next day realistic?",
+     "Yes, from 09:00 onward. The first airport-bound train leaves Seoul Station at 05:20 and puts you in the terminal around 06:20, which leaves room for bag drop. Earlier than that, the night belongs to the airport side of the city."
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='clocks'>Two clocks, and only one of them is about the venue</h2>\n<p>Assume the show ends at <strong>22:00</strong> — the usual end for a Korean arena show, and the arithmetic moves with the real time. From the venue, the last train of the night is <strong>23:07 to 00:54</strong> depending on the line and the day. That train takes you <em>into</em> Seoul.</p>\n<p>The airport runs on the other clock. The last express leaves at <strong>22:48</strong>; the last all-stop toward the airport leaves Seoul Station at <strong>23:40</strong>, and everything after that is a train that finishes at Geomam, short of the terminals. The airport-bound service does not restart until <strong>05:20</strong>.</p>\n<p>So the question is never \"is there a train from the venue\". It is \"can I be at Seoul Station by 23:40\".</p>\n</section>\n\n<section class='section prose'>\n<h2 id='margin'>The margin, venue by venue</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Latest moment to leave the venue and still catch the 23:40 airport train, from a 22:00 show end</caption>\n<thead><tr><th scope='col'>Venue</th><th scope='col' class='num'>Exit walk</th><th scope='col' class='num'>To central Seoul</th><th scope='col' class='num'>Leave by</th><th scope='col' class='num'>Margin</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME</td><td class='num'>10 min</td><td class='num'>50 min</td><td class='num'>22:30</td><td class='num'>30 min</td></tr>\n<tr><td>Gocheok Sky Dome</td><td class='num'>3 min</td><td class='num'>45 min</td><td class='num'>22:42</td><td class='num'>42 min</td></tr>\n<tr><td>World Cup Stadium</td><td class='num'>10 min</td><td class='num'>30 min</td><td class='num'>22:50</td><td class='num'>50 min</td></tr>\n<tr><td>Inspire Arena</td><td class='num'>shuttle</td><td class='num'>90 min</td><td class='num'>22:00</td><td class='num'>0 min</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Calculated: the walk to the station, the published route time to central Seoul, and 10 minutes for the change to Seoul Station. It is the last possible moment, not a comfortable plan — a queue at the station toilet eats the KSPO margin entirely.</p>\n<p>Read the last column as the honest answer to \"can I drop my bag at the hotel first\": <strong>no</strong>, on every row. A show that ends at 22:00 gives you half an hour to fifty minutes, and a hotel detour is 20 of them.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>The taxi, and what the night does to the meter</h2>\n<p>After 23:40 the only way out is a car. The published estimates to Incheon Airport run from <strong>55,000–65,000</strong> from Hongdae to <strong>80,000–95,000</strong> from Jamsil, and they include the tolls.</p>\n<p>Between <strong>23:00 and 02:00</strong> the Seoul meter runs <strong>40%</strong> above the daytime rate, so a ride taken straight from the venue lands at the top of its range, not the bottom. Between 22:00 and 23:00 the surcharge is 20%, and between 02:00 and 04:00 it is 20% again.</p>\n<p>Three or four people in a taxi is 20,000–30,000 each, which is not a disaster. One person paying 80,000 won to sleep four hours at a terminal is a decision worth making deliberately.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='morning'>The morning after, and the 05:20 train</h2>\n<p>The first airport-bound train leaves Seoul Station at <strong>05:20</strong> and reaches T1 in <strong>59 minutes</strong> — call it <strong>06:20</strong> at the terminal. A departure from about <strong>08:00</strong> onward fits that with room for the bag drop; a 07:00 flight does not.</p>\n<p>Which leaves two plans that work. Sleep near the airport the night of the show and take a shuttle or a short taxi in the morning. Or take the last train into Seoul, sleep there, and be on the 05:20 — the one plan that requires actually leaving the venue by half past ten.</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "Airport Railroad — station timetables (Seoul Station)",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "Incheon Airport — official site",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "Seoul Metro — fares and last trains",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "Seoul Metropolitan Government — taxi fares",
+     "https://english.seoul.go.kr/policy/economy/taxi/"
+    ]
+   ]
+  },
+  "ja": {
+   "short": "公演終了22:00、空港行き最終は23:40",
+   "kicker": "K-TripKit Blog · K-POP・公演",
+   "h1": "公演が22時に終わっても、空港行きの最終電車は23:40にソウル駅を出ます",
+   "lead": "ソウルの会場の最終電車は、街へは戻れても空港へは行きません。翌朝のフライトなら、会場を出て23:40のソウル駅に間に合うかがすべてです。22時終演なら残りは0〜50分です。",
+   "title": "公演のあと：仁川空港行きの最終電車はソウル駅23:40発",
+   "headline": "公演、最終電車、そして空港版の深夜",
+   "description": "会場の最終電車は23:07〜00:54でソウル市内へ。空港行きはソウル駅23:40が最終です。会場別の余裕、タクシー料金、05:20の始発を2026年12月15日時点で整理します。",
+   "summary": [
+    "ソウル駅からの空港行きは23:40で終わり、その後の00:00は空港まで行かない検岩止まり。会場の最終電車は市内へ戻るだけです。",
+    "22時終演なら23:40に間に合う余裕は、ワールドカップ競技場50分、高尺42分、KSPO DOME 30分、インスパイア・アリーナは実質0分です。",
+    "8時前のフライトなら夜は空港側で。タクシーは地域別55,000〜95,000ウォン、始発05:20でもターミナル着は06:20ごろです。"
+   ],
+   "keywords": [
+    "公演後 仁川空港 夜",
+    "ソウル 公演 最終電車 空港",
+    "KSPO DOME 仁川空港 タクシー",
+    "空港鉄道 ソウル駅 最終",
+    "K-POP 公演 翌朝 フライト"
+   ],
+   "cover_alt": "夜のドーム型アリーナの外、ペンライトを持った人の流れが階段を下りタクシー乗り場へ、暖色の街灯と遠くに空港鉄道の高架",
+   "figure_alt": "地域別の仁川空港までのタクシー料金（公表値の下限）の棒グラフ：弘大55,000、明洞65,000、江南75,000、蚕室80,000ウォン、空港鉄道4,750ウォンと比較",
+   "figure_caption": "各地域から仁川空港までの公表タクシー推定値（レンジの下限）と空港鉄道の運賃。23:00〜02:00はソウルのメーターが40%増しなので、公演後の乗車はレンジの上限側になります。2026年12月15日確認。",
+   "figure": {
+    "unit": "ウォン",
+    "bars": [
+     {
+      "label": "空港鉄道 一般",
+      "text": "4,750",
+      "value": 4750,
+      "note": "ソウル駅から59分"
+     },
+     {
+      "label": "弘大からタクシー",
+      "text": "55,000〜65,000",
+      "value": 55000,
+      "note": "約50分"
+     },
+     {
+      "label": "明洞からタクシー",
+      "text": "65,000〜75,000",
+      "value": 65000,
+      "note": "約65分"
+     },
+     {
+      "label": "江南からタクシー",
+      "text": "75,000〜90,000",
+      "value": 75000,
+      "note": "約75分"
+     },
+     {
+      "label": "蚕室からタクシー",
+      "text": "80,000〜95,000",
+      "value": 80000,
+      "note": "約80分",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "公演のあと仁川空港へ行けますか？",
+     "タクシーか、よほど急ぐ場合だけです。ソウル駅からの空港行きは23:40で終わり、直通の最終は22:48なので公演終了には間に合いません。22時終演なら多くの会場で23:40まで30〜50分、インスパイア・アリーナは0分です。"
+    ],
+    [
+     "会場そのものの最終電車は？",
+     "路線と曜日で変わります。KSPO DOMEは平日00:38・週末23:49、高尺は23:07〜00:27、ワールドカップ競技場は平日00:45/00:49・週末23:49/23:57。いずれもソウル市内へ向かう電車で、空港方面ではありません。"
+    ],
+    [
+     "会場から空港までのタクシーはいくらですか？",
+     "地域別で弘大55,000〜65,000、明洞・ソウル駅65,000〜75,000、江南75,000〜90,000、蚕室80,000〜95,000ウォン。23:00〜02:00はメーターが40%増しなので、公演直後の乗車はレンジ上限になります。"
+    ],
+    [
+     "翌朝のフライトは現実的ですか？",
+     "9時以降なら現実的です。空港行きの始発はソウル駅05:20で、ターミナル着は06:20ごろ。手荷物預けの時間は残ります。それより早い便なら、夜は空港側で過ごすことになります。"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='clocks'>2つの時計、会場の話は片方だけ</h2>\n<p>公演は<strong>22:00</strong>終了と仮定します。韓国のアリーナ公演の標準的な終演時刻で、実際の時刻に合わせて計算は動きます。会場の最終電車は路線と曜日で<strong>23:07〜00:54</strong>。その電車はソウル市内へ<em>戻る</em>電車です。</p>\n<p>空港は別の時計で動きます。直通の最終は<strong>22:48</strong>、空港方面の一般列車はソウル駅<strong>23:40</strong>が最終で、それ以降は空港まで行かない検岩止まりになります。空港方面の運転は<strong>05:20</strong>まで再開しません。</p>\n<p>だから問いは「会場から電車はあるか」ではなく、「23:40にソウル駅にいられるか」です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='margin'>会場別の余裕</h2>\n<div class='table-wrap'><table class='data'>\n<caption>22時終演で、23:40の空港行きに間に合う会場の最終退出時刻</caption>\n<thead><tr><th scope='col'>会場</th><th scope='col' class='num'>駅までの徒歩</th><th scope='col' class='num'>都心まで</th><th scope='col' class='num'>退出期限</th><th scope='col' class='num'>余裕</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME</td><td class='num'>10分</td><td class='num'>50分</td><td class='num'>22:30</td><td class='num'>30分</td></tr>\n<tr><td>高尺スカイドーム</td><td class='num'>3分</td><td class='num'>45分</td><td class='num'>22:42</td><td class='num'>42分</td></tr>\n<tr><td>ワールドカップ競技場</td><td class='num'>10分</td><td class='num'>30分</td><td class='num'>22:50</td><td class='num'>50分</td></tr>\n<tr><td>インスパイア・アリーナ</td><td class='num'>シャトル</td><td class='num'>90分</td><td class='num'>22:00</td><td class='num'>0分</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>計算式：駅までの徒歩＋都心までの公表所要時間＋ソウル駅への乗り換え10分。ぎりぎりの時刻で、余裕のある計画ではありません。駅のトイレの列でKSPOの30分は消えます。</p>\n<p>最後の列は「先にホテルへ荷物を置けるか」への正直な答えです。全行が<strong>いいえ</strong>。22時終演で残るのは30〜50分、ホテルへ寄ればその20分が消えます。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>タクシーと、夜のメーター</h2>\n<p>23:40を過ぎたら車だけです。仁川空港までの公表推定は弘大<strong>55,000〜65,000</strong>から蚕室<strong>80,000〜95,000</strong>ウォンまで、通行料込みです。</p>\n<p><strong>23:00〜02:00</strong>はソウルのメーターが昼の<strong>40%増し</strong>なので、会場から直接乗るとレンジの下限ではなく上限に入ります。22:00〜23:00は20%、02:00〜04:00も20%です。</p>\n<p>3〜4人なら1人20,000〜30,000ウォンで、災害ではありません。1人で80,000ウォンを払ってターミナルで4時間眠るのは、意識して選ぶべき判断です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='morning'>翌朝と、05:20の始発</h2>\n<p>空港行きの始発はソウル駅<strong>05:20</strong>、T1まで<strong>59分</strong>なので、ターミナル着は<strong>06:20</strong>ごろ。手荷物預けの時間を考えると、<strong>8:00</strong>以降の出発なら収まります。7:00の便は無理です。</p>\n<p>残るのは2つの計画です。公演の夜は空港側で泊まり、朝はシャトルか短いタクシー。または最終電車でソウルへ戻って泊まり、05:20に乗る——こちらは22時半に会場を出る必要があります。</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "空港鉄道 駅別時刻表（ソウル駅）",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "仁川国際空港 公式サイト",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "ソウル交通公社 運賃・最終電車",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "ソウル市 タクシー運賃",
+     "https://english.seoul.go.kr/policy/economy/taxi/"
+    ]
+   ]
+  },
+  "ko": {
+   "short": "공연은 22:00에 끝나고, 공항행 막차는 23:40",
+   "kicker": "K-TripKit Blog · K-POP·공연",
+   "h1": "공연이 22:00에 끝나도 공항행 막차는 23:40에 서울역을 떠난다",
+   "lead": "서울 공연장 막차는 도시로 돌아가는 차입니다. 다음 날 아침 비행기라면 '23:40까지 서울역에 닿을 수 있나'가 전부이고, 제시간에 끝난 공연이 남기는 여유는 0~50분입니다.",
+   "title": "공연 끝난 밤: 인천공항행 막차는 서울역 23:40",
+   "headline": "공연, 막차, 그리고 공항 기준의 자정",
+   "description": "공연장 막차는 23:07~00:54로 시내로 갑니다. 공항행은 서울역 23:40이 막차입니다. 공연장별 여유와 택시 요금, 05:20 첫차를 2026년 12월 15일 기준으로 정리했습니다.",
+   "summary": [
+    "서울역에서 공항으로 가는 열차는 23:40에 끝나고 그 뒤 00:00은 공항까지 가지 않는 검암행입니다. 공연장 막차는 시내로만 돌아옵니다.",
+    "22:00 종료 기준 23:40을 잡을 여유는 월드컵경기장 50분, 고척 42분, KSPO DOME 30분, 인스파이어 아레나는 사실상 0분입니다.",
+    "8시 이전 비행기라면 밤은 공항 쪽에서. 택시는 지역별 55,000~95,000원이고, 05:20 첫차도 터미널 도착은 06:20쯤입니다."
+   ],
+   "keywords": [
+    "공연 후 인천공항",
+    "서울 공연 막차 공항",
+    "KSPO DOME 인천공항 택시",
+    "공항철도 서울역 막차",
+    "K-POP 공연 다음날 비행기"
+   ],
+   "cover_alt": "밤의 돔 경기장 밖, 응원봉을 든 인파가 계단을 내려 택시 승강장으로 향하고 따뜻한 가로등과 멀리 공항철도 고가교가 보인다",
+   "figure_alt": "지역별 인천공항 택시 요금(공표 범위 하한) 막대 차트: 홍대 55,000, 명동 65,000, 강남 75,000, 잠실 80,000원과 공항철도 4,750원 비교",
+   "figure_caption": "지역별 인천공항행 공표 택시 추정액(범위 하한)과 공항철도 요금. 23:00~02:00에는 서울 미터기가 40% 할증되어 공연 직후 탑승은 범위 상한에 붙습니다. 2026년 12월 15일 확인.",
+   "figure": {
+    "unit": "원",
+    "bars": [
+     {
+      "label": "공항철도 일반열차",
+      "text": "4,750",
+      "value": 4750,
+      "note": "서울역에서 59분"
+     },
+     {
+      "label": "홍대에서 택시",
+      "text": "55,000~65,000",
+      "value": 55000,
+      "note": "약 50분"
+     },
+     {
+      "label": "명동에서 택시",
+      "text": "65,000~75,000",
+      "value": 65000,
+      "note": "약 65분"
+     },
+     {
+      "label": "강남에서 택시",
+      "text": "75,000~90,000",
+      "value": 75000,
+      "note": "약 75분"
+     },
+     {
+      "label": "잠실에서 택시",
+      "text": "80,000~95,000",
+      "value": 80000,
+      "note": "약 80분",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "공연 끝나고 인천공항에 갈 수 있나요?",
+     "택시로만, 또는 아주 빨라야 합니다. 서울역에서 공항으로 가는 열차는 23:40에 끝나고 직통 막차는 22:48이라 어떤 공연 종료보다 이릅니다. 22:00 종료 기준으로 대부분 공연장에서 서울역까지 30~50분이 남고, 인스파이어 아레나는 0분입니다."
+    ],
+    [
+     "공연장 자체의 막차는 몇 시인가요?",
+     "노선과 요일에 따라 다릅니다. KSPO DOME은 평일 00:38·주말 23:49, 고척은 23:07~00:27, 월드컵경기장은 평일 00:45/00:49·주말 23:49/23:57입니다. 모두 서울 시내로 가는 차이고 공항 방면이 아닙니다."
+    ],
+    [
+     "공연장에서 공항까지 택시비는 얼마인가요?",
+     "지역별로 홍대 55,000~65,000, 명동·서울역 65,000~75,000, 강남 75,000~90,000, 잠실 80,000~95,000원입니다. 23:00~02:00에는 미터기가 40% 할증되어 공연 직후 탑승은 범위 상한이 됩니다."
+    ],
+    [
+     "다음 날 아침 비행기는 현실적인가요?",
+     "9시 이후 출발이면 현실적입니다. 공항행 첫차가 서울역 05:20이고 T1까지 59분이라 터미널 도착은 06:20쯤, 수하물 맡길 시간이 남습니다. 그보다 이른 편이면 밤을 공항 쪽에서 보내야 합니다."
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='clocks'>두 개의 시계, 공연장 이야기는 그중 하나</h2>\n<p>공연은 <strong>22:00</strong>에 끝난다고 두겠습니다. 한국 아레나 공연의 흔한 종료 시각이고, 실제 시각에 맞춰 계산은 그대로 움직입니다. 공연장의 막차는 노선과 요일에 따라 <strong>23:07~00:54</strong>입니다. 그 차는 서울 시내로 <em>들어오는</em> 차입니다.</p>\n<p>공항은 다른 시계로 움직입니다. 직통 막차는 <strong>22:48</strong>, 공항 방면 일반열차 막차는 서울역 <strong>23:40</strong>이고, 그 뒤 열차는 공항까지 가지 않고 검암에서 끝납니다. 공항 방면 운행은 <strong>05:20</strong>에야 다시 시작합니다.</p>\n<p>그래서 질문은 \"공연장에서 전철이 있나\"가 아니라 \"23:40에 서울역에 있을 수 있나\"입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='margin'>공연장별 여유</h2>\n<div class='table-wrap'><table class='data'>\n<caption>22:00 종료 기준, 23:40 공항행을 잡으려면 공연장을 나와야 하는 시각</caption>\n<thead><tr><th scope='col'>공연장</th><th scope='col' class='num'>역까지 도보</th><th scope='col' class='num'>도심까지</th><th scope='col' class='num'>나와야 하는 시각</th><th scope='col' class='num'>여유</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME</td><td class='num'>10분</td><td class='num'>50분</td><td class='num'>22:30</td><td class='num'>30분</td></tr>\n<tr><td>고척스카이돔</td><td class='num'>3분</td><td class='num'>45분</td><td class='num'>22:42</td><td class='num'>42분</td></tr>\n<tr><td>서울월드컵경기장</td><td class='num'>10분</td><td class='num'>30분</td><td class='num'>22:50</td><td class='num'>50분</td></tr>\n<tr><td>인스파이어 아레나</td><td class='num'>셔틀</td><td class='num'>90분</td><td class='num'>22:00</td><td class='num'>0분</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>계산: 역까지 도보 + 도심까지 공표 소요 + 서울역 환승 10분. 편한 계획이 아니라 마지막 가능 시각입니다. 역 화장실 줄 하나로 KSPO의 30분은 사라집니다.</p>\n<p>마지막 열은 \"호텔에 짐 먼저 두고 올 수 있나\"에 대한 정직한 답입니다. 네 줄 모두 <strong>아니요</strong>입니다. 22:00 종료에 남는 것은 30~50분이고, 호텔에 들르면 그중 20분이 없어집니다.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>택시, 그리고 밤의 미터기</h2>\n<p>23:40이 지나면 차뿐입니다. 인천공항까지 공표 추정액은 홍대 <strong>55,000~65,000</strong>에서 잠실 <strong>80,000~95,000</strong>원까지이고 통행료가 포함입니다.</p>\n<p><strong>23:00~02:00</strong>에는 서울 미터기가 낮보다 <strong>40%</strong> 비싸므로, 공연장에서 바로 타면 범위의 하한이 아니라 상한에 붙습니다. 22:00~23:00은 20%, 02:00~04:00도 20%입니다.</p>\n<p>3~4명이면 1인 20,000~30,000원이라 재앙은 아닙니다. 혼자 8만 원을 내고 터미널에서 네 시간을 자는 것은 일부러 고를 결정이어야 합니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='morning'>다음 날 아침과 05:20 첫차</h2>\n<p>공항행 첫차는 서울역 <strong>05:20</strong>, T1까지 <strong>59분</strong>이니 터미널 도착은 <strong>06:20</strong>쯤입니다. 수하물 맡기는 시간을 넣으면 <strong>8시 이후</strong> 출발이면 들어갑니다. 7시 비행기는 안 됩니다.</p>\n<p>남는 계획은 둘입니다. 공연 밤은 공항 쪽에서 자고 아침에 셔틀이나 짧은 택시를 타거나, 막차로 서울에 돌아가 자고 05:20을 타거나. 뒤쪽은 10시 반까지 공연장을 나와야 성립합니다.</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "공항철도 역별 시간표 (서울역)",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "인천국제공항 공식 사이트",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "서울교통공사 운임·막차",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "서울시 택시 요금",
+     "https://english.seoul.go.kr/policy/economy/taxi/"
+    ]
+   ]
+  },
+  "es": {
+   "short": "Concierto a las 22:00, último tren al aeropuerto 23:40",
+   "kicker": "K-TripKit Blog · K-pop y conciertos",
+   "h1": "El concierto acaba a las 22:00: el último tren sale del recinto, pero el del aeropuerto es a las 23:40",
+   "lead": "El último tren de cada recinto de Seúl te lleva a la ciudad, no fuera de ella. Si el vuelo es a la mañana siguiente, todo depende de estar en la estación de Seúl a las 23:40: un concierto que termina puntual deja entre 0 y 50 minutos.",
+   "title": "Después del concierto: el último tren al aeropuerto de Incheon sale a las 23:40",
+   "headline": "El concierto, el último tren y la medianoche del aeropuerto",
+   "description": "Los últimos trenes de los recintos van de 23:07 a 00:54 hacia Seúl, pero al aeropuerto el último sale de la estación de Seúl a las 23:40. Márgenes, taxis y el primer tren de las 05:20.",
+   "summary": [
+    "Los trenes hacia el aeropuerto desde la estación de Seúl terminan a las 23:40, y el de las 00:00 se queda en Geomam, antes de las terminales; los últimos trenes de los recintos solo vuelven a la ciudad.",
+    "Con un concierto que acaba a las 22:00, el margen para el de 23:40 es de 50 minutos en el Estadio de la Copa del Mundo, 42 en Gocheok, 30 en KSPO DOME y prácticamente cero en Inspire Arena.",
+    "Si el vuelo sale antes de las 08:00, pasa la noche del lado del aeropuerto: el taxi cuesta 55.000–95.000 wones según el barrio y el primer tren de las 05:20 llega a la terminal hacia las 06:20."
+   ],
+   "keywords": [
+    "concierto a aeropuerto incheon de noche",
+    "último tren concierto seúl aeropuerto",
+    "kspo dome taxi incheon",
+    "último tren estación de seúl aeropuerto",
+    "concierto kpop vuelo a la mañana"
+   ],
+   "cover_alt": "Noche ante un pabellón con cúpula: una multitud con bastones de luz baja las escaleras hacia la parada de taxis, farolas cálidas y un viaducto del tren al aeropuerto a lo lejos",
+   "figure_alt": "Gráfico de barras del taxi publicado al aeropuerto de Incheon por barrio: Hongdae 55.000, Myeongdong 65.000, Gangnam 75.000, Jamsil 80.000 wones, frente al tren de 4.750",
+   "figure_caption": "Estimación publicada de taxi por barrio hasta Incheon, extremo inferior del rango, frente a la tarifa del tren. Entre las 23:00 y las 02:00 el taxímetro de Seúl sube un 40%, así que un trayecto tras el concierto cae en el extremo alto. Revisado el 15 de diciembre de 2026.",
+   "figure": {
+    "unit": "wones",
+    "bars": [
+     {
+      "label": "Tren al aeropuerto",
+      "text": "4.750",
+      "value": 4750,
+      "note": "desde la estación de Seúl, 59 min"
+     },
+     {
+      "label": "Taxi desde Hongdae",
+      "text": "55.000–65.000",
+      "value": 55000,
+      "note": "unos 50 min"
+     },
+     {
+      "label": "Taxi desde Myeongdong",
+      "text": "65.000–75.000",
+      "value": 65000,
+      "note": "unos 65 min"
+     },
+     {
+      "label": "Taxi desde Gangnam",
+      "text": "75.000–90.000",
+      "value": 75000,
+      "note": "unos 75 min"
+     },
+     {
+      "label": "Taxi desde Jamsil",
+      "text": "80.000–95.000",
+      "value": 80000,
+      "note": "unos 80 min",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "¿Se puede ir al aeropuerto de Incheon después de un concierto?",
+     "Solo en taxi, o siendo muy rápido. Los trenes al aeropuerto desde la estación de Seúl terminan a las 23:40 y el último exprés es a las 22:48, antes de que acabe cualquier concierto. Con final a las 22:00 quedan de 30 a 50 minutos desde casi todos los recintos, y ninguno desde Inspire Arena."
+    ],
+    [
+     "¿Cuál es el último tren del propio recinto?",
+     "Depende de la línea y del día: KSPO DOME 00:38 entre semana y 23:49 el fin de semana, Gocheok 23:07–00:27, el Estadio de la Copa del Mundo 00:45/00:49 y 23:49/23:57. Todos van hacia Seúl, no hacia el aeropuerto."
+    ],
+    [
+     "¿Cuánto cuesta un taxi del recinto al aeropuerto?",
+     "Por barrio: 55.000–65.000 desde Hongdae, 65.000–75.000 desde Myeongdong o la estación de Seúl, 75.000–90.000 desde Gangnam y 80.000–95.000 desde Jamsil. Entre las 23:00 y las 02:00 el taxímetro suma un 40%."
+    ],
+    [
+     "¿Es realista un vuelo a la mañana siguiente?",
+     "Sí, desde las 09:00. El primer tren al aeropuerto sale de la estación de Seúl a las 05:20 y llega a la terminal hacia las 06:20, con tiempo para facturar. Antes de eso, la noche pertenece al lado del aeropuerto."
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='clocks'>Dos relojes, y solo uno es del recinto</h2>\n<p>Supongamos que el concierto acaba a las <strong>22:00</strong>, la hora habitual en un pabellón coreano; la cuenta se mueve con la hora real. El último tren del recinto sale entre las <strong>23:07 y las 00:54</strong> según la línea y el día. Ese tren te lleva <em>a</em> Seúl.</p>\n<p>El aeropuerto va con el otro reloj. El último exprés sale a las <strong>22:48</strong>; el último ordinario hacia el aeropuerto sale de la estación de Seúl a las <strong>23:40</strong>, y lo que viene después termina en Geomam, antes de las terminales. El servicio hacia el aeropuerto no vuelve hasta las <strong>05:20</strong>.</p>\n<p>Así que la pregunta nunca es «¿hay tren en el recinto?», sino «¿puedo estar en la estación de Seúl a las 23:40?».</p>\n</section>\n\n<section class='section prose'>\n<h2 id='margin'>El margen, recinto por recinto</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Último momento para salir del recinto y pillar el tren de las 23:40, con final a las 22:00</caption>\n<thead><tr><th scope='col'>Recinto</th><th scope='col' class='num'>Caminata</th><th scope='col' class='num'>Al centro</th><th scope='col' class='num'>Salir antes de</th><th scope='col' class='num'>Margen</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME</td><td class='num'>10 min</td><td class='num'>50 min</td><td class='num'>22:30</td><td class='num'>30 min</td></tr>\n<tr><td>Gocheok Sky Dome</td><td class='num'>3 min</td><td class='num'>45 min</td><td class='num'>22:42</td><td class='num'>42 min</td></tr>\n<tr><td>Estadio de la Copa del Mundo</td><td class='num'>10 min</td><td class='num'>30 min</td><td class='num'>22:50</td><td class='num'>50 min</td></tr>\n<tr><td>Inspire Arena</td><td class='num'>lanzadera</td><td class='num'>90 min</td><td class='num'>22:00</td><td class='num'>0 min</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Cálculo: caminata a la estación, tiempo publicado al centro y 10 minutos para el cambio en la estación de Seúl. Es el último momento posible, no un plan cómodo: una cola en el baño se come entero el margen de KSPO.</p>\n<p>La última columna responde con honestidad a «¿puedo dejar la maleta en el hotel primero?»: <strong>no</strong>, en ninguna fila. Un final a las 22:00 deja de 30 a 50 minutos, y un desvío al hotel son 20.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>El taxi, y lo que la noche le hace al taxímetro</h2>\n<p>Después de las 23:40 solo queda un coche. Las estimaciones publicadas al aeropuerto de Incheon van de <strong>55.000–65.000</strong> desde Hongdae a <strong>80.000–95.000</strong> desde Jamsil, con peajes incluidos.</p>\n<p>Entre las <strong>23:00 y las 02:00</strong> el taxímetro de Seúl va un <strong>40%</strong> por encima de la tarifa diurna, así que un trayecto directo desde el recinto cae en el extremo alto. Entre las 22:00 y las 23:00 el recargo es del 20%, y entre las 02:00 y las 04:00, otro 20%.</p>\n<p>Tres o cuatro personas son 20.000–30.000 cada una, que no es una tragedia. Que una sola persona pague 80.000 wones para dormir cuatro horas en una terminal sí es una decisión que conviene tomar a propósito.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='morning'>La mañana siguiente y el tren de las 05:20</h2>\n<p>El primer tren al aeropuerto sale de la estación de Seúl a las <strong>05:20</strong> y llega a T1 en <strong>59 minutos</strong>: hacia las <strong>06:20</strong> en la terminal. Un vuelo desde las <strong>08:00</strong> entra con tiempo para facturar; uno de las 07:00 no.</p>\n<p>Quedan dos planes que funcionan. Dormir del lado del aeropuerto la noche del concierto y tomar una lanzadera o un taxi corto por la mañana. O tomar el último tren a Seúl, dormir allí y subir al de las 05:20: el único plan que exige salir del recinto antes de las diez y media.</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "Airport Railroad — horarios por estación (estación de Seúl)",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "Incheon Airport — sitio oficial",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "Seoul Metro — tarifas y últimos trenes",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "Ayuntamiento de Seúl — tarifas de taxi",
+     "https://english.seoul.go.kr/policy/economy/taxi/"
+    ]
+   ]
+  },
+  "id": {
+   "short": "Konser selesai 22:00, kereta terakhir ke bandara 23:40",
+   "kicker": "K-TripKit Blog · K-pop & konser",
+   "h1": "Konser berakhir pukul 22:00: kereta terakhir meninggalkan venue, tapi kereta bandara terakhir 23:40",
+   "lead": "Kereta terakhir tiap venue Seoul membawa Anda masuk ke kota, bukan keluar. Kalau penerbangan besok pagi, yang menentukan adalah bisa sampai Stasiun Seoul pukul 23:40 — dan konser yang selesai tepat waktu menyisakan 0 sampai 50 menit.",
+   "title": "Setelah konser: kereta terakhir ke Bandara Incheon berangkat dari Stasiun Seoul 23:40",
+   "headline": "Konser, kereta terakhir, dan tengah malam versi bandara",
+   "description": "Kereta terakhir venue berjalan 23:07 sampai 00:54 ke Seoul, tetapi kereta terakhir ke bandara berangkat dari Stasiun Seoul pukul 23:40. Sisa waktu per venue, tarif taksi, dan kereta pertama 05:20.",
+   "summary": [
+    "Kereta ke bandara dari Stasiun Seoul berakhir pukul 23:40, dan kereta 00:00 hanya sampai Geomam, belum sampai terminal; kereta terakhir venue cuma membawa Anda ke kota.",
+    "Kalau konser selesai 22:00, sisa waktu untuk kereta 23:40 adalah 50 menit di Stadion Piala Dunia, 42 di Gocheok, 30 di KSPO DOME, dan praktis nol di Inspire Arena.",
+    "Kalau penerbangan berangkat sebelum pukul 08:00, bermalamlah di sisi bandara: taksi 55.000–95.000 won menurut kawasan, dan kereta pertama 05:20 baru tiba di terminal sekitar 06:20."
+   ],
+   "keywords": [
+    "konser ke bandara incheon malam",
+    "kereta terakhir konser seoul bandara",
+    "kspo dome taksi incheon",
+    "kereta bandara terakhir stasiun seoul",
+    "konser kpop penerbangan pagi"
+   ],
+   "cover_alt": "Malam di luar arena berkubah: kerumunan dengan light stick turun dari tangga menuju pangkalan taksi, lampu jalan hangat dan viaduk kereta bandara di kejauhan",
+   "figure_alt": "Grafik batang tarif taksi resmi ke Bandara Incheon per kawasan: Hongdae 55.000, Myeongdong 65.000, Gangnam 75.000, Jamsil 80.000 won, dibandingkan kereta 4.750 won",
+   "figure_caption": "Perkiraan taksi resmi per kawasan ke Bandara Incheon, batas bawah rentang, dibanding tarif kereta. Antara 23:00 dan 02:00 argo Seoul naik 40%, jadi perjalanan setelah konser jatuh di batas atas. Dicek 15 Desember 2026.",
+   "figure": {
+    "unit": "won",
+    "bars": [
+     {
+      "label": "Kereta ke bandara",
+      "text": "4.750",
+      "value": 4750,
+      "note": "dari Stasiun Seoul, 59 mnt"
+     },
+     {
+      "label": "Taksi dari Hongdae",
+      "text": "55.000–65.000",
+      "value": 55000,
+      "note": "sekitar 50 mnt"
+     },
+     {
+      "label": "Taksi dari Myeongdong",
+      "text": "65.000–75.000",
+      "value": 65000,
+      "note": "sekitar 65 mnt"
+     },
+     {
+      "label": "Taksi dari Gangnam",
+      "text": "75.000–90.000",
+      "value": 75000,
+      "note": "sekitar 75 mnt"
+     },
+     {
+      "label": "Taksi dari Jamsil",
+      "text": "80.000–95.000",
+      "value": 80000,
+      "note": "sekitar 80 mnt",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Bisakah ke Bandara Incheon setelah konser?",
+     "Hanya dengan taksi, atau kalau sangat cepat. Kereta ke bandara dari Stasiun Seoul berakhir 23:40 dan ekspres terakhir 22:48, sebelum konser mana pun selesai. Dengan selesai pukul 22:00, sisa waktunya 30 sampai 50 menit dari hampir semua venue, dan nol dari Inspire Arena."
+    ],
+    [
+     "Jam berapa kereta terakhir dari venue?",
+     "Tergantung jalur dan hari: KSPO DOME 00:38 hari kerja dan 23:49 akhir pekan, Gocheok 23:07–00:27, Stadion Piala Dunia 00:45/00:49 hari kerja dan 23:49/23:57 akhir pekan. Semuanya menuju Seoul, bukan bandara."
+    ],
+    [
+     "Berapa tarif taksi dari venue ke bandara?",
+     "Per kawasan: 55.000–65.000 dari Hongdae, 65.000–75.000 dari Myeongdong atau Stasiun Seoul, 75.000–90.000 dari Gangnam, 80.000–95.000 dari Jamsil. Antara 23:00 dan 02:00 argo menambah 40%, jadi perjalanan langsung setelah konser ada di batas atas."
+    ],
+    [
+     "Apakah penerbangan pagi besoknya realistis?",
+     "Ya, mulai pukul 09:00. Kereta pertama ke bandara berangkat dari Stasiun Seoul 05:20 dan tiba di terminal sekitar 06:20, cukup untuk menyerahkan bagasi. Lebih awal dari itu, malamnya milik sisi bandara."
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='clocks'>Dua jam, dan hanya satu soal venue</h2>\n<p>Anggap konser selesai pukul <strong>22:00</strong> — jam lazim untuk arena di Korea, dan hitungannya bergeser sesuai jam sebenarnya. Dari venue, kereta terakhir malam itu berjalan <strong>23:07 sampai 00:54</strong> tergantung jalur dan hari. Kereta itu membawa Anda <em>masuk</em> ke Seoul.</p>\n<p>Bandara memakai jam lain. Ekspres terakhir pukul <strong>22:48</strong>; kereta biasa terakhir ke bandara berangkat dari Stasiun Seoul pukul <strong>23:40</strong>, dan setelah itu kereta berhenti di Geomam, belum sampai terminal. Layanan ke bandara baru dimulai lagi pukul <strong>05:20</strong>.</p>\n<p>Jadi pertanyaannya bukan \"ada kereta dari venue?\", melainkan \"bisa berada di Stasiun Seoul pukul 23:40?\".</p>\n</section>\n\n<section class='section prose'>\n<h2 id='margin'>Sisa waktu, venue per venue</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Waktu terakhir keluar venue agar dapat kereta bandara 23:40, dari konser yang selesai 22:00</caption>\n<thead><tr><th scope='col'>Venue</th><th scope='col' class='num'>Jalan kaki</th><th scope='col' class='num'>Ke pusat kota</th><th scope='col' class='num'>Keluar sebelum</th><th scope='col' class='num'>Sisa</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME</td><td class='num'>10 mnt</td><td class='num'>50 mnt</td><td class='num'>22:30</td><td class='num'>30 mnt</td></tr>\n<tr><td>Gocheok Sky Dome</td><td class='num'>3 mnt</td><td class='num'>45 mnt</td><td class='num'>22:42</td><td class='num'>42 mnt</td></tr>\n<tr><td>Stadion Piala Dunia</td><td class='num'>10 mnt</td><td class='num'>30 mnt</td><td class='num'>22:50</td><td class='num'>50 mnt</td></tr>\n<tr><td>Inspire Arena</td><td class='num'>shuttle</td><td class='num'>90 mnt</td><td class='num'>22:00</td><td class='num'>0 mnt</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Hitungan: jalan kaki ke stasiun, waktu resmi ke pusat kota, dan 10 menit untuk pindah di Stasiun Seoul. Ini saat terakhir yang mungkin, bukan rencana yang nyaman — antrean toilet di stasiun menghabiskan seluruh sisa waktu KSPO.</p>\n<p>Kolom terakhir menjawab jujur pertanyaan \"bisa mampir hotel dulu?\": <strong>tidak</strong>, di semua baris. Konser yang selesai 22:00 menyisakan 30 sampai 50 menit, dan mampir hotel memakan 20 di antaranya.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>Taksi, dan apa yang malam lakukan pada argo</h2>\n<p>Setelah 23:40 hanya ada mobil. Perkiraan resmi ke Bandara Incheon berkisar <strong>55.000–65.000</strong> dari Hongdae sampai <strong>80.000–95.000</strong> dari Jamsil, sudah termasuk tol.</p>\n<p>Antara <strong>23:00 dan 02:00</strong> argo Seoul berjalan <strong>40%</strong> di atas tarif siang, jadi perjalanan langsung dari venue jatuh di batas atas, bukan bawah. Antara 22:00 dan 23:00 tambahannya 20%, dan antara 02:00 dan 04:00 juga 20%.</p>\n<p>Tiga atau empat orang berarti 20.000–30.000 per orang, bukan bencana. Satu orang membayar 80.000 won untuk tidur empat jam di terminal adalah keputusan yang perlu diambil dengan sadar.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='morning'>Pagi berikutnya dan kereta 05:20</h2>\n<p>Kereta pertama ke bandara berangkat dari Stasiun Seoul pukul <strong>05:20</strong> dan tiba di T1 dalam <strong>59 menit</strong> — sekitar <strong>06:20</strong> di terminal. Penerbangan mulai pukul <strong>08:00</strong> masih masuk dengan waktu menyerahkan bagasi; penerbangan 07:00 tidak.</p>\n<p>Tersisa dua rencana yang berhasil. Menginap di sisi bandara pada malam konser lalu naik shuttle atau taksi pendek paginya. Atau naik kereta terakhir ke Seoul, tidur di sana, dan mengambil kereta 05:20 — satu-satunya rencana yang menuntut keluar venue sebelum pukul setengah sebelas.</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "Airport Railroad — jadwal per stasiun (Stasiun Seoul)",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "Incheon Airport — situs resmi",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "Seoul Metro — tarif dan kereta terakhir",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "Pemerintah Kota Seoul — tarif taksi",
+     "https://english.seoul.go.kr/policy/economy/taxi/"
+    ]
+   ]
+  },
+  "zh-tw": {
+   "short": "演出 22:00 結束，往機場末班 23:40",
+   "kicker": "K-TripKit Blog · K-POP・演出",
+   "h1": "演出 22:00 結束，但往機場的末班車 23:40 就從首爾站開走",
+   "lead": "首爾各場館的末班車是回市區的車。若隔天早上要搭機，關鍵只有一個：23:40 前能不能到首爾站。準時結束的演出，留給你 0 到 50 分鐘。",
+   "title": "演出之後：往仁川機場的末班車是首爾站 23:40",
+   "headline": "演出、末班車，以及機場版的午夜",
+   "description": "場館末班車 23:07～00:54 只回市區，往機場的末班車是首爾站 23:40。各場館的餘裕、計程車車資與 05:20 首班車，2026 年 12 月 15 日確認。",
+   "summary": [
+    "首爾站往機場的列車到 23:40 為止，之後 00:00 那班只到黔岩、不到機場；場館末班車只送你回市區。",
+    "以 22:00 結束計算，趕 23:40 的餘裕是：世界盃競技場 50 分鐘、高尺 42 分鐘、KSPO DOME 30 分鐘、Inspire Arena 等於 0。",
+    "8 點前的班機，就把夜晚留在機場側：計程車依地區 55,000～95,000 韓元，05:20 首班車到航廈也是 06:20 左右。"
+   ],
+   "keywords": [
+    "演出後 仁川機場",
+    "首爾 演出 末班車 機場",
+    "KSPO DOME 仁川機場 計程車",
+    "機場鐵道 首爾站 末班",
+    "K-POP 演出 隔天 班機"
+   ],
+   "cover_alt": "夜晚的圓頂場館外，拿著手燈的人潮走下階梯前往計程車排班區，暖色路燈與遠方的機場鐵道高架橋",
+   "figure_alt": "各地區到仁川機場的計程車公告車資（範圍下限）長條圖：弘大 55,000、明洞 65,000、江南 75,000、蠶室 80,000 韓元，對比機場鐵道 4,750 韓元",
+   "figure_caption": "各地區到仁川機場的公告計程車估算（範圍下限）與機場鐵道票價。23:00～02:00 首爾跳錶加 40%，所以演出後直接上車會落在範圍上限。2026 年 12 月 15 日確認。",
+   "figure": {
+    "unit": "韓元",
+    "bars": [
+     {
+      "label": "機場鐵道一般列車",
+      "text": "4,750",
+      "value": 4750,
+      "note": "首爾站出發 59 分"
+     },
+     {
+      "label": "弘大 計程車",
+      "text": "55,000～65,000",
+      "value": 55000,
+      "note": "約 50 分"
+     },
+     {
+      "label": "明洞 計程車",
+      "text": "65,000～75,000",
+      "value": 65000,
+      "note": "約 65 分"
+     },
+     {
+      "label": "江南 計程車",
+      "text": "75,000～90,000",
+      "value": 75000,
+      "note": "約 75 分"
+     },
+     {
+      "label": "蠶室 計程車",
+      "text": "80,000～95,000",
+      "value": 80000,
+      "note": "約 80 分",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "演出結束後去得了仁川機場嗎？",
+     "只有計程車，或動作非常快。首爾站往機場的列車 23:40 結束，直達末班 22:48，比任何演出結束都早。以 22:00 結束計算，多數場館到首爾站剩 30～50 分鐘，Inspire Arena 是 0 分鐘。"
+    ],
+    [
+     "場館本身的末班車是幾點？",
+     "依路線與星期而定：KSPO DOME 平日 00:38、週末 23:49，高尺 23:07～00:27，世界盃競技場平日 00:45/00:49、週末 23:49/23:57。全部都是往首爾市區，不是往機場。"
+    ],
+    [
+     "場館到機場的計程車多少錢？",
+     "依地區：弘大 55,000～65,000、明洞・首爾站 65,000～75,000、江南 75,000～90,000、蠶室 80,000～95,000 韓元。23:00～02:00 跳錶加 40%，所以演出後直接搭會是範圍上限。"
+    ],
+    [
+     "隔天早上的班機現實嗎？",
+     "9 點以後的班機可以。往機場首班車首爾站 05:20、到 T1 59 分鐘，航廈約 06:20，還留有託運時間。更早的班機，夜晚就得留在機場側。"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='clocks'>兩個時鐘，場館只佔其中一個</h2>\n<p>假設演出 <strong>22:00</strong> 結束——韓國體育館演出的常見時間，實際時間不同時整段計算跟著移動。場館的末班車依路線與星期落在 <strong>23:07～00:54</strong>，那是把人<em>送回</em>市區的車。</p>\n<p>機場走另一個時鐘。直達末班 <strong>22:48</strong>，往機場的一般列車首爾站 <strong>23:40</strong> 為止，之後的班次只到黔岩、進不了航廈。往機場的服務要到 <strong>05:20</strong> 才恢復。</p>\n<p>所以問題不是「場館有沒有車」，而是「23:40 能不能站在首爾站」。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='margin'>各場館的餘裕</h2>\n<div class='table-wrap'><table class='data'>\n<caption>22:00 結束時，還趕得上 23:40 往機場列車的最後離場時間</caption>\n<thead><tr><th scope='col'>場館</th><th scope='col' class='num'>走到車站</th><th scope='col' class='num'>到市中心</th><th scope='col' class='num'>最晚離場</th><th scope='col' class='num'>餘裕</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME</td><td class='num'>10 分</td><td class='num'>50 分</td><td class='num'>22:30</td><td class='num'>30 分</td></tr>\n<tr><td>高尺天空巨蛋</td><td class='num'>3 分</td><td class='num'>45 分</td><td class='num'>22:42</td><td class='num'>42 分</td></tr>\n<tr><td>世界盃競技場</td><td class='num'>10 分</td><td class='num'>30 分</td><td class='num'>22:50</td><td class='num'>50 分</td></tr>\n<tr><td>Inspire Arena</td><td class='num'>接駁車</td><td class='num'>90 分</td><td class='num'>22:00</td><td class='num'>0 分</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>算法：走到車站時間＋公告的到市中心時間＋在首爾站轉乘 10 分鐘。這是最後可能時刻，不是舒服的計畫；車站洗手間排一次隊，KSPO 的 30 分鐘就沒了。</p>\n<p>最後一欄是「能不能先回飯店放行李」的誠實答案：四列都是<strong>不行</strong>。22:00 結束只剩 30～50 分鐘，繞去飯店就用掉其中 20 分鐘。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>計程車，以及夜晚對跳錶做了什麼</h2>\n<p>23:40 之後只剩車。到仁川機場的公告估算從弘大 <strong>55,000～65,000</strong> 到蠶室 <strong>80,000～95,000</strong> 韓元，含通行費。</p>\n<p><strong>23:00～02:00</strong> 首爾跳錶比日間貴 <strong>40%</strong>，所以從場館直接上車會落在範圍上限而不是下限。22:00～23:00 是 20%，02:00～04:00 也是 20%。</p>\n<p>三、四個人分攤每人 20,000～30,000 韓元，不算災難。一個人付 8 萬韓元換在航廈睡四小時，則是值得刻意做的決定。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='morning'>隔天早上與 05:20 首班車</h2>\n<p>往機場的首班車首爾站 <strong>05:20</strong>，到 T1 <strong>59 分鐘</strong>，航廈約 <strong>06:20</strong>。加上託運時間，<strong>8 點以後</strong>的班機接得上，7 點的搭不到。</p>\n<p>剩下兩個可行方案：演出當晚住在機場側，早上搭接駁車或短程計程車；或搭末班車回首爾住，隔天搭 05:20——後者要求十點半前離開場館。</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "機場鐵道 各站時刻表（首爾站）",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "仁川國際機場 官方網站",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "首爾交通公社 票價與末班車",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "首爾市 計程車車資",
+     "https://english.seoul.go.kr/policy/economy/taxi/"
+    ]
+   ]
+  },
+  "zh-cn": {
+   "short": "演出 22:00 结束，往机场末班 23:40",
+   "kicker": "K-TripKit Blog · K-POP·演出",
+   "h1": "演出 22:00 结束，但往机场的末班车 23:40 就从首尔站开走",
+   "lead": "首尔各场馆的末班车是回市区的车。若第二天早上要搭机，关键只有一个：23:40 前能不能到首尔站。准时结束的演出，留给你 0 到 50 分钟。",
+   "title": "演出之后：往仁川机场的末班车是首尔站 23:40",
+   "headline": "演出、末班车，以及机场版的午夜",
+   "description": "场馆末班车 23:07～00:54 只回市区，往机场的末班车是首尔站 23:40。各场馆的余量、出租车车费与 05:20 首班车，2026 年 12 月 15 日确认。",
+   "summary": [
+    "首尔站往机场的列车到 23:40 为止，之后 00:00 那班只到黔岩、不到机场；场馆末班车只送你回市区。",
+    "以 22:00 结束计算，赶 23:40 的余量是：世界杯竞技场 50 分钟、高尺 42 分钟、KSPO DOME 30 分钟、Inspire Arena 等于 0。",
+    "8 点前的航班，就把夜晚留在机场一侧：出租车按地区 55,000～95,000 韩元，05:20 首班车到航站楼也是 06:20 左右。"
+   ],
+   "keywords": [
+    "演出后 仁川机场",
+    "首尔 演出 末班车 机场",
+    "KSPO DOME 仁川机场 出租车",
+    "机场铁道 首尔站 末班",
+    "K-POP 演出 第二天 航班"
+   ],
+   "cover_alt": "夜晚的圆顶场馆外，拿着手灯的人潮走下台阶前往出租车候车区，暖色路灯与远处的机场铁道高架桥",
+   "figure_alt": "各地区到仁川机场的出租车公布车费（范围下限）条形图：弘大 55,000、明洞 65,000、江南 75,000、蚕室 80,000 韩元，对比机场铁道 4,750 韩元",
+   "figure_caption": "各地区到仁川机场的公布出租车估算（范围下限）与机场铁道票价。23:00～02:00 首尔计价器加 40%，所以演出后直接上车会落在范围上限。2026 年 12 月 15 日确认。",
+   "figure": {
+    "unit": "韩元",
+    "bars": [
+     {
+      "label": "机场铁道普通列车",
+      "text": "4,750",
+      "value": 4750,
+      "note": "首尔站出发 59 分"
+     },
+     {
+      "label": "弘大 出租车",
+      "text": "55,000～65,000",
+      "value": 55000,
+      "note": "约 50 分"
+     },
+     {
+      "label": "明洞 出租车",
+      "text": "65,000～75,000",
+      "value": 65000,
+      "note": "约 65 分"
+     },
+     {
+      "label": "江南 出租车",
+      "text": "75,000～90,000",
+      "value": 75000,
+      "note": "约 75 分"
+     },
+     {
+      "label": "蚕室 出租车",
+      "text": "80,000～95,000",
+      "value": 80000,
+      "note": "约 80 分",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "演出结束后去得了仁川机场吗？",
+     "只有出租车，或者动作非常快。首尔站往机场的列车 23:40 结束，直达末班 22:48，比任何演出结束都早。以 22:00 结束计算，多数场馆到首尔站剩 30～50 分钟，Inspire Arena 是 0 分钟。"
+    ],
+    [
+     "场馆本身的末班车是几点？",
+     "按线路和星期而不同：KSPO DOME 平日 00:38、周末 23:49，高尺 23:07～00:27，世界杯竞技场平日 00:45/00:49、周末 23:49/23:57。全部都是往首尔市区，不是往机场。"
+    ],
+    [
+     "场馆到机场的出租车多少钱？",
+     "按地区：弘大 55,000～65,000、明洞·首尔站 65,000～75,000、江南 75,000～90,000、蚕室 80,000～95,000 韩元。23:00～02:00 计价器加 40%，所以演出后直接搭会落在范围上限。"
+    ],
+    [
+     "第二天早上的航班现实吗？",
+     "9 点以后的航班可以。往机场首班车首尔站 05:20、到 T1 59 分钟，航站楼约 06:20，还留有托运时间。更早的航班，夜晚就得留在机场一侧。"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='clocks'>两个时钟，场馆只占其中一个</h2>\n<p>假设演出 <strong>22:00</strong> 结束——韩国体育馆演出的常见时间，实际时间不同时整段计算随之移动。场馆的末班车按线路和星期落在 <strong>23:07～00:54</strong>，那是把人<em>送回</em>市区的车。</p>\n<p>机场走另一个时钟。直达末班 <strong>22:48</strong>，往机场的普通列车到首尔站 <strong>23:40</strong> 为止，之后的班次只到黔岩、进不了航站楼。往机场的服务要到 <strong>05:20</strong> 才恢复。</p>\n<p>所以问题不是“场馆有没有车”，而是“23:40 能不能站在首尔站”。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='margin'>各场馆的余量</h2>\n<div class='table-wrap'><table class='data'>\n<caption>22:00 结束时，还赶得上 23:40 往机场列车的最晚离场时间</caption>\n<thead><tr><th scope='col'>场馆</th><th scope='col' class='num'>走到车站</th><th scope='col' class='num'>到市中心</th><th scope='col' class='num'>最晚离场</th><th scope='col' class='num'>余量</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME</td><td class='num'>10 分</td><td class='num'>50 分</td><td class='num'>22:30</td><td class='num'>30 分</td></tr>\n<tr><td>高尺天空巨蛋</td><td class='num'>3 分</td><td class='num'>45 分</td><td class='num'>22:42</td><td class='num'>42 分</td></tr>\n<tr><td>世界杯竞技场</td><td class='num'>10 分</td><td class='num'>30 分</td><td class='num'>22:50</td><td class='num'>50 分</td></tr>\n<tr><td>Inspire Arena</td><td class='num'>接驳车</td><td class='num'>90 分</td><td class='num'>22:00</td><td class='num'>0 分</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>算法：走到车站时间＋公布的到市中心时间＋在首尔站换乘 10 分钟。这是最后可能时刻，不是舒服的计划；车站洗手间排一次队，KSPO 的 30 分钟就没了。</p>\n<p>最后一栏是“能不能先回酒店放行李”的诚实答案：四行都是<strong>不行</strong>。22:00 结束只剩 30～50 分钟，绕去酒店就用掉其中 20 分钟。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>出租车，以及夜晚对计价器做了什么</h2>\n<p>23:40 之后只剩车。到仁川机场的公布估算从弘大 <strong>55,000～65,000</strong> 到蚕室 <strong>80,000～95,000</strong> 韩元，含通行费。</p>\n<p><strong>23:00～02:00</strong> 首尔计价器比日间贵 <strong>40%</strong>，所以从场馆直接上车会落在范围上限而不是下限。22:00～23:00 是 20%，02:00～04:00 也是 20%。</p>\n<p>三、四个人分摊每人 20,000～30,000 韩元，不算灾难。一个人付 8 万韩元换在航站楼睡四小时，则是值得刻意做的决定。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='morning'>第二天早上与 05:20 首班车</h2>\n<p>往机场的首班车首尔站 <strong>05:20</strong>，到 T1 <strong>59 分钟</strong>，航站楼约 <strong>06:20</strong>。加上托运时间，<strong>8 点以后</strong>的航班接得上，7 点的搭不到。</p>\n<p>剩下两个可行方案：演出当晚住在机场一侧，早上搭接驳车或短程出租车；或搭末班车回首尔住，第二天搭 05:20——后者要求十点半前离开场馆。</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "机场铁道 各站时刻表（首尔站）",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "仁川国际机场 官方网站",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "首尔交通公社 票价与末班车",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "首尔市 出租车车费",
+     "https://english.seoul.go.kr/policy/economy/taxi/"
+    ]
+   ]
+  }
+ }
+}

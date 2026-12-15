@@ -628,6 +628,60 @@ Stops: 불국사 (불국사, 100 min); 대릉원 (대릉원, 60 min); 첨성대 
 Palaces, K-pop, shopping and the river — one city, four days, no wasted transfers.
 Stops: 1일차 · 경복궁 · 북촌 (경복궁역, 240 min); 2일차 · 케이팝 코스 (삼성역, 300 min); 3일차 · 명동 · 성수 (명동역, 240 min); 4일차 · 한강 · 야시장 (여의나루역, 180 min)
 
+## Blog: The concert ends at 22:00: the last train leaves the venue, but the last airport train is 23:40
+Venue last trains run 23:07 to 00:54 into Seoul, but the last airport-bound train leaves Seoul Station at 23:40. Margins per venue, taxi ranges and the 05:20 first train, checked 15 Dec 2026.
+
+Answer:
+- The airport-bound trains from Seoul Station end at 23:40, and the 00:00 after it stops at Geomam, short of the airport; venue last trains only carry you into the city.
+- With a 22:00 show end, the margin to catch 23:40 is 50 minutes at the World Cup Stadium, 42 at Gocheok, 30 at KSPO DOME and effectively none at Inspire Arena.
+- If the flight leaves before about 08:00, plan the night at the airport side: a taxi is 55,000–95,000 won by district, and the first train at 05:20 only puts you in the terminal around 06:20.
+
+FAQ:
+Q: Can I get to Incheon Airport after a concert?
+A: Only by taxi, or by being fast. The airport-bound trains from Seoul Station end at 23:40, and the last express is 22:48 — before any show ends. With a 22:00 finish you have 30 to 50 minutes to reach Seoul Station from most venues, and none from Inspire Arena.
+Q: What is the last train from the venue itself?
+A: It depends on the line and the day, and none of them go to the airport: KSPO DOME 00:38 on weekdays and 23:49 at weekends, Gocheok Sky Dome 23:07–00:27 weekday and 23:10–00:19 weekend, the World Cup Stadium 00:45 / 00:49 weekday and 23:49 / 23:57 weekend, and a 23:30 shuttle at Inspire Arena — which runs to T2 only.
+Q: How much is a taxi from the venue to the airport?
+A: By district: 55,000–65,000 from Hongdae, 65,000–75,000 from Myeongdong or Seoul Station, 75,000–90,000 from Gangnam, 80,000–95,000 from Jamsil. Between 23:00 and 02:00 the meter adds 40%, so a ride straight after a show is at the top of the range.
+Q: Is a morning flight the next day realistic?
+A: Yes, from 09:00 onward. The first airport-bound train leaves Seoul Station at 05:20 and puts you in the terminal around 06:20, which leaves room for bag drop. Earlier than that, the night belongs to the airport side of the city.
+
+## Blog: The tax refund has a deadline and an order: three months, one customs stamp, then the counter
+Leave Korea within three months of the purchase or the refund lapses. At the airport: boarding pass first, bag unchecked, goods and receipts to customs, then the counter. Limits and order, checked 15 Dec 2026.
+
+Answer:
+- The refund is valid only if you leave Korea within three months of the purchase date — day 91 is worth nothing, whatever the receipt says.
+- At the airport the order is fixed: boarding pass first, bag not checked, goods and receipts to customs for the export stamp, then the bag, then the counter or kiosk.
+- If the counter is shut, the stamped voucher goes into the mailbox and the money reaches your card or Alipay one to two months later — not at the airport that day.
+
+FAQ:
+Q: How long do I have to claim a tax refund in Korea?
+A: Three months. The purchase must leave Korea within three months of the purchase date, and the refund is claimed on the way out — airport counter, kiosk, mailbox or a mobile refund. A receipt from 91 days ago is no longer refundable, whatever it says on the paper.
+Q: Can I check my bag before the refund counter?
+A: Not if customs has to see the goods. The published order is: get the boarding pass without checking the bag, show the goods and receipts to customs for the export stamp, then check the bag at the oversized counter, then go to the refund counter or kiosk. Reverse the first two steps and the stamp is refused.
+Q: What if the refund counter is closed?
+A: Write the refund details on the voucher and post it in the designated mailbox at the terminal. The money then goes back to your international credit card, Alipay or WeChat Pay within one to two months — and it is the only option that pays you after you have flown.
+Q: Is the refund the same from every provider?
+A: No. Refund tables differ by operator (Global Tax Free, Global Blue and others) by a few thousand won on the same receipt, and a downtown counter only refunds vouchers from its own company. Airport counters accept all of them.
+
+## Blog: Your first hour at Incheon Airport: the card, the train, the taxi — in that order
+A T-money card costs 3,000 won and the all-stop AREX to Seoul Station is 4,750 won in 59 minutes. The express is 13,000 in 43 minutes, a taxi 65,000–75,000 in 60. The order to buy them in, checked 15 Dec 2026.
+
+Answer:
+- Buy the 3,000-won T-money card before the ticket machine: a single-ride ticket adds 100 won and a 500-won deposit you then have to claim back.
+- The all-stop AREX is 4,750 to Seoul Station in 59 minutes, the express 13,000 in 43, a taxi 65,000–75,000 in 60 — 13 to 15 times the train for one minute less.
+- Do the card and the train before the SIM queue, and know the two walls: the last express leaves at 22:48, the last all-stop toward Seoul at 23:38 (T1) and 23:32 (T2).
+
+FAQ:
+Q: Do I need the T-money card on the first day?
+A: No, if you are staying two days and riding four times: a single-ride ticket is 1,650 including the 100-won surcharge, and the 500-won deposit comes back from a refund machine. The card is 3,000 and only repays that after 30 single rides — buy it for the shorter queues and the transfer discount, not for the 100 won.
+Q: Is the express train worth 8,250 won more?
+A: It buys 16 minutes (43 against 59) at 516 won a minute. Worth it when something fixed is waiting at the other end — a KTX, a tour, a check-in desk. Not worth it at 21:00 with a hotel ten minutes from Seoul Station.
+Q: How much cash should I have when I land?
+A: About 30,000 won. A day where every card reader refuses you — airport train 4,750, transit card 3,000, coffee 5,000, convenience-store lunch 6,500, a 5 km taxi at midnight 10,340 — comes to 29,590 won.
+Q: What if I land after the last train?
+A: The night bus is 17,000 won and runs until about 04:50. A taxi to Seoul Station or Myeongdong is then 65,000–75,000 won and about 60 minutes.
+
 ## Blog: Seoul in four days: 960 minutes, split 240 / 300 / 240 / 180
 The four-day first trip in minutes: 240 / 300 / 240 / 180 = 960, with the station each day starts from, 12,400 won of subway fares, and which day to move when it rains. Checked 14 Dec 2026.
 

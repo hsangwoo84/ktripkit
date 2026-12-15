@@ -703,6 +703,74 @@ for _v in (data.SUBWAY_FARE, 2 * data.SUBWAY_FARE, 8 * data.SUBWAY_FARE,
            4 * (2 * data.SUBWAY_FARE + PRICES["coffee"] + PRICES["convenience_lunch"])):
     check(f"{_v:,}" in FOURDAY, f"four-day post: figure {_v:,} missing")
 
+# First hour at Incheon: fares, times and last trains from data.py / AIRPORT_AREAS.
+FIRST = POSTS["seoul-airport-arrival-first-hour-2026"]["langs"]["en"]["body"]
+for _v in (data.AREX_T1_SEOUL, data.AREX_T2_SEOUL, data.AREX_EXPRESS,
+           data.TMONEY_CARD_PRICE, data.AIRPORT_BUS_FARE, data.SUBWAY_FARE):
+    check(f"{_v:,}" in FIRST, f"first-hour post: fare {_v:,} missing")
+for _t in (data.AREX_LAST["T1"], data.AREX_LAST["T2"], data.AREX_EXPRESS_LAST):
+    check(_t in FIRST, f"first-hour post: last train {_t} drifted")
+_STN = {a["id"]: a for a in data.AIRPORT_AREAS}["seoul-station"]
+check(f"{_STN['arex_min']} min" in FIRST, "first-hour post: AREX journey time drifted")
+check(f"{_STN['taxi'][0]:,}" in FIRST and f"{_STN['taxi'][1]:,}" in FIRST,
+      "first-hour post: taxi range drifted")
+check(data.AREX_EXPRESS - data.AREX_T1_SEOUL == 8_250, "first-hour post: express premium changed")
+check("8,250" in FIRST and round(8_250 / 16) == 516 and "516" in FIRST,
+      "first-hour post: the per-minute arithmetic drifted")
+check(f"{_STN['taxi'][0] // 4:,}" in FIRST and f"{_STN['taxi'][1] // 4:,}" in FIRST,
+      "first-hour post: four-way taxi split drifted")
+check(data.AREX_T1_SEOUL + data.TMONEY_CARD_PRICE + 5_000 + 6_500 + 10_340 == 29_590,
+      "first-hour post: the 30,000-won cash day no longer adds up")
+FIRST_ALL = json.dumps(POSTS["seoul-airport-arrival-first-hour-2026"]["langs"]["en"], ensure_ascii=False)
+check("29,590" in FIRST_ALL, "first-hour post: cash day total drifted")
+
+# Refund deadline: the caps stay tied to data.py, the rates to REFUND_TABLE.
+DEAD = POSTS["korea-tax-refund-deadline-airport-order-2026"]["langs"]["en"]["body"]
+for _v in (data.REFUND_MIN, data.INSTANT_MAX_RECEIPT, data.INSTANT_MAX_TRIP,
+           data.DOWNTOWN_MAX_RECEIPT, data.CUSTOMS_CHECK_REFUND):
+    check(f"{_v:,}" in DEAD, f"deadline post: cap {_v:,} missing")
+for _amount in (20_000, 100_000, 1_000_000):
+    check(f"{refund_for(_amount):,}" in DEAD,
+          f"deadline post: {_amount:,} refund {refund_for(_amount):,} missing")
+check(refund_for(20_000) * 100 // 20_000 == 5 and "5.0%" in DEAD,
+      "deadline post: the 5.0% rate drifted")
+check(refund_for(1_000_000) * 100 // 1_000_000 == 7 and "7.5%" in DEAD,
+      "deadline post: the 7.5% rate drifted")
+check("Three months" in DEAD and "one to two months" in DEAD,
+      "deadline post: the time limits drifted")
+
+# Concert night: venue windows and route times from VENUES, fares from data.py.
+NIGHT_ENTRY = POSTS["seoul-concert-night-to-airport-2026"]["langs"]["en"]
+NIGHT_POST = json.dumps(NIGHT_ENTRY, ensure_ascii=False)
+for _vid in ("kspo", "gocheok", "worldcup", "inspire"):
+    _v = V[_vid]
+    for _t in (_v["last_wd"], _v["last_we"]):
+        check(_t in NIGHT_POST, f"concert-night post: {_vid} last train {_t} drifted")
+    check(f"{_v['routes']['myeongdong'][0]} min" in NIGHT_POST,
+          f"concert-night post: {_vid} route time drifted")
+check(data.AREX_EXPRESS_LAST in NIGHT_POST and "23:40" in NIGHT_POST,
+      "concert-night post: the airport-bound last train drifted")
+_AREA = {a["id"]: a for a in data.AIRPORT_AREAS}
+for _aid in ("hongdae", "myeongdong", "gangnam", "jamsil"):
+    _a = _AREA[_aid]
+    check(f"{_a['taxi'][0]:,}" in NIGHT_POST and f"{_a['taxi'][1]:,}" in NIGHT_POST,
+          f"concert-night post: {_aid} taxi range drifted")
+# the margins must follow from the published minutes: leave by 23:40 minus walk, route and 10
+for _vid, _leave in (("kspo", "22:30"), ("gocheok", "22:42"), ("worldcup", "22:50")):
+    _v = V[_vid]
+    _need = _v["walk"] + _v["routes"]["myeongdong"][0] + 10
+    _total = 23 * 60 + 40 - _need
+    check(f"{_total // 60:02d}:{_total % 60:02d}" == _leave,
+          f"concert-night post: {_vid} leave-by time no longer computes")
+    check(_leave in NIGHT_POST, f"concert-night post: {_vid} leave-by {_leave} missing")
+    check(f"{_v['walk']} min" in NIGHT_POST, f"concert-night post: {_vid} walk time drifted")
+_INSPIRE_NEED = V["inspire"]["routes"]["myeongdong"][0] + 10
+check(23 * 60 + 40 - _INSPIRE_NEED == 22 * 60 and "22:00" in NIGHT_POST,
+      "concert-night post: Inspire leaves no margin any more")
+check("05:20" in NIGHT_POST, "concert-night post: first train drifted")
+check(5 * 60 + 20 + _STN["arex_min"] == 6 * 60 + 19 and "06:20" in NIGHT_POST,
+      "concert-night post: 05:20 plus 59 minutes is no longer 06:20")
+
 # the hub must feature exactly one post
 check(sum(1 for p in POSTS.values() if p.get("featured")) == 1,
       "blog: more than one featured post")

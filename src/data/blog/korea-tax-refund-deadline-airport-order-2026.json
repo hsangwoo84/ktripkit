@@ -1,0 +1,615 @@
+{
+ "slug": "korea-tax-refund-deadline-airport-order-2026",
+ "category": "money",
+ "publish": "2026-12-15",
+ "updated": "2026-12-15",
+ "order": 93,
+ "cta": [
+  "tax-refund",
+  "live-korea"
+ ],
+ "langs": {
+  "en": {
+   "short": "90 days, one stamp, one order",
+   "kicker": "K-TripKit Blog · Money & refunds",
+   "h1": "The tax refund has a deadline and an order: three months, one customs stamp, then the counter",
+   "lead": "A refund you are entitled to is worth nothing on day 91. At the airport, the sequence — boarding pass, customs stamp, bag, counter — decides whether the money comes back at all.",
+   "title": "Korea tax refund: the 90-day deadline and the airport order that decides it",
+   "headline": "Three months to leave, one stamp, and the counter after the bag",
+   "description": "Leave Korea within three months of the purchase or the refund lapses. At the airport: boarding pass first, bag unchecked, goods and receipts to customs, then the counter. Limits and order, checked 15 Dec 2026.",
+   "summary": [
+    "The refund is valid only if you leave Korea within three months of the purchase date — day 91 is worth nothing, whatever the receipt says.",
+    "At the airport the order is fixed: boarding pass first, bag not checked, goods and receipts to customs for the export stamp, then the bag, then the counter or kiosk.",
+    "If the counter is shut, the stamped voucher goes into the mailbox and the money reaches your card or Alipay one to two months later — not at the airport that day."
+   ],
+   "keywords": [
+    "korea tax refund deadline",
+    "how long do i have for tax refund korea",
+    "tax refund customs stamp incheon airport",
+    "tax refund counter closed mailbox",
+    "korea tax refund 3 months departure"
+   ],
+   "cover_alt": "A departure hall refund counter at golden hour: a customs officer stamping a paper receipt, an open suitcase beside the desk, a departure board glowing above",
+   "figure_alt": "Bar chart of the three clocks in a Korean tax refund, in days: leave Korea within 90 days of purchase, a card refund arriving 30 to 60 days after departure, accommodation refunds covering up to 30 nights",
+   "figure_caption": "The three clocks in one refund, in days. The 90-day window runs from the purchase date; the card refund runs from departure; the 30 is the accommodation cap in nights, not a deadline. Checked 15 Dec 2026.",
+   "figure": {
+    "unit": "days",
+    "bars": [
+     {
+      "label": "Leave Korea after purchase",
+      "text": "90 days",
+      "value": 90,
+      "note": "the only hard deadline",
+      "tone": "accent"
+     },
+     {
+      "label": "Card refund after departure",
+      "text": "30–60 days",
+      "value": 60,
+      "note": "to card, Alipay or WeChat Pay"
+     },
+     {
+      "label": "Accommodation refund cap",
+      "text": "30 nights",
+      "value": 30,
+      "note": "room charge, not a deadline"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "How long do I have to claim a tax refund in Korea?",
+     "Three months. The purchase must leave Korea within three months of the purchase date, and the refund is claimed on the way out — airport counter, kiosk, mailbox or a mobile refund. A receipt from 91 days ago is no longer refundable, whatever it says on the paper."
+    ],
+    [
+     "Can I check my bag before the refund counter?",
+     "Not if customs has to see the goods. The published order is: get the boarding pass without checking the bag, show the goods and receipts to customs for the export stamp, then check the bag at the oversized counter, then go to the refund counter or kiosk. Reverse the first two steps and the stamp is refused."
+    ],
+    [
+     "What if the refund counter is closed?",
+     "Write the refund details on the voucher and post it in the designated mailbox at the terminal. The money then goes back to your international credit card, Alipay or WeChat Pay within one to two months — and it is the only option that pays you after you have flown."
+    ],
+    [
+     "Is the refund the same from every provider?",
+     "No. Refund tables differ by operator (Global Tax Free, Global Blue and others) by a few thousand won on the same receipt, and a downtown counter only refunds vouchers from its own company. Airport counters accept all of them."
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='deadline'>Three numbers decide eligibility</h2>\n<p><strong>15,000 won</strong> per receipt, minimum. <strong>Three months</strong> from the purchase date to the day you leave Korea. Goods <strong>new, unopened and unused</strong>, because customs has to be able to see what it is looking at.</p>\n<p>Everything else is arithmetic on top of those three. A receipt for 20,000 won returns <strong>1,000</strong> (5.0% of what you paid); 100,000 returns <strong>7,000</strong>; 1,000,000 returns <strong>75,000</strong> (7.5%). None of that matters if the departure date is wrong.</p>\n<p>The three-month rule is the one people lose money on, because it is invisible on the receipt. Buy on 20 September, fly on 21 December, and the refund is gone.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='order'>The airport order, and why it is not negotiable</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Airport tax refund, in the published sequence (VisitKorea, checked 15 Dec 2026)</caption>\n<thead><tr><th scope='col' class='num'>Step</th><th scope='col'>What you do</th><th scope='col'>Why here</th></tr></thead>\n<tbody>\n<tr><td class='num'>1</td><td>Check in and take the boarding pass — <strong>do not check the bag</strong></td><td>Customs must see the goods</td></tr>\n<tr><td class='num'>2</td><td>Show the goods and receipts to customs for the export stamp</td><td>No stamp, no refund</td></tr>\n<tr><td class='num'>3</td><td>Check the bag at the oversized baggage counter</td><td>The bag is free to go only now</td></tr>\n<tr><td class='num'>4</td><td>Refund counter or kiosk with passport and receipts</td><td>Cash after security, or a card credit</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Airport procedures vary slightly by terminal; the order above is the published one. Refunds at or above <strong>75,000 won</strong> are the ones the customs desk wants the goods for.</p>\n<p>The trap is step 1. Hand the bag over at the normal check-in desk and it is behind the wall before customs has seen the suitcase — and the answer at the desk becomes \"no stamp\".</p>\n</section>\n\n<section class='section prose'>\n<h2 id='downtown'>The downtown counter, and the customs step it does not skip</h2>\n<p>A downtown refund counter takes receipts up to <strong>6,000,000 won</strong> per receipt and pays out in cash or to a card, including Alipay and WeChat Pay. It saves the airport queue, not the customs step: you still present the goods and the refund voucher at customs on the way out.</p>\n<p>Two limits sit behind it. Instant refund at the shop — the discount taken at the till — applies to a single transaction <strong>under 1,000,000 won</strong>, up to <strong>5,000,000 won</strong> across one trip. And a downtown booth only handles vouchers from its own refund company, while airport counters take all of them.</p>\n{{FIGURE}}\n<p>Which is why a 6,000,000-won receipt is the practical ceiling for planning rather than a shopping target: above it, the refund desk is no longer a place you can count on.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fallback'>When the counter is shut: the mailbox and the two-month credit</h2>\n<p>Late flights are exactly when the staffed counter is closing. The published fallback is to write the refund details on the voucher and post it into the designated mailbox at the terminal, then the money returns to your international credit card, Alipay or WeChat Pay within <strong>one to two months</strong>.</p>\n<p>So the refund can arrive after you are home, in a currency you did not choose, on a statement you have stopped reading. That is the honest cost of the 23:00 departure, and it is still better than the bin.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='not-eligible'>What never qualifies</h2>\n<p>Duty-free purchases, goods already opened or used, services customs cannot see (cooked food, a massage), and anything bought through a company name or an agent. Long-stay visitors — six months or more — are outside the scheme, and so are people earning income in Korea.</p>\n<p>Accommodation is the one service that works: room charges at participating hotels are refundable for stays of up to <strong>30 nights</strong>, with the same three-month departure rule.</p>\n</section>",
+   "sources": [
+    [
+     "VisitKorea — Comprehensive tax refund guide",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248765"
+    ],
+    [
+     "VisitKorea — Duty free & tax refunds",
+     "https://english1.visitkorea.or.kr/enu/SHP/SH_ENG_1_1.jsp"
+    ],
+    [
+     "National Tax Service — English site",
+     "https://www.nts.go.kr/english/main.do"
+    ],
+    [
+     "Incheon Airport — official site",
+     "https://www.airport.kr/ap/en/index.do"
+    ]
+   ]
+  },
+  "ja": {
+   "short": "90日、スタンプ1つ、順番1つ",
+   "kicker": "K-TripKit Blog · 支払い・免税",
+   "h1": "免税還付には期限と順番があります：3か月、税関スタンプ、そのあとカウンター",
+   "lead": "受け取る権利があっても91日目には0円です。空港では「搭乗券→税関スタンプ→手荷物→カウンター」の順番が、還付が受け取れるかどうかを決めます。",
+   "title": "韓国の免税還付：90日の期限と、空港での順番",
+   "headline": "出国まで3か月、スタンプ1つ、手荷物を預けたあとにカウンター",
+   "description": "購入から3か月以内に出国しないと還付は無効です。空港では搭乗券→手荷物を預けずに税関で輸出確認→手荷物→カウンターの順。上限と順番を2026年12月15日時点で整理します。",
+   "summary": [
+    "還付が有効なのは、購入日から3か月以内に韓国を出国する場合だけ。91日目のレシートは、書かれている金額にかかわらず0です。",
+    "空港の順番は固定です。搭乗券を受け取り、手荷物は預けず、商品とレシートを税関に出して輸出確認のスタンプ、それから手荷物、最後にカウンターかKIOSK。",
+    "カウンターが閉まっていたら、スタンプ済みの用紙を所定のポストへ。還付金は1〜2か月後にカードやAlipayへ戻り、その日の空港では受け取れません。"
+   ],
+   "keywords": [
+    "韓国 免税 還付 期限",
+    "免税還付 いつまで 韓国",
+    "仁川空港 税関 スタンプ 免税",
+    "免税 カウンター 閉まって ポスト",
+    "韓国 免税 3か月 出国"
+   ],
+   "cover_alt": "夕暮れの出国ロビー、税関職員がレシートにスタンプを押し、机の横に開いたスーツケース、上に光る出発案内板",
+   "figure_alt": "韓国免税還付の3つの時計を日数で示す棒グラフ：購入から出国まで90日、出国後カード還付は30〜60日、宿泊は最大30泊",
+   "figure_caption": "1件の還付に含まれる3つの時計（日数）。90日は購入日からの出国期限、30〜60日は出国後のカード還付、30は期限ではなく宿泊の上限泊数です。2026年12月15日確認。",
+   "figure": {
+    "unit": "日",
+    "bars": [
+     {
+      "label": "購入から出国まで",
+      "text": "90日",
+      "value": 90,
+      "note": "唯一の絶対的な期限",
+      "tone": "accent"
+     },
+     {
+      "label": "出国後のカード還付",
+      "text": "30〜60日",
+      "value": 60,
+      "note": "カード・Alipay・WeChat Payへ"
+     },
+     {
+      "label": "宿泊還付の上限",
+      "text": "30泊",
+      "value": 30,
+      "note": "期限ではなく泊数"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "韓国の免税還付はいつまで申請できますか？",
+     "3か月です。購入品を購入日から3か月以内に韓国から持ち出す必要があり、還付は出国時（空港カウンター・KIOSK・ポスト・モバイル）に申請します。91日前のレシートは、紙に何と書いてあっても対象外です。"
+    ],
+    [
+     "カウンターの前に手荷物を預けてもいいですか？",
+     "税関が商品を見る必要がある場合は預けられません。公表されている順番は、手荷物を預けずに搭乗券を受け取り、商品とレシートを税関に示して輸出確認のスタンプをもらい、超過手荷物カウンターで預け、最後に還付カウンターかKIOSKへ。最初の2つを逆にするとスタンプは拒否されます。"
+    ],
+    [
+     "還付カウンターが閉まっていたら？",
+     "用紙に還付先を書き、ターミナルの所定のポストに入れます。還付金は1〜2か月以内に国際クレジットカード・Alipay・WeChat Payへ戻ります。飛行機に乗ったあとに受け取る唯一の方法です。"
+    ],
+    [
+     "還付額はどの業者でも同じですか？",
+     "同じではありません。還付表は業者（Global Tax Free、Global Blue など）ごとに違い、同じレシートでも数千ウォン差が出ます。市内カウンターは自社の用紙しか扱わず、空港カウンターはすべて扱います。"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='deadline'>対象を決める3つの数字</h2>\n<p>レシート1枚あたり最低<strong>15,000ウォン</strong>。購入日から<strong>3か月</strong>以内に韓国を出国。商品は<strong>未開封・未使用</strong>。税関が現物を確認できる必要があるからです。</p>\n<p>あとはこの3つの上に乗る計算です。20,000ウォンのレシートは<strong>1,000</strong>（支払額の5.0%）、100,000は<strong>7,000</strong>、1,000,000は<strong>75,000</strong>（7.5%）。出国日がずれれば、この数字はすべて無意味になります。</p>\n<p>損をしやすいのは3か月のルールです。レシートには書かれていないからです。9月20日に買って12月21日に飛べば、還付は消えています。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='order'>空港での順番と、それが動かせない理由</h2>\n<div class='table-wrap'><table class='data'>\n<caption>空港での免税還付、公表されている順番（VisitKorea、2026年12月15日確認）</caption>\n<thead><tr><th scope='col' class='num'>順</th><th scope='col'>すること</th><th scope='col'>なぜこの位置か</th></tr></thead>\n<tbody>\n<tr><td class='num'>1</td><td>チェックインして搭乗券を受け取る。<strong>手荷物は預けない</strong></td><td>税関が商品を見る必要がある</td></tr>\n<tr><td class='num'>2</td><td>商品とレシートを税関に示して輸出確認のスタンプ</td><td>スタンプがなければ還付なし</td></tr>\n<tr><td class='num'>3</td><td>超過手荷物カウンターで手荷物を預ける</td><td>ここで初めて荷物を手放せる</td></tr>\n<tr><td class='num'>4</td><td>パスポートとレシートで還付カウンターかKIOSKへ</td><td>保安検査後の現金、またはカード還付</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>手続きはターミナルごとに少し違いますが、順番は上記が公表値です。<strong>75,000ウォン</strong>以上の還付は、税関が現物を確認する対象になります。</p>\n<p>罠は1番目です。通常のチェックインカウンターで荷物を預けてしまうと、税関が見る前に荷物は壁の向こうへ行き、答えは「スタンプなし」になります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='downtown'>市内カウンターと、それでも省けない税関の手続き</h2>\n<p>市内の還付カウンターは1レシート<strong>6,000,000ウォン</strong>まで扱い、現金またはカード（Alipay・WeChat Payを含む）で還付します。空港の列は省けますが、税関の手続きは省けません。出国時に商品と還付用紙を税関に示す必要があります。</p>\n<p>その背後に2つの上限があります。店頭での即時還付は1取引<strong>1,000,000ウォン未満</strong>、1回の旅行で合計<strong>5,000,000ウォン</strong>まで。そして市内カウンターは自社の用紙しか扱わず、空港カウンターは全社を扱います。</p>\n{{FIGURE}}\n<p>だから6,000,000ウォンは「買い物の目標」ではなく「計画できる上限」です。それを超えると、還付カウンターは当てにできる場所ではなくなります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fallback'>カウンターが閉まっているとき：ポストと2か月後の入金</h2>\n<p>遅い便は、有人カウンターが閉まる時間と重なります。公表されている代替手段は、用紙に還付先を書いてターミナルの所定のポストに入れること。還付金は国際クレジットカード・Alipay・WeChat Payへ<strong>1〜2か月</strong>以内に戻ります。</p>\n<p>つまり還付は、帰国後に、自分で選んでいない通貨で、もう読まなくなった明細に現れます。23時の出発の正直な代償ですが、ゴミ箱よりはましです。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='not-eligible'>対象にならないもの</h2>\n<p>免税店での購入品、開封・使用済みの商品、税関が確認できないサービス（調理済み食品、マッサージ）、会社名義や代理購入。6か月以上の長期滞在者、韓国で所得がある人も対象外です。</p>\n<p>宿泊は例外的に対象です。提携ホテルの宿泊費は<strong>30泊</strong>まで還付対象で、出国は3か月以内という同じルールがかかります。</p>\n</section>",
+   "sources": [
+    [
+     "VisitKorea 免税還付の総合案内",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248765"
+    ],
+    [
+     "VisitKorea 免税店と免税還付",
+     "https://english1.visitkorea.or.kr/enu/SHP/SH_ENG_1_1.jsp"
+    ],
+    [
+     "韓国国税庁 英語サイト",
+     "https://www.nts.go.kr/english/main.do"
+    ],
+    [
+     "仁川国際空港 公式サイト",
+     "https://www.airport.kr/ap/en/index.do"
+    ]
+   ]
+  },
+  "ko": {
+   "short": "90일, 스탬프 하나, 순서 하나",
+   "kicker": "K-TripKit Blog · 결제·환급",
+   "h1": "환급에는 기한과 순서가 있다: 3개월, 세관 스탬프, 그다음 카운터",
+   "lead": "받을 권리가 있어도 91일째에는 0원입니다. 공항에서 탑승권 → 세관 스탬프 → 수하물 → 카운터 순서가 돈이 돌아오는지를 정합니다.",
+   "title": "한국 택스리펀드: 90일 기한과 공항에서의 순서",
+   "headline": "출국까지 3개월, 스탬프 하나, 짐을 맡긴 뒤 카운터",
+   "description": "구매일로부터 3개월 안에 출국해야 환급이 유효합니다. 공항 순서는 탑승권 → 수하물을 맡기지 않은 채 세관 확인 → 수하물 → 카운터. 한도와 순서를 2026년 12월 15일 기준으로 정리했습니다.",
+   "summary": [
+    "환급은 구매일로부터 3개월 안에 출국할 때만 유효합니다. 91일째 영수증은 종이에 뭐라 적혀 있든 0원입니다.",
+    "공항 순서는 정해져 있습니다. 탑승권을 받고, 수하물은 맡기지 않은 채 상품과 영수증을 세관에 보여 수출 확인 스탬프를 받고, 그다음 수하물, 마지막에 환급 카운터나 무인기.",
+    "카운터가 닫혔으면 스탬프 받은 용지를 지정 우체통에 넣습니다. 돈은 1~2개월 뒤 카드나 알리페이로 돌아오고, 그날 공항에서 받지는 못합니다."
+   ],
+   "keywords": [
+    "한국 택스리펀드 기한",
+    "택스리펀드 언제까지",
+    "인천공항 세관 스탬프 환급",
+    "환급 카운터 닫았을 때 우체통",
+    "한국 환급 3개월 출국"
+   ],
+   "cover_alt": "해질녘 출국장 환급 카운터, 세관 직원이 영수증에 스탬프를 찍고 옆에 캐리어가 열려 있고 위로 출발 안내판이 빛난다",
+   "figure_alt": "한국 택스리펀드의 세 시계를 일수로 나타낸 막대 차트: 구매 후 출국까지 90일, 출국 후 카드 환급 30~60일, 숙박 환급 상한 30박",
+   "figure_caption": "환급 한 건에 걸린 세 시계(일). 90일은 구매일부터 출국까지의 기한, 30~60일은 출국 뒤 카드로 돌아오는 기간, 30은 기한이 아니라 숙박 상한입니다. 2026년 12월 15일 확인.",
+   "figure": {
+    "unit": "일",
+    "bars": [
+     {
+      "label": "구매 후 출국까지",
+      "text": "90일",
+      "value": 90,
+      "note": "유일한 절대 기한",
+      "tone": "accent"
+     },
+     {
+      "label": "출국 후 카드 환급",
+      "text": "30~60일",
+      "value": 60,
+      "note": "카드·알리페이·위챗페이로"
+     },
+     {
+      "label": "숙박 환급 상한",
+      "text": "30박",
+      "value": 30,
+      "note": "기한이 아니라 박수"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "한국 택스리펀드는 언제까지 신청할 수 있나요?",
+     "3개월입니다. 산 물건을 구매일로부터 3개월 안에 한국에서 반출해야 하고, 환급은 나가는 길에 신청합니다(공항 카운터·무인기·우체통·모바일). 91일 전 영수증은 종이에 무엇이 적혀 있든 대상이 아닙니다."
+    ],
+    [
+     "환급 카운터보다 먼저 짐을 맡겨도 되나요?",
+     "세관이 물건을 봐야 하는 경우에는 안 됩니다. 공표된 순서는 짐을 맡기지 않고 탑승권을 받고, 상품과 영수증을 세관에 보여 수출 확인 스탬프를 받고, 초과 수하물 카운터에서 짐을 맡기고, 마지막에 환급 카운터나 무인기로 가는 것입니다. 앞의 두 단계를 바꾸면 스탬프가 거절됩니다."
+    ],
+    [
+     "환급 카운터가 닫혀 있으면 어떻게 하나요?",
+     "용지에 환급받을 정보를 적어 터미널의 지정 우체통에 넣습니다. 돈은 1~2개월 안에 국제 신용카드나 알리페이·위챗페이로 돌아옵니다. 비행기를 탄 뒤에 받는 유일한 방법입니다."
+    ],
+    [
+     "환급액은 업체마다 같은가요?",
+     "다릅니다. 환급표는 업체(글로벌택스프리·글로벌블루 등)마다 달라 같은 영수증도 몇천 원 차이가 납니다. 시내 카운터는 자기 회사 용지만 처리하고, 공항 카운터는 모두 처리합니다."
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='deadline'>자격을 정하는 숫자 세 개</h2>\n<p>영수증 한 장당 최소 <strong>15,000원</strong>. 구매일로부터 <strong>3개월</strong> 안에 한국을 떠날 것. 상품은 <strong>미개봉·미사용</strong>. 세관이 실물을 확인할 수 있어야 하기 때문입니다.</p>\n<p>나머지는 이 셋 위에 얹히는 계산입니다. 2만 원 영수증은 <strong>1,000원</strong>(낸 금액의 5.0%), 10만 원은 <strong>7,000원</strong>, 100만 원은 <strong>75,000원</strong>(7.5%)이 돌아옵니다. 출국 날짜가 어긋나면 이 숫자는 전부 의미가 없어집니다.</p>\n<p>돈을 잃는 쪽은 3개월 규칙입니다. 영수증에는 적혀 있지 않기 때문입니다. 9월 20일에 사고 12월 21일에 출국하면 환급은 사라져 있습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='order'>공항 순서, 그리고 바꿀 수 없는 이유</h2>\n<div class='table-wrap'><table class='data'>\n<caption>공항 택스리펀드, 공표된 순서 (VisitKorea, 2026년 12월 15일 확인)</caption>\n<thead><tr><th scope='col' class='num'>순서</th><th scope='col'>할 일</th><th scope='col'>왜 이 자리인가</th></tr></thead>\n<tbody>\n<tr><td class='num'>1</td><td>체크인해서 탑승권만 받기. <strong>수하물은 맡기지 않음</strong></td><td>세관이 물건을 봐야 한다</td></tr>\n<tr><td class='num'>2</td><td>상품과 영수증을 세관에 보여 수출 확인 스탬프</td><td>스탬프가 없으면 환급도 없다</td></tr>\n<tr><td class='num'>3</td><td>초과 수하물 카운터에서 짐 맡기기</td><td>이때 처음 짐을 놓을 수 있다</td></tr>\n<tr><td class='num'>4</td><td>여권과 영수증으로 환급 카운터나 무인기</td><td>보안검색 후 현금, 또는 카드 환급</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>터미널마다 절차가 조금씩 다르지만 순서는 위가 공표값입니다. <strong>75,000원</strong> 이상 환급은 세관이 실물을 확인하는 대상입니다.</p>\n<p>함정은 1번입니다. 일반 체크인 카운터에서 짐을 넘기면 세관이 보기 전에 짐이 벽 너머로 가고, 답은 \"스탬프 없음\"이 됩니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='downtown'>시내 카운터, 그래도 생략되지 않는 세관 절차</h2>\n<p>시내 환급 카운터는 영수증 한 장 <strong>6,000,000원</strong>까지 처리하고 현금이나 카드(알리페이·위챗페이 포함)로 돌려줍니다. 공항 줄은 줄여 주지만 세관 절차는 줄여 주지 않습니다. 출국할 때 상품과 환급 용지를 세관에 보여야 합니다.</p>\n<p>그 뒤에 한도가 둘 있습니다. 매장 즉시환급은 1회 결제 <strong>100만 원 미만</strong>, 한 여행 합계 <strong>500만 원</strong>까지. 그리고 시내 카운터는 자기 회사 용지만, 공항 카운터는 모든 회사 용지를 처리합니다.</p>\n{{FIGURE}}\n<p>그래서 600만 원은 \"쇼핑 목표\"가 아니라 \"계획할 수 있는 상한\"입니다. 그 위로는 환급 카운터를 믿을 수 있는 곳으로 세워 두기 어렵습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fallback'>카운터가 닫혔을 때: 우체통과 두 달 뒤 입금</h2>\n<p>늦은 비행은 사람이 있는 카운터가 닫히는 시간과 겹칩니다. 공표된 대안은 용지에 환급 정보를 적어 터미널의 지정 우체통에 넣는 것입니다. 돈은 국제 신용카드나 알리페이·위챗페이로 <strong>1~2개월</strong> 안에 들어옵니다.</p>\n<p>즉 환급금은 귀국한 뒤, 내가 고르지 않은 통화로, 더는 읽지 않는 명세서에 나타납니다. 밤 11시 출국의 정직한 대가이고, 그래도 쓰레기통보다는 낫습니다.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='not-eligible'>대상이 되지 않는 것</h2>\n<p>면세점에서 산 물건, 개봉·사용한 상품, 세관이 확인할 수 없는 서비스(조리된 음식, 마사지), 회사 이름이나 대리 구매. 6개월 이상 장기 체류자와 한국에서 소득이 있는 사람도 대상이 아닙니다.</p>\n<p>숙박은 예외로 됩니다. 제휴 호텔의 숙박비는 <strong>30박</strong>까지 환급 대상이고, 출국은 3개월 안이라는 같은 규칙이 붙습니다.</p>\n</section>",
+   "sources": [
+    [
+     "VisitKorea 택스리펀드 종합 안내",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248765"
+    ],
+    [
+     "VisitKorea 면세점과 택스리펀드",
+     "https://english1.visitkorea.or.kr/enu/SHP/SH_ENG_1_1.jsp"
+    ],
+    [
+     "국세청 영문 사이트",
+     "https://www.nts.go.kr/english/main.do"
+    ],
+    [
+     "인천국제공항 공식 사이트",
+     "https://www.airport.kr/ap/en/index.do"
+    ]
+   ]
+  },
+  "es": {
+   "short": "90 días, un sello, un orden",
+   "kicker": "K-TripKit Blog · Dinero y devoluciones",
+   "h1": "La devolución de IVA tiene plazo y orden: tres meses, un sello de aduana y luego el mostrador",
+   "lead": "Una devolución a la que tienes derecho vale cero el día 91. En el aeropuerto, la secuencia — tarjeta de embarque, sello de aduana, maleta, mostrador — decide si el dinero vuelve.",
+   "title": "Devolución de IVA en Corea: el plazo de 90 días y el orden en el aeropuerto",
+   "headline": "Tres meses para salir, un sello y el mostrador después de facturar",
+   "description": "Hay que salir de Corea dentro de los tres meses siguientes a la compra. En el aeropuerto: tarjeta de embarque, maleta sin facturar, aduana con los productos, maleta y mostrador. Revisado el 15 de diciembre de 2026.",
+   "summary": [
+    "La devolución solo vale si sales de Corea dentro de los tres meses siguientes a la fecha de compra: el día 91 no vale nada, diga lo que diga el recibo.",
+    "En el aeropuerto el orden es fijo: tarjeta de embarque primero, maleta sin facturar, productos y recibos a la aduana para el sello de exportación, después la maleta y después el mostrador o el kiosco.",
+    "Si el mostrador está cerrado, el comprobante sellado va al buzón y el dinero llega a tu tarjeta o a Alipay uno o dos meses después, no ese día en el aeropuerto."
+   ],
+   "keywords": [
+    "plazo devolución iva corea",
+    "cuánto tiempo tengo para el tax refund corea",
+    "sello aduana tax refund incheon",
+    "tax refund mostrador cerrado buzón",
+    "devolución iva corea 3 meses"
+   ],
+   "cover_alt": "Mostrador de devoluciones en la sala de embarque a la hora dorada: un agente de aduanas sella un recibo, una maleta abierta junto al escritorio y el panel de salidas encendido arriba",
+   "figure_alt": "Gráfico de barras con los tres relojes de una devolución coreana en días: salir del país en 90 días, abono en tarjeta 30 a 60 días después de salir, alojamiento hasta 30 noches",
+   "figure_caption": "Los tres relojes de una devolución, en días. Los 90 corren desde la compra; los 30–60 desde la salida; el 30 es el tope de noches de alojamiento, no un plazo. Revisado el 15 de diciembre de 2026.",
+   "figure": {
+    "unit": "días",
+    "bars": [
+     {
+      "label": "Salir de Corea tras comprar",
+      "text": "90 días",
+      "value": 90,
+      "note": "el único plazo duro",
+      "tone": "accent"
+     },
+     {
+      "label": "Abono en tarjeta tras salir",
+      "text": "30–60 días",
+      "value": 60,
+      "note": "tarjeta, Alipay o WeChat Pay"
+     },
+     {
+      "label": "Tope de alojamiento",
+      "text": "30 noches",
+      "value": 30,
+      "note": "no es un plazo"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "¿Cuánto tiempo tengo para pedir la devolución de IVA en Corea?",
+     "Tres meses. La compra debe salir de Corea dentro de los tres meses siguientes a la fecha de compra, y la devolución se pide a la salida: mostrador, kiosco, buzón o móvil. Un recibo de hace 91 días ya no es reembolsable, diga lo que diga el papel."
+    ],
+    [
+     "¿Puedo facturar la maleta antes del mostrador de devoluciones?",
+     "No si la aduana tiene que ver los productos. El orden publicado es: tarjeta de embarque sin facturar la maleta, mostrar productos y recibos a la aduana para el sello de exportación, facturar en el mostrador de equipaje especial y luego ir al mostrador o kiosco. Si inviertes los dos primeros pasos, el sello se rechaza."
+    ],
+    [
+     "¿Y si el mostrador está cerrado?",
+     "Escribe los datos de la devolución en el comprobante y deposítalo en el buzón indicado de la terminal. El dinero vuelve a tu tarjeta internacional, Alipay o WeChat Pay en uno o dos meses, y es la única opción que te paga después de volar."
+    ],
+    [
+     "¿La devolución es igual con cualquier operador?",
+     "No. Las tablas cambian entre operadores (Global Tax Free, Global Blue y otros) en unos miles de wones por el mismo recibo, y un mostrador del centro solo reembolsa comprobantes de su propia empresa. Los del aeropuerto aceptan todos."
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='deadline'>Tres números deciden la elegibilidad</h2>\n<p><strong>15.000 wones</strong> por recibo, como mínimo. <strong>Tres meses</strong> desde la compra hasta el día en que sales de Corea. Productos <strong>nuevos, sin abrir y sin usar</strong>, porque la aduana tiene que poder ver lo que mira.</p>\n<p>Todo lo demás es aritmética encima de esos tres. Un recibo de 20.000 wones devuelve <strong>1.000</strong> (el 5,0% de lo pagado); 100.000 devuelve <strong>7.000</strong>; 1.000.000 devuelve <strong>75.000</strong> (el 7,5%). Nada de eso importa si la fecha de salida está mal.</p>\n<p>La regla de los tres meses es la que hace perder dinero, porque no aparece en el recibo. Compra el 20 de septiembre, vuela el 21 de diciembre y la devolución ya no existe.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='order'>El orden en el aeropuerto, y por qué no se negocia</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Devolución en el aeropuerto, en el orden publicado (VisitKorea, revisado el 15 de diciembre de 2026)</caption>\n<thead><tr><th scope='col' class='num'>Paso</th><th scope='col'>Qué haces</th><th scope='col'>Por qué ahí</th></tr></thead>\n<tbody>\n<tr><td class='num'>1</td><td>Facturar y coger la tarjeta de embarque <strong>sin entregar la maleta</strong></td><td>La aduana debe ver los productos</td></tr>\n<tr><td class='num'>2</td><td>Mostrar productos y recibos a la aduana para el sello de exportación</td><td>Sin sello no hay devolución</td></tr>\n<tr><td class='num'>3</td><td>Facturar la maleta en el mostrador de equipaje especial</td><td>Solo ahora puede irse la maleta</td></tr>\n<tr><td class='num'>4</td><td>Mostrador o kiosco con pasaporte y recibos</td><td>Efectivo tras el control, o abono en tarjeta</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>El procedimiento varía algo según la terminal; el orden es el publicado. Las devoluciones de <strong>75.000 wones</strong> o más son las que la aduana quiere ver con los productos.</p>\n<p>La trampa está en el paso 1. Si entregas la maleta en el mostrador normal, cruza el muro antes de que la aduana la vea, y la respuesta pasa a ser «sin sello».</p>\n</section>\n\n<section class='section prose'>\n<h2 id='downtown'>El mostrador del centro y el paso de aduana que no se salta</h2>\n<p>Un mostrador de devoluciones en el centro acepta recibos de hasta <strong>6.000.000 wones</strong> por recibo y paga en efectivo o a una tarjeta, incluidos Alipay y WeChat Pay. Ahorra la cola del aeropuerto, no el trámite de aduana: sigues presentando los productos y el comprobante al salir.</p>\n<p>Detrás hay dos límites. La devolución inmediata en la tienda —el descuento en caja— aplica a una transacción <strong>inferior a 1.000.000 wones</strong>, hasta <strong>5.000.000</strong> en un mismo viaje. Y un mostrador del centro solo tramita comprobantes de su propia empresa, mientras que los del aeropuerto aceptan todos.</p>\n{{FIGURE}}\n<p>Por eso 6.000.000 wones es el techo práctico para planificar, no un objetivo de compra: por encima, el mostrador deja de ser un sitio con el que contar.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fallback'>Cuando el mostrador está cerrado: el buzón y el abono a dos meses</h2>\n<p>Los vuelos tardíos coinciden justo con el cierre del mostrador atendido. La alternativa publicada es escribir los datos en el comprobante y depositarlo en el buzón de la terminal; el dinero vuelve a tu tarjeta internacional, Alipay o WeChat Pay en <strong>uno o dos meses</strong>.</p>\n<p>Así que la devolución puede llegar cuando ya estás en casa, en una moneda que no elegiste y en un extracto que has dejado de leer. Es el coste honesto de salir a las 23:00, y aun así mejor que la papelera.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='not-eligible'>Lo que nunca vale</h2>\n<p>Compras en duty free, productos ya abiertos o usados, servicios que la aduana no puede ver (comida cocinada, un masaje) y todo lo comprado a nombre de una empresa o por un intermediario. Las estancias largas —seis meses o más— quedan fuera, igual que quien tiene ingresos en Corea.</p>\n<p>El alojamiento es el único servicio que entra: las habitaciones de hoteles participantes se devuelven hasta <strong>30 noches</strong>, con la misma regla de salir en tres meses.</p>\n</section>",
+   "sources": [
+    [
+     "VisitKorea — guía completa de devolución de IVA",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248765"
+    ],
+    [
+     "VisitKorea — duty free y devoluciones",
+     "https://english1.visitkorea.or.kr/enu/SHP/SH_ENG_1_1.jsp"
+    ],
+    [
+     "Servicio Nacional de Impuestos — sitio en inglés",
+     "https://www.nts.go.kr/english/main.do"
+    ],
+    [
+     "Incheon Airport — sitio oficial",
+     "https://www.airport.kr/ap/en/index.do"
+    ]
+   ]
+  },
+  "id": {
+   "short": "90 hari, satu stempel, satu urutan",
+   "kicker": "K-TripKit Blog · Uang & pengembalian pajak",
+   "h1": "Pengembalian pajak punya tenggat dan urutan: tiga bulan, satu stempel bea cukai, lalu loket",
+   "lead": "Hak pengembalian jadi nol pada hari ke-91. Di bandara, urutan — boarding pass, stempel bea cukai, koper, loket — menentukan apakah uangnya kembali.",
+   "title": "Pengembalian pajak Korea: tenggat 90 hari dan urutan di bandara",
+   "headline": "Tiga bulan untuk keluar, satu stempel, dan loket setelah koper",
+   "description": "Harus keluar dari Korea dalam tiga bulan sejak pembelian. Di bandara: boarding pass dulu, koper belum masuk bagasi, barang dan struk ke bea cukai, lalu koper, lalu loket. Dicek 15 Desember 2026.",
+   "summary": [
+    "Pengembalian hanya sah kalau Anda keluar dari Korea dalam tiga bulan sejak tanggal pembelian — hari ke-91 bernilai nol, apa pun isi struknya.",
+    "Urutan di bandara tetap: boarding pass dulu, koper belum diserahkan, barang dan struk ditunjukkan ke bea cukai untuk stempel ekspor, baru koper, lalu loket atau kios.",
+    "Kalau loket tutup, bukti berstempel dimasukkan ke kotak pos yang ditentukan dan uangnya masuk ke kartu atau Alipay satu sampai dua bulan kemudian — bukan hari itu di bandara."
+   ],
+   "keywords": [
+    "tenggat pengembalian pajak korea",
+    "berapa lama tax refund korea",
+    "stempel bea cukai tax refund incheon",
+    "loket tax refund tutup kotak pos",
+    "pengembalian pajak korea 3 bulan"
+   ],
+   "cover_alt": "Loket pengembalian di ruang keberangkatan saat senja: petugas bea cukai memberi stempel pada struk, koper terbuka di samping meja, papan keberangkatan menyala di atas",
+   "figure_alt": "Grafik batang tiga jam dalam satu pengembalian pajak Korea, dalam hari: keluar Korea dalam 90 hari, dana kartu 30 sampai 60 hari setelah keluar, akomodasi maksimal 30 malam",
+   "figure_caption": "Tiga jam dalam satu pengembalian, dalam hari. Angka 90 dihitung dari tanggal pembelian; 30–60 dari keberangkatan; 30 adalah batas malam akomodasi, bukan tenggat. Dicek 15 Desember 2026.",
+   "figure": {
+    "unit": "hari",
+    "bars": [
+     {
+      "label": "Keluar Korea setelah beli",
+      "text": "90 hari",
+      "value": 90,
+      "note": "satu-satunya tenggat keras",
+      "tone": "accent"
+     },
+     {
+      "label": "Dana kartu setelah keluar",
+      "text": "30–60 hari",
+      "value": 60,
+      "note": "kartu, Alipay, atau WeChat Pay"
+     },
+     {
+      "label": "Batas akomodasi",
+      "text": "30 malam",
+      "value": 30,
+      "note": "bukan tenggat"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Berapa lama saya bisa mengajukan pengembalian pajak di Korea?",
+     "Tiga bulan. Barang harus keluar dari Korea dalam tiga bulan sejak tanggal pembelian, dan pengembalian diajukan saat keluar: loket bandara, kios, kotak pos, atau aplikasi. Struk berusia 91 hari tidak lagi bisa dikembalikan, apa pun yang tertulis di kertasnya."
+    ],
+    [
+     "Bolehkah koper masuk bagasi sebelum ke loket pengembalian?",
+     "Tidak, kalau bea cukai perlu melihat barangnya. Urutan resminya: ambil boarding pass tanpa menyerahkan koper, tunjukkan barang dan struk ke bea cukai untuk stempel ekspor, serahkan koper di loket bagasi khusus, lalu ke loket atau kios. Tukar dua langkah pertama dan stempelnya ditolak."
+    ],
+    [
+     "Bagaimana kalau loket pengembalian tutup?",
+     "Tulis data pengembalian di bukti dan masukkan ke kotak pos yang ditentukan di terminal. Uangnya kembali ke kartu kredit internasional, Alipay, atau WeChat Pay dalam satu sampai dua bulan, dan itu satu-satunya cara yang membayar Anda setelah terbang."
+    ],
+    [
+     "Apakah nilainya sama di semua operator?",
+     "Tidak. Tabel pengembalian berbeda antar operator (Global Tax Free, Global Blue, dan lain-lain) beberapa ribu won untuk struk yang sama, dan loket di kota hanya memproses bukti perusahaannya sendiri. Loket bandara menerima semuanya."
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='deadline'>Tiga angka penentu kelayakan</h2>\n<p><strong>15.000 won</strong> per struk, minimal. <strong>Tiga bulan</strong> sejak tanggal pembelian sampai hari Anda keluar dari Korea. Barang <strong>baru, belum dibuka, belum dipakai</strong>, karena bea cukai harus bisa melihat barangnya.</p>\n<p>Sisanya aritmetika di atas tiga angka itu. Struk 20.000 won mengembalikan <strong>1.000</strong> (5,0% dari yang dibayar); 100.000 mengembalikan <strong>7.000</strong>; 1.000.000 mengembalikan <strong>75.000</strong> (7,5%). Semuanya tidak berarti kalau tanggal keberangkatan salah.</p>\n<p>Aturan tiga bulan yang paling sering memakan uang, karena tidak tertulis di struk. Beli 20 September, terbang 21 Desember, pengembaliannya hilang.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='order'>Urutan di bandara, dan kenapa tidak bisa ditukar</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Pengembalian pajak di bandara, sesuai urutan resmi (VisitKorea, dicek 15 Desember 2026)</caption>\n<thead><tr><th scope='col' class='num'>Langkah</th><th scope='col'>Yang Anda lakukan</th><th scope='col'>Kenapa di situ</th></tr></thead>\n<tbody>\n<tr><td class='num'>1</td><td>Check-in dan ambil boarding pass — <strong>koper belum diserahkan</strong></td><td>Bea cukai perlu melihat barang</td></tr>\n<tr><td class='num'>2</td><td>Tunjukkan barang dan struk ke bea cukai untuk stempel ekspor</td><td>Tanpa stempel, tanpa pengembalian</td></tr>\n<tr><td class='num'>3</td><td>Serahkan koper di loket bagasi khusus</td><td>Baru sekarang koper boleh pergi</td></tr>\n<tr><td class='num'>4</td><td>Loket atau kios dengan paspor dan struk</td><td>Tunai setelah pemeriksaan, atau dana kartu</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Prosedurnya sedikit berbeda per terminal; urutan di atas yang resmi. Pengembalian <strong>75.000 won</strong> ke atas adalah yang barangnya diminta bea cukai.</p>\n<p>Jebakannya di langkah 1. Serahkan koper di loket check-in biasa dan koper sudah di balik dinding sebelum bea cukai melihatnya, lalu jawabannya menjadi \"tanpa stempel\".</p>\n</section>\n\n<section class='section prose'>\n<h2 id='downtown'>Loket di kota, dan langkah bea cukai yang tetap ada</h2>\n<p>Loket pengembalian di kota menerima struk sampai <strong>6.000.000 won</strong> per struk dan membayar tunai atau ke kartu, termasuk Alipay dan WeChat Pay. Antrean bandara hilang, prosedur bea cukai tidak: barang dan bukti tetap ditunjukkan saat keluar.</p>\n<p>Ada dua batas di belakangnya. Pengembalian langsung di toko — potongan di kasir — berlaku untuk satu transaksi <strong>di bawah 1.000.000 won</strong>, sampai <strong>5.000.000</strong> dalam satu perjalanan. Dan loket di kota hanya memproses bukti perusahaannya, sementara loket bandara menerima semua.</p>\n{{FIGURE}}\n<p>Karena itu 6.000.000 won adalah plafon untuk merencanakan, bukan target belanja: di atas itu loket bukan lagi tempat yang bisa diandalkan.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fallback'>Saat loket tutup: kotak pos dan dana dua bulan</h2>\n<p>Penerbangan larut malam justru bertemu jam tutup loket berpetugas. Jalan resminya: tulis data pengembalian di bukti, masukkan ke kotak pos yang ditentukan di terminal, lalu uangnya kembali ke kartu kredit internasional, Alipay, atau WeChat Pay dalam <strong>satu sampai dua bulan</strong>.</p>\n<p>Jadi dana bisa tiba setelah Anda di rumah, dalam mata uang yang tidak Anda pilih, di tagihan yang sudah tidak Anda baca. Itu biaya jujur dari keberangkatan pukul 23:00, dan tetap lebih baik daripada tempat sampah.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='not-eligible'>Yang tidak pernah berlaku</h2>\n<p>Belanja di toko bebas pajak, barang yang sudah dibuka atau dipakai, jasa yang tidak bisa dilihat bea cukai (makanan matang, pijat), dan pembelian atas nama perusahaan atau lewat perantara. Tinggal lama — enam bulan atau lebih — juga di luar skema, begitu pula orang yang berpenghasilan di Korea.</p>\n<p>Akomodasi satu-satunya jasa yang masuk: kamar hotel peserta bisa dikembalikan sampai <strong>30 malam</strong>, dengan aturan keluar dalam tiga bulan yang sama.</p>\n</section>",
+   "sources": [
+    [
+     "VisitKorea — panduan lengkap pengembalian pajak",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248765"
+    ],
+    [
+     "VisitKorea — bebas pajak dan pengembalian",
+     "https://english1.visitkorea.or.kr/enu/SHP/SH_ENG_1_1.jsp"
+    ],
+    [
+     "Layanan Pajak Nasional — situs bahasa Inggris",
+     "https://www.nts.go.kr/english/main.do"
+    ],
+    [
+     "Incheon Airport — situs resmi",
+     "https://www.airport.kr/ap/en/index.do"
+    ]
+   ]
+  },
+  "zh-tw": {
+   "short": "90天、一顆章、一個順序",
+   "kicker": "K-TripKit Blog · 付款・退稅",
+   "h1": "退稅有期限也有順序：三個月、一顆海關章，然後才是櫃檯",
+   "lead": "有權領的退稅，到第 91 天就是 0 元。在機場，登機證→海關蓋章→行李→櫃檯的順序，決定錢會不會回來。",
+   "title": "韓國退稅：90 天期限與機場的辦理順序",
+   "headline": "三個月內出境、蓋一顆章、託運行李之後才到櫃檯",
+   "description": "購買日起三個月內必須出境，退稅才有效。機場順序是登機證→行李先不託運、帶商品與收據給海關蓋章→託運→櫃檯或 KIOSK。上限與順序，2026 年 12 月 15 日確認。",
+   "summary": [
+    "退稅只在購買日起三個月內出境時有效。第 91 天的收據，紙上寫什麼都是 0 元。",
+    "機場順序固定：先拿登機證、行李不託運，帶商品與收據給海關蓋出口確認章，再託運行李，最後到退稅櫃檯或 KIOSK。",
+    "櫃檯關了就把蓋好章的單子投進指定郵筒，錢在一到兩個月後回到信用卡或支付寶——不是當天在機場拿到。"
+   ],
+   "keywords": [
+    "韓國退稅期限",
+    "韓國退稅 多久",
+    "仁川機場 海關蓋章 退稅",
+    "退稅櫃檯 關閉 郵筒",
+    "韓國退稅 三個月 出境"
+   ],
+   "cover_alt": "黃昏的出境大廳退稅櫃檯，海關人員在收據上蓋章，桌旁一只打開的行李箱，上方出境看板亮著",
+   "figure_alt": "韓國退稅的三個時鐘（以天計）長條圖：購買後 90 天內出境、出境後 30～60 天信用卡退款、住宿上限 30 晚",
+   "figure_caption": "一筆退稅裡的三個時鐘（天）。90 天從購買日起算，30～60 天從出境起算，30 是住宿上限的晚數、不是期限。2026 年 12 月 15 日確認。",
+   "figure": {
+    "unit": "天",
+    "bars": [
+     {
+      "label": "購買後出境",
+      "text": "90 天",
+      "value": 90,
+      "note": "唯一的硬期限",
+      "tone": "accent"
+     },
+     {
+      "label": "出境後信用卡退款",
+      "text": "30～60 天",
+      "value": 60,
+      "note": "信用卡、支付寶、微信支付"
+     },
+     {
+      "label": "住宿退稅上限",
+      "text": "30 晚",
+      "value": 30,
+      "note": "不是期限，是晚數"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "韓國退稅可以多久之內申請？",
+     "三個月。商品必須在購買日起三個月內帶出韓國，退稅在出境時辦理（機場櫃檯、KIOSK、郵筒、手機申請）。91 天前的收據，紙上寫什麼都不能退。"
+    ],
+    [
+     "可以先託運行李再去退稅櫃檯嗎？",
+     "海關需要看商品時不行。公開的順序是：不託運行李先拿登機證、帶商品與收據給海關蓋出口確認章、到超規行李櫃檯託運、最後去退稅櫃檯或 KIOSK。前兩步顛倒，章就會被拒絕。"
+    ],
+    [
+     "退稅櫃檯關了怎麼辦？",
+     "在單子上寫好退款資訊，投進航廈的指定郵筒。錢會在一到兩個月內退回國際信用卡、支付寶或微信支付，這也是上飛機之後唯一拿得到的方法。"
+    ],
+    [
+     "每家退稅公司的金額一樣嗎？",
+     "不一樣。退稅表依業者（Global Tax Free、Global Blue 等）而異，同一張收據可能差幾千韓元；市區櫃檯只收自家單據，機場櫃檯全部受理。"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='deadline'>三個數字決定資格</h2>\n<p>每張收據最低 <strong>15,000 韓元</strong>。購買日起 <strong>三個月</strong>內離開韓國。商品要<strong>全新、未開封、未使用</strong>，因為海關得看得到東西。</p>\n<p>其餘都是疊在這三個數字上的算術。20,000 韓元的收據退 <strong>1,000</strong>（付出去金額的 5.0%）；100,000 退 <strong>7,000</strong>；1,000,000 退 <strong>75,000</strong>（7.5%）。出境日期錯了，這些數字全部歸零。</p>\n<p>最容易虧錢的是三個月這條，因為它不會印在收據上。9 月 20 日買、12 月 21 日飛，退稅就已經消失。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='order'>機場的順序，為什麼不能換</h2>\n<div class='table-wrap'><table class='data'>\n<caption>機場退稅的公開順序（VisitKorea，2026 年 12 月 15 日確認）</caption>\n<thead><tr><th scope='col' class='num'>步驟</th><th scope='col'>做什麼</th><th scope='col'>為什麼在這個位置</th></tr></thead>\n<tbody>\n<tr><td class='num'>1</td><td>辦理登機、拿登機證，<strong>行李先不託運</strong></td><td>海關必須看到商品</td></tr>\n<tr><td class='num'>2</td><td>帶商品與收據給海關蓋出口確認章</td><td>沒有章就沒有退稅</td></tr>\n<tr><td class='num'>3</td><td>到超規行李櫃檯託運行李</td><td>这时候行李才能離開</td></tr>\n<tr><td class='num'>4</td><td>帶護照與收據到退稅櫃檯或 KIOSK</td><td>安檢後領現金，或退回卡片</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>各航廈流程略有不同，順序以上述公開版本為準。<strong>75,000 韓元</strong>以上的退稅，是海關會要求看商品的對象。</p>\n<p>陷阱在第一步。在一般報到櫃檯把行李交出去，行李就在海關看到之前進了牆後，櫃檯的答案只剩「沒有章」。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='downtown'>市區櫃檯，以及它省不掉的海關那一步</h2>\n<p>市區退稅櫃檯單張收據可到 <strong>6,000,000 韓元</strong>，可退現金或退回卡片（含支付寶、微信支付）。它省的是機場排隊，不是海關程序：出境時還是要帶商品與退稅單給海關。</p>\n<p>後面還有兩道上限。門市即時退稅——結帳時直接扣掉——單筆<strong>未滿 1,000,000 韓元</strong>，一趟旅程合計<strong>5,000,000 韓元</strong>。市區櫃檯只辦自家公司的單據，機場櫃檯則全部受理。</p>\n{{FIGURE}}\n<p>所以 6,000,000 韓元是「能規劃的上限」，不是購物目標：超過之後，退稅櫃檯就不再是能指望的地方。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fallback'>櫃檯關了：郵筒與兩個月後的入帳</h2>\n<p>晚班機剛好撞上人工櫃檯收工。公開的替代做法是把退款資訊寫在單子上，投進航廈的指定郵筒，錢會在<strong>一到兩個月</strong>內回到國際信用卡、支付寶或微信支付。</p>\n<p>也就是說，退稅可能在你回家之後、用你沒選的貨幣、出現在你已經不看的帳單上。這是 23:00 出發的誠實代價，仍然比丟進垃圾桶好。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='not-eligible'>永遠不符合的項目</h2>\n<p>免稅店買的東西、已開封或使用的商品、海關看不到的服務（熟食、按摩），以及用公司名義或透過代理購買。停留六個月以上的長期居留者、在韓國有所得的人也不在制度內。</p>\n<p>住宿是唯一適用的服務：合作飯店的房費可退到 <strong>30 晚</strong>，同樣要三個月內出境。</p>\n</section>",
+   "sources": [
+    [
+     "VisitKorea 退稅總覽",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248765"
+    ],
+    [
+     "VisitKorea 免稅店與退稅",
+     "https://english1.visitkorea.or.kr/enu/SHP/SH_ENG_1_1.jsp"
+    ],
+    [
+     "韓國國稅廳 英文網站",
+     "https://www.nts.go.kr/english/main.do"
+    ],
+    [
+     "仁川國際機場 官方網站",
+     "https://www.airport.kr/ap/en/index.do"
+    ]
+   ]
+  },
+  "zh-cn": {
+   "short": "90天、一颗章、一个顺序",
+   "kicker": "K-TripKit Blog · 支付·退税",
+   "h1": "退税有期限也有顺序：三个月、一颗海关章，然后才是柜台",
+   "lead": "有权领的退税，到第 91 天就是 0 元。在机场，登机牌→海关盖章→行李→柜台的顺序，决定钱会不会回来。",
+   "title": "韩国退税：90 天期限与机场的办理顺序",
+   "headline": "三个月内出境、盖一颗章、托运行李之后才到柜台",
+   "description": "购买日起三个月内必须出境，退税才有效。机场顺序是登机牌→行李先不托运、带商品与收据给海关盖章→托运→柜台或 KIOSK。上限与顺序，2026 年 12 月 15 日确认。",
+   "summary": [
+    "退税只在购买日起三个月内出境时有效。第 91 天的收据，纸上写什么都是 0 元。",
+    "机场顺序固定：先拿登机牌、行李不托运，带商品与收据给海关盖出口确认章，再托运行李，最后到退税柜台或 KIOSK。",
+    "柜台关了就把盖好章的单子投进指定邮筒，钱在一到两个月后回到信用卡或支付宝——不是当天在机场拿到。"
+   ],
+   "keywords": [
+    "韩国退税期限",
+    "韩国退税 多久",
+    "仁川机场 海关盖章 退税",
+    "退税柜台 关闭 邮筒",
+    "韩国退税 三个月 出境"
+   ],
+   "cover_alt": "黄昏的出境大厅退税柜台，海关人员在收据上盖章，桌旁一只打开的行李箱，上方出境看板亮着",
+   "figure_alt": "韩国退税的三个时钟（以天计）条形图：购买后 90 天内出境、出境后 30～60 天信用卡退款、住宿上限 30 晚",
+   "figure_caption": "一笔退税里的三个时钟（天）。90 天从购买日起算，30～60 天从出境起算，30 是住宿上限的晚数、不是期限。2026 年 12 月 15 日确认。",
+   "figure": {
+    "unit": "天",
+    "bars": [
+     {
+      "label": "购买后出境",
+      "text": "90 天",
+      "value": 90,
+      "note": "唯一的硬期限",
+      "tone": "accent"
+     },
+     {
+      "label": "出境后信用卡退款",
+      "text": "30～60 天",
+      "value": 60,
+      "note": "信用卡、支付宝、微信支付"
+     },
+     {
+      "label": "住宿退税上限",
+      "text": "30 晚",
+      "value": 30,
+      "note": "不是期限，是晚数"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "韩国退税可以多久之内申请？",
+     "三个月。商品必须在购买日起三个月内带出韩国，退税在出境时办理（机场柜台、KIOSK、邮筒、手机申请）。91 天前的收据，纸上写什么都不能退。"
+    ],
+    [
+     "可以先托运行李再去退税柜台吗？",
+     "海关需要看商品时不行。公开的顺序是：不托运行李先拿登机牌、带商品与收据给海关盖出口确认章、到超规行李柜台托运、最后去退税柜台或 KIOSK。前两步颠倒，章就会被拒绝。"
+    ],
+    [
+     "退税柜台关了怎么办？",
+     "在单子上写好退款信息，投进航站楼的指定邮筒。钱会在一到两个月内退回国际信用卡、支付宝或微信支付，这也是上飞机之后唯一拿得到的方法。"
+    ],
+    [
+     "每家退税公司的金额一样吗？",
+     "不一样。退税表依服务商（Global Tax Free、Global Blue 等）而异，同一张收据可能差几千韩元；市区柜台只收自家单据，机场柜台全部受理。"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='deadline'>三个数字决定资格</h2>\n<p>每张收据最低 <strong>15,000 韩元</strong>。购买日起 <strong>三个月</strong>内离开韩国。商品要<strong>全新、未开封、未使用</strong>，因为海关得看得到东西。</p>\n<p>其余都是叠在这三个数字上的算术。20,000 韩元的收据退 <strong>1,000</strong>（付出金额的 5.0%）；100,000 退 <strong>7,000</strong>；1,000,000 退 <strong>75,000</strong>（7.5%）。出境日期错了，这些数字全部归零。</p>\n<p>最容易亏钱的是三个月这条，因为它不会印在收据上。9 月 20 日买、12 月 21 日飞，退税就已经消失。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='order'>机场的顺序，为什么不能换</h2>\n<div class='table-wrap'><table class='data'>\n<caption>机场退税的公开顺序（VisitKorea，2026 年 12 月 15 日确认）</caption>\n<thead><tr><th scope='col' class='num'>步骤</th><th scope='col'>做什么</th><th scope='col'>为什么在这个位置</th></tr></thead>\n<tbody>\n<tr><td class='num'>1</td><td>办理登机、拿登机牌，<strong>行李先不托运</strong></td><td>海关必须看到商品</td></tr>\n<tr><td class='num'>2</td><td>带商品与收据给海关盖出口确认章</td><td>没有章就没有退税</td></tr>\n<tr><td class='num'>3</td><td>到超规行李柜台托运行李</td><td>这时行李才能离开</td></tr>\n<tr><td class='num'>4</td><td>带护照与收据到退税柜台或 KIOSK</td><td>安检后领现金，或退回卡片</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>各航站楼流程略有不同，顺序以上述公开版本为准。<strong>75,000 韩元</strong>以上的退税，是海关会要求看商品的对象。</p>\n<p>陷阱在第一步。在普通值机柜台把行李交出去，行李就在海关看到之前进了墙后，柜台的答案只剩“没有章”。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='downtown'>市区柜台，以及它省不掉的海关那一步</h2>\n<p>市区退税柜台单张收据可到 <strong>6,000,000 韩元</strong>，可退现金或退回卡片（含支付宝、微信支付）。它省的是机场排队，不是海关程序：出境时还是要带商品与退税单给海关。</p>\n<p>后面还有两道上限。门店即时退税——结账时直接扣掉——单笔<strong>不满 1,000,000 韩元</strong>，一趟行程合计<strong>5,000,000 韩元</strong>。市区柜台只办自家公司的单据，机场柜台则全部受理。</p>\n{{FIGURE}}\n<p>所以 6,000,000 韩元是“能规划的上限”，不是购物目标：超过之后，退税柜台就不再是能指望的地方。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fallback'>柜台关了：邮筒与两个月后的入账</h2>\n<p>晚班机刚好撞上人工柜台收工。公开的替代做法是把退款信息写在单子上，投进航站楼的指定邮筒，钱会在<strong>一到两个月</strong>内回到国际信用卡、支付宝或微信支付。</p>\n<p>也就是说，退税可能在你回家之后、用你没选的货币、出现在你已经不看的账单上。这是 23:00 出发的诚实代价，仍然比丢进垃圾桶好。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='not-eligible'>永远不符合的项目</h2>\n<p>免税店买的东西、已开封或使用的商品、海关看不到的服务（熟食、按摩），以及用公司名义或通过代理购买。停留六个月以上的长期居留者、在韩国有所得的人也不在制度内。</p>\n<p>住宿是唯一适用的服务：合作酒店的房费可退到 <strong>30 晚</strong>，同样要三个月内出境。</p>\n</section>",
+   "sources": [
+    [
+     "VisitKorea 退税总览",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248765"
+    ],
+    [
+     "VisitKorea 免税店与退税",
+     "https://english1.visitkorea.or.kr/enu/SHP/SH_ENG_1_1.jsp"
+    ],
+    [
+     "韩国国税厅 英文网站",
+     "https://www.nts.go.kr/english/main.do"
+    ],
+    [
+     "仁川国际机场 官方网站",
+     "https://www.airport.kr/ap/en/index.do"
+    ]
+   ]
+  }
+ }
+}
