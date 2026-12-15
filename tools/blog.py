@@ -471,7 +471,11 @@ def article_render(lang: str, post: dict, posts: list[dict]) -> dict:
     # that article, so the bookable link belongs at its end, before the FAQ.
     if slug == "myeongdong-vs-hongdae-where-to-stay-2026":
         body_html += booking.stay(lang)
+    # R85: the shows slot right under the 3-line answer on the ticket-drop post.
+    # Folded into toc_m so every other article keeps byte-for-byte what it had.
+    early_shows = booking.shows_early(lang) if slug == "korea-kpop-ticket-drop-kst-2026" else ""
     toc_m, toc_d = _toc(t["body"], copy["toc"], lang)
+    toc_m = early_shows + toc_m
     mins = read_minutes(t)
     cat = CATEGORIES[post["category"]][lang]
     body = f"""

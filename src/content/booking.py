@@ -59,6 +59,12 @@ LINKS = {
     # measured apart (Travelpayouts reports per sub_id).
     "arex_b": _tp("137", "4110", "arex_b",
                   "https://www.klook.com/en-US/activity/1163-airport-to-seoul-city-center-arex-train-incheon/"),
+    # R85 (R84 A package, wave 1): the same Seoul shows product as k2b on the
+    # four ticket-intent pages, moved up under the summary box. New sub_id so
+    # the early position is measured against the k2b strip at the foot of the
+    # K-POP hub (k2c is reserved by R61 and must not be reused).
+    "seoul_shows_k2d": _tp("137", "4110", "k2d",
+                           "https://www.klook.com/en-US/destination/c13-seoul/1-things-to-do/"),
 }
 
 # Not affiliate links: the seller (or operator) itself, and Korail.
@@ -673,6 +679,37 @@ def airport_early(lang: str) -> str:
     return (f'<div class="tldr-cta" aria-label="{e(c["label"])}">'
             f'{_btn(e(c["cta"]), LINKS["arex_b"])}'
             f'<p class="tldr-micro">{e(c["micro"])}</p>'
+            f'<p class="aff-note">{_disc(lang)}</p></div>')
+
+
+# ------------------------------------------------------- shows, early slot
+# R85 (R84 A package, wave 1): the shows link where the ticket decision is made
+# — the four ticket-intent pages, directly under the "In 3 lines" summary.
+# Button text is the k2b label on the K-POP hub unchanged; the micro line only
+# repeats what that hub's table already prints (card issued abroad, mobile
+# voucher). No new claim, no price. The disclosure is the page's existing
+# definitive sentence, so nothing new is asserted here either.
+SHOWS_EARLY = {
+    "ko": {"label": "서울 공연·투어", "micro": "Klook 예약 · 해외 카드 · 모바일 바우처"},
+    "en": {"label": "Seoul shows & tours",
+           "micro": "Booked on Klook · card issued abroad · mobile voucher"},
+    "ja": {"label": "ソウルの公演・ツアー", "micro": "Klook 予約 · 海外カード · モバイルバウチャー"},
+    "zh-cn": {"label": "首尔演出与行程", "micro": "Klook 预订 · 境外银行卡 · 电子凭证"},
+    "zh-tw": {"label": "首爾演出與行程", "micro": "Klook 預訂 · 境外信用卡 · 電子憑證"},
+    "es": {"label": "Espectáculos y tours en Seúl",
+           "micro": "Reserva en Klook · tarjeta extranjera · bono móvil"},
+    "id": {"label": "Pertunjukan & tur Seoul",
+           "micro": "Pesan di Klook · kartu luar negeri · voucher seluler"},
+}
+
+
+def shows_early(lang: str) -> str:
+    """R85: the shows link under the summary box on the ticket-intent pages."""
+    c = _c(lang)
+    b = SHOWS_EARLY.get(lang) or SHOWS_EARLY["en"]
+    return (f'<div class="tldr-cta" aria-label="{e(b["label"])}">'
+            f'{_btn(e(c["shows_cta_seoul"]), LINKS["seoul_shows_k2d"])}'
+            f'<p class="tldr-micro">{e(b["micro"])}</p>'
             f'<p class="aff-note">{_disc(lang)}</p></div>')
 
 

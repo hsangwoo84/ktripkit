@@ -761,7 +761,12 @@ def tool_page(C: dict, lang: str, slug: str) -> str:
     # R63: the early CTA under the summary box, airport transfer page only
     # (and, inside that builder, English only). Folded into the summary string
     # so every other tool page keeps byte-for-byte what it had.
-    early_cta = booking.airport_early(lang) if slug == "airport-transfer" else ""
+    # R85: the shows slot under the summary box on the two concert tools.
+    early_cta = ""
+    if slug == "airport-transfer":
+        early_cta = booking.airport_early(lang)
+    elif slug in ("ticketing-clock", "concert-venues"):
+        early_cta = booking.shows_early(lang)
     summary = tldr(C, t['summary']) + ("\n    " + early_cta if early_cta else "")
     i18n = {"lang": lang, "common": {"share": C["common"]["share"], "copy": C["common"]["copy"],
                                      "copied": C["common"]["copied"], "share_copied": C["common"]["share_copied"]},
@@ -824,6 +829,14 @@ def guide_page(C: dict, lang: str, slug: str) -> str:
         (tool_card(C, lang, s) if s in TOOLS else guide_card(C, lang, s))
         for s in GUIDE_TOOLS.get(slug, []))
     guide_body = g['body']
+    # R85: the shows slot right under the summary box, inside the header. This
+    # page had no affiliate link at all, so layout()'s first-part rule adds the
+    # [Ad] line under the lede in the same build.
+    guide_early = ""
+    if slug == "seoul-kpop-concert-survival":
+        # Folded onto the summary box so the other guides keep byte-for-byte
+        # what they had.
+        guide_early = "\n      " + booking.shows_early(lang)
     if slug == "money-payments-korea":
         guide_body = _insert_before_h2(guide_body, 5, booking.esim(lang))
     i18n = {"lang": lang, "common": {"share": C["common"]["share"], "copy": C["common"]["copy"],
@@ -836,7 +849,7 @@ def guide_page(C: dict, lang: str, slug: str) -> str:
       <p class="kicker">K-TripKit · {e(C['nav']['guides'])} · {read_minutes(g['body'])} {e(C['common']['min'])}</p>
       <h1>{e(g['h1'])}</h1>
       <p class="lede">{e(g['lede'])}</p>
-      {tldr(C, g['summary'])}
+      {tldr(C, g['summary'])}{guide_early}
     </header>
     <div class="prose article">
       {guide_body}
