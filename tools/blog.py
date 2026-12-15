@@ -24,6 +24,7 @@ from datetime import date
 from pathlib import Path
 
 from content.blogcopy import BLOG, CATEGORIES, CATEGORY_ORDER
+from content import affiliate
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src"
@@ -498,6 +499,7 @@ def article_render(lang: str, post: dict, posts: list[dict]) -> dict:
       </div>
     </div>
     {landing_card(lang, slug, cta)}
+    {affiliate_cta(lang, post["category"])}
     {related_html(lang, slug, post["category"], posts)}
     {sources_html(lang, t)}
     <p class="disclaimer">{e(L("disclaimer", lang))}</p>
@@ -534,6 +536,22 @@ def article_render(lang: str, post: dict, posts: list[dict]) -> dict:
             "langs": post_langs(post),
             "breadcrumb": [("home", path(lang, "/")), ("blog", path(lang, HUB_SUFFIX))],
             "article": {"title": t["h1"], "category": cat, "slug": slug}}
+
+
+def affiliate_cta(lang: str, category: str) -> str:
+    """Booking-partner cards at the foot of an article, picked by topic.
+
+    A concert-night post should not push an airport train before a Seoul tour
+    card, and a transit post should not lead with tours.
+    """
+    keys = {
+        "transit": ("arex", "esim"),
+        "kpop": ("seoul", "esim"),
+        "course": ("seoul", "esim"),
+        "food": ("seoul", "esim"),
+        "money": ("esim",),
+    }.get(category, ("esim", "arex"))
+    return affiliate.render(lang, keys, compact=True)
 
 
 def _home_label(lang: str) -> str:

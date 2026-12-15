@@ -39,6 +39,7 @@ from content.numbers_tool import NUM  # noqa: E402
 from content.slim import SLIM  # noqa: E402
 from content.trim import TRIM  # noqa: E402
 from content.kpop_hub import HUB  # noqa: E402
+from content import affiliate  # noqa: E402
 import data_kpop  # noqa: E402
 import widgets  # noqa: E402
 import blog  # noqa: E402
@@ -105,6 +106,14 @@ INDEXNOW_KEY_FILE = SRC / "indexnow.txt"
 TOOLS = data.ALL_TOOLS
 GUIDES = data.ALL_GUIDES
 CATEGORIES = data.CATEGORIES
+# Booking-partner cards per tool page (content/affiliate.py). Only the pages a
+# visitor reaches right before booking carry them, so the tools stay the subject.
+AFFILIATE_TOOLS = {
+    "airport-transfer": ("esim", "arex"),
+    "transit-card": ("arex",),
+    "concert-venues": ("seoul", "esim"),
+}
+
 TOOL_SCRIPT = {
     "ticketing-clock": "ticketing-clock.js",
     "concert-venues": "concert-venues.js",
@@ -735,6 +744,7 @@ def tool_page(C: dict, lang: str, slug: str) -> str:
     <h2>{e(C['common']['faq'])}</h2>
     {faq}
   </section>
+  {affiliate.render(lang, AFFILIATE_TOOLS[slug]) if slug in AFFILIATE_TOOLS else ''}
   {related_section(C, lang, t, slug)}
   {source_list(C, t['sources'], t.get('checked'))}
   <p class="disclaimer">{e(C['common']['disclaimer'])}</p>
@@ -1038,6 +1048,7 @@ def kpop_hub_page(C: dict, lang: str) -> str:
     <header class="kp-head"><h2>{e(k['ticket_h'])}</h2><p>{e(k['ticket_sub'])}</p></header>
     <ol class="steps kp-steps">{steps}</ol>
     <p class="tiny muted">{e(k['ticket_note'])}</p>
+    {affiliate.render(lang, ('seoul', 'esim'))}
   </section>
 
   <section class="kp-sec" id="popups">
