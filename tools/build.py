@@ -443,6 +443,8 @@ def layout(C: dict, lang: str, *, title: str, desc: str, body: str, suffix: str,
     script_tag = ""
     if script:
         script_tag = f'<script src="/assets/js/{script}?v={asset_v("js/" + script)}" defer></script>'
+    # R76: first-part affiliate label on every page that carries a disclosure.
+    body = affiliate.top_slot(body, lang, suffix)
     pwa = C["common"]["pwa"]
     return BASE_T.substitute(
         html_lang=m["html"], lang=lang, lang_short=m["short"], og_locale=m["og"], page=page,

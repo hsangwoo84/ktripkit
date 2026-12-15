@@ -12,6 +12,7 @@ tools/blog.py (article footer), so the markup stays in one place.
 from __future__ import annotations
 
 import html
+import re
 
 # campaign 541 = Airalo, 137 = Klook; sub_id marks the placement.
 LINKS = {
@@ -37,8 +38,10 @@ ICONS = {
 AFF = {
     "en": {
         "head": "Booking partners",
-        "note": ("Disclosure: this page contains affiliate links. If you book or buy through them, "
-                 "K-TripKit may earn a small commission at no extra cost to you."),
+        "note": ("[Ad] This page contains affiliate links. K-TripKit takes part in affiliate marketing and "
+                 "receives a commission from the seller for bookings or purchases made through these links. "
+                 "The price you pay does not change."),
+        "top": "[Ad] This page has affiliate links. K-TripKit receives a commission on bookings made through them.",
         "items": {
             "esim": {"name": "Korea eSIM", "line": "Install before you fly — data the moment you land.",
                      "cta": "See eSIM plans"},
@@ -50,8 +53,11 @@ AFF = {
     },
     "es": {
         "head": "Socios de reserva",
-        "note": ("Aviso: esta página incluye enlaces de afiliados. Si reservas o compras a través de ellos, "
-                 "K-TripKit puede recibir una pequeña comisión sin costo adicional para ti."),
+        "note": ("[Anuncio] Esta página contiene enlaces de afiliados. K-TripKit participa en marketing de "
+                 "afiliación y recibe una comisión del vendedor por las reservas o compras hechas a través de "
+                 "estos enlaces. El precio que pagas no cambia."),
+        "top": ("[Anuncio] Esta página contiene enlaces de afiliados: K-TripKit recibe una comisión por las "
+                "reservas hechas a través de ellos."),
         "items": {
             "esim": {"name": "eSIM Corea", "line": "Instálala antes de volar: internet desde que aterrizas.",
                      "cta": "Ver planes eSIM"},
@@ -63,8 +69,11 @@ AFF = {
     },
     "id": {
         "head": "Mitra pemesanan",
-        "note": ("Pengungkapan: halaman ini mengandung tautan afiliasi. Jika Anda memesan atau membeli melalui "
-                 "tautan kami, K-TripKit dapat memperoleh komisi kecil tanpa biaya tambahan bagi Anda."),
+        "note": ("[Iklan] Halaman ini berisi tautan afiliasi. K-TripKit mengikuti pemasaran afiliasi dan menerima "
+                 "komisi dari penjual atas pemesanan atau pembelian melalui tautan ini. Harga yang Anda bayar "
+                 "tidak berubah."),
+        "top": ("[Iklan] Halaman ini berisi tautan afiliasi: K-TripKit menerima komisi dari pemesanan melalui "
+                "tautan tersebut."),
         "items": {
             "esim": {"name": "eSIM Korea", "line": "Pasang sebelum terbang — internet langsung saat mendarat.",
                      "cta": "Lihat paket eSIM"},
@@ -76,8 +85,10 @@ AFF = {
     },
     "ja": {
         "head": "予約パートナー",
-        "note": ("開示：このページにはアフィリエイトリンクが含まれます。リンク経由で予約・購入された場合、"
-                 "K-TripKit は追加費用なしで少額の手数料を受け取ることがあります。"),
+        "note": ("［広告］このページにはアフィリエイトリンクが含まれます。K-TripKit はアフィリエイト"
+                 "マーケティングに参加しており、リンク経由の予約・購入について販売者から手数料を"
+                 "受け取ります。お客様の支払額は変わりません。"),
+        "top": "［広告］このページには、K-TripKit が手数料を受け取るアフィリエイトリンクがあります。",
         "items": {
             "esim": {"name": "韓国 eSIM", "line": "出発前に設定、到着した瞬間から通信できます。",
                      "cta": "eSIM プランを見る"},
@@ -89,8 +100,9 @@ AFF = {
     },
     "zh-tw": {
         "head": "預訂夥伴",
-        "note": ("揭露：本頁含有聯盟行銷連結。若您透過連結預訂或購買，K-TripKit 可能獲得小額佣金，"
-                 "您不需額外付費。"),
+        "note": ("【廣告】本頁含有聯盟行銷連結。K-TripKit 參與聯盟行銷，透過本頁連結完成的預訂或購買，"
+                 "將由銷售方向 K-TripKit 支付佣金。您的支付金額不變。"),
+        "top": "【廣告】本頁含有聯盟行銷連結，K-TripKit 會從中獲得佣金。",
         "items": {
             "esim": {"name": "韓國 eSIM", "line": "出發前先安裝，落地即可上網。", "cta": "查看 eSIM 方案"},
             "arex": {"name": "AREX 機場快線", "line": "仁川機場到首爾站 43 分鐘，手機票券。", "cta": "預訂 AREX"},
@@ -100,8 +112,9 @@ AFF = {
     },
     "zh-cn": {
         "head": "预订伙伴",
-        "note": ("披露：本页包含联盟营销链接。若您通过链接预订或购买，K-TripKit 可能获得小额佣金，"
-                 "您无需额外付费。"),
+        "note": ("【广告】本页含有联盟营销链接。K-TripKit 参与联盟营销，通过本页链接完成的预订或购买，"
+                 "将由销售方向 K-TripKit 支付佣金。您的支付金额不变。"),
+        "top": "【广告】本页含有联盟营销链接，K-TripKit 会从中获得佣金。",
         "items": {
             "esim": {"name": "韩国 eSIM", "line": "出发前安装，落地即可上网。", "cta": "查看 eSIM 套餐"},
             "arex": {"name": "AREX 机场快线", "line": "仁川机场到首尔站 43 分钟，手机票券。", "cta": "预订 AREX"},
@@ -111,8 +124,10 @@ AFF = {
     },
     "ko": {
         "head": "예약 파트너",
-        "note": ("고지: 이 페이지에는 제휴 링크가 포함되어 있습니다. 링크를 통해 예약·구매하시면 추가 비용 없이 "
-                 "K-TripKit이 소정의 수수료를 받을 수 있습니다."),
+        "note": ("[광고] 이 페이지에는 제휴 링크가 포함되어 있습니다. K-TripKit은 제휴 마케팅에 참여하며, "
+                 "링크를 통한 예약·구매에 대해 그 판매처로부터 수수료를 받습니다. "
+                 "예약·구매하시는 분이 내는 금액은 달라지지 않습니다."),
+        "top": "[광고] 이 글에는 K-TripKit이 수수료를 받는 제휴 링크가 있습니다.",
         "items": {
             "esim": {"name": "한국 eSIM", "line": "출발 전에 설치하고 도착 즉시 데이터를 쓰세요.",
                      "cta": "eSIM 요금 보기"},
@@ -127,6 +142,42 @@ AFF = {
 
 def e(text: str) -> str:
     return html.escape(text, quote=True)
+
+
+def note(lang: str) -> str:
+    """The disclosure line that sits with the links (§5-1 N)."""
+    return (AFF.get(lang) or AFF["en"])["note"]
+
+
+def note_top(lang: str) -> str:
+    """The first-part label (§5-1 T)."""
+    return (AFF.get(lang) or AFF["en"])["top"]
+
+
+_LEDE = re.compile(r'<p class="lede">.*?</p>', re.S)
+
+
+def top_slot(body: str, lang: str, suffix: str) -> str:
+    """Put the [Ad] first-part line at the top of any page that discloses.
+
+    The rule (FTC review guideline Ⅴ.6.다) asks for the label at the start of
+    the piece, not only next to the link, so every page carrying an affiliate
+    disclosure gets one line under its lede. Pages without a disclosure are
+    left alone: the line is only added where `aff-note` already exists.
+
+    The English airport-transfer page runs a CTA experiment (sub_id arex_b) in
+    the same header; adding a line above the button would move what is being
+    measured, so there the label goes at the end of the header instead.
+    """
+    if "aff-note" not in body or "aff-top" in body:
+        return body
+    line = f'<p class="aff-note aff-top">{e(note_top(lang))}</p>'
+    if lang == "en" and suffix == "/tools/airport-transfer/":
+        return body.replace("</header>", "  " + line + "\n  </header>", 1)
+    m = _LEDE.search(body)
+    if not m:
+        return body
+    return body[:m.end()] + "\n    " + line + body[m.end():]
 
 
 def render(lang: str, keys, compact: bool = False) -> str:
