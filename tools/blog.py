@@ -25,6 +25,7 @@ from pathlib import Path
 
 from content.blogcopy import BLOG, CATEGORIES, CATEGORY_ORDER
 from content import affiliate
+from content import booking
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src"
@@ -466,6 +467,10 @@ def article_render(lang: str, post: dict, posts: list[dict]) -> dict:
     cta = post.get("cta") or ["airport-transfer"]
     body_html = t["body"].replace("{{FIGURE}}", figure_block(t, lang)).replace(
         "{{CTA}}", inline_cta(lang, slug, cta))
+    # Where-to-stay posts close with the live-rate table: the decision is made in
+    # that article, so the bookable link belongs at its end, before the FAQ.
+    if slug == "myeongdong-vs-hongdae-where-to-stay-2026":
+        body_html += booking.stay(lang)
     toc_m, toc_d = _toc(t["body"], copy["toc"], lang)
     mins = read_minutes(t)
     cat = CATEGORIES[post["category"]][lang]

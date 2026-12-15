@@ -40,6 +40,7 @@ from content.slim import SLIM  # noqa: E402
 from content.trim import TRIM  # noqa: E402
 from content.kpop_hub import HUB  # noqa: E402
 from content import affiliate  # noqa: E402
+from content import booking  # noqa: E402
 from content.r9 import R9  # noqa: E402
 import data_kpop  # noqa: E402
 import widgets  # noqa: E402
@@ -110,12 +111,23 @@ CATEGORIES = data.CATEGORIES
 # Booking-partner cards per tool page (content/affiliate.py). Only the pages a
 # visitor reaches right before booking carry them, so the tools stay the subject.
 AFFILIATE_TOOLS = {
-    "airport-transfer": ("esim", "arex"),
-    "transit-card": ("arex",),
+    # airport-transfer and transit-card now carry the fuller booking blocks
+    # below (content/booking.py), so their cards are no longer repeated here.
     "concert-venues": ("seoul", "esim"),
     # The refund counter is at the airport and the shopper is already planning
     # the trip: the eSIM card is the one partner that fits before the flight.
     "tax-refund": ("esim",),
+}
+
+# Booking blocks above the "How to use" section, and the one-line strip that
+# sits just before the FAQ. Keyed by tool slug.
+BOOKING_TOP = {
+    "airport-transfer": (booking.airport,),
+    "ticketing-clock": (booking.shows_after,),
+}
+BOOKING_BEFORE_FAQ = {
+    "airport-transfer": (booking.esim_line,),
+    "transit-card": (booking.airport_line,),
 }
 
 TOOL_SCRIPT = {
@@ -665,6 +677,21 @@ def guides_index(C: dict, lang: str) -> str:
     return layout(C, lang, title=t["title"], desc=t["desc"], body=body, suffix="/guides/", page="guides", jsonld_objs=ld)
 
 
+def _insert_before_h2(body: str, index: int, block: str) -> str:
+    """Put a block just before the Nth <h2> (0-based), so a guide can carry a
+    booking table above one particular section without editing seven bodies."""
+    seen = -1
+    pos = 0
+    while True:
+        pos = body.find("<h2", pos)
+        if pos < 0:
+            return body + block
+        seen += 1
+        if seen == index:
+            return body[:pos] + block + "\n" + body[pos:]
+        pos += 3
+
+
 def courses_page(C: dict, lang: str) -> str:
     co = C["courses"]
     cards = "".join(course_card(C, lang, c) for c in data.COURSES)
@@ -703,6 +730,7 @@ def courses_page(C: dict, lang: str) -> str:
   </div>
   <div class="course-list" id="course-list">{cards}</div>
   <p class="empty-note" id="course-empty" hidden>{e(co['no_results'])}</p>
+  {booking.stay_line(lang)}
   <p class="tiny muted course-url-note">{e(co['saved'])}</p>
 </div>
 <script type="application/json" id="page-i18n">{json.dumps({"lang": lang, "common": {"share_copied": C["common"]["share_copied"]}, "ui": co}, ensure_ascii=False).replace('</', '<\\/')}</script>
@@ -726,6 +754,8 @@ def tool_page(C: dict, lang: str, slug: str) -> str:
     faq = "".join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in t["faq"])
     widget = widgets.build_widget(slug, C, lang)
     extra = widgets.numbers_tables(C) if slug == "korean-numbers" else ""
+    book_top = "".join(fn(lang) for fn in BOOKING_TOP.get(slug, ()))
+    book_faq = "".join(fn(lang) for fn in BOOKING_BEFORE_FAQ.get(slug, ()))
     i18n = {"lang": lang, "common": {"share": C["common"]["share"], "copy": C["common"]["copy"],
                                      "copied": C["common"]["copied"], "share_copied": C["common"]["share_copied"]},
             "ui": ui}
@@ -740,6 +770,7 @@ def tool_page(C: dict, lang: str, slug: str) -> str:
   </header>
   <div class="tool-slot">{widget}</div>
   {extra}
+  {book_top}
   <section class="prose">
     <h2>{e(C['common']['how_to'])}</h2>
     <ol class="steps">{how}</ol>
@@ -748,6 +779,7 @@ def tool_page(C: dict, lang: str, slug: str) -> str:
     <h2>{e(C['common']['faq'])}</h2>
     {faq}
   </section>
+  {book_faq}
   {affiliate.render(lang, AFFILIATE_TOOLS[slug]) if slug in AFFILIATE_TOOLS else ''}
   {related_section(C, lang, t, slug)}
   {source_list(C, t['sources'], t.get('checked'))}
@@ -784,6 +816,9 @@ def guide_page(C: dict, lang: str, slug: str) -> str:
     cta = "".join(
         (tool_card(C, lang, s) if s in TOOLS else guide_card(C, lang, s))
         for s in GUIDE_TOOLS.get(slug, []))
+    guide_body = g['body']
+    if slug == "money-payments-korea":
+        guide_body = _insert_before_h2(guide_body, 5, booking.esim(lang))
     i18n = {"lang": lang, "common": {"share": C["common"]["share"], "copy": C["common"]["copy"],
                                      "copied": C["common"]["copied"], "share_copied": C["common"]["share_copied"]}}
     body = f"""
@@ -797,7 +832,7 @@ def guide_page(C: dict, lang: str, slug: str) -> str:
       {tldr(C, g['summary'])}
     </header>
     <div class="prose article">
-      {g['body']}
+      {guide_body}
     </div>
     <div class="share-row">
       <button class="btn btn-ghost btn-sm" type="button" data-copy-url>{e(C['common']['share'])}</button>
@@ -1052,7 +1087,7 @@ def kpop_hub_page(C: dict, lang: str) -> str:
     <header class="kp-head"><h2>{e(k['ticket_h'])}</h2><p>{e(k['ticket_sub'])}</p></header>
     <ol class="steps kp-steps">{steps}</ol>
     <p class="tiny muted">{e(k['ticket_note'])}</p>
-    {affiliate.render(lang, ('seoul', 'esim'))}
+    {booking.shows(lang)}
   </section>
 
   <section class="kp-sec" id="popups">
