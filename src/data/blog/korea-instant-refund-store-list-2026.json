@@ -1,0 +1,727 @@
+{
+ "slug": "korea-instant-refund-store-list-2026",
+ "category": "money",
+ "publish": "2026-12-16",
+ "updated": "2026-12-16",
+ "order": 96,
+ "cta": [
+  "tax-refund",
+  "live-korea"
+ ],
+ "langs": {
+  "en": {
+   "short": "Sticker, passport, 15,000 won: which till refunds the tax",
+   "kicker": "K-TripKit Blog · Money & refunds",
+   "h1": "Which shops refund the tax at the till — and what to do when yours does not",
+   "lead": "In Korea the shopping decision happens at the counter, not at the airport. A shop with the Immediate Tax Refund sticker deducts the tax when you pay; a shop with a refund-operator logo hands you a voucher you still have to collect. The stickers, the ceilings and the five things that cancel a refund after you have paid.",
+   "title": "Instant tax refund in Korea: which shops do it at the till, and the limits",
+   "headline": "The sticker, the passport and the four counters",
+   "description": "How to tell an immediate-refund shop from a voucher shop, the 15,000-won minimum, the 1,000,000 per-receipt and 5,000,000 per-trip ceilings, and what cancels a refund after payment. Checked 16 Dec 2026.",
+   "summary": [
+    "A shop with an Immediate Tax Refund sticker deducts the tax at the till, so nothing is left to claim at the airport; a shop with a refund-operator logo gives you a voucher instead.",
+    "The minimum is 15,000 won per receipt, immediate refunds stop at 1,000,000 won per receipt, and every channel shares one 5,000,000-won ceiling per stay.",
+    "Opened or used goods, duty-free items, services and anything claimed after 3 months are outside the system, and a refund of 75,000 won or more needs customs to see the goods first."
+   ],
+   "keywords": [
+    "which stores do instant tax refund korea",
+    "immediate tax refund korea sticker",
+    "tax refund korea minimum 15000",
+    "tax refund voucher downtown counter korea",
+    "tax refund korea 1000000 limit"
+   ],
+   "cover_alt": "Warm illustration of a Korean cosmetics shop counter at night: a traveller handing a passport to a shop assistant, a small tax-free sticker on the glass, shelves of bottles glowing behind and a receipt on the counter",
+   "figure_alt": "Bar chart of the Korean tax refund by receipt amount: 20,000 won returns 1,000, 50,000 returns 3,000, 100,000 returns 7,000, 300,000 returns 19,000 and 1,000,000 returns 75,000 won",
+   "figure_caption": "Refund paid on a single receipt by amount, from Korea's stepped refund table: 5.0% at 20,000 won, 6.0% at 50,000, 7.0% at 100,000, 6.3% at 300,000 and 7.5% at 1,000,000. Checked 16 Dec 2026.",
+   "figure": {
+    "unit": "won",
+    "bars": [
+     {
+      "label": "20,000 spent",
+      "text": "1,000",
+      "value": 1000,
+      "note": "5.0%"
+     },
+     {
+      "label": "50,000 spent",
+      "text": "3,000",
+      "value": 3000,
+      "note": "6.0%"
+     },
+     {
+      "label": "100,000 spent",
+      "text": "7,000",
+      "value": 7000,
+      "note": "7.0%"
+     },
+     {
+      "label": "300,000 spent",
+      "text": "19,000",
+      "value": 19000,
+      "note": "6.3%"
+     },
+     {
+      "label": "1,000,000 spent",
+      "text": "75,000",
+      "value": 75000,
+      "note": "7.5%",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "How do I know if a Korean shop does immediate tax refund?",
+     "Look for the Tax Free / Immediate Tax Refund sticker by the till or the door. If the staff ask for your passport before taking payment, the sale will be rung up without tax; if they hand you a form with an operator logo instead, you have a voucher to claim later."
+    ],
+    [
+     "What is the minimum purchase for a tax refund in Korea?",
+     "15,000 won per receipt, on every channel — at the till, at a downtown counter and at the airport. A 12,000-won receipt gets nothing back even if the shop has the sticker."
+    ],
+    [
+     "Can I get an immediate refund on a 1.5 million won purchase?",
+     "No. Immediate refunds stop at 1,000,000 won per receipt, so the purchase has to be split into two receipts at the till, or it becomes a general refund with a voucher. The trip ceiling of 5,000,000 won applies to all of it."
+    ],
+    [
+     "Do I have to show the goods to customs?",
+     "Only when the refund is 75,000 won or more: then customs must see the goods and stamp the voucher before the counter pays. Below that the kiosk usually pays without that step."
+    ],
+    [
+     "Can I claim a refund on something I already used?",
+     "No. Opened or used items are excluded, as are services such as cooked food, duty-free goods and anything prohibited by law. The goods also have to leave Korea within 3 months of purchase."
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>The one-line answer: look at the till, not the airport</h2>\n<p>Korea has two refund systems and they fail in opposite directions. With <strong>immediate refund</strong> the shop deducts the tax when you pay, so the price on the shelf is the price — and there is nothing left to do at the airport. With the <strong>general refund</strong> you pay the full tax-inclusive price, receive a voucher, and have to claim it later at a downtown counter, an airport kiosk or a mailbox.</p>\n<p>Everything that goes wrong in a Korean shopping trip goes wrong at the first till: the shop's sticker says one thing, the card terminal does another, and the traveller finds out at Incheon with twenty minutes before boarding. So the question to answer in the shop is not \"is this cheaper than duty-free\" but <strong>\"did this receipt already give the tax back\"</strong>.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='labels'>Three labels that decide where you claim</h2>\n<p>A shop that handles the refund itself carries a <strong>Tax Free / Immediate Tax Refund</strong> sticker near the till or the door, and the staff will ask for your passport before they ring up the sale. The tax comes off the line, and the receipt shows the net amount.</p>\n<p>A shop that only issues the paperwork shows the logo of a refund operator — Global Blue, Global Tax Free, CubeRefund, eTAX FREE and a few others — and hands you a <strong>refund voucher</strong> with your passport number on it. That voucher is money you still have to collect.</p>\n<p>A shop that is simply <strong>duty free</strong> is a third thing: no tax was charged at all, so there is nothing to refund, and the goods are usually collected at the gate on the way out.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='channels'>Four counters, four ceilings</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Refund channels and their published limits, Korea (checked 16 Dec 2026)</caption>\n<thead><tr><th scope='col'>Channel</th><th scope='col'>Where</th><th scope='col' class='num'>Per receipt</th><th scope='col' class='num'>Per stay</th></tr></thead>\n<tbody>\n<tr><td>Immediate</td><td>At the shop till</td><td class='num'>under 1,000,000</td><td class='num'>5,000,000</td></tr>\n<tr><td>Downtown general</td><td>Staffed counter or kiosk in the city</td><td class='num'>6,000,000</td><td class='num'>5,000,000</td></tr>\n<tr><td>Airport general</td><td>Counter or kiosk after customs</td><td class='num'>—</td><td class='num'>5,000,000</td></tr>\n<tr><td>Mailbox</td><td>Post box at the departure hall</td><td class='num'>—</td><td class='num'>5,000,000</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Minimum is 15,000 won per receipt on every channel; goods must leave Korea within 3 months. VisitKorea's tax refund guide and the tax refund operator leaflet, checked 16 Dec 2026.</p>\n<p>Two numbers decide most arguments. The <strong>1,000,000 won</strong> ceiling on a single immediate-refund receipt means a 1.4 million won purchase has to be split into two receipts at the till, or it becomes a voucher. And the <strong>5,000,000 won</strong> trip ceiling is shared by all of it: once a group has refunded that much in total, the rest of the shopping is full price.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>What the table actually pays</h2>\n<p>The refund is not a flat percentage; it is a stepped table. Twenty thousand won returns <strong>5.0%</strong>, a hundred thousand returns <strong>7.0%</strong> — 7,000 won — and a million returns <strong>7.5%</strong>. That is why one 300,000 won receipt pays 19,000 and three 100,000 won receipts pay 21,000 — the ceiling and the steps pull in opposite directions.</p>\n{{FIGURE}}\n<p>Read it the other way when you are deciding where to buy: a 20,000 won item at the till gives back 1,000 won, which is five percent and worth having; a 12,000 won item gives back nothing at all, because the minimum is 15,000 per receipt.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fails'>What kills a refund after you have paid</h2>\n<p><strong>Opened or used goods.</strong> The rule is written plainly: items already opened or used before leaving the country do not qualify. A coat worn out of the shop is a coat you have used.</p>\n<p><strong>Anything customs cannot see.</strong> Services such as cooked food or a massage, and anything prohibited by law, are outside the system.</p>\n<p><strong>Duty-free goods.</strong> They were never taxed, so there is nothing to give back — this catches people who buy at the airport duty-free and then present the receipt at the refund desk.</p>\n<p><strong>Time.</strong> The goods must be taken out within <strong>3 months</strong> of purchase. A voucher found in a bag after a long trip is paper.</p>\n<p><strong>The wrong person.</strong> The passport must be a non-resident's: stays up to 6 months, or overseas Koreans who lived abroad 2 years or more and stay 3 months or less. Diplomats, US military personnel and anyone employed in Korea do not qualify, and neither does a purchase made under a company name or through an agent.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='counter'>At the till: three sentences and a passport</h2>\n<p>Show the passport with the card, before the payment is keyed in. \"Tax refund, please\" is enough; the staff will check the passport number against the eligibility screen, and the sale is rung up net.</p>\n<p>Then check the receipt before you leave the counter: the <strong>net amount</strong>, the shop's tax-refund number, and your name as it appears in the passport. A receipt printed without the passport number cannot be claimed later, and the fix requires going back to the same branch.</p>\n<p>The tax is not returned on the card in every shop, and the refund operators handle the amount differently — most give cash at a downtown counter, some credit the card. Ask at the till which one this branch does; the answer decides whether you need to keep the receipt in your wallet for the rest of the trip.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='when'>When the shop says it cannot settle</h2>\n<p>Small branches, pop-up stores and market stalls often cannot refund at the till at all. Then the receipt becomes a voucher: claim it at a downtown counter or unmanned kiosk before the flight, or at the airport after customs.</p>\n<p>One threshold matters at the airport. At <strong>75,000 won or more</strong> of refund, customs has to see the goods and stamp the paperwork before the counter will pay. Below that, the kiosk usually pays without a customs step. That is the reason a refund of 75,000 is not simply \"sixteen times a 5,000 refund\" — it adds a queue and a bag you cannot check in yet.</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "VisitKorea — Comprehensive tax refund guide",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=248765"
+    ],
+    [
+     "VisitKorea — Korean convenience stores, immediate refund at checkout",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1597173"
+    ],
+    [
+     "VisitKorea — Shopping in Korea, payments and tax refunds",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140734"
+    ],
+    [
+     "Korea Customs Service — traveller information",
+     "https://www.customs.go.kr/english/main.do"
+    ]
+   ]
+  },
+  "ja": {
+   "short": "ステッカーとパスポートと15,000ウォン",
+   "kicker": "K-TripKit ブログ · 支払い・還付",
+   "h1": "レジで税金を返す店の見分け方と、返せない店での対処",
+   "lead": "韓国では買い物の判断は空港ではなくレジで決まります。即時還付のステッカーがある店は支払い時に税金を引き、代行会社のロゴがある店はあとで申請する伝票を渡します。表示、上限、そして支払い後に還付が消える5つの理由。",
+   "title": "韓国の即時還付：レジで返す店の見分け方と上限",
+   "headline": "ステッカー、パスポート、4つの窓口",
+   "description": "即時還付の店と伝票の店の違い、1レシート15,000ウォンの最低額、100万／500万ウォンの上限、支払い後に還付が消える条件を2026年12月16日確認でまとめました。",
+   "summary": [
+    "即時還付のステッカーがある店はレジで税金を差し引くので空港でやることは残りません。代行会社のロゴがある店は、あとで申請する伝票を渡されます。",
+    "最低額は1レシート15,000ウォン、即時還付は1レシート100万ウォン未満まで、そしてどの経路も1滞在500万ウォンの上限を共有します。",
+    "開封・使用した商品、免税品、サービス、購入から3か月を過ぎたものは対象外で、75,000ウォン以上の還付は税関の確認が先に必要です。"
+   ],
+   "keywords": [
+    "韓国 即時還付 店 見分け方",
+    "韓国 タックスリファンド ステッカー",
+    "韓国 還付 最低 15000ウォン",
+    "韓国 還付伝票 市内カウンター",
+    "韓国 還付 100万ウォン 上限"
+   ],
+   "cover_alt": "夜の韓国の化粧品店カウンターの温かいイラスト。店員にパスポートを渡す旅行者、ガラスに貼られた小さな免税ステッカー、奥に光る商品棚、カウンターの上のレシート",
+   "figure_alt": "レシート金額別の韓国還付額の棒グラフ：2万ウォンで1,000、5万で3,000、10万で7,000、30万で19,000、100万で75,000ウォン",
+   "figure_caption": "1枚のレシートに対する還付額（韓国の段階還付表）：2万ウォンで5.0%、5万で6.0%、10万で7.0%、30万で6.3%、100万で7.5%。2026年12月16日確認。",
+   "figure": {
+    "unit": "ウォン",
+    "bars": [
+     {
+      "label": "2万ウォン",
+      "text": "1,000",
+      "value": 1000,
+      "note": "5.0%"
+     },
+     {
+      "label": "5万ウォン",
+      "text": "3,000",
+      "value": 3000,
+      "note": "6.0%"
+     },
+     {
+      "label": "10万ウォン",
+      "text": "7,000",
+      "value": 7000,
+      "note": "7.0%"
+     },
+     {
+      "label": "30万ウォン",
+      "text": "19,000",
+      "value": 19000,
+      "note": "6.3%"
+     },
+     {
+      "label": "100万ウォン",
+      "text": "75,000",
+      "value": 75000,
+      "note": "7.5%",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "韓国の店が即時還付かどうかはどう見分けますか？",
+     "レジや入口の Tax Free／即時還付のステッカーを見ます。支払い前にパスポートを求められたら税抜で会計され、代わりに代行会社のロゴ入り書類を渡されたら、あとで申請する伝票です。"
+    ],
+    [
+     "韓国の還付の最低購入額はいくらですか？",
+     "どの経路も1レシート15,000ウォンです。レジでも市内カウンターでも空港でも同じで、12,000ウォンのレシートはステッカーのある店でも還付されません。"
+    ],
+    [
+     "150万ウォンの買い物でも即時還付できますか？",
+     "できません。即時還付は1レシート100万ウォン未満までなので、レジで2枚に分けるか、伝票方式の一般還付になります。滞在全体500万ウォンの上限はその全体にかかります。"
+    ],
+    [
+     "商品を税関に見せる必要はありますか？",
+     "還付額が75,000ウォン以上の場合だけです。税関が商品を確認して伝票にスタンプを押してから窓口が支払います。それ未満はキオスクで税関手続きなしが普通です。"
+    ],
+    [
+     "使った商品でも還付できますか？",
+     "できません。開封・使用した商品、調理済み食品などのサービス、免税品、法律で禁止された品は対象外です。商品は購入から3か月以内に国外へ持ち出す必要があります。"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>結論：空港ではなくレジを見る</h2>\n<p>韓国の還付には2つの方式があり、失敗の仕方が正反対です。<strong>即時還付</strong>は支払うときに店が税金を差し引くので、棚の値段がそのまま支払額になり、空港でやることは残りません。<strong>一般還付</strong>は税金込みで払い、領収書（還付伝票）を受け取り、あとで市内の還付カウンター・空港のキオスク・郵便ポストで申請します。</p>\n<p>買い物で起きるトラブルは最初のレジで決まります。店のステッカーは即時還付と言っているのに端末の処理が違う、気づくのは仁川で搭乗20分前——という形です。だから店内で答えるべき問いは「免税店より安いか」ではなく<strong>「このレシートはもう税金を返しているか」</strong>です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='labels'>どこで申請するかを決める3つの表示</h2>\n<p>店が自分で還付する場合、レジや入口に<strong>Tax Free／即時還付（즉시환급）</strong>のステッカーがあり、会計前にパスポートを求められます。税金は明細から落ち、レシートには税抜の金額が出ます。</p>\n<p>書類だけを発行する店は、Global Blue、Global Tax Free、CubeRefund、eTAX FREE などの<strong>還付代行会社のロゴ</strong>を掲げ、パスポート番号入りの<strong>還付伝票</strong>を渡します。これはまだ受け取っていないお金です。</p>\n<p><strong>免税店</strong>はさらに別で、そもそも税金がかかっていないため還付するものがなく、商品は通常、出国ゲートで受け取ります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='channels'>4つの窓口と4つの上限</h2>\n<div class='table-wrap'><table class='data'>\n<caption>還付経路と公表されている上限、韓国（2026年12月16日確認）</caption>\n<thead><tr><th scope='col'>経路</th><th scope='col'>場所</th><th scope='col' class='num'>1レシート</th><th scope='col' class='num'>1滞在</th></tr></thead>\n<tbody>\n<tr><td>即時還付</td><td>店のレジ</td><td class='num'>100万未満</td><td class='num'>500万</td></tr>\n<tr><td>市内の一般還付</td><td>市内の有人カウンター・キオスク</td><td class='num'>600万</td><td class='num'>500万</td></tr>\n<tr><td>空港の一般還付</td><td>税関通過後のカウンター・キオスク</td><td class='num'>—</td><td class='num'>500万</td></tr>\n<tr><td>郵便ポスト</td><td>出発ロビーのポスト</td><td class='num'>—</td><td class='num'>500万</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>最低金額はどの経路も1レシート15,000ウォン、商品は3か月以内に国外へ持ち出す必要があります。VisitKoreaの還付案内と還付代行会社の案内（2026年12月16日確認）。</p>\n<p>議論を決める数字は2つ。<strong>100万ウォン</strong>の上限のため、140万ウォンの買い物はレジで2枚に分けるか、伝票方式に変わります。<strong>500万ウォン</strong>は滞在全体の上限で、ここに達すると残りの買い物は税込みのままです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>表が実際に返す額</h2>\n<p>還付は一律の率ではなく段階表です。2万ウォンで<strong>5.0%</strong>、10万ウォンで<strong>7.0%</strong>、100万ウォンで<strong>7.5%</strong>。だから30万ウォン1枚は19,000ウォン、10万ウォン3枚は21,000ウォンになります。上限と段階が逆向きに働くからです。</p>\n{{FIGURE}}\n<p>逆に読むと、2万ウォンの商品はレジで1,000ウォン戻り（5%）で持っておく価値があり、12,000ウォンでは1円も戻りません。1レシート15,000ウォン未満は対象外だからです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fails'>払ったあとに還付が消える5つの理由</h2>\n<p><strong>開封・使用した商品。</strong> 出国前に開けたり使ったりしたものは対象外と明記されています。着て帰るコートは「使用した」コートです。</p>\n<p><strong>税関が確認できないもの。</strong> 調理済み食品やマッサージなどのサービス、法律で禁止された品は制度の外です。</p>\n<p><strong>免税品。</strong> そもそも税がかかっていないので返すものがなく、空港免税店のレシートを還付窓口に出す誤りがこれです。</p>\n<p><strong>時間。</strong> 商品は購入から<strong>3か月以内</strong>に国外へ。長旅のあとカバンから出てきた伝票は紙です。</p>\n<p><strong>対象外の人。</strong> パスポートは非居住者である必要があり、滞在6か月以内、または海外在住2年以上・滞在3か月以内の在外韓国人が対象。外交官、米軍関係者、韓国で雇用されている人、法人名義・代理購入は対象外です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='counter'>レジで：パスポートと3つの確認</h2>\n<p>支払いを打ち込む前に、カードと一緒にパスポートを出します。「Tax refund, please」で通じ、係がパスポート番号を照合して税抜で会計します。</p>\n<p>その場でレシートを確認してください。<strong>税抜金額</strong>、店の還付番号、パスポートと同じ氏名。パスポート番号なしで印刷されたレシートはあとから申請できず、直すには同じ店に戻るしかありません。</p>\n<p>還付金が必ずカードに戻るわけではなく、代行会社によって扱いが違います。市内カウンターで現金が多いですが、カード払い戻しの店もあります。どちらかはレジで聞くのが確実で、答えによって旅行中レシートを持ち歩くかどうかが決まります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='when'>店が「処理できない」と言ったとき</h2>\n<p>小さな店、ポップアップ、市場の屋台はレジ還付ができないことがよくあります。その場合レシートは伝票になり、出発前に市内カウンターや無人キオスクで、または空港の税関通過後に申請します。</p>\n<p>空港で効く境目がひとつ。<strong>75,000ウォン以上</strong>の還付は、税関が商品を確認して書類にスタンプを押さないと窓口が支払いません。それ未満ならキオスクで税関手続きなしに受け取れるのが普通です。75,000ウォンの還付が「5,000ウォンの還付16回分」でないのは、列と、まだ預けられない荷物が増えるからです。</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "VisitKorea — 総合タックスリファンド案内",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=248765"
+    ],
+    [
+     "VisitKorea — 韓国コンビニ、レジでの即時還付",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1597173"
+    ],
+    [
+     "VisitKorea — 韓国での買い物、支払いと還付",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140734"
+    ],
+    [
+     "韓国関税庁 — 旅行者向け案内",
+     "https://www.customs.go.kr/english/main.do"
+    ]
+   ]
+  },
+  "zh-tw": {
+   "short": "貼紙、護照、15,000 韓元：哪個櫃檯退稅",
+   "kicker": "K-TripKit 部落格 · 付款與退稅",
+   "h1": "在收銀台直接退稅的店家，以及不能退時該怎麼辦",
+   "lead": "在韓國，購物的判斷發生在櫃檯而不是機場。貼有即時退稅貼紙的店在結帳時扣掉稅金；貼著退稅代理公司標誌的店給你一張之後還要申請的退稅單。標示、上限，以及付款後讓退稅失效的五件事。",
+   "title": "韓國即時退稅：哪些店在收銀台退，以及各項上限",
+   "headline": "貼紙、護照與四個櫃檯",
+   "description": "即時退稅店與退稅單店的差別、每張收據 15,000 韓元的最低額、100 萬／500 萬韓元上限，以及付款後退稅失效的條件，2026 年 12 月 16 日確認。",
+   "summary": [
+    "貼有即時退稅貼紙的店會在收銀台扣掉稅金，機場什麼都不用做；貼有退稅代理公司標誌的店則是給你一張之後才申請的退稅單。",
+    "最低金額是每張收據 15,000 韓元，即時退稅每張收據未滿 100 萬韓元，而所有管道共用每次停留 500 萬韓元的上限。",
+    "已開封或使用的商品、免稅品、服務，以及超過 3 個月的購買都在制度外；退稅額達 75,000 韓元以上時要先經海關查看商品。"
+   ],
+   "keywords": [
+    "韓國 即時退稅 哪些店",
+    "韓國 退稅 貼紙 辨識",
+    "韓國 退稅 最低 15000 韓元",
+    "韓國 退稅單 市區櫃檯",
+    "韓國 退稅 100 萬韓元 上限"
+   ],
+   "cover_alt": "夜晚韓國化妝品店櫃檯的溫暖插畫：旅客把護照遞給店員，玻璃上貼著小小的免稅貼紙，後方貨架發亮，櫃檯上放著收據",
+   "figure_alt": "依收據金額的韓國退稅額長條圖：2 萬韓元退 1,000、5 萬退 3,000、10 萬退 7,000、30 萬退 19,000、100 萬退 75,000 韓元",
+   "figure_caption": "單張收據的退稅額，韓國級距退稅表：2 萬韓元 5.0%、5 萬 6.0%、10 萬 7.0%、30 萬 6.3%、100 萬 7.5%。2026 年 12 月 16 日確認。",
+   "figure": {
+    "unit": "韓元",
+    "bars": [
+     {
+      "label": "消費 2 萬",
+      "text": "1,000",
+      "value": 1000,
+      "note": "5.0%"
+     },
+     {
+      "label": "消費 5 萬",
+      "text": "3,000",
+      "value": 3000,
+      "note": "6.0%"
+     },
+     {
+      "label": "消費 10 萬",
+      "text": "7,000",
+      "value": 7000,
+      "note": "7.0%"
+     },
+     {
+      "label": "消費 30 萬",
+      "text": "19,000",
+      "value": 19000,
+      "note": "6.3%"
+     },
+     {
+      "label": "消費 100 萬",
+      "text": "75,000",
+      "value": 75000,
+      "note": "7.5%",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "怎麼知道韓國店家是不是即時退稅？",
+     "看收銀台或門口的 Tax Free／即時退稅貼紙。結帳前店員要求護照，就會以未稅金額結帳；若是拿到印有代理公司標誌的表格，那是之後才申請的退稅單。"
+    ],
+    [
+     "韓國退稅的最低消費是多少？",
+     "每個管道都是每張收據 15,000 韓元，收銀台、市區櫃檯、機場都一樣。12,000 韓元的收據即使店裡有貼紙也退不到。"
+    ],
+    [
+     "150 萬韓元的消費也可以即時退稅嗎？",
+     "不行。即時退稅每張收據未滿 100 萬韓元，所以要在收銀台拆成兩張，否則就變成一般退稅的退稅單。每次停留 500 萬韓元的上限則適用於全部。"
+    ],
+    [
+     "商品一定要給海關看嗎？",
+     "只有退稅額達 75,000 韓元以上時。海關要先查看商品並在退稅單上蓋章，櫃檯才會付款。低於這個金額通常可在自助機直接領取。"
+    ],
+    [
+     "已經用過的商品還能退稅嗎？",
+     "不行。已開封或使用的商品、熟食等服務、免稅品，以及法律禁止的物品都不適用。商品也須在購買後 3 個月內帶出境。"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>先看櫃檯，不是機場</h2>\n<p>韓國有兩套退稅制度，出錯的方向剛好相反。<strong>即時退稅</strong>是結帳時店家直接扣掉稅金，架上價格就是實付價格，到了機場什麼都不用做。<strong>一般退稅</strong>是先付含稅全額、拿到退稅單，之後再到市區退稅櫃檯、機場自助機或郵筒申請。</p>\n<p>購物行程出的問題，多半在第一個收銀台就決定。店門貼著即時退稅，刷卡機卻不是那樣處理，等到仁川登機前二十分鐘才發現。所以店裡要回答的問題不是「比免稅店便宜嗎」，而是<strong>「這張收據已經把稅退給我了嗎」</strong>。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='labels'>決定在哪裡申請的三種標示</h2>\n<p>店家自己辦退稅的，收銀台或門口會有 <strong>Tax Free／即時退稅（즉시환급）</strong>貼紙，結帳前會要求護照。稅金直接從明細扣掉，收據上印的是未稅金額。</p>\n<p>只開立文件的店，會掛著 Global Blue、Global Tax Free、CubeRefund、eTAX FREE 等<strong>退稅代理公司標誌</strong>，給你一張寫有護照號碼的<strong>退稅單</strong>。這筆錢還沒到手。</p>\n<p><strong>免稅店</strong>又是另一種：本來就沒課稅，所以沒有可退的稅，商品通常在出境登機門領取。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='channels'>四個櫃檯，四種上限</h2>\n<div class='table-wrap'><table class='data'>\n<caption>退稅管道與公告上限，韓國（2026 年 12 月 16 日確認）</caption>\n<thead><tr><th scope='col'>管道</th><th scope='col'>地點</th><th scope='col' class='num'>每張收據</th><th scope='col' class='num'>每次停留</th></tr></thead>\n<tbody>\n<tr><td>即時退稅</td><td>店家收銀台</td><td class='num'>未滿 100 萬</td><td class='num'>500 萬</td></tr>\n<tr><td>市區一般退稅</td><td>市區人工櫃檯、自助機</td><td class='num'>600 萬</td><td class='num'>500 萬</td></tr>\n<tr><td>機場一般退稅</td><td>通過海關後的櫃檯、自助機</td><td class='num'>—</td><td class='num'>500 萬</td></tr>\n<tr><td>郵筒</td><td>出境大廳郵筒</td><td class='num'>—</td><td class='num'>500 萬</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>最低金額每個管道都是每張收據 15,000 韓元，商品須在 3 個月內帶出境。VisitKorea 退稅指南與退稅代理公司說明，2026 年 12 月 16 日確認。</p>\n<p>兩個數字決定大部分爭論。<strong>100 萬韓元</strong>的上限，讓 140 萬韓元的消費必須在收銀台拆成兩張收據，否則就變成退稅單。<strong>500 萬韓元</strong>是整趟停留共用的上限，一旦退到這裡，後面的購物就是含稅價。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>退稅表實際退多少</h2>\n<p>退稅不是單一比例，而是級距表。2 萬韓元退 <strong>5.0%</strong>、10 萬退 <strong>7.0%</strong>、100 萬退 <strong>7.5%</strong>。所以一張 30 萬韓元退 19,000，三張 10 萬韓元卻退 21,000——上限與級距往相反方向拉。</p>\n{{FIGURE}}\n<p>反過來讀也成立：2 萬韓元的商品在收銀台退 1,000 韓元（5%），值得拿；12,000 韓元的商品一毛都退不到，因為每張收據最低是 15,000 韓元。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fails'>付錢之後退稅失效的五種情況</h2>\n<p><strong>已開封或已使用。</strong> 規定寫得很直白：出境前開封或使用過的商品不符合資格。穿著走出店門的外套，就是「已使用」的外套。</p>\n<p><strong>海關看不到的東西。</strong> 熟食、按摩等服務，以及法律禁止的物品，都在制度之外。</p>\n<p><strong>免稅品。</strong> 原本沒課稅，沒有可退的稅。把機場免稅店的收據拿到退稅櫃檯，就是這種誤會。</p>\n<p><strong>時間。</strong> 商品須在購買後 <strong>3 個月內</strong>帶出境。長途旅行後才從包包翻出來的退稅單，只是紙。</p>\n<p><strong>資格不符的人。</strong> 護照必須是非居民：停留 6 個月以內，或海外居住滿 2 年、停留 3 個月以內的海外韓僑。外交官、駐韓美軍、在韓國受僱者、以公司名義或透過代理購買者都不適用。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='counter'>在收銀台：護照與三項確認</h2>\n<p>在輸入付款前，把護照和卡片一起遞出。說「Tax refund, please」就夠，店員會核對護照號碼後以未稅金額結帳。</p>\n<p>離開櫃檯前確認收據：<strong>未稅金額</strong>、店家的退稅編號、與護照相同的姓名。沒印護照號碼的收據之後無法申請，要補救只能回到同一家店。</p>\n<p>退稅款不一定回到卡片，各代理公司做法不同。多數在市區櫃檯給現金，也有刷退回卡片的。在收銀台問清楚是哪一種，答案會決定你這趟旅行要不要一直把收據放在錢包裡。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='when'>店家說「沒辦法辦」時</h2>\n<p>小店、快閃店、市場攤位常常無法在收銀台退稅。這時收據就成了退稅單：出境前到市區櫃檯或自助機，或到機場通過海關後申請。</p>\n<p>機場有一個門檻要記住。退稅額<strong>達 75,000 韓元</strong>以上時，必須由海關查看商品並在文件上蓋章，櫃檯才會付款。低於這個金額，通常可以在自助機直接領，不必走海關。75,000 韓元的退稅之所以不等於「5,000 韓元退稅的十六倍」，是因為多了一段排隊，還有一個暫時不能托運的行李。</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "VisitKorea — 退稅綜合指南",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=248765"
+    ],
+    [
+     "VisitKorea — 韓國便利商店、結帳即時退稅",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1597173"
+    ],
+    [
+     "VisitKorea — 韓國購物、付款與退稅",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140734"
+    ],
+    [
+     "韓國關稅廳 — 旅客資訊",
+     "https://www.customs.go.kr/english/main.do"
+    ]
+   ]
+  },
+  "zh-cn": {
+   "short": "贴纸、护照、15,000 韩元：哪个柜台退税",
+   "kicker": "K-TripKit 博客 · 付款与退税",
+   "h1": "在收银台直接退税的店家，以及不能退时该怎么办",
+   "lead": "在韩国，购物的判断发生在柜台而不是机场。贴有即时退税贴纸的店在结账时扣掉税金；贴退税代理公司标志的店给你一张之后还要申请的退税单。标识、上限，以及付款后让退税失效的五件事。",
+   "title": "韩国即时退税：哪些店在收银台退，以及各项上限",
+   "headline": "贴纸、护照与四个柜台",
+   "description": "即时退税店与退税单店的区别、每张收据 15,000 韩元的最低额、100 万／500 万韩元上限，以及付款后退税失效的条件，2026 年 12 月 16 日确认。",
+   "summary": [
+    "贴有即时退税贴纸的店会在收银台扣掉税金，机场什么都不用做；贴退税代理公司标志的店则是给你一张之后才申请的退税单。",
+    "最低金额是每张收据 15,000 韩元，即时退税每张收据未满 100 万韩元，而所有渠道共用每次停留 500 万韩元的上限。",
+    "已开封或使用的商品、免税品、服务，以及超过 3 个月的购买都在制度外；退税额达到 75,000 韩元以上时要先经海关查看商品。"
+   ],
+   "keywords": [
+    "韩国 即时退税 哪些店",
+    "韩国 退税 贴纸 识别",
+    "韩国 退税 最低 15000 韩元",
+    "韩国 退税单 市区柜台",
+    "韩国 退税 100 万韩元 上限"
+   ],
+   "cover_alt": "夜晚韩国化妆品店柜台的温暖插画：旅客把护照递给店员，玻璃上贴着小小的免税贴纸，后方货架发亮，柜台上放着收据",
+   "figure_alt": "按收据金额的韩国退税额条形图：2 万韩元退 1,000、5 万退 3,000、10 万退 7,000、30 万退 19,000、100 万退 75,000 韩元",
+   "figure_caption": "单张收据的退税额，韩国区间退税表：2 万韩元 5.0%、5 万 6.0%、10 万 7.0%、30 万 6.3%、100 万 7.5%。2026 年 12 月 16 日确认。",
+   "figure": {
+    "unit": "韩元",
+    "bars": [
+     {
+      "label": "消费 2 万",
+      "text": "1,000",
+      "value": 1000,
+      "note": "5.0%"
+     },
+     {
+      "label": "消费 5 万",
+      "text": "3,000",
+      "value": 3000,
+      "note": "6.0%"
+     },
+     {
+      "label": "消费 10 万",
+      "text": "7,000",
+      "value": 7000,
+      "note": "7.0%"
+     },
+     {
+      "label": "消费 30 万",
+      "text": "19,000",
+      "value": 19000,
+      "note": "6.3%"
+     },
+     {
+      "label": "消费 100 万",
+      "text": "75,000",
+      "value": 75000,
+      "note": "7.5%",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "怎么知道韩国店家是不是即时退税？",
+     "看收银台或门口的 Tax Free／即时退税贴纸。结账前店员要求护照，就会以不含税金额结账；若是拿到印有代理公司标志的表格，那是之后才申请的退税单。"
+    ],
+    [
+     "韩国退税的最低消费是多少？",
+     "每个渠道都是每张收据 15,000 韩元，收银台、市区柜台、机场都一样。12,000 韩元的收据即使店里有贴纸也退不到。"
+    ],
+    [
+     "150 万韩元的消费也可以即时退税吗？",
+     "不行。即时退税每张收据未满 100 万韩元，所以要在收银台拆成两张，否则就变成一般退税的退税单。每次停留 500 万韩元的上限则适用于全部。"
+    ],
+    [
+     "商品一定要给海关看吗？",
+     "只有退税额达到 75,000 韩元以上时。海关要先查看商品并在退税单上盖章，柜台才会付款。低于这个金额通常可在自助机直接领取。"
+    ],
+    [
+     "已经用过的商品还能退税吗？",
+     "不行。已开封或使用的商品、熟食等服务、免税品，以及法律禁止的物品都不适用。商品也须在购买后 3 个月内带出境。"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>先看柜台，不是机场</h2>\n<p>韩国有两套退税制度，出错的方向恰好相反。<strong>即时退税</strong>是结账时店家直接扣掉税金，货架价就是实付价，到了机场什么都不用做。<strong>一般退税</strong>是先付含税全款、拿到退税单，之后再到市区退税柜台、机场自助机或邮筒申请。</p>\n<p>购物行程出的问题，多半在第一个收银台就决定了。店门贴着即时退税，刷卡机却不是那样处理，等到仁川登机前二十分钟才发现。所以店里要回答的问题不是“比免税店便宜吗”，而是<strong>“这张收据已经把税退给我了吗”</strong>。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='labels'>决定在哪里申请的三类标识</h2>\n<p>店家自己办退税的，收银台或门口会有 <strong>Tax Free／即时退税（즉시환급）</strong>贴纸，结账前会要求护照。税金直接从明细里扣掉，收据印的是不含税金额。</p>\n<p>只开单据的店，会挂着 Global Blue、Global Tax Free、CubeRefund、eTAX FREE 等<strong>退税代理公司标志</strong>，给你一张写有护照号码的<strong>退税单</strong>。这笔钱还没到手。</p>\n<p><strong>免税店</strong>是另一种：本来就没收税，所以没有可退的税，商品一般在出境登机口领取。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='channels'>四个柜台，四种上限</h2>\n<div class='table-wrap'><table class='data'>\n<caption>退税渠道与公布上限，韩国（2026 年 12 月 16 日确认）</caption>\n<thead><tr><th scope='col'>渠道</th><th scope='col'>地点</th><th scope='col' class='num'>每张收据</th><th scope='col' class='num'>每次停留</th></tr></thead>\n<tbody>\n<tr><td>即时退税</td><td>店家收银台</td><td class='num'>未满 100 万</td><td class='num'>500 万</td></tr>\n<tr><td>市区一般退税</td><td>市区人工柜台、自助机</td><td class='num'>600 万</td><td class='num'>500 万</td></tr>\n<tr><td>机场一般退税</td><td>通过海关后的柜台、自助机</td><td class='num'>—</td><td class='num'>500 万</td></tr>\n<tr><td>邮筒</td><td>出境大厅邮筒</td><td class='num'>—</td><td class='num'>500 万</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>最低金额每个渠道都是每张收据 15,000 韩元，商品须在 3 个月内带出境。VisitKorea 退税指南与退税代理公司说明，2026 年 12 月 16 日确认。</p>\n<p>两个数字决定大部分争论。<strong>100 万韩元</strong>的上限，让 140 万韩元的消费必须在收银台拆成两张收据，否则就变成退税单。<strong>500 万韩元</strong>是整趟停留共用的上限，一旦退到这里，后面的购物都是含税价。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>退税表实际退多少</h2>\n<p>退税不是单一比例，而是区间表。2 万韩元退 <strong>5.0%</strong>、10 万退 <strong>7.0%</strong>、100 万退 <strong>7.5%</strong>。所以一张 30 万韩元退 19,000，三张 10 万韩元却退 21,000——上限与区间往相反方向拉。</p>\n{{FIGURE}}\n<p>反过来读也成立：2 万韩元的商品在收银台退 1,000 韩元（5%），值得拿；12,000 韩元的商品一分都退不到，因为每张收据最低是 15,000 韩元。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fails'>付钱之后退税失效的五种情况</h2>\n<p><strong>已开封或已使用。</strong> 规定写得很直白：出境前开封或使用过的商品不符合资格。穿着走出店门的外套，就是“已使用”的外套。</p>\n<p><strong>海关看不到的东西。</strong> 熟食、按摩等服务，以及法律禁止的物品，都在制度之外。</p>\n<p><strong>免税品。</strong> 本来没课税，没有可退的税。把机场免税店的收据拿到退税柜台，就是这种误会。</p>\n<p><strong>时间。</strong> 商品须在购买后 <strong>3 个月内</strong>带出境。长途旅行后才从包里翻出来的退税单，只是纸。</p>\n<p><strong>资格不符的人。</strong> 护照必须是非居民：停留 6 个月以内，或海外居住满 2 年、停留 3 个月以内的海外韩侨。外交官、驻韩美军、在韩国受雇者、以公司名义或通过代理购买者都不适用。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='counter'>在收银台：护照与三项确认</h2>\n<p>在输入付款前，把护照和卡一起递过去。说“Tax refund, please”就够，店员核对护照号码后以不含税金额结账。</p>\n<p>离开柜台前确认收据：<strong>不含税金额</strong>、店家的退税编号、与护照相同的姓名。没印护照号码的收据之后无法申请，要补救只能回到同一家店。</p>\n<p>退税款不一定回到卡里，各代理公司做法不同。多数在市区柜台给现金，也有退回卡里的。在收银台问清楚是哪一种，答案会决定这趟旅行要不要一直把收据放在钱包里。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='when'>店家说“办不了”的时候</h2>\n<p>小店、快闪店、市场摊位常常无法在收银台退税。这时收据就成了退税单：出境前到市区柜台或自助机，或到机场通过海关后申请。</p>\n<p>机场有一个门槛要记住。退税额<strong>达到 75,000 韩元</strong>以上时，必须由海关查看商品并在单据上盖章，柜台才会付款。低于这个金额，通常可以在自助机直接领，不必走海关。75,000 韩元的退税之所以不等于“5,000 韩元退税的十六倍”，是因为多了一段排队，还有一个暂时不能托运的行李。</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "VisitKorea — 退税综合指南",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=248765"
+    ],
+    [
+     "VisitKorea — 韩国便利店、结账即时退税",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1597173"
+    ],
+    [
+     "VisitKorea — 韩国购物、付款与退税",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140734"
+    ],
+    [
+     "韩国关税厅 — 旅客信息",
+     "https://www.customs.go.kr/english/main.do"
+    ]
+   ]
+  },
+  "ko": {
+   "short": "스티커와 여권, 15,000원: 어느 계산대가 환급하나",
+   "kicker": "K-TripKit 블로그 · 결제·환급",
+   "h1": "계산대에서 세금을 돌려주는 매장, 그리고 못 하는 매장에서 할 일",
+   "lead": "한국에서는 쇼핑의 판단이 공항이 아니라 계산대에서 갈립니다. 즉시환급 스티커가 있는 매장은 결제할 때 세금을 빼고, 환급대행사 로고가 있는 매장은 나중에 청구할 용지를 줍니다. 표시와 한도, 결제 뒤 환급이 사라지는 다섯 가지 이유.",
+   "title": "한국 즉시환급: 계산대에서 환급하는 매장과 한도",
+   "headline": "스티커와 여권, 네 개의 창구",
+   "description": "즉시환급 매장과 용지 매장을 구별하는 법, 영수증 1장 15,000원 최저, 100만·500만 원 한도, 결제 뒤 환급이 무효가 되는 조건을 2026년 12월 16일 확인으로 정리했습니다.",
+   "summary": [
+    "즉시환급 스티커가 있는 매장은 계산대에서 세금을 빼므로 공항에서 청구할 것이 남지 않고, 환급대행사 로고가 있는 매장은 나중에 청구할 용지를 줍니다.",
+    "최저 금액은 영수증 1장 15,000원, 즉시환급은 영수증 1장 100만 원 미만까지이며, 모든 경로가 체류 1회 500만 원 상한을 함께 씁니다.",
+    "개봉·사용한 물건, 면세품, 서비스, 3개월이 지난 구매는 대상 밖이고, 75,000원 이상 환급은 세관 확인이 먼저 필요합니다."
+   ],
+   "keywords": [
+    "한국 즉시환급 매장",
+    "택스리펀드 스티커 구별",
+    "한국 환급 최저 15000원",
+    "환급 용지 시내 환급창구",
+    "한국 환급 100만원 한도"
+   ],
+   "cover_alt": "밤의 한국 화장품 매장 계산대를 그린 따뜻한 일러스트. 점원에게 여권을 건네는 여행자, 유리문의 작은 면세 스티커, 뒤로 빛나는 진열장, 계산대 위 영수증",
+   "figure_alt": "영수증 금액별 한국 환급액 막대 차트: 2만 원에 1,000원, 5만 원에 3,000원, 10만 원에 7,000원, 30만 원에 19,000원, 100만 원에 75,000원",
+   "figure_caption": "영수증 1장에 대한 환급액, 한국의 단계 환급표: 2만 원 5.0%, 5만 원 6.0%, 10만 원 7.0%, 30만 원 6.3%, 100만 원 7.5%. 2026년 12월 16일 확인.",
+   "figure": {
+    "unit": "원",
+    "bars": [
+     {
+      "label": "2만 원 결제",
+      "text": "1,000",
+      "value": 1000,
+      "note": "5.0%"
+     },
+     {
+      "label": "5만 원 결제",
+      "text": "3,000",
+      "value": 3000,
+      "note": "6.0%"
+     },
+     {
+      "label": "10만 원 결제",
+      "text": "7,000",
+      "value": 7000,
+      "note": "7.0%"
+     },
+     {
+      "label": "30만 원 결제",
+      "text": "19,000",
+      "value": 19000,
+      "note": "6.3%"
+     },
+     {
+      "label": "100만 원 결제",
+      "text": "75,000",
+      "value": 75000,
+      "note": "7.5%",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "한국 매장이 즉시환급인지 어떻게 알 수 있나요?",
+     "계산대나 입구의 Tax Free·즉시환급 스티커를 봅니다. 결제 전에 여권을 요구하면 세금을 뺀 금액으로 계산되고, 대신 환급대행사 로고가 있는 서류를 받으면 나중에 청구할 용지입니다."
+    ],
+    [
+     "한국 환급의 최소 구매 금액은 얼마인가요?",
+     "모든 경로가 영수증 1장 15,000원입니다. 계산대든 시내 창구든 공항이든 같아서, 12,000원짜리 영수증은 스티커가 있는 매장에서도 환급되지 않습니다."
+    ],
+    [
+     "150만 원을 사도 즉시환급이 되나요?",
+     "안 됩니다. 즉시환급은 영수증 1장 100만 원 미만까지라서 계산대에서 두 장으로 나누거나 용지 방식 일반환급이 됩니다. 체류 전체 500만 원 상한은 그 전체에 걸립니다."
+    ],
+    [
+     "물건을 세관에 보여줘야 하나요?",
+     "환급액이 75,000원 이상일 때만입니다. 세관이 물건을 확인하고 용지에 도장을 찍어야 창구가 지급합니다. 그 아래는 무인기에서 세관 절차 없이 받는 것이 보통입니다."
+    ],
+    [
+     "이미 쓴 물건도 환급되나요?",
+     "안 됩니다. 개봉·사용한 물건, 조리된 음식 같은 서비스, 면세품, 법으로 금지된 물품은 대상이 아닙니다. 물건은 구매 후 3개월 안에 반출해야 합니다."
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>결론: 공항이 아니라 계산대를 보세요</h2>\n<p>한국 환급은 두 방식이고, 실패하는 방향이 정반대입니다. <strong>즉시환급</strong>은 결제할 때 매장이 세금을 빼 주므로 진열대의 가격이 곧 결제 금액이고, 공항에서 할 일이 남지 않습니다. <strong>일반환급</strong>은 세금 포함 가격을 다 내고 영수증(환급용지)을 받아, 나중에 시내 환급창구나 공항 무인기, 우체통에서 청구합니다.</p>\n<p>여행 중 생기는 문제는 대부분 첫 계산대에서 갈립니다. 매장 스티커는 즉시환급이라는데 단말 처리가 다르고, 그걸 인천공항 탑승 20분 전에 알게 되는 식입니다. 그래서 매장에서 답할 질문은 '면세점보다 싼가'가 아니라 <strong>'이 영수증이 이미 세금을 돌려줬나'</strong>입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='labels'>어디서 청구할지 정하는 세 가지 표시</h2>\n<p>매장이 직접 환급하는 경우 계산대나 입구에 <strong>Tax Free / 즉시환급</strong> 스티커가 붙어 있고, 결제 전에 여권을 요구합니다. 세금은 명세에서 빠지고 영수증에는 세금 뺀 금액이 찍힙니다.</p>\n<p>서류만 발급하는 매장은 Global Blue, Global Tax Free, CubeRefund, eTAX FREE 같은 <strong>환급대행사 로고</strong>를 걸고, 여권번호가 적힌 <strong>환급용지</strong>를 줍니다. 이건 아직 받지 못한 돈입니다.</p>\n<p><strong>면세점</strong>은 또 다른 경우입니다. 세금이 붙지 않았으니 돌려줄 것이 없고, 물건은 보통 출국 게이트에서 받습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='channels'>네 개의 창구, 네 개의 상한</h2>\n<div class='table-wrap'><table class='data'>\n<caption>환급 경로와 공표된 한도, 한국 (2026년 12월 16일 확인)</caption>\n<thead><tr><th scope='col'>경로</th><th scope='col'>장소</th><th scope='col' class='num'>영수증 1장</th><th scope='col' class='num'>체류 1회</th></tr></thead>\n<tbody>\n<tr><td>즉시환급</td><td>매장 계산대</td><td class='num'>100만 원 미만</td><td class='num'>500만 원</td></tr>\n<tr><td>시내 일반환급</td><td>시내 유인창구·무인기</td><td class='num'>600만 원</td><td class='num'>500만 원</td></tr>\n<tr><td>공항 일반환급</td><td>세관 통과 후 창구·무인기</td><td class='num'>—</td><td class='num'>500만 원</td></tr>\n<tr><td>우체통</td><td>출발홀 우편함</td><td class='num'>—</td><td class='num'>500만 원</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>최저 금액은 모든 경로가 영수증 1장당 15,000원이고, 물건은 3개월 안에 반출해야 합니다. VisitKorea 환급 안내와 환급대행사 안내(2026년 12월 16일 확인).</p>\n<p>판단을 가르는 숫자는 둘입니다. <strong>100만 원</strong> 상한 때문에 140만 원짜리 물건은 계산대에서 영수증 두 장으로 나누거나 용지 방식으로 바뀝니다. <strong>500만 원</strong>은 체류 전체 상한이라, 여기까지 채우면 남은 쇼핑은 세금 포함 가격입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>표가 실제로 돌려주는 금액</h2>\n<p>환급은 일정 요율이 아니라 단계표입니다. 2만 원은 <strong>5.0%</strong>, 10만 원은 <strong>7.0%</strong>, 100만 원은 <strong>7.5%</strong>. 그래서 30만 원 한 장은 19,000원, 10만 원 세 장은 21,000원이 됩니다. 상한과 단계가 반대 방향으로 당기기 때문입니다.</p>\n{{FIGURE}}\n<p>반대로 읽으면, 2만 원짜리는 계산대에서 1,000원(5%)을 돌려받아 챙길 만하고, 12,000원짜리는 한 푼도 못 받습니다. 영수증 1장당 최저 15,000원이기 때문입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fails'>돈을 낸 뒤 환급이 사라지는 다섯 가지</h2>\n<p><strong>개봉·사용한 물건.</strong> 출국 전에 열거나 쓴 물건은 대상이 아니라고 명시돼 있습니다. 입고 나오는 코트는 '사용한' 코트입니다.</p>\n<p><strong>세관이 확인할 수 없는 것.</strong> 조리된 음식이나 마사지 같은 서비스, 법으로 금지된 물품은 제도 밖입니다.</p>\n<p><strong>면세품.</strong> 세금이 붙지 않았으니 돌려줄 것이 없습니다. 공항 면세점 영수증을 환급창구에 내는 실수가 여기서 나옵니다.</p>\n<p><strong>시간.</strong> 물건은 구매 후 <strong>3개월 안</strong>에 반출해야 합니다. 긴 여행 끝에 가방에서 나온 용지는 종이일 뿐입니다.</p>\n<p><strong>자격이 다른 사람.</strong> 여권은 비거주자여야 하고, 체류 6개월 이내 또는 해외 거주 2년 이상·체류 3개월 이내인 재외국민이 대상입니다. 외교관, 미군 관계자, 한국에서 고용된 사람, 법인 명의·대리 구매는 해당되지 않습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='counter'>계산대에서: 여권과 세 가지 확인</h2>\n<p>결제를 입력하기 전에 카드와 함께 여권을 내밉니다. \"Tax refund, please\"면 통하고, 직원이 여권번호를 조회한 뒤 세금 뺀 금액으로 결제합니다.</p>\n<p>그 자리에서 영수증을 확인하세요. <strong>세금 뺀 금액</strong>, 매장 환급번호, 여권과 같은 이름. 여권번호 없이 찍힌 영수증은 나중에 청구할 수 없고, 고치려면 같은 지점으로 돌아가야 합니다.</p>\n<p>환급금이 꼭 카드로 돌아오는 것은 아니고 대행사마다 다릅니다. 시내 창구에서 현금으로 주는 경우가 많지만 카드로 환불하는 곳도 있습니다. 어느 쪽인지는 계산대에서 물어보는 게 확실하고, 답에 따라 여행 내내 영수증을 들고 다닐지가 정해집니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='when'>매장이 \"처리 못 한다\"고 할 때</h2>\n<p>작은 지점, 팝업스토어, 시장 노점은 계산대 환급이 안 되는 경우가 많습니다. 그러면 영수증이 용지가 되어, 출국 전 시내 창구·무인기에서, 또는 공항 세관 통과 후에 청구합니다.</p>\n<p>공항에서 갈리는 기준이 하나 있습니다. 환급액이 <strong>75,000원 이상</strong>이면 세관이 물건을 확인하고 서류에 도장을 찍어야 창구가 지급합니다. 그 아래는 무인기에서 세관 절차 없이 받는 것이 보통입니다. 75,000원 환급이 '5,000원 환급 열여섯 번'이 아닌 이유는 줄과, 아직 부칠 수 없는 짐이 하나 늘기 때문입니다.</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "VisitKorea — 택스리펀드 종합 안내",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=248765"
+    ],
+    [
+     "VisitKorea — 한국 편의점, 계산대 즉시환급",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1597173"
+    ],
+    [
+     "VisitKorea — 한국 쇼핑, 결제와 환급",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140734"
+    ],
+    [
+     "관세청 — 여행자 안내",
+     "https://www.customs.go.kr/english/main.do"
+    ]
+   ]
+  },
+  "es": {
+   "short": "Adhesivo, pasaporte, 15,000 won: qué caja devuelve el IVA",
+   "kicker": "Blog de K-TripKit · Dinero y devoluciones",
+   "h1": "Qué tiendas devuelven el impuesto en la caja y qué hacer cuando la tuya no",
+   "lead": "En Corea la decisión de compra se toma en el mostrador, no en el aeropuerto. Una tienda con el adhesivo de devolución inmediata descuenta el impuesto al cobrar; una tienda con el logotipo de un operador te entrega un comprobante que aún tienes que cobrar. Los adhesivos, los techos y las cinco cosas que anulan una devolución.",
+   "title": "Devolución inmediata en Corea: qué tiendas la hacen en caja y sus límites",
+   "headline": "El adhesivo, el pasaporte y las cuatro ventanillas",
+   "description": "Cómo distinguir una tienda de devolución inmediata de una de comprobante, el mínimo de 15,000 won, los techos de 1,000,000 por recibo y 5,000,000 por estancia, y qué anula una devolución. Revisado el 16 dic 2026.",
+   "summary": [
+    "Una tienda con adhesivo de devolución inmediata descuenta el impuesto en la caja, así que no queda nada que reclamar en el aeropuerto; una con logotipo de operador te da un comprobante.",
+    "El mínimo es 15,000 won por recibo, la devolución inmediata se detiene en 1,000,000 won por recibo y todos los canales comparten un techo de 5,000,000 won por estancia.",
+    "Mercancía abierta o usada, artículos duty free, servicios y cualquier reclamación después de 3 meses quedan fuera, y una devolución de 75,000 won o más exige que la aduana vea la mercancía."
+   ],
+   "keywords": [
+    "que tiendas hacen devolucion inmediata corea",
+    "adhesivo tax free corea",
+    "devolucion impuestos corea minimo 15000",
+    "comprobante devolucion oficina centro seul",
+    "devolucion corea limite 1000000"
+   ],
+   "cover_alt": "Ilustración cálida de un mostrador de cosméticos coreano de noche: una viajera entrega el pasaporte a la dependienta, un pequeño adhesivo tax free en el cristal, estantes iluminados detrás y un recibo sobre el mostrador",
+   "figure_alt": "Gráfico de barras de la devolución coreana según el importe del recibo: 20,000 won devuelven 1,000, 50,000 devuelven 3,000, 100,000 devuelven 7,000, 300,000 devuelven 19,000 y 1,000,000 devuelven 75,000 won",
+   "figure_caption": "Devolución sobre un solo recibo según el importe, con la tabla escalonada coreana: 5.0% a 20,000 won, 6.0% a 50,000, 7.0% a 100,000, 6.3% a 300,000 y 7.5% a 1,000,000. Revisado el 16 dic 2026.",
+   "figure": {
+    "unit": "won",
+    "bars": [
+     {
+      "label": "Compra de 20,000",
+      "text": "1,000",
+      "value": 1000,
+      "note": "5.0%"
+     },
+     {
+      "label": "Compra de 50,000",
+      "text": "3,000",
+      "value": 3000,
+      "note": "6.0%"
+     },
+     {
+      "label": "Compra de 100,000",
+      "text": "7,000",
+      "value": 7000,
+      "note": "7.0%"
+     },
+     {
+      "label": "Compra de 300,000",
+      "text": "19,000",
+      "value": 19000,
+      "note": "6.3%"
+     },
+     {
+      "label": "Compra de 1,000,000",
+      "text": "75,000",
+      "value": 75000,
+      "note": "7.5%",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "¿Cómo sé si una tienda coreana hace devolución inmediata?",
+     "Busca el adhesivo Tax Free / Immediate Tax Refund junto a la caja o en la puerta. Si piden el pasaporte antes de cobrar, la venta se hace sin impuesto; si te entregan un formulario con el logotipo de un operador, es un comprobante para reclamar después."
+    ],
+    [
+     "¿Cuál es la compra mínima para una devolución en Corea?",
+     "15,000 won por recibo en todos los canales: caja, oficina del centro y aeropuerto. Un recibo de 12,000 won no devuelve nada aunque la tienda tenga el adhesivo."
+    ],
+    [
+     "¿Puedo obtener devolución inmediata en una compra de 1.5 millones de won?",
+     "No. La devolución inmediata se detiene en 1,000,000 won por recibo, así que hay que dividir la compra en dos recibos en la caja o pasar a la devolución general con comprobante. El techo de 5,000,000 won por estancia se aplica a todo."
+    ],
+    [
+     "¿Tengo que enseñar la mercancía a la aduana?",
+     "Solo cuando la devolución es de 75,000 won o más: entonces la aduana debe ver la mercancía y sellar el comprobante antes de que la ventanilla pague. Por debajo, el kiosco suele pagar sin ese paso."
+    ],
+    [
+     "¿Puedo reclamar la devolución de algo que ya usé?",
+     "No. Los artículos abiertos o usados están excluidos, igual que los servicios como la comida cocinada, los artículos duty free y lo prohibido por ley. La mercancía debe salir del país en 3 meses."
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>La respuesta en una línea: mira la caja, no el aeropuerto</h2>\n<p>Corea tiene dos sistemas de devolución y fallan en direcciones opuestas. Con la <strong>devolución inmediata</strong> la tienda descuenta el impuesto al cobrar, así que el precio de la estantería es el precio final y en el aeropuerto no queda nada por hacer. Con la <strong>devolución general</strong> pagas el precio con impuesto, recibes un comprobante y tienes que reclamarlo después en una oficina del centro, en un kiosco del aeropuerto o en un buzón.</p>\n<p>Todo lo que sale mal en una compra en Corea sale mal en la primera caja: el adhesivo de la tienda dice una cosa, el terminal hace otra, y el viajero se entera en Incheon con veinte minutos antes del embarque. Así que la pregunta en la tienda no es \"¿es más barato que el duty free?\" sino <strong>\"¿este recibo ya me devolvió el impuesto?\"</strong>.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='labels'>Tres etiquetas que deciden dónde reclamas</h2>\n<p>Una tienda que gestiona la devolución ella misma lleva un adhesivo <strong>Tax Free / Immediate Tax Refund</strong> junto a la caja o en la puerta, y el personal pide el pasaporte antes de cobrar. El impuesto se resta de la línea y el recibo muestra el importe neto.</p>\n<p>Una tienda que solo emite el documento muestra el logotipo de un operador de devoluciones —Global Blue, Global Tax Free, CubeRefund, eTAX FREE y algunos más— y te entrega un <strong>comprobante de devolución</strong> con tu número de pasaporte. Ese comprobante es dinero que todavía tienes que cobrar.</p>\n<p>Una tienda <strong>duty free</strong> es otra cosa: no se cobró impuesto, así que no hay nada que devolver, y la mercancía suele recogerse en la puerta de embarque.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='channels'>Cuatro ventanillas, cuatro techos</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Canales de devolución y sus límites publicados, Corea (revisado el 16 dic 2026)</caption>\n<thead><tr><th scope='col'>Canal</th><th scope='col'>Dónde</th><th scope='col' class='num'>Por recibo</th><th scope='col' class='num'>Por estancia</th></tr></thead>\n<tbody>\n<tr><td>Inmediata</td><td>En la caja de la tienda</td><td class='num'>menos de 1,000,000</td><td class='num'>5,000,000</td></tr>\n<tr><td>General en el centro</td><td>Oficina con personal o kiosco en la ciudad</td><td class='num'>6,000,000</td><td class='num'>5,000,000</td></tr>\n<tr><td>General en el aeropuerto</td><td>Ventanilla o kiosco tras la aduana</td><td class='num'>—</td><td class='num'>5,000,000</td></tr>\n<tr><td>Buzón</td><td>Buzón de la sala de salidas</td><td class='num'>—</td><td class='num'>5,000,000</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>El mínimo es 15,000 won por recibo en todos los canales y la mercancía debe salir del país en 3 meses. Guía de devoluciones de VisitKorea y folleto de los operadores, revisado el 16 dic 2026.</p>\n<p>Dos cifras deciden casi todas las discusiones. El techo de <strong>1,000,000 won</strong> por recibo inmediato obliga a dividir una compra de 1.4 millones en dos recibos en la caja, o se convierte en comprobante. Y el techo de <strong>5,000,000 won</strong> por estancia lo comparten todos los canales: cuando un grupo llega ahí, el resto de las compras va a precio completo.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>Lo que la tabla devuelve de verdad</h2>\n<p>La devolución no es un porcentaje fijo, es una tabla por tramos. Veinte mil won devuelven <strong>5.0%</strong>, cien mil devuelven <strong>7.0%</strong>, un millón devuelve <strong>7.5%</strong>. Por eso un recibo de 300,000 paga 19,000 y tres de 100,000 pagan 21,000: el techo y los tramos tiran en direcciones contrarias.</p>\n{{FIGURE}}\n<p>Léelo al revés al decidir dónde comprar: un artículo de 20,000 won en la caja devuelve 1,000, un cinco por ciento que vale la pena; uno de 12,000 no devuelve nada, porque el mínimo es 15,000 por recibo.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fails'>Qué anula una devolución después de pagar</h2>\n<p><strong>Mercancía abierta o usada.</strong> La regla está escrita sin rodeos: los artículos ya abiertos o usados antes de salir del país no cumplen. Un abrigo que sale puesto de la tienda es un abrigo usado.</p>\n<p><strong>Lo que la aduana no puede ver.</strong> Servicios como comida cocinada o un masaje, y cualquier artículo prohibido por ley, quedan fuera.</p>\n<p><strong>Mercancía duty free.</strong> Nunca se gravó, así que no hay nada que devolver; esto pilla a quien compra en el duty free del aeropuerto y luego presenta el recibo en el mostrador.</p>\n<p><strong>El tiempo.</strong> La mercancía debe salir en los <strong>3 meses</strong> siguientes a la compra. Un comprobante que aparece en la maleta tras un viaje largo es papel.</p>\n<p><strong>La persona equivocada.</strong> El pasaporte debe ser de un no residente: estancias de hasta 6 meses, o coreanos en el exterior que vivieron fuera 2 años o más y se quedan 3 meses o menos. Diplomáticos, personal militar estadounidense y cualquier persona empleada en Corea no cumplen, ni tampoco una compra a nombre de una empresa o por medio de un agente.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='counter'>En la caja: tres frases y un pasaporte</h2>\n<p>Muestra el pasaporte junto con la tarjeta, antes de que se introduzca el pago. \"Tax refund, please\" basta; el personal comprueba el número de pasaporte en la pantalla de elegibilidad y la venta se cobra neta.</p>\n<p>Revisa el recibo antes de dejar el mostrador: el <strong>importe neto</strong>, el número de devolución de la tienda y tu nombre tal como aparece en el pasaporte. Un recibo impreso sin el número de pasaporte no se puede reclamar después, y arreglarlo exige volver a la misma sucursal.</p>\n<p>El impuesto no vuelve a la tarjeta en todas las tiendas y los operadores lo gestionan de forma distinta: la mayoría paga en efectivo en una oficina del centro, algunos abonan a la tarjeta. Pregunta en la caja cuál hace esta sucursal; la respuesta decide si tienes que llevar el recibo en la cartera el resto del viaje.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='when'>Cuando la tienda dice que no puede</h2>\n<p>Las sucursales pequeñas, las tiendas efímeras y los puestos de mercado a menudo no pueden devolver en la caja. Entonces el recibo pasa a ser un comprobante: reclámalo en una oficina o kiosco del centro antes del vuelo, o en el aeropuerto tras la aduana.</p>\n<p>En el aeropuerto hay un umbral que importa. Con <strong>75,000 won o más</strong> de devolución, la aduana tiene que ver la mercancía y sellar el documento antes de que el mostrador pague. Por debajo, el kiosco suele pagar sin ese paso. Por eso una devolución de 75,000 no es \"dieciséis devoluciones de 5,000\": añade una cola y una maleta que todavía no puedes facturar.</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "VisitKorea — guía completa de devolución de impuestos",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=248765"
+    ],
+    [
+     "VisitKorea — tiendas de conveniencia coreanas, devolución inmediata en caja",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1597173"
+    ],
+    [
+     "VisitKorea — compras en Corea, pagos y devoluciones",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140734"
+    ],
+    [
+     "Servicio de Aduanas de Corea — información al viajero",
+     "https://www.customs.go.kr/english/main.do"
+    ]
+   ]
+  },
+  "id": {
+   "short": "Stiker, paspor, 15.000 won: kasir mana yang mengembalikan pajak",
+   "kicker": "Blog K-TripKit · Uang & pengembalian pajak",
+   "h1": "Toko mana yang mengembalikan pajak di kasir, dan apa yang dilakukan bila tidak",
+   "lead": "Di Korea keputusan belanja terjadi di kasir, bukan di bandara. Toko dengan stiker pengembalian langsung memotong pajak saat Anda membayar; toko dengan logo operator memberi bukti yang masih harus Anda tagih. Stikernya, batasnya, dan lima hal yang membatalkan pengembalian.",
+   "title": "Pengembalian pajak langsung di Korea: toko mana dan batasnya",
+   "headline": "Stiker, paspor, dan empat loket",
+   "description": "Cara membedakan toko pengembalian langsung dari toko bukti, minimum 15.000 won, batas 1.000.000 per struk dan 5.000.000 per kunjungan, serta apa yang membatalkan pengembalian. Dicek 16 Des 2026.",
+   "summary": [
+    "Toko dengan stiker pengembalian langsung memotong pajak di kasir sehingga tidak ada yang perlu ditagih di bandara; toko dengan logo operator memberi Anda bukti pengembalian.",
+    "Minimumnya 15.000 won per struk, pengembalian langsung berhenti di 1.000.000 won per struk, dan semua saluran berbagi satu batas 5.000.000 won per kunjungan.",
+    "Barang yang sudah dibuka atau dipakai, barang duty free, layanan, dan tagihan setelah 3 bulan di luar sistem, dan pengembalian 75.000 won atau lebih perlu dilihat bea cukai lebih dulu."
+   ],
+   "keywords": [
+    "toko pengembalian pajak langsung korea",
+    "stiker tax free korea",
+    "pengembalian pajak korea minimum 15000",
+    "bukti pengembalian loket pusat kota",
+    "pengembalian pajak korea batas 1000000"
+   ],
+   "cover_alt": "Ilustrasi hangat kasir toko kosmetik Korea di malam hari: pelancong menyerahkan paspor ke penjaga toko, stiker tax free kecil di kaca, rak produk bercahaya di belakang, dan struk di atas meja",
+   "figure_alt": "Grafik batang pengembalian pajak Korea menurut jumlah struk: 20.000 won kembali 1.000, 50.000 kembali 3.000, 100.000 kembali 7.000, 300.000 kembali 19.000, dan 1.000.000 kembali 75.000 won",
+   "figure_caption": "Pengembalian untuk satu struk menurut jumlahnya, dari tabel bertingkat Korea: 5,0% pada 20.000 won, 6,0% pada 50.000, 7,0% pada 100.000, 6,3% pada 300.000, dan 7,5% pada 1.000.000. Dicek 16 Des 2026.",
+   "figure": {
+    "unit": "won",
+    "bars": [
+     {
+      "label": "Belanja 20.000",
+      "text": "1.000",
+      "value": 1000,
+      "note": "5,0%"
+     },
+     {
+      "label": "Belanja 50.000",
+      "text": "3.000",
+      "value": 3000,
+      "note": "6,0%"
+     },
+     {
+      "label": "Belanja 100.000",
+      "text": "7.000",
+      "value": 7000,
+      "note": "7,0%"
+     },
+     {
+      "label": "Belanja 300.000",
+      "text": "19.000",
+      "value": 19000,
+      "note": "6,3%"
+     },
+     {
+      "label": "Belanja 1.000.000",
+      "text": "75.000",
+      "value": 75000,
+      "note": "7,5%",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "Bagaimana tahu toko Korea melakukan pengembalian langsung?",
+     "Lihat stiker Tax Free / Immediate Tax Refund di kasir atau pintu. Bila staf meminta paspor sebelum pembayaran, transaksi diproses tanpa pajak; bila Anda diberi formulir berlogo operator, itu bukti yang ditagih kemudian."
+    ],
+    [
+     "Berapa minimum belanja untuk pengembalian pajak di Korea?",
+     "15.000 won per struk di semua saluran: kasir, loket pusat kota, dan bandara. Struk 12.000 won tidak mengembalikan apa pun meski tokonya punya stiker."
+    ],
+    [
+     "Bisakah pengembalian langsung untuk belanja 1,5 juta won?",
+     "Tidak. Pengembalian langsung berhenti di 1.000.000 won per struk, jadi pembelian harus dipecah menjadi dua struk di kasir, atau menjadi pengembalian umum dengan bukti. Batas 5.000.000 won per kunjungan berlaku untuk semuanya."
+    ],
+    [
+     "Apakah barang harus ditunjukkan ke bea cukai?",
+     "Hanya bila pengembaliannya 75.000 won atau lebih: bea cukai harus melihat barang dan mencap buktinya sebelum loket membayar. Di bawah itu, mesin biasanya membayar tanpa langkah tersebut."
+    ],
+    [
+     "Bisakah mengklaim pengembalian untuk barang yang sudah dipakai?",
+     "Tidak. Barang yang sudah dibuka atau dipakai dikecualikan, begitu pula layanan seperti makanan matang, barang duty free, dan apa pun yang dilarang hukum. Barang juga harus keluar Korea dalam 3 bulan."
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>Jawaban singkat: lihat kasir, bukan bandara</h2>\n<p>Korea punya dua sistem pengembalian pajak dan keduanya gagal dengan cara berlawanan. Dengan <strong>pengembalian langsung</strong>, toko memotong pajak saat Anda membayar, jadi harga di rak adalah harga akhir dan tidak ada urusan tersisa di bandara. Dengan <strong>pengembalian umum</strong>, Anda membayar harga penuh termasuk pajak, menerima bukti, lalu harus menagihnya di loket pusat kota, mesin bandara, atau kotak pos.</p>\n<p>Semua yang salah dalam belanja di Korea biasanya dimulai di kasir pertama: stiker toko bilang satu hal, mesin kartu melakukan hal lain, dan pelancong baru tahu di Incheon dua puluh menit sebelum boarding. Jadi pertanyaan di toko bukan \"apakah ini lebih murah dari duty free\", melainkan <strong>\"apakah struk ini sudah mengembalikan pajaknya\"</strong>.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='labels'>Tiga label yang menentukan di mana Anda menagih</h2>\n<p>Toko yang mengurus pengembalian sendiri memasang stiker <strong>Tax Free / Immediate Tax Refund</strong> di dekat kasir atau pintu, dan staf meminta paspor sebelum transaksi diproses. Pajak dikurangkan dari baris harga dan struk menampilkan jumlah bersih.</p>\n<p>Toko yang hanya menerbitkan dokumen menampilkan logo operator — Global Blue, Global Tax Free, CubeRefund, eTAX FREE, dan beberapa lainnya — lalu memberi Anda <strong>bukti pengembalian</strong> dengan nomor paspor. Bukti itu adalah uang yang belum Anda terima.</p>\n<p>Toko <strong>duty free</strong> adalah hal ketiga: pajak tidak pernah dikenakan, jadi tidak ada yang dikembalikan, dan barangnya biasanya diambil di gerbang keberangkatan.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='channels'>Empat loket, empat batas</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Saluran pengembalian dan batas yang diumumkan, Korea (dicek 16 Des 2026)</caption>\n<thead><tr><th scope='col'>Saluran</th><th scope='col'>Di mana</th><th scope='col' class='num'>Per struk</th><th scope='col' class='num'>Per kunjungan</th></tr></thead>\n<tbody>\n<tr><td>Langsung</td><td>Kasir toko</td><td class='num'>di bawah 1.000.000</td><td class='num'>5.000.000</td></tr>\n<tr><td>Umum pusat kota</td><td>Loket berpetugas atau mesin di kota</td><td class='num'>6.000.000</td><td class='num'>5.000.000</td></tr>\n<tr><td>Umum bandara</td><td>Loket atau mesin setelah bea cukai</td><td class='num'>—</td><td class='num'>5.000.000</td></tr>\n<tr><td>Kotak pos</td><td>Kotak pos di aula keberangkatan</td><td class='num'>—</td><td class='num'>5.000.000</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Minimumnya 15.000 won per struk di semua saluran, dan barang harus dibawa keluar Korea dalam 3 bulan. Panduan pengembalian pajak VisitKorea dan selebaran operator, dicek 16 Des 2026.</p>\n<p>Dua angka menentukan hampir semua perdebatan. Batas <strong>1.000.000 won</strong> per struk langsung berarti pembelian 1,4 juta won harus dipecah menjadi dua struk di kasir, atau berubah menjadi bukti. Dan batas <strong>5.000.000 won</strong> per kunjungan dipakai bersama semua saluran: begitu rombongan mencapai angka itu, sisa belanja dibayar penuh.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>Berapa yang benar-benar dikembalikan tabel</h2>\n<p>Pengembalian bukan persentase tetap, melainkan tabel bertingkat. Dua puluh ribu won mengembalikan <strong>5,0%</strong>, seratus ribu <strong>7,0%</strong>, satu juta <strong>7,5%</strong>. Karena itu satu struk 300.000 membayar 19.000 sementara tiga struk 100.000 membayar 21.000: batas dan tingkatan menarik ke arah berlawanan.</p>\n{{FIGURE}}\n<p>Bacalah sebaliknya saat memutuskan tempat belanja: barang 20.000 won di kasir mengembalikan 1.000, lima persen yang layak diambil; barang 12.000 tidak mengembalikan apa pun karena minimumnya 15.000 per struk.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fails'>Apa yang membatalkan pengembalian setelah Anda membayar</h2>\n<p><strong>Barang sudah dibuka atau dipakai.</strong> Aturannya jelas: barang yang sudah dibuka atau dipakai sebelum keluar negeri tidak memenuhi syarat. Mantel yang dipakai keluar toko adalah mantel yang sudah dipakai.</p>\n<p><strong>Yang tidak bisa dilihat bea cukai.</strong> Layanan seperti makanan matang atau pijat, dan barang yang dilarang hukum, berada di luar sistem.</p>\n<p><strong>Barang duty free.</strong> Tidak pernah dikenai pajak, jadi tidak ada yang dikembalikan; ini yang menimpa orang yang belanja di duty free bandara lalu membawa struknya ke loket pengembalian.</p>\n<p><strong>Waktu.</strong> Barang harus keluar negeri dalam <strong>3 bulan</strong> sejak pembelian. Bukti yang ditemukan di tas setelah perjalanan panjang hanyalah kertas.</p>\n<p><strong>Orang yang salah.</strong> Paspor harus milik bukan penduduk: kunjungan sampai 6 bulan, atau warga Korea di luar negeri yang tinggal di luar 2 tahun atau lebih dan berkunjung 3 bulan atau kurang. Diplomat, personel militer AS, siapa pun yang bekerja di Korea tidak memenuhi syarat, begitu pula pembelian atas nama perusahaan atau lewat agen.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='counter'>Di kasir: tiga kalimat dan satu paspor</h2>\n<p>Tunjukkan paspor bersama kartu, sebelum pembayaran dimasukkan. \"Tax refund, please\" sudah cukup; staf memeriksa nomor paspor di layar kelayakan dan transaksi diproses tanpa pajak.</p>\n<p>Periksa struk sebelum meninggalkan kasir: <strong>jumlah bersih</strong>, nomor pengembalian pajak toko, dan nama Anda seperti di paspor. Struk yang dicetak tanpa nomor paspor tidak bisa ditagih kemudian, dan memperbaikinya berarti kembali ke cabang yang sama.</p>\n<p>Pajak tidak selalu kembali ke kartu dan tiap operator menanganinya berbeda: kebanyakan membayar tunai di loket pusat kota, sebagian mengkreditkan ke kartu. Tanyakan di kasir mana yang berlaku di cabang ini; jawabannya menentukan apakah struk harus tetap di dompet sepanjang perjalanan.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='when'>Ketika toko bilang tidak bisa memproses</h2>\n<p>Cabang kecil, toko pop-up, dan lapak pasar sering tidak bisa mengembalikan di kasir. Struk lalu menjadi bukti: tagih di loket atau mesin pusat kota sebelum terbang, atau di bandara setelah bea cukai.</p>\n<p>Ada satu ambang yang penting di bandara. Bila pengembaliannya <strong>75.000 won atau lebih</strong>, bea cukai harus melihat barangnya dan mencap dokumen sebelum loket membayar. Di bawah itu, mesin biasanya membayar tanpa langkah tersebut. Itu sebabnya pengembalian 75.000 bukan \"enam belas kali pengembalian 5.000\": ada antrean tambahan dan satu koper yang belum bisa masuk bagasi.</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "VisitKorea — panduan lengkap pengembalian pajak",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=248765"
+    ],
+    [
+     "VisitKorea — minimarket Korea, pengembalian langsung di kasir",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1597173"
+    ],
+    [
+     "VisitKorea — belanja di Korea, pembayaran dan pengembalian pajak",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140734"
+    ],
+    [
+     "Bea Cukai Korea — informasi pelancong",
+     "https://www.customs.go.kr/english/main.do"
+    ]
+   ]
+  }
+ }
+}

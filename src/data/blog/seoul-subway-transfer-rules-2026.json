@@ -1,0 +1,727 @@
+{
+ "slug": "seoul-subway-transfer-rules-2026",
+ "category": "transit",
+ "publish": "2026-12-16",
+ "updated": "2026-12-16",
+ "order": 95,
+ "cta": [
+  "transit-card",
+  "airport-transfer"
+ ],
+ "langs": {
+  "en": {
+   "short": "One 1,550-won fare, five rides, 30 minutes to change",
+   "kicker": "K-TripKit Blog · Airport & transit",
+   "h1": "Two rides, one fare: how Seoul's 30-minute transfer rule actually works",
+   "lead": "Seoul charges per trip, not per ride. One adult fare of 1,550 won covers up to five boardings — subway, bus, subway — if each change happens inside 30 minutes by day and 60 minutes after 21:00. The clock, the 10 km distance band and the five ways the discount disappears.",
+   "title": "Seoul subway transfers: two rides, one 1,550-won fare, and a 30-minute clock",
+   "headline": "The clock, the distance and the five rides",
+   "description": "One 1,550-won fare covers up to five boardings if you transfer within 30 minutes (60 minutes after 21:00). The 10 km distance rule, the 15-minute re-entry and the fares by age, checked 16 Dec 2026.",
+   "summary": [
+    "A 1,550-won adult fare covers up to four transfers and five boardings, as long as each change is made within 30 minutes of tapping off — 60 minutes between 21:00 and 07:00.",
+    "The base fare pays for the first 10 km of the whole trip, not each leg; beyond that it is 100 won per 5 km, and the highest base fare among the modes you use sets the price.",
+    "Tap off every bus or the transfer is lost, a fifth boarding starts a new trip, and a single-journey ticket at 1,650 gives up the transfer entirely."
+   ],
+   "keywords": [
+    "seoul subway transfer 30 minutes",
+    "korea transit card free transfer",
+    "seoul bus subway transfer discount",
+    "t-money one fare two rides",
+    "seoul subway fare 1550 won distance"
+   ],
+   "cover_alt": "A warm evening illustration of a Seoul subway transfer passage: two commuters with a transit card passing a lit ticket gate, a bus waiting above on the street, tiled station walls in ochre and green",
+   "figure_alt": "Bar chart of Seoul's distance-based subway fare: 10 km 1,550 won, 20 km 1,750, 30 km 1,950, 40 km 2,150 and 50 km 2,350 won",
+   "figure_caption": "Adult transit-card fare by total journey distance: 1,550 won covers the first 10 km, then 100 won per 5 km up to 50 km (100 won per 8 km beyond). Seoul Metropolitan Government fare table, checked 16 Dec 2026.",
+   "figure": {
+    "unit": "won",
+    "bars": [
+     {
+      "label": "Up to 10 km",
+      "text": "1,550",
+      "value": 1550,
+      "note": "the base band"
+     },
+     {
+      "label": "20 km",
+      "text": "1,750",
+      "value": 1750,
+      "note": "+100 per 5 km"
+     },
+     {
+      "label": "30 km",
+      "text": "1,950",
+      "value": 1950,
+      "note": "+100 per 5 km"
+     },
+     {
+      "label": "40 km",
+      "text": "2,150",
+      "value": 2150,
+      "note": "+100 per 5 km"
+     },
+     {
+      "label": "50 km",
+      "text": "2,350",
+      "value": 2350,
+      "note": "then 100 per 8 km",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Do I have to tap my card when getting off a Seoul bus?",
+     "Yes. A bus has no ticket gate, so the reader by the rear door is the only record that you left. If you do not tap off, the next bus or subway charges a new fare and the transfer discount is lost."
+    ],
+    [
+     "How many transfers does one Seoul subway fare allow?",
+     "Four transfers, which is five boardings in total, across the metropolitan subway, Seoul city and village buses, Gyeongin and Incheon buses and GTX-A. The fifth ride starts a new trip."
+    ],
+    [
+     "Is the 30-minute transfer window counted from the tap-off or from when the vehicle leaves?",
+     "From the tap-off. The window is 30 minutes between 07:00 and 21:00, and 60 minutes between 21:00 and 07:00 the next morning."
+    ],
+    [
+     "Does one fare cover a bus and then the subway?",
+     "Yes, when you tap a transit card on both. The higher of the two base fares is charged — 1,550 for a bus-and-subway trip — plus 100 won per 5 km of combined distance beyond 10 km."
+    ],
+    [
+     "Why did I get charged twice for a short trip to a shop?",
+     "Because leaving the paid area ends the trip. A re-entry at the same station is free only within 15 minutes, and only on the lines where that rule applies, such as all of Line 2 and the Seoul Station–Cheongnyangni stretch of Line 1."
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>The short answer: five rides, one fare</h2>\n<p>Seoul charges for a <strong>trip</strong>, not for a ride. One adult fare of <strong>1,550 won</strong> on a transit card covers up to <strong>four transfers and five boardings</strong> — subway to subway, bus to subway, subway to bus — as long as you tap the card on the way out of every vehicle and keep moving.</p>\n<p>The catch is a clock and a distance. Transfer within <strong>30 minutes</strong> of tapping off and the journey continues on the same fare; miss the window and the next tap starts a new 1,550-won trip. The same fare pays for the first <strong>10 km</strong> of the whole journey, not of each leg.</p>\n<p>In practice: Myeongdong to Hongdae with a line change, a bus to a palace gate, a show and the bus home afterwards — one fare each. A coffee stop longer than half an hour in the middle turns one fare into two.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>The clock: 30 minutes by day, 60 by night</h2>\n<div class='table-wrap'><table class='data'>\n<caption>How long you have to make the next boarding on one fare, Seoul metropolitan integrated fare (checked 16 Dec 2026)</caption>\n<thead><tr><th scope='col'>Tap off the first vehicle</th><th scope='col' class='num'>Board the next by</th><th scope='col'>Where you will use it</th></tr></thead>\n<tbody>\n<tr><td>07:00–21:00</td><td class='num'>30 min</td><td>A subway-to-bus change in the middle of the day</td></tr>\n<tr><td>21:00–07:00</td><td class='num'>60 min</td><td>After a show: subway, then the bus for the last two stops</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Seoul Metropolitan Government, subway fares and transfer rules. The window is <strong>30 minutes</strong> from 07:00 to 21:00 and <strong>60 minutes</strong> from 21:00 to 07:00 — measured from the tap-off, not from the departure.</p>\n<p>The night window is the one travellers actually use. A concert that ends at 22:00 leaves a <strong>60-minute</strong> bridge from the venue station to the bus that finishes the journey — where the daytime rule would have charged a second fare.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='distance'>Where the second 100 won comes from</h2>\n<p>Past <strong>10 km</strong> the fare adds <strong>100 won per 5 km</strong> of the journey's total distance, so it is a base plus a distance band rather than a flat rate. Ten kilometres is 1,550; twenty is 1,750; thirty is 1,950. Beyond 50 km the step changes to 100 won per 8 km.</p>\n{{FIGURE}}\n<p>The distance rule is also why a two-leg journey so often costs the same as one: a bus from Hongdae to City Hall and the subway on to Gyeongbokgung is 1,550 in total, because the combined distance stays inside the base band and the subway's 1,550 is the higher of the two base fares — the bus's own fare is 1,500.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='turnstile'>The 15-minute re-entry, and the exit that costs 1,550</h2>\n<p>There is one escape hatch for a short errand. On most of the network you can leave through the gate and come back into the <strong>same station within 15 minutes</strong> without paying again. It applies to all of Lines 2, 5, 8, 9, the Ui-Sinseol and Sillim lines, and to listed stretches of Lines 1, 3, 4, 6 and 7 — on Line 1, for example, between Seoul Station and Cheongnyangni.</p>\n<p>Anything longer is a new trip. Step out at Myeongdong for an hour and the next gate is 1,550 again, because the trip ended when you tapped out. Two shopping stops plus the ride home is 4,650 won of fares, not 1,550 — worth knowing before you plan a day around three neighbourhoods.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fails'>Five ways the discount disappears</h2>\n<p><strong>No tap on the way out of a bus.</strong> The bus has no gate, so the tap on the rear-door reader is the only record that you left. Skip it and the next bus charges a new fare.</p>\n<p><strong>The same bus or the same route again.</strong> Re-boarding the vehicle or line you just left is a new fare by design, even inside the 30 minutes.</p>\n<p><strong>A fifth boarding.</strong> Four transfers are the limit. A fifth ride starts a new trip, so a route that hops five times is two fares.</p>\n<p><strong>Paying cash.</strong> Single-journey tickets from the machine and cash on a bus give up the transfer discount entirely, and the ticket already costs 100 won more.</p>\n<p><strong>Two people on one card.</strong> A group can transfer together only by telling the driver the number of passengers when boarding, and the subway transfer discount does not apply to that.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='morning'>Before 06:30, and the fares by age</h2>\n<p>A first boarding before <strong>06:30</strong> with a card takes 20% off the base fare: <strong>1,240 won</strong> instead of 1,550. It covers the first ride only, and it does not apply when you are transferring in from another mode — an early airport run starts cheap and does not stay cheap.</p>\n<p>By age: 19 and over 1,550; 13–18 <strong>900</strong>; 6–12 <strong>550</strong>; under 6 free for up to three children with a guardian. A single-journey ticket is 1,650, so the visitor who buys one at the machine on day one pays 100 won more per ride <em>and</em> loses the transfer — the most expensive small mistake of a first trip.</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "Seoul Metropolitan Government — Subway fares and transfer discounts",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "Seoul Metropolitan Government — Modes of transport, bus transfer rules",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/"
+    ],
+    [
+     "Seoul Metropolitan Government — Public transport fares, distance bands",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — Getting around Seoul, fares by age",
+     "https://english.visitseoul.net/getting-around-seoul/1184"
+    ]
+   ]
+  },
+  "ja": {
+   "short": "1,550ウォンで5回乗車、乗り換えは30分",
+   "kicker": "K-TripKit ブログ · 交通・空港",
+   "h1": "2回乗っても1回分の運賃：ソウルの30分乗り換えルールの実際",
+   "lead": "ソウルの運賃は乗車ごとではなく移動ごと。大人1,550ウォンで乗り換え4回・乗車5回まで、昼は30分、21:00以降は60分以内なら同じ運賃です。時計と10kmの距離区分、割引が消える5つの場面を整理します。",
+   "title": "ソウル地下鉄の乗り換え：1,550ウォンで2回乗れる30分ルール",
+   "headline": "時計と距離と5回の乗車",
+   "description": "1,550ウォンの運賃で乗車5回まで。降車タッチから30分以内（21:00以降は60分）の乗り換え、10kmの距離区分、15分の再入場、年齢別運賃を2026年12月16日確認でまとめました。",
+   "summary": [
+    "大人1,550ウォンで乗り換え4回・乗車5回まで。降車タッチから30分以内（21:00〜07:00は60分以内）に次の乗り物へ乗れば同じ運賃です。",
+    "基本運賃は移動全体の最初の10km分で、区間ごとではありません。超えた分は5kmごと100ウォン、使った交通手段のうち最も高い基本運賃が適用されます。",
+    "バスを降りるときにタッチしないと割引は消え、5回目の乗車で新しい移動になり、1,650ウォンの1回用券は乗り換え割引を最初から放棄する買い方です。"
+   ],
+   "keywords": [
+    "ソウル 地下鉄 乗り換え 30分",
+    "韓国 交通カード 無料乗り換え",
+    "ソウル バス 地下鉄 乗り換え割引",
+    "Tマネー 1回の運賃で2回",
+    "ソウル 地下鉄 運賃 1550ウォン 距離"
+   ],
+   "cover_alt": "夕暮れのソウル地下鉄の乗り換え通路。交通カードを持つ二人が明るい改札を通り、路上にはバスが停まり、黄土色と緑のタイルの壁が続く温かいタッチのイラスト",
+   "figure_alt": "ソウル地下鉄の距離別運賃の棒グラフ：10km 1,550ウォン、20km 1,750、30km 1,950、40km 2,150、50km 2,350ウォン",
+   "figure_caption": "移動全体の距離別・大人交通カード運賃。最初の10kmが1,550ウォン、50kmまで5kmごとに100ウォン、それ以上は8kmごとに100ウォン。ソウル市の運賃表、2026年12月16日確認。",
+   "figure": {
+    "unit": "ウォン",
+    "bars": [
+     {
+      "label": "10kmまで",
+      "text": "1,550",
+      "value": 1550,
+      "note": "基本区分"
+     },
+     {
+      "label": "20km",
+      "text": "1,750",
+      "value": 1750,
+      "note": "5kmごと+100"
+     },
+     {
+      "label": "30km",
+      "text": "1,950",
+      "value": 1950,
+      "note": "5kmごと+100"
+     },
+     {
+      "label": "40km",
+      "text": "2,150",
+      "value": 2150,
+      "note": "5kmごと+100"
+     },
+     {
+      "label": "50km",
+      "text": "2,350",
+      "value": 2350,
+      "note": "以降は8kmごと100",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "ソウルのバスは降りるときもカードをタッチしますか？",
+     "はい。バスに改札はなく、後ろ扉の読み取り機だけが降車の記録です。タッチしないと次にバスか地下鉄へ乗るときに新規運賃がかかり、乗り換え割引は失われます。"
+    ],
+    [
+     "地下鉄の運賃1回で何回まで乗り換えできますか？",
+     "乗り換え4回、つまり乗車5回までです。首都圏の地下鉄、ソウルの市内・マウルバス、京仁・仁川のバス、GTX-Aが対象で、6回目の乗車は新しい移動になります。"
+    ],
+    [
+     "30分の乗り換え時間は降車タッチからですか、出発時刻からですか？",
+     "降車タッチからです。07:00〜21:00が30分、21:00〜翌07:00が60分です。"
+    ],
+    [
+     "バスから地下鉄へ乗り継ぐときも1回分で済みますか？",
+     "交通カードで両方タッチすれば済みます。バス1,500と地下鉄1,550のうち高い基本運賃1,550が適用され、合計距離が10kmを超えた分は5kmごと100ウォンです。"
+    ],
+    [
+     "買い物のために駅を出たら二重に取られました。なぜですか？",
+     "改札を出た時点で移動が終わるからです。同じ駅への再入場が無料になるのは15分以内、しかも2号線全線や1号線のソウル駅〜清凉里など対象区間に限られます。"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>結論：5回乗っても1回分の運賃</h2>\n<p>ソウルの運賃は「乗車ごと」ではなく<strong>「1回の移動（トリップ）」</strong>に対してかかります。交通カードの大人運賃<strong>1,550ウォン</strong>で、<strong>乗り換え4回・乗車5回</strong>まで——地下鉄から地下鉄、バスから地下鉄、地下鉄からバス——降りるときに必ずカードをタッチしていれば、1回分の運賃で済みます。</p>\n<p>条件は「時計」と「距離」です。降車タッチから<strong>30分以内</strong>に次の乗り物に乗れば同じ運賃のまま移動が続き、過ぎると次のタッチで1,550ウォンの新しい移動が始まります。同じ運賃は「区間ごと」ではなく<strong>移動全体の最初の10km</strong>までをカバーします。</p>\n<p>実際には、明洞から弘大まで路線を乗り継いでも、バスで宮殿の門まで行っても、公演のあとバスで宿まで帰っても、それぞれ1回分。逆に途中で30分を超えるコーヒー休憩を入れると、1回分が2回分になります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>時計：昼は30分、夜は60分</h2>\n<div class='table-wrap'><table class='data'>\n<caption>1回の運賃で次の乗り物に乗れる時間、ソウル首都圏の統合運賃（2026年12月16日確認）</caption>\n<thead><tr><th scope='col'>最初の乗り物を降りた時刻</th><th scope='col' class='num'>次の乗車まで</th><th scope='col'>使う場面</th></tr></thead>\n<tbody>\n<tr><td>07:00–21:00</td><td class='num'>30分</td><td>日中の地下鉄からバスへの乗り換え</td></tr>\n<tr><td>21:00–07:00</td><td class='num'>60分</td><td>公演のあと、地下鉄から最後の2停留所のバスへ</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>ソウル市「地下鉄運賃・乗り換えルール」による。時間は降車タッチの瞬間から数え、乗り物が出発した時刻からではありません。</p>\n<p>旅行者が実際に使うのは夜の60分です。22:00に終わる公演なら、会場の駅から残り2停留所のバスまで<strong>60分</strong>の余裕があり、昼のルールなら二重に取られる区間が1回分で収まります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='distance'>2回目の100ウォンはどこから来るか</h2>\n<p><strong>10km</strong>を超えると、移動全体の距離に対して<strong>5kmごとに100ウォン</strong>が加算されます。定額ではなく「基本運賃＋距離区分」です。10kmで1,550、20kmで1,750、30kmで1,950。50kmを超えると刻みが8kmごと100ウォンに変わります。</p>\n{{FIGURE}}\n<p>この距離ルールのおかげで、2区間の移動が1区間と同じ値段になることもよくあります。弘大から市庁までバス、市庁から景福宮まで地下鉄なら合計1,550ウォン。合計距離が基本区分に収まり、バス1,500と地下鉄1,550のうち高いほうが適用されるからです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='turnstile'>15分の再入場と、1,550ウォンになる出口</h2>\n<p>短い用事のための抜け道がひとつあります。多くの路線では、改札を出て<strong>15分以内</strong>に同じ駅へ戻れば運賃は追加されません。2・5・8・9号線の全線、牛耳新設線、新林線、そして1・3・4・6・7号線の指定区間（1号線はソウル駅〜清凉里など）が対象です。</p>\n<p>それより長ければ新しい移動です。明洞で1時間買い物して出直せば、次の改札でまた1,550ウォン。降りた時点で移動が終わっているからです。買い物2か所＋帰りの移動なら運賃は4,650ウォンで、1,550では済みません。3つの街を1日で回すなら先に知っておく数字です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fails'>割引が消える5つの場面</h2>\n<p><strong>バスを降りるときにタッチしない。</strong> バスに改札はなく、後ろ扉の読み取り機だけが降車の記録です。タッチしなければ次は新規運賃になります。</p>\n<p><strong>同じバス・同じ路線に再度乗る。</strong> 30分以内でも、降りたばかりの車両・路線は仕組み上、新しい運賃です。</p>\n<p><strong>5回目の乗車。</strong> 乗り換えは4回まで。5回目で新しい移動になり、5回乗り継ぐ経路は2回分の運賃になります。</p>\n<p><strong>現金で払う。</strong> 券売機の1回用券やバスの現金は乗り換え割引の対象外で、1回用券はもともと100ウォン高い1,650ウォンです。</p>\n<p><strong>1枚のカードで2人。</strong> グループは乗るときに人数を運転手に伝えれば一緒に乗り換えできますが、地下鉄の乗り換え割引はその場合適用されません。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='morning'>06:30より前と、年齢別の運賃</h2>\n<p>カードで<strong>06:30</strong>より前に最初の乗車をすると、基本運賃が20%引きで<strong>1,240ウォン</strong>になります。最初の1回だけが対象で、ほかの交通手段から乗り換えてきた場合は適用されません。早朝の空港行きは安く始まりますが、安いままにはなりません。</p>\n<p>年齢別は、19歳以上1,550、13〜18歳<strong>900</strong>、6〜12歳<strong>550</strong>、6歳未満は保護者同伴で3人まで無料。1回用券は1,650ウォンなので、初日に券売機で買う人は1回ごとに100ウォン高く払ったうえで乗り換え割引も失います。初日のいちばん高くつく小さな失敗です。</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "ソウル市 — 地下鉄運賃と乗り換え割引",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "ソウル市 — 交通手段、バスの乗り換えルール",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/"
+    ],
+    [
+     "ソウル市 — 公共交通運賃、距離区分",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — ソウルの交通、年齢別運賃",
+     "https://english.visitseoul.net/getting-around-seoul/1184"
+    ]
+   ]
+  },
+  "zh-tw": {
+   "short": "1,550 韓元搭五段，轉乘 30 分鐘",
+   "kicker": "K-TripKit 部落格 · 交通與機場",
+   "h1": "搭兩段只付一段：首爾 30 分鐘轉乘規則的實際運作",
+   "lead": "首爾按「一趟行程」收費，不是按每一段。成人 1,550 韓元可涵蓋轉乘 4 次、上下車 5 次；白天 30 分鐘內、21:00 之後 60 分鐘內轉乘都算同一趟。時鐘、10 公里級距與五種讓優惠消失的情況。",
+   "title": "首爾地鐵轉乘：1,550 韓元搭兩段的 30 分鐘規則",
+   "headline": "時鐘、距離與五次上下車",
+   "description": "1,550 韓元一趟最多可上下車 5 次。下車刷卡後 30 分鐘內（21:00 後 60 分鐘）轉乘、10 公里距離級距、15 分鐘再入站與各年齡票價，2026 年 12 月 16 日確認。",
+   "summary": [
+    "成人 1,550 韓元可轉乘 4 次、上下車 5 次，條件是每次在下車刷卡後 30 分鐘內（21:00 至 07:00 為 60 分鐘）接上下一段。",
+    "基本費涵蓋整趟的前 10 公里，不是每一段；超過後每 5 公里加 100 韓元，並以所使用運具中最高的基本費計算。",
+    "公車下車沒刷卡就失去優惠，第五段開始算新行程，而 1,650 韓元的單程票等於一開始就放棄轉乘優惠。"
+   ],
+   "keywords": [
+    "首爾地鐵轉乘 30 分鐘",
+    "韓國交通卡免費轉乘",
+    "首爾公車地鐵轉乘優惠",
+    "T-money 一趟車資搭兩段",
+    "首爾地鐵票價 1550 韓元 距離"
+   ],
+   "cover_alt": "黃昏的首爾地鐵轉乘通道插畫：兩位拿著交通卡的乘客走過亮著的閘門，地面街道上停著一輛公車，牆面是赭黃與綠色的磁磚",
+   "figure_alt": "首爾地鐵依距離計費的長條圖：10 公里 1,550 韓元、20 公里 1,750、30 公里 1,950、40 公里 2,150、50 公里 2,350 韓元",
+   "figure_caption": "依整趟距離計算的成人交通卡票價：前 10 公里 1,550 韓元，之後到 50 公里每 5 公里加 100，再往上每 8 公里加 100。首爾市票價表，2026 年 12 月 16 日確認。",
+   "figure": {
+    "unit": "韓元",
+    "bars": [
+     {
+      "label": "10 公里內",
+      "text": "1,550",
+      "value": 1550,
+      "note": "基本級距"
+     },
+     {
+      "label": "20 公里",
+      "text": "1,750",
+      "value": 1750,
+      "note": "每 5 公里 +100"
+     },
+     {
+      "label": "30 公里",
+      "text": "1,950",
+      "value": 1950,
+      "note": "每 5 公里 +100"
+     },
+     {
+      "label": "40 公里",
+      "text": "2,150",
+      "value": 2150,
+      "note": "每 5 公里 +100"
+     },
+     {
+      "label": "50 公里",
+      "text": "2,350",
+      "value": 2350,
+      "note": "之後每 8 公里 +100",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "首爾公車下車也要刷卡嗎？",
+     "要。公車沒有閘門，後門讀卡機是唯一的下車紀錄。沒刷，下一段公車或地鐵就會重新計費，轉乘優惠也消失。"
+    ],
+    [
+     "一趟地鐵車資可以轉乘幾次？",
+     "轉乘 4 次，也就是上下車共 5 次，適用首都圈地鐵、首爾市內與社區公車、京仁與仁川公車、GTX-A。第六段開始算新行程。"
+    ],
+    [
+     "30 分鐘是從下車刷卡起算，還是從車輛離站起算？",
+     "從下車刷卡起算。07:00 至 21:00 為 30 分鐘，21:00 至隔日 07:00 為 60 分鐘。"
+    ],
+    [
+     "公車接著地鐵也只算一趟嗎？",
+     "用交通卡兩段都刷就是。公車 1,500 與地鐵 1,550 之間取較高的 1,550 為基本費，合計距離超過 10 公里的部分每 5 公里加 100。"
+    ],
+    [
+     "我只是出站買東西，為什麼被收兩次？",
+     "出閘就結束行程。同一站再入站免費只有 15 分鐘內，而且只限 2 號線全線、1 號線首爾站至清涼里等指定區間。"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>結論：搭五段，只付一段</h2>\n<p>首爾的車資不是「每搭一次」算，而是按<strong>「一趟行程」</strong>算。交通卡成人 <strong>1,550 韓元</strong>可涵蓋<strong>轉乘 4 次、上下車 5 次</strong>——地鐵轉地鐵、公車轉地鐵、地鐵轉公車——只要每次下車都刷卡，整趟就只算一次。</p>\n<p>條件是時鐘和距離。下車刷卡後 <strong>30 分鐘內</strong>搭上下一段，車資延續；超過就從下一次刷卡起算一趟新的 1,550 韓元。同一筆車資涵蓋的是<strong>整趟行程的前 10 公里</strong>，不是每一段的 10 公里。</p>\n<p>實務上：明洞到弘大換一次線、搭公車到宮殿門口、看完演出再搭公車回住處，各自都只算一次。但中途停下來喝超過半小時的咖啡，一次就會變成兩次。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>時鐘：白天 30 分鐘，夜間 60 分鐘</h2>\n<div class='table-wrap'><table class='data'>\n<caption>一筆車資可轉乘的時間，首爾首都圈整合運費（2026 年 12 月 16 日確認）</caption>\n<thead><tr><th scope='col'>第一段下車時間</th><th scope='col' class='num'>下一段須在</th><th scope='col'>實際用到的情況</th></tr></thead>\n<tbody>\n<tr><td>07:00–21:00</td><td class='num'>30 分鐘內</td><td>白天從地鐵轉公車</td></tr>\n<tr><td>21:00–07:00</td><td class='num'>60 分鐘內</td><td>演出結束後，地鐵接最後兩站的公車</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>首爾市「地鐵運費與轉乘規則」。時間從下車刷卡那一刻起算，不是從車輛離站起算。</p>\n<p>旅人真正會用到的是夜間 60 分鐘。22:00 結束的演出，從場館車站到補完最後兩站的公車有 <strong>60 分鐘</strong>的餘裕；若照白天的規則，這段會被多收一次。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='distance'>第二個 100 韓元從哪裡來</h2>\n<p>超過 <strong>10 公里</strong>後，按整趟距離<strong>每 5 公里加 100 韓元</strong>，所以不是單一票價，而是基本費加距離級距。10 公里 1,550、20 公里 1,750、30 公里 1,950；超過 50 公里後改成每 8 公里 100 韓元。</p>\n{{FIGURE}}\n<p>也因為這條距離規則，兩段行程常常和一段同價：弘大搭公車到市廳、再從市廳搭地鐵到景福宮，合計 1,550 韓元——合計距離仍在基本級距內，而公車 1,500 與地鐵 1,550 之間取較高的基本費。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='turnstile'>15 分鐘再入站，以及要價 1,550 韓元的出口</h2>\n<p>短暫辦事有一個例外：在大部分路網，出閘後<strong>15 分鐘內</strong>回到同一站再入站，不會再加收車資。適用於 2、5、8、9 號線全線、牛耳新設線與新林線，以及 1、3、4、6、7 號線的指定區間（例如 1 號線首爾站至清涼里）。</p>\n<p>超過就是新行程。在明洞出站購物一小時，下一次進閘又是 1,550 韓元，因為出閘時行程就結束了。兩處購物加上回程，車資是 4,650 韓元而不是 1,550 韓元——一天想跑三個商圈，這個數字要先知道。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fails'>優惠消失的五種情況</h2>\n<p><strong>公車下車沒刷卡。</strong> 公車沒有閘門，後門讀卡機是唯一的下車紀錄。沒刷，下一趟就從新車資起算。</p>\n<p><strong>又搭同一台車、同一路線。</strong> 即使在 30 分鐘內，剛下車的車輛或路線依規定算新車資。</p>\n<p><strong>第五次上下車。</strong> 轉乘上限是 4 次。第五段開始算新行程，所以轉五次的路線等於兩筆車資。</p>\n<p><strong>付現金。</strong> 售票機的單程票和公車現金都不適用轉乘優惠，而單程票本身還貴 100 韓元（1,650）。</p>\n<p><strong>一張卡兩個人。</strong> 同行者上車時先告訴司機人數可以一起轉乘，但這種情況不適用地下鐵的轉乘優惠。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='morning'>06:30 之前，以及各年齡票價</h2>\n<p>用卡在 <strong>06:30</strong> 前第一次上車，基本費打八折，變成 <strong>1,240 韓元</strong>。只限第一段，且從其他運具轉乘進來時不適用——清晨趕機場可以便宜開始，但不會一路便宜。</p>\n<p>依年齡：19 歲以上 1,550、13–18 歲 <strong>900</strong>、6–12 歲 <strong>550</strong>、6 歲以下與監護人同行最多 3 名免費。單程票是 1,650 韓元，因此第一天在售票機買票的人，每趟多付 100 韓元<em>而且</em>放棄轉乘優惠——旅程第一天最貴的小錯誤。</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "首爾市 — 地鐵票價與轉乘優惠",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "首爾市 — 交通方式、公車轉乘規則",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/"
+    ],
+    [
+     "首爾市 — 大眾運輸票價、距離級距",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — 首爾交通、各年齡票價",
+     "https://english.visitseoul.net/getting-around-seoul/1184"
+    ]
+   ]
+  },
+  "zh-cn": {
+   "short": "1,550 韩元坐五段，换乘 30 分钟",
+   "kicker": "K-TripKit 博客 · 交通与机场",
+   "h1": "坐两段只付一段：首尔 30 分钟换乘规则的真实运作",
+   "lead": "首尔按“一趟行程”收费，不是按每一段。成人 1,550 韩元可覆盖换乘 4 次、上下车 5 次；白天 30 分钟内、21:00 之后 60 分钟内换乘都算同一趟。时钟、10 公里区间与五种让优惠消失的情况。",
+   "title": "首尔地铁换乘：1,550 韩元坐两段的 30 分钟规则",
+   "headline": "时钟、距离与五次上下车",
+   "description": "1,550 韩元一趟最多上下车 5 次。下车刷卡后 30 分钟内（21:00 后 60 分钟）换乘、10 公里距离区间、15 分钟再进站与各年龄票价，2026 年 12 月 16 日确认。",
+   "summary": [
+    "成人 1,550 韩元可换乘 4 次、上下车 5 次，条件是每次在下车刷卡后 30 分钟内（21:00 至 07:00 为 60 分钟）接上下一段。",
+    "基本费覆盖整趟的前 10 公里，不是每一段；超过后每 5 公里加 100 韩元，并取所用交通方式中最高的基本费。",
+    "公交下车不刷卡就失去优惠，第五段起算新行程，而 1,650 韩元的单程票等于一开始就放弃换乘优惠。"
+   ],
+   "keywords": [
+    "首尔地铁换乘 30 分钟",
+    "韩国交通卡免费换乘",
+    "首尔公交地铁换乘优惠",
+    "T-money 一趟车费坐两段",
+    "首尔地铁票价 1550 韩元 距离"
+   ],
+   "cover_alt": "黄昏首尔地铁换乘通道插画：两位拿交通卡的乘客走过亮着的闸机，地面街道上停着公交车，墙面是赭黄与绿色的瓷砖",
+   "figure_alt": "首尔地铁按距离计费的条形图：10 公里 1,550 韩元、20 公里 1,750、30 公里 1,950、40 公里 2,150、50 公里 2,350 韩元",
+   "figure_caption": "按整趟距离计算的成人交通卡票价：前 10 公里 1,550 韩元，之后到 50 公里每 5 公里加 100，再往上每 8 公里加 100。首尔市票价表，2026 年 12 月 16 日确认。",
+   "figure": {
+    "unit": "韩元",
+    "bars": [
+     {
+      "label": "10 公里内",
+      "text": "1,550",
+      "value": 1550,
+      "note": "基本区间"
+     },
+     {
+      "label": "20 公里",
+      "text": "1,750",
+      "value": 1750,
+      "note": "每 5 公里 +100"
+     },
+     {
+      "label": "30 公里",
+      "text": "1,950",
+      "value": 1950,
+      "note": "每 5 公里 +100"
+     },
+     {
+      "label": "40 公里",
+      "text": "2,150",
+      "value": 2150,
+      "note": "每 5 公里 +100"
+     },
+     {
+      "label": "50 公里",
+      "text": "2,350",
+      "value": 2350,
+      "note": "之后每 8 公里 +100",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "首尔公交下车也要刷卡吗？",
+     "要。公交没有闸机，后门读卡机是唯一的下车记录。不刷，下一段公交或地铁就重新计费，换乘优惠也消失。"
+    ],
+    [
+     "一趟地铁票价可以换乘几次？",
+     "换乘 4 次，也就是上下车共 5 次，适用首都圈地铁、首尔市内与社区公交、京仁与仁川公交、GTX-A。第六段起算新行程。"
+    ],
+    [
+     "30 分钟是从下车刷卡起算，还是从车辆出站起算？",
+     "从下车刷卡起算。07:00 至 21:00 为 30 分钟，21:00 至次日 07:00 为 60 分钟。"
+    ],
+    [
+     "公交接着地铁也只算一趟吗？",
+     "用交通卡两段都刷就是。公交 1,500 与地铁 1,550 之间取较高的 1,550 作为基本费，合计距离超过 10 公里的部分每 5 公里加 100。"
+    ],
+    [
+     "我只是出站买东西，为什么被收两次？",
+     "出闸就结束行程。同一站再进站免费只有 15 分钟内，而且只限 2 号线全线、1 号线首尔站至清凉里等指定区间。"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>结论：坐五段，只付一段</h2>\n<p>首尔的票价不是按“每坐一次”算，而是按<strong>“一趟行程”</strong>算。交通卡成人 <strong>1,550 韩元</strong>可覆盖<strong>换乘 4 次、上下车 5 次</strong>——地铁换地铁、公交换地铁、地铁换公交——只要每次下车都刷卡，整趟只算一次。</p>\n<p>条件是时钟和距离。下车刷卡后 <strong>30 分钟内</strong>坐上下一段，票价延续；超过就从下一次刷卡起算一趟新的 1,550 韩元。这一笔票价覆盖的是<strong>整趟行程的前 10 公里</strong>，不是每一段各 10 公里。</p>\n<p>实际用起来：明洞到弘大换一次线、坐公交到宫门、看完演出再坐公交回住处，各自只算一次。但中途喝超过半小时的咖啡，一次就变成了两次。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>时钟：白天 30 分钟，夜里 60 分钟</h2>\n<div class='table-wrap'><table class='data'>\n<caption>一笔票价可以换乘多久，首尔首都圈统一票价（2026 年 12 月 16 日确认）</caption>\n<thead><tr><th scope='col'>第一段下车时间</th><th scope='col' class='num'>下一段须在</th><th scope='col'>实际场景</th></tr></thead>\n<tbody>\n<tr><td>07:00–21:00</td><td class='num'>30 分钟内</td><td>白天从地铁换公交</td></tr>\n<tr><td>21:00–07:00</td><td class='num'>60 分钟内</td><td>演出结束后，地铁接最后一两站的公交</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>首尔市“地铁票价与换乘规则”。时间从下车刷卡那一刻起算，不是从车辆出站起算。</p>\n<p>旅行者真正用的是夜里的 60 分钟。22:00 结束的演出，从场馆车站到补完最后两站的公交有 <strong>60 分钟</strong>的余量；按白天的规则，这段会被多收一次。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='distance'>第二个 100 韩元从哪儿来</h2>\n<p>超过 <strong>10 公里</strong>后，按整趟距离<strong>每 5 公里加 100 韩元</strong>，所以不是统一价，而是基本费加距离区间。10 公里 1,550、20 公里 1,750、30 公里 1,950；超过 50 公里改为每 8 公里 100 韩元。</p>\n{{FIGURE}}\n<p>也是因为这条距离规则，两段行程常常和一段同价：弘大坐公交到市厅、再从市厅坐地铁到景福宫，合计 1,550 韩元——合计距离仍在基本区间内，而公交 1,500 与地铁 1,550 之间取较高的基本费。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='turnstile'>15 分钟再进站，以及要花 1,550 韩元的出口</h2>\n<p>短暂办事有一个例外：大部分线路出闸后<strong>15 分钟内</strong>回到同一站进站，不再加收。适用于 2、5、8、9 号线全线、牛耳新设线与新林线，以及 1、3、4、6、7 号线的指定区间（例如 1 号线首尔站至清凉里）。</p>\n<p>超过就是新行程。在明洞出站购物一小时，下一次进闸又是 1,550 韩元，因为出闸时行程已经结束。两处购物加回程，车费是 4,650 韩元而不是 1,550 韩元——一天想跑三个商圈，这个数字要先知道。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fails'>优惠消失的五种情况</h2>\n<p><strong>公交下车没刷卡。</strong> 公交没有闸机，后门读卡机是唯一的下车记录。不刷，下一段就重新计费。</p>\n<p><strong>又坐同一辆车、同一条线路。</strong> 即使在 30 分钟内，刚下车的车辆或线路按规定算新票价。</p>\n<p><strong>第五次上下车。</strong> 换乘上限是 4 次。第五段起算新行程，换五次就等于两笔车费。</p>\n<p><strong>付现金。</strong> 售票机的单程票和公交现金都不适用换乘优惠，而单程票本身就贵 100 韩元（1,650）。</p>\n<p><strong>一张卡两个人。</strong> 同行者上车时先告诉司机人数可以一起换乘，但这种情况不适用地铁换乘优惠。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='morning'>06:30 之前，以及各年龄票价</h2>\n<p>用卡在 <strong>06:30</strong> 前第一次上车，基本费打八折，变成 <strong>1,240 韩元</strong>。只限第一段，而且从其他交通方式换乘进来时不适用——清晨赶机场可以便宜开始，但不会一路便宜。</p>\n<p>按年龄：19 岁以上 1,550、13–18 岁 <strong>900</strong>、6–12 岁 <strong>550</strong>、6 岁以下与监护人同行最多 3 名免费。单程票是 1,650 韩元，所以第一天在售票机买票的人，每趟多付 100 韩元<em>而且</em>放弃换乘优惠——旅程第一天最贵的小错误。</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "首尔市 — 地铁票价与换乘优惠",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "首尔市 — 交通方式、公交换乘规则",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/"
+    ],
+    [
+     "首尔市 — 公共交通票价、距离区间",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — 首尔交通、各年龄票价",
+     "https://english.visitseoul.net/getting-around-seoul/1184"
+    ]
+   ]
+  },
+  "ko": {
+   "short": "1,550원으로 다섯 번, 환승은 30분",
+   "kicker": "K-TripKit 블로그 · 교통·공항",
+   "h1": "두 번 타도 한 번 요금: 서울 30분 환승 규칙의 실제",
+   "lead": "서울 요금은 승차마다가 아니라 이동마다 붙습니다. 성인 1,550원이면 환승 4회·승차 5회까지, 낮에는 30분, 21:00 이후에는 60분 안에 갈아타면 같은 요금입니다. 시계와 10km 거리 구간, 할인이 사라지는 다섯 가지를 정리했습니다.",
+   "title": "서울 지하철 환승: 1,550원으로 두 번 타는 30분 규칙",
+   "headline": "시계와 거리, 그리고 다섯 번의 승차",
+   "description": "1,550원 한 번으로 승차 5회까지. 내려서 찍은 뒤 30분(21:00 이후 60분) 안 환승, 10km 거리 구간, 15분 재입장, 나이별 요금을 2026년 12월 16일 확인으로 정리했습니다.",
+   "summary": [
+    "성인 1,550원이면 환승 4회·승차 5회까지. 내려서 찍은 순간부터 30분(21:00~07:00는 60분) 안에 다음 차에 타면 같은 요금이 이어집니다.",
+    "기본요금은 구간마다가 아니라 이동 전체의 처음 10km를 덮습니다. 넘으면 5km마다 100원, 쓰는 수단 중 가장 비싼 기본요금이 적용됩니다.",
+    "버스에서 내릴 때 안 찍으면 할인이 사라지고, 다섯 번째 승차는 새 이동이 되며, 1,650원짜리 1회권은 환승 할인을 처음부터 포기하는 선택입니다."
+   ],
+   "keywords": [
+    "서울 지하철 환승 30분",
+    "한국 교통카드 무료 환승",
+    "서울 버스 지하철 환승 할인",
+    "티머니 한 번 요금 두 번",
+    "서울 지하철 요금 1550원 거리"
+   ],
+   "cover_alt": "해질녘 서울 지하철 환승 통로를 그린 따뜻한 일러스트. 교통카드를 든 두 사람이 밝은 개찰을 지나고, 지상에는 버스가 서 있고, 황토색과 초록 타일 벽이 이어진다",
+   "figure_alt": "서울 지하철 거리별 운임 막대 차트: 10km 1,550원, 20km 1,750원, 30km 1,950원, 40km 2,150원, 50km 2,350원",
+   "figure_caption": "이동 전체 거리별 성인 교통카드 운임. 처음 10km가 1,550원, 50km까지 5km마다 100원, 그 위는 8km마다 100원. 서울시 운임표, 2026년 12월 16일 확인.",
+   "figure": {
+    "unit": "원",
+    "bars": [
+     {
+      "label": "10km까지",
+      "text": "1,550",
+      "value": 1550,
+      "note": "기본 구간"
+     },
+     {
+      "label": "20km",
+      "text": "1,750",
+      "value": 1750,
+      "note": "5km마다 +100"
+     },
+     {
+      "label": "30km",
+      "text": "1,950",
+      "value": 1950,
+      "note": "5km마다 +100"
+     },
+     {
+      "label": "40km",
+      "text": "2,150",
+      "value": 2150,
+      "note": "5km마다 +100"
+     },
+     {
+      "label": "50km",
+      "text": "2,350",
+      "value": 2350,
+      "note": "이후 8km마다 100",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "서울 버스는 내릴 때도 카드를 찍어야 하나요?",
+     "네. 버스에는 개찰이 없어 뒷문 단말기가 내렸다는 유일한 기록입니다. 찍지 않으면 다음 버스나 지하철에서 새 요금이 붙고 환승 할인은 사라집니다."
+    ],
+    [
+     "지하철 한 번 요금으로 환승은 몇 번까지 되나요?",
+     "환승 4회, 곧 승차 5회까지입니다. 수도권 지하철과 서울 시내·마을버스, 경인·인천 버스, GTX-A가 대상이고 여섯 번째 승차는 새 이동입니다."
+    ],
+    [
+     "30분 환승 시간은 내린 순간부터인가요, 차가 떠난 때부터인가요?",
+     "내려서 찍은 순간부터입니다. 07:00~21:00이 30분, 21:00~다음 날 07:00이 60분입니다."
+    ],
+    [
+     "버스에서 지하철로 갈아타도 한 번 요금인가요?",
+     "교통카드로 둘 다 찍으면 그렇습니다. 버스 1,500원과 지하철 1,550원 중 높은 기본요금 1,550원이 적용되고, 합산 거리가 10km를 넘는 만큼 5km마다 100원이 붙습니다."
+    ],
+    [
+     "쇼핑하려고 역을 나갔다가 요금을 두 번 냈습니다. 왜죠?",
+     "개찰을 나가면 이동이 끝나기 때문입니다. 같은 역 재입장이 무료인 것은 15분 안, 그리고 2호선 전 구간이나 1호선 서울역~청량리처럼 정해진 구간에만 해당합니다."
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>결론: 다섯 번 타도 한 번 요금</h2>\n<p>서울 요금은 '승차마다'가 아니라 <strong>'한 번의 이동'</strong>에 붙습니다. 교통카드 성인 <strong>1,550원</strong>이면 <strong>환승 4회, 승차 5회</strong>까지 — 지하철에서 지하철로, 버스에서 지하철로, 지하철에서 버스로 — 내릴 때마다 카드를 찍기만 하면 같은 요금으로 이어집니다.</p>\n<p>조건은 시계와 거리입니다. 내려서 찍은 순간부터 <strong>30분 안</strong>에 다음 차를 타면 요금이 그대로 이어지고, 넘기면 다음 태그에서 1,550원짜리 새 이동이 시작됩니다. 같은 요금은 구간마다가 아니라 <strong>이동 전체의 처음 10km</strong>까지를 덮습니다.</p>\n<p>실제로는 명동에서 홍대까지 노선을 갈아타도, 버스로 궁궐 문 앞까지 가도, 공연 뒤 버스로 숙소까지 돌아와도 각각 한 번. 반대로 중간에 30분이 넘는 커피 휴식을 끼우면 한 번이 두 번이 됩니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>시계: 낮에는 30분, 밤에는 60분</h2>\n<div class='table-wrap'><table class='data'>\n<caption>한 번 요금으로 다음 차에 탈 수 있는 시간, 서울 수도권 통합 요금 (2026년 12월 16일 확인)</caption>\n<thead><tr><th scope='col'>첫 차에서 내린 시각</th><th scope='col' class='num'>다음 승차까지</th><th scope='col'>쓰이는 장면</th></tr></thead>\n<tbody>\n<tr><td>07:00–21:00</td><td class='num'>30분</td><td>낮에 지하철에서 버스로 갈아탈 때</td></tr>\n<tr><td>21:00–07:00</td><td class='num'>60분</td><td>공연 뒤 지하철에서 마지막 두 정거장 버스로</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>서울시 '지하철 운임·환승 규칙' 기준. 시간은 내려서 찍은 순간부터 세며, 차가 출발한 시각부터가 아닙니다.</p>\n<p>여행자가 실제로 쓰는 쪽은 밤의 60분입니다. 22:00에 끝나는 공연이면 공연장 역에서 마지막 두 정거장을 채우는 버스까지 <strong>60분</strong>의 다리가 생깁니다. 낮 규칙이었다면 두 번 내야 했을 구간입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='distance'>두 번째 100원은 어디서 오나</h2>\n<p><strong>10km</strong>를 넘으면 이동 전체 거리에 대해 <strong>5km마다 100원</strong>이 붙습니다. 정액이 아니라 기본요금에 거리 구간을 더하는 구조입니다. 10km가 1,550원, 20km가 1,750원, 30km가 1,950원. 50km를 넘으면 8km마다 100원으로 바뀝니다.</p>\n{{FIGURE}}\n<p>이 거리 규칙 덕분에 두 구간 이동이 한 구간 값이 되는 일도 흔합니다. 홍대에서 시청까지 버스, 시청에서 경복궁까지 지하철이면 합계 1,550원입니다. 합산 거리가 기본 구간 안에 들고, 버스 1,500원과 지하철 1,550원 중 높은 쪽이 적용되기 때문입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='turnstile'>15분 재입장, 그리고 1,550원이 되는 출구</h2>\n<p>짧은 볼일을 위한 탈출구가 하나 있습니다. 대부분의 노선에서 개찰을 나간 뒤 <strong>15분 안</strong>에 같은 역으로 다시 들어오면 요금이 더 붙지 않습니다. 2·5·8·9호선 전 구간, 우이신설선·신림선, 그리고 1·3·4·6·7호선의 지정 구간(1호선은 서울역~청량리)이 대상입니다.</p>\n<p>그보다 길면 새 이동입니다. 명동에서 한 시간 쇼핑하고 다시 들어오면 다음 개찰에서 또 1,550원입니다. 내린 순간 이동이 끝났기 때문입니다. 쇼핑 두 곳에 귀가까지 하면 교통비는 1,550원이 아니라 4,650원 — 하루에 동네 세 곳을 도는 계획이라면 먼저 알아야 할 숫자입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fails'>할인이 사라지는 다섯 가지</h2>\n<p><strong>버스에서 내릴 때 안 찍는 것.</strong> 버스에는 개찰이 없어 뒷문 단말기가 내렸다는 유일한 기록입니다. 안 찍으면 다음 버스나 지하철에서 새 요금이 붙습니다.</p>\n<p><strong>같은 버스·같은 노선에 다시 타는 것.</strong> 30분 안이어도 방금 내린 차량이나 노선은 원래 새 요금입니다.</p>\n<p><strong>다섯 번째 승차.</strong> 환승은 4회까지입니다. 다섯 번째부터 새 이동이 되어, 다섯 번 갈아타는 경로는 두 번 요금이 됩니다.</p>\n<p><strong>현금으로 내는 것.</strong> 발매기 1회권과 버스 현금은 환승 할인 대상이 아니고, 1회권은 애초에 100원 비싼 1,650원입니다.</p>\n<p><strong>카드 한 장으로 두 명.</strong> 일행끼리는 탈 때 인원수를 기사에게 말하면 함께 환승할 수 있지만, 그 경우 지하철 환승 할인은 적용되지 않습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='morning'>06:30 이전, 그리고 나이별 요금</h2>\n<p>카드로 <strong>06:30</strong> 전에 첫 승차를 하면 기본요금이 20% 빠져 <strong>1,240원</strong>이 됩니다. 첫 한 번만 해당하고, 다른 교통수단에서 환승해 들어오는 경우에는 적용되지 않습니다. 이른 공항행은 싸게 시작하지만 싸게 유지되지는 않습니다.</p>\n<p>나이별로는 19세 이상 1,550원, 13~18세 <strong>900원</strong>, 6~12세 <strong>550원</strong>, 6세 미만은 보호자 동반 3명까지 무료. 1회권은 1,650원이라, 첫날 발매기에서 뽑는 사람은 한 번에 100원을 더 내고 환승 할인까지 포기하는 셈입니다. 첫 여행에서 가장 비싼 작은 실수입니다.</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "서울시 — 지하철 운임·환승 할인",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "서울시 — 교통수단, 버스 환승 규칙",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/"
+    ],
+    [
+     "서울시 — 대중교통 요금, 거리 구간",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — 서울 교통, 나이별 요금",
+     "https://english.visitseoul.net/getting-around-seoul/1184"
+    ]
+   ]
+  },
+  "es": {
+   "short": "1,550 won, cinco subidas, 30 minutos para cambiar",
+   "kicker": "Blog de K-TripKit · Aeropuerto y transporte",
+   "h1": "Dos trayectos, una tarifa: cómo funciona de verdad la regla de 30 minutos en Seúl",
+   "lead": "Seúl cobra por trayecto, no por vehículo. Una tarifa de adulto de 1,550 won cubre hasta cinco subidas —metro, bus, metro— si cada cambio ocurre dentro de 30 minutos de día y 60 minutos después de las 21:00. El reloj, el tramo de 10 km y las cinco formas de perder el descuento.",
+   "title": "Transbordos en el metro de Seúl: dos trayectos, una tarifa de 1,550 won",
+   "headline": "El reloj, la distancia y las cinco subidas",
+   "description": "Una tarifa de 1,550 won cubre hasta cinco subidas si transbordas en 30 minutos (60 después de las 21:00). El tramo de 10 km, la reentrada de 15 minutos y las tarifas por edad, revisado el 16 dic 2026.",
+   "summary": [
+    "Una tarifa de adulto de 1,550 won cubre hasta cuatro transbordos y cinco subidas, siempre que cada cambio se haga dentro de los 30 minutos posteriores a marcar la salida: 60 minutos entre las 21:00 y las 07:00.",
+    "La base paga los primeros 10 km del trayecto completo, no de cada tramo; más allá son 100 won por cada 5 km, y la base más alta de los modos usados fija el precio.",
+    "Si no marcas al bajar del bus pierdes el transbordo, la quinta subida abre un trayecto nuevo y el billete sencillo de 1,650 renuncia al descuento desde el principio."
+   ],
+   "keywords": [
+    "metro de seúl transbordo 30 minutos",
+    "tarjeta de transporte corea transbordo gratis",
+    "bus metro seúl descuento transbordo",
+    "t-money una tarifa dos trayectos",
+    "tarifa metro seúl 1550 won distancia"
+   ],
+   "cover_alt": "Ilustración cálida de un pasillo de transbordo del metro de Seúl al atardecer: dos viajeros con tarjeta de transporte cruzan un torno iluminado, un autobús espera arriba en la calle y las paredes de la estación combinan ocre y verde",
+   "figure_alt": "Gráfico de barras de la tarifa de metro de Seúl por distancia: 10 km 1,550 won, 20 km 1,750, 30 km 1,950, 40 km 2,150 y 50 km 2,350 won",
+   "figure_caption": "Tarifa de adulto con tarjeta según la distancia total del trayecto: 1,550 won cubren los primeros 10 km y después 100 won por cada 5 km hasta 50 km (100 won por 8 km más allá). Tabla del Gobierno Metropolitano de Seúl, revisada el 16 dic 2026.",
+   "figure": {
+    "unit": "won",
+    "bars": [
+     {
+      "label": "Hasta 10 km",
+      "text": "1,550",
+      "value": 1550,
+      "note": "el tramo base"
+     },
+     {
+      "label": "20 km",
+      "text": "1,750",
+      "value": 1750,
+      "note": "+100 por 5 km"
+     },
+     {
+      "label": "30 km",
+      "text": "1,950",
+      "value": 1950,
+      "note": "+100 por 5 km"
+     },
+     {
+      "label": "40 km",
+      "text": "2,150",
+      "value": 2150,
+      "note": "+100 por 5 km"
+     },
+     {
+      "label": "50 km",
+      "text": "2,350",
+      "value": 2350,
+      "note": "luego 100 por 8 km",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "¿Hay que marcar la tarjeta al bajar de un bus en Seúl?",
+     "Sí. El bus no tiene torno, así que el lector de la puerta trasera es el único registro de que bajaste. Sin ese marcaje, el siguiente bus o metro cobra una tarifa nueva y se pierde el descuento."
+    ],
+    [
+     "¿Cuántos transbordos permite una tarifa del metro de Seúl?",
+     "Cuatro transbordos, es decir cinco subidas, en el metro metropolitano, los buses urbanos y de barrio de Seúl, los buses de Gyeongin e Incheon y GTX-A. La sexta subida abre un trayecto nuevo."
+    ],
+    [
+     "¿Los 30 minutos cuentan desde que marcas al bajar o desde que sale el vehículo?",
+     "Desde el marcaje al bajar. Son 30 minutos entre las 07:00 y las 21:00, y 60 minutos entre las 21:00 y las 07:00 del día siguiente."
+    ],
+    [
+     "¿Una tarifa cubre bus y luego metro?",
+     "Sí, marcando la tarjeta en los dos. Se cobra la base más alta, 1,550 para un trayecto de bus y metro, más 100 won por cada 5 km de distancia combinada por encima de 10 km."
+    ],
+    [
+     "¿Por qué me cobraron dos veces por salir a comprar?",
+     "Porque salir del área de pago termina el trayecto. La reentrada en la misma estación es gratis solo dentro de 15 minutos y solo en las líneas donde se aplica, como la línea 2 completa y el tramo Seoul Station–Cheongnyangni de la línea 1."
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>La respuesta corta: cinco viajes, una tarifa</h2>\n<p>Seúl cobra por <strong>trayecto</strong>, no por trayecto en cada vehículo. Una tarifa de adulto de <strong>1,550 won</strong> con tarjeta de transporte cubre hasta <strong>cuatro transbordos y cinco subidas</strong> —metro a metro, bus a metro, metro a bus— siempre que marques la tarjeta al bajar de cada vehículo y no dejes pasar demasiado tiempo.</p>\n<p>La trampa es un reloj y una distancia. Si haces el transbordo en los <strong>30 minutos</strong> siguientes a bajar, el trayecto continúa con la misma tarifa; si se pasa el plazo, el siguiente marcaje abre un trayecto nuevo de 1,550 won. La misma tarifa cubre los primeros <strong>10 km</strong> del trayecto completo, no de cada tramo.</p>\n<p>En la práctica: de Myeongdong a Hongdae cambiando de línea, un bus hasta la puerta de un palacio, el show y el bus de vuelta al hotel: cada uno es una tarifa. Una parada de café de más de media hora en medio convierte una tarifa en dos.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>El reloj: 30 minutos de día, 60 de noche</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Tiempo para tomar el siguiente vehículo con una sola tarifa, tarifa integrada del área metropolitana de Seúl (revisado el 16 dic 2026)</caption>\n<thead><tr><th scope='col'>Marcas al bajar del primer vehículo</th><th scope='col' class='num'>Sube al siguiente antes de</th><th scope='col'>Cuándo lo vas a usar</th></tr></thead>\n<tbody>\n<tr><td>07:00–21:00</td><td class='num'>30 min</td><td>Un cambio de metro a bus a media tarde</td></tr>\n<tr><td>21:00–07:00</td><td class='num'>60 min</td><td>Después del concierto: metro y luego el bus de las dos últimas paradas</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Gobierno Metropolitano de Seúl, tarifas de metro y reglas de transbordo. El plazo corre desde el momento en que marcas al bajar, no desde que el vehículo sale de la parada.</p>\n<p>El plazo nocturno es el que el viajero realmente usa. Un concierto que termina a las 22:00 deja un puente de <strong>60 minutos</strong> desde la estación del recinto hasta el bus que completa el camino; con la regla de día eso habría sido una segunda tarifa.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='distance'>De dónde salen los segundos 100 won</h2>\n<p>Pasados los <strong>10 km</strong>, la tarifa suma <strong>100 won por cada 5 km</strong> de la distancia total del trayecto, así que no es un precio plano: es una base más un tramo por distancia. Diez kilómetros son 1,550; veinte, 1,750; treinta, 1,950. Por encima de 50 km el escalón pasa a 100 won cada 8 km.</p>\n{{FIGURE}}\n<p>Esa misma regla explica por qué dos tramos suelen costar lo mismo que uno: un bus de Hongdae a City Hall y el metro hasta Gyeongbokgung suman 1,550 won, porque la distancia combinada sigue dentro del tramo base y la tarifa de metro (1,550) es la más alta de las dos bases.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='turnstile'>Los 15 minutos de reentrada y la salida que cuesta 1,550</h2>\n<p>Hay una válvula de escape para un recado corto. En buena parte de la red puedes salir por el torno y volver a entrar en <strong>la misma estación dentro de 15 minutos</strong> sin pagar otra vez. Vale para las líneas 2, 5, 8 y 9 completas, las líneas Ui-Sinseol y Sillim, y tramos concretos de las líneas 1, 3, 4, 6 y 7 —en la línea 1, por ejemplo, entre Seoul Station y Cheongnyangni.</p>\n<p>Más tiempo es un trayecto nuevo. Sales en Myeongdong a comprar una hora y el siguiente torno vuelve a pedir 1,550, porque el trayecto terminó al marcar la salida. Dos paradas de compras más la vuelta son 4,650 won de transporte, no 1,550: un dato que conviene saber antes de planear un día por tres barrios.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fails'>Cinco formas de perder el descuento</h2>\n<p><strong>No marcar al bajar del bus.</strong> El bus no tiene torno: el lector de la puerta trasera es el único registro de que bajaste. Sin ese marcaje, el siguiente bus cobra una tarifa nueva.</p>\n<p><strong>Volver al mismo bus o a la misma línea.</strong> Subir otra vez al vehículo que acabas de dejar es tarifa nueva por diseño, aunque estés dentro de los 30 minutos.</p>\n<p><strong>La quinta subida.</strong> El límite son cuatro transbordos. La quinta subida abre otro trayecto, así que una ruta con cinco enlaces son dos tarifas.</p>\n<p><strong>Pagar en efectivo.</strong> El billete sencillo de la máquina y el efectivo en el bus renuncian al descuento de transbordo, y el billete ya cuesta 100 won más.</p>\n<p><strong>Dos personas con una tarjeta.</strong> Un grupo puede transbordar junto si avisa al conductor del número de pasajeros al subir, pero en ese caso no se aplica el descuento de transbordo del metro.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='morning'>Antes de las 06:30 y las tarifas por edad</h2>\n<p>La primera subida antes de las <strong>06:30</strong> con tarjeta tiene un 20% de descuento sobre la base: <strong>1,240 won</strong> en lugar de 1,550. Solo cubre la primera subida y no se aplica si vienes transbordando de otro modo de transporte: la salida temprana al aeropuerto empieza barata y no sigue barata.</p>\n<p>Por edad: 19 años o más 1,550; 13–18 <strong>900</strong>; 6–12 <strong>550</strong>; menores de 6 gratis, hasta tres niños con un adulto. El billete sencillo cuesta 1,650, así que quien lo compra en la máquina el primer día paga 100 won más por viaje <em>y</em> pierde el transbordo: el pequeño error más caro de un primer viaje.</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "Gobierno Metropolitano de Seúl — tarifas de metro y transbordos",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "Gobierno Metropolitano de Seúl — modos de transporte, reglas de transbordo en bus",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/"
+    ],
+    [
+     "Gobierno Metropolitano de Seúl — tarifas del transporte público, tramos por distancia",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — moverse por Seúl, tarifas por edad",
+     "https://english.visitseoul.net/getting-around-seoul/1184"
+    ]
+   ]
+  },
+  "id": {
+   "short": "1.550 won, lima kali naik, 30 menit untuk transit",
+   "kicker": "Blog K-TripKit · Bandara & transportasi",
+   "h1": "Dua perjalanan, satu tarif: cara kerja aturan transit 30 menit di Seoul",
+   "lead": "Seoul menagih per perjalanan, bukan per kendaraan. Satu tarif dewasa 1.550 won mencakup sampai lima kali naik — MRT, bus, MRT — bila setiap pergantian terjadi dalam 30 menit pada siang hari dan 60 menit setelah pukul 21:00. Jamnya, pita jarak 10 km, dan lima cara diskon hilang.",
+   "title": "Transit MRT Seoul: dua perjalanan dengan satu tarif 1.550 won",
+   "headline": "Jam, jarak, dan lima kali naik",
+   "description": "Satu tarif 1.550 won mencakup sampai lima kali naik bila transit dalam 30 menit (60 menit setelah 21:00). Aturan jarak 10 km, masuk kembali 15 menit, dan tarif menurut usia, dicek 16 Des 2026.",
+   "summary": [
+    "Tarif dewasa 1.550 won mencakup sampai empat kali transit dan lima kali naik, asalkan setiap pergantian dilakukan dalam 30 menit setelah menempel kartu turun — 60 menit antara pukul 21:00 dan 07:00.",
+    "Tarif dasar menanggung 10 km pertama dari seluruh perjalanan, bukan setiap ruas; selebihnya 100 won per 5 km, dan tarif dasar tertinggi di antara moda yang dipakai yang berlaku.",
+    "Tidak menempel kartu saat turun dari bus menghilangkan transit, naik kelima membuka perjalanan baru, dan tiket sekali jalan 1.650 melepas diskon sejak awal."
+   ],
+   "keywords": [
+    "mrt seoul transit 30 menit",
+    "kartu transportasi korea transit gratis",
+    "bus mrt seoul diskon transit",
+    "t-money satu tarif dua perjalanan",
+    "tarif mrt seoul 1550 won jarak"
+   ],
+   "cover_alt": "Ilustrasi hangat lorong transit MRT Seoul saat senja: dua pelancong dengan kartu transportasi melewati gerbang yang menyala, bus menunggu di jalan di atasnya, dinding stasiun berwarna kuning tua dan hijau",
+   "figure_alt": "Grafik batang tarif MRT Seoul menurut jarak: 10 km 1.550 won, 20 km 1.750, 30 km 1.950, 40 km 2.150, dan 50 km 2.350 won",
+   "figure_caption": "Tarif dewasa dengan kartu menurut total jarak perjalanan: 1.550 won untuk 10 km pertama, lalu 100 won per 5 km sampai 50 km (100 won per 8 km setelahnya). Tabel tarif Pemerintah Metropolitan Seoul, dicek 16 Des 2026.",
+   "figure": {
+    "unit": "won",
+    "bars": [
+     {
+      "label": "Sampai 10 km",
+      "text": "1.550",
+      "value": 1550,
+      "note": "pita dasar"
+     },
+     {
+      "label": "20 km",
+      "text": "1.750",
+      "value": 1750,
+      "note": "+100 per 5 km"
+     },
+     {
+      "label": "30 km",
+      "text": "1.950",
+      "value": 1950,
+      "note": "+100 per 5 km"
+     },
+     {
+      "label": "40 km",
+      "text": "2.150",
+      "value": 2150,
+      "note": "+100 per 5 km"
+     },
+     {
+      "label": "50 km",
+      "text": "2.350",
+      "value": 2350,
+      "note": "lalu 100 per 8 km",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Apakah kartu harus ditempel saat turun dari bus di Seoul?",
+     "Ya. Bus tidak punya gerbang, jadi pembaca di pintu belakang adalah satu-satunya catatan bahwa Anda turun. Bila tidak ditempel, bus atau MRT berikutnya menagih tarif baru dan diskon transit hilang."
+    ],
+    [
+     "Berapa kali transit yang diperbolehkan dengan satu tarif MRT Seoul?",
+     "Empat kali transit, berarti lima kali naik, di MRT metropolitan, bus kota dan bus lingkungan Seoul, bus Gyeongin dan Incheon, serta GTX-A. Naik keenam membuka perjalanan baru."
+    ],
+    [
+     "30 menit dihitung dari tempelan turun atau dari kendaraan berangkat?",
+     "Dari tempelan turun. Jendelanya 30 menit antara 07:00 dan 21:00, serta 60 menit antara 21:00 dan 07:00 pagi berikutnya."
+    ],
+    [
+     "Apakah satu tarif mencakup bus lalu MRT?",
+     "Ya, bila kartu ditempel di keduanya. Yang ditagih tarif dasar tertinggi, 1.550 untuk perjalanan bus dan MRT, ditambah 100 won per 5 km jarak gabungan di atas 10 km."
+    ],
+    [
+     "Kenapa saya ditagih dua kali hanya karena keluar sebentar ke toko?",
+     "Karena keluar dari area berbayar mengakhiri perjalanan. Masuk kembali di stasiun yang sama gratis hanya dalam 15 menit, dan hanya di jalur yang diberlakukan, seperti seluruh jalur 2 dan ruas Seoul Station–Cheongnyangni jalur 1."
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>Jawaban singkat: lima perjalanan, satu tarif</h2>\n<p>Seoul menagih per <strong>perjalanan</strong>, bukan per kendaraan. Satu tarif dewasa <strong>1.550 won</strong> dengan kartu transportasi mencakup sampai <strong>empat kali transit dan lima kali naik</strong> — MRT ke MRT, bus ke MRT, MRT ke bus — asalkan kartu ditempel setiap kali turun dan waktunya tidak terlewat.</p>\n<p>Jebakannya ada pada jam dan jarak. Transit dalam <strong>30 menit</strong> setelah turun dan perjalanan berlanjut dengan tarif yang sama; lewat dari itu, tempelan berikutnya membuka perjalanan baru 1.550 won. Tarif yang sama menanggung <strong>10 km pertama</strong> dari seluruh perjalanan, bukan 10 km untuk setiap ruas.</p>\n<p>Praktiknya: Myeongdong ke Hongdae dengan satu kali ganti jalur, bus ke gerbang istana, pertunjukan lalu bus pulang ke penginapan — masing-masing satu tarif. Berhenti minum kopi lebih dari setengah jam di tengah mengubah satu tarif menjadi dua.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>Jamnya: 30 menit siang, 60 menit malam</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Batas waktu untuk naik kendaraan berikutnya dengan satu tarif, tarif terpadu wilayah metropolitan Seoul (dicek 16 Des 2026)</caption>\n<thead><tr><th scope='col'>Tempel kartu turun dari kendaraan pertama</th><th scope='col' class='num'>Naik berikutnya sebelum</th><th scope='col'>Kapan dipakai</th></tr></thead>\n<tbody>\n<tr><td>07:00–21:00</td><td class='num'>30 menit</td><td>Ganti MRT ke bus di siang atau sore hari</td></tr>\n<tr><td>21:00–07:00</td><td class='num'>60 menit</td><td>Setelah konser: MRT lalu bus untuk dua halte terakhir</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Pemerintah Metropolitan Seoul, tarif MRT dan aturan transit. Batas waktu dihitung dari saat kartu ditempel turun, bukan dari saat kendaraan meninggalkan halte.</p>\n<p>Yang benar-benar dipakai pelancong adalah jendela malam. Konser yang selesai pukul 22:00 memberi jembatan <strong>60 menit</strong> dari stasiun venue ke bus yang menuntaskan perjalanan; dengan aturan siang, ruas itu akan ditagih dua kali.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='distance'>Dari mana 100 won kedua muncul</h2>\n<p>Melewati <strong>10 km</strong>, tarif menambah <strong>100 won per 5 km</strong> dari total jarak perjalanan, jadi bukan tarif rata melainkan tarif dasar plus pita jarak. Sepuluh kilometer 1.550; dua puluh 1.750; tiga puluh 1.950. Di atas 50 km, langkahnya berubah menjadi 100 won per 8 km.</p>\n{{FIGURE}}\n<p>Aturan jarak inilah yang membuat perjalanan dua ruas sering sama harganya dengan satu ruas: bus dari Hongdae ke City Hall lalu MRT ke Gyeongbokgung totalnya 1.550 won, karena jarak gabungannya masih di dalam pita dasar dan tarif MRT 1.550 adalah yang tertinggi di antara kedua tarif dasar.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='turnstile'>Masuk kembali 15 menit, dan pintu keluar berharga 1.550</h2>\n<p>Ada satu jalan keluar untuk urusan singkat. Di sebagian besar jaringan, Anda bisa keluar lewat gerbang dan masuk lagi ke <strong>stasiun yang sama dalam 15 menit</strong> tanpa bayar lagi. Berlaku untuk seluruh jalur 2, 5, 8, 9, jalur Ui-Sinseol dan Sillim, serta ruas tertentu jalur 1, 3, 4, 6, dan 7 — misalnya jalur 1 antara Seoul Station dan Cheongnyangni.</p>\n<p>Lebih lama dari itu berarti perjalanan baru. Keluar di Myeongdong untuk belanja sejam dan gerbang berikutnya menagih 1.550 lagi, karena perjalanan selesai saat kartu ditempel keluar. Dua tempat belanja plus perjalanan pulang berarti 4.650 won tarif, bukan 1.550 — angka yang perlu diketahui sebelum merencanakan satu hari untuk tiga kawasan.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fails'>Lima cara diskon hilang</h2>\n<p><strong>Tidak menempel kartu saat turun dari bus.</strong> Bus tidak punya gerbang, jadi pembaca di pintu belakang adalah satu-satunya catatan bahwa Anda turun. Tanpa itu, bus berikutnya menagih tarif baru.</p>\n<p><strong>Naik lagi ke bus atau jalur yang sama.</strong> Kembali ke kendaraan yang baru ditinggalkan dihitung tarif baru, meski masih dalam 30 menit.</p>\n<p><strong>Naik kelima.</strong> Batasnya empat kali transit. Naik kelima membuka perjalanan baru, jadi rute dengan lima sambungan berharga dua tarif.</p>\n<p><strong>Bayar tunai.</strong> Tiket sekali jalan dari mesin dan tunai di bus melepas diskon transit sepenuhnya, dan tiketnya sudah lebih mahal 100 won.</p>\n<p><strong>Dua orang satu kartu.</strong> Rombongan bisa transit bersama jika memberi tahu jumlah penumpang saat naik, tetapi diskon transit MRT tidak berlaku untuk cara itu.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='morning'>Sebelum 06:30, dan tarif menurut usia</h2>\n<p>Naik pertama sebelum <strong>06:30</strong> dengan kartu mendapat potongan 20% dari tarif dasar: <strong>1.240 won</strong>, bukan 1.550. Hanya untuk naik pertama, dan tidak berlaku bila Anda transit dari moda lain — perjalanan dini hari ke bandara murah di awal, tetapi tidak murah sampai tujuan.</p>\n<p>Menurut usia: 19 tahun ke atas 1.550; 13–18 <strong>900</strong>; 6–12 <strong>550</strong>; di bawah 6 gratis sampai tiga anak dengan pendamping. Tiket sekali jalan 1.650, jadi yang membelinya di mesin pada hari pertama membayar 100 won lebih mahal setiap naik <em>dan</em> kehilangan transit: kesalahan kecil paling mahal di perjalanan pertama.</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "Pemerintah Metropolitan Seoul — tarif MRT dan transit",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "Pemerintah Metropolitan Seoul — moda transportasi, aturan transit bus",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/"
+    ],
+    [
+     "Pemerintah Metropolitan Seoul — tarif angkutan umum, pita jarak",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — berkeliling Seoul, tarif menurut usia",
+     "https://english.visitseoul.net/getting-around-seoul/1184"
+    ]
+   ]
+  }
+ }
+}

@@ -628,6 +628,66 @@ Stops: 불국사 (불국사, 100 min); 대릉원 (대릉원, 60 min); 첨성대 
 Palaces, K-pop, shopping and the river — one city, four days, no wasted transfers.
 Stops: 1일차 · 경복궁 · 북촌 (경복궁역, 240 min); 2일차 · 케이팝 코스 (삼성역, 300 min); 3일차 · 명동 · 성수 (명동역, 240 min); 4일차 · 한강 · 야시장 (여의나루역, 180 min)
 
+## Blog: A Seoul shopping day in 360 minutes: Myeongdong, Dongdaemun, Seongsu, COEX
+Myeongdong 120 minutes, Dongdaemun 90, Seongsu 90 and COEX 60: three direct subway rides, 6,200 won of fares, and the 15,000-won and 1,000,000-won lines that decide each tax refund. Checked 16 Dec 2026.
+
+Answer:
+- Four stops total 360 minutes, and Myeongdong to Dongdaemun on Line 4, Dongdaemun to Seongsu and Seongsu to Samseong on Line 2 are all direct rides.
+- Each stop is its own fare because leaving the paid area ends the trip: four rides at 1,550 won is 6,200, and a single-journey ticket at 1,650 costs more over the day.
+- A receipt under 15,000 won returns nothing, 100,000 returns 7,000, an instant refund stops at 1,000,000 per receipt, and every shop shares one 5,000,000-won trip ceiling.
+
+FAQ:
+Q: How much does a shopping day in Seoul cost in transport?
+A: Four stops is four fares at 1,550 won, so 6,200 won, plus the ride home. Each stop ends the trip because you leave the paid area, and the 15-minute re-entry rule does not cover a 90-minute stop.
+Q: Which subway lines connect these four stops?
+A: Line 4 from Myeongdong to Dongdaemun History & Culture Park, then Line 2 to Seongsu and on to Samseong for COEX. Three rides, no line changes in the middle.
+Q: Do I get a tax refund on small purchases?
+A: Only from 15,000 won per receipt. Below that, nothing — so buy two 12,000-won items on one receipt (24,000) and the refund is 1,000 won instead of zero.
+Q: Can I claim the refund in Myeongdong instead of the airport?
+A: Many Myeongdong shops refund at the till when you show a passport. Shops that only issue a voucher can be settled at a downtown counter or kiosk, or at the airport after customs.
+Q: Is this day possible in the rain?
+A: Yes, with the order changed: Dongdaemun and COEX are indoors while Myeongdong and Seongsu are streets, so move the indoor pair to the wet hours and the two street stops to the dry ones.
+
+## Blog: Which shops refund the tax at the till — and what to do when yours does not
+How to tell an immediate-refund shop from a voucher shop, the 15,000-won minimum, the 1,000,000 per-receipt and 5,000,000 per-trip ceilings, and what cancels a refund after payment. Checked 16 Dec 2026.
+
+Answer:
+- A shop with an Immediate Tax Refund sticker deducts the tax at the till, so nothing is left to claim at the airport; a shop with a refund-operator logo gives you a voucher instead.
+- The minimum is 15,000 won per receipt, immediate refunds stop at 1,000,000 won per receipt, and every channel shares one 5,000,000-won ceiling per stay.
+- Opened or used goods, duty-free items, services and anything claimed after 3 months are outside the system, and a refund of 75,000 won or more needs customs to see the goods first.
+
+FAQ:
+Q: How do I know if a Korean shop does immediate tax refund?
+A: Look for the Tax Free / Immediate Tax Refund sticker by the till or the door. If the staff ask for your passport before taking payment, the sale will be rung up without tax; if they hand you a form with an operator logo instead, you have a voucher to claim later.
+Q: What is the minimum purchase for a tax refund in Korea?
+A: 15,000 won per receipt, on every channel — at the till, at a downtown counter and at the airport. A 12,000-won receipt gets nothing back even if the shop has the sticker.
+Q: Can I get an immediate refund on a 1.5 million won purchase?
+A: No. Immediate refunds stop at 1,000,000 won per receipt, so the purchase has to be split into two receipts at the till, or it becomes a general refund with a voucher. The trip ceiling of 5,000,000 won applies to all of it.
+Q: Do I have to show the goods to customs?
+A: Only when the refund is 75,000 won or more: then customs must see the goods and stamp the voucher before the counter pays. Below that the kiosk usually pays without that step.
+Q: Can I claim a refund on something I already used?
+A: No. Opened or used items are excluded, as are services such as cooked food, duty-free goods and anything prohibited by law. The goods also have to leave Korea within 3 months of purchase.
+
+## Blog: Two rides, one fare: how Seoul's 30-minute transfer rule actually works
+One 1,550-won fare covers up to five boardings if you transfer within 30 minutes (60 minutes after 21:00). The 10 km distance rule, the 15-minute re-entry and the fares by age, checked 16 Dec 2026.
+
+Answer:
+- A 1,550-won adult fare covers up to four transfers and five boardings, as long as each change is made within 30 minutes of tapping off — 60 minutes between 21:00 and 07:00.
+- The base fare pays for the first 10 km of the whole trip, not each leg; beyond that it is 100 won per 5 km, and the highest base fare among the modes you use sets the price.
+- Tap off every bus or the transfer is lost, a fifth boarding starts a new trip, and a single-journey ticket at 1,650 gives up the transfer entirely.
+
+FAQ:
+Q: Do I have to tap my card when getting off a Seoul bus?
+A: Yes. A bus has no ticket gate, so the reader by the rear door is the only record that you left. If you do not tap off, the next bus or subway charges a new fare and the transfer discount is lost.
+Q: How many transfers does one Seoul subway fare allow?
+A: Four transfers, which is five boardings in total, across the metropolitan subway, Seoul city and village buses, Gyeongin and Incheon buses and GTX-A. The fifth ride starts a new trip.
+Q: Is the 30-minute transfer window counted from the tap-off or from when the vehicle leaves?
+A: From the tap-off. The window is 30 minutes between 07:00 and 21:00, and 60 minutes between 21:00 and 07:00 the next morning.
+Q: Does one fare cover a bus and then the subway?
+A: Yes, when you tap a transit card on both. The higher of the two base fares is charged — 1,550 for a bus-and-subway trip — plus 100 won per 5 km of combined distance beyond 10 km.
+Q: Why did I get charged twice for a short trip to a shop?
+A: Because leaving the paid area ends the trip. A re-entry at the same station is free only within 15 minutes, and only on the lines where that rule applies, such as all of Line 2 and the Seoul Station–Cheongnyangni stretch of Line 1.
+
 ## Blog: The concert ends at 22:00: the last train leaves the venue, but the last airport train is 23:40
 Venue last trains run 23:07 to 00:54 into Seoul, but the last airport-bound train leaves Seoul Station at 23:40. Margins per venue, taxi ranges and the 05:20 first train, checked 15 Dec 2026.
 

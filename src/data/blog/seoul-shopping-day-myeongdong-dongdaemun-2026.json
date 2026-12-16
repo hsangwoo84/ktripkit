@@ -1,0 +1,685 @@
+{
+ "slug": "seoul-shopping-day-myeongdong-dongdaemun-2026",
+ "category": "course",
+ "publish": "2026-12-16",
+ "updated": "2026-12-16",
+ "order": 97,
+ "cta": [
+  "tax-refund",
+  "live-korea"
+ ],
+ "langs": {
+  "en": {
+   "short": "Four stops, 360 minutes, 6,200 won of fares",
+   "kicker": "K-TripKit Blog · Routes & areas",
+   "h1": "A Seoul shopping day in 360 minutes: Myeongdong, Dongdaemun, Seongsu, COEX",
+   "lead": "Four stops that connect without a single change of plan: cosmetics in Myeongdong, malls at Dongdaemun, concept stores in Seongsu, one indoor mall at COEX. Six hours on foot, 6,200 won of subway fares, and the 15,000-won receipt minimum that decides whether any of it comes back as tax.",
+   "title": "Seoul shopping day: four stops, 360 minutes and 6,200 won of subway fares",
+   "headline": "Cosmetics, malls, concept stores, one last mall",
+   "description": "Myeongdong 120 minutes, Dongdaemun 90, Seongsu 90 and COEX 60: three direct subway rides, 6,200 won of fares, and the 15,000-won and 1,000,000-won lines that decide each tax refund. Checked 16 Dec 2026.",
+   "summary": [
+    "Four stops total 360 minutes, and Myeongdong to Dongdaemun on Line 4, Dongdaemun to Seongsu and Seongsu to Samseong on Line 2 are all direct rides.",
+    "Each stop is its own fare because leaving the paid area ends the trip: four rides at 1,550 won is 6,200, and a single-journey ticket at 1,650 costs more over the day.",
+    "A receipt under 15,000 won returns nothing, 100,000 returns 7,000, an instant refund stops at 1,000,000 per receipt, and every shop shares one 5,000,000-won trip ceiling."
+   ],
+   "keywords": [
+    "seoul shopping itinerary one day",
+    "myeongdong dongdaemun seongsu coex route",
+    "seoul shopping tax refund 15000 receipt",
+    "seoul subway fare four rides shopping day",
+    "korea shopping day cost"
+   ],
+   "cover_alt": "Warm illustration of a Seoul shopping street in the late afternoon: paper bags in a shopper's hands, a cosmetics shop window glowing, a mall tower behind and the DDP curve in the distance, ochre and teal palette",
+   "figure_alt": "Bar chart of the shopping day's stop lengths: Myeongdong 120 minutes, Dongdaemun 90, Seongsu 90 and COEX 60, totalling 360 minutes",
+   "figure_caption": "Minutes per stop on the four-stop shopping route, from the site's own course data. The 360 total excludes the three subway rides between them. Checked 16 Dec 2026.",
+   "figure": {
+    "unit": "minutes",
+    "bars": [
+     {
+      "label": "Myeongdong",
+      "text": "120",
+      "value": 120,
+      "note": "cosmetics"
+     },
+     {
+      "label": "Dongdaemun",
+      "text": "90",
+      "value": 90,
+      "note": "malls and DDP"
+     },
+     {
+      "label": "Seongsu",
+      "text": "90",
+      "value": 90,
+      "note": "concept stores"
+     },
+     {
+      "label": "COEX",
+      "text": "60",
+      "value": 60,
+      "note": "one indoor mall",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "How much does a shopping day in Seoul cost in transport?",
+     "Four stops is four fares at 1,550 won, so 6,200 won, plus the ride home. Each stop ends the trip because you leave the paid area, and the 15-minute re-entry rule does not cover a 90-minute stop."
+    ],
+    [
+     "Which subway lines connect these four stops?",
+     "Line 4 from Myeongdong to Dongdaemun History & Culture Park, then Line 2 to Seongsu and on to Samseong for COEX. Three rides, no line changes in the middle."
+    ],
+    [
+     "Do I get a tax refund on small purchases?",
+     "Only from 15,000 won per receipt. Below that, nothing — so buy two 12,000-won items on one receipt (24,000) and the refund is 1,000 won instead of zero."
+    ],
+    [
+     "Can I claim the refund in Myeongdong instead of the airport?",
+     "Many Myeongdong shops refund at the till when you show a passport. Shops that only issue a voucher can be settled at a downtown counter or kiosk, or at the airport after customs."
+    ],
+    [
+     "Is this day possible in the rain?",
+     "Yes, with the order changed: Dongdaemun and COEX are indoors while Myeongdong and Seongsu are streets, so move the indoor pair to the wet hours and the two street stops to the dry ones."
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>The day in five numbers</h2>\n<p>A Seoul shopping day that actually works is <strong>four stops, 360 minutes and 6,200 won of subway fares</strong>: Myeongdong for cosmetics (120 minutes), Dongdaemun for the malls and DDP (90), Seongsu for concept stores (90), COEX for the last hour (60). Every pair of stops is a direct line, and every stop is a separate fare because you leave the paid area each time.</p>\n<p>The second set of numbers is the refund: <strong>15,000 won per receipt</strong> is the minimum, <strong>100,000 won returns 7,000</strong>, and an instant refund at the till stops at <strong>1,000,000 won</strong> per receipt. Get those two sets wrong and the day costs more than it should in both directions — time and tax.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>The order, and why it is that order</h2>\n<div class='table-wrap'><table class='data'>\n<caption>The four stops, the line that connects them and the time each one deserves (checked 16 Dec 2026)</caption>\n<thead><tr><th scope='col'>Stop</th><th scope='col'>Station</th><th scope='col' class='num'>Minutes</th><th scope='col'>What you are here for</th></tr></thead>\n<tbody>\n<tr><td>Myeongdong</td><td>Myeongdong, Line 4</td><td class='num'>120</td><td>Cosmetics and skincare, the densest cluster in the city</td></tr>\n<tr><td>Dongdaemun</td><td>Dongdaemun History &amp; Culture Park, Lines 2 and 4</td><td class='num'>90</td><td>Malls and DDP, fashion by the floor</td></tr>\n<tr><td>Seongsu</td><td>Seongsu, Line 2</td><td class='num'>90</td><td>Concept stores and small brands, one street at a time</td></tr>\n<tr><td>COEX</td><td>Samseong, Line 2</td><td class='num'>60</td><td>One indoor mall to finish, with everything in one building</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Stop times from the site's four-stop shopping course; stations and lines from the Seoul metro map. Fares are the 1,550-won adult card fare.</p>\n<p>Line 4 runs Myeongdong to Dongdaemun History &amp; Culture Park without a change, and Line 2 connects that station to Seongsu and then to Samseong without one. That is the whole reason for this order: <strong>three direct rides</strong>, no platform hunting with bags.</p>\n<p>Do it the other way round and the last stop is Myeongdong at 21:00, when the street is at its most crowded and the tax refund counters in the shops have the longest queue. Start there instead, while the staff have time to process a passport.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>Four rides, 6,200 won, and why not one fare</h2>\n<p>Leaving the paid area ends a trip, so each stop is its own 1,550 won: <strong>four rides, 6,200 won</strong>. The 15-minute re-entry rule does not help here — 90 minutes in a mall is not a re-entry, it is a new trip.</p>\n{{FIGURE}}\n<p>The tempting alternative, a single-journey ticket from the machine at 1,650, costs 400 won more over the day and gives up the transfer discount entirely. If the day ends with a bus instead of a train, the transfer still works from the last subway tap — which is the only case where the card saves you something on this route.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='refund'>Buying in 15,000-won steps</h2>\n<p>Every stop on this route has refund-capable shops, and the arithmetic is the same everywhere. A receipt under <strong>15,000 won</strong> gets nothing back, so a 12,000-won lipstick bought alone is a 12,000-won lipstick. Two of them on one receipt at 24,000 returns <strong>1,000</strong>.</p>\n<p>Then the steps: <strong>50,000 returns 3,000</strong>, <strong>100,000 returns 7,000</strong>, and the rate keeps climbing to 7.5% at a million. But an instant refund at the till stops at <strong>1,000,000 won per receipt</strong>, so a bigger purchase has to be split at the counter or it becomes a voucher you claim at the airport. The trip ceiling is <strong>5,000,000 won</strong>, shared by every shop on this route.</p>\n<p>Practically: keep the passport out in Myeongdong and Seongsu, where the shops settle at the till, and ask at the counter whether the branch does immediate refund at all. If it only issues a voucher, the stop at COEX is the place to claim it — a downtown counter or kiosk before the flight saves the airport queue.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='time'>What the day costs in time, not money</h2>\n<p>The four stops use <strong>six hours</strong> of walking, queueing and looking, before any travel time between them. Add roughly 15 minutes per ride and the day is a full one; a <strong>fifth stop</strong> is where these itineraries usually break, because the last two stops are the ones people cut short anyway.</p>\n<p>If the trip includes a show that evening, the shopping day and the concert day are different days: the venue clocks and last trains are their own article. And if it rains, the order still holds — Dongdaemun and COEX are indoors, Myeongdong and Seongsu are not, so move the indoor pair to the wet hours.</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "Seoul Metropolitan Government — subway fares and distance bands",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — getting around Seoul, fares by age",
+     "https://english.visitseoul.net/getting-around-seoul/1184"
+    ],
+    [
+     "VisitKorea — comprehensive tax refund guide",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=248765"
+    ],
+    [
+     "Seoul Metropolitan Government — subway fares and transfers",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ]
+   ]
+  },
+  "ja": {
+   "short": "4か所・360分・運賃6,200ウォン",
+   "kicker": "K-TripKit ブログ · コース・街歩き",
+   "h1": "360分のソウル買い物：明洞・東大門・聖水・COEX",
+   "lead": "計画を変えずにつながる4か所。明洞で化粧品、東大門でモール、聖水でセレクトショップ、COEXで屋内モール一つ。歩いて6時間、地下鉄運賃6,200ウォン、そして税金が戻るかを決める1レシート15,000ウォンの線。",
+   "title": "ソウルの買い物一日：4か所・360分・地下鉄運賃6,200ウォン",
+   "headline": "化粧品、モール、セレクトショップ、最後にもう一つのモール",
+   "description": "明洞120分、東大門90分、聖水90分、COEX60分。乗り換えなしの3回、運賃6,200ウォン、還付を決める15,000ウォンと100万ウォンの線を2026年12月16日確認でまとめました。",
+   "summary": [
+    "4か所で合計360分。明洞から東大門は4号線、東大門から聖水、聖水から三成は2号線で、すべて乗り換えなしの直通です。",
+    "改札を出ると移動が終わるので各停留所が別運賃。1,550ウォン×4回＝6,200ウォンで、1回用券1,650ウォンは一日で割高になります。",
+    "15,000ウォン未満のレシートは還付なし、10万で7,000、即時還付は1レシート100万ウォンまで、どの店も滞在全体500万ウォンの上限を共有します。"
+   ],
+   "keywords": [
+    "ソウル 買い物 一日 コース",
+    "明洞 東大門 聖水 コエックス ルート",
+    "韓国 還付 15000ウォン レシート",
+    "ソウル 地下鉄 4回 運賃 買い物",
+    "韓国 買い物 一日 費用"
+   ],
+   "cover_alt": "夕方のソウルの買い物通りを描いた温かいイラスト。紙袋を下げた買い物客、光る化粧品店のショーウィンドウ、奥にモールの塔とDDPの曲線、黄土色と青緑の配色",
+   "figure_alt": "買い物一日の停留所別時間の棒グラフ：明洞120分、東大門90分、聖水90分、COEX60分、合計360分",
+   "figure_caption": "4か所ショッピングコースの停留所別分数（当サイトのコースデータ）。360分には3回の地下鉄移動は含みません。2026年12月16日確認。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "明洞",
+      "text": "120",
+      "value": 120,
+      "note": "化粧品"
+     },
+     {
+      "label": "東大門",
+      "text": "90",
+      "value": 90,
+      "note": "モールとDDP"
+     },
+     {
+      "label": "聖水",
+      "text": "90",
+      "value": 90,
+      "note": "セレクトショップ"
+     },
+     {
+      "label": "COEX",
+      "text": "60",
+      "value": 60,
+      "note": "屋内モール一つ",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "ソウルで買い物の一日、交通費はいくらですか？",
+     "4か所で1,550ウォン×4回＝6,200ウォン、帰りの分が別です。各停留所で改札を出るので移動が終わり、15分の再入場ルールは90分の滞在には使えません。"
+    ],
+    [
+     "この4か所はどの路線でつながりますか？",
+     "明洞から東大門歴史文化公園まで4号線、そこから聖水、さらに三成（COEX）まで2号線です。3回の乗車で、途中の乗り換えはありません。"
+    ],
+    [
+     "少額の買い物でも還付されますか？",
+     "1レシート15,000ウォンからです。それ未満はゼロなので、12,000ウォンの商品2点を1枚のレシート（24,000）にすれば1,000ウォン戻ります。"
+    ],
+    [
+     "空港ではなく明洞で還付できますか？",
+     "明洞の多くの店はパスポートを見せればレジで還付します。伝票だけの店は市内カウンターや無人機、または空港の税関通過後に申請できます。"
+    ],
+    [
+     "雨の日でもこの一日は可能ですか？",
+     "順番を変えれば可能です。東大門とCOEXは屋内、明洞と聖水は路上なので、屋内の2か所を雨の時間帯に、路上の2か所を乾いた時間帯に置きます。"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>数字で見る一日</h2>\n<p>うまく回るソウルの買い物は<strong>4か所・360分・地下鉄運賃6,200ウォン</strong>です。明洞で化粧品（120分）、東大門でモールとDDP（90分）、聖水でセレクトショップ（90分）、COEXで最後の1時間（60分）。どの区間も乗り換えなしの直通で、各停留所で改札を出るため運賃は4回分になります。</p>\n<p>もう一組の数字が還付です。<strong>1レシート15,000ウォン</strong>が最低額、<strong>10万ウォンで7,000</strong>、レジの即時還付は<strong>1レシート100万ウォン</strong>まで。この2組を間違えると、時間と税金の両方で高くつきます。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>順番と、その理由</h2>\n<div class='table-wrap'><table class='data'>\n<caption>4か所、つなぐ路線、それぞれに使う時間（2026年12月16日確認）</caption>\n<thead><tr><th scope='col'>停留所</th><th scope='col'>駅</th><th scope='col' class='num'>分</th><th scope='col'>ここで買うもの</th></tr></thead>\n<tbody>\n<tr><td>明洞</td><td>明洞駅、4号線</td><td class='num'>120</td><td>化粧品・スキンケア、市内で最も密集した一帯</td></tr>\n<tr><td>東大門</td><td>東大門歴史文化公園駅、2・4号線</td><td class='num'>90</td><td>モールとDDP、フロアごとのファッション</td></tr>\n<tr><td>聖水</td><td>聖水駅、2号線</td><td class='num'>90</td><td>セレクトショップと小規模ブランド、通り単位で</td></tr>\n<tr><td>COEX</td><td>三成駅、2号線</td><td class='num'>60</td><td>最後に屋内モールを一つ、すべて同じ建物で</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>各停留所の分数は当サイトの4か所ショッピングコース、駅と路線はソウル地下鉄路線図によります。運賃は大人交通カード1,550ウォン。</p>\n<p>4号線は明洞から東大門歴史文化公園まで乗り換えなし、2号線はその駅から聖水、そして三成まで乗り換えなしでつながります。この順番の理由はそれだけです——<strong>3回の直通</strong>で、荷物を持ってホームを探す時間がありません。</p>\n<p>逆順にすると最後が21:00の明洞になり、通りは最も混み、店内の還付カウンターの列も最も長くなります。最初に行けば、店員がパスポート処理をする時間があります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>4回で6,200ウォン、1回分にならない理由</h2>\n<p>改札を出ると移動が終わるので、各停留所はそれぞれ1,550ウォン。<strong>4回で6,200ウォン</strong>です。15分の再入場ルールはここでは役に立ちません。モールで90分は再入場ではなく新しい移動です。</p>\n{{FIGURE}}\n<p>魅力的に見える1回用券1,650ウォンは、一日で400ウォン高く、乗り換え割引も最初から放棄します。最後が電車ではなくバスなら、最後の地下鉄タッチからの乗り換えは効きます——このルートでカードが得をする唯一の場面です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='refund'>15,000ウォン単位で買う</h2>\n<p>このルートのどの停留所にも還付できる店があり、計算はどこも同じです。<strong>15,000ウォン</strong>未満のレシートは何も戻らず、12,000ウォンのリップを単独で買えば12,000ウォンのリップです。24,000ウォンで2本まとめれば<strong>1,000</strong>戻ります。</p>\n<p>段階はこうです。<strong>5万で3,000</strong>、<strong>10万で7,000</strong>、100万で7.5%まで上がります。ただしレジの即時還付は<strong>1レシート100万ウォン</strong>までなので、それを超える買い物はレジで分割するか、空港で申請する伝票になります。滞在全体の上限<strong>500万ウォン</strong>はこのルートの全店で共有です。</p>\n<p>実務的には、レジで処理できる明洞と聖水ではパスポートを出しておき、その店が即時還付を扱うかはカウンターで確認します。伝票だけの店なら、COEXの後に市内カウンターや無人機で申請すれば空港の列を省けます。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='time'>時間で見たコスト</h2>\n<p>4か所で<strong>6時間</strong>。歩いて、並んで、見て回る時間で、移動時間は別です。1回15分として一日はほぼ埋まり、<strong>5か所目</strong>を足したところで崩れます。最後の2か所は元々削られやすいからです。</p>\n<p>その夜に公演があるなら、買い物の日と公演の日は分けたほうがいいです。会場の時計と終電は別の記事で扱っています。雨の日も順番は生きています。東大門とCOEXは屋内、明洞と聖水は路上なので、屋内の2か所を雨の時間に寄せます。</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "ソウル市 — 地下鉄運賃と距離区分",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — ソウルの交通、年齢別運賃",
+     "https://english.visitseoul.net/getting-around-seoul/1184"
+    ],
+    [
+     "VisitKorea — 総合タックスリファンド案内",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=248765"
+    ],
+    [
+     "ソウル市 — 地下鉄運賃と乗り換え",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ]
+   ]
+  },
+  "zh-tw": {
+   "short": "四站，360 分鐘，車資 6,200 韓元",
+   "kicker": "K-TripKit 部落格 · 路線與街區",
+   "h1": "360 分鐘的首爾購物：明洞、東大門、聖水、COEX",
+   "lead": "四站不必改計畫就能接起來：明洞買化妝品、東大門逛商場、聖水看選物店、COEX 收一間室內商場。走路六小時、地鐵車資 6,200 韓元，以及決定稅金退不退的每張收據 15,000 韓元。",
+   "title": "首爾購物一日：四站、360 分鐘、地鐵車資 6,200 韓元",
+   "headline": "化妝品、商場、選物店、最後一間商場",
+   "description": "明洞 120 分鐘、東大門 90、聖水 90、COEX 60：三趟直達、車資 6,200 韓元，以及決定每筆退稅的 15,000 與 100 萬韓元門檻，2026 年 12 月 16 日確認。",
+   "summary": [
+    "四站合計 360 分鐘；明洞到東大門搭 4 號線，東大門到聖水、聖水到三成搭 2 號線，全部都是直達。",
+    "出閘就結束行程，所以每站各自計費：1,550 韓元四次是 6,200 韓元，而單程票 1,650 韓元一天下來更貴。",
+    "未滿 15,000 韓元的收據退不到錢，10 萬退 7,000，即時退稅每張收據上限 100 萬，而所有店家共用每次停留 500 萬韓元的上限。"
+   ],
+   "keywords": [
+    "首爾 購物 一日行程",
+    "明洞 東大門 聖水 COEX 路線",
+    "韓國 退稅 15000 收據",
+    "首爾 地鐵 四趟 車資 購物",
+    "韓國 購物 一日 費用"
+   ],
+   "cover_alt": "午後首爾購物街的溫暖插畫：提著紙袋的購物客、亮著燈的化妝品店櫥窗、後方商場高樓與 DDP 的曲線，赭黃與藍綠配色",
+   "figure_alt": "購物一日各站時間長條圖：明洞 120 分鐘、東大門 90、聖水 90、COEX 60，合計 360 分鐘",
+   "figure_caption": "四站購物路線的各站分鐘數（本站路線資料）。360 分鐘不含三趟地鐵移動時間。2026 年 12 月 16 日確認。",
+   "figure": {
+    "unit": "分鐘",
+    "bars": [
+     {
+      "label": "明洞",
+      "text": "120",
+      "value": 120,
+      "note": "化妝品"
+     },
+     {
+      "label": "東大門",
+      "text": "90",
+      "value": 90,
+      "note": "商場與 DDP"
+     },
+     {
+      "label": "聖水",
+      "text": "90",
+      "value": 90,
+      "note": "選物店"
+     },
+     {
+      "label": "COEX",
+      "text": "60",
+      "value": 60,
+      "note": "一間室內商場",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "首爾購物一日的交通費多少？",
+     "四站就是 1,550 韓元四次，共 6,200 韓元，回程另計。每站出閘就結束行程，而 15 分鐘再入站規則撐不住 90 分鐘的停留。"
+    ],
+    [
+     "這四站由哪些路線串起來？",
+     "明洞到東大門歷史文化公園是 4 號線，接著 2 號線到聖水、再到三成（COEX）。三趟車，中途不必換線。"
+    ],
+    [
+     "小額消費也能退稅嗎？",
+     "要從每張收據 15,000 韓元起。以下就是零，所以把兩件 12,000 韓元放在同一張收據（24,000）就能退 1,000 韓元。"
+    ],
+    [
+     "可以在明洞退稅而不是去機場嗎？",
+     "明洞許多店家出示護照就能在收銀台退。只開退稅單的店，可在市區櫃檯或自助機申請，或到機場通過海關後辦理。"
+    ],
+    [
+     "下雨天也能走這一天嗎？",
+     "可以，改順序即可。東大門與 COEX 在室內、明洞與聖水在街上，把室內的兩站放到雨大的時段，街上兩站放到沒雨的時候。"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>一天的購物，五個數字</h2>\n<p>真正走得完的首爾購物日，是<strong>四站、360 分鐘、地鐵車資 6,200 韓元</strong>：明洞買化妝品（120 分鐘）、東大門逛商場與 DDP（90 分鐘）、聖水看選物店（90 分鐘）、COEX 收最後一小時（60 分鐘）。每一段都是直達不需換線，而每一站都要出閘，所以車資算四趟。</p>\n<p>第二組數字是退稅：<strong>每張收據 15,000 韓元</strong>是最低門檻、<strong>10 萬韓元退 7,000</strong>、收銀台即時退稅上限是<strong>每張收據 100 萬韓元</strong>。這兩組算錯，時間與稅金兩邊都會多付。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>順序，以及為什麼是這個順序</h2>\n<div class='table-wrap'><table class='data'>\n<caption>四站、連接的路線、每站該留的時間（2026 年 12 月 16 日確認）</caption>\n<thead><tr><th scope='col'>站</th><th scope='col'>車站</th><th scope='col' class='num'>分鐘</th><th scope='col'>來這裡買什麼</th></tr></thead>\n<tbody>\n<tr><td>明洞</td><td>明洞站，4 號線</td><td class='num'>120</td><td>化妝品與保養品，市內最密集的一區</td></tr>\n<tr><td>東大門</td><td>東大門歷史文化公園站，2、4 號線</td><td class='num'>90</td><td>商場與 DDP，一層一層的服飾</td></tr>\n<tr><td>聖水</td><td>聖水站，2 號線</td><td class='num'>90</td><td>選物店與小品牌，一條街一條街逛</td></tr>\n<tr><td>COEX</td><td>三成站，2 號線</td><td class='num'>60</td><td>最後收一間室內商場，全在同一棟</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>各站時間取自本站的四站購物路線，車站與路線依首爾地鐵路線圖。車資為成人交通卡 1,550 韓元。</p>\n<p>4 號線從明洞直達東大門歷史文化公園，2 號線再把那一站連到聖水、連到三成。這個順序的理由就這麼簡單——<strong>三趟直達</strong>，不必提著袋子在月台找月台。</p>\n<p>倒過來走，最後一站會是 21:00 的明洞：街上最擠，店裡的退稅櫃檯也排最長。先去明洞，店員才有時間處理護照。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>四趟 6,200 韓元，為什麼不是一趟</h2>\n<p>出閘就結束一趟行程，所以每一站各是 1,550 韓元：<strong>四趟 6,200 韓元</strong>。15 分鐘再入站規則在這裡幫不上忙——在商場待 90 分鐘不是再入站，是新的行程。</p>\n{{FIGURE}}\n<p>看起來誘人的單程票 1,650 韓元，一天下來多付 400 韓元，而且完全放棄轉乘優惠。如果一天的結尾是公車而非地鐵，最後一次地鐵刷卡之後的轉乘仍然有效——那是這條路線上卡片唯一省到錢的情況。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='refund'>以 15,000 韓元為單位買</h2>\n<p>這條路線的每一站都有能退稅的店，算法到哪裡都一樣。<strong>15,000 韓元</strong>以下的收據什麼都退不到，所以一支 12,000 韓元的唇膏單獨買，就是一支 12,000 韓元的唇膏。兩支放在同一張收據 24,000 韓元，可以退 <strong>1,000</strong>。</p>\n<p>級距是這樣：<strong>5 萬退 3,000</strong>、<strong>10 萬退 7,000</strong>，到 100 萬韓元升到 7.5%。但收銀台即時退稅上限是<strong>每張收據 100 萬韓元</strong>，更大的消費要在櫃檯拆單，否則就變成到機場申請的退稅單。每次停留<strong>500 萬韓元</strong>的上限，由這條路線的所有店家共用。</p>\n<p>實務上：在櫃檯能直接辦的明洞與聖水把護照拿出來，並在結帳前問清楚這家分店有沒有辦理即時退稅。只開退稅單的店，就在 COEX 之後到市區櫃檯或自助機申請，省掉機場的排隊。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='time'>用時間而不是錢算的成本</h2>\n<p>四站要花<strong>六個小時</strong>：走路、排隊、瀏覽，移動時間另計。每一趟抓 15 分鐘，一天幾乎就滿了；加了<strong>第五站</strong>通常就是行程崩掉的地方，因為最後兩站本來就最容易被砍。</p>\n<p>如果當晚有演出，購物日和演出日最好分開——場館的時鐘與末班車是另一篇的事。下雨天順序仍然成立：東大門與 COEX 在室內，明洞與聖水在街上，把室內兩站挪到雨大的時段即可。</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "首爾市 — 地鐵票價與距離級距",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — 首爾交通、各年齡票價",
+     "https://english.visitseoul.net/getting-around-seoul/1184"
+    ],
+    [
+     "VisitKorea — 退稅綜合指南",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=248765"
+    ],
+    [
+     "首爾市 — 地鐵票價與轉乘",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ]
+   ]
+  },
+  "zh-cn": {
+   "short": "四站，360 分钟，车费 6,200 韩元",
+   "kicker": "K-TripKit 博客 · 路线与街区",
+   "h1": "360 分钟的首尔购物：明洞、东大门、圣水、COEX",
+   "lead": "四站不用改计划就能接起来：明洞买化妆品、东大门逛商场、圣水看选品店、COEX 收一间室内商场。走路六小时、地铁车费 6,200 韩元，以及决定税金退不退的每张收据 15,000 韩元。",
+   "title": "首尔购物一日：四站、360 分钟、地铁车费 6,200 韩元",
+   "headline": "化妆品、商场、选品店、最后一间商场",
+   "description": "明洞 120 分钟、东大门 90、圣水 90、COEX 60：三趟直达、车费 6,200 韩元，以及决定每笔退税的 15,000 与 100 万韩元门槛，2026 年 12 月 16 日确认。",
+   "summary": [
+    "四站合计 360 分钟；明洞到东大门搭 4 号线，东大门到圣水、圣水到三成搭 2 号线，全部都是直达。",
+    "出闸就结束行程，所以每站各自计费：1,550 韩元四次是 6,200 韩元，而单程票 1,650 韩元一天下来更贵。",
+    "未满 15,000 韩元的收据退不到钱，10 万退 7,000，即时退税每张收据上限 100 万，而所有店家共用每次停留 500 万韩元的上限。"
+   ],
+   "keywords": [
+    "首尔 购物 一日行程",
+    "明洞 东大门 圣水 COEX 路线",
+    "韩国 退税 15000 收据",
+    "首尔 地铁 四趟 车费 购物",
+    "韩国 购物 一日 费用"
+   ],
+   "cover_alt": "午后首尔购物街的温暖插画：提着纸袋的购物客、亮着灯的化妆品店橱窗、后方商场高楼与 DDP 的曲线，赭黄与蓝绿配色",
+   "figure_alt": "购物一日各站时间长条图：明洞 120 分钟、东大门 90、圣水 90、COEX 60，合计 360 分钟",
+   "figure_caption": "四站购物路线的各站分钟数（本站路线资料）。360 分钟不含三趟地铁移动时间。2026 年 12 月 16 日确认。",
+   "figure": {
+    "unit": "分钟",
+    "bars": [
+     {
+      "label": "明洞",
+      "text": "120",
+      "value": 120,
+      "note": "化妆品"
+     },
+     {
+      "label": "东大门",
+      "text": "90",
+      "value": 90,
+      "note": "商场与 DDP"
+     },
+     {
+      "label": "圣水",
+      "text": "90",
+      "value": 90,
+      "note": "选品店"
+     },
+     {
+      "label": "COEX",
+      "text": "60",
+      "value": 60,
+      "note": "一间室内商场",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "首尔购物一日的交通费多少？",
+     "四站就是 1,550 韩元四次，共 6,200 韩元，回程另计。每站出闸就结束行程，而 15 分钟再进站规则撑不住 90 分钟的停留。"
+    ],
+    [
+     "这四站由哪些线路串起来？",
+     "明洞到东大门历史文化公园是 4 号线，接着 2 号线到圣水、再到三成（COEX）。三趟车，中途不用换线。"
+    ],
+    [
+     "小额消费也能退税吗？",
+     "要从每张收据 15,000 韩元起。以下就是零，所以把两件 12,000 韩元放在同一张收据（24,000）就能退 1,000 韩元。"
+    ],
+    [
+     "可以在明洞退税而不是去机场吗？",
+     "明洞许多店家出示护照就能在收银台退。只开退税单的店，可在市区柜台或自助机申请，或到机场通过海关后办理。"
+    ],
+    [
+     "下雨天也能走这一天吗？",
+     "可以，改顺序即可。东大门与 COEX 在室内、明洞与圣水在街上，把室内两站放到雨大的时段，街上两站放到没雨的时候。"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>一天的购物，五个数字</h2>\n<p>真正走得完的首尔购物日，是<strong>四站、360 分钟、地铁车费 6,200 韩元</strong>：明洞买化妆品（120 分钟）、东大门逛商场与 DDP（90 分钟）、圣水看选品店（90 分钟）、COEX 收最后一小时（60 分钟）。每一段都是直达不用换线，而每一站都要出闸，所以车费算四趟。</p>\n<p>第二组数字是退税：<strong>每张收据 15,000 韩元</strong>是最低门槛、<strong>10 万韩元退 7,000</strong>、收银台即时退税上限是<strong>每张收据 100 万韩元</strong>。这两组算错，时间和税金两边都会多付。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>顺序，以及为什么是这个顺序</h2>\n<div class='table-wrap'><table class='data'>\n<caption>四站、连接的地铁线、每站该留的时间（2026 年 12 月 16 日确认）</caption>\n<thead><tr><th scope='col'>站</th><th scope='col'>车站</th><th scope='col' class='num'>分钟</th><th scope='col'>来这儿买什么</th></tr></thead>\n<tbody>\n<tr><td>明洞</td><td>明洞站，4 号线</td><td class='num'>120</td><td>化妆品与护肤品，市内最密集的一区</td></tr>\n<tr><td>东大门</td><td>东大门历史文化公园站，2、4 号线</td><td class='num'>90</td><td>商场与 DDP，一层一层的服饰</td></tr>\n<tr><td>圣水</td><td>圣水站，2 号线</td><td class='num'>90</td><td>选品店与小品牌，一条街一条街逛</td></tr>\n<tr><td>COEX</td><td>三成站，2 号线</td><td class='num'>60</td><td>最后收一间室内商场，全在同一栋</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>各站时间取自本站的四站购物路线，车站与线路依首尔地铁线路图。车费为成人交通卡 1,550 韩元。</p>\n<p>4 号线从明洞直达东大门历史文化公园，2 号线再把那一站连到圣水、连到三成。这个顺序的理由就这么简单——<strong>三趟直达</strong>，不用提着袋子在站台找站台。</p>\n<p>倒过来走，最后一站会是 21:00 的明洞：街上最挤，店里的退税柜台也排最长。先去明洞，店员才有时间处理护照。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>四趟 6,200 韩元，为什么不是一趟</h2>\n<p>出闸就结束一趟行程，所以每一站各是 1,550 韩元：<strong>四趟 6,200 韩元</strong>。15 分钟再进站规则在这儿帮不上忙——在商场待 90 分钟不是再进站，是新的行程。</p>\n{{FIGURE}}\n<p>看起来诱人的单程票 1,650 韩元，一天下来多付 400 韩元，而且完全放弃换乘优惠。如果一天的结尾是公交而非地铁，最后一次地铁刷卡之后的换乘仍然有效——那是这条线路上卡片唯一省钱的情况。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='refund'>以 15,000 韩元为单位买</h2>\n<p>这条线路的每一站都有能退税的店，算法到哪儿都一样。<strong>15,000 韩元</strong>以下的收据什么都退不到，所以一支 12,000 韩元的口红单独买，就是一支 12,000 韩元的口红。两支放在同一张收据 24,000 韩元，可以退 <strong>1,000</strong>。</p>\n<p>区间是这样：<strong>5 万退 3,000</strong>、<strong>10 万退 7,000</strong>，到 100 万韩元升到 7.5%。但收银台即时退税上限是<strong>每张收据 100 万韩元</strong>，更大的消费要在柜台拆单，否则就变成到机场申请的退税单。每次停留<strong>500 万韩元</strong>的上限，由这条线路的所有店家共用。</p>\n<p>实际操作：在柜台能直接办的明洞与圣水把护照拿出来，并在结账前问清楚这家分店有没有办即时退税。只开退税单的店，就在 COEX 之后到市区柜台或自助机申请，省掉机场的排队。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='time'>用时间而不是钱算的成本</h2>\n<p>四站要花<strong>六个小时</strong>：走路、排队、浏览，移动时间另计。每一趟算 15 分钟，一天几乎就满了；加了<strong>第五站</strong>通常就是行程崩掉的地方，因为最后两站本来就最容易被砍。</p>\n<p>如果当晚有演出，购物日和演出日最好分开——场馆的时钟与末班车是另一篇的事。下雨天顺序仍然成立：东大门与 COEX 在室内，明洞与圣水在街上，把室内两站挪到雨大的时段即可。</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "首尔市 — 地铁票价与距离区间",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — 首尔交通、各年龄票价",
+     "https://english.visitseoul.net/getting-around-seoul/1184"
+    ],
+    [
+     "VisitKorea — 退税综合指南",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=248765"
+    ],
+    [
+     "首尔市 — 地铁票价与换乘",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ]
+   ]
+  },
+  "ko": {
+   "short": "네 곳, 360분, 요금 6,200원",
+   "kicker": "K-TripKit 블로그 · 코스·동네",
+   "h1": "360분의 서울 쇼핑: 명동·동대문·성수·코엑스",
+   "lead": "계획을 바꾸지 않고 이어지는 네 곳. 명동에서 화장품, 동대문에서 몰, 성수에서 편집숍, 코엑스에서 마지막 실내 몰 하나. 걷는 여섯 시간, 지하철 요금 6,200원, 그리고 세금이 돌아오는지를 가르는 영수증 15,000원.",
+   "title": "서울 쇼핑 하루: 네 곳, 360분, 지하철 요금 6,200원",
+   "headline": "화장품, 몰, 편집숍, 마지막 몰 하나",
+   "description": "명동 120분, 동대문 90분, 성수 90분, 코엑스 60분. 갈아타지 않는 세 번, 요금 6,200원, 환급을 가르는 15,000원과 100만 원 기준을 2026년 12월 16일 확인으로 정리했습니다.",
+   "summary": [
+    "네 곳 합계 360분. 명동에서 동대문은 4호선, 동대문에서 성수, 성수에서 삼성은 2호선으로 모두 갈아타지 않는 직행입니다.",
+    "개찰을 나가면 이동이 끝나므로 정류지마다 따로 요금. 1,550원×4회=6,200원이고, 1회권 1,650원은 하루에 더 비쌉니다.",
+    "15,000원 미만 영수증은 환급이 없고, 10만 원이면 7,000원, 즉시환급은 영수증 1장 100만 원까지이며 모든 매장이 체류 500만 원 상한을 함께 씁니다."
+   ],
+   "keywords": [
+    "서울 쇼핑 하루 코스",
+    "명동 동대문 성수 코엑스 동선",
+    "한국 환급 15000원 영수증",
+    "서울 지하철 네 번 요금 쇼핑",
+    "한국 쇼핑 하루 비용"
+   ],
+   "cover_alt": "늦은 오후 서울 쇼핑 거리를 그린 따뜻한 일러스트. 종이봉투를 든 쇼핑객, 불빛이 새는 화장품 가게 진열창, 뒤로 몰 타워와 DDP의 곡선, 황토색과 청록 배색",
+   "figure_alt": "쇼핑 하루 정류지별 소요 시간 막대 차트: 명동 120분, 동대문 90분, 성수 90분, 코엑스 60분, 합계 360분",
+   "figure_caption": "네 곳 쇼핑 코스의 정류지별 분(사이트 코스 데이터). 360분에는 세 번의 지하철 이동 시간이 빠져 있습니다. 2026년 12월 16일 확인.",
+   "figure": {
+    "unit": "분",
+    "bars": [
+     {
+      "label": "명동",
+      "text": "120",
+      "value": 120,
+      "note": "화장품"
+     },
+     {
+      "label": "동대문",
+      "text": "90",
+      "value": 90,
+      "note": "몰과 DDP"
+     },
+     {
+      "label": "성수",
+      "text": "90",
+      "value": 90,
+      "note": "편집숍"
+     },
+     {
+      "label": "코엑스",
+      "text": "60",
+      "value": 60,
+      "note": "실내 몰 하나",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "서울에서 쇼핑 하루 교통비는 얼마인가요?",
+     "네 곳이면 1,550원×4회=6,200원이고 귀가분이 따로입니다. 정류지마다 개찰을 나가 이동이 끝나며, 15분 재입장 규칙은 90분 체류에는 쓸 수 없습니다."
+    ],
+    [
+     "이 네 곳은 어떤 노선으로 이어지나요?",
+     "명동에서 동대문역사문화공원까지 4호선, 거기서 성수, 다시 삼성(코엑스)까지 2호선입니다. 세 번 승차에 중간 환승이 없습니다."
+    ],
+    [
+     "소액 구매도 환급되나요?",
+     "영수증 1장 15,000원부터입니다. 그 아래는 0원이라, 12,000원짜리 두 개를 한 영수증(24,000원)으로 묶으면 1,000원이 돌아옵니다."
+    ],
+    [
+     "공항이 아니라 명동에서 환급할 수 있나요?",
+     "명동의 많은 매장은 여권을 보이면 계산대에서 환급합니다. 용지만 주는 매장은 시내 창구·무인기에서, 또는 공항 세관 통과 후에 청구할 수 있습니다."
+    ],
+    [
+     "비 오는 날에도 이 하루가 되나요?",
+     "순서를 바꾸면 됩니다. 동대문과 코엑스는 실내, 명동과 성수는 거리이므로 실내 두 곳을 비 오는 시간대에, 거리 두 곳을 마른 시간대에 두면 됩니다."
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>숫자 다섯 개로 보는 하루</h2>\n<p>실제로 굴러가는 서울 쇼핑 하루는 <strong>네 곳, 360분, 지하철 요금 6,200원</strong>입니다. 명동에서 화장품(120분), 동대문에서 몰과 DDP(90분), 성수에서 편집숍(90분), 코엑스에서 마지막 한 시간(60분). 구간마다 갈아타는 노선이 없고, 정류지마다 개찰을 나가므로 요금은 네 번입니다.</p>\n<p>두 번째 숫자 묶음은 환급입니다. <strong>영수증 1장 15,000원</strong>이 최저, <strong>10만 원이면 7,000원</strong>, 계산대 즉시환급은 <strong>영수증 1장 100만 원</strong>까지. 이 두 묶음을 틀리면 시간과 세금 양쪽에서 손해가 납니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>순서, 그리고 그 순서인 이유</h2>\n<div class='table-wrap'><table class='data'>\n<caption>네 곳, 잇는 노선, 각 곳에 쓸 시간 (2026년 12월 16일 확인)</caption>\n<thead><tr><th scope='col'>정류지</th><th scope='col'>역</th><th scope='col' class='num'>분</th><th scope='col'>여기서 사는 것</th></tr></thead>\n<tbody>\n<tr><td>명동</td><td>명동역, 4호선</td><td class='num'>120</td><td>화장품·스킨케어, 시내에서 가장 빽빽한 구역</td></tr>\n<tr><td>동대문</td><td>동대문역사문화공원역, 2·4호선</td><td class='num'>90</td><td>몰과 DDP, 층별 패션</td></tr>\n<tr><td>성수</td><td>성수역, 2호선</td><td class='num'>90</td><td>편집숍과 작은 브랜드, 골목 단위로</td></tr>\n<tr><td>코엑스</td><td>삼성역, 2호선</td><td class='num'>60</td><td>마지막은 실내 몰 하나, 한 건물에서 전부</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>정류지별 시간은 사이트의 네 곳 쇼핑 코스, 역과 노선은 서울 지하철 노선도 기준. 요금은 성인 교통카드 1,550원.</p>\n<p>4호선은 명동에서 동대문역사문화공원까지 갈아타지 않고, 2호선은 그 역에서 성수, 다시 삼성까지 이어집니다. 이 순서인 이유는 그것뿐입니다 — <strong>직행 세 번</strong>이라 짐을 들고 승강장을 헤맬 일이 없습니다.</p>\n<p>반대로 돌면 마지막이 21:00의 명동이 됩니다. 거리는 가장 붐비고 매장 환급 창구 줄도 가장 깁니다. 먼저 가면 직원이 여권을 처리할 시간이 있습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>네 번에 6,200원, 한 번이 되지 않는 이유</h2>\n<p>개찰을 나가면 이동이 끝나므로 정류지마다 1,550원입니다. <strong>네 번이면 6,200원</strong>. 15분 재입장 규칙은 여기서 도움이 안 됩니다. 몰에서 90분은 재입장이 아니라 새 이동입니다.</p>\n{{FIGURE}}\n<p>솔깃한 대안인 1회권 1,650원은 하루에 400원 더 비싸고 환승 할인도 처음부터 포기합니다. 마지막이 전철이 아니라 버스라면 마지막 지하철 태그에서 환승이 이어집니다. 이 경로에서 카드가 이득이 되는 유일한 장면입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='refund'>15,000원 단위로 사기</h2>\n<p>이 경로의 어느 정류지에도 환급되는 매장이 있고, 계산은 어디서나 같습니다. <strong>15,000원</strong> 미만 영수증은 아무것도 돌려받지 못하니, 12,000원짜리 립스틱을 하나만 사면 그냥 12,000원짜리 립스틱입니다. 24,000원으로 두 개를 한 영수증에 담으면 <strong>1,000원</strong>이 돌아옵니다.</p>\n<p>단계는 이렇습니다. <strong>5만 원이면 3,000원</strong>, <strong>10만 원이면 7,000원</strong>, 100만 원에서 7.5%까지 올라갑니다. 다만 계산대 즉시환급은 <strong>영수증 1장 100만 원</strong>까지라, 더 큰 결제는 계산대에서 나누거나 공항에서 청구할 용지가 됩니다. 체류 전체 <strong>500만 원</strong> 상한은 이 경로의 모든 매장이 함께 씁니다.</p>\n<p>실제로는 계산대에서 처리되는 명동과 성수에서 여권을 꺼내 두고, 그 지점이 즉시환급을 하는지 카운터에서 확인하세요. 용지만 주는 매장이라면 코엑스 다음에 시내 창구나 무인기를 쓰면 공항 줄을 줄일 수 있습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='time'>돈이 아니라 시간으로 본 비용</h2>\n<p>네 곳에 <strong>여섯 시간</strong>이 듭니다. 걷고 줄 서고 둘러보는 시간이고, 이동 시간은 따로입니다. 한 번에 15분씩 잡으면 하루가 거의 차고, <strong>다섯 번째 정류지</strong>를 넣는 순간 무너집니다. 마지막 두 곳이 원래 잘려 나가기 쉬운 곳이기 때문입니다.</p>\n<p>그날 저녁에 공연이 있다면 쇼핑의 날과 공연의 날은 나누는 편이 낫습니다. 공연장 시계와 막차는 다른 글로 다룹니다. 비가 와도 순서는 살아 있습니다. 동대문과 코엑스는 실내, 명동과 성수는 거리이므로 실내 두 곳을 비 오는 시간대에 옮기면 됩니다.</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "서울시 — 지하철 요금과 거리 구간",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — 서울 교통, 나이별 요금",
+     "https://english.visitseoul.net/getting-around-seoul/1184"
+    ],
+    [
+     "VisitKorea — 택스리펀드 종합 안내",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=248765"
+    ],
+    [
+     "서울시 — 지하철 요금과 환승",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ]
+   ]
+  },
+  "es": {
+   "short": "Cuatro paradas, 360 minutos, 6,200 won de metro",
+   "kicker": "Blog de K-TripKit · Rutas y barrios",
+   "h1": "Un día de compras en Seúl en 360 minutos: Myeongdong, Dongdaemun, Seongsu, COEX",
+   "lead": "Cuatro paradas que enlazan sin cambiar de plan: cosmética en Myeongdong, centros comerciales en Dongdaemun, tiendas de concepto en Seongsu y un centro comercial interior en COEX. Seis horas a pie, 6,200 won de metro y el mínimo de 15,000 won por recibo que decide si algo vuelve como impuesto.",
+   "title": "Día de compras en Seúl: cuatro paradas, 360 minutos y 6,200 won de metro",
+   "headline": "Cosmética, centros comerciales, tiendas de concepto y un último centro",
+   "description": "Myeongdong 120 minutos, Dongdaemun 90, Seongsu 90 y COEX 60: tres trayectos directos, 6,200 won de tarifa y las líneas de 15,000 y 1,000,000 won que deciden cada devolución. Revisado el 16 dic 2026.",
+   "summary": [
+    "Las cuatro paradas suman 360 minutos, y Myeongdong–Dongdaemun en la línea 4, Dongdaemun–Seongsu y Seongsu–Samseong en la línea 2 son trayectos directos.",
+    "Cada parada es su propia tarifa porque salir del área de pago termina el trayecto: cuatro trayectos a 1,550 won son 6,200, y el billete sencillo de 1,650 cuesta más al día.",
+    "Un recibo por debajo de 15,000 won no devuelve nada, 100,000 devuelven 7,000, la devolución inmediata se detiene en 1,000,000 por recibo y todas las tiendas comparten un techo de 5,000,000."
+   ],
+   "keywords": [
+    "itinerario compras seul un dia",
+    "myeongdong dongdaemun seongsu coex ruta",
+    "devolucion impuestos seul recibo 15000",
+    "tarifa metro seul cuatro trayectos compras",
+    "cuanto cuesta un dia de compras en corea"
+   ],
+   "cover_alt": "Ilustración cálida de una calle comercial de Seúl a media tarde: bolsas de papel en manos de una compradora, un escaparate de cosmética iluminado, una torre de centro comercial detrás y la curva del DDP a lo lejos, paleta ocre y turquesa",
+   "figure_alt": "Gráfico de barras de la duración de cada parada: Myeongdong 120 minutos, Dongdaemun 90, Seongsu 90 y COEX 60, con un total de 360 minutos",
+   "figure_caption": "Minutos por parada en la ruta de compras de cuatro paradas, con los datos de ruta del sitio. El total de 360 no incluye los tres trayectos de metro. Revisado el 16 dic 2026.",
+   "figure": {
+    "unit": "minutos",
+    "bars": [
+     {
+      "label": "Myeongdong",
+      "text": "120",
+      "value": 120,
+      "note": "cosmética"
+     },
+     {
+      "label": "Dongdaemun",
+      "text": "90",
+      "value": 90,
+      "note": "centros y DDP"
+     },
+     {
+      "label": "Seongsu",
+      "text": "90",
+      "value": 90,
+      "note": "tiendas de concepto"
+     },
+     {
+      "label": "COEX",
+      "text": "60",
+      "value": 60,
+      "note": "un centro interior",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "¿Cuánto cuesta el transporte en un día de compras en Seúl?",
+     "Cuatro paradas son cuatro tarifas de 1,550 won, es decir 6,200, más la vuelta. Cada parada cierra el trayecto al salir del área de pago, y la reentrada de 15 minutos no cubre una parada de 90."
+    ],
+    [
+     "¿Qué líneas conectan estas cuatro paradas?",
+     "La línea 4 de Myeongdong a Dongdaemun History & Culture Park, y luego la línea 2 hasta Seongsu y hasta Samseong para COEX. Tres trayectos, sin cambios en medio."
+    ],
+    [
+     "¿Hay devolución en compras pequeñas?",
+     "Solo desde 15,000 won por recibo. Por debajo, nada: compra dos artículos de 12,000 en un mismo recibo (24,000) y la devolución es de 1,000 en lugar de cero."
+    ],
+    [
+     "¿Puedo reclamar la devolución en Myeongdong en vez del aeropuerto?",
+     "Muchas tiendas de Myeongdong devuelven en caja al mostrar el pasaporte. Las que solo emiten comprobante se liquidan en una oficina o kiosco del centro, o en el aeropuerto tras la aduana."
+    ],
+    [
+     "¿Es posible este día con lluvia?",
+     "Sí, cambiando el orden: Dongdaemun y COEX están a cubierto y Myeongdong y Seongsu son calle, así que mueve la pareja interior a las horas de lluvia y las dos de calle a las secas."
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>El día en cinco cifras</h2>\n<p>Un día de compras en Seúl que de verdad se termina son <strong>cuatro paradas, 360 minutos y 6,200 won de metro</strong>: Myeongdong para cosmética (120 minutos), Dongdaemun para los centros comerciales y DDP (90), Seongsu para tiendas de concepto (90), COEX para la última hora (60). Cada par de paradas está en una línea directa, y cada parada es una tarifa distinta porque sales del área de pago cada vez.</p>\n<p>La segunda serie de cifras es la devolución: <strong>15,000 won por recibo</strong> es el mínimo, <strong>100,000 devuelven 7,000</strong>, y la devolución inmediata en caja se detiene en <strong>1,000,000 won</strong> por recibo. Equivocarse en estas dos series cuesta caro en las dos direcciones: tiempo e impuesto.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>El orden, y por qué ese orden</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Las cuatro paradas, la línea que las une y el tiempo que merece cada una (revisado el 16 dic 2026)</caption>\n<thead><tr><th scope='col'>Parada</th><th scope='col'>Estación</th><th scope='col' class='num'>Minutos</th><th scope='col'>Para qué vienes</th></tr></thead>\n<tbody>\n<tr><td>Myeongdong</td><td>Myeongdong, línea 4</td><td class='num'>120</td><td>Cosmética y cuidado de la piel, el núcleo más denso de la ciudad</td></tr>\n<tr><td>Dongdaemun</td><td>Dongdaemun History &amp; Culture Park, líneas 2 y 4</td><td class='num'>90</td><td>Centros comerciales y DDP, moda piso por piso</td></tr>\n<tr><td>Seongsu</td><td>Seongsu, línea 2</td><td class='num'>90</td><td>Tiendas de concepto y marcas pequeñas, calle a calle</td></tr>\n<tr><td>COEX</td><td>Samseong, línea 2</td><td class='num'>60</td><td>Un centro comercial interior para cerrar, todo en un edificio</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Tiempos por parada de la ruta de compras de cuatro paradas del sitio; estaciones y líneas, del mapa del metro de Seúl. La tarifa es la de adulto con tarjeta, 1,550 won.</p>\n<p>La línea 4 va de Myeongdong a Dongdaemun History &amp; Culture Park sin transbordo, y la línea 2 conecta esa estación con Seongsu y luego con Samseong. Esa es toda la razón del orden: <strong>tres trayectos directos</strong> y ninguna búsqueda de andén con bolsas.</p>\n<p>Hazlo al revés y la última parada es Myeongdong a las 21:00, cuando la calle está más llena y las cajas de devolución tienen la cola más larga. Empieza allí, mientras el personal tiene tiempo de procesar un pasaporte.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>Cuatro trayectos, 6,200 won, y por qué no una sola tarifa</h2>\n<p>Salir del área de pago termina el trayecto, así que cada parada son 1,550 won: <strong>cuatro trayectos, 6,200 won</strong>. La regla de reentrada de 15 minutos no ayuda aquí: 90 minutos en un centro comercial no son una reentrada, son un trayecto nuevo.</p>\n{{FIGURE}}\n<p>La alternativa tentadora, el billete sencillo de la máquina a 1,650, cuesta 400 won más al día y renuncia a todo el descuento de transbordo. Si el día acaba en bus en lugar de tren, el transbordo sigue funcionando desde el último marcaje de metro: el único caso en que la tarjeta te ahorra algo en esta ruta.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='refund'>Comprar en tramos de 15,000 won</h2>\n<p>Todas las paradas de esta ruta tienen tiendas que devuelven el impuesto, y la aritmética es la misma en todas. Un recibo por debajo de <strong>15,000 won</strong> no devuelve nada, así que un labial de 12,000 comprado solo es un labial de 12,000. Dos en un mismo recibo de 24,000 devuelven <strong>1,000</strong>.</p>\n<p>Después vienen los escalones: <strong>50,000 devuelven 3,000</strong>, <strong>100,000 devuelven 7,000</strong>, y el porcentaje sube hasta 7.5% en un millón. Pero la devolución inmediata en caja se detiene en <strong>1,000,000 won por recibo</strong>, así que una compra mayor hay que dividirla en el mostrador o se convierte en un comprobante para el aeropuerto. El techo por estancia es de <strong>5,000,000 won</strong>, compartido por todas las tiendas de la ruta.</p>\n<p>En la práctica: lleva el pasaporte a mano en Myeongdong y Seongsu, donde las tiendas liquidan en caja, y pregunta en el mostrador si la sucursal hace devolución inmediata. Si solo emite comprobante, la parada de COEX es el sitio para reclamarlo: una oficina o kiosco del centro antes del vuelo ahorra la cola del aeropuerto.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='time'>Lo que el día cuesta en tiempo, no en dinero</h2>\n<p>Las cuatro paradas consumen <strong>seis horas</strong> de caminar, hacer cola y mirar, antes de contar los trayectos. Añade unos 15 minutos por trayecto y el día está completo; la <strong>quinta parada</strong> es donde estos itinerarios se rompen, porque las dos últimas son justo las que todo el mundo acorta.</p>\n<p>Si el viaje incluye un concierto esa noche, el día de compras y el del concierto son días distintos: el reloj de los recintos y los últimos trenes tienen su propio artículo. Y si llueve, el orden sigue valiendo —Dongdaemun y COEX están a cubierto, Myeongdong y Seongsu no—, así que mueve la pareja interior a las horas de agua.</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "Gobierno Metropolitano de Seúl — tarifas de metro y tramos por distancia",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — moverse por Seúl, tarifas por edad",
+     "https://english.visitseoul.net/getting-around-seoul/1184"
+    ],
+    [
+     "VisitKorea — guía completa de devolución de impuestos",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=248765"
+    ],
+    [
+     "Gobierno Metropolitano de Seúl — tarifas de metro y transbordos",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ]
+   ]
+  },
+  "id": {
+   "short": "Empat tempat, 360 menit, tarif 6.200 won",
+   "kicker": "Blog K-TripKit · Rute & kawasan",
+   "h1": "Satu hari belanja di Seoul dalam 360 menit: Myeongdong, Dongdaemun, Seongsu, COEX",
+   "lead": "Empat tempat yang tersambung tanpa mengubah rencana: kosmetik di Myeongdong, mal di Dongdaemun, toko konsep di Seongsu, satu mal dalam ruangan di COEX. Enam jam berjalan, tarif MRT 6.200 won, dan minimum 15.000 won per struk yang menentukan pajaknya kembali atau tidak.",
+   "title": "Hari belanja Seoul: empat tempat, 360 menit, tarif MRT 6.200 won",
+   "headline": "Kosmetik, mal, toko konsep, satu mal terakhir",
+   "description": "Myeongdong 120 menit, Dongdaemun 90, Seongsu 90, COEX 60: tiga perjalanan langsung, tarif 6.200 won, dan ambang 15.000 serta 1.000.000 won yang menentukan tiap pengembalian. Dicek 16 Des 2026.",
+   "summary": [
+    "Empat tempat berjumlah 360 menit, dan Myeongdong ke Dongdaemun lewat jalur 4, Dongdaemun ke Seongsu serta Seongsu ke Samseong lewat jalur 2 semuanya langsung.",
+    "Setiap tempat adalah tarif sendiri karena keluar area berbayar mengakhiri perjalanan: empat kali 1.550 won adalah 6.200, dan tiket sekali jalan 1.650 lebih mahal sehari penuh.",
+    "Struk di bawah 15.000 won tidak mengembalikan apa pun, 100.000 kembali 7.000, pengembalian langsung berhenti di 1.000.000 per struk, dan semua toko berbagi batas 5.000.000 per kunjungan."
+   ],
+   "keywords": [
+    "rute belanja seoul satu hari",
+    "myeongdong dongdaemun seongsu coex",
+    "pengembalian pajak korea struk 15000",
+    "tarif mrt seoul empat perjalanan",
+    "biaya sehari belanja di korea"
+   ],
+   "cover_alt": "Ilustrasi hangat jalan belanja Seoul sore hari: tas kertas di tangan seorang pembeli, etalase kosmetik bercahaya, menara mal di belakang dan lengkung DDP di kejauhan, palet kuning tua dan biru kehijauan",
+   "figure_alt": "Grafik batang lama tiap tempat dalam hari belanja: Myeongdong 120 menit, Dongdaemun 90, Seongsu 90, COEX 60, total 360 menit",
+   "figure_caption": "Menit per tempat pada rute belanja empat tempat, dari data rute situs ini. Total 360 menit belum termasuk tiga perjalanan MRT di antaranya. Dicek 16 Des 2026.",
+   "figure": {
+    "unit": "menit",
+    "bars": [
+     {
+      "label": "Myeongdong",
+      "text": "120",
+      "value": 120,
+      "note": "kosmetik"
+     },
+     {
+      "label": "Dongdaemun",
+      "text": "90",
+      "value": 90,
+      "note": "mal dan DDP"
+     },
+     {
+      "label": "Seongsu",
+      "text": "90",
+      "value": 90,
+      "note": "toko konsep"
+     },
+     {
+      "label": "COEX",
+      "text": "60",
+      "value": 60,
+      "note": "satu mal dalam ruangan",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Berapa biaya transportasi untuk sehari belanja di Seoul?",
+     "Empat tempat berarti empat tarif 1.550 won, yaitu 6.200, ditambah perjalanan pulang. Setiap tempat mengakhiri perjalanan karena Anda keluar area berbayar, dan aturan masuk kembali 15 menit tidak menutupi kunjungan 90 menit."
+    ],
+    [
+     "Jalur apa yang menghubungkan keempat tempat ini?",
+     "Jalur 4 dari Myeongdong ke Dongdaemun History & Culture Park, lalu jalur 2 ke Seongsu dan ke Samseong untuk COEX. Tiga perjalanan, tanpa ganti jalur di tengah."
+    ],
+    [
+     "Apakah belanja kecil dapat pengembalian pajak?",
+     "Hanya dari 15.000 won per struk. Di bawah itu nol, jadi dua barang 12.000 dalam satu struk (24.000) mengembalikan 1.000, bukan nol."
+    ],
+    [
+     "Bisakah menagih pengembalian di Myeongdong, bukan di bandara?",
+     "Banyak toko Myeongdong mengembalikan di kasir bila paspor ditunjukkan. Toko yang hanya menerbitkan bukti bisa diselesaikan di loket atau mesin pusat kota, atau di bandara setelah bea cukai."
+    ],
+    [
+     "Apakah hari ini bisa dilakukan saat hujan?",
+     "Bisa, dengan urutan diubah: Dongdaemun dan COEX di dalam ruangan sementara Myeongdong dan Seongsu di jalan, jadi pindahkan dua tempat dalam ruangan ke jam hujan dan dua tempat jalan ke jam kering."
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>Satu hari dalam lima angka</h2>\n<p>Hari belanja di Seoul yang benar-benar tuntas adalah <strong>empat tempat, 360 menit, dan tarif MRT 6.200 won</strong>: Myeongdong untuk kosmetik (120 menit), Dongdaemun untuk mal dan DDP (90), Seongsu untuk toko konsep (90), COEX untuk satu jam terakhir (60). Setiap pasangan tempat terhubung langsung tanpa ganti jalur, dan setiap tempat adalah tarif tersendiri karena Anda keluar dari area berbayar.</p>\n<p>Kelompok angka kedua adalah pengembalian pajak: <strong>15.000 won per struk</strong> adalah minimumnya, <strong>100.000 won kembali 7.000</strong>, dan pengembalian langsung di kasir berhenti di <strong>1.000.000 won</strong> per struk. Salah di dua kelompok ini membuat hari itu lebih mahal dari dua arah — waktu dan pajak.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>Urutannya, dan mengapa begitu</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Empat tempat, jalur yang menghubungkan, dan waktu untuk masing-masing (dicek 16 Des 2026)</caption>\n<thead><tr><th scope='col'>Tempat</th><th scope='col'>Stasiun</th><th scope='col' class='num'>Menit</th><th scope='col'>Untuk apa datang</th></tr></thead>\n<tbody>\n<tr><td>Myeongdong</td><td>Myeongdong, jalur 4</td><td class='num'>120</td><td>Kosmetik dan perawatan kulit, kawasan terpadat di kota</td></tr>\n<tr><td>Dongdaemun</td><td>Dongdaemun History &amp; Culture Park, jalur 2 dan 4</td><td class='num'>90</td><td>Mal dan DDP, mode per lantai</td></tr>\n<tr><td>Seongsu</td><td>Seongsu, jalur 2</td><td class='num'>90</td><td>Toko konsep dan merek kecil, jalan demi jalan</td></tr>\n<tr><td>COEX</td><td>Samseong, jalur 2</td><td class='num'>60</td><td>Satu mal dalam ruangan untuk menutup hari, semuanya di satu gedung</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Waktu per tempat dari rute belanja empat tempat situs ini; stasiun dan jalur dari peta MRT Seoul. Tarif adalah tarif dewasa dengan kartu, 1.550 won.</p>\n<p>Jalur 4 menghubungkan Myeongdong ke Dongdaemun History &amp; Culture Park tanpa ganti, dan jalur 2 menyambung stasiun itu ke Seongsu lalu Samseong. Itulah seluruh alasan urutan ini: <strong>tiga perjalanan langsung</strong>, tanpa mencari peron sambil membawa tas.</p>\n<p>Balik urutannya dan tempat terakhir adalah Myeongdong pukul 21:00, saat jalan paling padat dan antrean loket pengembalian pajak paling panjang. Mulailah dari sana selagi staf masih punya waktu memproses paspor.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>Empat perjalanan, 6.200 won, dan mengapa bukan satu tarif</h2>\n<p>Keluar dari area berbayar mengakhiri perjalanan, jadi setiap tempat 1.550 won: <strong>empat perjalanan, 6.200 won</strong>. Aturan masuk kembali 15 menit tidak membantu di sini — 90 menit di mal bukan masuk kembali, melainkan perjalanan baru.</p>\n{{FIGURE}}\n<p>Alternatif yang menggoda, tiket sekali jalan 1.650 dari mesin, lebih mahal 400 won sehari dan melepas diskon transit sepenuhnya. Bila hari berakhir dengan bus bukan kereta, transit dari tempelan MRT terakhir masih berlaku — satu-satunya situasi di rute ini di mana kartu menghemat sesuatu.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='refund'>Belanja dalam kelipatan 15.000 won</h2>\n<p>Setiap tempat di rute ini punya toko yang bisa mengembalikan pajak, dan hitungannya sama di mana pun. Struk di bawah <strong>15.000 won</strong> tidak mengembalikan apa pun, jadi lipstik 12.000 yang dibeli sendirian tetap lipstik 12.000. Dua buah dalam satu struk 24.000 mengembalikan <strong>1.000</strong>.</p>\n<p>Lalu tingkatannya: <strong>50.000 kembali 3.000</strong>, <strong>100.000 kembali 7.000</strong>, dan persentasenya naik sampai 7,5% pada satu juta. Namun pengembalian langsung di kasir berhenti di <strong>1.000.000 won per struk</strong>, jadi pembelian lebih besar harus dipecah di kasir atau berubah menjadi bukti untuk bandara. Batas per kunjungan <strong>5.000.000 won</strong> dipakai bersama semua toko di rute ini.</p>\n<p>Praktisnya: keluarkan paspor di Myeongdong dan Seongsu, tempat toko menyelesaikan di kasir, dan tanyakan di kasir apakah cabang ini melayani pengembalian langsung. Bila hanya menerbitkan bukti, tempat COEX adalah lokasi menagihnya — loket atau mesin pusat kota sebelum terbang menghemat antrean bandara.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='time'>Biaya hari itu dalam waktu, bukan uang</h2>\n<p>Empat tempat memakai <strong>enam jam</strong> untuk berjalan, mengantre, dan melihat, belum termasuk perjalanan. Tambahkan sekitar 15 menit per perjalanan dan harinya penuh; <strong>tempat kelima</strong> adalah titik rencana semacam ini biasanya patah, karena dua tempat terakhir justru yang biasa dipotong.</p>\n<p>Bila malam itu ada pertunjukan, hari belanja dan hari konser sebaiknya dipisah: jam venue dan kereta terakhir punya artikelnya sendiri. Dan bila hujan, urutannya masih berlaku — Dongdaemun dan COEX di dalam ruangan, Myeongdong dan Seongsu di jalan —, jadi pindahkan dua tempat dalam ruangan ke jam hujan.</p>\n{{CTA}}\n</section>",
+   "sources": [
+    [
+     "Pemerintah Metropolitan Seoul — tarif MRT dan pita jarak",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — berkeliling Seoul, tarif menurut usia",
+     "https://english.visitseoul.net/getting-around-seoul/1184"
+    ],
+    [
+     "VisitKorea — panduan lengkap pengembalian pajak",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=248765"
+    ],
+    [
+     "Pemerintah Metropolitan Seoul — tarif MRT dan transit",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ]
+   ]
+  }
+ }
+}

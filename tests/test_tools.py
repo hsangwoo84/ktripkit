@@ -771,6 +771,38 @@ check("05:20" in NIGHT_POST, "concert-night post: first train drifted")
 check(5 * 60 + 20 + _STN["arex_min"] == 6 * 60 + 19 and "06:20" in NIGHT_POST,
       "concert-night post: 05:20 plus 59 minutes is no longer 06:20")
 
+# Transfer rules: fares from data.py, the 30/60-minute windows and the 10 km band.
+TRANSFER = POSTS["seoul-subway-transfer-rules-2026"]["langs"]["en"]["body"]
+for _v in (data.SUBWAY_FARE, data.BUS_FARE):
+    check(f"{_v:,}" in TRANSFER, f"transfer post: fare {_v:,} missing")
+check(data.SUBWAY_FARE + 100 == 1_650 and "1,650" in TRANSFER,
+      "transfer post: the single-journey ticket drifted")
+check(data.SUBWAY_FARE - 310 == 1_240 and "1,240" in TRANSFER,
+      "transfer post: the early-morning fare drifted")
+for _s in ("30 minutes", "60 minutes", "15 minutes", "100 won per 5 km", "10 km"):
+    check(_s in TRANSFER, f"transfer post: {_s!r} missing")
+
+# Instant refund shops: the caps stay tied to data.py, the amounts to REFUND_TABLE.
+STORE = POSTS["korea-instant-refund-store-list-2026"]["langs"]["en"]["body"]
+for _v in (data.REFUND_MIN, data.INSTANT_MAX_RECEIPT, data.INSTANT_MAX_TRIP,
+           data.DOWNTOWN_MAX_RECEIPT, data.CUSTOMS_CHECK_REFUND):
+    check(f"{_v:,}" in STORE, f"refund-store post: cap {_v:,} missing")
+for _amount in (20_000, 100_000):
+    check(f"{refund_for(_amount):,}" in STORE,
+          f"refund-store post: {_amount:,} refund {refund_for(_amount):,} missing")
+check(refund_for(300_000) == 19_000 and "19,000" in STORE,
+      "refund-store post: the 300,000-won refund drifted")
+
+# Shopping day: stop minutes from COURSES, fares from data.py.
+SHOP = POSTS["seoul-shopping-day-myeongdong-dongdaemun-2026"]["langs"]["en"]["body"]
+_SHOP_COURSE = {c["id"]: c for c in data.COURSES}["seoul-beauty-day"]
+_SHOP_MIN = sum(s[4] for s in _SHOP_COURSE["stops"])
+check(_SHOP_MIN == 360, f"shopping-day post: course minutes are {_SHOP_MIN}, not 360")
+for _stop in _SHOP_COURSE["stops"]:
+    check(f"{_stop[4]}" in SHOP, f"shopping-day post: stop minutes {_stop[4]} missing")
+check(4 * data.SUBWAY_FARE == 6_200 and "6,200" in SHOP,
+      "shopping-day post: four fares no longer add to 6,200")
+
 # the hub must feature exactly one post
 check(sum(1 for p in POSTS.values() if p.get("featured")) == 1,
       "blog: more than one featured post")
