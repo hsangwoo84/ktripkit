@@ -1,0 +1,105 @@
+{
+  "note": "Course thumbnails. Every source photo is CC0 1.0 (public domain dedication) from Wikimedia Commons — no attribution required, verified via the Commons imageinfo API on 2026-12-17. Sources were downloaded once and are cropped/optimised locally; nothing is hotlinked.",
+  "rendered": "480x270 WebP, quality 84, 16:9 centre crop",
+  "images": [
+    {
+      "id": "seoul-kpop-day",
+      "file": "course-kpop",
+      "subject": "Hongdae street with K-pop merch shops and neon signage (Seoul K-POP day)",
+      "focus": 0.5,
+      "commons_title": "File:Hongdae, Seoul- Part II - Hongdae2237.jpg",
+      "author": "lumoplank",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Hongdae,_Seoul-_Part_II_-_Hongdae2237.jpg"
+    },
+    {
+      "id": "seoul-palace-half",
+      "file": "course-palace",
+      "subject": "Gyeongbokgung, Geunjeongjeon throne hall (half-day palaces)",
+      "focus": 0.5,
+      "commons_title": "File:Gyeongbokgung(palace) Geunjeongjeon(hall).jpg",
+      "author": "Brady Bellini",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Gyeongbokgung(palace)_Geunjeongjeon(hall).jpg"
+    },
+    {
+      "id": "seoul-food-day",
+      "file": "course-food",
+      "subject": "Gwangjang Market food stalls (Seoul food day)",
+      "focus": 0.5,
+      "commons_title": "File:Gwangjang Market, Seoul 02.jpg",
+      "author": "Bgag",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Gwangjang_Market,_Seoul_02.jpg"
+    },
+    {
+      "id": "seoul-beauty-day",
+      "file": "course-shopping",
+      "subject": "Myeongdong 7-gil shopping street (Seoul beauty day)",
+      "focus": 0.42,
+      "commons_title": "File:Myeongdong-7gil-2023.jpg",
+      "author": "SKTakek",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Myeongdong-7gil-2023.jpg"
+    },
+    {
+      "id": "seoul-night-half",
+      "file": "course-night",
+      "subject": "Seoul food-night market at dusk, glowing Korean signage (Seoul after dark)",
+      "focus": 0.5,
+      "commons_title": "File:Night view of the K-Food Festival Knock Knock in May 2025.jpg",
+      "author": "DtSeoul",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Night_view_of_the_K-Food_Festival_Knock_Knock_in_May_2025.jpg"
+    },
+    {
+      "id": "busan-food-2d",
+      "file": "course-busan",
+      "subject": "Gamcheon Culture Village, Busan",
+      "focus": 0.5,
+      "commons_title": "File:Gamcheon Culture Village.jpg",
+      "author": "Bernard Gagnon",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Gamcheon_Culture_Village.jpg"
+    },
+    {
+      "id": "jeju-3d",
+      "file": "course-jeju",
+      "subject": "Seongsan Ilchulbong and the coast, Jeju",
+      "focus": 0.5,
+      "commons_title": "File:Seongsan, Jeju Island.jpg",
+      "author": "Bernard Gagnon",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Seongsan,_Jeju_Island.jpg"
+    },
+    {
+      "id": "gyeongju-palace-day",
+      "file": "course-gyeongju",
+      "subject": "Bulguksa temple courtyard, Gyeongju",
+      "focus": 0.5,
+      "commons_title": "File:Bulguksa 03.jpg",
+      "author": "Bernard Gagnon",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Bulguksa_03.jpg"
+    },
+    {
+      "id": "seoul-4day-first",
+      "file": "course-seoul",
+      "subject": "Seoul night skyline with Lotte World Tower (four-day first-timer route)",
+      "focus": 0.5,
+      "commons_title": "File:Seoul Skyline Night 2018.jpg",
+      "author": "mauveine.kim",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Seoul_Skyline_Night_2018.jpg"
+    }
+  ]
+}

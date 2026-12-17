@@ -253,8 +253,16 @@ TOOL_IMAGE = {
     "concert-venues": "tool-venues", "diet-card": "tool-diet", "emergency": "tool-emergency",
     "korean-numbers": "tool-numbers",
 }
-COURSE_IMAGE = {"kpop": "course-kpop", "food": "course-food", "palace": "course-palace",
-                "shopping": "course-shopping"}
+# One photo per course (src/data/course-images.json carries subject, author and
+# licence for each). Theme is only a fallback for a course added without a photo.
+_COURSE_IMG = json.loads((SRC / "data" / "course-images.json").read_text(encoding="utf-8"))
+COURSE_IMAGE = {it["id"]: it["file"] for it in _COURSE_IMG["images"]}
+COURSE_IMAGE_THEME = {"kpop": "course-kpop", "food": "course-food", "palace": "course-palace",
+                      "shopping": "course-shopping"}
+
+
+def course_image(c: dict) -> str:
+    return COURSE_IMAGE.get(c["id"]) or COURSE_IMAGE_THEME.get(c["theme"], "course-food")
 
 
 def tool_card(C: dict, lang: str, slug: str) -> str:
@@ -509,7 +517,7 @@ def course_card(C: dict, lang: str, c: dict) -> str:
     sp = ""
     if sponsor:
         sp = render_sponsor(C, sponsor[0], mid=True)
-    thumb = COURSE_IMAGE.get(c["theme"], "course-food")
+    thumb = course_image(c)
     return f'''<article class="course-card" data-course="{c["id"]}" data-days="{c["days"]}"
   data-region="{c["region"]}" data-theme="{c["theme"]}" data-search="{e(hay)}">
   <img class="course-thumb" src="/assets/img/{thumb}.webp" width="480" height="270" alt=""
@@ -550,7 +558,7 @@ def course_mini_card(C: dict, lang: str, cid: str) -> str:
     mins = sum(st[4] for st in c["stops"])
     meta = " · ".join([co["duration"][c["days"]], co["region"][c["region"]],
                        co["total"].replace("{h}", f"{mins / 60:.1f}")])
-    thumb = COURSE_IMAGE.get(c["theme"], "course-food")
+    thumb = course_image(c)
     return (f'<a class="mini-course" href="{path(lang, "/courses/")}#{cid}">'
             f'<img src="/assets/img/{thumb}.webp" width="48" height="48" alt="" aria-hidden="true" '
             f'loading="lazy" decoding="async">'
