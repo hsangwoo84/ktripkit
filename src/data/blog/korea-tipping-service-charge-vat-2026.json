@@ -1,0 +1,692 @@
+{
+ "slug": "korea-tipping-service-charge-vat-2026",
+ "category": "food",
+ "publish": "2026-12-17",
+ "updated": "2026-12-17",
+ "order": 96,
+ "cta": [
+  "live-korea",
+  "tax-refund"
+ ],
+ "langs": {
+  "en": {
+   "short": "No tip, and a 10% already inside the price",
+   "kicker": "K-TripKit Blog · Food & daily life",
+   "h1": "Korea has no tipping — and the 10% on the menu is already inside the price",
+   "lead": "One number on a Korean menu is the number you pay. VAT sits inside it, nobody expects a tip, and the only 10% that gets added on top is the service charge on a hotel bill or an upscale dining room. Here is what each line of a Korean bill actually is.",
+   "title": "No tipping in Korea: the 10% already in the price, and the one added on top",
+   "headline": "The price is final, except at the hotel",
+   "description": "Korea has no tipping custom and food businesses must post the VAT-inclusive price: coffee 5,000 holds 455 won of VAT, a 100,000-won receipt holds 9,091. Where the extra 10% still appears. Checked 17 Dec 2026.",
+   "summary": [
+    "You do not tip in Korea. Restaurants, cafés, bars and taxis price the service inside the bill, and the posted price already includes the 10% VAT.",
+    "The exception is hotels and upscale dining rooms, where many add a 10% service charge on top of the VAT — a fixed line, not a tip you decide.",
+    "A 100,000-won receipt contains 9,091 won of VAT, and the airport refund table gives back 7,000 of it — so the receipt is worth more than the change you would leave."
+   ],
+   "keywords": [
+    "tipping in korea",
+    "korea service charge 10%",
+    "korea vat included in price",
+    "do you tip taxi korea",
+    "korea restaurant bill"
+   ],
+   "cover_alt": "A warm evening illustration of a small Seoul restaurant: a paper bill on a wooden table beside a bowl of stew and a card reader, warm lamp light, no text",
+   "figure": {
+    "unit": "won",
+    "bars": [
+     {
+      "label": "Taxi base fare",
+      "text": "436",
+      "value": 436,
+      "note": "4,800 total"
+     },
+     {
+      "label": "Café coffee",
+      "text": "455",
+      "value": 455,
+      "note": "5,000 total"
+     },
+     {
+      "label": "Convenience lunch",
+      "text": "591",
+      "value": 591,
+      "note": "6,500 total"
+     },
+     {
+      "label": "Airport bus ticket",
+      "text": "1,545",
+      "value": 1545,
+      "note": "17,000 total"
+     },
+     {
+      "label": "100,000-won basket",
+      "text": "9,091",
+      "value": 9091,
+      "note": "refund 7,000",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "VAT inside the price you see: taxi base 4,800 holds 436 won, café coffee 5,000 holds 455, a 100,000-won basket holds 9,091. Checked 17 Dec 2026.",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Do you tip in Korean restaurants?",
+     "No. Tipping is not a Korean custom and staff do not expect it. Asking for more side dishes or water is free, and the bill is the menu price plus nothing."
+    ],
+    [
+     "What is the 10% service charge then?",
+     "It is bongsaryo (봉사료), a fixed charge that many hotels and upscale restaurants add. It is part of the price, not a tip: it is printed on the bill and you pay it like any other line."
+    ],
+    [
+     "Why was my hotel bill higher than the room rate?",
+     "Hotel rooms are not covered by the restaurant price-list rule, so a rate can be shown before tax. Many hotels add 10% VAT and a 10% service charge, which is why the total at checkout can be about 21% above the first number you saw."
+    ],
+    [
+     "Should I round up for a taxi?",
+     "Nothing is required. The meter total, VAT included, is the fare; drivers do not expect a tip, though letting them keep small change is welcome."
+    ]
+   ],
+   "sources": [
+    [
+     "Visit Seoul — money, tipping and tax refunds in Seoul",
+     "https://english.visitseoul.net/money"
+    ],
+    [
+     "VisitKorea — about Korean food, side dishes and paying",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140727"
+    ],
+    [
+     "Korean Law Information Center — Enforcement Rule of the Food Sanitation Act (price list must show the amount payable)",
+     "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99"
+    ],
+    [
+     "VisitKorea — hotel classifications, VAT and the 10% service charge",
+     "https://english1.visitkorea.or.kr/enu/ACM/AC_ENG_4_1.jsp"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>The short answer: no tip, one price</h2>\n<p>In Korea the number on the menu is the number you pay. Tipping is not a custom and service staff do not expect it; the 10% VAT that would be added at the till in many countries is <strong>already inside</strong> the posted price. A 5,000-won coffee is 5,000 won, and a taxi meter that reads 4,800 is a 4,800-won ride.</p>\n<p>The single exception travellers meet is the <strong>service charge</strong> — 10% added on top of VAT at many hotels and upscale hotel dining rooms. It is a printed line, not a judgement call about the waiter.</p>\n<p>Everything else on the bill follows from that: no tip line on the card slip, free refills of banchan, and a receipt that is worth keeping for the airport.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='vat'>Where the 10% actually is</h2>\n<p>Korea's value-added tax is 10%, and food businesses must post a price list that shows the amount the customer actually pays, VAT and similar charges included. That rule is why a menu never has a small \"excl. tax\" in the corner and why the bill matches the board.</p>\n<div class='table-wrap'><table class='data'>\n<caption>What is inside prices a visitor pays on day one (VAT = price ÷ 11, checked 17 Dec 2026)</caption>\n<thead><tr><th scope='col'>What you buy</th><th scope='col' class='num'>Price</th><th scope='col' class='num'>VAT inside</th><th scope='col' class='num'>Without VAT</th></tr></thead>\n<tbody>\n<tr><td>Taxi, base fare</td><td class='num'>4,800</td><td class='num'>436</td><td class='num'>4,364</td></tr>\n<tr><td>Café coffee</td><td class='num'>5,000</td><td class='num'>455</td><td class='num'>4,545</td></tr>\n<tr><td>Convenience-store lunch</td><td class='num'>6,500</td><td class='num'>591</td><td class='num'>5,909</td></tr>\n<tr><td>Airport bus ticket</td><td class='num'>17,000</td><td class='num'>1,545</td><td class='num'>15,455</td></tr>\n<tr><td>A 100,000-won shopping basket</td><td class='num'>100,000</td><td class='num'>9,091</td><td class='num'>90,909</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Prices are the site's own price list (coffee 5,000, convenience lunch 6,500, taxi base 4,800) and the airport limousine fare (17,000), all VAT-inclusive; the VAT column is price ÷ 11. Sources: Visit Seoul, Food Sanitation Act enforcement rule.</p>\n{{FIGURE}}\n<p>The practical reading: nobody is going to add 10% at the counter, and nobody is going to take 10% off either. What you see is what leaves your wallet.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='service'>The 10% that is added: hotels and upscale rooms</h2>\n<p>Hotels sit outside the restaurant price-list rule. Many major hotels add a <strong>10% service charge on top of the 10% VAT</strong>, and hotel dining rooms often follow. A room quoted at 100,000 can therefore end up near 121,000: 10% VAT (9,091 inside the 100,000) plus 10,000 of service, or the other way round depending on how the property quotes.</p>\n<p>Hotel guidance from the national tourism organisation says the same thing from the other direction: 10% VAT and a 10% service charge are generally included in room rates, and the exact rates vary by property.</p>\n<p>So when a booking page shows a nightly rate, look for the words <em>taxes and service charge included</em>. If they are not there, add roughly a fifth before you compare it with the next hotel. At a restaurant, by contrast, a service charge line is unusual outside hotel dining rooms and the top end of the market.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='counter'>At the counter: card, split bill, kiosk</h2>\n<p>Payment is at the counter on the way out in most casual restaurants, and a card slip in Korea prints the total with no tip field. Tablets and kiosks ask you to pay before or after the meal, again at the exact menu price.</p>\n<p>Splitting the bill is normal; tell the staff how many ways, or pay separately at the kiosk. For a taxi, the meter total is the fare and the driver does not expect a tip — letting them keep a few hundred won of change is a courtesy, not a rule.</p>\n{{CTA}}\n<p>If you are checking whether a price is fair rather than whether to tip, the live page compares today's coffee, taxi and convenience-store prices with the exchange rate — the same numbers this article uses.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='refund'>The VAT you can get back, and how much of it</h2>\n<p>VAT is also the thing you can reclaim as a foreign visitor, and the amounts explain why the refund feels small. A 100,000-won receipt holds <strong>9,091 won</strong> of VAT; the refund table pays <strong>7,000</strong>, about 77% of the tax, with the rest going to the refund operator as its fee.</p>\n<p>The smallest receipt that qualifies is <strong>15,000 won</strong>, purchases must leave the country within three months, and the refund is limited per receipt and per trip. At 20,000 won the table pays 1,000; at 300,000 it pays 19,000.</p>\n<p>Practical order on departure day: get the receipt (with your passport, at the shop), keep the goods in your luggage, and decide at the airport whether the queue is worth 7,000 won. Hotels and services do not come back; goods bought in a tax-free shop do.</p>\n</section>"
+  },
+  "es": {
+   "short": "Sin propina, y un 10% ya dentro del precio",
+   "kicker": "Blog de K-TripKit · Comida y vida diaria",
+   "h1": "En Corea no se da propina: el 10% del menú ya está dentro del precio",
+   "lead": "Un número en el menú coreano es el número que pagas. El IVA va dentro, nadie espera propina y el único 10% que se suma es el cargo por servicio de un hotel o de un comedor de lujo. Esto es cada línea de una cuenta coreana.",
+   "title": "Sin propina en Corea: el 10% que ya está en el precio y el que se suma",
+   "headline": "El precio es final, salvo en el hotel",
+   "description": "En Corea no se da propina y los locales deben mostrar el precio con IVA: un café de 5.000 won lleva 455 de IVA y un ticket de 100.000 lleva 9.091. Dónde aparece el 10% extra. Revisado el 17 dic 2026.",
+   "summary": [
+    "En Corea no se da propina. Restaurantes, cafeterías, bares y taxis incluyen el servicio en la cuenta, y el precio expuesto ya lleva el 10% de IVA.",
+    "La excepción son los hoteles y los comedores de lujo, donde muchos suman un 10% de cargo por servicio además del IVA: es una línea fija, no una propina que decidas tú.",
+    "Un ticket de 100.000 won contiene 9.091 de IVA y la tabla de devolución del aeropuerto devuelve 7.000, así que el ticket vale más que el cambio que dejarías."
+   ],
+   "keywords": [
+    "propina en corea",
+    "cargo por servicio corea",
+    "iva incluido corea",
+    "propina taxi corea",
+    "cuenta restaurante corea"
+   ],
+   "cover_alt": "Ilustración cálida de un pequeño restaurante de Seúl por la noche: una cuenta de papel sobre la mesa de madera junto a un cuenco de guiso y un lector de tarjetas, luz de lámpara, sin texto",
+   "figure": {
+    "unit": "won",
+    "bars": [
+     {
+      "label": "Taxi, tarifa base",
+      "text": "436",
+      "value": 436,
+      "note": "4.800 en total"
+     },
+     {
+      "label": "Café",
+      "text": "455",
+      "value": 455,
+      "note": "5.000 en total"
+     },
+     {
+      "label": "Almuerzo de tienda",
+      "text": "591",
+      "value": 591,
+      "note": "6.500 en total"
+     },
+     {
+      "label": "Bus al aeropuerto",
+      "text": "1,545",
+      "value": 1545,
+      "note": "17.000 en total"
+     },
+     {
+      "label": "Compra de 100.000",
+      "text": "9,091",
+      "value": 9091,
+      "note": "devolución 7.000",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "IVA dentro del precio que ves: taxi base 4.800 lleva 436 won, café 5.000 lleva 455 y una compra de 100.000 lleva 9.091. Revisado el 17 dic 2026.",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "¿Se deja propina en los restaurantes coreanos?",
+     "No. La propina no es costumbre y el personal no la espera. Pedir más acompañamientos o agua es gratis, y la cuenta es el precio del menú y nada más."
+    ],
+    [
+     "¿Entonces qué es ese 10% de servicio?",
+     "Es el bongsaryo (봉사료), un cargo fijo que muchos hoteles y restaurantes de gama alta añaden. Forma parte del precio, no es propina: viene impreso y se paga como cualquier otra línea."
+    ],
+    [
+     "¿Por qué la factura del hotel era más alta que la tarifa?",
+     "Las habitaciones no entran en la norma de precios finales de los restaurantes, así que la tarifa puede mostrarse sin impuestos. Muchos hoteles suman 10% de IVA y 10% de servicio, y el total puede quedar un 21% por encima del primer número."
+    ],
+    [
+     "¿Hay que redondear al pagar un taxi?",
+     "No es obligatorio. El total del taxímetro, IVA incluido, es la carrera; el conductor no espera propina, aunque dejarle el cambio pequeño se agradece."
+    ]
+   ],
+   "sources": [
+    [
+     "Visit Seoul — money, tipping and tax refunds in Seoul",
+     "https://english.visitseoul.net/money"
+    ],
+    [
+     "VisitKorea — about Korean food, side dishes and paying",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140727"
+    ],
+    [
+     "Korean Law Information Center — Enforcement Rule of the Food Sanitation Act (price list must show the amount payable)",
+     "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99"
+    ],
+    [
+     "VisitKorea — hotel classifications, VAT and the 10% service charge",
+     "https://english1.visitkorea.or.kr/enu/ACM/AC_ENG_4_1.jsp"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>La respuesta corta: sin propina, un solo precio</h2>\n<p>En Corea el número del menú es el número que pagas. La propina no es costumbre y el personal no la espera; el 10% de IVA que en otros países se suma en caja ya va <strong>dentro</strong> del precio expuesto. Un café de 5.000 won son 5.000 won, y un taxímetro que marca 4.800 es una carrera de 4.800.</p>\n<p>La única excepción con la que se topa un viajero es el <strong>cargo por servicio</strong>: un 10% que se añade al IVA en muchos hoteles y en sus comedores. Es una línea impresa, no una decisión sobre el camarero.</p>\n<p>Todo lo demás sale de ahí: no hay campo de propina en el recibo de la tarjeta, los acompañamientos se repiten gratis y el ticket vale la pena guardarlo para el aeropuerto.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='vat'>Dónde está realmente ese 10%</h2>\n<p>El IVA coreano es del 10%, y los establecimientos de comida deben exponer una lista de precios con el importe que el cliente paga de verdad, IVA y cargos similares incluidos. Por eso un menú no lleva un pequeño «sin impuestos» en la esquina y por eso la cuenta coincide con el cartel.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Qué hay dentro de los precios que pagas el primer día (IVA = precio ÷ 11, revisado el 17 dic 2026)</caption>\n<thead><tr><th scope='col'>Qué compras</th><th scope='col' class='num'>Precio</th><th scope='col' class='num'>IVA dentro</th><th scope='col' class='num'>Sin IVA</th></tr></thead>\n<tbody>\n<tr><td>Taxi, tarifa base</td><td class='num'>4.800</td><td class='num'>436</td><td class='num'>4.364</td></tr>\n<tr><td>Café</td><td class='num'>5.000</td><td class='num'>455</td><td class='num'>4.545</td></tr>\n<tr><td>Almuerzo de tienda de conveniencia</td><td class='num'>6.500</td><td class='num'>591</td><td class='num'>5.909</td></tr>\n<tr><td>Billete de bus al aeropuerto</td><td class='num'>17.000</td><td class='num'>1.545</td><td class='num'>15.455</td></tr>\n<tr><td>Compra de 100.000 won</td><td class='num'>100.000</td><td class='num'>9.091</td><td class='num'>90.909</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Los precios son los de la lista del sitio (café 5.000, almuerzo de tienda 6.500, base de taxi 4.800) y la tarifa del bus aeropuerto (17.000), todos con IVA; la columna de IVA es precio ÷ 11. Fuentes: Visit Seoul y el reglamento de la Ley de Higiene Alimentaria.</p>\n{{FIGURE}}\n<p>En la práctica: nadie va a añadir un 10% en la caja ni a quitarlo. Lo que ves es lo que sale de tu cartera.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='service'>El 10% que sí se suma: hoteles y mesas de lujo</h2>\n<p>Los hoteles quedan fuera de la norma de precio final de los restaurantes. Muchos hoteles grandes añaden un <strong>10% de servicio además del 10% de IVA</strong>, y sus comedores suelen hacer lo mismo. Una habitación de 100.000 puede acabar cerca de 121.000: 10% de IVA (9.091 dentro de los 100.000) más 10.000 de servicio, según cómo cotice cada establecimiento.</p>\n<p>La guía hotelera de la organización nacional de turismo lo dice desde el otro lado: el 10% de IVA y el 10% de servicio suelen estar incluidos en la tarifa, y los porcentajes varían según el hotel.</p>\n<p>Así que cuando una página de reservas muestra el precio por noche, busca las palabras «impuestos y servicio incluidos». Si no están, suma más o menos una quinta parte antes de comparar con el siguiente hotel. En un restaurante, en cambio, una línea de servicio es rara fuera de los comedores de hotel y de la gama alta.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='counter'>En la caja: tarjeta, cuenta dividida, kiosco</h2>\n<p>En la mayoría de restaurantes informales se paga en la caja al salir, y el recibo de tarjeta coreano imprime el total sin campo de propina. Las tabletas y los kioscos te cobran antes o después de comer, también al precio exacto del menú.</p>\n<p>Dividir la cuenta es normal: di en cuántas partes o paga por separado en el kiosco. En un taxi, el total del taxímetro es la carrera y el conductor no espera propina; dejarle unas monedas es un detalle, no una norma.</p>\n{{CTA}}\n<p>Si lo que quieres comprobar es si un precio es razonable y no cuánto dejar de propina, la página en vivo compara los precios de hoy de café, taxi y tienda con el tipo de cambio: los mismos números que usa este artículo.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='refund'>El IVA que puedes recuperar, y cuánto de él</h2>\n<p>El IVA es también lo que un visitante extranjero puede reclamar, y las cifras explican por qué la devolución parece pequeña. Un ticket de 100.000 won lleva <strong>9.091 won</strong> de IVA; la tabla de devolución paga <strong>7.000</strong>, alrededor del 77% del impuesto, y el resto se lo queda el operador como comisión.</p>\n<p>El ticket mínimo que da derecho es de <strong>15.000 won</strong>, las compras deben salir del país en tres meses y la devolución tiene límites por ticket y por viaje. Con 20.000 la tabla paga 1.000; con 300.000, 19.000.</p>\n<p>Orden práctico el día de la salida: pide el ticket (con el pasaporte, en la tienda), lleva los productos en el equipaje y decide en el aeropuerto si la cola vale 7.000 won. Hoteles y servicios no vuelven; los productos de una tienda libre de impuestos, sí.</p>\n</section>"
+  },
+  "id": {
+   "short": "Tanpa tip, dan 10% sudah di dalam harga",
+   "kicker": "Blog K-TripKit · Makanan & kehidupan sehari-hari",
+   "h1": "Di Korea tidak ada tip — dan 10% di menu sudah termasuk di dalam harga",
+   "lead": "Satu angka di menu Korea adalah angka yang Anda bayar. PPN sudah ada di dalamnya, tidak ada yang mengharapkan tip, dan satu-satunya 10% yang ditambahkan adalah biaya layanan di hotel atau restoran kelas atas. Inilah arti setiap baris di struk Korea.",
+   "title": "Tanpa tip di Korea: 10% yang sudah di harga dan yang ditambahkan",
+   "headline": "Harganya final, kecuali di hotel",
+   "description": "Di Korea tidak ada kebiasaan memberi tip dan harga di menu wajib sudah termasuk PPN: kopi 5.000 memuat PPN 455 won, struk 100.000 memuat 9.091. Di mana 10% tambahan masih muncul. Diperiksa 17 Des 2026.",
+   "summary": [
+    "Anda tidak memberi tip di Korea. Restoran, kafe, bar, dan taksi memasukkan layanan ke dalam tagihan, dan harga yang terpasang sudah termasuk PPN 10%.",
+    "Pengecualiannya hotel dan restoran kelas atas, yang sering menambah biaya layanan 10% di atas PPN — baris tetap, bukan tip yang Anda tentukan.",
+    "Struk 100.000 won memuat PPN 9.091, dan tabel pengembalian di bandara mengembalikan 7.000 — jadi struknya lebih bernilai daripada uang kembalian yang Anda tinggalkan."
+   ],
+   "keywords": [
+    "tip di korea",
+    "biaya layanan korea 10 persen",
+    "ppn sudah termasuk harga korea",
+    "tip taksi korea",
+    "tagihan restoran korea"
+   ],
+   "cover_alt": "Ilustrasi hangat sebuah restoran kecil di Seoul pada malam hari: struk kertas di meja kayu di samping mangkuk sup dan mesin kartu, cahaya lampu hangat, tanpa teks",
+   "figure": {
+    "unit": "won",
+    "bars": [
+     {
+      "label": "Tarif dasar taksi",
+      "text": "436",
+      "value": 436,
+      "note": "total 4.800"
+     },
+     {
+      "label": "Kopi kafe",
+      "text": "455",
+      "value": 455,
+      "note": "total 5.000"
+     },
+     {
+      "label": "Makan siang minimarket",
+      "text": "591",
+      "value": 591,
+      "note": "total 6.500"
+     },
+     {
+      "label": "Tiket bus bandara",
+      "text": "1,545",
+      "value": 1545,
+      "note": "total 17.000"
+     },
+     {
+      "label": "Belanja 100.000",
+      "text": "9,091",
+      "value": 9091,
+      "note": "kembali 7.000",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "PPN di dalam harga yang Anda lihat: tarif dasar taksi 4.800 memuat 436 won, kopi 5.000 memuat 455, belanja 100.000 memuat 9.091. Diperiksa 17 Des 2026.",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Apakah orang memberi tip di restoran Korea?",
+     "Tidak. Tip bukan kebiasaan di Korea dan staf tidak mengharapkannya. Meminta tambahan lauk atau air gratis, dan tagihannya adalah harga menu tanpa tambahan."
+    ],
+    [
+     "Lalu apa itu biaya layanan 10%?",
+     "Itu bongsaryo (봉사료), biaya tetap yang ditambahkan banyak hotel dan restoran kelas atas. Bagian dari harga, bukan tip: tercetak di tagihan dan dibayar seperti baris lain."
+    ],
+    [
+     "Kenapa tagihan hotel lebih tinggi dari tarif kamar?",
+     "Kamar hotel tidak tunduk pada aturan harga final restoran, jadi tarif bisa ditampilkan sebelum pajak. Banyak hotel menambah PPN 10% dan biaya layanan 10%, sehingga total bisa sekitar 21% di atas angka pertama."
+    ],
+    [
+     "Perlukah membulatkan tarif taksi?",
+     "Tidak wajib. Total argo sudah termasuk PPN dan itu tarifnya; pengemudi tidak mengharapkan tip, meski membiarkan kembalian kecil tetap diterima dengan senang."
+    ]
+   ],
+   "sources": [
+    [
+     "Visit Seoul — money, tipping and tax refunds in Seoul",
+     "https://english.visitseoul.net/money"
+    ],
+    [
+     "VisitKorea — about Korean food, side dishes and paying",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140727"
+    ],
+    [
+     "Korean Law Information Center — Enforcement Rule of the Food Sanitation Act (price list must show the amount payable)",
+     "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99"
+    ],
+    [
+     "VisitKorea — hotel classifications, VAT and the 10% service charge",
+     "https://english1.visitkorea.or.kr/enu/ACM/AC_ENG_4_1.jsp"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>Jawaban singkat: tanpa tip, satu harga</h2>\n<p>Di Korea angka di menu adalah angka yang Anda bayar. Tip bukan kebiasaan dan staf tidak mengharapkannya; PPN 10% yang di banyak negara ditambahkan di kasir sudah <strong>termasuk</strong> dalam harga yang terpasang. Kopi 5.000 won ya 5.000 won, dan argo taksi 4.800 ya perjalanan 4.800 won.</p>\n<p>Satu-satunya pengecualian yang ditemui wisatawan adalah <strong>biaya layanan</strong>: 10% yang ditambahkan di atas PPN di banyak hotel dan restoran hotel kelas atas. Itu baris tercetak, bukan penilaian Anda atas pelayan.</p>\n<p>Sisanya mengikuti dari situ: tidak ada kolom tip di struk kartu, lauk bisa minta tambah gratis, dan struknya layak disimpan untuk bandara.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='vat'>Di mana 10% itu sebenarnya berada</h2>\n<p>PPN Korea 10%, dan usaha makanan wajib memasang daftar harga yang menunjukkan jumlah yang benar-benar dibayar pelanggan, termasuk PPN dan biaya sejenis. Karena itu menu tidak pernah memakai tulisan kecil «belum termasuk pajak» dan tagihan selalu sama dengan papan harga.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Isi di balik harga yang Anda bayar pada hari pertama (PPN = harga ÷ 11, diperiksa 17 Des 2026)</caption>\n<thead><tr><th scope='col'>Yang Anda beli</th><th scope='col' class='num'>Harga</th><th scope='col' class='num'>PPN di dalam</th><th scope='col' class='num'>Tanpa PPN</th></tr></thead>\n<tbody>\n<tr><td>Taksi, tarif dasar</td><td class='num'>4.800</td><td class='num'>436</td><td class='num'>4.364</td></tr>\n<tr><td>Kopi kafe</td><td class='num'>5.000</td><td class='num'>455</td><td class='num'>4.545</td></tr>\n<tr><td>Makan siang minimarket</td><td class='num'>6.500</td><td class='num'>591</td><td class='num'>5.909</td></tr>\n<tr><td>Tiket bus bandara</td><td class='num'>17.000</td><td class='num'>1.545</td><td class='num'>15.455</td></tr>\n<tr><td>Belanja 100.000 won</td><td class='num'>100.000</td><td class='num'>9.091</td><td class='num'>90.909</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Harga dari daftar situs (kopi 5.000, makan siang minimarket 6.500, tarif dasar taksi 4.800) dan tarif bus bandara (17.000), semuanya termasuk PPN; kolom PPN adalah harga ÷ 11. Sumber: Visit Seoul dan aturan pelaksanaan Undang-Undang Higiene Pangan.</p>\n{{FIGURE}}\n<p>Artinya dalam praktik: tidak ada yang menambahkan 10% di kasir dan tidak ada yang memotongnya. Yang Anda lihat itulah yang keluar dari dompet.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='service'>10% yang benar-benar ditambahkan: hotel dan restoran mewah</h2>\n<p>Hotel berada di luar aturan harga final restoran. Banyak hotel besar menambah <strong>biaya layanan 10% di atas PPN 10%</strong>, dan restoran di dalamnya sering mengikuti. Kamar yang ditawarkan 100.000 bisa berakhir mendekati 121.000: PPN 10% (9.091 di dalam 100.000) ditambah 10.000 biaya layanan, tergantung cara hotel mengutip.</p>\n<p>Panduan hotel dari organisasi pariwisata nasional menyebut hal yang sama dari sisi lain: PPN 10% dan biaya layanan 10% umumnya sudah termasuk dalam tarif kamar, dan besarnya berbeda antar hotel.</p>\n<p>Jadi saat halaman pemesanan menampilkan tarif per malam, cari kata «termasuk pajak dan biaya layanan». Kalau tidak ada, tambahkan sekitar seperlima sebelum membandingkan dengan hotel berikutnya. Di restoran biasa, baris biaya layanan justru jarang kecuali di restoran hotel dan segmen atas.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='counter'>Di kasir: kartu, tagihan terpisah, kios</h2>\n<p>Di sebagian besar restoran santai Anda membayar di kasir saat keluar, dan struk kartu Korea mencetak total tanpa kolom tip. Tablet dan kios meminta pembayaran sebelum atau sesudah makan, tetap sebesar harga menu.</p>\n<p>Membagi tagihan itu biasa: sebutkan berapa orang atau bayar terpisah di kios. Untuk taksi, total argo adalah tarifnya dan pengemudi tidak mengharapkan tip; membiarkan kembalian beberapa ratus won itu kesopanan, bukan aturan.</p>\n{{CTA}}\n<p>Kalau yang ingin Anda periksa bukan tip tapi kewajaran harganya, halaman langsung membandingkan harga kopi, taksi, dan minimarket hari ini dengan kurs — angka yang sama dengan artikel ini.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='refund'>PPN yang bisa diminta kembali, dan berapa banyak</h2>\n<p>PPN juga yang bisa diklaim wisatawan asing, dan angkanya menjelaskan mengapa pengembalian terasa kecil. Struk 100.000 won memuat <strong>9.091 won</strong> PPN; tabel pengembalian membayar <strong>7.000</strong>, sekitar 77% pajaknya, sisanya menjadi biaya operator.</p>\n<p>Struk terkecil yang memenuhi syarat <strong>15.000 won</strong>, barang harus dibawa keluar negeri dalam tiga bulan, dan pengembalian dibatasi per struk dan per perjalanan. Pada 20.000 tabel membayar 1.000; pada 300.000 membayar 19.000.</p>\n<p>Urutan praktis di hari keberangkatan: minta struk (dengan paspor, di toko), simpan barang di bagasi, dan putuskan di bandara apakah antreannya sepadan dengan 7.000 won. Hotel dan jasa tidak kembali; barang dari toko bebas pajak kembali.</p>\n</section>"
+  },
+  "ja": {
+   "short": "チップ不要、10%は価格の中",
+   "kicker": "K-TripKitブログ · 食と暮らし",
+   "h1": "韓国にチップはない — メニューの10%はもう価格の中にある",
+   "lead": "韓国のメニューに書かれた数字が、そのまま支払う金額です。VAT（付加価値税）は価格に含まれ、チップは誰も期待せず、上乗せされる10%はホテルや高級店のサービス料だけ。韓国のレシートの各行が何なのかを整理します。",
+   "title": "韓国にチップはない：価格に入った10%と、上乗せされる10%",
+   "headline": "価格は最終価格、ホテルだけは別",
+   "description": "韓国はチップ不要で、飲食店は税込の最終価格を表示する義務があります。コーヒー5,000ウォンにVAT 455、100,000ウォンのレシートに9,091。上乗せ10%が残る場所。2026年12月17日確認。",
+   "summary": [
+    "韓国でチップは要りません。食堂・カフェ・バー・タクシーはサービスを価格に織り込み、表示価格には10%のVATがすでに含まれています。",
+    "例外はホテルと高級レストランで、VATとは別に10%のサービス料を加えるところが多い。選ぶチップではなく、印刷された固定の一行です。",
+    "100,000ウォンのレシートにはVATが9,091ウォン。空港の還付表では7,000ウォン戻るので、レシートは置いていく釣り銭より価値があります。"
+   ],
+   "keywords": [
+    "韓国 チップ",
+    "韓国 サービス料 10%",
+    "韓国 価格 税込",
+    "韓国 タクシー チップ",
+    "韓国 レストラン 会計"
+   ],
+   "cover_alt": "夜のソウルの小さな食堂を描いた温かいイラスト。木のテーブルの上に紙の伝票とスープの器、カード端末、暖かなランプの光、文字なし",
+   "figure": {
+    "unit": "won",
+    "bars": [
+     {
+      "label": "タクシー初乗り",
+      "text": "436",
+      "value": 436,
+      "note": "総額4,800"
+     },
+     {
+      "label": "カフェのコーヒー",
+      "text": "455",
+      "value": 455,
+      "note": "総額5,000"
+     },
+     {
+      "label": "コンビニ昼食",
+      "text": "591",
+      "value": 591,
+      "note": "総額6,500"
+     },
+     {
+      "label": "空港バス券",
+      "text": "1,545",
+      "value": 1545,
+      "note": "総額17,000"
+     },
+     {
+      "label": "10万ウォン購入",
+      "text": "9,091",
+      "value": 9091,
+      "note": "還付7,000",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "表示価格に含まれるVAT：タクシー初乗り4,800に436ウォン、コーヒー5,000に455、10万ウォンの買い物に9,091。2026年12月17日確認。",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "韓国の食堂でチップは渡しますか？",
+     "いいえ。チップは韓国の習慣ではなく、スタッフも期待しません。おかずや水のおかわりは無料で、会計はメニュー価格そのままです。"
+    ],
+    [
+     "では10%のサービス料とは何ですか？",
+     "ポンサリョ（봉사료）で、多くのホテルや高級店が加える固定の料金です。価格の一部であり、チップではありません。伝票に印刷され、ほかの項目と同じように支払います。"
+    ],
+    [
+     "ホテルの請求が表示料金より高かったのはなぜ？",
+     "客室は飲食店の最終価格表示ルールの対象外なので、税抜きで表示されることがあります。多くのホテルが10%のVATと10%のサービス料を加えるため、合計は最初の数字より約21%高くなることがあります。"
+    ],
+    [
+     "タクシーは端数を切り上げますか？",
+     "必要ありません。メーターの金額（VAT込み）が運賃で、チップは期待されません。小銭のお釣りをそのまま渡すのは好意的に受け取られます。"
+    ]
+   ],
+   "sources": [
+    [
+     "Visit Seoul — money, tipping and tax refunds in Seoul",
+     "https://english.visitseoul.net/money"
+    ],
+    [
+     "VisitKorea — about Korean food, side dishes and paying",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140727"
+    ],
+    [
+     "Korean Law Information Center — Enforcement Rule of the Food Sanitation Act (price list must show the amount payable)",
+     "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99"
+    ],
+    [
+     "VisitKorea — hotel classifications, VAT and the 10% service charge",
+     "https://english1.visitkorea.or.kr/enu/ACM/AC_ENG_4_1.jsp"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>結論：チップなし、価格は一つ</h2>\n<p>韓国ではメニューの数字が支払う金額です。チップは習慣ではなく、スタッフも期待しません。多くの国でレジで加算される10%のVATは、表示価格に<strong>すでに含まれて</strong>います。5,000ウォンのコーヒーは5,000ウォン、メーターが4,800なら4,800ウォンの乗車です。</p>\n<p>旅行者が出会う唯一の例外が<strong>サービス料</strong>です。多くのホテルとホテル内の高級レストランが、VATとは別に10%を加えます。これは印刷された一行で、店員への気持ちを決めるものではありません。</p>\n<p>ほかもすべてそこから決まります。カード伝票にチップ欄はなく、おかずのおかわりは無料、レシートは空港のために取っておく価値があります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='vat'>その10%はどこにあるのか</h2>\n<p>韓国の付加価値税は10%で、飲食店は顧客が実際に支払う金額（VATや同種の費用を含む）を表示した価格表を掲げる義務があります。だからメニューの隅に「税別」の小さな文字はなく、会計は掲示と一致します。</p>\n<div class='table-wrap'><table class='data'>\n<caption>初日に支払う価格の中身（VAT＝価格÷11、2026年12月17日確認）</caption>\n<thead><tr><th scope='col'>買うもの</th><th scope='col' class='num'>価格</th><th scope='col' class='num'>含まれるVAT</th><th scope='col' class='num'>税抜</th></tr></thead>\n<tbody>\n<tr><td>タクシー初乗り</td><td class='num'>4,800</td><td class='num'>436</td><td class='num'>4,364</td></tr>\n<tr><td>カフェのコーヒー</td><td class='num'>5,000</td><td class='num'>455</td><td class='num'>4,545</td></tr>\n<tr><td>コンビニの昼食</td><td class='num'>6,500</td><td class='num'>591</td><td class='num'>5,909</td></tr>\n<tr><td>空港バスの券</td><td class='num'>17,000</td><td class='num'>1,545</td><td class='num'>15,455</td></tr>\n<tr><td>10万ウォンの買い物</td><td class='num'>100,000</td><td class='num'>9,091</td><td class='num'>90,909</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>価格は当サイトの物価表（コーヒー5,000、コンビニ昼食6,500、タクシー初乗り4,800）と空港リムジン運賃（17,000）で、いずれもVAT込み。VAT欄は価格÷11。出典：Visit Seoul、食品衛生法施行規則。</p>\n{{FIGURE}}\n<p>実際には、レジで10%が足されることも、10%が引かれることもありません。見えている金額が、財布から出ていく金額です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='service'>上乗せされる10%：ホテルと高級店</h2>\n<p>ホテルは飲食店の最終価格表示ルールの外にあります。多くの大手ホテルが<strong>10%のVATに加えて10%のサービス料</strong>を取し、館内レストランもそれに倣うことが多いです。100,000の客室が121,000近くになるのは、このためです（10万に含まれるVAT 9,091＋サービス料10,000、提示の仕方で前後します）。</p>\n<p>韓国観光公社のホテル案内も逆側から同じことを書いています。10%のVATと10%のサービス料が宿泊料金に含まれるのが一般的で、料率はホテルによって異なるとしています。</p>\n<p>予約ページに1泊料金が出ているときは「税・サービス料込み」の文字を探してください。なければ、次のホテルと比べる前に約2割を足して考えます。一方、ホテル内と高級店以外の食堂でサービス料の行が出ることはほとんどありません。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='counter'>レジでのこと：カード、割り勘、キオスク</h2>\n<p>カジュアルな食堂では帰りにレジで払うのが普通で、韓国のカード伝票はチップ欄のない合計だけを印字します。タブレットやキオスクは食事前後に支払いますが、これもメニュー価格どおりです。</p>\n<p>割り勘は普通です。何名分に分けるか伝えるか、キオスクで別々に払います。タクシーはメーターの総額が運賃で、チップは不要。数百ウォンの釣りをそのまま渡すのは好意で、決まりではありません。</p>\n{{CTA}}\n<p>チップではなく価格の妥当性を確かめたいときは、ライブページで今日のコーヒー・タクシー・コンビニの価格と為替を並べて見られます。この記事と同じ数字です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='refund'>取り戻せるVATと、その割合</h2>\n<p>VATは外国人旅行者が還付を受けられる税金でもあり、金額を見ると還付が小さく感じる理由がわかります。100,000ウォンのレシートにVATは<strong>9,091ウォン</strong>。還付表では<strong>7,000</strong>ウォン、税額の約77%で、残りは還付事業者の手数料になります。</p>\n<p>対象になる最小のレシートは<strong>15,000ウォン</strong>、購入品は3か月以内に国外へ持ち出す必要があり、還付はレシートごと・旅行ごとに上限があります。20,000なら1,000、300,000なら19,000が還付表の金額です。</p>\n<p>出国日の実務的な順番は、店でパスポートと一緒にレシートを受け取り、品物は預け荷物に入れ、空港で7,000ウォンのために並ぶ価値があるかを決めること。ホテルやサービスは戻らず、免税店で買った品物は戻ります。</p>\n</section>"
+  },
+  "zh-tw": {
+   "short": "不用小費，10% 已在價格裡",
+   "kicker": "K-TripKit 部落格 · 飲食與生活",
+   "h1": "韓國不給小費：菜單上的 10% 早就含在價格裡",
+   "lead": "韓國菜單上寫的數字，就是你付的數字。加值稅已含在裡面，沒有人期待小費，唯一會另外加上去的 10% 是飯店與高級餐廳的服務費。以下說明韓國帳單上每一行是什麼。",
+   "title": "韓國不給小費：含在價格裡的 10%，與另外加上的 10%",
+   "headline": "價格就是最終價，只有飯店例外",
+   "description": "韓國沒有小費習慣，餐飲業必須標示含稅的最終價格：5,000 韓元咖啡內含 455 韓元加值稅，10 萬韓元收據內含 9,091。額外 10% 還出現在哪裡。2026 年 12 月 17 日確認。",
+   "summary": [
+    "在韓國不用給小費。餐廳、咖啡店、酒吧與計程車都把服務算進帳單，標示價格已含 10% 加值稅。",
+    "例外是飯店與高級餐廳，許多會在加值稅之外再加 10% 服務費；那是固定的一行，不是你決定給的小費。",
+    "10 萬韓元的收據裡有 9,091 韓元加值稅，機場退稅表只退 7,000；所以收據比你想留下來的零錢更值錢。"
+   ],
+   "keywords": [
+    "韓國 小費",
+    "韓國 服務費 10%",
+    "韓國 價格 含稅",
+    "韓國 計程車 小費",
+    "韓國 餐廳 結帳"
+   ],
+   "cover_alt": "溫暖的插畫：夜晚首爾的小餐館，木桌上一張紙本帳單、一碗湯與刷卡機，暖色燈光，無文字",
+   "figure": {
+    "unit": "won",
+    "bars": [
+     {
+      "label": "計程車起跳",
+      "text": "436",
+      "value": 436,
+      "note": "總額 4,800"
+     },
+     {
+      "label": "咖啡",
+      "text": "455",
+      "value": 455,
+      "note": "總額 5,000"
+     },
+     {
+      "label": "便利商店午餐",
+      "text": "591",
+      "value": 591,
+      "note": "總額 6,500"
+     },
+     {
+      "label": "機場巴士票",
+      "text": "1,545",
+      "value": 1545,
+      "note": "總額 17,000"
+     },
+     {
+      "label": "10 萬韓元購物",
+      "text": "9,091",
+      "value": 9091,
+      "note": "退稅 7,000",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "你看到的價格裡含有多少加值稅：計程車起跳 4,800 含 436、咖啡 5,000 含 455、10 萬韓元購物含 9,091。2026 年 12 月 17 日確認。",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "韓國餐廳要給小費嗎？",
+     "不用。小費不是韓國習慣，店員也不會期待。續加小菜或水是免費的，帳單就是菜單價格，沒有其他加項。"
+    ],
+    [
+     "那 10% 服務費是什麼？",
+     "那是「服務費（봉사료）」，許多飯店與高級餐廳會固定的加收。它屬於價格的一部分，不是小費：印在帳單上，跟其他項目一樣付。"
+    ],
+    [
+     "為什麼飯店帳單比房價高？",
+     "客房不受餐飲業最終價格標示規範，房價可以先標未稅價。許多飯店加收 10% 加值稅與 10% 服務費，所以結帳總額可能比一開始看到的數字高大約 21%。"
+    ],
+    [
+     "計程車要湊整數嗎？",
+     "不必。跳表金額（含加值稅）就是車資，司機不期待小費；把零錢留給司機是好意，不是規定。"
+    ]
+   ],
+   "sources": [
+    [
+     "Visit Seoul — money, tipping and tax refunds in Seoul",
+     "https://english.visitseoul.net/money"
+    ],
+    [
+     "VisitKorea — about Korean food, side dishes and paying",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140727"
+    ],
+    [
+     "Korean Law Information Center — Enforcement Rule of the Food Sanitation Act (price list must show the amount payable)",
+     "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99"
+    ],
+    [
+     "VisitKorea — hotel classifications, VAT and the 10% service charge",
+     "https://english1.visitkorea.or.kr/enu/ACM/AC_ENG_4_1.jsp"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>結論：不用小費，只有一個價格</h2>\n<p>在韓國，菜單上的數字就是你付的數字。小費不是習慣，店員也不期待；在許多國家會於結帳時加上的 10% 加值稅，<strong>已經含在</strong>標示價格裡。5,000 韓元的咖啡就是 5,000 韓元，跳表 4,800 就是 4,800 韓元的一趟車。</p>\n<p>旅客唯一會遇到的例外是<strong>服務費</strong>：許多飯店與飯店內的高級餐廳在加值稅之外再加 10%。那是印出來的一行，不是用來評價服務生的心意。</p>\n<p>其他都由此而來：刷卡單上沒有小費欄位、小菜續加免費、收據留著到機場還有用。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='vat'>那 10% 到底在哪裡</h2>\n<p>韓國加值稅是 10%，餐飲業必須張貼標示顧客實際支付金額的價目表，且已包含加值稅與同類費用。這就是為什麼菜單角落不會出現小小的「未稅」，帳單也一定和價目表一致。</p>\n<div class='table-wrap'><table class='data'>\n<caption>第一天付的價格裡有什麼（加值稅＝價格÷11，2026 年 12 月 17 日確認）</caption>\n<thead><tr><th scope='col'>買什麼</th><th scope='col' class='num'>價格</th><th scope='col' class='num'>內含加值稅</th><th scope='col' class='num'>未稅</th></tr></thead>\n<tbody>\n<tr><td>計程車起跳</td><td class='num'>4,800</td><td class='num'>436</td><td class='num'>4,364</td></tr>\n<tr><td>咖啡</td><td class='num'>5,000</td><td class='num'>455</td><td class='num'>4,545</td></tr>\n<tr><td>便利商店午餐</td><td class='num'>6,500</td><td class='num'>591</td><td class='num'>5,909</td></tr>\n<tr><td>機場巴士票</td><td class='num'>17,000</td><td class='num'>1,545</td><td class='num'>15,455</td></tr>\n<tr><td>10 萬韓元購物</td><td class='num'>100,000</td><td class='num'>9,091</td><td class='num'>90,909</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>價格取自本站物價表（咖啡 5,000、便利商店午餐 6,500、計程車起跳 4,800）與機場巴士票價（17,000），全為含稅價；加值稅欄為價格÷11。來源：Visit Seoul、食品衛生法施行規則。</p>\n{{FIGURE}}\n<p>實務上：結帳時沒有人會加 10%，也不會有人扣 10%。你看到的就是錢包裡拿出去的金額。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='service'>真的會加上去的 10%：飯店與高級餐廳</h2>\n<p>飯店不受餐飲業最終價格規範。許多大型飯店在<strong>10% 加值稅之外再加 10% 服務費</strong>，館內餐廳也常比照。標價 100,000 的房間最後可能接近 121,000：10 萬內含的加值稅 9,091 加上 10,000 服務費（順序依飯店報價方式而異）。</p>\n<p>韓國觀光公社的飯店說明也從另一個方向寫同一件事：10% 加值稅與 10% 服務費通常已含在房價中，比例依飯店而異。</p>\n<p>所以訂房頁面顯示每晚房價時，先找「含稅與服務費」的字樣。沒寫的話，在跟下一家比較之前先加約兩成。反之，飯店餐廳與高價餐廳以外的食堂，很少會出現服務費這一行。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='counter'>結帳時：刷卡、分帳、自助機</h2>\n<p>多數平價餐廳是離開時到櫃檯結帳，韓國刷卡單只印總額，沒有小費欄。桌邊平板與自助點餐機同樣是依菜單價格收費，差別只在先付或後付。</p>\n<p>分開結帳很常見：告訴店員分幾份，或在自助機各自付款。計程車的跳表總額就是車資，司機不期待小費；把幾百韓元的零錢留給他是客氣，不是規定。</p>\n{{CTA}}\n<p>如果你想確認的是價格合不合理，而不是該給多少小費，即時頁面會把今天的咖啡、計程車與便利商店價格和匯率並列，數字和本文相同。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='refund'>可以退回的加值稅，以及能退多少</h2>\n<p>加值稅也是外國旅客可以申請退還的稅，數字說明了為什麼退稅感覺很少。10 萬韓元的收據內含<strong>9,091 韓元</strong>加值稅，退稅表付<strong>7,000</strong>，約稅額的 77%，其餘成為退稅業者手續費。</p>\n<p>可退稅的最低收據是<strong>15,000 韓元</strong>，商品須在三個月內帶出境，退稅有單張與每次旅行的上限。20,000 退 1,000；300,000 退 19,000。</p>\n<p>出境當天的實務順序：在店裡連護照一起拿收據、把商品放進托運行李，到機場再判斷為了 7,000 韓元排隊值不值得。飯店與服務不會退，免稅店買的商品會退。</p>\n</section>"
+  },
+  "zh-cn": {
+   "short": "不用小费，10% 已在价格里",
+   "kicker": "K-TripKit 博客 · 饮食与生活",
+   "h1": "韩国不给小费：菜单上的 10% 早就含在价格里",
+   "lead": "韩国菜单上写的数字，就是你付的数字。增值税已含在里面，没有人期待小费，唯一会另外加上去的 10% 是酒店与高档餐厅的服务费。下面说明韩国账单上每一行是什么。",
+   "title": "韩国不给小费：含在价格里的 10%，与另外加上的 10%",
+   "headline": "价格就是最终价，只有酒店例外",
+   "description": "韩国没有小费习惯，餐饮业必须标示含税的最终价格：5,000 韩元咖啡内含 455 韩元增值税，10 万韩元收据内含 9,091。额外 10% 还出现在哪里。2026 年 12 月 17 日确认。",
+   "summary": [
+    "在韩国不用给小费。餐厅、咖啡店、酒吧与出租车都把服务算进账单，标示价格已含 10% 增值税。",
+    "例外是酒店与高档餐厅，许多会在增值税之外再加 10% 服务费；那是固定的一行，不是你决定给的小费。",
+    "10 万韩元的收据里有 9,091 韩元增值税，机场退税表只退 7,000；所以收据比你想留下来的零钱更值钱。"
+   ],
+   "keywords": [
+    "韩国 小费",
+    "韩国 服务费 10%",
+    "韩国 价格 含税",
+    "韩国 出租车 小费",
+    "韩国 餐厅 结账"
+   ],
+   "cover_alt": "温暖的插画：夜晚首尔的小餐馆，木桌上一张纸质账单、一碗汤与刷卡机，暖色灯光，无文字",
+   "figure": {
+    "unit": "won",
+    "bars": [
+     {
+      "label": "出租车起步价",
+      "text": "436",
+      "value": 436,
+      "note": "总额 4,800"
+     },
+     {
+      "label": "咖啡",
+      "text": "455",
+      "value": 455,
+      "note": "总额 5,000"
+     },
+     {
+      "label": "便利店午餐",
+      "text": "591",
+      "value": 591,
+      "note": "总额 6,500"
+     },
+     {
+      "label": "机场巴士票",
+      "text": "1,545",
+      "value": 1545,
+      "note": "总额 17,000"
+     },
+     {
+      "label": "10 万韩元购物",
+      "text": "9,091",
+      "value": 9091,
+      "note": "退税 7,000",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "你看到的价格里含有多少增值税：出租车起步价 4,800 含 436、咖啡 5,000 含 455、10 万韩元购物含 9,091。2026 年 12 月 17 日确认。",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "韩国餐厅要给小费吗？",
+     "不用。小费不是韩国习惯，店员也不会期待。续加小菜或水是免费的，账单就是菜单价格，没有其他加项。"
+    ],
+    [
+     "那 10% 服务费是什么？",
+     "那是“服务费（봉사료）”，许多酒店与高档餐厅会固定加收。它属于价格的一部分，不是小费：印在账单上，跟其他项目一样付。"
+    ],
+    [
+     "为什么酒店账单比房价高？",
+     "客房不受餐饮业最终价格标示规范，房价可以先标未税价。许多酒店加收 10% 增值税与 10% 服务费，所以结账总额可能比一开始看到的数字高大 21% 左右。"
+    ],
+    [
+     "出租车要凑整数吗？",
+     "不必。计价器金额（含增值税）就是车费，司机不期待小费；把零钱留给司机是好意，不是规定。"
+    ]
+   ],
+   "sources": [
+    [
+     "Visit Seoul — money, tipping and tax refunds in Seoul",
+     "https://english.visitseoul.net/money"
+    ],
+    [
+     "VisitKorea — about Korean food, side dishes and paying",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140727"
+    ],
+    [
+     "Korean Law Information Center — Enforcement Rule of the Food Sanitation Act (price list must show the amount payable)",
+     "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99"
+    ],
+    [
+     "VisitKorea — hotel classifications, VAT and the 10% service charge",
+     "https://english1.visitkorea.or.kr/enu/ACM/AC_ENG_4_1.jsp"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>结论：不用小费，只有一个价格</h2>\n<p>在韩国，菜单上的数字就是你付的数字。小费不是习惯，店员也不期待；在许多国家会于结账时加上的 10% 增值税，<strong>已经含在</strong>标示价格里。5,000 韩元的咖啡就是 5,000 韩元，计价器跳到 4,800 就是 4,800 韩元的一趟车。</p>\n<p>旅客唯一会遇到的例外是<strong>服务费</strong>：许多酒店与酒店内的高档餐厅在增值税之外再加 10%。那是印出来的一行，不是用来评价服务员的心意。</p>\n<p>其他都由此而来：刷卡单上没有小费栏位、小菜续加免费、收据留着到机场还有用。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='vat'>那 10% 到底在哪里</h2>\n<p>韩国增值税是 10%，餐饮业必须张贴标示顾客实际支付金额的价目表，且已包含增值税与同类费用。这就是为什么菜单角落不会出现小小的“未税”，账单也一定和价目表一致。</p>\n<div class='table-wrap'><table class='data'>\n<caption>第一天付的价格里有什么（增值税＝价格÷11，2026 年 12 月 17 日确认）</caption>\n<thead><tr><th scope='col'>买什么</th><th scope='col' class='num'>价格</th><th scope='col' class='num'>内含增值税</th><th scope='col' class='num'>未税</th></tr></thead>\n<tbody>\n<tr><td>出租车起步价</td><td class='num'>4,800</td><td class='num'>436</td><td class='num'>4,364</td></tr>\n<tr><td>咖啡</td><td class='num'>5,000</td><td class='num'>455</td><td class='num'>4,545</td></tr>\n<tr><td>便利店午餐</td><td class='num'>6,500</td><td class='num'>591</td><td class='num'>5,909</td></tr>\n<tr><td>机场巴士票</td><td class='num'>17,000</td><td class='num'>1,545</td><td class='num'>15,455</td></tr>\n<tr><td>10 万韩元购物</td><td class='num'>100,000</td><td class='num'>9,091</td><td class='num'>90,909</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>价格取自本站物价表（咖啡 5,000、便利店午餐 6,500、出租车起步价 4,800）与机场巴士票价（17,000），全为含税价；增值税栏为价格÷11。来源：Visit Seoul、食品卫生法施行规则。</p>\n{{FIGURE}}\n<p>实务上：结账时没有人会加 10%，也没有人会扣 10%。你看到的就是从钱包里拿出去的金额。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='service'>真的会加上去的 10%：酒店与高档餐厅</h2>\n<p>酒店不受餐饮业最终价格规范。许多大型酒店在<strong>10% 增值税之外再加 10% 服务费</strong>，馆内餐厅也常照此办理。标价 100,000 的房间最后可能接近 121,000：10 万内含的增值税 9,091 加上 10,000 服务费（顺序依酒店报价方式而异）。</p>\n<p>韩国观光公社的酒店说明也从另一个方向写了同一件事：10% 增值税与 10% 服务费通常已含在房价中，比例依酒店而异。</p>\n<p>所以订房页面显示每晚房价时，先找“含税与服务费”的字样。没写的话，在跟下一家比较之前先加约两成。反之，酒店餐厅与高价餐厅以外的食堂，很少会出现服务费这一行。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='counter'>结账时：刷卡、分账、自助机</h2>\n<p>多数平价餐厅是离开时到柜台结账，韩国刷卡单只印总额，没有小费栏。桌边平板与自助点餐机同样按菜单价格收费，差别只在先付或后付。</p>\n<p>分开结账很常见：告诉店员分几份，或在自助机各自付款。出租车的计价器总额就是车费，司机不期待小费；把几百韩元的零钱留给他客气，不是规定。</p>\n{{CTA}}\n<p>如果你想确认的是价格合不合理，而不是该给多少小费，实时页面会把今天的咖啡、出租车与便利店价格和汇率并列，数字和本文相同。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='refund'>可以退回的增值税，以及能退多少</h2>\n<p>增值税也是外国旅客可以申请退还的税，数字说明了为什么退税感觉很少。10 万韩元的收据内含<strong>9,091 韩元</strong>增值税，退税表付<strong>7,000</strong>，约为税额的 77%，其余成为退税业者手续费。</p>\n<p>可退税的最低收据是<strong>15,000 韩元</strong>，商品须在三个月内带出境，退税有单张与每次旅行的上限。20,000 退 1,000；300,000 退 19,000。</p>\n<p>出境当天的实务顺序：在店里连护照一起拿收据、把商品放进托运行李，到机场再判断为了 7,000 韩元排队值不值得。酒店与服务不会退，免税店买的商品会退。</p>\n</section>"
+  },
+  "ko": {
+   "short": "팁 없음, 10%는 이미 가격 안",
+   "kicker": "K-TripKit 블로그 · 맛집·생활",
+   "h1": "한국엔 팁이 없다 — 메뉴의 10%는 이미 가격 안에 있다",
+   "lead": "한국 메뉴에 적힌 숫자가 그대로 내는 돈입니다. 부가세는 그 안에 있고, 팁은 아무도 기대하지 않으며, 위에 더해지는 10%는 호텔·고급 식당의 봉사료뿐입니다. 한국 영수증의 각 줄이 무엇인지 정리했습니다.",
+   "title": "한국은 팁 없음: 가격에 들어 있는 10%와, 더해지는 10%",
+   "headline": "가격이 최종 가격, 호텔만 예외",
+   "description": "한국은 팁 문화가 없고 음식점은 부가세 포함 최종 가격을 표시해야 합니다. 커피 5,000원에 부가세 455원, 10만 원 영수증에 9,091원. 추가 10%가 남는 곳. 2026년 12월 17일 확인.",
+   "summary": [
+    "한국에서 팁은 주지 않습니다. 식당·카페·술집·택시가 서비스를 값에 넣고, 표시 가격에 이미 부가세 10%가 포함돼 있습니다.",
+    "예외는 호텔과 호텔 고급 식당으로, 부가세 위에 봉사료 10%를 더하는 곳이 많습니다. 고르는 팁이 아니라 영수증에 찍히는 고정 항목입니다.",
+    "10만 원 영수증에 부가세는 9,091원, 공항 환급표로는 7,000원이 돌아옵니다. 남겨 줄 잔돈보다 영수증이 더 값어치 있습니다."
+   ],
+   "keywords": [
+    "한국 팁",
+    "한국 봉사료 10%",
+    "한국 가격 부가세 포함",
+    "택시 팁 한국",
+    "한국 식당 계산"
+   ],
+   "cover_alt": "밤의 서울 작은 식당을 그린 따뜻한 일러스트. 나무 탁자 위 종이 영수증과 국그릇, 카드 단말기, 따뜻한 조명, 글자 없음",
+   "figure": {
+    "unit": "won",
+    "bars": [
+     {
+      "label": "택시 기본요금",
+      "text": "436",
+      "value": 436,
+      "note": "총 4,800"
+     },
+     {
+      "label": "카페 커피",
+      "text": "455",
+      "value": 455,
+      "note": "총 5,000"
+     },
+     {
+      "label": "편의점 점심",
+      "text": "591",
+      "value": 591,
+      "note": "총 6,500"
+     },
+     {
+      "label": "공항버스 표",
+      "text": "1,545",
+      "value": 1545,
+      "note": "총 17,000"
+     },
+     {
+      "label": "10만 원 장보기",
+      "text": "9,091",
+      "value": 9091,
+      "note": "환급 7,000",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "보이는 가격에 든 부가세: 택시 기본요금 4,800에 436원, 커피 5,000에 455원, 10만 원 장보기에 9,091원. 2026년 12월 17일 확인.",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "한국 식당에서 팁을 줘야 하나요?",
+     "아니요. 팁은 한국의 관습이 아니고 직원도 기대하지 않습니다. 반찬이나 물을 더 달라고 해도 무료이고, 계산은 메뉴 가격 그대로입니다."
+    ],
+    [
+     "그럼 10% 봉사료는 무엇인가요?",
+     "호텔과 고급 식당이 붙이는 고정 요금입니다. 가격의 일부이고 팁이 아닙니다. 영수증에 찍혀 나오고 다른 항목처럼 계산합니다."
+    ],
+    [
+     "호텔 청구서가 객실료보다 비싼 이유는요?",
+     "객실은 식당의 최종 가격 표시 규칙 밖이라 세금 전 요금으로 보여 줄 수 있습니다. 호텔 다수가 부가세 10%와 봉사료 10%를 더해 결제 총액이 처음 본 숫자보다 21%쯤 높아질 수 있습니다."
+    ],
+    [
+     "택시비는 올려서 내나요?",
+     "필요 없습니다. 부가세 포함 미터 금액이 요금이고 기사도 팁을 기대하지 않습니다. 몇백 원 잔돈을 그냥 두면 고맙게 받습니다."
+    ]
+   ],
+   "sources": [
+    [
+     "Visit Seoul — money, tipping and tax refunds in Seoul",
+     "https://english.visitseoul.net/money"
+    ],
+    [
+     "VisitKorea — about Korean food, side dishes and paying",
+     "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140727"
+    ],
+    [
+     "Korean Law Information Center — Enforcement Rule of the Food Sanitation Act (price list must show the amount payable)",
+     "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99"
+    ],
+    [
+     "VisitKorea — hotel classifications, VAT and the 10% service charge",
+     "https://english1.visitkorea.or.kr/enu/ACM/AC_ENG_4_1.jsp"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>결론: 팁 없음, 가격은 하나</h2>\n<p>한국에서는 메뉴에 적힌 숫자가 내는 숫자입니다. 팁은 관습이 아니고 직원도 기대하지 않으며, 다른 나라에서 계산대에서 더하는 10% 부가세는 표시 가격에 <strong>이미 포함</strong>돼 있습니다. 5,000원 커피는 5,000원이고, 미터가 4,800을 가리키면 4,800원짜리 이동입니다.</p>\n<p>여행자가 실제로 만나는 예외는 <strong>봉사료</strong> 하나입니다. 호텔과 호텔 안 고급 식당이 부가세 위에 10%를 더합니다. 영수증에 찍히는 한 줄이고, 종업원을 평가해 고르는 돈이 아닙니다.</p>\n<p>나머지는 여기서 따라옵니다. 카드 전표에 팁 칸이 없고, 반찬은 더 달라고 해도 무료이고, 영수증은 공항을 위해 모아 둘 값어치가 있습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='vat'>그 10%는 어디에 있나</h2>\n<p>한국 부가세는 10%이고, 음식점은 손님이 실제로 내는 금액(부가세와 같은 성격의 비용 포함)을 적은 가격표를 붙여야 합니다. 메뉴 귀퉁이에 작은 '세금 별도'가 없는 이유이고, 계산서가 게시 가격과 똑같이 나오는 이유입니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>첫날 내는 값의 속내 (부가세 = 가격÷11, 2026년 12월 17일 확인)</caption>\n<thead><tr><th scope='col'>무엇을 사나</th><th scope='col' class='num'>가격</th><th scope='col' class='num'>든 부가세</th><th scope='col' class='num'>부가세 제외</th></tr></thead>\n<tbody>\n<tr><td>택시 기본요금</td><td class='num'>4,800</td><td class='num'>436</td><td class='num'>4,364</td></tr>\n<tr><td>카페 커피</td><td class='num'>5,000</td><td class='num'>455</td><td class='num'>4,545</td></tr>\n<tr><td>편의점 점심</td><td class='num'>6,500</td><td class='num'>591</td><td class='num'>5,909</td></tr>\n<tr><td>공항버스 표</td><td class='num'>17,000</td><td class='num'>1,545</td><td class='num'>15,455</td></tr>\n<tr><td>10만 원 장보기</td><td class='num'>100,000</td><td class='num'>9,091</td><td class='num'>90,909</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>가격은 사이트 물가표(커피 5,000·편의점 점심 6,500·택시 기본요금 4,800)와 공항 리무진 요금(17,000)이며 모두 부가세 포함입니다. 부가세 칸은 가격÷11. 출처: Visit Seoul, 식품위생법 시행규칙.</p>\n{{FIGURE}}\n<p>실제로는 계산대에서 10%를 더하지도, 10%를 빼지도 않습니다. 보이는 금액이 지갑에서 나가는 금액입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='service'>정말 더해지는 10%: 호텔과 고급 식당</h2>\n<p>호텔은 식당의 최종 가격 표시 규칙 밖에 있습니다. 큰 호텔 다수가 <strong>부가세 10% 위에 봉사료 10%</strong>를 더하고, 호텔 안 식당도 대개 같습니다. 100,000에 제시된 객실이 121,000 가까이 되는 이유입니다(10만 원에 든 부가세 9,091 + 봉사료 10,000, 어느 쪽을 먼저 부르는지는 호텔마다 다름).</p>\n<p>한국관광공사의 호텔 안내도 반대편에서 같은 말을 합니다. 부가세 10%와 봉사료 10%가 객실 요금에 포함된 것이 일반적이고, 비율은 호텔마다 다릅니다.</p>\n<p>그래서 예약 화면에 1박 요금이 보이면 '세금·봉사료 포함'이라는 글자를 먼저 찾으세요. 없으면 다음 호텔과 비교하기 전에 두 할 정도를 더해 생각해야 합니다. 반대로 호텔 식당과 최상위권이 아닌 식당에서는 봉사료 줄이 거의 나오지 않습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='counter'>계산대에서: 카드, 나눠 내기, 키오스크</h2>\n<p>편한 식당은 나갈 때 카운터에서 계산하는 곳이 많고, 한국 카드 전표는 팁 칸 없이 총액만 찍힙니다. 테이블 태블릿과 키오스크는 식사 전이나 후에 결제하지만 역시 메뉴 가격 그대로입니다.</p>\n<p>나눠 내기는 자연스럽습니다. 몇 명으로 나눌지 말하거나 키오스크에서 따로 결제하면 됩니다. 택시는 미터 총액이 요금이고 기사는 팁을 기대하지 않습니다. 몇백 원 잔돈을 그대로 두는 건 예의이지 규칙은 아닙니다.</p>\n{{CTA}}\n<p>팁이 아니라 가격이 적당한지 확인하고 싶다면, 라이브 페이지에서 오늘의 커피·택시·편의점 가격과 환율을 나란히 볼 수 있습니다. 이 글에서 쓴 숫자와 같습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='refund'>되찾을 수 있는 부가세, 그리고 그중 얼마</h2>\n<p>부가세는 외국인 여행자가 돌려받을 수 있는 세금이기도 하고, 금액을 보면 환급이 작게 느껴지는 이유가 드러납니다. 10만 원 영수증에 부가세는 <strong>9,091원</strong>이고, 환급표는 <strong>7,000원</strong>을 줍니다. 세금의 약 77%이고 나머지는 환급 대행사 수수료입니다.</p>\n<p>환급되는 최소 영수증은 <strong>15,000원</strong>이고, 물건은 3개월 안에 반출해야 하며, 환급에는 영수증당·여행당 한도가 있습니다. 20,000원이면 1,000원, 300,000원이면 19,000원을 줍니다.</p>\n<p>출국일의 순서는 이렇습니다. 가게에서 여권과 함께 영수증을 받고, 물건은 위탁 수하물에 넣고, 공항에서 7,000원 때문에 줄을 설지 결정합니다. 호텔과 서비스는 돌아오지 않고, 면세점에서 산 물건은 돌아옵니다.</p>\n</section>"
+  }
+ }
+}

@@ -628,6 +628,60 @@ Stops: 불국사 (불국사, 100 min); 대릉원 (대릉원, 60 min); 첨성대 
 Palaces, K-pop, shopping and the river — one city, four days, no wasted transfers.
 Stops: 1일차 · 경복궁 · 북촌 (경복궁역, 240 min); 2일차 · 케이팝 코스 (삼성역, 300 min); 3일차 · 명동 · 성수 (명동역, 240 min); 4일차 · 한강 · 야시장 (여의나루역, 180 min)
 
+## Blog: Incheon Airport T1 or T2: 600 won, seven minutes and a last train six minutes earlier
+T2 is one station past T1: 5,350 won instead of 4,750, about seven minutes more to Seoul Station, and a last train at 23:32 instead of 23:38. What the terminal changes, checked 17 Dec 2026.
+
+Answer:
+- The airline decides your terminal; the terminal decides 600 won: the all-stop train to Seoul Station is 4,750 from T1 and 5,350 from T2, which is one more station.
+- The gap is bigger on time than on money: about 59 minutes from T1 and seven minutes more from T2, and the express runs 43 minutes from T1 against 51 from T2 at 13,000.
+- At night the margin shrinks: the last Seoul-bound all-stop train leaves T1 at 23:38 and T2 at 23:32, and the express ends earlier still, at 22:48 and 22:40.
+
+FAQ:
+Q: How do I know if I fly from T1 or T2?
+A: The airline decides: your booking shows the terminal, and it is also on the airline's own airport page. Do not infer it from the airline's name — several carriers have moved between terminals.
+Q: Is T2 more expensive to reach?
+A: By 600 won on the all-stop train: 5,350 against 4,750 to Seoul Station, because T2 is one station further along the same line. The express costs 13,000 from either terminal.
+Q: Which terminal has the later last train?
+A: T1: the last Seoul-bound all-stop train leaves at 23:38, while T2's leaves at 23:32. The express ends earlier — 22:48 from T1, 22:40 from T2.
+Q: Where do I catch the train at each terminal?
+A: Both stations are on the basement level of the terminal's transport centre. At T1 the transport centre is connected to the terminal by a moving walkway; at T2 the station is directly below the terminal.
+
+## Blog: Where your bag goes at a Seoul concert: five venues, lockers and the walk
+Where the bag goes at KSPO DOME, Gocheok, Inspire, Jamsil and the World Cup Stadium: walk times from 3 to 10 minutes, which stations hold the lockers, and the last train after the show. Checked 17 Dec 2026.
+
+Answer:
+- The reliable lockers are in the station, not in the arena: Gocheok's dome lockers are described as unreliable, KSPO has lockers at Olympic Park and Mongchontoseong, the World Cup Stadium points you to Hongdae or DMC.
+- The walk decides the plan: 3 minutes from Guil station to Gocheok, 8 from Jamsil station, 10 from Olympic Park and World Cup Stadium exits — and 0 at Inspire, where a shuttle does the work.
+- Take the bag out before the encore ends: the last Seoul-bound train leaves Gocheok's Guil station between 23:07 and 00:27 depending on direction and day, and the AREX from T2 leaves at 23:32.
+
+FAQ:
+Q: Are there lockers inside KSPO DOME?
+A: Limited ones. The station is the better bet: Olympic Park and Mongchontoseong stations, both on the way to the arena, hold lockers. Arrive on an early train and put the bag away before the queue forms.
+Q: Can I bring a bag into a Seoul concert at all?
+A: Promoters set their own rules on bag size, so check the notice for your show. The practical limit is the seat: a bag that will not fit under it is the one you want to leave behind.
+Q: What do I do with my bag at the World Cup Stadium?
+A: Use Hongdae or Digital Media City station lockers on the way in. The stadium's own lockers are limited, and after a 66,000-seat show the taxi to Hongdae (about 10,000 won, 15 minutes) is often faster than waiting for Line 6.
+Q: Is Jamsil Indoor Stadium open?
+A: It has been closed since 21 September 2026, so a tour that says Jamsil now usually means another venue. For anything in that area, Lotte World Mall has paid lockers a short walk from Jamsil station.
+
+## Blog: Korea has no tipping — and the 10% on the menu is already inside the price
+Korea has no tipping custom and food businesses must post the VAT-inclusive price: coffee 5,000 holds 455 won of VAT, a 100,000-won receipt holds 9,091. Where the extra 10% still appears. Checked 17 Dec 2026.
+
+Answer:
+- You do not tip in Korea. Restaurants, cafés, bars and taxis price the service inside the bill, and the posted price already includes the 10% VAT.
+- The exception is hotels and upscale dining rooms, where many add a 10% service charge on top of the VAT — a fixed line, not a tip you decide.
+- A 100,000-won receipt contains 9,091 won of VAT, and the airport refund table gives back 7,000 of it — so the receipt is worth more than the change you would leave.
+
+FAQ:
+Q: Do you tip in Korean restaurants?
+A: No. Tipping is not a Korean custom and staff do not expect it. Asking for more side dishes or water is free, and the bill is the menu price plus nothing.
+Q: What is the 10% service charge then?
+A: It is bongsaryo (봉사료), a fixed charge that many hotels and upscale restaurants add. It is part of the price, not a tip: it is printed on the bill and you pay it like any other line.
+Q: Why was my hotel bill higher than the room rate?
+A: Hotel rooms are not covered by the restaurant price-list rule, so a rate can be shown before tax. Many hotels add 10% VAT and a 10% service charge, which is why the total at checkout can be about 21% above the first number you saw.
+Q: Should I round up for a taxi?
+A: Nothing is required. The meter total, VAT included, is the fare; drivers do not expect a tip, though letting them keep small change is welcome.
+
 ## Blog: A Seoul shopping day in 360 minutes: Myeongdong, Dongdaemun, Seongsu, COEX
 Myeongdong 120 minutes, Dongdaemun 90, Seongsu 90 and COEX 60: three direct subway rides, 6,200 won of fares, and the 15,000-won and 1,000,000-won lines that decide each tax refund. Checked 16 Dec 2026.
 

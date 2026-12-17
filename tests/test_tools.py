@@ -803,6 +803,52 @@ for _stop in _SHOP_COURSE["stops"]:
 check(4 * data.SUBWAY_FARE == 6_200 and "6,200" in SHOP,
       "shopping-day post: four fares no longer add to 6,200")
 
+# --- 2026-12-17 batch -------------------------------------------------------
+# Tipping / VAT: the tax inside a VAT-inclusive price is price / 11, and the
+# prices are the same ones the site's price list and fare table use.
+TIP = POSTS["korea-tipping-service-charge-vat-2026"]["langs"]["en"]["body"]
+_TIP_PRICES = [data.TAXI_CITIES["seoul"]["base"],
+               {s["key"]: s["won"] for s in data.SHOP_PRICES}["coffee"],
+               {s["key"]: s["won"] for s in data.SHOP_PRICES}["convenience_lunch"],
+               data.AIRPORT_BUS_FARE, 100_000]
+for _p in _TIP_PRICES:
+    check(f"{_p:,}" in TIP, f"tipping post: price {_p:,} missing")
+    _vat = round(_p / 11)
+    check(f"{_vat:,}" in TIP, f"tipping post: VAT inside {_p:,} should be {_vat:,}")
+check(round(7_000 / round(100_000 / 11) * 100) == 77 and "77%" in TIP,
+      "tipping post: the refund share of the VAT no longer computes")
+check(refund_for(100_000) == 7_000 and refund_for(20_000) == 1_000
+      and refund_for(300_000) == 19_000, "tipping post: refund table drifted")
+check(f"{data.REFUND_MIN:,}" in TIP, "tipping post: minimum receipt drifted")
+
+# Concert bags: every venue's walk and both last-train values come from VENUES.
+LOCK = POSTS["seoul-concert-locker-bag-guide-2026"]["langs"]["en"]
+LOCK_JSON = json.dumps(LOCK, ensure_ascii=False)
+for _vid in ("kspo", "gocheok", "inspire", "jamsil", "worldcup"):
+    _v = V[_vid]
+    check(f"{_v['walk']} min" in LOCK_JSON, f"locker post: {_vid} walk time drifted")
+    for _t in (_v["last_wd"].split(" ")[0], _v["last_we"].split(" ")[0]):
+        check(_t in LOCK_JSON, f"locker post: {_vid} last train {_t} drifted")
+check(V["jamsil"]["closed"] == "2026-09-21" and "21 September 2026" in LOCK_JSON,
+      "locker post: the Jamsil closure date drifted")
+check(data.AREX_LAST["T2"] in LOCK_JSON, "locker post: the T2 airport train drifted")
+
+# T1 vs T2: AREX fares, the two last trains and the arithmetic between them.
+TERM = POSTS["incheon-airport-t1-vs-t2-2026"]["langs"]["en"]["body"]
+for _v in (data.AREX_T1_SEOUL, data.AREX_T2_SEOUL, data.AREX_EXPRESS):
+    check(f"{_v:,}" in TERM, f"terminal post: AREX fare {_v:,} missing")
+check(data.AREX_LAST["T1"] in TERM and data.AREX_LAST["T2"] in TERM,
+      "terminal post: the two last trains drifted")
+check(data.AREX_EXPRESS_LAST in TERM, "terminal post: the express last train drifted")
+check(data.AREX_T2_SEOUL - data.AREX_T1_SEOUL == 600 and "600" in TERM,
+      "terminal post: the 600-won difference no longer holds")
+for _n in (4 * data.AREX_T1_SEOUL, 4 * data.AREX_T2_SEOUL, 4 * data.AREX_EXPRESS):
+    check(f"{_n:,}" in TERM, f"terminal post: four-adult total {_n:,} missing")
+check(data.AREX_EXPRESS - data.AREX_T2_SEOUL == 7_650 and "7,650" in TERM,
+      "terminal post: the express premium drifted")
+check(round((data.AREX_EXPRESS - data.AREX_T1_SEOUL) / 16) == 516 and "516" in TERM,
+      "terminal post: won-per-minute no longer computes")
+
 # the hub must feature exactly one post
 check(sum(1 for p in POSTS.values() if p.get("featured")) == 1,
       "blog: more than one featured post")

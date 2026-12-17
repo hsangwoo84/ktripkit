@@ -1,0 +1,608 @@
+{
+ "slug": "incheon-airport-t1-vs-t2-2026",
+ "category": "transit",
+ "publish": "2026-12-17",
+ "updated": "2026-12-17",
+ "order": 98,
+ "cta": [
+  "airport-transfer",
+  "transit-card"
+ ],
+ "langs": {
+  "en": {
+   "short": "T1 or T2, 600 won apart",
+   "kicker": "K-TripKit Blog · Airport & transit",
+   "h1": "Incheon Airport T1 or T2: 600 won, seven minutes and a last train six minutes earlier",
+   "lead": "Your airline chooses the terminal, not your itinerary. But the terminal decides the fare to Seoul Station — 4,750 from T1, 5,350 from T2 — the time on the train, and how much margin you have at 23:20. The difference in numbers, not in guesses.",
+   "title": "Incheon Airport T1 or T2: 600 won, seven minutes, two last trains",
+   "headline": "One station makes three differences",
+   "description": "T2 is one station past T1: 5,350 won instead of 4,750, about seven minutes more to Seoul Station, and a last train at 23:32 instead of 23:38. What the terminal changes, checked 17 Dec 2026.",
+   "summary": [
+    "The airline decides your terminal; the terminal decides 600 won: the all-stop train to Seoul Station is 4,750 from T1 and 5,350 from T2, which is one more station.",
+    "The gap is bigger on time than on money: about 59 minutes from T1 and seven minutes more from T2, and the express runs 43 minutes from T1 against 51 from T2 at 13,000.",
+    "At night the margin shrinks: the last Seoul-bound all-stop train leaves T1 at 23:38 and T2 at 23:32, and the express ends earlier still, at 22:48 and 22:40."
+   ],
+   "keywords": [
+    "incheon airport terminal 1 or 2",
+    "incheon airport t2 arex fare",
+    "incheon airport to seoul station fare",
+    "arex last train t2",
+    "incheon airport terminal difference"
+   ],
+   "cover_alt": "A warm evening illustration of a Seoul-bound airport train at a platform under a bright terminal roof, a traveller with a suitcase looking at the departure board, winter light, no text",
+   "figure": {
+    "unit": "won",
+    "bars": [
+     {
+      "label": "T1 all-stop",
+      "text": "4,750",
+      "value": 4750,
+      "note": "59 min to Seoul Stn"
+     },
+     {
+      "label": "T2 all-stop",
+      "text": "5,350",
+      "value": 5350,
+      "note": "about 66 min"
+     },
+     {
+      "label": "Express",
+      "text": "13,000",
+      "value": 13000,
+      "note": "43 min from T1, 51 from T2",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "Adult fare to Seoul Station by terminal: 4,750 from T1 and 5,350 from T2 on the all-stop train, 13,000 on the express. AREX fares, checked 17 Dec 2026.",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "How do I know if I fly from T1 or T2?",
+     "The airline decides: your booking shows the terminal, and it is also on the airline's own airport page. Do not infer it from the airline's name — several carriers have moved between terminals."
+    ],
+    [
+     "Is T2 more expensive to reach?",
+     "By 600 won on the all-stop train: 5,350 against 4,750 to Seoul Station, because T2 is one station further along the same line. The express costs 13,000 from either terminal."
+    ],
+    [
+     "Which terminal has the later last train?",
+     "T1: the last Seoul-bound all-stop train leaves at 23:38, while T2's leaves at 23:32. The express ends earlier — 22:48 from T1, 22:40 from T2."
+    ],
+    [
+     "Where do I catch the train at each terminal?",
+     "Both stations are on the basement level of the terminal's transport centre. At T1 the transport centre is connected to the terminal by a moving walkway; at T2 the station is directly below the terminal."
+    ]
+   ],
+   "sources": [
+    [
+     "Airport Railroad (AREX) — express train: 43 / 51 minutes, 13,000 won",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Airport Railroad (AREX) — fares and timetable",
+     "https://www.airportrailroad.com/"
+    ],
+    [
+     "Incheon International Airport — terminal guide",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "Incheon International Airport — getting to Seoul",
+     "https://www.airport.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>The short answer: the ticket chooses, the terminal charges</h2>\n<p>You do not choose between Incheon's two terminals. Your airline does, and the booking shows which one. What you can choose is how the terminal changes your trip, and the numbers are small enough to plan around.</p>\n<p>To Seoul Station the all-stop train costs <strong>4,750 won from T1</strong> and <strong>5,350 from T2</strong>; the express costs <strong>13,000</strong> from either. In time, T1 is about <strong>59 minutes</strong> and T2 a few minutes more, because T2 is the next station on the same line.</p>\n<p>That is the whole difference: 600 won, roughly seven minutes, and — at night — a last train that leaves <strong>six minutes earlier</strong>.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>T1 and T2 side by side</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Incheon Airport to Seoul Station by terminal (AREX fares and timetable, checked 17 Dec 2026)</caption>\n<thead><tr><th scope='col'> </th><th scope='col' class='num'>T1</th><th scope='col' class='num'>T2</th><th scope='col'>What it changes</th></tr></thead>\n<tbody>\n<tr><td>All-stop, adult</td><td class='num'>4,750</td><td class='num'>5,350</td><td>The fare to the same station</td></tr>\n<tr><td>All-stop, time</td><td class='num'>59 min</td><td class='num'>about 66 min</td><td>One more station on the line</td></tr>\n<tr><td>Express, adult</td><td class='num'>13,000</td><td class='num'>13,000</td><td>Same price, 43 vs 51 min</td></tr>\n<tr><td>Last all-stop to Seoul</td><td class='num'>23:38</td><td class='num'>23:32</td><td>Six minutes of margin at night</td></tr>\n<tr><td>Last express to Seoul</td><td class='num'>22:48</td><td class='num'>22:40</td><td>Earlier than most flights land</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Fares and times from the site's AREX fields and the operator's own express page (43 minutes to T1, 51 to T2, 13,000 won). The all-stop is a distance fare, which is why the extra station costs 600 won.</p>\n{{FIGURE}}\n<p>Two rules follow. The express is the same 13,000 from both terminals, so a T2 arrival pays the same for 51 minutes as a T1 arrival pays for 43. The all-stop is the only place the terminal changes the price, and it changes it by 600 won.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='money'>600 won, and what it becomes in a group</h2>\n<p>One person: 600 won, less than a bottle of water. Four people: <strong>2,400 won</strong> — 19,000 from T1 against 21,400 from T2 — which is still less than one taxi's worth of difference.</p>\n<p>The bigger arithmetic is express against all-stop. Four adults on the express pay <strong>52,000</strong>; four on the all-stop pay 19,000 or 21,400. The express saves about 16 minutes per person from T1, which works out to roughly <strong>516 won per minute saved</strong> — worth it if the alternative is missing a train, not worth it for a hotel check-in.</p>\n<p>Where the terminal actually costs money is a missed last train. A 23:20 landing at T2 has 12 minutes to reach a 23:32 departure; at T1 the same landing has 18 minutes for 23:38.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>The night margin, in minutes</h2>\n<p>Two clocks run against each other at the airport: immigration and the last train. The T2 difference is small but real — six minutes on the all-stop, eight on the express.</p>\n<p>If your flight lands after <strong>23:00</strong>, the all-stop train is the only rail option and the margin is thin at both terminals. If it lands after <strong>22:30</strong>, the express is already gone from T2 (22:40) and nearly gone from T1 (22:48).</p>\n<p>The fallback is the same from either terminal: the night bus and the taxi ranges in the site's airport table, 65,000–75,000 won to Myeongdong and 55,000–65,000 to Hongdae, whatever the terminal.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='platform'>Where the platform is, and why it matters with luggage</h2>\n<p>Both train stations sit on the <strong>basement level of the terminal's transport centre</strong>. At T1 the transport centre is connected to the arrivals hall by a moving walkway; at T2 the station is directly below the terminal, which is the one place where T2 is easier.</p>\n<p>At T1 the walk includes the moving walkway, so a 23:20 landing has to move; at T2 the platform is closer but the last train is earlier. Neither terminal rewards a slow exit.</p>\n<p>Ticket machines and the AREX customer centre are next to the platforms, and the all-stop train takes a transit card directly — the card is 3,000 won and worth buying before you queue for the train.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='check'>Three things to check before you fly</h2>\n<p><strong>The terminal on the booking.</strong> Airlines move; the ticket is the only reliable source, and the airport's own site repeats it by flight number.</p>\n<p><strong>Whether an express ticket is worth 13,000.</strong> From T2 it saves eight minutes over the all-stop for 7,650 won more — a taxi-level premium for a train-level gain unless you are cutting it close.</p>\n<p><strong>Your landing time against 23:32 and 23:38.</strong> Everything else about the terminal is bookkeeping; this one decides whether you sleep in Seoul or at the airport.</p>\n</section>"
+  },
+  "es": {
+   "short": "T1 o T2, 600 wones de diferencia",
+   "kicker": "Blog de K-TripKit · Aeropuerto y transporte",
+   "h1": "Incheon T1 o T2: 600 wones, siete minutos y un último tren seis minutos antes",
+   "lead": "La aerolínea elige la terminal, no tu itinerario. Pero la terminal decide la tarifa a la estación de Seúl —4.750 desde T1, 5.350 desde T2—, el tiempo a bordo y el margen que tienes a las 23:20. Diferencias en números, no en suposiciones.",
+   "title": "Incheon T1 o T2: 600 wones, siete minutos y dos últimos trenes",
+   "headline": "Una estación marca tres diferencias",
+   "description": "T2 está una estación más allá de T1: 5.350 wones en lugar de 4.750, unos siete minutos más a la estación de Seúl y último tren a las 23:32 en vez de 23:38. Revisado el 17 dic 2026.",
+   "summary": [
+    "La aerolínea decide tu terminal; la terminal decide 600 wones: el tren que para en todas las estaciones cuesta 4.750 desde T1 y 5.350 desde T2, que es una estación más.",
+    "La diferencia de tiempo es mayor que la de dinero: unos 59 minutos desde T1 y siete más desde T2, y el exprés tarda 43 minutos desde T1 frente a 51 desde T2 por 13.000 wones.",
+    "De noche el margen se estrecha: el último tren a Seúl sale de T1 a las 23:38 y de T2 a las 23:32, y el exprés termina antes, a las 22:48 y 22:40."
+   ],
+   "keywords": [
+    "incheon terminal 1 o 2",
+    "incheon t2 tarifa arex",
+    "incheon a estacion de seul tarifa",
+    "arex ultimo tren t2",
+    "diferencia terminales incheon"
+   ],
+   "cover_alt": "Ilustración cálida de un tren del aeropuerto hacia Seúl en el andén bajo la cubierta luminosa de la terminal, una viajera con maleta mirando el panel de salidas, luz de invierno, sin texto",
+   "figure": {
+    "unit": "won",
+    "bars": [
+     {
+      "label": "T1, tren normal",
+      "text": "4,750",
+      "value": 4750,
+      "note": "59 min a Seúl"
+     },
+     {
+      "label": "T2, tren normal",
+      "text": "5,350",
+      "value": 5350,
+      "note": "unos 66 min"
+     },
+     {
+      "label": "Exprés",
+      "text": "13,000",
+      "value": 13000,
+      "note": "43 min desde T1, 51 desde T2",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "Tarifa de adulto a la estación de Seúl por terminal: 4.750 desde T1 y 5.350 desde T2 en el tren normal, 13.000 en el exprés. Tarifas de AREX, revisadas el 17 dic 2026.",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "¿Cómo sé si vuelo desde T1 o T2?",
+     "Lo decide la aerolínea: tu reserva muestra la terminal y también aparece en la página del aeropuerto de la propia aerolínea. No lo deduzcas del nombre de la compañía: varias se han mudado de terminal."
+    ],
+    [
+     "¿Es más caro llegar desde T2?",
+     "600 wones en el tren normal: 5.350 frente a 4.750 a la estación de Seúl, porque T2 es una estación más en la misma línea. El exprés cuesta 13.000 desde cualquiera de las dos."
+    ],
+    [
+     "¿Qué terminal tiene el último tren más tarde?",
+     "T1: el último tren a Seúl sale a las 23:38, mientras que el de T2 sale a las 23:32. El exprés termina antes: 22:48 desde T1 y 22:40 desde T2."
+    ],
+    [
+     "¿Dónde se coge el tren en cada terminal?",
+     "Las dos estaciones están en la planta sótano del centro de transporte de la terminal. En T1 el centro se conecta con la terminal por una cinta caminante; en T2 la estación está justo debajo."
+    ]
+   ],
+   "sources": [
+    [
+     "Airport Railroad (AREX) — express train: 43 / 51 minutes, 13,000 won",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Airport Railroad (AREX) — fares and timetable",
+     "https://www.airportrailroad.com/"
+    ],
+    [
+     "Incheon International Airport — terminal guide",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "Incheon International Airport — getting to Seoul",
+     "https://www.airport.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>La respuesta corta: el billete elige, la terminal cobra</h2>\n<p>No eliges entre las dos terminales de Incheon. Lo hace tu aerolínea y la reserva lo indica. Lo que sí eliges es cómo te afecta la terminal, y los números son lo bastante pequeños para planear.</p>\n<p>Hasta la estación de Seúl, el tren que para en todas las estaciones cuesta <strong>4.750 wones desde T1</strong> y <strong>5.350 desde T2</strong>; el exprés cuesta <strong>13.000</strong> desde cualquiera. En tiempo, T1 son unos <strong>59 minutos</strong> y T2 unos minutos más, porque T2 es la siguiente estación de la misma línea.</p>\n<p>Esa es toda la diferencia: 600 wones, unos siete minutos y, de noche, un último tren que sale <strong>seis minutos antes</strong>.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>T1 y T2 lado a lado</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Incheon a la estación de Seúl por terminal (tarifas y horarios de AREX, revisados el 17 dic 2026)</caption>\n<thead><tr><th scope='col'> </th><th scope='col' class='num'>T1</th><th scope='col' class='num'>T2</th><th scope='col'>Qué cambia</th></tr></thead>\n<tbody>\n<tr><td>Normal, adulto</td><td class='num'>4.750</td><td class='num'>5.350</td><td>La tarifa a la misma estación</td></tr>\n<tr><td>Normal, tiempo</td><td class='num'>59 min</td><td class='num'>unos 66 min</td><td>Una estación más en la línea</td></tr>\n<tr><td>Exprés, adulto</td><td class='num'>13.000</td><td class='num'>13.000</td><td>Mismo precio, 43 frente a 51 min</td></tr>\n<tr><td>Último normal a Seúl</td><td class='num'>23:38</td><td class='num'>23:32</td><td>Seis minutos de margen de noche</td></tr>\n<tr><td>Último exprés a Seúl</td><td class='num'>22:48</td><td class='num'>22:40</td><td>Antes de que aterricen casi todos los vuelos</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Tarifas y tiempos de los campos AREX del sitio y de la página oficial del exprés (43 minutos a T1, 51 a T2, 13.000 wones). El tren normal tiene tarifa por distancia, y por eso la estación extra cuesta 600 wones.</p>\n{{FIGURE}}\n<p>Dos reglas se deducen. El exprés cuesta los mismos 13.000 en ambas terminales, así que quien llega a T2 paga lo mismo por 51 minutos que quien llega a T1 por 43. El tren normal es el único sitio donde la terminal cambia el precio, y lo cambia en 600 wones.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='money'>600 wones, y qué son en grupo</h2>\n<p>Una persona: 600 wones, menos que una botella de agua. Cuatro personas: <strong>2.400 wones</strong>, 19.000 desde T1 frente a 21.400 desde T2, todavía menos que la diferencia de un taxi.</p>\n<p>La aritmética mayor es exprés contra normal. Cuatro adultos en el exprés pagan <strong>52.000</strong>; cuatro en el normal, 19.000 o 21.400. El exprés ahorra unos 16 minutos por persona desde T1, lo que da alrededor de <strong>516 wones por minuto ahorrado</strong>: vale la pena si la alternativa es perder un tren, no para llegar antes al hotel.</p>\n<p>Donde la terminal cuesta dinero de verdad es en un último tren perdido. Un aterrizaje a las 23:20 en T2 tiene 12 minutos para una salida a las 23:32; en T1 el mismo aterrizaje tiene 18 minutos para las 23:38.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>El margen nocturno, en minutos</h2>\n<p>En el aeropuerto corren dos relojes: inmigración y el último tren. La diferencia de T2 es pequeña pero real: seis minutos en el normal, ocho en el exprés.</p>\n<p>Si tu vuelo aterriza después de las <strong>23:00</strong>, el tren normal es la única opción ferroviaria y el margen es estrecho en ambas terminales. Si aterriza después de las <strong>22:30</strong>, el exprés ya se fue de T2 (22:40) y casi de T1 (22:48).</p>\n<p>El plan B es el mismo desde cualquier terminal: el bus nocturno y los rangos de taxi de la tabla del sitio, 65.000–75.000 wones a Myeongdong y 55.000–65.000 a Hongdae.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='platform'>Dónde está el andén, y por qué importa con maletas</h2>\n<p>Las dos estaciones están en la <strong>planta sótano del centro de transporte</strong> de la terminal. En T1 el centro se une a la sala de llegadas con una cinta caminante; en T2 la estación está justo debajo, el único punto donde T2 es más fácil.</p>\n<p>En T1 el trayecto incluye la cinta, así que un aterrizaje a las 23:20 tiene que moverse; en T2 el andén está más cerca pero el último tren es antes. Ninguna terminal premia una salida lenta.</p>\n<p>Las máquinas de billetes y el centro de atención de AREX están junto a los andenes, y el tren normal acepta directamente una tarjeta de transporte: la tarjeta cuesta 3.000 wones y conviene comprarla antes de hacer cola para el tren.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='check'>Tres cosas que revisar antes de volar</h2>\n<p><strong>La terminal de la reserva.</strong> Las aerolíneas se mudan; el billete es la única fuente fiable, y la web del aeropuerto la repite por número de vuelo.</p>\n<p><strong>Si un billete de exprés vale 13.000.</strong> Desde T2 ahorra ocho minutos frente al normal por 7.650 wones más: un sobreprecio de taxi por una ganancia de tren, salvo que vayas justo.</p>\n<p><strong>Tu hora de aterrizaje frente a 23:32 y 23:38.</strong> Todo lo demás sobre la terminal es contabilidad; esto decide si duermes en Seúl o en el aeropuerto.</p>\n</section>"
+  },
+  "id": {
+   "short": "T1 atau T2, beda 600 won",
+   "kicker": "Blog K-TripKit · Bandara & transportasi",
+   "h1": "Incheon T1 atau T2: 600 won, tujuh menit, dan kereta terakhir enam menit lebih awal",
+   "lead": "Maskapai yang memilih terminal, bukan rencana perjalanan Anda. Tapi terminal menentukan tarif ke Stasiun Seoul — 4.750 dari T1, 5.350 dari T2 — waktu di kereta, dan sisa waktu Anda pukul 23:20. Perbedaannya dalam angka, bukan dugaan.",
+   "title": "Incheon T1 atau T2: 600 won, tujuh menit, dua kereta terakhir",
+   "headline": "Satu stasiun, tiga perbedaan",
+   "description": "T2 satu stasiun setelah T1: 5.350 won bukan 4.750, sekitar tujuh menit lebih lama ke Stasiun Seoul, dan kereta terakhir 23:32 bukan 23:38. Diperiksa 17 Des 2026.",
+   "summary": [
+    "Maskapai menentukan terminal; terminal menentukan 600 won: kereta yang berhenti di semua stasiun ke Stasiun Seoul 4.750 dari T1 dan 5.350 dari T2, yang satu stasiun lebih jauh.",
+    "Selisih waktu lebih besar daripada uang: sekitar 59 menit dari T1 dan tujuh menit lebih dari T2, dan ekspres 43 menit dari T1 versus 51 dari T2 dengan 13.000 won.",
+    "Malam hari sisa waktunya menyempit: kereta terakhir ke Seoul berangkat 23:38 dari T1 dan 23:32 dari T2, dan ekspres berakhir lebih awal, 22:48 dan 22:40."
+   ],
+   "keywords": [
+    "incheon terminal 1 atau 2",
+    "incheon t2 tarif arex",
+    "incheon ke stasiun seul tarif",
+    "arex kereta terakhir t2",
+    "beda terminal incheon"
+   ],
+   "cover_alt": "Ilustrasi hangat kereta bandara menuju Seoul di peron bawah atap terminal yang terang, pelancong dengan koper melihat papan keberangkatan, cahaya musim dingin, tanpa teks",
+   "figure": {
+    "unit": "won",
+    "bars": [
+     {
+      "label": "T1 semua stasiun",
+      "text": "4,750",
+      "value": 4750,
+      "note": "59 mnt ke Seoul Stn"
+     },
+     {
+      "label": "T2 semua stasiun",
+      "text": "5,350",
+      "value": 5350,
+      "note": "sekitar 66 mnt"
+     },
+     {
+      "label": "Ekspres",
+      "text": "13,000",
+      "value": 13000,
+      "note": "43 mnt dari T1, 51 dari T2",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "Tarif dewasa ke Stasiun Seoul per terminal: 4.750 dari T1 dan 5.350 dari T2 dengan kereta semua stasiun, 13.000 dengan ekspres. Tarif AREX, diperiksa 17 Des 2026.",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Bagaimana tahu saya terbang dari T1 atau T2?",
+     "Maskapai yang menentukan: pemesanan Anda mencantumkan terminal, dan juga ada di halaman bandara milik maskapai. Jangan simpulkan dari nama maskapai — beberapa sudah pindah terminal."
+    ],
+    [
+     "Apakah T2 lebih mahal dijangkau?",
+     "600 won lebih mahal dengan kereta semua stasiun: 5.350 versus 4.750 ke Stasiun Seoul, karena T2 satu stasiun lebih jauh di jalur yang sama. Ekspres 13.000 dari kedua terminal."
+    ],
+    [
+     "Terminal mana yang kereta terakhirnya lebih malam?",
+     "T1: kereta terakhir ke Seoul berangkat 23:38, sedangkan T2 23:32. Ekspres berakhir lebih awal: 22:48 dari T1 dan 22:40 dari T2."
+    ],
+    [
+     "Di mana saya naik kereta di tiap terminal?",
+     "Kedua stasiun berada di lantai bawah pusat transportasi terminal. Di T1 pusat itu tersambung ke terminal dengan moving walkway; di T2 stasiunnya tepat di bawah terminal."
+    ]
+   ],
+   "sources": [
+    [
+     "Airport Railroad (AREX) — express train: 43 / 51 minutes, 13,000 won",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Airport Railroad (AREX) — fares and timetable",
+     "https://www.airportrailroad.com/"
+    ],
+    [
+     "Incheon International Airport — terminal guide",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "Incheon International Airport — getting to Seoul",
+     "https://www.airport.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>Jawaban singkat: tiket memilih, terminal menagih</h2>\n<p>Anda tidak memilih antara dua terminal Incheon. Maskapai yang memilih, dan pemesanan menunjukkan yang mana. Yang bisa Anda pilih adalah bagaimana terminal mengubah perjalanan, dan angkanya cukup kecil untuk direncanakan.</p>\n<p>Ke Stasiun Seoul, kereta yang berhenti di semua stasiun berharga <strong>4.750 won dari T1</strong> dan <strong>5.350 dari T2</strong>; ekspres <strong>13.000</strong> dari keduanya. Soal waktu, T1 sekitar <strong>59 menit</strong> dan T2 beberapa menit lebih karena T2 stasiun berikutnya di jalur yang sama.</p>\n<p>Itulah seluruh bedanya: 600 won, sekitar tujuh menit, dan — pada malam hari — kereta terakhir yang berangkat <strong>enam menit lebih awal</strong>.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>T1 dan T2 berdampingan</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Incheon ke Stasiun Seoul per terminal (tarif dan jadwal AREX, diperiksa 17 Des 2026)</caption>\n<thead><tr><th scope='col'> </th><th scope='col' class='num'>T1</th><th scope='col' class='num'>T2</th><th scope='col'>Apa yang berubah</th></tr></thead>\n<tbody>\n<tr><td>Semua stasiun, dewasa</td><td class='num'>4.750</td><td class='num'>5.350</td><td>Tarif ke stasiun yang sama</td></tr>\n<tr><td>Semua stasiun, waktu</td><td class='num'>59 mnt</td><td class='num'>sekitar 66 mnt</td><td>Satu stasiun lagi di jalur</td></tr>\n<tr><td>Ekspres, dewasa</td><td class='num'>13.000</td><td class='num'>13.000</td><td>Harga sama, 43 vs 51 mnt</td></tr>\n<tr><td>Terakhir semua stasiun</td><td class='num'>23:38</td><td class='num'>23:32</td><td>Enam menit sisa waktu malam</td></tr>\n<tr><td>Terakhir ekspres</td><td class='num'>22:48</td><td class='num'>22:40</td><td>Lebih awal dari hampir semua pendaratan</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Tarif dan waktu dari kolom AREX situs dan halaman resmi ekspres (43 menit ke T1, 51 ke T2, 13.000 won). Kereta semua stasiun bertarif jarak, jadi stasiun tambahan itu berharga 600 won.</p>\n{{FIGURE}}\n<p>Dua aturan mengikuti. Ekspres berharga 13.000 yang sama dari kedua terminal, jadi penumpang T2 membayar sama untuk 51 menit seperti penumpang T1 untuk 43 menit. Kereta semua stasiun satu-satunya tempat terminal mengubah harga, dan mengubahnya 600 won.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='money'>600 won, dan jadi berapa dalam rombongan</h2>\n<p>Satu orang: 600 won, lebih murah dari sebotol air. Empat orang: <strong>2.400 won</strong> — 19.000 dari T1 versus 21.400 dari T2 — masih lebih kecil dari selisih satu taksi.</p>\n<p>Aritmetika yang lebih besar adalah ekspres versus semua stasiun. Empat dewasa dengan ekspres membayar <strong>52.000</strong>; empat dengan kereta semua stasiun 19.000 atau 21.400. Ekspres menghemat sekitar 16 menit per orang dari T1, jadi sekitar <strong>516 won per menit yang dihemat</strong>: layak kalau alternatifnya kehilangan kereta, tidak layak untuk check-in hotel.</p>\n<p>Terminal benar-benar memakan uang saat kereta terakhir terlewat. Mendarat 23:20 di T2 menyisakan 12 menit untuk keberangkatan 23:32; di T1 pendaratan yang sama punya 18 menit untuk 23:38.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>Sisa waktu malam, dalam menit</h2>\n<p>Dua jam berjalan berlawanan di bandara: imigrasi dan kereta terakhir. Selisih T2 kecil tapi nyata — enam menit di kereta semua stasiun, delapan di ekspres.</p>\n<p>Kalau pesawat Anda mendarat setelah <strong>23:00</strong>, kereta semua stasiun satu-satunya pilihan rel dan sisa waktunya tipis di kedua terminal. Kalau mendarat setelah <strong>22:30</strong>, ekspres sudah berangkat dari T2 (22:40) dan hampir dari T1 (22:48).</p>\n<p>Cadangannya sama dari terminal mana pun: bus malam dan rentang taksi pada tabel bandara situs, 65.000–75.000 won ke Myeongdong dan 55.000–65.000 ke Hongdae.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='platform'>Di mana peronnya, dan kenapa penting dengan koper</h2>\n<p>Kedua stasiun kereta berada di <strong>lantai bawah pusat transportasi</strong> terminal. Di T1 pusat itu tersambung ke aula kedatangan dengan moving walkway; di T2 stasiunnya tepat di bawah terminal, satu-satunya bagian di mana T2 lebih mudah.</p>\n<p>Di T1 jalannya termasuk moving walkway, jadi pendaratan 23:20 harus bergerak; di T2 peron lebih dekat tetapi kereta terakhirnya lebih awal. Tidak ada terminal yang memaafkan keluar dengan lambat.</p>\n<p>Mesin tiket dan pusat layanan AREX ada di dekat peron, dan kereta semua stasiun menerima kartu transportasi langsung — kartunya 3.000 won dan sebaiknya dibeli sebelum mengantre kereta.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='check'>Tiga hal yang dicek sebelum terbang</h2>\n<p><strong>Terminal di pemesanan.</strong> Maskapai berpindah; tiket satu-satunya sumber andal, dan situs bandara mengulanginya berdasarkan nomor penerbangan.</p>\n<p><strong>Apakah tiket ekspres layak 13.000.</strong> Dari T2 ia menghemat delapan menit dibanding kereta semua stasiun dengan selisih 7.650 won: premi setara taksi untuk keuntungan setara kereta, kecuali Anda mepet waktu.</p>\n<p><strong>Jam mendarat Anda terhadap 23:32 dan 23:38.</strong> Sisanya soal terminal hanya pembukuan; ini yang menentukan Anda tidur di Seoul atau di bandara.</p>\n</section>"
+  },
+  "ja": {
+   "short": "T1かT2か、600ウォンの差",
+   "kicker": "K-TripKitブログ · 空港・交通",
+   "h1": "仁川空港T1かT2か：600ウォン、7分、そして6分早い終電",
+   "lead": "ターミナルを決めるのは航空会社で、旅程ではありません。ただしターミナルはソウル駅までの運賃（T1 4,750／T2 5,350）、乗車時間、そして23:20に残る余裕を決めます。推測ではなく数字の話です。",
+   "title": "仁川空港T1かT2か：600ウォン、7分、2つの終電",
+   "headline": "1駅が3つの違いを生む",
+   "description": "T2はT1の次の駅。運賃は4,750ではなく5,350ウォン、ソウル駅まで約7分長く、終電は23:38ではなく23:32。ターミナルで変わるもの。2026年12月17日確認。",
+   "summary": [
+    "ターミナルは航空会社が決め、ターミナルは600ウォンを決めます。各駅停車のソウル駅行きはT1から4,750、T2から5,350（1駅先）。",
+    "差は金額より時間に大きく出ます。T1から約59分、T2はさらに7分ほど。直通はT1 43分・T2 51分で13,000ウォン。",
+    "夜は余裕が縮みます。ソウル方面の各駅停車終電はT1 23:38・T2 23:32、直通はさらに早く22:48と22:40です。"
+   ],
+   "keywords": [
+    "仁川空港 第1ターミナル 第2ターミナル",
+    "仁川 T2 AREX 運賃",
+    "仁川空港 ソウル駅 運賃",
+    "AREX 終電 T2",
+    "仁川空港 ターミナル 違い"
+   ],
+   "cover_alt": "明るいターミナル屋根の下、ホームに停まるソウル行き空港鉄道と、出発案内を見るスーツケースの旅行者を描いた温かい夕景のイラスト。文字なし",
+   "figure": {
+    "unit": "won",
+    "bars": [
+     {
+      "label": "T1 各駅停車",
+      "text": "4,750",
+      "value": 4750,
+      "note": "ソウル駅まで59分"
+     },
+     {
+      "label": "T2 各駅停車",
+      "text": "5,350",
+      "value": 5350,
+      "note": "約66分"
+     },
+     {
+      "label": "直通",
+      "text": "13,000",
+      "value": 13000,
+      "note": "T1 43分・T2 51分",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "ターミナル別のソウル駅までの大人運賃。各駅停車はT1 4,750・T2 5,350、直通は13,000。AREX運賃、2026年12月17日確認。",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "T1とT2のどちらから飛ぶかはどう分かりますか？",
+     "航空会社が決めます。予約にターミナルが表示され、航空会社の空港ページにも出ます。社名から推測しないでください。複数の会社がターミナルを移っています。"
+    ],
+    [
+     "T2のほうが高くつきますか？",
+     "各駅停車で600ウォン高いだけです。ソウル駅まで5,350対4,750で、T2は同じ路線の1駅先だからです。直通はどちらも13,000ウォンです。"
+    ],
+    [
+     "終電が遅いのはどちらのターミナルですか？",
+     "T1です。ソウル方面の各駅停車終電は23:38、T2は23:32です。直通はもっと早く、T1 22:48・T2 22:40です。"
+    ],
+    [
+     "各ターミナルでどこから乗りますか？",
+     "どちらもターミナルの交通センター地下階です。T1は動く歩道でターミナルとつながり、T2はターミナルの真下に駅があります。"
+    ]
+   ],
+   "sources": [
+    [
+     "Airport Railroad (AREX) — express train: 43 / 51 minutes, 13,000 won",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Airport Railroad (AREX) — fares and timetable",
+     "https://www.airportrailroad.com/"
+    ],
+    [
+     "Incheon International Airport — terminal guide",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "Incheon International Airport — getting to Seoul",
+     "https://www.airport.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>結論：ターミナルは航空券が決め、運賃はターミナルが決める</h2>\n<p>仁川の2つのターミナルを選ぶのはあなたではなく航空会社で、予約にどちらかが出ています。選べるのは、ターミナルが旅をどう変えるかです。数字は小さく、計画に組み込めます。</p>\n<p>ソウル駅まで、各駅停車は<strong>T1から4,750ウォン</strong>、<strong>T2から5,350ウォン</strong>。直通はどちらも<strong>13,000</strong>ウォン。時間はT1が約<strong>59分</strong>、T2は数分長く、T2が同じ路線の次の駅だからです。</p>\n<p>違いはこれだけです。600ウォン、およそ7分、そして夜は<strong>6分早い</strong>終電。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>T1とT2を並べる</h2>\n<div class='table-wrap'><table class='data'>\n<caption>ターミナル別・仁川空港からソウル駅まで（AREX運賃・時刻表、2026年12月17日確認）</caption>\n<thead><tr><th scope='col'> </th><th scope='col' class='num'>T1</th><th scope='col' class='num'>T2</th><th scope='col'>変わること</th></tr></thead>\n<tbody>\n<tr><td>各駅停車・大人</td><td class='num'>4,750</td><td class='num'>5,350</td><td>同じ駅までの運賃</td></tr>\n<tr><td>各駅停車・時間</td><td class='num'>59分</td><td class='num'>約66分</td><td>路線上の1駅分</td></tr>\n<tr><td>直通・大人</td><td class='num'>13,000</td><td class='num'>13,000</td><td>同額で43分対51分</td></tr>\n<tr><td>最終・各駅停車</td><td class='num'>23:38</td><td class='num'>23:32</td><td>夜の余裕6分</td></tr>\n<tr><td>最終・直通</td><td class='num'>22:48</td><td class='num'>22:40</td><td>ほとんどの便が着く前に終わる</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>運賃と時間はサイトのAREX値と運営会社の直通ページ（T1 43分・T2 51分・13,000ウォン）。各駅停車は距離制のため、1駅分が600ウォンになります。</p>\n{{FIGURE}}\n<p>そこから2つの原則が出ます。直通は両ターミナルとも13,000なので、T2到着者は51分に、T1到着者は43分に同じ額を払います。各駅停車だけがターミナルで価格が変わり、その差は600ウォンです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='money'>600ウォンは、人数分でいくらになるか</h2>\n<p>1人なら600ウォン、水1本より安い額です。4人なら<strong>2,400ウォン</strong>。T1から19,000、T2から21,400で、タクシー1台分の差よりはまだ小さい。</p>\n<p>大きいのは直通と各駅停車の計算です。大人4人で直通は<strong>52,000</strong>、各駅停車は19,000か21,400。直通はT1から1人あたり約16分を縮めるので、<strong>1分あたり約516ウォン</strong>になります。電車を逃す代わりなら価値があり、ホテルのチェックインのためなら過剰です。</p>\n<p>ターミナルが本当に費用になるのは終電を逃したときです。23:20にT2へ着くと23:32発まで12分、T1なら同じ着陸で23:38発まで18分あります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>夜の余裕を分で見る</h2>\n<p>空港では2つの時計が逆向きに進みます。入国審査と終電です。T2の差は小さくても現実で、各駅停車6分、直通8分です。</p>\n<p><strong>23:00</strong>以降の着陸なら、鉄道は各駅停車しかなく、余裕はどちらのターミナルでも薄いです。<strong>22:30</strong>以降の着陸なら、直通はT2（22:40）ではすでに終わり、T1（22:48）でもほぼ終わっています。</p>\n<p>代わりはどちらのターミナルでも同じです。サイトの空港表にある夜間バスとタクシーの範囲で、明洞まで65,000〜75,000ウォン、弘大まで55,000〜65,000ウォンです。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='platform'>ホームの位置と、荷物があるときに効くこと</h2>\n<p>どちらの駅も<strong>ターミナルの交通センター地下</strong>にあります。T1は動く歩道で到着ロビーとつながり、T2はターミナルの真下です。T2が楽なのはここだけです。</p>\n<p>T1は動く歩道を含むので23:20の着陸は動き続ける必要があり、T2はホームが近い代わりに終電が早いです。どちらのターミナルも、ゆっくり出る人に優しくはありません。</p>\n<p>券売機とAREX案内センターはホームのそばにあり、各駅停車は交通カードでそのまま乗れます。カードは3,000ウォンで、列に並ぶ前に買っておく価値があります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='check'>飛ぶ前に確認する3つ</h2>\n<p><strong>予約のターミナル。</strong>航空会社は移ります。航空券が唯一の確かな情報で、空港サイトも便名で同じことを示します。</p>\n<p><strong>直通13,000の価値。</strong>T2からは各駅停車より8分縮めて7,650ウォン高い。タクシー級の上乗せで電車級の利得なので、時間ぎりぎりでなければ不要です。</p>\n<p><strong>着陸時刻と23:32・23:38。</strong>ターミナルの他の話は事務的なもので、これだけがソウルで眠るか空港で眠るかを決めます。</p>\n</section>"
+  },
+  "zh-tw": {
+   "short": "T1 或 T2，差 600 韓元",
+   "kicker": "K-TripKit 部落格 · 機場與交通",
+   "h1": "仁川機場 T1 或 T2：600 韓元、七分鐘，以及早六分鐘的末班車",
+   "lead": "決定航廈的是航空公司，不是你的行程。但航廈決定了到首爾站的票價（T1 4,750、T2 5,350）、車上時間，以及 23:20 時你還剩多少餘裕。差別在數字，不在猜測。",
+   "title": "仁川機場 T1 或 T2：600 韓元、七分鐘、兩班末班車",
+   "headline": "多一站，三個差別",
+   "description": "T2 在 T1 的下一站：票價 5,350 而非 4,750、到首爾站多約七分鐘、末班車是 23:32 而非 23:38。航廈會改變什麼。2026 年 12 月 17 日確認。",
+   "summary": [
+    "航廈由航空公司決定；航廈決定那 600 韓元：到首爾站的區間車 T1 是 4,750、T2 是 5,350，因為 T2 多一站。",
+    "時間差比金錢差更大：T1 約 59 分鐘，T2 再多七分鐘左右；直達車 T1 43 分鐘、T2 51 分鐘，同為 13,000 韓元。",
+    "夜間餘裕更小：往首爾的區間車末班 T1 是 23:38、T2 是 23:32，直達車更早，22:48 與 22:40。"
+   ],
+   "keywords": [
+    "仁川機場 第一航廈 第二航廈",
+    "仁川 T2 AREX 票價",
+    "仁川機場 首爾站 票價",
+    "AREX 末班車 T2",
+    "仁川機場 航廈 差別"
+   ],
+   "cover_alt": "溫暖的插畫：明亮航廈屋頂下，月台上開往首爾的機場鐵路列車，拉著行李箱的旅客看著出發看板，冬日光線，無文字",
+   "figure": {
+    "unit": "won",
+    "bars": [
+     {
+      "label": "T1 區間車",
+      "text": "4,750",
+      "value": 4750,
+      "note": "到首爾站 59 分"
+     },
+     {
+      "label": "T2 區間車",
+      "text": "5,350",
+      "value": 5350,
+      "note": "約 66 分"
+     },
+     {
+      "label": "直達車",
+      "text": "13,000",
+      "value": 13000,
+      "note": "T1 43 分、T2 51 分",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "依航廈分的到首爾站成人票價：區間車 T1 4,750、T2 5,350，直達車 13,000。AREX 票價，2026 年 12 月 17 日確認。",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "怎麼知道從 T1 還是 T2 出發？",
+     "航空公司決定：訂位資料上有航廈，航空公司自家的機場頁面也會寫。不要用公司名字推測，已有幾家搬過航廈。"
+    ],
+    [
+     "從 T2 到市區比較貴嗎？",
+     "區間車貴 600 韓元：到首爾站 5,350 對 4,750，因為 T2 是同一條線的下一站。直達車兩邊都是 13,000 韓元。"
+    ],
+    [
+     "哪個航廈的末班車比較晚？",
+     "T1：往首爾的區間車末班 23:38，T2 是 23:32。直達車更早結束，T1 22:48、T2 22:40。"
+    ],
+    [
+     "各航廈要在哪裡搭車？",
+     "兩個車站都在航廈交通中心的地下層。T1 的交通中心以電動步道連接航廈，T2 的車站就在航廈正下方。"
+    ]
+   ],
+   "sources": [
+    [
+     "Airport Railroad (AREX) — express train: 43 / 51 minutes, 13,000 won",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Airport Railroad (AREX) — fares and timetable",
+     "https://www.airportrailroad.com/"
+    ],
+    [
+     "Incheon International Airport — terminal guide",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "Incheon International Airport — getting to Seoul",
+     "https://www.airport.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>結論：機票選航廈，航廈決定價錢</h2>\n<p>你不是在仁川兩個航廈之間做選擇，那是航空公司的決定，訂位資料上寫得很清楚。你能選的是航廈如何改變這趟行程，而數字小到可以事先算好。</p>\n<p>到首爾站，區間車 <strong>T1 4,750 韓元</strong>、<strong>T2 5,350 韓元</strong>；直達車兩邊都是 <strong>13,000</strong>。時間上 T1 約 <strong>59 分鐘</strong>，T2 多幾分鐘，因為 T2 是同一條線的下一站。</p>\n<p>差別就是這些：600 韓元、大約七分鐘，以及夜裡<strong>早六分鐘</strong>的末班車。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>T1 與 T2 並排比較</h2>\n<div class='table-wrap'><table class='data'>\n<caption>依航廈分的仁川機場到首爾站（AREX 票價與時刻表，2026 年 12 月 17 日確認）</caption>\n<thead><tr><th scope='col'> </th><th scope='col' class='num'>T1</th><th scope='col' class='num'>T2</th><th scope='col'>改變什麼</th></tr></thead>\n<tbody>\n<tr><td>區間車，成人</td><td class='num'>4,750</td><td class='num'>5,350</td><td>到同一個車站的票價</td></tr>\n<tr><td>區間車，時間</td><td class='num'>59 分</td><td class='num'>約 66 分</td><td>線上多的一站</td></tr>\n<tr><td>直達車，成人</td><td class='num'>13,000</td><td class='num'>13,000</td><td>同價，43 對 51 分</td></tr>\n<tr><td>往首爾末班區間車</td><td class='num'>23:38</td><td class='num'>23:32</td><td>夜間六分鐘餘裕</td></tr>\n<tr><td>往首爾末班直達車</td><td class='num'>22:48</td><td class='num'>22:40</td><td>比多數班機落地更早</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>票價與時間取自本站 AREX 欄位與營運單位直達車頁面（T1 43 分、T2 51 分、13,000 韓元）。區間車是距離計費，所以多一站就是 600 韓元。</p>\n{{FIGURE}}\n<p>由此得出兩個原則。直達車兩邊都是 13,000，所以 T2 的旅客為 51 分鐘付的錢，和 T1 的旅客為 43 分鐘付的一樣。只有區間車會因航廈改變價格，而且只差 600 韓元。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='money'>600 韓元，在人數上變成多少</h2>\n<p>一個人：600 韓元，比一瓶水還少。四個人：<strong>2,400 韓元</strong>，T1 19,000、T2 21,400，仍比一趟計程車的差距小。</p>\n<p>真正要算的是直達車對區間車。四個大人搭直達車付 <strong>52,000</strong>，搭區間車付 19,000 或 21,400。直達車從 T1 出發每人省下約 16 分鐘，換算大約<strong>每省一分鐘 516 韓元</strong>：若替代方案是錯過班車就值得，為了早點到飯店就不必。</p>\n<p>航廈真正花到錢的地方，是錯過末班車。23:20 落地在 T2，離 23:32 發車只有 12 分鐘；同樣在 T1，離 23:38 有 18 分鐘。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>夜間餘裕，以分鐘計</h2>\n<p>機場有兩個鐘在互相追逐：入境審查與末班車。T2 的差很小但真實——區間車六分鐘、直達車八分鐘。</p>\n<p>如果你的班機在 <strong>23:00</strong> 之後落地，鐵路只剩區間車，兩個航廈的餘裕都很薄。若在 <strong>22:30</strong> 之後落地，直達車在 T2（22:40）已經開走，在 T1（22:48）也幾乎開走。</p>\n<p>備案兩個航廈都一樣：本站機場表上的夜間巴士與計程車範圍，到明洞 65,000–75,000 韓元、到弘大 55,000–65,000 韓元。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='platform'>月台在哪，以及拖行李時為何重要</h2>\n<p>兩個車站都在<strong>航廈交通中心的地下层</strong>。T1 的交通中心以電動步道連接到達大廳；T2 的車站就在航廈正下方，這是 T2 唯一比較輕鬆的地方。</p>\n<p>T1 的路線包含電動步道，所以 23:20 落地的人必須一直移動；T2 月台較近，但末班車更早。兩個航廈都不會優待慢慢出關的人。</p>\n<p>售票機與 AREX 服務中心在月台旁，區間車可直接刷交通卡上車；卡片 3,000 韓元，值得在排隊搭車前先買好。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='check'>出發前要確認的三件事</h2>\n<p><strong>訂位上的航廈。</strong>航空公司會搬遷，機票是唯一可靠的來源，機場官網也會用班機號碼重複顯示。</p>\n<p><strong>直達車 13,000 值不值得。</strong>從 T2 出發比區間車省八分鐘、多 7,650 韓元：計程車等級的加價換鐵路等級的效益，除非你時間很緊。</p>\n<p><strong>你的落地時間對上 23:32 與 23:38。</strong>航廈其他事都是帳面作業，這一項決定你睡在首爾還是睡在機場。</p>\n</section>"
+  },
+  "zh-cn": {
+   "short": "T1 或 T2，差 600 韩元",
+   "kicker": "K-TripKit 博客 · 机场与交通",
+   "h1": "仁川机场 T1 或 T2：600 韩元、七分钟，以及早六分钟的末班车",
+   "lead": "决定航站楼的是航空公司，不是你的行程。但航站楼决定了到首尔站的票价（T1 4,750、T2 5,350）、车上时间，以及 23:20 时你还剩多少余量。差别在数字，不在猜测。",
+   "title": "仁川机场 T1 或 T2：600 韩元、七分钟、两班末班车",
+   "headline": "多一站，三个差别",
+   "description": "T2 在 T1 的下一站：票价 5,350 而非 4,750、到首尔站多约七分钟、末班车是 23:32 而非 23:38。航站楼会改变什么。2026 年 12 月 17 日确认。",
+   "summary": [
+    "航站楼由航空公司决定；航站楼决定那 600 韩元：到首尔站的区间车 T1 是 4,750、T2 是 5,350，因为 T2 多一站。",
+    "时间差比金钱差更大：T1 约 59 分钟，T2 再多七分钟左右；直达车 T1 43 分钟、T2 51 分钟，同为 13,000 韩元。",
+    "夜间余量更小：往首尔的区间车末班 T1 是 23:38、T2 是 23:32，直达车更早，22:48 与 22:40。"
+   ],
+   "keywords": [
+    "仁川机场 第一航站楼 第二航站楼",
+    "仁川 T2 AREX 票价",
+    "仁川机场 首尔站 票价",
+    "AREX 末班车 T2",
+    "仁川机场 航站楼 差别"
+   ],
+   "cover_alt": "温暖的插画：明亮航站楼屋顶下，站台上开往首尔的机场铁路列车，拉行李箱的旅客看着出发看板，冬日光线，无文字",
+   "figure": {
+    "unit": "won",
+    "bars": [
+     {
+      "label": "T1 区间车",
+      "text": "4,750",
+      "value": 4750,
+      "note": "到首尔站 59 分"
+     },
+     {
+      "label": "T2 区间车",
+      "text": "5,350",
+      "value": 5350,
+      "note": "约 66 分"
+     },
+     {
+      "label": "直达车",
+      "text": "13,000",
+      "value": 13000,
+      "note": "T1 43 分、T2 51 分",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "按航站楼分的到首尔站成人票价：区间车 T1 4,750、T2 5,350，直达车 13,000。AREX 票价，2026 年 12 月 17 日确认。",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "怎么知道从 T1 还是 T2 出发？",
+     "航空公司决定：订位资料上有航站楼，航空公司自己的机场页面也会写。不要用公司名字推测，已有几家搬过航站楼。"
+    ],
+    [
+     "从 T2 到市区比较贵吗？",
+     "区间车贵 600 韩元：到首尔站 5,350 对 4,750，因为 T2 是同一条线的下一站。直达车两边都是 13,000 韩元。"
+    ],
+    [
+     "哪个航站楼的末班车比较晚？",
+     "T1：往首尔的区间车末班 23:38，T2 是 23:32。直达车更早结束，T1 22:48、T2 22:40。"
+    ],
+    [
+     "各航站楼要在哪里坐车？",
+     "两个车站都在航站楼交通中心的地下楼层。T1 的交通中心以自动步道连接航站楼，T2 的车站就在航站楼正下方。"
+    ]
+   ],
+   "sources": [
+    [
+     "Airport Railroad (AREX) — express train: 43 / 51 minutes, 13,000 won",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Airport Railroad (AREX) — fares and timetable",
+     "https://www.airportrailroad.com/"
+    ],
+    [
+     "Incheon International Airport — terminal guide",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "Incheon International Airport — getting to Seoul",
+     "https://www.airport.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>结论：机票选航站楼，航站楼决定价钱</h2>\n<p>你不是在仁川两个航站楼之间做选择，那是航空公司的决定，订位资料上写得很清楚。你能选的是航站楼如何改变这趟行程，而数字小到可以事先算好。</p>\n<p>到首尔站，区间车 <strong>T1 4,750 韩元</strong>、<strong>T2 5,350 韩元</strong>；直达车两边都是 <strong>13,000</strong>。时间上 T1 约 <strong>59 分钟</strong>，T2 多几分钟，因为 T2 是同一条线的下一站。</p>\n<p>差别就是这些：600 韩元、大约七分钟，以及夜里<strong>早六分钟</strong>的末班车。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>T1 与 T2 并排比较</h2>\n<div class='table-wrap'><table class='data'>\n<caption>按航站楼分的仁川机场到首尔站（AREX 票价与时刻表，2026 年 12 月 17 日确认）</caption>\n<thead><tr><th scope='col'> </th><th scope='col' class='num'>T1</th><th scope='col' class='num'>T2</th><th scope='col'>改变什么</th></tr></thead>\n<tbody>\n<tr><td>区间车，成人</td><td class='num'>4,750</td><td class='num'>5,350</td><td>到同一个车站的票价</td></tr>\n<tr><td>区间车，时间</td><td class='num'>59 分</td><td class='num'>约 66 分</td><td>线上多的一站</td></tr>\n<tr><td>直达车，成人</td><td class='num'>13,000</td><td class='num'>13,000</td><td>同价，43 对 51 分</td></tr>\n<tr><td>往首尔末班区间车</td><td class='num'>23:38</td><td class='num'>23:32</td><td>夜间六分钟余量</td></tr>\n<tr><td>往首尔末班直达车</td><td class='num'>22:48</td><td class='num'>22:40</td><td>比多数班机落地更早</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>票价与时间取自本站 AREX 字段与运营单位直达车页面（T1 43 分、T2 51 分、13,000 韩元）。区间车按距离计费，所以多一站就是 600 韩元。</p>\n{{FIGURE}}\n<p>由此得出两个原则。直达车两边都是 13,000，所以 T2 的旅客为 51 分钟付的钱，和 T1 的旅客为 43 分钟付的一样。只有区间车会因航站楼改变价格，而且只差 600 韩元。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='money'>600 韩元，在人数上变成多少</h2>\n<p>一个人：600 韩元，比一瓶水还少。四个人：<strong>2,400 韩元</strong>，T1 19,000、T2 21,400，仍比一趟出租车的差距小。</p>\n<p>真正要算的是直达车对区间车。四个成人坐直达车付 <strong>52,000</strong>，坐区间车付 19,000 或 21,400。直达车从 T1 出发每人省下约 16 分钟，换算大约<strong>每省一分钟 516 韩元</strong>：若替代方案是错过班车就值得，为了早点到酒店就不必。</p>\n<p>航站楼真正花到钱的地方，是错过末班车。23:20 落地在 T2，离 23:32 发车只有 12 分钟；同样在 T1，离 23:38 有 18 分钟。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>夜间余量，以分钟计</h2>\n<p>机场有两个钟在互相追赶：入境审查与末班车。T2 的差很小但真实——区间车六分钟、直达车八分钟。</p>\n<p>如果你的班机在 <strong>23:00</strong> 之后落地，铁路只剩区间车，两个航站楼的余量都很薄。若在 <strong>22:30</strong> 之后落地，直达车在 T2（22:40）已经开走，在 T1（22:48）也几乎开走。</p>\n<p>备选两个航站楼都一样：本站机场表上的夜间巴士与出租车范围，到明洞 65,000–75,000 韩元、到弘大 55,000–65,000 韩元。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='platform'>站台在哪，以及拖行李时为何重要</h2>\n<p>两个车站都在<strong>航站楼交通中心的地下楼层</strong>。T1 的交通中心以自动步道连接到大厅；T2 的车站就在航站楼正下方，这是 T2 唯一比较轻松的地方。</p>\n<p>T1 的路线包含自动步道，所以 23:20 落地的人必须一直移动；T2 站台更近，但末班车更早。两个航站楼都不会优待慢慢出关的人。</p>\n<p>售票机与 AREX 服务中心在站台旁，区间车可直接刷交通卡上车；卡片 3,000 韩元，值得在排队坐车前先买好。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='check'>出发前要确认的三件事</h2>\n<p><strong>订位上的航站楼。</strong>航空公司会搬迁，机票是唯一可靠的来源，机场官网也会用航班号重复显示。</p>\n<p><strong>直达车 13,000 值不值得。</strong>从 T2 出发比区间车省八分钟、多 7,650 韩元：出租车级别的加价换铁路级别的收益，除非你时间很紧。</p>\n<p><strong>你的落地时间对上 23:32 与 23:38。</strong>航站楼其他事都是账面作业，这一项决定你睡在首尔还是睡在机场。</p>\n</section>"
+  },
+  "ko": {
+   "short": "T1이냐 T2냐, 600원 차이",
+   "kicker": "K-TripKit 블로그 · 교통·공항",
+   "h1": "인천공항 T1이냐 T2냐: 600원, 7분, 그리고 6분 빠른 막차",
+   "lead": "터미널을 정하는 건 항공사이고, 여정이 아닙니다. 하지만 터미널이 서울역까지 요금(4,750원 대 5,350원), 타는 시간, 23:20에 남는 여유를 정합니다. 짐작이 아니라 숫자로 보겠습니다.",
+   "title": "인천공항 T1이냐 T2냐: 600원, 7분, 두 개의 막차",
+   "headline": "한 정거장이 만드는 세 가지 차이",
+   "description": "T2는 T1 다음 역입니다. 요금은 4,750원이 아니라 5,350원, 서울역까지 약 7분 더, 막차는 23:38이 아니라 23:32입니다. 2026년 12월 17일 확인.",
+   "summary": [
+    "터미널은 항공사가 정하고, 터미널은 600원을 정합니다. 서울역행 일반열차는 T1 4,750원, T2 5,350원으로 T2가 한 정거장 더 멉니다.",
+    "돈보다 시간 차이가 큽니다. T1 약 59분, T2는 7분쯤 더. 직통열차는 T1 43분·T2 51분에 13,000원입니다.",
+    "밤에는 여유가 줄어듭니다. 서울역행 일반열차 막차가 T1 23:38·T2 23:32이고, 직통은 더 이른 22:48과 22:40에 끝납니다."
+   ],
+   "keywords": [
+    "인천공항 제1터미널 제2터미널",
+    "인천 T2 공항철도 요금",
+    "인천공항 서울역 요금",
+    "공항철도 막차 T2",
+    "인천공항 터미널 차이"
+   ],
+   "cover_alt": "밝은 터미널 지붕 아래 승강장에 선 서울행 공항철도와, 출발 안내판을 보는 캐리어 여행자를 그린 따뜻한 저녁 일러스트. 글자 없음",
+   "figure": {
+    "unit": "won",
+    "bars": [
+     {
+      "label": "T1 일반열차",
+      "text": "4,750",
+      "value": 4750,
+      "note": "서울역까지 59분"
+     },
+     {
+      "label": "T2 일반열차",
+      "text": "5,350",
+      "value": 5350,
+      "note": "약 66분"
+     },
+     {
+      "label": "직통열차",
+      "text": "13,000",
+      "value": 13000,
+      "note": "T1 43분·T2 51분",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "터미널별 서울역까지 성인 요금. 일반열차 T1 4,750원·T2 5,350원, 직통열차 13,000원. 공항철도 요금, 2026년 12월 17일 확인.",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "T1인지 T2인지 어떻게 알죠?",
+     "항공사가 정합니다. 예약 내역에 터미널이 찍히고 항공사 공항 안내 페이지에도 나옵니다. 항공사 이름으로 짐작하지 마세요. 여러 곳이 터미널을 옮겼습니다."
+    ],
+    [
+     "T2가 더 비싼가요?",
+     "일반열차로 600원 비쌉니다. 서울역까지 5,350원 대 4,750원이고, T2가 같은 노선의 다음 역이기 때문입니다. 직통열차는 두 터미널 모두 13,000원입니다."
+    ],
+    [
+     "막차가 더 늦은 터미널은 어디인가요?",
+     "T1입니다. 서울역행 일반열차 막차가 23:38이고 T2는 23:32입니다. 직통열차는 더 일러 T1 22:48·T2 22:40에 끝납니다."
+    ],
+    [
+     "터미널마다 어디서 타나요?",
+     "두 역 모두 터미널 교통센터 지하에 있습니다. T1은 무빙워크로 터미널과 이어지고, T2는 터미널 바로 아래에 역이 있습니다."
+    ]
+   ],
+   "sources": [
+    [
+     "Airport Railroad (AREX) — express train: 43 / 51 minutes, 13,000 won",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Airport Railroad (AREX) — fares and timetable",
+     "https://www.airportrailroad.com/"
+    ],
+    [
+     "Incheon International Airport — terminal guide",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "Incheon International Airport — getting to Seoul",
+     "https://www.airport.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>결론: 표가 터미널을 정하고, 터미널이 값을 정한다</h2>\n<p>인천공항 두 터미널 중 하나를 고르는 건 내가 아니라 항공사이고, 예약 내역에 어느 쪽인지 적혀 있습니다. 고를 수 있는 건 터미널이 여정을 어떻게 바꾸는지입니다. 숫자가 작아서 미리 계산해 둘 수 있습니다.</p>\n<p>서울역까지 일반열차는 <strong>T1 4,750원</strong>, <strong>T2 5,350원</strong>이고, 직통열차는 두 곳 모두 <strong>13,000원</strong>입니다. 시간은 T1이 약 <strong>59분</strong>, T2는 몇 분 더 걸립니다. T2가 같은 노선의 다음 역이기 때문입니다.</p>\n<p>차이는 이게 전부입니다. 600원, 약 7분, 그리고 밤에는 <strong>6분 빠른</strong> 막차.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>T1과 T2 나란히</h2>\n<div class='table-wrap'><table class='data'>\n<caption>터미널별 인천공항→서울역 (공항철도 요금·시각표, 2026년 12월 17일 확인)</caption>\n<thead><tr><th scope='col'> </th><th scope='col' class='num'>T1</th><th scope='col' class='num'>T2</th><th scope='col'>달라지는 것</th></tr></thead>\n<tbody>\n<tr><td>일반열차 성인</td><td class='num'>4,750</td><td class='num'>5,350</td><td>같은 역까지의 요금</td></tr>\n<tr><td>일반열차 시간</td><td class='num'>59분</td><td class='num'>약 66분</td><td>노선 위 한 정거장</td></tr>\n<tr><td>직통열차 성인</td><td class='num'>13,000</td><td class='num'>13,000</td><td>같은 값, 43분 대 51분</td></tr>\n<tr><td>서울역행 막차 일반</td><td class='num'>23:38</td><td class='num'>23:32</td><td>밤 여유 6분</td></tr>\n<tr><td>서울역행 막차 직통</td><td class='num'>22:48</td><td class='num'>22:40</td><td>대부분의 착륙보다 이르다</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>요금과 시간은 사이트의 공항철도 값과 운영사 직통열차 안내(T1 43분·T2 51분·13,000원)에서 가져왔습니다. 일반열차는 거리 요금이라 한 정거장이 600원이 됩니다.</p>\n{{FIGURE}}\n<p>규칙 두 개가 따라옵니다. 직통열차는 두 터미널 모두 13,000원이라 T2에서 내린 사람은 51분에, T1에서 내린 사람은 43분에 같은 값을 냅니다. 터미널이 값을 바꾸는 곳은 일반열차뿐이고, 그 폭이 600원입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='money'>600원이 인원수에서 얼마가 되나</h2>\n<p>혼자면 600원, 물 한 병보다 싼 값입니다. 넷이면 <strong>2,400원</strong>입니다. T1 19,000원 대 T2 21,400원이고, 택시 한 대 차이보다는 여전히 작습니다.</p>\n<p>더 큰 계산은 직통 대 일반입니다. 성인 넷이 직통을 타면 <strong>52,000원</strong>, 일반을 타면 19,000원이나 21,400원입니다. 직통은 T1 기준 1인당 약 16분을 줄이니 <strong>1분에 약 516원</strong>입니다. 열차를 놓치는 것과 맞바꿀 때는 값어치가 있고, 호텔 체크인을 앞당기는 데는 과합니다.</p>\n<p>터미널이 진짜 돈이 되는 순간은 막차를 놓칠 때입니다. 23:20에 T2에 내리면 23:32 출발까지 12분, T1에서 같은 시각에 내리면 23:38까지 18분이 남습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>밤의 여유를 분으로</h2>\n<p>공항에서는 두 시계가 반대로 갑니다. 입국 심사와 막차입니다. T2 차이는 작지만 실제로 있고, 일반열차 6분, 직통 8분입니다.</p>\n<p>비행기가 <strong>23:00</strong> 이후에 내리면 철도는 일반열차뿐이고 두 터미널 모두 여유가 얇습니다. <strong>22:30</strong> 이후에 내리면 직통은 T2(22:40)에서 이미 끝났고 T1(22:48)에서도 거의 끝났습니다.</p>\n<p>대안은 두 터미널이 같습니다. 사이트 공항 표의 심야버스와 택시 범위, 명동 65,000~75,000원, 홍대 55,000~65,000원입니다.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='platform'>승강장 위치, 그리고 짐이 있을 때 중요한 이유</h2>\n<p>두 역 모두 <strong>터미널 교통센터 지하</strong>에 있습니다. T1은 무빙워크로 도착홀과 이어지고, T2는 터미널 바로 아래에 역이 있습니다. T2가 더 편한 곳은 여기 하나입니다.</p>\n<p>T1은 무빙워크 구간이 있어 23:20에 내린 사람은 계속 움직여야 하고, T2는 승강장이 가까운 대신 막차가 이릅니다. 어느 터미널도 느긋하게 나가는 사람을 봐주지 않습니다.</p>\n<p>발매기와 공항철도 안내센터는 승강장 옆에 있고, 일반열차는 교통카드로 바로 탈 수 있습니다. 카드는 3,000원이고 열차 줄을 서기 전에 사 두는 게 좋습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='check'>출국 전에 확인할 세 가지</h2>\n<p><strong>예약에 찍힌 터미널.</strong> 항공사는 옮깁니다. 표가 유일하게 믿을 근거이고, 공항 홈페이지도 편명으로 같은 정보를 보여 줍니다.</p>\n<p><strong>직통 13,000원의 값어치.</strong> T2에서는 일반보다 8분을 줄이고 7,650원을 더 냅니다. 택시급 할증에 철도급 이득이라, 시간이 빠듯하지 않다면 사치입니다.</p>\n<p><strong>착륙 시각과 23:32·23:38.</strong> 터미널에 관한 나머지는 장부 정리이고, 이것만이 서울에서 잘지 공항에서 잘지를 정합니다.</p>\n</section>"
+  }
+ }
+}

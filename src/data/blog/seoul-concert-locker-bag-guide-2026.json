@@ -1,0 +1,692 @@
+{
+ "slug": "seoul-concert-locker-bag-guide-2026",
+ "category": "kpop",
+ "publish": "2026-12-17",
+ "updated": "2026-12-17",
+ "order": 97,
+ "cta": [
+  "concert-venues",
+  "transit-card"
+ ],
+ "langs": {
+  "en": {
+   "short": "Five venues, one bag",
+   "kicker": "K-TripKit Blog · K-pop & shows",
+   "h1": "Where your bag goes at a Seoul concert: five venues, lockers and the walk",
+   "lead": "Every Seoul venue has lockers somewhere — but not where you are standing when the show ends. The difference between a three-minute walk and a ten-minute one, the station that holds the spare lockers, and the last train you have to catch with the bag in your hand.",
+   "title": "Concert lockers in Seoul: five venues, the bag, and the last train",
+   "headline": "Station lockers beat arena lockers",
+   "description": "Where the bag goes at KSPO DOME, Gocheok, Inspire, Jamsil and the World Cup Stadium: walk times from 3 to 10 minutes, which stations hold the lockers, and the last train after the show. Checked 17 Dec 2026.",
+   "summary": [
+    "The reliable lockers are in the station, not in the arena: Gocheok's dome lockers are described as unreliable, KSPO has lockers at Olympic Park and Mongchontoseong, the World Cup Stadium points you to Hongdae or DMC.",
+    "The walk decides the plan: 3 minutes from Guil station to Gocheok, 8 from Jamsil station, 10 from Olympic Park and World Cup Stadium exits — and 0 at Inspire, where a shuttle does the work.",
+    "Take the bag out before the encore ends: the last Seoul-bound train leaves Gocheok's Guil station between 23:07 and 00:27 depending on direction and day, and the AREX from T2 leaves at 23:32."
+   ],
+   "keywords": [
+    "seoul concert locker",
+    "kspo dome locker",
+    "gocheok dome locker bag",
+    "world cup stadium concert bag",
+    "seoul concert last train"
+   ],
+   "cover_alt": "A warm evening illustration of a concert crowd outside a Seoul stadium, a traveller with a small backpack at a station locker bank, street lamps and a lit arena roof, no text",
+   "figure": {
+    "unit": "min",
+    "bars": [
+     {
+      "label": "Inspire (shuttle)",
+      "text": "0",
+      "value": 0.6,
+      "note": "free shuttle from Cargo Terminal"
+     },
+     {
+      "label": "Gocheok",
+      "text": "3",
+      "value": 3,
+      "note": "Guil exit 2"
+     },
+     {
+      "label": "Jamsil",
+      "text": "8",
+      "value": 8,
+      "note": "Jamsil exit 7"
+     },
+     {
+      "label": "KSPO DOME",
+      "text": "10",
+      "value": 10,
+      "note": "Olympic Park exit 3"
+     },
+     {
+      "label": "World Cup",
+      "text": "10",
+      "value": 10,
+      "note": "exit 1, Line 6",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "Minutes on foot from the nearest station exit to the venue, from the site's venue table (checked 8 Dec 2026; Inspire is a shuttle, so the walk is counted as 0).",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Are there lockers inside KSPO DOME?",
+     "Limited ones. The station is the better bet: Olympic Park and Mongchontoseong stations, both on the way to the arena, hold lockers. Arrive on an early train and put the bag away before the queue forms."
+    ],
+    [
+     "Can I bring a bag into a Seoul concert at all?",
+     "Promoters set their own rules on bag size, so check the notice for your show. The practical limit is the seat: a bag that will not fit under it is the one you want to leave behind."
+    ],
+    [
+     "What do I do with my bag at the World Cup Stadium?",
+     "Use Hongdae or Digital Media City station lockers on the way in. The stadium's own lockers are limited, and after a 66,000-seat show the taxi to Hongdae (about 10,000 won, 15 minutes) is often faster than waiting for Line 6."
+    ],
+    [
+     "Is Jamsil Indoor Stadium open?",
+     "It has been closed since 21 September 2026, so a tour that says Jamsil now usually means another venue. For anything in that area, Lotte World Mall has paid lockers a short walk from Jamsil station."
+    ]
+   ],
+   "sources": [
+    [
+     "Seoul Metro — station facilities, lockers and last trains",
+     "https://www.seoulmetro.co.kr/"
+    ],
+    [
+     "Seoul Facilities Corporation — Olympic Park and KSPO DOME",
+     "https://www.sisul.or.kr/"
+    ],
+    [
+     "Incheon International Airport — lockers and storage at T1 and T2",
+     "https://www.airport.kr/"
+    ],
+    [
+     "Airport Railroad (AREX) — fares and timetable",
+     "https://www.airportrailroad.com/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>The short answer: lock the bag at the station</h2>\n<p>At a Seoul show, the locker question is really a walking question. The arena has a few lockers and a queue; the <strong>station</strong> that brought you there has a bank of them, and it is on your way home. Put the bag away on the way in and you spend the exit walking, not standing.</p>\n<p>The numbers that decide it: the nearest station exit is <strong>3 minutes</strong> from Gocheok Sky Dome, <strong>8</strong> from Jamsil Indoor Stadium, <strong>10</strong> from KSPO DOME and the World Cup Stadium — and <strong>0</strong> at Inspire Arena, where a free shuttle from the AREX Cargo Terminal does the last leg.</p>\n<p>The second number is the last train. A bag left at the wrong station turns a 23:49 train into a 70,000-won taxi.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>Five venues, five answers</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Bags and lockers at the Seoul concert venues in the site's venue table (checked 8 Dec 2026)</caption>\n<thead><tr><th scope='col'>Venue</th><th scope='col'>Station and walk</th><th scope='col'>Where the lockers are</th><th scope='col' class='num'>Last train</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME (≈15,000)</td><td>Olympic Park, exit 3 · 10 min</td><td>Olympic Park and Mongchontoseong stations; limited at the arena</td><td class='num'>00:38 / 23:49</td></tr>\n<tr><td>Gocheok Sky Dome (≈17,000)</td><td>Guil, exit 2 · 3 min</td><td>Guil, Gaebong and Guro stations; the dome's own are unreliable</td><td class='num'>23:07–00:27 / 23:10–00:19</td></tr>\n<tr><td>Inspire Arena (≈15,000)</td><td>AREX Cargo Terminal · shuttle, 0 min on foot</td><td>Coin lockers at Incheon Airport T1 and T2; arena lockers event-dependent</td><td class='num'>23:30 shuttle to T2</td></tr>\n<tr><td>Jamsil Indoor Stadium (≈11,000)</td><td>Jamsil, exit 7 · 8 min</td><td>Jamsil station lockers fill early; Lotte World Mall has paid lockers</td><td class='num'>00:50 / 23:50</td></tr>\n<tr><td>World Cup Stadium (≈66,000)</td><td>World Cup Stadium, exit 1 · 10 min</td><td>Hongdae or Digital Media City station lockers; stadium lockers are limited</td><td class='num'>00:45 / 23:49</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Last trains are weekday / weekend values from the site's venue table; Gocheok varies by direction, and Inspire's 23:30 shuttle is the last one, to Terminal 2, where the Seoul-bound AREX leaves at 23:32. Jamsil Indoor Stadium has been closed since 21 Sep 2026.</p>\n{{FIGURE}}\n<p>Read the table as two columns: bag first, train second. If the bag has to be collected from a station in the wrong direction, the train time stops being the real departure time.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='why'>Why the arena locker is not the plan</h2>\n<p>A 15,000-seat arena and a bank of lockers are two very different sizes. However many the venue installs, the number of people who want one in the hour before the show is larger, and the queue forms outside the door where the staff cannot help it.</p>\n<p>The station has a structural advantage: it serves the whole day, not one show. Olympic Park's two stations carry the park's visitors, so a locker there is not competing with 15,000 people arriving at the same minute.</p>\n<p>Two practical details follow. Arrive <strong>early</strong> — the lockers are gone an hour before doors, not at doors. And use a bag that fits a standard locker: the small cabin bag, not the one you checked in at the airport.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='walk'>The walk that beats the queue</h2>\n<p>Gocheok is the easy one: <strong>Guil station, exit 2, three minutes</strong>. It is also where the crowd jams afterwards, so the alternative is a <strong>15-minute walk to Gaebong</strong> — and note that express trains skip Guil, which matters if you are coming in from the Seoul Station direction.</p>\n<p>KSPO DOME is a 10-minute walk from Olympic Park station, and the taxi rank after a sold-out show is the worst part of the evening — walking to the station or to Bangi-dong is faster than queueing.</p>\n<p>At the World Cup Stadium, one line serves 66,000 people. The taxi to Hongdae is about <strong>10,000 won and 15 minutes</strong>, which is often the difference between getting to bed and getting to the platform.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='jamsil'>Jamsil, and the mall that replaces it</h2>\n<p>Jamsil Indoor Stadium has been <strong>closed since 21 September 2026</strong>, so it is no longer a locker option for anything. Concerts promoted for \"Jamsil\" now mean another venue — check the ticket, not the habit.</p>\n<p>If you are in that area anyway, Lotte World Mall's paid lockers are a short walk from Jamsil station and a better standard than the station's, which fill early on show days. The station itself still runs Line 2 in both directions until 00:50 / 00:54 on weekdays and 23:50 / 23:54 at weekends.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='check'>Three numbers to check before you leave the hotel</h2>\n<p><strong>The last train in the direction you are going.</strong> Not the earliest one in the table: Gocheok's 23:07 and 00:27 are the same station in opposite directions.</p>\n<p><strong>The walk from the gate to the platform.</strong> Ten minutes on the way in is ten minutes with 15,000 people on the way out.</p>\n<p><strong>Whether the bag has to come back with you.</strong> A concert that ends at 22:00 gives you a 23:49 train at KSPO on a weekend, which is enough — unless the bag is at a station in the other direction.</p>\n</section>"
+  },
+  "es": {
+   "short": "Cinco recintos, una mochila",
+   "kicker": "Blog de K-TripKit · K-pop y espectáculos",
+   "h1": "Dónde dejas la mochila en un concierto en Seúl: cinco recintos, taquillas y caminata",
+   "lead": "Todos los recintos de Seúl tienen taquillas en algún sitio, pero no donde estás cuando acaba el concierto. La diferencia entre tres y diez minutos a pie, la estación que guarda las taquillas libres y el último tren que tienes que coger con la mochila en la mano.",
+   "title": "Taquillas en conciertos de Seúl: cinco recintos, la mochila y el último tren",
+   "headline": "Mejor la taquilla de la estación",
+   "description": "Dónde dejar la mochila en KSPO DOME, Gocheok, Inspire, Jamsil y el Estadio Mundialista: caminatas de 3 a 10 minutos, qué estaciones tienen taquillas y el último tren. Revisado el 17 dic 2026.",
+   "summary": [
+    "Las taquillas fiables están en la estación, no en el recinto: las del domo de Gocheok no son fiables, KSPO tiene en Olympic Park y Mongchontoseong, y el Estadio Mundialista te manda a Hongdae o DMC.",
+    "La caminata decide el plan: 3 minutos de la estación Guil a Gocheok, 8 desde Jamsil, 10 desde Olympic Park y el Mundialista, y 0 en Inspire, donde lo hace un autobús lanzadera.",
+    "Saca la mochila antes del bis: el último tren hacia Seúl sale de Guil entre las 23:07 y las 00:27 según dirección y día, y el AREX desde T2 sale a las 23:32."
+   ],
+   "keywords": [
+    "taquillas concierto seul",
+    "kspo dome taquilla",
+    "gocheok taquilla mochila",
+    "estadio mundialista concierto mochila",
+    "ultimo tren concierto seul"
+   ],
+   "cover_alt": "Ilustración cálida de una multitud frente a un estadio de Seúl por la noche, una viajera con mochila pequeña ante las taquillas de la estación, farolas y la cubierta iluminada del recinto, sin texto",
+   "figure": {
+    "unit": "min",
+    "bars": [
+     {
+      "label": "Inspire (lanzadera)",
+      "text": "0",
+      "value": 0.6,
+      "note": "lanzadera gratis desde Cargo Terminal"
+     },
+     {
+      "label": "Gocheok",
+      "text": "3",
+      "value": 3,
+      "note": "Guil, salida 2"
+     },
+     {
+      "label": "Jamsil",
+      "text": "8",
+      "value": 8,
+      "note": "Jamsil, salida 7"
+     },
+     {
+      "label": "KSPO DOME",
+      "text": "10",
+      "value": 10,
+      "note": "Olympic Park, salida 3"
+     },
+     {
+      "label": "Mundialista",
+      "text": "10",
+      "value": 10,
+      "note": "salida 1, línea 6",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "Minutos a pie desde la salida de la estación más cercana hasta el recinto, según la tabla de recintos del sitio (revisada el 8 dic 2026; en Inspire el trayecto es en lanzadera, por eso cuenta 0).",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "¿Hay taquillas dentro de KSPO DOME?",
+     "Pocas. Mejor la estación: Olympic Park y Mongchontoseong, ambas de camino al recinto, tienen taquillas. Llega en un tren temprano y guarda la mochila antes de que se forme la cola."
+    ],
+    [
+     "¿Se puede entrar con mochila a un concierto en Seúl?",
+     "Cada promotor fija el tamaño permitido, así que revisa el aviso de tu concierto. El límite práctico es el asiento: la mochila que no cabe debajo es la que conviene dejar."
+    ],
+    [
+     "¿Qué hago con la mochila en el Estadio Mundialista?",
+     "Usa las taquillas de Hongdae o Digital Media City de camino. Las del estadio son limitadas y, tras un concierto de 66.000 personas, el taxi a Hongdae (unos 10.000 wones, 15 minutos) suele ser más rápido que esperar la línea 6."
+    ],
+    [
+     "¿Está abierto el Jamsil Indoor Stadium?",
+     "Está cerrado desde el 21 de septiembre de 2026, así que una gira que dice Jamsil suele referirse a otro recinto. Para esa zona, Lotte World Mall tiene taquillas de pago a poca distancia de la estación de Jamsil."
+    ]
+   ],
+   "sources": [
+    [
+     "Seoul Metro — station facilities, lockers and last trains",
+     "https://www.seoulmetro.co.kr/"
+    ],
+    [
+     "Seoul Facilities Corporation — Olympic Park and KSPO DOME",
+     "https://www.sisul.or.kr/"
+    ],
+    [
+     "Incheon International Airport — lockers and storage at T1 and T2",
+     "https://www.airport.kr/"
+    ],
+    [
+     "Airport Railroad (AREX) — fares and timetable",
+     "https://www.airportrailroad.com/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>La respuesta corta: guarda la mochila en la estación</h2>\n<p>En un concierto en Seúl la pregunta de la taquilla es en realidad una pregunta sobre caminar. El recinto tiene unas pocas taquillas y una cola; la <strong>estación</strong> que te trajo tiene una batería de ellas y está de camino a casa. Si guardas la mochila a la ida, la salida la pasas andando, no esperando.</p>\n<p>Los números que lo deciden: la salida de estación más cercana está a <strong>3 minutos</strong> de Gocheok Sky Dome, <strong>8</strong> de Jamsil Indoor Stadium, <strong>10</strong> de KSPO DOME y del Estadio Mundialista, y <strong>0</strong> en Inspire Arena, donde el último tramo lo hace una lanzadera gratuita desde la estación Cargo Terminal del AREX.</p>\n<p>El segundo número es el último tren. Una mochila olvidada en la estación equivocada convierte un tren de las 23:49 en un taxi de 70.000 wones.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>Cinco recintos, cinco respuestas</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Mochilas y taquillas en los recintos de conciertos de Seúl, según la tabla del sitio (revisada el 8 dic 2026)</caption>\n<thead><tr><th scope='col'>Recinto</th><th scope='col'>Estación y caminata</th><th scope='col'>Dónde están las taquillas</th><th scope='col' class='num'>Último tren</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME (≈15.000)</td><td>Olympic Park, salida 3 · 10 min</td><td>Estaciones Olympic Park y Mongchontoseong; pocas en el recinto</td><td class='num'>00:38 / 23:49</td></tr>\n<tr><td>Gocheok Sky Dome (≈17.000)</td><td>Guil, salida 2 · 3 min</td><td>Guil, Gaebong y Guro; las del domo no son fiables</td><td class='num'>23:07–00:27 / 23:10–00:19</td></tr>\n<tr><td>Inspire Arena (≈15.000)</td><td>Cargo Terminal del AREX · lanzadera</td><td>Taquillas de monedas en Incheon T1 y T2; en el recinto dependen del evento</td><td class='num'>lanzadera 23:30 a T2</td></tr>\n<tr><td>Jamsil Indoor Stadium (≈11.000)</td><td>Jamsil, salida 7 · 8 min</td><td>Las de la estación de Jamsil se llenan pronto; Lotte World Mall tiene de pago</td><td class='num'>00:50 / 23:50</td></tr>\n<tr><td>Estadio Mundialista (≈66.000)</td><td>World Cup Stadium, salida 1 · 10 min</td><td>Taquillas de Hongdae o Digital Media City; las del estadio son limitadas</td><td class='num'>00:45 / 23:49</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Los últimos trenes son valores de día laborable / fin de semana de la tabla del sitio; en Gocheok dependen de la dirección y la lanzadera de Inspire de las 23:30 es la última, a la Terminal 2, donde el AREX hacia Seúl sale a las 23:32. El Jamsil Indoor Stadium está cerrado desde el 21 de septiembre de 2026.</p>\n{{FIGURE}}\n<p>Lee la tabla en dos columnas: primero la mochila, después el tren. Si hay que recogerla en una estación en dirección contraria, la hora del tren deja de ser la hora real de salida.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='why'>Por qué la taquilla del recinto no es el plan</h2>\n<p>Un recinto de 15.000 plazas y una batería de taquillas son dos tamaños muy distintos. Por muchas que instale el recinto, la gente que quiere una en la hora previa es más, y la cola se forma en la puerta, donde el personal no puede hacer nada.</p>\n<p>La estación tiene una ventaja estructural: sirve a todo el día, no a un concierto. Las dos estaciones de Olympic Park atienden al parque, así que una taquilla allí no compite con 15.000 personas que llegan en el mismo minuto.</p>\n<p>Dos detalles prácticos: llega <strong>temprano</strong>, porque las taquillas se agotan una hora antes de abrir puertas, no al abrir; y lleva una mochila que quepa en una taquilla estándar, la de cabina pequeña, no la que facturaste en el aeropuerto.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='walk'>La caminata que gana a la cola</h2>\n<p>Gocheok es el fácil: <strong>estación Guil, salida 2, tres minutos</strong>. También es donde se atasca la gente al salir, así que la alternativa es <strong>caminar 15 minutos hasta Gaebong</strong>; ojo, los trenes expresos no paran en Guil, algo que importa si vienes desde la estación de Seúl.</p>\n<p>KSPO DOME está a 10 minutos a pie de Olympic Park, y la parada de taxis tras un lleno es la peor parte de la noche: caminar a la estación o a Bangi-dong es más rápido que esperar.</p>\n<p>En el Estadio Mundialista, una sola línea sirve a 66.000 personas. El taxi a Hongdae cuesta unos <strong>10.000 wones y 15 minutos</strong>, y suele ser la diferencia entre llegar a la cama y llegar al andén.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='jamsil'>Jamsil y el centro comercial que lo sustituye</h2>\n<p>El Jamsil Indoor Stadium está <strong>cerrado desde el 21 de septiembre de 2026</strong>, así que ya no es una opción de taquilla. Los conciertos anunciados como «Jamsil» ahora son en otro recinto: mira la entrada, no la costumbre.</p>\n<p>Si estás por esa zona, las taquillas de pago de Lotte World Mall están a poca distancia de la estación de Jamsil y son mejores que las de la estación, que se llenan pronto en día de concierto. La línea 2 sigue saliendo en ambos sentidos hasta las 00:50 / 00:54 entre semana y 23:50 / 23:54 el fin de semana.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='check'>Tres números que revisar antes de salir del hotel</h2>\n<p><strong>El último tren en tu dirección.</strong> No el primero de la tabla: en Gocheok, 23:07 y 00:27 son la misma estación en sentidos opuestos.</p>\n<p><strong>La caminata de la puerta al andén.</strong> Diez minutos a la ida son diez minutos con 15.000 personas a la vuelta.</p>\n<p><strong>Si la mochila tiene que volver contigo.</strong> Un concierto que acaba a las 22:00 te deja un tren de las 23:49 en KSPO un fin de semana, suficiente — salvo que la mochila esté en una estación en la dirección contraria.</p>\n</section>"
+  },
+  "id": {
+   "short": "Lima tempat, satu tas",
+   "kicker": "Blog K-TripKit · K-pop & pertunjukan",
+   "h1": "Ke mana tas Anda di konser Seoul: lima venue, loker, dan jalan kakinya",
+   "lead": "Setiap venue di Seoul punya loker di suatu tempat — tapi bukan di tempat Anda berdiri saat konser selesai. Beda antara jalan tiga menit dan sepuluh menit, stasiun mana yang menyimpan loker cadangan, dan kereta terakhir yang harus Anda kejar dengan tas di tangan.",
+   "title": "Loker konser di Seoul: lima venue, tas, dan kereta terakhir",
+   "headline": "Loker stasiun mengalahkan loker arena",
+   "description": "Ke mana tas di KSPO DOME, Gocheok, Inspire, Jamsil, dan Stadion World Cup: jalan kaki 3–10 menit, stasiun mana yang punya loker, dan kereta terakhir setelah konser. Diperiksa 17 Des 2026.",
+   "summary": [
+    "Loker yang bisa diandalkan ada di stasiun, bukan di arena: loker kubah Gocheok disebut tidak andal, KSPO punya di Olympic Park dan Mongchontoseong, Stadion World Cup mengarahkan Anda ke Hongdae atau DMC.",
+    "Jarak jalan kaki menentukan rencana: 3 menit dari stasiun Guil ke Gocheok, 8 dari Jamsil, 10 dari Olympic Park dan Stadion World Cup — dan 0 di Inspire, karena ada shuttle.",
+    "Ambil tas sebelum encore habis: kereta terakhir ke Seoul dari Guil berangkat antara 23:07 dan 00:27 tergantung arah dan hari, dan AREX dari T2 berangkat 23:32."
+   ],
+   "keywords": [
+    "loker konser seul",
+    "loker kspo dome",
+    "loker gocheok bawa tas",
+    "tas konser stadion world cup",
+    "kereta terakhir konser seul"
+   ],
+   "cover_alt": "Ilustrasi hangat kerumunan konser di depan stadion Seoul pada malam hari, seorang pelancong dengan ransel kecil di depan deretan loker stasiun, lampu jalan dan atap arena bercahaya, tanpa teks",
+   "figure": {
+    "unit": "min",
+    "bars": [
+     {
+      "label": "Inspire (shuttle)",
+      "text": "0",
+      "value": 0.6,
+      "note": "shuttle gratis dari Cargo Terminal"
+     },
+     {
+      "label": "Gocheok",
+      "text": "3",
+      "value": 3,
+      "note": "Guil pintu 2"
+     },
+     {
+      "label": "Jamsil",
+      "text": "8",
+      "value": 8,
+      "note": "Jamsil pintu 7"
+     },
+     {
+      "label": "KSPO DOME",
+      "text": "10",
+      "value": 10,
+      "note": "Olympic Park pintu 3"
+     },
+     {
+      "label": "World Cup",
+      "text": "10",
+      "value": 10,
+      "note": "pintu 1, jalur 6",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "Menit berjalan kaki dari pintu stasiun terdekat ke venue, dari tabel venue situs (diperiksa 8 Des 2026; Inspire memakai shuttle, jadi dihitung 0).",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Apakah ada loker di dalam KSPO DOME?",
+     "Terbatas. Stasiun lebih baik: Olympic Park dan Mongchontoseong, keduanya di jalan menuju arena, punya loker. Datang dengan kereta lebih awal dan simpan tas sebelum antrean terbentuk."
+    ],
+    [
+     "Bolehkah membawa tas ke konser di Seoul?",
+     "Promotor menetapkan aturannya sendiri soal ukuran tas, jadi periksa pengumuman konser Anda. Batas praktisnya kursi: tas yang tidak muat di bawahnya adalah yang sebaiknya ditinggal."
+    ],
+    [
+     "Bagaimana dengan tas di Stadion World Cup?",
+     "Pakai loker stasiun Hongdae atau Digital Media City saat menuju ke sana. Loker stadion terbatas, dan setelah konser 66.000 kursi, taksi ke Hongdae (sekitar 10.000 won, 15 menit) sering lebih cepat daripada menunggu jalur 6."
+    ],
+    [
+     "Apakah Jamsil Indoor Stadium buka?",
+     "Tutup sejak 21 September 2026, jadi tur yang menyebut Jamsil kini biasanya memakai venue lain. Untuk kawasan itu, Lotte World Mall punya loker berbayar tak jauh dari stasiun Jamsil."
+    ]
+   ],
+   "sources": [
+    [
+     "Seoul Metro — station facilities, lockers and last trains",
+     "https://www.seoulmetro.co.kr/"
+    ],
+    [
+     "Seoul Facilities Corporation — Olympic Park and KSPO DOME",
+     "https://www.sisul.or.kr/"
+    ],
+    [
+     "Incheon International Airport — lockers and storage at T1 and T2",
+     "https://www.airport.kr/"
+    ],
+    [
+     "Airport Railroad (AREX) — fares and timetable",
+     "https://www.airportrailroad.com/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>Jawaban singkat: simpan tas di stasiun</h2>\n<p>Di konser Seoul, pertanyaan loker sebenarnya pertanyaan jalan kaki. Arena punya sedikit loker dan antrean; <strong>stasiun</strong> yang membawa Anda ke sana punya deretan loker dan ada di jalan pulang. Kalau tas disimpan saat berangkat, waktu keluar Anda pakai untuk berjalan, bukan berdiri.</p>\n<p>Angka penentunya: pintu stasiun terdekat <strong>3 menit</strong> dari Gocheok Sky Dome, <strong>8</strong> dari Jamsil Indoor Stadium, <strong>10</strong> dari KSPO DOME dan Stadion World Cup — dan <strong>0</strong> di Inspire Arena, karena shuttle gratis dari AREX Cargo Terminal mengambil bagian terakhir.</p>\n<p>Angka kedua adalah kereta terakhir. Tas yang tertinggal di stasiun yang salah mengubah kereta 23:49 menjadi taksi 70.000 won.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>Lima venue, lima jawaban</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Tas dan loker di venue konser Seoul menurut tabel venue situs (diperiksa 8 Des 2026)</caption>\n<thead><tr><th scope='col'>Venue</th><th scope='col'>Stasiun dan jalan kaki</th><th scope='col'>Di mana lokernya</th><th scope='col' class='num'>Kereta terakhir</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME (≈15.000)</td><td>Olympic Park, pintu 3 · 10 mnt</td><td>Stasiun Olympic Park dan Mongchontoseong; di arena terbatas</td><td class='num'>00:38 / 23:49</td></tr>\n<tr><td>Gocheok Sky Dome (≈17.000)</td><td>Guil, pintu 2 · 3 mnt</td><td>Guil, Gaebong, dan Guro; loker kubah tidak andal</td><td class='num'>23:07–00:27 / 23:10–00:19</td></tr>\n<tr><td>Inspire Arena (≈15.000)</td><td>AREX Cargo Terminal · shuttle</td><td>Loker koin di Incheon T1 dan T2; loker arena tergantung acara</td><td class='num'>shuttle 23:30 ke T2</td></tr>\n<tr><td>Jamsil Indoor Stadium (≈11.000)</td><td>Jamsil, pintu 7 · 8 mnt</td><td>Loker stasiun Jamsil cepat penuh; Lotte World Mall berbayar</td><td class='num'>00:50 / 23:50</td></tr>\n<tr><td>Stadion World Cup (≈66.000)</td><td>World Cup Stadium, pintu 1 · 10 mnt</td><td>Loker Hongdae atau Digital Media City; loker stadion terbatas</td><td class='num'>00:45 / 23:49</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Kereta terakhir adalah nilai hari kerja / akhir pekan dari tabel venue situs; Gocheok tergantung arah, dan shuttle Inspire 23:30 adalah yang terakhir, ke Terminal 2, tempat AREX ke Seoul berangkat 23:32. Jamsil Indoor Stadium tutup sejak 21 Sep 2026.</p>\n{{FIGURE}}\n<p>Baca tabel sebagai dua kolom: tas dulu, kereta kemudian. Kalau tas harus diambil di stasiun arah sebaliknya, jam kereta bukan lagi jam keberangkatan yang sebenarnya.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='why'>Kenapa loker arena bukan rencananya</h2>\n<p>Arena 15.000 kursi dan sederet loker adalah dua ukuran yang sangat berbeda. Berapa pun yang dipasang venue, orang yang menginginkannya di satu jam terakhir lebih banyak, dan antrean terbentuk di pintu, tempat petugas tidak bisa membantu.</p>\n<p>Stasiun punya keunggulan struktural: melayani sepanjang hari, bukan satu acara. Dua stasiun Olympic Park melayani pengunjung taman, jadi loker di sana tidak bersaing dengan 15.000 orang yang datang pada menit yang sama.</p>\n<p>Dua hal praktis: datang <strong>lebih awal</strong>, karena loker habis satu jam sebelum pintu dibuka; dan pakai tas yang muat di loker standar — kabin kecil, bukan koper yang Anda masukkan bagasi pesawat.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='walk'>Jalan kaki yang mengalahkan antrean</h2>\n<p>Gocheok paling mudah: <strong>stasiun Guil, pintu 2, tiga menit</strong>. Di situ juga kerumunan macet setelah acara, jadi alternatifnya <strong>jalan 15 menit ke Gaebong</strong>; ingat kereta ekspres melewati Guil, penting kalau Anda datang dari arah Stasiun Seoul.</p>\n<p>KSPO DOME berjarak 10 menit jalan dari stasiun Olympic Park, dan tempat taksi setelah acara penuh adalah bagian terburuk malam itu — berjalan ke stasiun atau ke Bangi-dong lebih cepat daripada mengantre.</p>\n<p>Di Stadion World Cup, satu jalur melayani 66.000 orang. Taksi ke Hongdae sekitar <strong>10.000 won dan 15 menit</strong>, sering menjadi beda antara sampai ke kasur dan sampai ke peron.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='jamsil'>Jamsil, dan mal yang menggantikannya</h2>\n<p>Jamsil Indoor Stadium <strong>tutup sejak 21 September 2026</strong>, jadi bukan lagi pilihan loker. Konser yang dipromosikan sebagai \"Jamsil\" sekarang berarti venue lain — periksa tiketnya, bukan kebiasaan.</p>\n<p>Kalau Anda tetap di kawasan itu, loker berbayar Lotte World Mall dekat dari stasiun Jamsil dan lebih baik daripada loker stasiun yang cepat penuh pada hari acara. Jalur 2 tetap berjalan dua arah sampai 00:50 / 00:54 pada hari kerja dan 23:50 / 23:54 akhir pekan.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='check'>Tiga angka yang dicek sebelum keluar dari hotel</h2>\n<p><strong>Kereta terakhir ke arah Anda.</strong> Bukan yang paling awal di tabel: 23:07 dan 00:27 di Gocheok adalah stasiun yang sama dengan arah berlawanan.</p>\n<p><strong>Jalan dari pintu ke peron.</strong> Sepuluh menit saat masuk berarti sepuluh menit bersama 15.000 orang saat keluar.</p>\n<p><strong>Apakah tas harus pulang bersama Anda.</strong> Konser yang selesai 22:00 memberi Anda kereta 23:49 di KSPO pada akhir pekan, cukup — kecuali tas ada di stasiun arah sebaliknya.</p>\n</section>"
+  },
+  "ja": {
+   "short": "5つの会場、1つのバッグ",
+   "kicker": "K-TripKitブログ · K-POP・公演",
+   "h1": "ソウルの公演でバッグをどこに置くか：5会場のロッカーと徒歩分数",
+   "lead": "ソウルの会場にはどこかにロッカーがありますが、公演が終わったときに立っている場所にはありません。徒歩3分と10分の差、予備のロッカーがある駅、そしてバッグを持ったまま乗るべき終電。",
+   "title": "ソウル公演のロッカー：5会場、バッグ、終電",
+   "headline": "会場より駅のロッカー",
+   "description": "KSPO DOME・高尺・Inspire・蚕室・ワールドカップ競技場でバッグをどこに置くか。徒歩3〜10分、ロッカーのある駅、公演後の終電。2026年12月17日確認。",
+   "summary": [
+    "確実なのは会場ではなく駅のロッカーです。高尺ドームのロッカーは頼りにならず、KSPOはオリンピック公園と夢村土城駅、ワールドカップ競技場は弘大かデジタルメディアシティを案内します。",
+    "決め手は徒歩分数です。九一站から高尺まで3分、蚕室駅から8分、オリンピック公園とワールドカップ競技場の出口から10分、Inspireはシャトルなので0分。",
+    "アンコールが終わる前にバッグを出してください。九一站発のソウル方面終電は方向と曜日で23:07〜00:27、T2発のAREXは23:32です。"
+   ],
+   "keywords": [
+    "ソウル 公演 ロッカー",
+    "KSPO DOME ロッカー",
+    "高尺ドーム 荷物",
+    "ワールドカップ競技場 公演 荷物",
+    "ソウル 公演 終電"
+   ],
+   "cover_alt": "夜のソウルのスタジアム前の観客と、駅のロッカー前に立つ小さなバックパックの旅行者を描いた温かいイラスト。街灯と光る会場の屋根、文字なし",
+   "figure": {
+    "unit": "min",
+    "bars": [
+     {
+      "label": "Inspire（シャトル）",
+      "text": "0",
+      "value": 0.6,
+      "note": "貨物ターミナル駅から無料シャトル"
+     },
+     {
+      "label": "高尺",
+      "text": "3",
+      "value": 3,
+      "note": "九一站2番出口"
+     },
+     {
+      "label": "蚕室",
+      "text": "8",
+      "value": 8,
+      "note": "蚕室駅7番出口"
+     },
+     {
+      "label": "KSPO DOME",
+      "text": "10",
+      "value": 10,
+      "note": "オリンピック公園駅3番出口"
+     },
+     {
+      "label": "W杯競技場",
+      "text": "10",
+      "value": 10,
+      "note": "1番出口・6号線",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "最寄り駅の出口から会場までの徒歩分数（当サイトの会場表、2026年12月8日確認。Inspireはシャトルのため0分として表示）。",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "KSPO DOMEの中にロッカーはありますか？",
+     "数が限られます。駅のほうが確実です。会場へ向かう途中のオリンピック公園駅と夢村土城駅にロッカーがあります。早めの列車で着いて、列ができる前に預けましょう。"
+    ],
+    [
+     "ソウルの公演にバッグを持って入れますか？",
+     "バッグの大きさは主催者が決めるので、自分の公演の案内を確認してください。実務上の限度は座席です。下に入らないバッグが預けるべきものです。"
+    ],
+    [
+     "ワールドカップ競技場ではバッグをどうしますか？",
+     "行きに弘大駅かデジタルメディアシティ駅のロッカーを使ってください。競技場のロッカーは少なく、66,000席の公演後は弘大までのタクシー（約10,000ウォン・15分）のほうが6号線を待つより速いことが多いです。"
+    ],
+    [
+     "蚕室室内体育館は開いていますか？",
+     "2026年9月21日から閉館しているため、「蚕室」と書かれたツアーは今は別の会場を指します。その界隈なら蚕室駅から徒歩すぐのロッテワールドモールに有料ロッカーがあります。"
+    ]
+   ],
+   "sources": [
+    [
+     "Seoul Metro — station facilities, lockers and last trains",
+     "https://www.seoulmetro.co.kr/"
+    ],
+    [
+     "Seoul Facilities Corporation — Olympic Park and KSPO DOME",
+     "https://www.sisul.or.kr/"
+    ],
+    [
+     "Incheon International Airport — lockers and storage at T1 and T2",
+     "https://www.airport.kr/"
+    ],
+    [
+     "Airport Railroad (AREX) — fares and timetable",
+     "https://www.airportrailroad.com/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>結論：駅でバッグを預ける</h2>\n<p>ソウルの公演でロッカーの話は、実は「歩く距離」の話です。会場のロッカーは数が少なく列ができますが、そこまで連れてきた<strong>駅</strong>にはロッカーがまとまってあり、帰り道にあります。行きに預ければ、帰りは立つのではなく歩けます。</p>\n<p>決め手の数字は、最寄り駅の出口から高尺スカイドームまで<strong>3分</strong>、蚕室室内体育館まで<strong>8分</strong>、KSPO DOMEとワールドカップ競技場まで<strong>10分</strong>、InspireアリーナはAREX貨物ターミナル駅からの無料シャトルで<strong>0分</strong>です。</p>\n<p>次の数字は終電です。違う駅に預けたバッグは、23:49の列車を70,000ウォンのタクシーに変えてしまいます。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>5会場、5つの答え</h2>\n<div class='table-wrap'><table class='data'>\n<caption>ソウルの公演会場のバッグとロッカー（当サイトの会場表、2026年12月8日確認）</caption>\n<thead><tr><th scope='col'>会場</th><th scope='col'>駅と徒歩</th><th scope='col'>ロッカーの場所</th><th scope='col' class='num'>終電</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME（約15,000）</td><td>オリンピック公園駅3番出口 · 10分</td><td>オリンピック公園駅・夢村土城駅。会場内は少ない</td><td class='num'>00:38 / 23:49</td></tr>\n<tr><td>高尺スカイドーム（約17,000）</td><td>九一站2番出口 · 3分</td><td>九一站・梧柳洞駅・九老駅。ドーム内は頼りにならない</td><td class='num'>23:07–00:27 / 23:10–00:19</td></tr>\n<tr><td>Inspireアリーナ（約15,000）</td><td>AREX貨物ターミナル駅 · シャトル</td><td>仁川空港T1・T2のコインロッカー。会場内は公演による</td><td class='num'>23:30のシャトルでT2へ</td></tr>\n<tr><td>蚕室室内体育館（約11,000）</td><td>蚕室駅7番出口 · 8分</td><td>蚕室駅は早く埋まる。ロッテワールドモールは有料</td><td class='num'>00:50 / 23:50</td></tr>\n<tr><td>ワールドカップ競技場（約66,000）</td><td>ワールドカップ競技場駅1番出口 · 10分</td><td>弘大駅かデジタルメディアシティ駅。競技場内は少ない</td><td class='num'>00:45 / 23:49</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>終電は平日／週末の値（当サイトの会場表）。高尺は方向で異なり、Inspireの23:30シャトルが最終で行き先は第2ターミナル、ソウル方面AREXは23:32発です。蚕室室内体育館は2026年9月21日から閉館。</p>\n{{FIGURE}}\n<p>表は2列で読みます。まずバッグ、次に列車。逆向きの駅にバッグを取りに行くなら、列車の時刻は本当の出発時刻ではなくなります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='why'>会場のロッカーが計画にならない理由</h2>\n<p>15,000席のアリーナとロッカーの列は、まったく違う大きさです。会場がいくつ設置しても、開演1時間前に欲しがる人のほうが多く、列はスタッフが動かせない場所にできます。</p>\n<p>駅には構造上の利点があります。1つの公演ではなく一日中を相手にしていることです。オリンピック公園の2駅は公園の来訪者を抱えているので、そこのロッカーは同じ1分に押し寄せる15,000人と競いません。</p>\n<p>実務は2つ。<strong>早めに着く</strong>こと（ロッカーは開場1時間前に消えます）、そして標準ロッカーに入るバッグで行くこと（預け荷物のスーツケースではなく、小さめの機内持ち込みサイズ）。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='walk'>列に勝つ徒歩</h2>\n<p>高尺は簡単です。<strong>九一站2番出口から3分</strong>。終演後はここが詰まるので、代わりに<strong>梧柳洞駅まで15分歩く</strong>手があります。急行が九一駅を通過することにも注意（ソウル駅方面から来る場合に関係します）。</p>\n<p>KSPO DOMEはオリンピック公園駅から徒歩10分。満員公演後のタクシー乗り場がその夜の最悪ポイントで、駅や盤浦洞方面へ歩くほうが待つより速いです。</p>\n<p>ワールドカップ競技場は1路線で66,000人を運びます。弘大までのタクシーは<strong>約10,000ウォン・15分</strong>で、ベッドに着くかホームに着くかの差になることが多いです。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='jamsil'>蚕室と、それを置き換えるモール</h2>\n<p>蚕室室内体育館は<strong>2026年9月21日から閉館</strong>しているため、もうロッカーの選択肢ではありません。「蚕室」と宣伝された公演は今は別の会場です。習慣ではなくチケットを確認してください。</p>\n<p>その界隈にいるなら、蚕室駅から徒歩すぐのロッテワールドモールの有料ロッカーが、公演の日に早く埋まる駅のロッカーより快適です。2号線は平日00:50 / 00:54、週末23:50 / 23:54まで両方向とも走っています。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='check'>ホテルを出る前に確認する3つの数字</h2>\n<p><strong>自分が行く方向の終電。</strong>表の一番早い値ではなく、高尺の23:07と00:27は同じ駅の逆方向です。</p>\n<p><strong>出口からホームまでの徒歩。</strong>行きの10分は、帰りは15,000人と一緒の10分になります。</p>\n<p><strong>バッグを一緒に持ち帰る必要があるか。</strong>22:00終演ならKSPOは週末23:49の列車で足ります。ただしバッグが逆向きの駅にある場合は別です。</p>\n</section>"
+  },
+  "zh-tw": {
+   "short": "五個場館，一個背包",
+   "kicker": "K-TripKit 部落格 · K-POP 與演出",
+   "h1": "首爾看演出，背包放哪裡：五個場館的置物櫃與步行分鐘",
+   "lead": "首爾每個場館都有置物櫃，但不在你散場時站的位置。三分鐘與十分鐘步行的差別、哪個車站有備用櫃位，以及你必須提著背包趕上的末班車。",
+   "title": "首爾演出置物櫃：五個場館、背包與末班車",
+   "headline": "車站置物櫃勝過場館置物櫃",
+   "description": "KSPO DOME、高尺、Inspire、蠶室與世界盃競技場的背包放哪裡：步行 3 到 10 分鐘、哪些車站有置物櫃、散場後的末班車。2026 年 12 月 17 日確認。",
+   "summary": [
+    "可靠的置物櫃在車站，不在場館：高尺巨蛋的櫃位不可靠，KSPO 在奧林匹克公園與夢村土城站，世界盃競技場則建議弘大或數碼媒體城站。",
+    "步行時間決定計畫：九一站到高尺 3 分鐘、蠶室站 8 分鐘、奧林匹克公園與世界盃競技場出口 10 分鐘，Inspire 因為有接駁車算 0 分鐘。",
+    "安可結束前就把背包拿出來：九一站往首爾方向的末班車依方向與星期在 23:07 到 00:27 之間，T2 出發的 AREX 是 23:32。"
+   ],
+   "keywords": [
+    "首爾 演出 置物櫃",
+    "KSPO DOME 置物櫃",
+    "高尺巨蛋 行李",
+    "世界盃競技場 演出 背包",
+    "首爾 演出 末班車"
+   ],
+   "cover_alt": "溫暖的插畫：首爾體育場外夜間的人潮，一名帶著小背包的旅人站在車站置物櫃前，路燈與發光的場館屋頂，無文字",
+   "figure": {
+    "unit": "min",
+    "bars": [
+     {
+      "label": "Inspire（接駁）",
+      "text": "0",
+      "value": 0.6,
+      "note": "貨運站免費接駁車"
+     },
+     {
+      "label": "高尺",
+      "text": "3",
+      "value": 3,
+      "note": "九一站 2 號出口"
+     },
+     {
+      "label": "蠶室",
+      "text": "8",
+      "value": 8,
+      "note": "蠶室站 7 號出口"
+     },
+     {
+      "label": "KSPO DOME",
+      "text": "10",
+      "value": 10,
+      "note": "奧林匹克公園站 3 號出口"
+     },
+     {
+      "label": "世界盃",
+      "text": "10",
+      "value": 10,
+      "note": "1 號出口、6 號線",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "從最近車站出口走到場館的步行分鐘，取自本站場館表（2026 年 12 月 8 日確認；Inspire 為接駁車，故計 0 分鐘）。",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "KSPO DOME 裡面有置物櫃嗎？",
+     "數量有限。車站更可靠：前往場館路上的奧林匹克公園站與夢村土城站都有置物櫃。搭早一點的車到，趁排隊前先寄放。"
+    ],
+    [
+     "首爾演出可以背背包進場嗎？",
+     "背包尺寸由主辦單位各自規定，請看你自己那場的公告。實務上的極限是座位：塞不進座位底下的背包，就是該寄放的那個。"
+    ],
+    [
+     "世界盃競技場的背包怎麼辦？",
+     "去程使用弘大站或數碼媒體城站的置物櫃。競技場本身櫃位有限，而 66,000 席散場後，計程車到弘大（約 10,000 韓元、15 分鐘）往往比等 6 號線更快。"
+    ],
+    [
+     "蠶室室內體育館還開著嗎？",
+     "自 2026 年 9 月 21 日起閉館，所以現在寫「蠶室」的行程通常指別的場館。若在那附近，蠶室站步行不遠的樂天世界購物中心有付費置物櫃。"
+    ]
+   ],
+   "sources": [
+    [
+     "Seoul Metro — station facilities, lockers and last trains",
+     "https://www.seoulmetro.co.kr/"
+    ],
+    [
+     "Seoul Facilities Corporation — Olympic Park and KSPO DOME",
+     "https://www.sisul.or.kr/"
+    ],
+    [
+     "Incheon International Airport — lockers and storage at T1 and T2",
+     "https://www.airport.kr/"
+    ],
+    [
+     "Airport Railroad (AREX) — fares and timetable",
+     "https://www.airportrailroad.com/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>結論：把背包寄在車站</h2>\n<p>在首爾看演出，置物櫃的問題其實是步行的問題。場館的櫃位不多還要排隊；載你來的<strong>車站</strong>有一整排，而且就在回家的路上。去程寄放，散場時你是在走路，不是在站著等。</p>\n<p>決定性的數字：最近的車站出口到高尺天空巨蛋<strong>3 分鐘</strong>、蠶室室內體育館<strong>8 分鐘</strong>、KSPO DOME 與世界盃競技場<strong>10 分鐘</strong>，而 Inspire 體育館是<strong>0 分鐘</strong>，因為最後一段由 AREX 貨運站出發的免費接駁車負責。</p>\n<p>第二個數字是末班車。背包放在反方向的車站，會把 23:49 的車變成 70,000 韓元的計程車。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>五個場館，五個答案</h2>\n<div class='table-wrap'><table class='data'>\n<caption>首爾演出場館的背包與置物櫃，取自本站場館表（2026 年 12 月 8 日確認）</caption>\n<thead><tr><th scope='col'>場館</th><th scope='col'>車站與步行</th><th scope='col'>置物櫃在哪</th><th scope='col' class='num'>末班車</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME（約 15,000）</td><td>奧林匹克公園站 3 號出口 · 10 分</td><td>奧林匹克公園站與夢村土城站；場館內有限</td><td class='num'>00:38 / 23:49</td></tr>\n<tr><td>高尺天空巨蛋（約 17,000）</td><td>九一站 2 號出口 · 3 分</td><td>九一站、梧柳洞站、九老站；巨蛋內不可靠</td><td class='num'>23:07–00:27 / 23:10–00:19</td></tr>\n<tr><td>Inspire 體育館（約 15,000）</td><td>AREX 貨運站 · 接駁車</td><td>仁川機場 T1、T2 的投幣置物櫃；場館內依活動而定</td><td class='num'>23:30 接駁車到 T2</td></tr>\n<tr><td>蠶室室內體育館（約 11,000）</td><td>蠶室站 7 號出口 · 8 分</td><td>蠶室站櫃位早滿；樂天世界購物中心有付費櫃</td><td class='num'>00:50 / 23:50</td></tr>\n<tr><td>世界盃競技場（約 66,000）</td><td>世界盃競技場站 1 號出口 · 10 分</td><td>弘大站或數碼媒體城站；競技場內有限</td><td class='num'>00:45 / 23:49</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>末班車為平日／週末值（本站場館表）。高尺依方向不同；Inspire 的 23:30 接駁車是最後一班，開往第 2 航廈，往首爾的 AREX 在 23:32 發車。蠶室室內體育館自 2026 年 9 月 21 日起閉館。</p>\n{{FIGURE}}\n<p>表格分兩欄讀：先背包，再列車。如果背包得去反方向的車站拿，列車時間就不再是真實的出發時間。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='why'>為什麼場館置物櫃不能當計畫</h2>\n<p>15,000 席的場館和一排置物櫃，是完全不同的量級。不管場館裝了多少，開演前一小時想用的人更多，隊伍就排在門口，工作人員也幫不上。</p>\n<p>車站有結構上的優勢：它服務一整天，不只一場演出。奧林匹克公園的兩站要應付整個公園的訪客，那裡的櫃位不必和同一分鐘抵達的 15,000 人競爭。</p>\n<p>兩個實務重點：<strong>早點到</strong>，櫃位是在開場一小時前就沒了，不是開場時；以及帶能放進標準櫃的背包——小登機箱尺寸，不是你在機場託運的那個。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='walk'>走得比排隊快的那一段</h2>\n<p>高尺最簡單：<strong>九一站 2 號出口，三分鐘</strong>。但也正是散場最塞的地方，替代方案是<strong>走 15 分鐘到梧柳洞站</strong>；另外要注意急行列車不停九一站，從首爾站方向來的話差別很大。</p>\n<p>KSPO DOME 從奧林匹克公園站步行 10 分鐘，滿場演出後的計程車排班是那晚最糟的一段：走到車站或往盤浦洞走，都比排隊快。</p>\n<p>世界盃競技場只有一條線服務 66,000 人。計程車到弘大約 <strong>10,000 韓元、15 分鐘</strong>，往往就是回到床上或回到月台的差別。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='jamsil'>蠶室，以及取代它的購物中心</h2>\n<p>蠶室室內體育館<strong>自 2026 年 9 月 21 日起閉館</strong>，所以已經不是置物選項。現在標「蠶室」的演出通常指別的場館：看票，不要看習慣。</p>\n<p>如果你正好在那附近，蠶室站步行不遠的樂天世界購物中心有付費置物櫃，品質比演出日早早客滿的車站櫃位好。2 號線兩個方向仍行駛到平日 00:50 / 00:54、週末 23:50 / 23:54。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='check'>離開飯店前要確認的三個數字</h2>\n<p><strong>你要去的那個方向的末班車。</strong>不是表上最早的那個：高尺的 23:07 與 00:27 是同一個站的相反方向。</p>\n<p><strong>從出口走到月台的時間。</strong>去程的十分鐘，回程是跟 15,000 人一起的十分鐘。</p>\n<p><strong>背包是否一定要跟你回家。</strong>22:00 結束的演出，週末在 KSPO 還有 23:49 的車，夠用——除非背包在反方向的車站。</p>\n</section>"
+  },
+  "zh-cn": {
+   "short": "五个场馆，一个背包",
+   "kicker": "K-TripKit 博客 · K-POP 与演出",
+   "h1": "首尔看演出，背包放哪里：五个场馆的储物柜与步行分钟",
+   "lead": "首尔每个场馆都有储物柜，但不在你散场时站的位置。三分钟与十分钟步行的差别、哪个车站有备用柜位，以及你必须提着背包赶上的末班车。",
+   "title": "首尔演出储物柜：五个场馆、背包与末班车",
+   "headline": "车站储物柜胜过场馆储物柜",
+   "description": "KSPO DOME、高尺、Inspire、蚕室与世界杯竞技场的背包放哪里：步行 3 到 10 分钟、哪些车站有储物柜、散场后的末班车。2026 年 12 月 17 日确认。",
+   "summary": [
+    "可靠的储物柜在车站，不在场馆：高尺巨蛋的柜位不可靠，KSPO 在奥林匹克公园与梦村土城站，世界杯竞技场则建议弘大或数码媒体城站。",
+    "步行时间决定计划：九一站到高尺 3 分钟、蚕室站 8 分钟、奥林匹克公园与世界杯竞技场出口 10 分钟，Inspire 因为有接驳车算 0 分钟。",
+    "安可结束前就把背包拿出来：九一站往首尔方向的末班车按方向与星期在 23:07 到 00:27 之间，T2 出发的 AREX 是 23:32。"
+   ],
+   "keywords": [
+    "首尔 演出 储物柜",
+    "KSPO DOME 储物柜",
+    "高尺巨蛋 行李",
+    "世界杯竞技场 演出 背包",
+    "首尔 演出 末班车"
+   ],
+   "cover_alt": "温暖的插画：首尔体育场外夜间的人潮，一名带着小背包的旅人站在车站储物柜前，路灯与发光的场馆屋顶，无文字",
+   "figure": {
+    "unit": "min",
+    "bars": [
+     {
+      "label": "Inspire（接驳）",
+      "text": "0",
+      "value": 0.6,
+      "note": "货运站免费接驳车"
+     },
+     {
+      "label": "高尺",
+      "text": "3",
+      "value": 3,
+      "note": "九一站 2 号出口"
+     },
+     {
+      "label": "蚕室",
+      "text": "8",
+      "value": 8,
+      "note": "蚕室站 7 号出口"
+     },
+     {
+      "label": "KSPO DOME",
+      "text": "10",
+      "value": 10,
+      "note": "奥林匹克公园站 3 号出口"
+     },
+     {
+      "label": "世界杯",
+      "text": "10",
+      "value": 10,
+      "note": "1 号出口、6 号线",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "从最近车站出口走到场馆的步行分钟，取自本站场馆表（2026 年 12 月 8 日确认；Inspire 为接驳车，故计 0 分钟）。",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "KSPO DOME 里面有储物柜吗？",
+     "数量有限。车站更可靠：前往场馆路上的奥林匹克公园站与梦村土城站都有储物柜。坐早一点的车到，趁排队前先寄存。"
+    ],
+    [
+     "首尔演出可以背背包进场吗？",
+     "背包尺寸由主办方各自规定，请看你自己那场的公告。实际上的极限是座位：塞不进座位底下的背包，就是该寄存的那个。"
+    ],
+    [
+     "世界杯竞技场的背包怎么办？",
+     "去程使用弘大站或数码媒体城站的储物柜。竞技场本身柜位有限，而 66,000 席散场后，出租车到弘大（约 10,000 韩元、15 分钟）往往比等 6 号线更快。"
+    ],
+    [
+     "蚕室室内体育馆还开着吗？",
+     "自 2026 年 9 月 21 日起闭馆，所以现在写“蚕室”的行程通常指别的场馆。若在那附近，蚕室站步行不远的乐天世界购物中心有收费储物柜。"
+    ]
+   ],
+   "sources": [
+    [
+     "Seoul Metro — station facilities, lockers and last trains",
+     "https://www.seoulmetro.co.kr/"
+    ],
+    [
+     "Seoul Facilities Corporation — Olympic Park and KSPO DOME",
+     "https://www.sisul.or.kr/"
+    ],
+    [
+     "Incheon International Airport — lockers and storage at T1 and T2",
+     "https://www.airport.kr/"
+    ],
+    [
+     "Airport Railroad (AREX) — fares and timetable",
+     "https://www.airportrailroad.com/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>结论：把背包寄在车站</h2>\n<p>在首尔看演出，储物柜的问题其实是步行的问题。场馆的柜位不多还要排队；载你来的<strong>车站</strong>有一整排，而且就在回家的路上。去程寄存，散场时你是在走路，不是在站着等。</p>\n<p>决定性的数字：最近的车站出口到高尺天空巨蛋<strong>3 分钟</strong>、蚕室室内体育馆<strong>8 分钟</strong>、KSPO DOME 与世界杯竞技场<strong>10 分钟</strong>，而 Inspire 体育馆是<strong>0 分钟</strong>，因为最后一段由 AREX 货运站出发的免费接驳车负责。</p>\n<p>第二个数字是末班车。背包放在反方向的车站，会把 23:49 的车变成 70,000 韩元的出租车。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>五个场馆，五个答案</h2>\n<div class='table-wrap'><table class='data'>\n<caption>首尔演出场馆的背包与储物柜，取自本站场馆表（2026 年 12 月 8 日确认）</caption>\n<thead><tr><th scope='col'>场馆</th><th scope='col'>车站与步行</th><th scope='col'>储物柜在哪</th><th scope='col' class='num'>末班车</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME（约 15,000）</td><td>奥林匹克公园站 3 号出口 · 10 分</td><td>奥林匹克公园站与梦村土城站；场馆内有限</td><td class='num'>00:38 / 23:49</td></tr>\n<tr><td>高尺天空巨蛋（约 17,000）</td><td>九一站 2 号出口 · 3 分</td><td>九一站、梧柳洞站、九老站；巨蛋内不可靠</td><td class='num'>23:07–00:27 / 23:10–00:19</td></tr>\n<tr><td>Inspire 体育馆（约 15,000）</td><td>AREX 货运站 · 接驳车</td><td>仁川机场 T1、T2 的投币储物柜；场馆内依活动而定</td><td class='num'>23:30 接驳车到 T2</td></tr>\n<tr><td>蚕室室内体育馆（约 11,000）</td><td>蚕室站 7 号出口 · 8 分</td><td>蚕室站柜位早满；乐天世界购物中心有收费柜</td><td class='num'>00:50 / 23:50</td></tr>\n<tr><td>世界杯竞技场（约 66,000）</td><td>世界杯竞技场站 1 号出口 · 10 分</td><td>弘大站或数码媒体城站；竞技场内有限</td><td class='num'>00:45 / 23:49</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>末班车为平日／周末值（本站场馆表）。高尺按方向不同；Inspire 的 23:30 接驳车是最后一班，开往第 2 航站楼，往首尔的 AREX 在 23:32 发车。蚕室室内体育馆自 2026 年 9 月 21 日起闭馆。</p>\n{{FIGURE}}\n<p>表格分两栏读：先背包，再列车。如果背包得去反方向的车站拿，列车时间就不再是真实的出发时间。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='why'>为什么场馆储物柜不能当计划</h2>\n<p>15,000 席的场馆和一排储物柜，是完全不同的量级。不管场馆装了多少，开场前一小时想用的人更多，队伍就排在门口，工作人员也帮不上。</p>\n<p>车站有结构上的优势：它服务一整天，不只一场演出。奥林匹克公园的两站要应付整个公园的访客，那里的柜位不必和同一分钟抵达的 15,000 人竞争。</p>\n<p>两个实务重点：<strong>早点到</strong>，柜位是在开场一小时前就没了，不是开场时；以及带能放进标准柜的背包——小登机箱尺寸，不是你在机场托运的那个。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='walk'>走得比排队快的那一段</h2>\n<p>高尺最简单：<strong>九一站 2 号出口，三分钟</strong>。但也正是散场最堵的地方，替代方案是<strong>走 15 分钟到梧柳洞站</strong>；另外注意急行列车不停九一站，从首尔站方向来的话差别很大。</p>\n<p>KSPO DOME 从奥林匹克公园站步行 10 分钟，满场演出后的出租车候车区是那晚最糟的一段：走到车站或往盘浦洞走，都比排队快。</p>\n<p>世界杯竞技场只有一条线服务 66,000 人。出租车到弘大约 <strong>10,000 韩元、15 分钟</strong>，往往就是回到床上或回到站台的差别。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='jamsil'>蚕室，以及取代它的购物中心</h2>\n<p>蚕室室内体育馆<strong>自 2026 年 9 月 21 日起闭馆</strong>，所以已经不是储物选项。现在标“蚕室”的演出通常指别的场馆：看票，不要看习惯。</p>\n<p>如果你正好在那附近，蚕室站步行不远的乐天世界购物中心有收费储物柜，品质比演出日早早客满的车站柜位好。2 号线两个方向仍行驶到平日 00:50 / 00:54、周末 23:50 / 23:54。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='check'>离开酒店前要确认的三个数字</h2>\n<p><strong>你要去的那个方向的末班车。</strong>不是表上最早的那个：高尺的 23:07 与 00:27 是同一个站的相反方向。</p>\n<p><strong>从出口走到站台的时间。</strong>去程的十分钟，回程是跟 15,000 人一起的十分钟。</p>\n<p><strong>背包是否一定要跟你回家。</strong>22:00 结束的演出，周末在 KSPO 还有 23:49 的车，够用——除非背包在反方向的车站。</p>\n</section>"
+  },
+  "ko": {
+   "short": "다섯 공연장, 가방 하나",
+   "kicker": "K-TripKit 블로그 · K-POP·공연",
+   "h1": "서울 공연장에서 가방은 어디에: 다섯 곳의 물품보관함과 걷는 시간",
+   "lead": "서울 공연장마다 보관함은 있지만, 공연이 끝났을 때 서 있는 자리에는 없습니다. 걷는 3분과 10분의 차이, 예비 보관함이 있는 역, 그리고 가방을 들고 타야 하는 막차.",
+   "title": "서울 공연 보관함: 다섯 공연장, 가방, 그리고 막차",
+   "headline": "공연장보다 역 보관함",
+   "description": "KSPO DOME·고척·인스파이어·잠실·월드컵경기장에서 가방을 어디에 두는지: 도보 3~10분, 보관함이 있는 역, 공연 뒤 막차. 2026년 12월 17일 확인.",
+   "summary": [
+    "믿을 만한 보관함은 공연장이 아니라 역에 있습니다. 고척돔 자체 보관함은 불안정하고, KSPO는 올림픽공원·몽촌토성역, 월드컵경기장은 홍대나 디지털미디어시티역으로 안내합니다.",
+    "결정은 걷는 시간입니다. 구일역에서 고척까지 3분, 잠실역에서 8분, 올림픽공원·월드컵경기장 출구에서 10분, 인스파이어는 셔틀이 있어 0분입니다.",
+    "앵콜이 끝나기 전에 가방을 빼세요. 구일역 서울 방면 막차는 방향과 요일에 따라 23:07~00:27이고, T2에서 서울로 가는 공항철도는 23:32입니다."
+   ],
+   "keywords": [
+    "서울 공연 물품보관함",
+    "KSPO DOME 보관함",
+    "고척돔 가방 보관",
+    "월드컵경기장 공연 가방",
+    "서울 공연 막차"
+   ],
+   "cover_alt": "밤의 서울 경기장 앞 관중과 역 물품보관함 앞에 선 작은 배낭 여행자를 그린 따뜻한 일러스트. 가로등과 불 켜진 경기장 지붕, 글자 없음",
+   "figure": {
+    "unit": "min",
+    "bars": [
+     {
+      "label": "인스파이어(셔틀)",
+      "text": "0",
+      "value": 0.6,
+      "note": "공항화물청사역 무료 셔틀"
+     },
+     {
+      "label": "고척",
+      "text": "3",
+      "value": 3,
+      "note": "구일역 2번 출구"
+     },
+     {
+      "label": "잠실",
+      "text": "8",
+      "value": 8,
+      "note": "잠실역 7번 출구"
+     },
+     {
+      "label": "KSPO DOME",
+      "text": "10",
+      "value": 10,
+      "note": "올림픽공원역 3번 출구"
+     },
+     {
+      "label": "월드컵",
+      "text": "10",
+      "value": 10,
+      "note": "1번 출구, 6호선",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "가까운 역 출구에서 공연장까지 도보 분. 사이트 공연장 표 기준(2026년 12월 8일 확인), 인스파이어는 셔틀이라 0분으로 표시.",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "KSPO DOME 안에 물품보관함이 있나요?",
+     "수량이 적습니다. 역이 낫습니다. 공연장으로 가는 길의 올림픽공원역과 몽촌토성역에 보관함이 있습니다. 조금 이른 열차로 도착해 줄이 서기 전에 맡기세요."
+    ],
+    [
+     "서울 공연에 가방을 들고 들어갈 수 있나요?",
+     "가방 크기는 주최사가 정하므로 본인 공연 공지를 확인하세요. 실질적 한계는 좌석입니다. 좌석 밑에 안 들어가는 가방이 맡겨야 할 가방입니다."
+    ],
+    [
+     "월드컵경기장에서는 가방을 어떻게 하나요?",
+     "가는 길에 홍대역이나 디지털미디어시티역 보관함을 쓰세요. 경기장 자체 보관함은 적고, 6만6천 석 공연이 끝나면 홍대까지 택시(약 1만 원·15분)가 6호선을 기다리는 것보다 빠를 때가 많습니다."
+    ],
+    [
+     "잠실실내체육관은 열었나요?",
+     "2026년 9월 21일부터 문을 닫아 이제 보관 옵션이 아닙니다. '잠실'이라고 안내된 공연은 지금 다른 공연장을 뜻합니다. 그 근처라면 잠실역에서 가까운 롯데월드몰에 유료 보관함이 있습니다."
+    ]
+   ],
+   "sources": [
+    [
+     "Seoul Metro — station facilities, lockers and last trains",
+     "https://www.seoulmetro.co.kr/"
+    ],
+    [
+     "Seoul Facilities Corporation — Olympic Park and KSPO DOME",
+     "https://www.sisul.or.kr/"
+    ],
+    [
+     "Incheon International Airport — lockers and storage at T1 and T2",
+     "https://www.airport.kr/"
+    ],
+    [
+     "Airport Railroad (AREX) — fares and timetable",
+     "https://www.airportrailroad.com/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>결론: 가방은 역에 맡긴다</h2>\n<p>서울 공연에서 보관함 문제는 사실 걷는 문제입니다. 공연장 보관함은 수가 적고 줄이 서지만, 데려다준 <strong>역</strong>에는 보관함이 모여 있고 집에 가는 길에 있습니다. 갈 때 맡기면 나올 때 서 있지 않고 걷습니다.</p>\n<p>결정하는 숫자는 이렇습니다. 가까운 역 출구에서 고척스카이돔까지 <strong>3분</strong>, 잠실실내체육관까지 <strong>8분</strong>, KSPO DOME과 월드컵경기장까지 <strong>10분</strong>, 인스파이어 아레나는 공항화물청사역에서 오는 무료 셔틀로 <strong>0분</strong>입니다.</p>\n<p>두 번째 숫자는 막차입니다. 엉뚱한 역에 맡긴 가방은 23:49 열차를 7만 원 택시로 바꿔 놓습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>다섯 공연장, 다섯 가지 답</h2>\n<div class='table-wrap'><table class='data'>\n<caption>서울 공연장의 가방과 보관함 (사이트 공연장 표, 2026년 12월 8일 확인)</caption>\n<thead><tr><th scope='col'>공연장</th><th scope='col'>역과 도보</th><th scope='col'>보관함이 있는 곳</th><th scope='col' class='num'>막차</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME (약 1만5천)</td><td>올림픽공원역 3번 출구 · 10분</td><td>올림픽공원역·몽촌토성역, 공연장 내부는 적음</td><td class='num'>00:38 / 23:49</td></tr>\n<tr><td>고척스카이돔 (약 1만7천)</td><td>구일역 2번 출구 · 3분</td><td>구일역·개봉역·구로역, 돔 내부는 불안정</td><td class='num'>23:07–00:27 / 23:10–00:19</td></tr>\n<tr><td>인스파이어 아레나 (약 1만5천)</td><td>공항화물청사역 · 셔틀</td><td>인천공항 T1·T2 코인 보관함, 아레나 내부는 공연마다 다름</td><td class='num'>23:30 셔틀로 T2</td></tr>\n<tr><td>잠실실내체육관 (약 1만1천)</td><td>잠실역 7번 출구 · 8분</td><td>잠실역 보관함은 일찍 참, 롯데월드몰은 유료</td><td class='num'>00:50 / 23:50</td></tr>\n<tr><td>월드컵경기장 (약 6만6천)</td><td>월드컵경기장역 1번 출구 · 10분</td><td>홍대역 또는 디지털미디어시티역, 경기장 내부는 적음</td><td class='num'>00:45 / 23:49</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>막차는 평일/주말 값(사이트 공연장 표)입니다. 고척은 방향에 따라 다르고, 인스파이어의 23:30 셔틀이 마지막이며 제2터미널로 갑니다. 서울 방면 공항철도는 23:32입니다. 잠실실내체육관은 2026년 9월 21일부터 휴관입니다.</p>\n{{FIGURE}}\n<p>표는 두 칸으로 읽습니다. 먼저 가방, 다음 열차. 가방을 반대 방향 역에서 찾아야 한다면 열차 시각은 실제 출발 시각이 아닙니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='why'>공연장 보관함이 계획이 될 수 없는 이유</h2>\n<p>1만5천 석 아레나와 보관함 한 줄은 크기가 전혀 다릅니다. 공연장이 몇 개를 설치하든, 공연 한 시간 전에 원하는 사람이 더 많고 줄은 직원이 어쩔 수 없는 문 앞에 생깁니다.</p>\n<p>역에는 구조적 이점이 있습니다. 한 공연이 아니라 하루 종일을 상대합니다. 올림픽공원의 두 역은 공원 방문객을 함께 받으므로, 그 보관함은 같은 1분에 몰리는 1만5천 명과 경쟁하지 않습니다.</p>\n<p>실무는 두 가지입니다. <strong>일찍 도착</strong>하세요. 보관함은 개장 한 시간 전에 사라집니다. 그리고 기본 보관함에 들어가는 가방으로 가세요. 공항에서 부친 캐리어가 아니라 작은 기내 가방입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='walk'>줄보다 빠른 걷기</h2>\n<p>고척은 쉽습니다. <strong>구일역 2번 출구에서 3분</strong>입니다. 다만 공연 뒤 가장 막히는 곳도 여기라 <strong>개봉역까지 15분 걷는</strong> 대안이 있습니다. 급행이 구일역을 통과한다는 점도 기억하세요. 서울역 방면에서 온다면 차이가 큽니다.</p>\n<p>KSPO DOME은 올림픽공원역에서 도보 10분이고, 매진 공연 뒤 택시 승강장이 그날 밤 최악의 구간입니다. 역이나 방이동 쪽으로 걷는 편이 줄을 서는 것보다 빠릅니다.</p>\n<p>월드컵경기장은 한 노선이 6만6천 명을 나릅니다. 홍대까지 택시가 <strong>약 1만 원·15분</strong>이고, 잠자리에 드는 것과 승강장에 도착하는 것의 차이가 되는 경우가 많습니다.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='jamsil'>잠실, 그리고 그 자리를 대신하는 몰</h2>\n<p>잠실실내체육관은 <strong>2026년 9월 21일부터 휴관</strong>이라 이제 보관 옵션이 아닙니다. '잠실'로 홍보된 공연은 지금 다른 공연장을 뜻합니다. 습관이 아니라 티켓을 확인하세요.</p>\n<p>그 근처에 있다면 잠실역에서 가까운 롯데월드몰 유료 보관함이, 공연 날 일찍 차는 역 보관함보다 낫습니다. 2호선은 평일 00:50·00:54, 주말 23:50·23:54까지 양방향으로 다닙니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='check'>호텔을 나서기 전 확인할 세 숫자</h2>\n<p><strong>내가 갈 방향의 막차.</strong> 표에서 가장 이른 값이 아니라, 고척의 23:07과 00:27은 같은 역의 반대 방향입니다.</p>\n<p><strong>출구에서 승강장까지 걷는 시간.</strong> 갈 때의 10분은 올 때 1만5천 명과 함께 걷는 10분이 됩니다.</p>\n<p><strong>가방이 꼭 함께 돌아와야 하는지.</strong> 22:00에 끝나는 공연이면 주말 KSPO는 23:49 열차로 충분합니다. 가방이 반대 방향 역에 있지 않다면요.</p>\n</section>"
+  }
+ }
+}
