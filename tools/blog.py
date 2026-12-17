@@ -514,7 +514,7 @@ def article_render(lang: str, post: dict, posts: list[dict]) -> dict:
       </div>
     </div>
     {landing_card(lang, slug, cta)}
-    {affiliate_cta(lang, post["category"])}
+    {affiliate_cta(lang, post["category"], post.get("aff"))}
     {related_html(lang, slug, post["category"], posts)}
     {sources_html(lang, t)}
     <p class="disclaimer">{e(L("disclaimer", lang))}</p>
@@ -553,19 +553,25 @@ def article_render(lang: str, post: dict, posts: list[dict]) -> dict:
             "article": {"title": t["h1"], "category": cat, "slug": slug}}
 
 
-def affiliate_cta(lang: str, category: str) -> str:
+def affiliate_cta(lang: str, category: str, aff=None) -> str:
     """Booking-partner cards at the foot of an article, picked by topic.
 
     A concert-night post should not push an airport train before a Seoul tour
-    card, and a transit post should not lead with tours.
+    card, and a transit post should not lead with tours. A post whose subject
+    is one bookable product says so in its own JSON (`"aff": ["dsp"]`); that
+    wins over the category default, because the article was written about the
+    booking, not about the category.
     """
-    keys = {
-        "transit": ("arex", "esim"),
-        "kpop": ("seoul", "esim"),
-        "course": ("seoul", "esim"),
-        "food": ("seoul", "esim"),
-        "money": ("esim",),
-    }.get(category, ("esim", "arex"))
+    if aff:
+        keys = tuple(aff)
+    else:
+        keys = {
+            "transit": ("arex", "esim"),
+            "kpop": ("seoul", "esim"),
+            "course": ("seoul", "esim"),
+            "food": ("seoul", "esim"),
+            "money": ("esim",),
+        }.get(category, ("esim", "arex"))
     return affiliate.render(lang, keys, compact=True)
 
 

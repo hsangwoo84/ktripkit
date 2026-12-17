@@ -1,6 +1,7 @@
 {
  "slug": "seoul-airport-arrival-first-hour-2026",
  "category": "transit",
+ "aff": ["dsp"],
  "priority": null,
  "publish": "2026-12-15",
  "updated": "2026-12-15",

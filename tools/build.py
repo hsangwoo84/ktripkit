@@ -117,6 +117,17 @@ AFFILIATE_TOOLS = {
     # The refund counter is at the airport and the shopper is already planning
     # the trip: the eSIM card is the one partner that fits before the flight.
     "tax-refund": ("esim",),
+    # R120: the Discover Seoul Pass hands over a T-money card at Incheon and
+    # includes the Climate Card option this page compares, so both transit
+    # pages are where the choice is actually made.
+    "airport-transfer": ("dsp",),
+    "transit-card": ("dsp",),
+}
+
+# One place per guide where the product the guide explains can be bought
+# (R120: the short-term Climate Card is also sold inside the Seoul pass).
+GUIDE_AFF = {
+    "climate-card-vs-tmoney": ("dsp",),
 }
 
 # Booking blocks above the "How to use" section, and the one-line strip that
@@ -746,6 +757,7 @@ def courses_page(C: dict, lang: str) -> str:
   </div>
   <div class="course-list" id="course-list">{cards}</div>
   <p class="empty-note" id="course-empty" hidden>{e(co['no_results'])}</p>
+  {affiliate.render(lang, ("lotte", "sky"))}
   {booking.stay_line(lang)}
   <p class="tiny muted course-url-note">{e(co['saved'])}</p>
 </div>
@@ -853,6 +865,9 @@ def guide_page(C: dict, lang: str, slug: str) -> str:
         guide_early = "\n      " + booking.shows_early(lang)
     if slug == "money-payments-korea":
         guide_body = _insert_before_h2(guide_body, 5, booking.esim(lang))
+    # R120: the product this guide explains, offered after the tool cards so it
+    # never stands in front of the tool the guide sends readers to.
+    guide_aff = affiliate.render(lang, GUIDE_AFF[slug]) if slug in GUIDE_AFF else ""
     i18n = {"lang": lang, "common": {"share": C["common"]["share"], "copy": C["common"]["copy"],
                                      "copied": C["common"]["copied"], "share_copied": C["common"]["share_copied"]}}
     body = f"""
@@ -891,6 +906,12 @@ def guide_page(C: dict, lang: str, slug: str) -> str:
            "mainEntityOfPage": {"@type": "WebPage", "@id": url(lang, "/guides/" + slug + "/")},
            "author": {"@type": "Organization", "name": "K-TripKit", "url": BASE + "/"},
            "publisher": {"@type": "Organization", "name": "K-TripKit", "logo": {"@type": "ImageObject", "url": BASE + "/assets/img/icon-512.png"}}}]
+    if guide_aff:
+        # Placed after the tool cards, before the sources. Done here rather than
+        # as a template hole so the five guides without a product keep exactly
+        # the markup they had.
+        body = body.replace('    <p class="disclaimer">',
+                            "    " + guide_aff + '\n    <p class="disclaimer">', 1)
     return layout(C, lang, title=g["title"], desc=g["desc"], body=body,
                   suffix=f"/guides/{slug}/", page="guide", jsonld_objs=ld)
 
