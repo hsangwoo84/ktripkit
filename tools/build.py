@@ -265,6 +265,13 @@ def course_image(c: dict) -> str:
     return COURSE_IMAGE.get(c["id"]) or COURSE_IMAGE_THEME.get(c["theme"], "course-food")
 
 
+def course_image_src(c: dict) -> str:
+    """Image URL with a content hash, so a replaced photo is not served from a
+    year-long immutable cache under the same file name."""
+    thumb = course_image(c)
+    return f"/assets/img/{thumb}.webp?v={asset_v('img/' + thumb + '.webp')}"
+
+
 def tool_card(C: dict, lang: str, slug: str) -> str:
     t = C["tools"][slug]
     return (f'<a class="card tool-card" href="{path(lang, "/tools/" + slug + "/")}">'
@@ -517,10 +524,10 @@ def course_card(C: dict, lang: str, c: dict) -> str:
     sp = ""
     if sponsor:
         sp = render_sponsor(C, sponsor[0], mid=True)
-    thumb = course_image(c)
+    thumb_src = course_image_src(c)
     return f'''<article class="course-card" data-course="{c["id"]}" data-days="{c["days"]}"
   data-region="{c["region"]}" data-theme="{c["theme"]}" data-search="{e(hay)}">
-  <img class="course-thumb" src="/assets/img/{thumb}.webp" width="480" height="270" alt=""
+  <img class="course-thumb" src="{thumb_src}" width="480" height="270" alt=""
     aria-hidden="true" loading="lazy" decoding="async">
   <div class="course-top">
     <div>
@@ -558,9 +565,8 @@ def course_mini_card(C: dict, lang: str, cid: str) -> str:
     mins = sum(st[4] for st in c["stops"])
     meta = " · ".join([co["duration"][c["days"]], co["region"][c["region"]],
                        co["total"].replace("{h}", f"{mins / 60:.1f}")])
-    thumb = course_image(c)
     return (f'<a class="mini-course" href="{path(lang, "/courses/")}#{cid}">'
-            f'<img src="/assets/img/{thumb}.webp" width="48" height="48" alt="" aria-hidden="true" '
+            f'<img src="{course_image_src(c)}" width="48" height="48" alt="" aria-hidden="true" '
             f'loading="lazy" decoding="async">'
             f'<span class="mini-course-body"><b>{e(item["title"])}</b><span>{e(meta)}</span></span>'
             f'<span class="card-go" aria-hidden="true">→</span></a>')

@@ -615,6 +615,23 @@ def main() -> int:
         if not (PUBLIC / "assets" / "img" / icon).exists():
             err(f"asset missing: {icon}")
 
+    # course thumbnails: nine courses, nine different photos, each URL versioned
+    # with the hash of the file that shipped (R119)
+    thumb_hash = {p.stem: hashlib.md5(p.read_bytes()).hexdigest()[:8]
+                  for p in (PUBLIC / "assets" / "img").glob("course-*.webp")}
+    for lang in LANGS:
+        ch = (PUBLIC / lang / "courses" / "index.html").read_text(encoding="utf-8")
+        cards = re.findall(r'<article class="course-card".*?</article>', ch, re.S)
+        srcs = [re.search(r'src="([^"]+)"', c).group(1) for c in cards if 'src="' in c]
+        if len(srcs) != len(set(srcs)):
+            err(f"{lang}: course thumbnails repeat ({len(srcs) - len(set(srcs))} duplicate)")
+        for src in srcs:
+            m = re.fullmatch(r"/assets/img/(course-[a-z]+)\.webp\?v=([a-z0-9]+)", src)
+            if not m:
+                err(f"{lang}: course thumbnail not versioned: {src}")
+            elif thumb_hash.get(m.group(1)) != m.group(2):
+                err(f"{lang}: {m.group(1)} version {m.group(2)} != content hash {thumb_hash.get(m.group(1))}")
+
     # tool scripts exist for every tool page
     for s in TOOLS:
         script = PUBLIC / "assets" / "js" / f"{s}.js"
