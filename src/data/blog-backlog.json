@@ -6,7 +6,7 @@
   "Rotate categories: never three posts in the same category in a row.",
   "Every schema field below is required: slug, category, priority, intent, query, tool, angle."
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "queue": [
   {
    "slug": "gimpo-airport-to-seoul-arrival-guide-2026",
@@ -437,6 +437,39 @@
    "angle": "The seoul-beauty-day course in minutes (120/90/90/60 = 360), four fares at 1,550, three direct rides, and the 15,000-won receipt minimum that decides each refund.",
    "published": "2026-12-16",
    "note": "written off-queue on 16 Dec 2026 from data.COURSES seoul-beauty-day"
+  },
+  {
+   "slug": "korea-tipping-service-charge-vat-2026",
+   "category": "food",
+   "priority": 44,
+   "intent": "Payment reality",
+   "query": "tipping in korea service charge vat",
+   "tool": "live-korea",
+   "angle": "No tipping; the 10% VAT is inside the posted price (price ÷ 11 table on taxi base, coffee, convenience lunch, airport bus); the 10% that is added is the hotel/upscale service charge; and the refund of that VAT is 7,000 of 9,091 at 100,000.",
+   "published": "2026-12-17",
+   "note": "written off-queue on 17 Dec 2026 from backlog 32 (service charge) — the VAT-inside-price angle replaced the service-charge-only one"
+  },
+  {
+   "slug": "seoul-concert-locker-bag-guide-2026",
+   "category": "kpop",
+   "priority": 45,
+   "intent": "Venue logistics",
+   "query": "seoul concert locker bag",
+   "tool": "concert-venues",
+   "angle": "Bag and locker per venue from VENUES: walk 3–10 min, station lockers vs arena lockers, Jamsil closed since 21 Sep 2026, Inspire's 23:30 shuttle and the 23:32 T2 train.",
+   "published": "2026-12-17",
+   "note": "written off-queue on 17 Dec 2026 from the VENUES locker field (backlog 29 was seat views, which has no first-party source)"
+  },
+  {
+   "slug": "incheon-airport-t1-vs-t2-2026",
+   "category": "transit",
+   "priority": 46,
+   "intent": "Airport arrival, terminal",
+   "query": "incheon airport terminal 1 or 2 fare difference",
+   "tool": "airport-transfer",
+   "angle": "T2 is one station past T1: 5,350 vs 4,750 to Seoul Station, ~7 minutes more, last train 23:32 vs 23:38, express 22:40 vs 22:48, and the four-adult arithmetic.",
+   "published": "2026-12-17",
+   "note": "written off-queue on 17 Dec 2026; the airline decides the terminal, so the article covers only what the terminal changes"
   }
  ]
 }
