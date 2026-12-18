@@ -130,6 +130,14 @@ GUIDE_AFF = {
     "climate-card-vs-tmoney": ("dsp",),
 }
 
+# Route cards that carry one bookable partner product of their own. R121: the
+# Gyeongju route is sold as a guided day tour with three morning pickup points
+# in Busan, so its card offers the tour under the route itself instead of in
+# the Seoul strip at the foot of the page.
+COURSE_AFF = {
+    "gyeongju-palace-day": ("gyeongju",),
+}
+
 # Booking blocks above the "How to use" section, and the one-line strip that
 # sits just before the FAQ. Keyed by tool slug.
 BOOKING_TOP = {
@@ -535,6 +543,9 @@ def course_card(C: dict, lang: str, c: dict) -> str:
     sp = ""
     if sponsor:
         sp = render_sponsor(C, sponsor[0], mid=True)
+    # R121: only a route with a mapped product gets the block, and it is glued
+    # to the closing tag so the other eight cards keep byte-for-byte what they had.
+    aff = ("\n  " + affiliate.render(C["lang"], COURSE_AFF[c["id"]], compact=True)) if c["id"] in COURSE_AFF else ""
     thumb_src = course_image_src(c)
     return f'''<article class="course-card" data-course="{c["id"]}" data-days="{c["days"]}"
   data-region="{c["region"]}" data-theme="{c["theme"]}" data-search="{e(hay)}">
@@ -551,7 +562,7 @@ def course_card(C: dict, lang: str, c: dict) -> str:
     <summary class="course-toggle"><span class="when-closed">{e(co["view"])}</span><span class="when-open">{e(co["hide"])}</span></summary>
     <ol class="stop-list">{stops}</ol>
     <p class="course-tip">{e(co["map_tip"])}</p>
-  </details>
+  </details>{aff}
 </article>'''
 
 
@@ -757,7 +768,7 @@ def courses_page(C: dict, lang: str) -> str:
   </div>
   <div class="course-list" id="course-list">{cards}</div>
   <p class="empty-note" id="course-empty" hidden>{e(co['no_results'])}</p>
-  {affiliate.render(lang, ("lotte", "sky"))}
+  {affiliate.render(lang, ("kps", "lotte", "sky"))}
   {booking.stay_line(lang)}
   <p class="tiny muted course-url-note">{e(co['saved'])}</p>
 </div>

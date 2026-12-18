@@ -40,6 +40,12 @@ LINKS = {
     "dsp": _tp("k7a", "https://www.klook.com/en-US/activity/3819-discover-seoul-pass-seoul/"),
     "lotte": _tp("k7b", "https://www.klook.com/en-US/activity/251-lotte-world-seoul/"),
     "sky": _tp("k7c", "https://www.klook.com/en-US/activity/17678-lotte-world-sky-admission/"),
+    # K8:a-b — the two Klook products from S6's 18 December 2026 routine
+    # (downloads/s6-affiliate-2026-12-18.md, track A): 74595 Klook Pass Seoul
+    # and 74147 Gyeongju one-day tour from Busan. Same en-US pages the routine
+    # opened that day; one sub_id per product so each is measured on its own.
+    "kps": _tp("k8a", "https://www.klook.com/en-US/activity/74595-seoul-pass/"),
+    "gyeongju": _tp("k8b", "https://www.klook.com/en-US/activity/74147-gyeongju-oneday-tour-gyeongju/"),
 }
 
 # Icon per card (inline SVG path, 24×24 stroke icons drawn in the house style).
@@ -59,6 +65,12 @@ ICONS = {
     # observation tower
     "sky": '<path d="M9.5 20.5V9a2.5 2.5 0 0 1 5 0v11.5"/><path d="M6.5 20.5h11"/>'
            '<path d="M12 6.5V3"/><path d="M9.5 12.5h5"/>',
+    # attraction pass: notched ticket with a plus (pick 2–6)
+    "kps": '<path d="M4 5.5h16a2 2 0 0 1 2 2v2.1a2 2 0 0 0 0 3.8v2.1a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2'
+           'v-2.1a2 2 0 0 0 0-3.8V7.5a2 2 0 0 1 2-2z"/><path d="M12 9.2v5.6"/><path d="M9.2 12h5.6"/>',
+    # temple gate (Gyeongju heritage day tour)
+    "gyeongju": '<path d="M3.5 10 12 4l8.5 6"/><path d="M5.5 10h13"/><path d="M7 10v9"/>'
+                '<path d="M12 10v9"/><path d="M17 10v9"/><path d="M4.5 19h15"/>',
 }
 
 AFF = {
@@ -89,6 +101,16 @@ AFF = {
                     "line": "US$18.15 · Lotte World Tower floors 117–123 · open until 00:30 on 24, 25 and 31 Dec.",
                     "priced": True, "warn": "Non-Korean passports only — bring your passport to the gate; there is no ticket office stop.",
                     "cta": "Pick a sunset slot"},
+            "kps": {"name": "Klook Pass Seoul",
+                    "line": "2 attractions US$37.09 · 3 US$47.45 · 6 US$94.39 · 23 to pick (4 premium add-ons), incl. Seoul Sky & COEX Aquarium · refund before activation.",
+                    "priced": True, "warn": ("Non-Korean passports only. 30 days from booking to make your first reservation, then 30 days for the rest; "
+                             "one visit per attraction, popular ones book up to 60 days ahead."),
+                    "cta": "Compare passes"},
+            "gyeongju": {"name": "Gyeongju day tour from Busan",
+                         "line": "Seokguram route US$36.00 · Oct–Mar route US$50.55 adult / US$49.05 child · guide and round trip from Busan · free cancellation 24 h before.",
+                         "priced": True, "warn": ("For December–March dates pick the Oct–Mar package (Apr–Sep cannot be booked then). "
+                                  "\"Busan Station Exit 2\" is not the KTX station exit — look for the Lecirt sign."),
+                         "cta": "Choose package"},
         },
     },
     "es": {
@@ -119,6 +141,16 @@ AFF = {
                     "line": "US$18,15 · pisos 117–123 · hasta las 00:30 el 24, 25 y 31 de diciembre.",
                     "priced": True, "warn": "Solo pasaportes no coreanos: lleva el pasaporte al acceso, sin pasar por taquilla.",
                     "cta": "Elegir hora del atardecer"},
+            "kps": {"name": "Klook Pass Seoul",
+                    "line": "2 atracciones US$37,09 · 3 por US$47,45 · 6 por US$94,39 · 23 a elegir (4 mejoras premium), incl. Seoul Sky y el acuario COEX · reembolso antes de activar.",
+                    "priced": True, "warn": ("Solo pasaportes no coreanos. 30 días desde la compra para la primera reserva y 30 días más para el resto; "
+                             "una visita por atracción; las populares se reservan hasta 60 días antes."),
+                    "cta": "Comparar pases"},
+            "gyeongju": {"name": "Tour de un día a Gyeongju desde Busan",
+                         "line": "Ruta Seokguram US$36,00 · ruta oct–mar US$50,55 adulto / US$49,05 niño · guía y transporte ida y vuelta desde Busan · cancelación gratis hasta 24 h antes.",
+                         "priced": True, "warn": ("Para fechas de diciembre a marzo elige el paquete oct–mar (el de abr–sep no se puede reservar). "
+                                  "La \"salida 2 de la estación de Busan\" no es la del KTX: busca el cartel de Lecirt."),
+                         "cta": "Elegir paquete"},
         },
     },
     "id": {
@@ -149,6 +181,16 @@ AFF = {
                     "line": "US$18,15 · lantai 117–123 Lotte World Tower · buka sampai 00:30 pada 24, 25, 31 Des.",
                     "priced": True, "warn": "Hanya paspor asing — bawa paspor ke gerbang, tidak perlu ke loket.",
                     "cta": "Pilih slot matahari terbenam"},
+            "kps": {"name": "Klook Pass Seoul",
+                    "line": "2 atraksi US$37,09 · 3 seharga US$47,45 · 6 seharga US$94,39 · 23 pilihan (4 upgrade premium), termasuk Seoul Sky dan COEX Aquarium · refund sebelum aktivasi.",
+                    "priced": True, "warn": ("Hanya paspor asing. Reservasi pertama dalam 30 hari sejak pemesanan, lalu 30 hari lagi untuk sisanya; "
+                             "sekali per atraksi; atraksi populer bisa dipesan hingga 60 hari sebelumnya."),
+                    "cta": "Bandingkan pass"},
+            "gyeongju": {"name": "Tur sehari Gyeongju dari Busan",
+                         "line": "Rute Seokguram US$36,00 · rute Okt–Mar US$50,55 dewasa / US$49,05 anak · pemandu dan transportasi pulang-pergi dari Busan · pembatalan gratis hingga 24 jam sebelumnya.",
+                         "priced": True, "warn": ("Untuk tanggal Desember–Maret pilih paket Okt–Mar (paket Apr–Sep tidak bisa dipesan saat itu). "
+                                  "\"Busan Station Exit 2\" bukan exit stasiun KTX — cari papan Lecirt."),
+                         "cta": "Pilih paket"},
         },
     },
     "ja": {
@@ -177,6 +219,16 @@ AFF = {
                     "line": "US$18.15・ロッテワールドタワー117〜123階・24/25/31日は翌0:30まで。",
                     "priced": True, "warn": "韓国パスポート不可。チケット売場に寄らず、パスポートを持ってゲートへ。",
                     "cta": "夕景の時間帯を選ぶ"},
+            "kps": {"name": "Klook ソウルパス",
+                    "line": "2施設 US$37.09・3施設 US$47.45・6施設 US$94.39・ソウルスカイやCOEXアクアリウムなど23施設から選択（プレミアム4種）・有効化前なら全額返金。",
+                    "priced": True, "warn": ("韓国パスポート不可。購入から30日以内に初回予約、その後30日間で残りを予約。"
+                             "1施設1回、人気施設は最大60日前までに予約。"),
+                    "cta": "パスを比較"},
+            "gyeongju": {"name": "釜山発 慶州日帰りツアー",
+                         "line": "石窟庵コース US$36.00・10〜3月コース US$50.55（大人）／US$49.05（子ども）・ガイドと釜山からの往復送迎付き・24時間前まで無料キャンセル。",
+                         "priced": True, "warn": ("12〜3月の日程は10〜3月パッケージを選択（4〜9月は予約不可）。"
+                                  "「釜山駅2番出口」はKTX駅の出口ではありません。Lecirtの看板を探してください。"),
+                         "cta": "コースを選ぶ"},
         },
     },
     "zh-tw": {
@@ -202,6 +254,16 @@ AFF = {
                     "line": "US$18.15・樂天世界塔 117–123 樓・12/24、25、31 開到 00:30。",
                     "priced": True, "warn": "僅限外國護照，請帶護照直接到閘門，不必先去售票處。",
                     "cta": "選擇夕陽時段"},
+            "kps": {"name": "Klook Pass Seoul",
+                    "line": "2 個景點 US$37.09・3 個 US$47.45・6 個 US$94.39・23 個景點可選（4 項升級），含首爾天空與 COEX 水族館・啟用前可全額退款。",
+                    "priced": True, "warn": ("僅限外國護照。預訂後 30 天內完成第一次預約，之後 30 天內預約其餘景點；"
+                             "每個景點限用一次，熱門景點最多可提前 60 天預約。"),
+                    "cta": "比較票種"},
+            "gyeongju": {"name": "釜山出發 慶州一日遊",
+                         "line": "石窟庵路線 US$36.00・10–3 月路線 成人 US$50.55／兒童 US$49.05・含導遊與釜山往返接送・24 小時前免費取消。",
+                         "priced": True, "warn": ("12–3 月請選 10–3 月方案（4–9 月方案此時無法預訂）。"
+                                  "「釜山站 2 號出口」不是 KTX 站出口，請找 Lecirt 的牌子。"),
+                         "cta": "選擇方案"},
         },
     },
     "zh-cn": {
@@ -227,6 +289,16 @@ AFF = {
                     "line": "US$18.15・乐天世界塔 117–123 层・12/24、25、31 开到 00:30。",
                     "priced": True, "warn": "仅限外国护照，请带护照直接到闸门，不必先去售票处。",
                     "cta": "选择夕阳时段"},
+            "kps": {"name": "Klook Pass Seoul",
+                    "line": "2 个景点 US$37.09・3 个 US$47.45・6 个 US$94.39・23 个景点可选（4 项升级），含首尔天空与 COEX 水族馆・启用前可全额退款。",
+                    "priced": True, "warn": ("仅限外国护照。预订后 30 天内完成第一次预约，之后 30 天内预约其余景点；"
+                             "每个景点限用一次，热门景点最多可提前 60 天预约。"),
+                    "cta": "比较票种"},
+            "gyeongju": {"name": "釜山出发 庆州一日游",
+                         "line": "石窟庵路线 US$36.00・10–3 月路线 成人 US$50.55／儿童 US$49.05・含导游与釜山往返接送・24 小时前免费取消。",
+                         "priced": True, "warn": ("12–3 月请选 10–3 月方案（4–9 月方案此时无法预订）。"
+                                  "「釜山站 2 号出口」不是 KTX 站出口，请找 Lecirt 的牌子。"),
+                         "cta": "选择方案"},
         },
     },
     "ko": {
@@ -255,6 +327,16 @@ AFF = {
                     "line": "US$18.15 · 롯데월드타워 117~123층 · 24·25·31일은 00:30까지.",
                     "priced": True, "warn": "한국 여권 구매 불가. 매표소에 들르지 말고 여권을 들고 게이트로 가면 됩니다.",
                     "cta": "노을 시간대 고르기"},
+            "kps": {"name": "클룩 패스 서울",
+                    "line": "2개 어트랙션 US$37.09 · 3개 US$47.45 · 6개 US$94.39 · 서울스카이·코엑스 아쿠아리움 등 23곳 중 선택(프리미엄 4종) · 활성화 전 전액 환불.",
+                    "priced": True, "warn": ("한국 여권 구매 불가. 예약 후 30일 안에 첫 예약(활성화), 이후 30일간 사용. "
+                             "어트랙션 1곳 1회, 인기 곳은 최대 60일 전 예약."),
+                    "cta": "패스 비교"},
+            "gyeongju": {"name": "부산 출발 경주 1일 투어",
+                         "line": "석굴암 패키지 US$36.00 · 10~3월 패키지 성인 US$50.55·아동 US$49.05 · 가이드·부산 왕복 차량 포함 · 24시간 전 전액 환불.",
+                         "priced": True, "warn": ("12~3월 일정은 10~3월 패키지로 예약(4~9월 패키지는 예약 불가). "
+                                  "'부산역 2번 출구'는 부산KTX역 2번 출구가 아니니 Lecirt 간판을 확인하세요."),
+                         "cta": "패키지 고르기"},
         },
     },
 }
