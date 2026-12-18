@@ -1,0 +1,734 @@
+{
+ "slug": "korea-transit-card-for-kids-2026",
+ "category": "transit",
+ "publish": "2026-12-18",
+ "updated": "2026-12-18",
+ "order": 99,
+ "cta": [
+  "transit-card",
+  "airport-transfer"
+ ],
+ "langs": {
+  "en": {
+   "short": "550 won for a child, 900 for a teen — on a registered card",
+   "kicker": "K-TripKit Blog · Airport & transit",
+   "h1": "Seoul subway child fare: 550 won for ages 6–12 and 900 for teens — if the card knows their birthday",
+   "lead": "A child aged 6 to 12 rides the Seoul subway for 550 won and a 13 to 18 year old for 900, against 1,550 for an adult. The discount only appears on a transit card registered with the child's date of birth — a card straight from the convenience store charges the adult fare. The age bands, the bus table, and what a family of four actually pays.",
+   "title": "Seoul subway child fare: 550 won for ages 6–12, 900 for teens",
+   "headline": "Three age bands and one registration",
+   "description": "Seoul subway fares by age: 6–12 is 550 won, 13–18 is 900, under 6 free with a guardian. The card must be registered; early mornings are 440 and 720; a family of four pays 4,200 a ride. Checked 18 Dec 2026.",
+   "summary": [
+    "A child aged 6–12 pays 550 won on the Seoul subway and a 13–18 year old pays 900, against 1,550 for an adult — for the first 10 km, on a transit card registered with their date of birth.",
+    "An unregistered T-money card charges the adult fare at every gate, and an adult using a child or youth card faces a fine of 30 times the base fare.",
+    "Under 6 rides free, up to three children per guardian; before 06:30 the card fare drops 20% to 440 for a child and 720 for a teen."
+   ],
+   "keywords": [
+    "seoul subway child fare",
+    "korea subway child ticket",
+    "korea youth fare 13 to 18",
+    "t-money child card registration",
+    "seoul subway family fare"
+   ],
+   "cover_alt": "A warm winter illustration of a family of four tapping transit cards at a Seoul subway gate while a station attendant smiles from the information counter behind them",
+   "figure": {
+    "unit": "won",
+    "bars": [
+     {
+      "label": "Adult 19+",
+      "text": "1,550",
+      "value": 1550,
+      "note": "first 10 km, card"
+     },
+     {
+      "label": "Youth 13–18",
+      "text": "900",
+      "value": 900,
+      "note": "registered card"
+     },
+     {
+      "label": "Child 6–12",
+      "text": "550",
+      "value": 550,
+      "note": "registered card"
+     },
+     {
+      "label": "Child before 06:30",
+      "text": "440",
+      "value": 440,
+      "note": "20% off, card only",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "Seoul subway base fare for the first 10 km on a transit card, by age, and the 20% early-morning child fare before 06:30. Seoul Metropolitan Government and Visit Seoul fare tables, checked 18 Dec 2026.",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "How much is the subway for a child in Seoul?",
+     "550 won for ages 6 to 12 and 900 won for ages 13 to 18 on a registered transit card, for the first 10 km. An adult pays 1,550 won on the same card."
+    ],
+    [
+     "Do I have to register the T-money card for a child?",
+     "Yes. A new T-money card is an adult card. Register it with the child's date of birth and an ID at a convenience store or a subway station information centre; without that step the gate charges 1,550 won."
+    ],
+    [
+     "Is the subway free for children under 6?",
+     "Yes, up to three children under 6 per accompanying adult, on both the subway and Seoul buses. A fourth child, or a child riding alone, pays the child fare."
+    ],
+    [
+     "What does a youth single-journey ticket cost?",
+     "The official tables disagree: Seoul's price information says the youth discount does not apply to single-journey tickets, so the general fare of 1,650 won, while Visit Seoul lists 1,500 won. Check the price shown on the vending machine screen."
+    ],
+    [
+     "Is the child fare cheaper before 06:30?",
+     "Yes: 20% off the first ride with a card before 06:30 — 440 won for a child, 720 for a youth and 1,240 for an adult."
+    ],
+    [
+     "What happens if an adult uses a child's card?",
+     "T-money warns of a fine of 30 times the base fare. Register each card to the age of the person who rides with it."
+    ]
+   ],
+   "sources": [
+    [
+     "Seoul Metropolitan Government — Subway fares and transfer discounts (fares by age, early morning)",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "Seoul Metropolitan Government — Modes of transport (bus fares by age, free rides under 6, transfers)",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/"
+    ],
+    [
+     "Seoul Metropolitan Government — Public transport fares (youth and child base fare and surcharge)",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — Getting around Seoul (fares by age, single-journey tickets, Hangang Bus)",
+     "https://english.visitseoul.net/getting-around-seoul/1184"
+    ],
+    [
+     "T-money — foreigner guide (child and youth registration, top-up, refund)",
+     "https://pay.tmoney.co.kr/ncs/pct/ugd/ReadFrgnGd.dev"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>The short answer: three age bands and one step at the counter</h2>\n<p>Seoul's subway fare has three ages. An adult (19 and over) pays <strong>1,550 won</strong> on a transit card for the first 10 km; a youth (13 to 18) pays <strong>900</strong>; a child (6 to 12) pays <strong>550</strong>. Under 6 rides free with a guardian, up to three children per adult.</p>\n<p>The step families miss is the card. A T-money card bought at a convenience store starts life as an adult card. Until it is registered with the child's date of birth, the gate reads it as an adult and takes 1,550 won — on every ride, for both children.</p>\n<p>Register it once, at a convenience store or a subway station information centre, and the same ride is 550 or 900 for the rest of the trip.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>What each age pays, by ticket and by hour</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Seoul subway fare for the first 10 km by age and ticket type (card fares in force from 28 June 2025, checked 18 Dec 2026)</caption>\n<thead><tr><th scope='col'>Passenger</th><th scope='col' class='num'>Transit card</th><th scope='col' class='num'>Single-journey ticket</th><th scope='col' class='num'>Card before 06:30</th></tr></thead>\n<tbody>\n<tr><td>Adult (19 and over)</td><td class='num'>1,550</td><td class='num'>1,650</td><td class='num'>1,240</td></tr>\n<tr><td>Youth (13–18)</td><td class='num'>900</td><td class='num'>1,650*</td><td class='num'>720</td></tr>\n<tr><td>Child (6–12)</td><td class='num'>550</td><td class='num'>550</td><td class='num'>440</td></tr>\n<tr><td>Under 6, with a guardian</td><td class='num'>Free, up to 3 per adult</td><td class='num'>—</td><td class='num'>—</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Card fares and single-journey fares from the Seoul Metropolitan Government subway table and the city's price information; the early-morning column is the 20% discount on the first ride with a card before 06:30. *Seoul's price table says a youth single-journey ticket gets no discount and costs the adult fare of 1,650; Visit Seoul lists 1,500. The machine screen decides.</p>\n<p>Two cells are worth a second look. A child's single-journey ticket costs the same as the card (<strong>550</strong>), so a family that does not want to register a card loses nothing. A youth's does not: the city's price information says the youth discount does not apply to single-journey tickets, which is why the table shows 1,650 — even though Visit Seoul's visitor table lists 1,500. Look at the price on the machine before paying.</p>\n<p>The early-morning column is the same 20% off the first ride, before <strong>06:30</strong>, counted for each age: 1,240 for an adult, 720 for a youth, 440 for a child.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='register'>The registration that makes 550 stick</h2>\n<p>T-money's own guide is specific. Children and youth get the discounted fare only after the card is registered with their date of birth — at a convenience store or an information centre in a subway station, with the card and an ID.</p>\n<p>Bring the child's passport, or a photo of it: the date of birth registered on the card has to be shown. The card itself costs around <strong>3,000 won</strong>, and the registration is done once for the trip; a top-up of 1,000 to 90,000 won can be added at the same counter.</p>\n<p>The penalty is large enough to mention: T-money warns that an adult using a child or youth card faces a fine of <strong>30 times the base fare</strong>. The discount belongs to the age on the card, not to the card.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='distance'>Beyond 10 km, the surcharge is smaller too</h2>\n<p>Seoul prices by distance: the first 10 km is the base fare, then 100 won per 5 km up to 50 km for an adult. The age bands carry their own surcharge — <strong>80 won</strong> for a youth and <strong>50 won</strong> for a child on the same distance basis, against 100 for an adult.</p>\n{{FIGURE}}\n<p>Most journeys inside central Seoul stay within the base band, so the 550 and 900 in the table are what you will actually see at the gate. On a long ride across the city, the child's extra climbs by 50 won per band instead of 100.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='family'>What a family of four pays</h2>\n<p>Two adults and two children aged 6 to 12: <strong>4,200 won</strong> a ride (1,550 + 1,550 + 550 + 550), 2,000 less than the 6,200 if all four paid adult fares. Over a four-ride day that is <strong>8,000 won</strong> saved.</p>\n<p>Two adults, a 15-year-old and an 8-year-old: 4,550 a ride. Two adults with two children under 6: 3,100 — the children are free, up to three per adult on the same journey. A fourth under-6 child, or a child riding alone, pays the child fare.</p>\n<p>The count is by date of birth, not school year: a child who has had a sixth birthday pays the child fare, and the day before, nothing.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='buses'>Buses, and the one that costs more</h2>\n<p>Seoul buses take no cash — the card is the only way on. By age, trunk and branch buses are <strong>1,500 / 900 / 550</strong> for adult, youth and child. The other bus classes are priced separately, and they are where a family can be caught out:</p>\n<div class='table-wrap'><table class='data'>\n<caption>Seoul city bus fares by age and bus type (Seoul Metropolitan Government bus fare table, fare change of 12 August 2023, checked 18 Dec 2026)</caption>\n<thead><tr><th scope='col'>Bus</th><th scope='col' class='num'>Adult</th><th scope='col' class='num'>Youth 13–18</th><th scope='col' class='num'>Child 6–12</th></tr></thead>\n<tbody>\n<tr><td>Trunk · Branch (blue, green)</td><td class='num'>1,500</td><td class='num'>900</td><td class='num'>550</td></tr>\n<tr><td>Rapid (red)</td><td class='num'>3,000</td><td class='num'>1,700</td><td class='num'>1,500</td></tr>\n<tr><td>Circulation (yellow)</td><td class='num'>1,400</td><td class='num'>800</td><td class='num'>500</td></tr>\n<tr><td>Owl bus (night)</td><td class='num'>2,500</td><td class='num'>1,600</td><td class='num'>1,400</td></tr>\n<tr><td>Local (village)</td><td class='num'>1,200</td><td class='num'>600</td><td class='num'>400</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Seoul Metropolitan Government bus fare table. On trunk and branch buses the early-morning card fare before 06:30 is 1,200 for an adult, 720 for a youth and 440 for a child. Owl buses are night buses and carry no early-morning discount.</p>\n<p>Two details matter for a family. Trunk and branch fares are also cut 20% before 06:30 with a card — 1,200 for an adult, 720 for a youth, 440 for a child — the same early-morning window as the subway. And the night Owl bus is its own band (2,500 for an adult), so the ride home after a late show does not follow the daytime 550.</p>\n<p>The Hangang Bus is priced separately: 3,000 for an adult, 1,800 for a youth and 1,100 for a child.</p>\n<p>For transfers, the usual family rule applies: tap on and off, and the next ride on the same trip is covered within <strong>30 minutes</strong> by day and <strong>60 minutes</strong> from 21:00 to 07:00.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='check'>Three things to do before the first gate</h2>\n<p><strong>Register the child cards at the first convenience store.</strong> Take both cards, the children's dates of birth and a passport; it takes a minute and turns 1,550 into 550 for the whole trip.</p>\n<p><strong>One card per rider.</strong> Each child taps their own card; under-6s walk through with you and need no ticket.</p>\n<p><strong>Keep the passports handy.</strong> The date of birth stored on the card is the check, and a station officer can ask to see it.</p>\n</section>"
+  },
+  "es": {
+   "short": "550 wones de niño, 900 de joven: con la tarjeta registrada",
+   "kicker": "K-TripKit Blog · Transporte y aeropuerto",
+   "h1": "Tarifa infantil del metro de Seúl: 550 wones de 6 a 12 años y 900 para adolescentes, si la tarjeta sabe la fecha de nacimiento",
+   "lead": "Un niño de 6 a 12 años paga 550 wones en el metro de Seúl y un joven de 13 a 18 paga 900, frente a 1.550 de un adulto. El descuento solo aparece en una tarjeta de transporte registrada con la fecha de nacimiento: una T-money recién comprada en la tienda cobra la tarifa de adulto. Las franjas de edad, la tabla de autobuses y lo que paga una familia de cuatro.",
+   "title": "Metro de Seúl: tarifa infantil 550 y juvenil 900 wones",
+   "headline": "Tres franjas de edad y un registro",
+   "description": "Tarifas del metro de Seúl por edad: 550 wones de 6 a 12 años, 900 de 13 a 18, gratis los menores de 6 con acompañante. La tarjeta debe registrarse; antes de las 06:30 son 440 y 720; familia de cuatro, 4.200. 18 dic 2026.",
+   "summary": [
+    "Un niño de 6 a 12 años paga 550 wones en el metro de Seúl y un joven de 13 a 18 paga 900, frente a 1.550 de un adulto: por los primeros 10 km y con una tarjeta registrada con su fecha de nacimiento.",
+    "Una T-money sin registrar cobra la tarifa de adulto en cada molinete, y un adulto que use una tarjeta infantil o juvenil se expone a una multa de 30 veces la tarifa básica.",
+    "Los menores de 6 años viajan gratis, hasta tres por acompañante; antes de las 06:30 la tarifa con tarjeta baja un 20%: 440 para un niño y 720 para un joven."
+   ],
+   "keywords": [
+    "tarifa infantil metro seúl",
+    "tarifa juvenil t-money corea",
+    "registrar tarjeta t-money niño",
+    "metro seúl niños precio",
+    "familia seúl transporte"
+   ],
+   "cover_alt": "Ilustración invernal de una familia de cuatro personas pasando sus tarjetas de transporte por un molinete del metro de Seúl, con un empleado sonriente en la ventanilla de información",
+   "figure": {
+    "unit": "wones",
+    "bars": [
+     {
+      "label": "Adulto 19+",
+      "text": "1,550",
+      "value": 1550,
+      "note": "primeros 10 km, tarjeta"
+     },
+     {
+      "label": "Joven 13–18",
+      "text": "900",
+      "value": 900,
+      "note": "tarjeta registrada"
+     },
+     {
+      "label": "Niño 6–12",
+      "text": "550",
+      "value": 550,
+      "note": "tarjeta registrada"
+     },
+     {
+      "label": "Niño antes de 06:30",
+      "text": "440",
+      "value": 440,
+      "note": "20% menos, solo tarjeta",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "Tarifa base del metro de Seúl para los primeros 10 km con tarjeta de transporte, por edad, y la tarifa infantil con el 20% de descuento antes de las 06:30. Tablas del Gobierno Metropolitano de Seúl y Visit Seoul, consultadas el 18 de diciembre de 2026.",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "¿Cuánto cuesta el metro para un niño en Seúl?",
+     "550 wones de 6 a 12 años y 900 wones de 13 a 18 con tarjeta de transporte registrada, por los primeros 10 km. Un adulto paga 1.550 wones con la misma tarjeta."
+    ],
+    [
+     "¿Hay que registrar la tarjeta T-money del niño?",
+     "Sí. Una T-money nueva es una tarjeta de adulto. Regístrala con la fecha de nacimiento del niño y un documento de identidad en una tienda de conveniencia o en el centro de información de una estación de metro; sin ese paso el molinete cobra 1.550 wones."
+    ],
+    [
+     "¿El metro es gratis para los menores de 6 años?",
+     "Sí, hasta tres niños menores de 6 años por adulto acompañante, tanto en el metro como en los autobuses de Seúl. Un cuarto niño, o un niño que viaja solo, paga la tarifa infantil."
+    ],
+    [
+     "¿Cuánto cuesta el billete sencillo para un joven?",
+     "Las tablas oficiales no coinciden: la información de precios de Seúl dice que el descuento juvenil no se aplica al billete sencillo, por lo que rige la tarifa general de 1.650 wones, mientras Visit Seoul indica 1.500 wones. Mira el precio en la pantalla de la máquina."
+    ],
+    [
+     "¿Es más barato el metro antes de las 06:30?",
+     "Sí: un 20% menos en el primer viaje con tarjeta antes de las 06:30: 440 wones para un niño, 720 para un joven y 1.240 para un adulto."
+    ],
+    [
+     "¿Qué pasa si un adulto usa la tarjeta de un niño?",
+     "T-money advierte de una multa de 30 veces la tarifa básica. Registra cada tarjeta a la edad de quien la usa."
+    ]
+   ],
+   "sources": [
+    [
+     "Gobierno Metropolitano de Seúl — tarifas del metro y descuentos por transbordo (tarifas por edad, descuento de madrugada)",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "Gobierno Metropolitano de Seúl — medios de transporte (tarifas de autobús por edad, gratis menores de 6, transbordos)",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/"
+    ],
+    [
+     "Gobierno Metropolitano de Seúl — tarifas del transporte público (tarifa básica y recargo de jóvenes y niños)",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — moverse por Seúl (tarifas por edad, billete sencillo, Hangang Bus)",
+     "https://english.visitseoul.net/getting-around-seoul/1184"
+    ],
+    [
+     "T-money — guía para extranjeros (registro infantil y juvenil, recarga, reembolso)",
+     "https://pay.tmoney.co.kr/ncs/pct/ugd/ReadFrgnGd.dev"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>Respuesta corta: tres franjas de edad y un trámite en el mostrador</h2>\n<p>El metro de Seúl tiene tres edades. Un adulto (19 años o más) paga <strong>1.550 wones</strong> con tarjeta de transporte por los primeros 10 km; un joven (13 a 18 años) paga <strong>900</strong>; un niño (6 a 12 años) paga <strong>550</strong>. Los menores de 6 años viajan gratis con un acompañante, hasta tres niños por adulto.</p>\n<p>El trámite que las familias pasan por alto es la tarjeta. Una T-money comprada en una tienda de conveniencia nace como tarjeta de adulto. Hasta que se registra con la fecha de nacimiento del niño, el molinete la lee como adulta y cobra 1.550 wones: en cada viaje y a los dos niños.</p>\n<p>Se registra una sola vez, en una tienda de conveniencia o en el centro de información de una estación de metro, y el mismo viaje cuesta 550 o 900 durante el resto del viaje.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>Cuánto paga cada edad, según el billete y la hora</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Tarifa del metro de Seúl para los primeros 10 km por edad y tipo de billete (tarifas con tarjeta vigentes desde el 28 de junio de 2025, consultadas el 18 de diciembre de 2026)</caption>\n<thead><tr><th scope='col'>Pasajero</th><th scope='col' class='num'>Tarjeta de transporte</th><th scope='col' class='num'>Billete sencillo</th><th scope='col' class='num'>Tarjeta antes de 06:30</th></tr></thead>\n<tbody>\n<tr><td>Adulto (19 o más)</td><td class='num'>1.550</td><td class='num'>1.650</td><td class='num'>1.240</td></tr>\n<tr><td>Joven (13–18)</td><td class='num'>900</td><td class='num'>1.650*</td><td class='num'>720</td></tr>\n<tr><td>Niño (6–12)</td><td class='num'>550</td><td class='num'>550</td><td class='num'>440</td></tr>\n<tr><td>Menor de 6, con acompañante</td><td class='num'>Gratis, hasta 3 por adulto</td><td class='num'>—</td><td class='num'>—</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Tarifas con tarjeta y billete sencillo de la tabla del metro del Gobierno Metropolitano de Seúl y de la información de precios de la ciudad; la columna de madrugada es el descuento del 20% en el primer viaje con tarjeta antes de las 06:30. *La tabla de precios de Seúl dice que el billete sencillo juvenil no tiene descuento y cuesta la tarifa de adulto, 1.650; Visit Seoul indica 1.500. Manda la pantalla de la máquina.</p>\n<p>Dos celdas merecen otra mirada. El billete sencillo infantil cuesta lo mismo que la tarjeta (<strong>550</strong>), así que una familia que no quiera registrar una tarjeta no pierde nada. El juvenil no: la información de precios de la ciudad dice que el descuento juvenil no se aplica a los billetes sencillos, y por eso la tabla muestra 1.650, aunque la tabla para visitantes de Visit Seoul indique 1.500. Mira el precio en la máquina antes de pagar.</p>\n<p>La columna de madrugada es el mismo 20% menos en el primer viaje, antes de las <strong>06:30</strong>, calculado por edad: 1.240 para un adulto, 720 para un joven, 440 para un niño.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='register'>El registro que hace que 550 se mantenga</h2>\n<p>La propia guía de T-money es precisa. Los niños y jóvenes solo tienen la tarifa reducida después de registrar la tarjeta con su fecha de nacimiento: en una tienda de conveniencia o en el centro de información de una estación de metro, con la tarjeta y un documento de identidad.</p>\n<p>Lleva el pasaporte del niño, o una foto: hay que mostrar la fecha de nacimiento que se registra en la tarjeta. La tarjeta cuesta unos <strong>3.000 wones</strong> y el registro se hace una vez por viaje; en el mismo mostrador se puede recargar de 1.000 a 90.000 wones.</p>\n<p>La sanción es lo bastante grande como para mencionarla: T-money advierte de que un adulto que use una tarjeta infantil o juvenil se expone a una multa de <strong>30 veces la tarifa básica</strong>. El descuento pertenece a la edad de la tarjeta, no a la tarjeta.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='distance'>Más allá de 10 km, el recargo también es menor</h2>\n<p>Seúl cobra por distancia: los primeros 10 km son la tarifa básica y después, para un adulto, 100 wones por cada 5 km hasta los 50 km. Las franjas de edad tienen su propio recargo: <strong>80 wones</strong> para un joven y <strong>50 wones</strong> para un niño, con la misma base de distancia, frente a 100 para un adulto.</p>\n{{FIGURE}}\n<p>La mayoría de los trayectos dentro del centro de Seúl caben en la franja básica, así que los 550 y 900 de la tabla son lo que de verdad verás en el molinete. En un trayecto largo de punta a punta de la ciudad, el extra del niño sube 50 wones por tramo en lugar de 100.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='family'>Cuánto paga una familia de cuatro</h2>\n<p>Dos adultos y dos niños de 6 a 12 años: <strong>4.200 wones</strong> por trayecto (1.550 + 1.550 + 550 + 550), frente a 6.200 si los cuatro pagaran tarifa de adulto. En un día de cuatro viajes son <strong>8.000 wones</strong> ahorrados.</p>\n<p>Dos adultos, un joven de 15 años y un niño de 8: 4.550 por trayecto. Dos adultos con dos niños menores de 6: 3.100, porque los niños van gratis, hasta tres por adulto en el mismo viaje. Un cuarto menor de 6 años, o un niño que viaja solo, paga la tarifa infantil.</p>\n<p>La cuenta es por fecha de nacimiento, no por curso escolar: un niño que ya cumplió seis años paga la tarifa infantil; el día anterior, nada.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='buses'>Autobuses, y el que cuesta más</h2>\n<p>Los autobuses de Seúl no aceptan efectivo: la tarjeta es la única forma de subir. Por edad, los troncales y los ramales cuestan <strong>1.500 / 900 / 550</strong> para adulto, joven y niño. Las otras clases de autobús tienen su propio precio, y ahí es donde una familia se lleva la sorpresa:</p>\n<div class='table-wrap'><table class='data'>\n<caption>Tarifas de los autobuses urbanos de Seúl por edad y tipo de autobús (tabla del Gobierno Metropolitano de Seúl, tarifas del 12 de agosto de 2023, consultadas el 18 de diciembre de 2026)</caption>\n<thead><tr><th scope='col'>Autobús</th><th scope='col' class='num'>Adulto</th><th scope='col' class='num'>Joven 13–18</th><th scope='col' class='num'>Niño 6–12</th></tr></thead>\n<tbody>\n<tr><td>Troncal · Ramal (azul, verde)</td><td class='num'>1.500</td><td class='num'>900</td><td class='num'>550</td></tr>\n<tr><td>Rápido (rojo)</td><td class='num'>3.000</td><td class='num'>1.700</td><td class='num'>1.500</td></tr>\n<tr><td>Circulación (amarillo)</td><td class='num'>1.400</td><td class='num'>800</td><td class='num'>500</td></tr>\n<tr><td>Owl bus (nocturno)</td><td class='num'>2.500</td><td class='num'>1.600</td><td class='num'>1.400</td></tr>\n<tr><td>Local (de barrio)</td><td class='num'>1.200</td><td class='num'>600</td><td class='num'>400</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Tabla de tarifas de autobús del Gobierno Metropolitano de Seúl. En troncales y ramales, la tarifa de madrugada con tarjeta antes de las 06:30 es de 1.200 para un adulto, 720 para un joven y 440 para un niño. Los Owl bus son nocturnos y no tienen descuento de madrugada.</p>\n<p>Dos detalles importan a una familia. Los troncales y ramales también bajan un 20% antes de las 06:30 con tarjeta: 1.200 para un adulto, 720 para un joven y 440 para un niño, la misma franja que el metro. Y el Owl bus nocturno tiene su propia tarifa (2.500 para un adulto), así que el regreso tras un espectáculo nocturno no sigue los 550 de día.</p>\n<p>El Hangang Bus se cobra aparte: 3.000 para un adulto, 1.800 para un joven y 1.100 para un niño.</p>\n<p>Para los transbordos vale la regla de siempre: toca al subir y al bajar, y el siguiente viaje del mismo trayecto va incluido dentro de <strong>30 minutos</strong> de día y <strong>60 minutos</strong> de 21:00 a 07:00.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='check'>Tres cosas que hacer antes del primer molinete</h2>\n<p><strong>Registrar las tarjetas infantiles en la primera tienda de conveniencia.</strong> Lleva las dos tarjetas, las fechas de nacimiento de los niños y un pasaporte; es un minuto y convierte 1.550 en 550 para todo el viaje.</p>\n<p><strong>Una tarjeta por pasajero.</strong> Cada niño toca su propia tarjeta; los menores de 6 pasan contigo y no necesitan billete.</p>\n<p><strong>Pasaportes a mano.</strong> La fecha de nacimiento registrada es la comprobación, y un agente de la estación puede pedir verla.</p>\n</section>"
+  },
+  "id": {
+   "short": "550 won untuk anak, 900 untuk remaja — dengan kartu terdaftar",
+   "kicker": "K-TripKit Blog · Transportasi & bandara",
+   "h1": "Tarif anak kereta bawah tanah Seoul: 550 won usia 6–12 dan 900 untuk remaja, asal kartunya tahu tanggal lahir",
+   "lead": "Anak usia 6 sampai 12 tahun membayar 550 won di kereta bawah tanah Seoul dan usia 13 sampai 18 tahun membayar 900, dibanding 1.550 untuk orang dewasa. Diskon hanya muncul pada kartu transportasi yang didaftarkan dengan tanggal lahir anak — kartu yang baru dibeli di minimarket charge tarif dewasa. Kelompok usia, tabel bus, dan berapa yang dibayar satu keluarga berisi empat orang.",
+   "title": "Tarif anak kereta Seoul: 550 won usia 6–12, 900 untuk remaja",
+   "headline": "Tiga kelompok usia dan satu pendaftaran",
+   "description": "Tarif kereta bawah tanah Seoul per usia: 6–12 tahun 550 won, 13–18 tahun 900, di bawah 6 gratis dengan pendamping. Kartu harus didaftarkan; sebelum 06:30 jadi 440 dan 720; keluarga empat 4.200. Dicek 18 Des 2026.",
+   "summary": [
+    "Anak usia 6–12 membayar 550 won di kereta bawah tanah Seoul dan usia 13–18 membayar 900, dibanding 1.550 untuk dewasa — untuk 10 km pertama, dengan kartu transportasi yang didaftarkan dengan tanggal lahirnya.",
+    "Kartu T-money yang belum didaftarkan charge tarif dewasa di setiap gerbang, dan orang dewasa yang memakai kartu anak atau remaja terancam denda 30 kali tarif dasar.",
+    "Usia di bawah 6 tahun gratis, maksimal tiga anak per pendamping; sebelum 06:30 tarif kartu turun 20% jadi 440 untuk anak dan 720 untuk remaja."
+   ],
+   "keywords": [
+    "tarif anak kereta seoul",
+    "tiket anak kereta korea",
+    "tarif remaja 13 18 t-money",
+    "daftar kartu t-money anak",
+    "tarif keluarga kereta seoul"
+   ],
+   "cover_alt": "Ilustrasi musim dingin yang hangat tentang keluarga berisi empat orang menempelkan kartu transportasi di gerbang kereta bawah tanah Seoul, sementara petugas stasiun tersenyum dari loket informasi di belakang mereka",
+   "figure": {
+    "unit": "won",
+    "bars": [
+     {
+      "label": "Dewasa 19+",
+      "text": "1,550",
+      "value": 1550,
+      "note": "10 km pertama, kartu"
+     },
+     {
+      "label": "Remaja 13–18",
+      "text": "900",
+      "value": 900,
+      "note": "kartu terdaftar"
+     },
+     {
+      "label": "Anak 6–12",
+      "text": "550",
+      "value": 550,
+      "note": "kartu terdaftar"
+     },
+     {
+      "label": "Anak sebelum 06:30",
+      "text": "440",
+      "value": 440,
+      "note": "diskon 20%, hanya kartu",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "Tarif dasar kereta bawah tanah Seoul untuk 10 km pertama dengan kartu transportasi, per usia, dan tarif anak diskon 20% sebelum 06:30. Tabel tarif Pemerintah Metropolitan Seoul dan Visit Seoul, dicek 18 Desember 2026.",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Berapa tarif kereta bawah tanah untuk anak di Seoul?",
+     "550 won untuk usia 6 sampai 12 dan 900 won untuk usia 13 sampai 18 dengan kartu transportasi terdaftar, untuk 10 km pertama. Orang dewasa membayar 1.550 won dengan kartu yang sama."
+    ],
+    [
+     "Apakah kartu T-money anak harus didaftarkan?",
+     "Ya. Kartu T-money baru adalah kartu dewasa. Daftarkan dengan tanggal lahir anak dan identitas di minimarket atau pusat informasi stasiun kereta; tanpa langkah itu gerbang charge 1.550 won."
+    ],
+    [
+     "Apakah kereta gratis untuk anak di bawah 6 tahun?",
+     "Ya, maksimal tiga anak di bawah 6 tahun per orang dewasa pendamping, baik di kereta maupun bus Seoul. Anak keempat, atau anak yang naik sendiri, membayar tarif anak."
+    ],
+    [
+     "Berapa harga tiket sekali jalan untuk remaja?",
+     "Tabel resminya berbeda: informasi harga Seoul menyebut diskon remaja tidak berlaku untuk tiket sekali jalan sehingga pakai tarif umum 1.650 won, sedangkan Visit Seoul mencantumkan 1.500 won. Lihat harga di layar mesin tiket."
+    ],
+    [
+     "Apakah tarif anak lebih murah sebelum 06:30?",
+     "Ya: diskon 20% untuk perjalanan pertama dengan kartu sebelum 06:30 — 440 won untuk anak, 720 untuk remaja, dan 1.240 untuk dewasa."
+    ],
+    [
+     "Apa yang terjadi kalau orang dewasa memakai kartu anak?",
+     "T-money mengingatkan denda 30 kali tarif dasar. Daftarkan setiap kartu sesuai usia pemakainya."
+    ]
+   ],
+   "sources": [
+    [
+     "Pemerintah Metropolitan Seoul — tarif kereta bawah tanah dan diskon transfer (tarif per usia, diskon subuh)",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "Pemerintah Metropolitan Seoul — moda transportasi (tarif bus per usia, gratis di bawah 6 tahun, transfer)",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/"
+    ],
+    [
+     "Pemerintah Metropolitan Seoul — tarif transportasi umum (tarif dasar dan tambahan remaja dan anak)",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — berkeliling Seoul (tarif per usia, tiket sekali jalan, Hangang Bus)",
+     "https://english.visitseoul.net/getting-around-seoul/1184"
+    ],
+    [
+     "T-money — panduan wisatawan asing (registrasi kartu anak dan remaja, isi saldo, refund)",
+     "https://pay.tmoney.co.kr/ncs/pct/ugd/ReadFrgnGd.dev"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>Jawaban singkat: tiga kelompok usia dan satu langkah di loket</h2>\n<p>Tarif kereta bawah tanah Seoul punya tiga usia. Orang dewasa (19 tahun ke atas) membayar <strong>1.550 won</strong> dengan kartu transportasi untuk 10 km pertama; remaja (13 sampai 18 tahun) membayar <strong>900</strong>; anak (6 sampai 12 tahun) membayar <strong>550</strong>. Usia di bawah 6 tahun gratis dengan pendamping, maksimal tiga anak per orang dewasa.</p>\n<p>Langkah yang sering terlewat keluarga adalah kartunya. Kartu T-money yang dibeli di minimarket lahir sebagai kartu dewasa. Sampai didaftarkan dengan tanggal lahir anak, gerbang membacanya sebagai kartu dewasa dan mengambil 1.550 won — di setiap perjalanan, untuk kedua anak.</p>\n<p>Daftarkan sekali saja, di minimarket atau pusat informasi stasiun kereta, dan perjalanan yang sama jadi 550 atau 900 selama sisa perjalanan.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>Berapa bayar tiap usia, per tiket dan per jam</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Tarif kereta bawah tanah Seoul untuk 10 km pertama per usia dan jenis tiket (tarif kartu berlaku sejak 28 Juni 2025, dicek 18 Desember 2026)</caption>\n<thead><tr><th scope='col'>Penumpang</th><th scope='col' class='num'>Kartu transportasi</th><th scope='col' class='num'>Tiket sekali jalan</th><th scope='col' class='num'>Kartu sebelum 06:30</th></tr></thead>\n<tbody>\n<tr><td>Dewasa (19 ke atas)</td><td class='num'>1.550</td><td class='num'>1.650</td><td class='num'>1.240</td></tr>\n<tr><td>Remaja (13–18)</td><td class='num'>900</td><td class='num'>1.650*</td><td class='num'>720</td></tr>\n<tr><td>Anak (6–12)</td><td class='num'>550</td><td class='num'>550</td><td class='num'>440</td></tr>\n<tr><td>Di bawah 6, dengan pendamping</td><td class='num'>Gratis, maks. 3 per dewasa</td><td class='num'>—</td><td class='num'>—</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Tarif kartu dan tiket sekali jalan dari tabel kereta Pemerintah Metropolitan Seoul dan informasi harga kota; kolom subuh adalah diskon 20% untuk perjalanan pertama dengan kartu sebelum 06:30. *Tabel harga Seoul menyebut tiket sekali jalan remaja tidak dapat diskon dan membayar tarif dewasa 1.650; Visit Seoul mencantumkan 1.500. Layar mesin yang menentukan.</p>\n<p>Dua sel patut dilihat dua kali. Tiket sekali jalan anak harganya sama dengan kartu (<strong>550</strong>), jadi keluarga yang tidak mau mendaftarkan kartu tidak rugi apa-apa. Tiket remaja tidak: informasi harga kota menyebut diskon remaja tidak berlaku untuk tiket sekali jalan, karena itu tabel menunjukkan 1.650 — meski tabel wisatawan Visit Seoul mencantumkan 1.500. Lihat harga di layar mesin sebelum membayar.</p>\n<p>Kolom subuh adalah diskon 20% yang sama untuk perjalanan pertama, sebelum <strong>06:30</strong>, dihitung per usia: 1.240 untuk dewasa, 720 untuk remaja, 440 untuk anak.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='register'>Pendaftaran yang membuat 550 bertahan</h2>\n<p>Panduan T-money sendiri sangat jelas. Anak dan remaja hanya dapat tarif diskon setelah kartunya didaftarkan dengan tanggal lahir mereka — di minimarket atau pusat informasi stasiun kereta, dengan kartu dan identitas.</p>\n<p>Bawa paspor anak, atau fotonya: tanggal lahir yang didaftarkan di kartu harus ditunjukkan. Kartunya sendiri sekitar <strong>3.000 won</strong>, dan pendaftaran cukup sekali untuk perjalanan; isi saldo 1.000 sampai 90.000 won bisa ditambahkan di loket yang sama.</p>\n<p>Dendanya cukup besar untuk disebut: T-money memperingatkan orang dewasa yang memakai kartu anak atau remaja dikenai denda <strong>30 kali tarif dasar</strong>. Diskonnya milik usia pada kartu, bukan milik kartunya.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='distance'>Lewat 10 km, tambahannya juga lebih kecil</h2>\n<p>Seoul menetapkan harga berdasarkan jarak: 10 km pertama adalah tarif dasar, lalu 100 won per 5 km sampai 50 km untuk orang dewasa. Kelompok usia punya tambahan sendiri — <strong>80 won</strong> untuk remaja dan <strong>50 won</strong> untuk anak dengan dasar jarak yang sama, dibanding 100 untuk dewasa.</p>\n{{FIGURE}}\n<p>Sebagian besar perjalanan di pusat kota Seoul masih di dalam pita dasar, jadi 550 dan 900 di tabel itulah yang benar-benar terlihat di gerbang. Untuk perjalanan panjang menyeberang kota, tambahan anak naik 50 won per pita, bukan 100.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='family'>Berapa yang dibayar keluarga berisi empat orang</h2>\n<p>Dua dewasa dan dua anak usia 6 sampai 12: <strong>4.200 won</strong> sekali jalan (1.550 + 1.550 + 550 + 550), dibanding 6.200 kalau keempatnya membayar tarif dewasa. Dalam satu hari empat perjalanan, itu hemat <strong>8.000 won</strong>.</p>\n<p>Dua dewasa, satu remaja 15 tahun dan satu anak 8 tahun: 4.550 sekali jalan. Dua dewasa dengan dua anak di bawah 6 tahun: 3.100 — anaknya gratis, maksimal tiga per dewasa dalam perjalanan yang sama. Anak keempat di bawah 6 tahun, atau anak yang naik sendiri, membayar tarif anak.</p>\n<p>Hitungannya berdasarkan tanggal lahir, bukan kelas sekolah: anak yang sudah berulang tahun keenam membayar tarif anak, sehari sebelumnya tidak.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='buses'>Bus, dan yang lebih mahal</h2>\n<p>Bus Seoul tidak menerima tunai — kartu satu-satunya cara naik. Per usia, bus trunk dan branch <strong>1.500 / 900 / 550</strong> untuk dewasa, remaja, dan anak. Kelas bus lain punya harga sendiri, dan di situ keluarga bisa kaget:</p>\n<div class='table-wrap'><table class='data'>\n<caption>Tarif bus kota Seoul per usia dan jenis bus (tabel Pemerintah Metropolitan Seoul, tarif 12 Agustus 2023, dicek 18 Desember 2026)</caption>\n<thead><tr><th scope='col'>Bus</th><th scope='col' class='num'>Dewasa</th><th scope='col' class='num'>Remaja 13–18</th><th scope='col' class='num'>Anak 6–12</th></tr></thead>\n<tbody>\n<tr><td>Trunk · Branch (biru, hijau)</td><td class='num'>1.500</td><td class='num'>900</td><td class='num'>550</td></tr>\n<tr><td>Rapid (merah)</td><td class='num'>3.000</td><td class='num'>1.700</td><td class='num'>1.500</td></tr>\n<tr><td>Circulation (kuning)</td><td class='num'>1.400</td><td class='num'>800</td><td class='num'>500</td></tr>\n<tr><td>Owl bus (malam)</td><td class='num'>2.500</td><td class='num'>1.600</td><td class='num'>1.400</td></tr>\n<tr><td>Local (kampung)</td><td class='num'>1.200</td><td class='num'>600</td><td class='num'>400</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Tabel tarif bus Pemerintah Metropolitan Seoul. Di trunk dan branch, tarif kartu subuh sebelum 06:30 adalah 1.200 untuk dewasa, 720 untuk remaja, dan 440 untuk anak. Owl bus adalah bus malam dan tidak punya diskon subuh.</p>\n<p>Dua hal penting untuk keluarga. Trunk dan branch juga diskon 20% sebelum 06:30 dengan kartu — 1.200 untuk dewasa, 720 untuk remaja, 440 untuk anak — jendela subuh yang sama dengan kereta. Dan Owl bus malam punya pita sendiri (2.500 untuk dewasa), jadi pulang setelah pertunjukan malam tidak memakai 550 siang.</p>\n<p>Hangang Bus dihitung terpisah: 3.000 untuk dewasa, 1.800 untuk remaja, dan 1.100 untuk anak.</p>\n<p>Untuk transfer, aturan biasa berlaku: tempel kartu saat naik dan turun, dan perjalanan berikutnya dalam satu trip tertutup dalam <strong>30 menit</strong> pada siang hari dan <strong>60 menit</strong> dari 21:00 sampai 07:00.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='check'>Tiga hal sebelum gerbang pertama</h2>\n<p><strong>Daftarkan kartu anak di minimarket pertama.</strong> Bawa kedua kartu, tanggal lahir anak, dan paspor; cuma satu menit dan mengubah 1.550 jadi 550 untuk seluruh perjalanan.</p>\n<p><strong>Satu kartu satu penumpang.</strong> Setiap anak menempel kartunya sendiri; anak di bawah 6 tahun lewat bersamamu tanpa tiket.</p>\n<p><strong>Simpan paspor di tangan.</strong> Tanggal lahir yang terdaftar di kartu adalah pemeriksaannya, dan petugas stasiun bisa meminta melihatnya.</p>\n</section>"
+  },
+  "ja": {
+   "short": "子ども550ウォン、青少年900ウォン — 登録したカードで",
+   "kicker": "K-TripKit ブログ · 交通・空港",
+   "h1": "ソウル地下鉄の子ども運賃：6〜12歳550ウォン、13〜18歳900ウォン。カードに生年月日が登録されている場合",
+   "lead": "ソウルの地下鉄は、6〜12歳が550ウォン、13〜18歳が900ウォン、大人は1,550ウォン。割引は子ども用の生年月日を登録した交通カードにだけ現れます。コンビニで買ったままのT-moneyは大人運賃を取ります。年齢区分、バスの料金表、4人家族が実際に払う額まで。",
+   "title": "ソウル地下鉄の子ども運賃：550ウォン、青少年900ウォン",
+   "headline": "3つの年齢区分と、1回の登録",
+   "description": "ソウル地下鉄の年齢別運賃。6〜12歳は550ウォン、13〜18歳は900ウォン、6歳未満は保護者同伴で無料。カードは登録が必要で、06:30前は440と720ウォンに。4人家族は1回4,200ウォン。2026年12月18日確認。",
+   "summary": [
+    "6〜12歳は550ウォン、13〜18歳は900ウォン、大人は1,550ウォン。最初の10km、生年月日を登録した交通カードでの運賃です。",
+    "登録していないT-moneyは改札ごとに大人運賃を引き、大人が子ども・青少年カードを使うと基本運賃の30倍の罰金の対象になります。",
+    "6歳未満は保護者1人につき3人まで無料。06:30前のカード運賃は20%引きで、子ども440ウォン、青少年720ウォンです。"
+   ],
+   "keywords": [
+    "ソウル地下鉄 子ども運賃",
+    "韓国 地下鉄 子ども 料金",
+    "T-money 子ども 登録",
+    "ソウル 地下鉄 家族 割引",
+    "青少年運賃 900ウォン"
+   ],
+   "cover_alt": "ソウル地下鉄の改札で交通カードをかざす4人家族と、後ろの案内所からほほえむ駅員を描いたあたたかい冬のイラスト",
+   "figure": {
+    "unit": "ウォン",
+    "bars": [
+     {
+      "label": "大人 19歳以上",
+      "text": "1,550",
+      "value": 1550,
+      "note": "10km以内、カード"
+     },
+     {
+      "label": "青少年 13〜18歳",
+      "text": "900",
+      "value": 900,
+      "note": "登録済みカード"
+     },
+     {
+      "label": "子ども 6〜12歳",
+      "text": "550",
+      "value": 550,
+      "note": "登録済みカード"
+     },
+     {
+      "label": "06:30前の子ども",
+      "text": "440",
+      "value": 440,
+      "note": "20%引き、カードのみ",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "ソウルの地下鉄の初乗り10kmのカード運賃（年齢別）と、06:30前の20%割引の子ども運賃。ソウル特別市とVisit Seoulの運賃表、2026年12月18日確認。",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "ソウルの地下鉄は子どもだと何ウォンですか？",
+     "6〜12歳は550ウォン、13〜18歳は900ウォン（登録済み交通カード、最初の10km）。大人は同じカードで1,550ウォンです。"
+    ],
+    [
+     "T-moneyカードを子ども用に登録する必要はありますか？",
+     "はい。新しいT-moneyは大人用カードです。コンビニか駅の案内所で、子どもの生年月日と身分証を見せて登録します。登録しないと改札で1,550ウォンを取られます。"
+    ],
+    [
+     "6歳未満は地下鉄が無料ですか？",
+     "はい。地下鉄でもソウルのバスでも、同伴する大人1人につき6歳未満は3人まで無料です。4人目や、1人で乗る子どもは子ども運賃です。"
+    ],
+    [
+     "青少年の1回券はいくらですか？",
+     "公式の表が食い違います。ソウルの料金情報では青少年割引は1回券に適用されず一般運賃の1,650ウォン、Visit Seoulは1,500ウォンとしています。券売機の画面の表示を確認してください。"
+    ],
+    [
+     "06:30前は子ども運賃が安くなりますか？",
+     "はい。06:30前の初乗りはカードで20%引きになり、子ども440ウォン、青少年720ウォン、大人1,240ウォンです。"
+    ],
+    [
+     "大人が子どものカードを使うとどうなりますか？",
+     "T-moneyは基本運賃の30倍の罰金を警告しています。カードは使う人の年齢で登録してください。"
+    ]
+   ],
+   "sources": [
+    [
+     "ソウル特別市 — 地下鉄運賃と乗継割引（年齢別運賃、早朝割引）",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "ソウル特別市 — 交通手段（バスの年齢別運賃、6歳未満の無料、乗継）",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/"
+    ],
+    [
+     "ソウル特別市 — 公共交通運賃（青少年・子どもの基本運賃と加算運賃）",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — ソウルの移動（年齢別運賃、1回券、漢江バス）",
+     "https://english.visitseoul.net/getting-around-seoul/1184"
+    ],
+    [
+     "T-money — 外国人ガイド（子ども・青少年登録、チャージ、返金）",
+     "https://pay.tmoney.co.kr/ncs/pct/ugd/ReadFrgnGd.dev"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>結論：3つの年齢区分と、窓口での1手順</h2>\n<p>ソウルの地下鉄運賃は3つの年齢に分かれます。大人（19歳以上）は交通カードで最初の10kmが<strong>1,550ウォン</strong>、青少年（13〜18歳）が<strong>900</strong>、子ども（6〜12歳）が<strong>550</strong>。6歳未満は保護者同伴で、大人1人につき3人まで無料です。</p>\n<p>家族が見落とすのがカードです。コンビニで買ったT-moneyは大人用カードとして出発します。子どもの生年月日を登録するまで、改札は大人用と読み取り、毎回1,550ウォンを取ります。子ども2人分、毎回です。</p>\n<p>コンビニか地下鉄の駅の案内所で1回登録すれば、その旅の間はずっと550か900になります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>年齢別にいくら払うか（券種と時間帯）</h2>\n<div class='table-wrap'><table class='data'>\n<caption>最初の10kmのソウル地下鉄運賃（年齢・券種別。カード運賃は2025年6月28日改定、2026年12月18日確認）</caption>\n<thead><tr><th scope='col'>乗客</th><th scope='col' class='num'>交通カード</th><th scope='col' class='num'>1回券</th><th scope='col' class='num'>06:30前のカード</th></tr></thead>\n<tbody>\n<tr><td>大人（19歳以上）</td><td class='num'>1,550</td><td class='num'>1,650</td><td class='num'>1,240</td></tr>\n<tr><td>青少年（13〜18歳）</td><td class='num'>900</td><td class='num'>1,650*</td><td class='num'>720</td></tr>\n<tr><td>子ども（6〜12歳）</td><td class='num'>550</td><td class='num'>550</td><td class='num'>440</td></tr>\n<tr><td>6歳未満（保護者同伴）</td><td class='num'>無料、大人1人3人まで</td><td class='num'>—</td><td class='num'>—</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>カード運賃・1回券はソウル特別市の地下鉄運賃表と市の物価情報から。早朝の列は06:30前の初乗りにカードで適用される20%割引です。*ソウルの物価情報は青少年1回券に割引がなく大人の一般運賃1,650ウォンとしていますが、Visit Seoulは1,500ウォンと掲載しています。券売機の画面が基準です。</p>\n<p>2つのマスは見直す価値があります。子どもの1回券はカードと同じ<strong>550</strong>なので、カードを登録したくない家族も損をしません。青少年は違います。市の物価情報は青少年割引が1回券に適用されないとしており、表が1,650なのはそのためです（Visit Seoulの観光客向けの表は1,500）。払う前に券売機の表示を見てください。</p>\n<p>早朝の列は、<strong>06:30</strong>前の初乗りに同じ20%引きが年齢ごとに付きます。大人1,240、青少年720、子ども440です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='register'>550を定着させる登録</h2>\n<p>T-money自身のガイドは具体的です。子どもと青少年が割引運賃を受けられるのは、カードに生年月日を登録した後だけです。コンビニか地下鉄の駅の案内所で、カードと身分証を見せます。</p>\n<p>子どものパスポート（またはその写真）を持って行きましょう。登録する生年月日を示す必要があります。カード自体は約<strong>3,000ウォン</strong>、登録は旅行中1回で済み、同じ窓口で1,000〜90,000ウォンのチャージもできます。</p>\n<p>罰則は知っておく価値があります。T-moneyは、大人が子ども・青少年カードを使うと<strong>基本運賃の30倍</strong>の罰金を科すと警告しています。割引はカードのものではなく、カードに書かれた年齢のものです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='distance'>10kmを超えると加算額も小さくなる</h2>\n<p>ソウルは距離で料金を決めます。最初の10kmが基本運賃で、大人はその後50kmまで5kmごとに100ウォン。年齢区分にも独自の加算があり、同じ距離の基準で青少年が<strong>80ウォン</strong>、子どもが<strong>50ウォン</strong>、大人が100ウォンです。</p>\n{{FIGURE}}\n<p>ソウル中心部の移動のほとんどは基本区間に収まるので、表の550と900が改札で実際に目にする数字です。街を横切る長距離では、子どもの加算が1区間100ではなく50ウォンずつ増えます。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='family'>4人家族が払う額</h2>\n<p>大人2人と6〜12歳の子ども2人なら1回<strong>4,200ウォン</strong>（1,550＋1,550＋550＋550）。4人とも大人運賃を払うと6,200ウォンなので、1回で2,000ウォンの差です。1日4回乗る日なら<strong>8,000ウォン</strong>の節約になります。</p>\n<p>大人2人、15歳と8歳なら1回4,550ウォン。大人2人と6歳未満の子ども2人なら3,100ウォン。同じ乗車で大人1人につき3人まで無料だからです。6歳未満の4人目や、1人で乗る子どもは子ども運賃です。</p>\n<p>数え方は学年ではなく生年月日です。6歳の誕生日を迎えた日から子ども運賃、その前の日までは無料です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='buses'>バスと、ちょっと高いバス</h2>\n<p>ソウルのバスは現金を受け付けません。乗る方法はカードだけです。年齢別では幹線・支線が大人・青少年・子どもで<strong>1,500／900／550</strong>。ほかのバスは料金が別で、家族が驚くところです。</p>\n<div class='table-wrap'><table class='data'>\n<caption>ソウル市内バスの年齢・種類別運賃（ソウル特別市のバス運賃表、2023年8月12日改定、2026年12月18日確認）</caption>\n<thead><tr><th scope='col'>バス</th><th scope='col' class='num'>大人</th><th scope='col' class='num'>青少年 13〜18歳</th><th scope='col' class='num'>子ども 6〜12歳</th></tr></thead>\n<tbody>\n<tr><td>幹線・支線（青・緑）</td><td class='num'>1,500</td><td class='num'>900</td><td class='num'>550</td></tr>\n<tr><td>広域（赤）</td><td class='num'>3,000</td><td class='num'>1,700</td><td class='num'>1,500</td></tr>\n<tr><td>循環（黄）</td><td class='num'>1,400</td><td class='num'>800</td><td class='num'>500</td></tr>\n<tr><td>夜間（オウルバス）</td><td class='num'>2,500</td><td class='num'>1,600</td><td class='num'>1,400</td></tr>\n<tr><td>村バス</td><td class='num'>1,200</td><td class='num'>600</td><td class='num'>400</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>ソウル特別市のバス運賃表。幹線・支線は06:30前のカード運賃が大人1,200、青少年720、子ども440ウォン。オウルバスは夜間運行で早朝割引はありません。</p>\n<p>家族に関わる点が2つあります。幹線・支線も06:30前はカードで20%引きになり、大人1,200、青少年720、子ども440ウォン。地下鉄と同じ早朝の時間帯です。そして夜間のオウルバスは独自の料金（大人2,500）なので、遅い公演のあとの帰りは昼間の550にはなりません。</p>\n<p>漢江バスは別料金で、大人3,000、青少年1,800、子ども1,100ウォンです。</p>\n<p>乗継はいつものルールです。乗るときも降りるときもカードをタッチ。同じ行程の次の乗車は昼間<strong>30分</strong>以内、21:00〜07:00は<strong>60分</strong>以内なら含まれます。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='check'>最初の改札の前に3つ</h2>\n<p><strong>最初のコンビニで子どものカードを登録する。</strong>カード2枚、子どもの生年月日、パスポートを持って行けば1分。旅の間ずっと1,550が550になります。</p>\n<p><strong>1人1枚。</strong>子どもはそれぞれ自分のカードをタッチします。6歳未満は大人と一緒に通れば切符はいりません。</p>\n<p><strong>パスポートを手元に。</strong>カードに登録した生年月日が確認の根拠で、駅員が提示を求めることがあります。</p>\n</section>"
+  },
+  "zh-tw": {
+   "short": "兒童 550 韓元、青少年 900 韓元 — 要登記的卡片才算",
+   "kicker": "K-TripKit 部落格 · 交通與機場",
+   "h1": "首爾地鐵兒童票價：6–12 歲 550 韓元、13–18 歲 900 韓元，前提是卡片登記了生日",
+   "lead": "首爾地鐵 6 至 12 歲付 550 韓元，13 至 18 歲付 900 韓元，成人 1,550 韓元。折扣只出現在登記了孩子出生日期的交通卡上——在便利商店直接買的 T-money 會扣成人票價。年齡分級、公車票價表，以及一家四口實際要付多少。",
+   "title": "首爾地鐵兒童票價：6–12 歲 550 韓元、青少年 900 韓元",
+   "headline": "三種年齡、一次登記",
+   "description": "首爾地鐵按年齡收費：6–12 歲 550 韓元、13–18 歲 900 韓元、6 歲以下由同行照顧者帶可免費。卡片必須登記；06:30 前是 440 與 720 韓元；一家四口一趟 4,200 韓元。2026年12月18日確認。",
+   "summary": [
+    "首爾地鐵 6 至 12 歲付 550 韓元、13 至 18 歲付 900 韓元，成人 1,550 韓元——限前 10 公里，且卡片要登記出生日期。",
+    "沒登記的 T-money 每過一次閘門都收成人票價；成人拿兒童或青少年卡使用，罰款是基本票價的 30 倍。",
+    "6 歲以下由照顧者同行可免費，每位成人最多帶三名；06:30 前刷卡票價再打八折：兒童 440、青少年 720 韓元。"
+   ],
+   "keywords": [
+    "首爾地鐵 兒童票價",
+    "韓國地鐵 兒童票",
+    "T-money 兒童卡 登記",
+    "首爾地鐵 青少年 票價",
+    "首爾 地鐵 家庭"
+   ],
+   "cover_alt": "溫暖的冬日插畫：一家四口在首爾地鐵閘門前刷交通卡，後方服務台裡的站務員面帶微笑",
+   "figure": {
+    "unit": "韓元",
+    "bars": [
+     {
+      "label": "成人 19 歲以上",
+      "text": "1,550",
+      "value": 1550,
+      "note": "前 10 公里，卡片"
+     },
+     {
+      "label": "青少年 13–18 歲",
+      "text": "900",
+      "value": 900,
+      "note": "已登記卡片"
+     },
+     {
+      "label": "兒童 6–12 歲",
+      "text": "550",
+      "value": 550,
+      "note": "已登記卡片"
+     },
+     {
+      "label": "06:30 前的兒童",
+      "text": "440",
+      "value": 440,
+      "note": "八折，限卡片",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "首爾地鐵前 10 公里的交通卡基本票價（按年齡），以及 06:30 前八折的兒童票價。首爾市政府與 Visit Seoul 票價表，2026年12月18日確認。",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "首爾地鐵兒童票多少錢？",
+     "6 至 12 歲 550 韓元、13 至 18 歲 900 韓元，用已登記的交通卡搭前 10 公里。成人用同一張卡是 1,550 韓元。"
+    ],
+    [
+     "T-money 卡一定要替孩子登記嗎？",
+     "要。新買的 T-money 是成人卡。請在便利商店或地鐵站服務台出示卡片與身分證件，登記孩子的出生日期；沒有這個步驟，閘門會扣 1,550 韓元。"
+    ],
+    [
+     "6 歲以下搭地鐵免費嗎？",
+     "免費，地鐵和首爾市內公車都一樣，每位同行成人最多帶三名 6 歲以下兒童。第四名，或獨自搭乘的兒童，要付兒童票。"
+    ],
+    [
+     "青少年的單程票多少錢？",
+     "官方表格有出入：首爾市物價資訊說青少年折扣不適用單程票，因此收一般票價 1,650 韓元；Visit Seoul 則列 1,500 韓元。請看售票機螢幕上的價格。"
+    ],
+    [
+     "06:30 前搭地鐵比較便宜嗎？",
+     "是。06:30 前首次刷卡打八折：兒童 440、青少年 720、成人 1,240 韓元。"
+    ],
+    [
+     "成人用了兒童卡會怎樣？",
+     "T-money 警告罰款是基本票價的 30 倍。請依實際搭乘者的年齡登記每一張卡。"
+    ]
+   ],
+   "sources": [
+    [
+     "首爾特別市 — 地鐵票價與轉乘優惠（年齡別票價、清晨優惠）",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "首爾特別市 — 交通方式（公車年齡別票價、6 歲以下免費、轉乘）",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/"
+    ],
+    [
+     "首爾特別市 — 大眾運輸票價（青少年與兒童基本票價及加價）",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — 首爾交通（年齡別票價、單程票、漢江公車）",
+     "https://english.visitseoul.net/getting-around-seoul/1184"
+    ],
+    [
+     "T-money — 外國旅客指南（兒童與青少年登記、加值、退款）",
+     "https://pay.tmoney.co.kr/ncs/pct/ugd/ReadFrgnGd.dev"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>結論：三種年齡，服務台的一道手續</h2>\n<p>首爾地鐵票價分成三個年齡。成人（19 歲以上）用交通卡前 10 公里 <strong>1,550 韓元</strong>；青少年（13 至 18 歲）<strong>900</strong>；兒童（6 至 12 歲）<strong>550</strong>。6 歲以下由照顧者同行可免費，每位成人最多帶三名兒童。</p>\n<p>家庭最常漏掉的一步是卡片。便利商店買的 T-money 出廠時是成人卡。在孩子生日登記上去之前，閘門都把它讀成成人卡，每次扣 1,550 韓元——每一趟、兩個孩子都一樣。</p>\n<p>只要在便利商店或地鐵站服務台登記一次，之後同一趟行程就是 550 或 900 韓元。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>各年齡付多少：依票種與時間</h2>\n<div class='table-wrap'><table class='data'>\n<caption>首爾地鐵前 10 公里依年齡與票種的票價（卡片票價自 2025 年 6 月 28 日起實施，2026年12月18日確認）</caption>\n<thead><tr><th scope='col'>乘客</th><th scope='col' class='num'>交通卡</th><th scope='col' class='num'>單程票</th><th scope='col' class='num'>06:30 前的卡片</th></tr></thead>\n<tbody>\n<tr><td>成人（19 歲以上）</td><td class='num'>1,550</td><td class='num'>1,650</td><td class='num'>1,240</td></tr>\n<tr><td>青少年（13–18 歲）</td><td class='num'>900</td><td class='num'>1,650*</td><td class='num'>720</td></tr>\n<tr><td>兒童（6–12 歲）</td><td class='num'>550</td><td class='num'>550</td><td class='num'>440</td></tr>\n<tr><td>6 歲以下，由照顧者同行</td><td class='num'>免費，每位成人最多 3 名</td><td class='num'>—</td><td class='num'>—</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>卡片票價與單程票來自首爾特別市地鐵票價表與市府物價資訊；清晨欄是 06:30 前首次刷卡打八折的價格。*首爾市物價資訊說青少年單程票沒有折扣、收成人一般票價 1,650 韓元，Visit Seoul 則列 1,500。以售票機螢幕為準。</p>\n<p>有兩個格子值得再看一眼。兒童單程票和卡片同價（<strong>550</strong>），所以不想登記卡片的家庭也不會吃虧。青少年不是：市府物價資訊說青少年折扣不適用單程票，所以表格填 1,650——儘管 Visit Seoul 的旅客票價表寫的是 1,500。付款前先看售票機上的數字。</p>\n<p>清晨欄是同樣的 20% 折扣，限 <strong>06:30</strong> 前的首次刷卡，按年齡計算：成人 1,240、青少年 720、兒童 440 韓元。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='register'>讓 550 站得住的那道登記</h2>\n<p>T-money 自己的指南寫得很清楚。兒童與青少年要先把生日登記在卡上，才有折扣票價——在便利商店或地鐵站服務台，帶著卡片與身分證件辦理。</p>\n<p>請帶孩子的護照或護照照片：登記時要出示出生日期。卡片本身約 <strong>3,000 韓元</strong>，登記整趟旅程只需一次；同一個櫃台還能加值 1,000 至 90,000 韓元。</p>\n<p>罰則大到值得一說：T-money 警告，成人使用兒童或青少年卡會被罰<strong>基本票價的 30 倍</strong>。折扣是屬於卡上那個年齡的，不是屬於那張卡的。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='distance'>超過 10 公里，加價也比較少</h2>\n<p>首爾按距離計價：前 10 公里是基本票價，成人之後每 5 公里加 100 韓元，到 50 公里為止。年齡分級也有自己的加價——在同樣的距離基準下，青少年 <strong>80 韓元</strong>、兒童 <strong>50 韓元</strong>，成人是 100 韓元。</p>\n{{FIGURE}}\n<p>首爾市中心多數行程都在基本區間內，所以表格上的 550 和 900 就是你在閘門實際看到的數字。橫跨市區的長途，兒童每段加價是 50 韓元，不是 100。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='family'>一家四口要付多少</h2>\n<p>兩位成人加兩位 6 至 12 歲的孩子：一趟 <strong>4,200 韓元</strong>（1,550＋1,550＋550＋550），四人都付成人票則是 6,200 韓元。一天搭四趟，現省 <strong>8,000 韓元</strong>。</p>\n<p>兩位成人、一位 15 歲、一位 8 歲：一趟 4,550 韓元。兩位成人加兩位 6 歲以下：3,100 韓元——孩子免費，同一趟車每位成人最多帶三名。第四名 6 歲以下兒童，或獨自搭乘的孩子，要付兒童票。</p>\n<p>計算看的是出生日期，不是學年：過了六歲生日當天起算兒童票，前一天免費。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='buses'>公車，以及比較貴的那一種</h2>\n<p>首爾公車不收現金——卡片是唯一的上車方式。依年齡，幹線與支線公車成人、青少年、兒童分別是 <strong>1,500／900／550</strong> 韓元。其他公車等級另有票價，這正是家庭容易嚇到的地方：</p>\n<div class='table-wrap'><table class='data'>\n<caption>首爾市區公車依年齡與車種票價（首爾特別市公車票價表，2023 年 8 月 12 日調漲，2026年12月18日確認）</caption>\n<thead><tr><th scope='col'>公車</th><th scope='col' class='num'>成人</th><th scope='col' class='num'>青少年 13–18 歲</th><th scope='col' class='num'>兒童 6–12 歲</th></tr></thead>\n<tbody>\n<tr><td>幹線・支線（藍、綠）</td><td class='num'>1,500</td><td class='num'>900</td><td class='num'>550</td></tr>\n<tr><td>廣域（紅）</td><td class='num'>3,000</td><td class='num'>1,700</td><td class='num'>1,500</td></tr>\n<tr><td>循環（黃）</td><td class='num'>1,400</td><td class='num'>800</td><td class='num'>500</td></tr>\n<tr><td>夜間（貓頭鷹公車）</td><td class='num'>2,500</td><td class='num'>1,600</td><td class='num'>1,400</td></tr>\n<tr><td>社區公車</td><td class='num'>1,200</td><td class='num'>600</td><td class='num'>400</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>首爾特別市公車票價表。幹線與支線在 06:30 前刷卡為成人 1,200、青少年 720、兒童 440 韓元。夜間貓頭鷹公車沒有清晨優惠。</p>\n<p>對家庭有兩件事要注意。幹線與支線在 06:30 前刷卡也打八折——成人 1,200、青少年 720、兒童 440 韓元，與地鐵同一個清晨時段。而夜間貓頭鷹公車是獨立的票價（成人 2,500），所以晚場結束後的回家路不會是白天的 550。</p>\n<p>漢江公車另外計價：成人 3,000、青少年 1,800、兒童 1,100 韓元。</p>\n<p>轉乘照一般規則：上下車都要刷卡，同一行程的下一段在白天 <strong>30 分鐘</strong>內、21:00 至 07:00 的 <strong>60 分鐘</strong>內都包含在內。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='check'>第一次進閘門前的三件事</h2>\n<p><strong>在第一家便利商店登記兒童卡。</strong>帶兩張卡、孩子的出生日期和護照，只要一分鐘，整趟旅程的 1,550 就變成 550。</p>\n<p><strong>一人一張卡。</strong>每個孩子刷自己的卡；6 歲以下跟著大人走，不用票。</p>\n<p><strong>護照放在手邊。</strong>卡上登記的出生日期就是查驗依據，站務人員可能會要求出示。</p>\n</section>"
+  },
+  "zh-cn": {
+   "short": "儿童 550 韩元、青少年 900 韩元 — 要登记的卡片才算",
+   "kicker": "K-TripKit 博客 · 交通与机场",
+   "h1": "首尔地铁儿童票价：6–12 岁 550 韩元、13–18 岁 900 韩元，前提是卡片登记了生日",
+   "lead": "首尔地铁 6 至 12 岁付 550 韩元，13 至 18 岁付 900 韩元，成人 1,550 韩元。折扣只出现在登记了孩子出生日期的交通卡上——在便利店直接买的 T-money 会扣成人票价。年龄分级、公交票价表，以及一家四口实际要付多少。",
+   "title": "首尔地铁儿童票价：6–12 岁 550 韩元、青少年 900 韩元",
+   "headline": "三种年龄、一次登记",
+   "description": "首尔地铁按年龄收费：6–12 岁 550 韩元、13–18 岁 900 韩元、6 岁以下由同行看护人带可免费。卡片必须登记；06:30 前是 440 与 720 韩元；一家四口一趟 4,200 韩元。2026年12月18日确认。",
+   "summary": [
+    "首尔地铁 6 至 12 岁付 550 韩元、13 至 18 岁付 900 韩元，成人 1,550 韩元——限前 10 公里，且卡片要登记出生日期。",
+    "没登记的 T-money 每过一次闸门都收成人票价；成人拿儿童或青少年卡使用，罚款是基本票价的 30 倍。",
+    "6 岁以下由看护人同行可免费，每位成人最多带三名；06:30 前刷卡票价再打八折：儿童 440、青少年 720 韩元。"
+   ],
+   "keywords": [
+    "首尔地铁 儿童票价",
+    "韩国地铁 儿童票",
+    "T-money 儿童卡 登记",
+    "首尔地铁 青少年 票价",
+    "首尔 地铁 家庭"
+   ],
+   "cover_alt": "温暖的冬日插画：一家四口在首尔地铁闸门前刷交通卡，后方服务台里的站务员面带微笑",
+   "figure": {
+    "unit": "韩元",
+    "bars": [
+     {
+      "label": "成人 19 岁以上",
+      "text": "1,550",
+      "value": 1550,
+      "note": "前 10 公里，卡片"
+     },
+     {
+      "label": "青少年 13–18 岁",
+      "text": "900",
+      "value": 900,
+      "note": "已登记卡片"
+     },
+     {
+      "label": "儿童 6–12 岁",
+      "text": "550",
+      "value": 550,
+      "note": "已登记卡片"
+     },
+     {
+      "label": "06:30 前的儿童",
+      "text": "440",
+      "value": 440,
+      "note": "八折，限卡片",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "首尔地铁前 10 公里的交通卡基本票价（按年龄），以及 06:30 前八折的儿童票价。首尔市政府与 Visit Seoul 票价表，2026年12月18日确认。",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "首尔地铁儿童票多少钱？",
+     "6 至 12 岁 550 韩元、13 至 18 岁 900 韩元，用已登记的交通卡乘前 10 公里。成人用同一张卡是 1,550 韩元。"
+    ],
+    [
+     "T-money 卡一定要给孩子登记吗？",
+     "要。新买的 T-money 是成人卡。请在便利店或地铁站服务台出示卡片和身份证件，登记孩子的出生日期；没有这一步，闸机会扣 1,550 韩元。"
+    ],
+    [
+     "6 岁以下坐地铁免费吗？",
+     "免费，地铁和首尔市内公交都一样，每位同行成人最多带三名 6 岁以下儿童。第四名，或独自乘车的儿童，要付儿童票。"
+    ],
+    [
+     "青少年单程票多少钱？",
+     "官方表格有出入：首尔市物价信息说青少年折扣不适用单程票，因此收一般票价 1,650 韩元；Visit Seoul 则列 1,500 韩元。请看售票机屏幕上的价格。"
+    ],
+    [
+     "06:30 前坐地铁更便宜吗？",
+     "是。06:30 前首次刷卡打八折：儿童 440、青少年 720、成人 1,240 韩元。"
+    ],
+    [
+     "成人用了儿童卡会怎样？",
+     "T-money 警告罚款是基本票价的 30 倍。请按实际乘车人的年龄登记每一张卡。"
+    ]
+   ],
+   "sources": [
+    [
+     "首尔特别市 — 地铁票价与换乘优惠（按年龄票价、清晨优惠）",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "首尔特别市 — 交通方式（公交按年龄票价、6 岁以下免费、换乘）",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/"
+    ],
+    [
+     "首尔特别市 — 公共交通票价（青少年与儿童基本票价及加价）",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — 首尔交通（按年龄票价、单程票、汉江公交）",
+     "https://english.visitseoul.net/getting-around-seoul/1184"
+    ],
+    [
+     "T-money — 外国旅客指南（儿童与青少年登记、充值、退款）",
+     "https://pay.tmoney.co.kr/ncs/pct/ugd/ReadFrgnGd.dev"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>结论：三种年龄，服务台的一道手续</h2>\n<p>首尔地铁票价分成三个年龄。成人（19 岁以上）用交通卡前 10 公里 <strong>1,550 韩元</strong>；青少年（13 至 18 岁）<strong>900</strong>；儿童（6 至 12 岁）<strong>550</strong>。6 岁以下由看护人同行可免费，每位成人最多带三名儿童。</p>\n<p>家庭最常漏掉的一步是卡片。便利店买的 T-money 出厂时是成人卡。在孩子生日登记上去之前，闸门都把它读成成人卡，每次扣 1,550 韩元——每一趟、两个孩子都一样。</p>\n<p>只要在便利店或地铁站服务台登记一次，之后同一趟行程就是 550 或 900 韩元。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>各年龄付多少：按票种与时间</h2>\n<div class='table-wrap'><table class='data'>\n<caption>首尔地铁前 10 公里按年龄与票种的票价（卡片票价自 2025 年 6 月 28 日起实施，2026年12月18日确认）</caption>\n<thead><tr><th scope='col'>乘客</th><th scope='col' class='num'>交通卡</th><th scope='col' class='num'>单程票</th><th scope='col' class='num'>06:30 前的卡片</th></tr></thead>\n<tbody>\n<tr><td>成人（19 岁以上）</td><td class='num'>1,550</td><td class='num'>1,650</td><td class='num'>1,240</td></tr>\n<tr><td>青少年（13–18 岁）</td><td class='num'>900</td><td class='num'>1,650*</td><td class='num'>720</td></tr>\n<tr><td>儿童（6–12 岁）</td><td class='num'>550</td><td class='num'>550</td><td class='num'>440</td></tr>\n<tr><td>6 岁以下，由看护人同行</td><td class='num'>免费，每位成人最多 3 名</td><td class='num'>—</td><td class='num'>—</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>卡片票价与单程票来自首尔特别市地铁票价表与市府物价信息；清晨栏是 06:30 前首次刷卡打八折的价格。*首尔市物价信息说青少年单程票没有折扣、收成人一般票价 1,650 韩元，Visit Seoul 则列 1,500。以售票机屏幕为准。</p>\n<p>有两个格子值得再看一眼。儿童单程票和卡片同价（<strong>550</strong>），所以不想登记卡片的家庭也不会吃亏。青少年不是：市府物价信息说青少年折扣不适用单程票，所以表格填 1,650——尽管 Visit Seoul 的旅客票价表写的是 1,500。付款前先看售票机上的数字。</p>\n<p>清晨栏是同样的 20% 折扣，限 <strong>06:30</strong> 前的首次刷卡，按年龄计算：成人 1,240、青少年 720、儿童 440 韩元。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='register'>让 550 站得住的那道登记</h2>\n<p>T-money 自己的指南写得很清楚。儿童与青少年要先把生日登记在卡上，才有折扣票价——在便利店或地铁站服务台，带着卡片和身份证件办理。</p>\n<p>请带孩子的护照或护照照片：登记时要出示出生日期。卡片本身约 <strong>3,000 韩元</strong>，登记整趟旅程只需一次；同一个柜台还能充值 1,000 至 90,000 韩元。</p>\n<p>罚则大到值得一提：T-money 警告，成人使用儿童或青少年卡会被罚<strong>基本票价的 30 倍</strong>。折扣属于卡上那个年龄，不属于那张卡。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='distance'>超过 10 公里，加价也比较少</h2>\n<p>首尔按距离计价：前 10 公里是基本票价，成人之后每 5 公里加 100 韩元，到 50 公里为止。年龄分级也有自己的加价——在同样的距离基准下，青少年 <strong>80 韩元</strong>、儿童 <strong>50 韩元</strong>，成人是 100 韩元。</p>\n{{FIGURE}}\n<p>首尔市中心多数行程都在基本区间内，所以表格上的 550 和 900 就是你在闸门实际看到的数字。横跨市区的长途，儿童每段加价是 50 韩元，不是 100。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='family'>一家四口要付多少</h2>\n<p>两位成人加两位 6 至 12 岁的孩子：一趟 <strong>4,200 韩元</strong>（1,550＋1,550＋550＋550），四人都付成人票则是 6,200 韩元。一天乘四趟，省下 <strong>8,000 韩元</strong>。</p>\n<p>两位成人、一位 15 岁、一位 8 岁：一趟 4,550 韩元。两位成人加两位 6 岁以下：3,100 韩元——孩子免费，同一趟车每位成人最多带三名。第四名 6 岁以下儿童，或独自乘车的孩子，要付儿童票。</p>\n<p>计算看的是出生日期，不是学年：过了六岁生日当天起算儿童票，前一天免费。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='buses'>公交，以及比较贵的那一种</h2>\n<p>首尔公交不收现金——卡片是唯一的上车方式。按年龄，干线与支线公交成人、青少年、儿童分别是 <strong>1,500／900／550</strong> 韩元。其他公交等级另有票价，这正是家庭容易吓到的地方：</p>\n<div class='table-wrap'><table class='data'>\n<caption>首尔市区公交按年龄与车种票价（首尔特别市公交票价表，2023 年 8 月 12 日调涨，2026年12月18日确认）</caption>\n<thead><tr><th scope='col'>公交</th><th scope='col' class='num'>成人</th><th scope='col' class='num'>青少年 13–18 岁</th><th scope='col' class='num'>儿童 6–12 岁</th></tr></thead>\n<tbody>\n<tr><td>干线・支线（蓝、绿）</td><td class='num'>1,500</td><td class='num'>900</td><td class='num'>550</td></tr>\n<tr><td>广域（红）</td><td class='num'>3,000</td><td class='num'>1,700</td><td class='num'>1,500</td></tr>\n<tr><td>循环（黄）</td><td class='num'>1,400</td><td class='num'>800</td><td class='num'>500</td></tr>\n<tr><td>夜间（猫头鹰公交）</td><td class='num'>2,500</td><td class='num'>1,600</td><td class='num'>1,400</td></tr>\n<tr><td>社区公交</td><td class='num'>1,200</td><td class='num'>600</td><td class='num'>400</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>首尔特别市公交票价表。干线与支线在 06:30 前刷卡为成人 1,200、青少年 720、儿童 440 韩元。夜间猫头鹰公交没有清晨优惠。</p>\n<p>对家庭有两件事要注意。干线与支线在 06:30 前刷卡也打八折——成人 1,200、青少年 720、儿童 440 韩元，与地铁同一个清晨时段。而夜间猫头鹰公交是独立的票价（成人 2,500），所以晚场结束后的回家路不会是白天的 550。</p>\n<p>汉江公交另外计价：成人 3,000、青少年 1,800、儿童 1,100 韩元。</p>\n<p>换乘照一般规则：上下车都要刷卡，同一行程的下一段在白天 <strong>30 分钟</strong>内、21:00 至 07:00 的 <strong>60 分钟</strong>内都包含在内。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='check'>第一次进闸门前的三件事</h2>\n<p><strong>在第一家便利店登记儿童卡。</strong>带两张卡、孩子的出生日期和护照，只要一分钟，整趟旅程的 1,550 就变成 550。</p>\n<p><strong>一人一张卡。</strong>每个孩子刷自己的卡；6 岁以下跟着大人走，不用票。</p>\n<p><strong>护照放在手边。</strong>卡上登记的出生日期就是查验依据，站务人员可能会要求出示。</p>\n</section>"
+  },
+  "ko": {
+   "short": "어린이 550원, 청소년 900원 — 등록한 카드여야",
+   "kicker": "K-TripKit 블로그 · 교통·공항",
+   "h1": "서울 지하철 어린이 요금: 6~12세 550원, 13~18세 900원 — 카드에 생일이 적혀 있을 때",
+   "lead": "서울 지하철은 6~12세가 550원, 13~18세가 900원이고 어른은 1,550원입니다. 할인은 생년월일을 등록한 교통카드에만 붙습니다. 편의점에서 바로 산 T-money는 어른 요금을 뺍니다. 나이 구간, 버스 요금표, 그리고 네 식구가 실제로 내는 돈까지.",
+   "title": "서울 지하철 어린이 요금: 6~12세 550원, 청소년 900원",
+   "headline": "세 나이, 한 번의 등록",
+   "description": "서울 지하철 나이별 요금. 6~12세 550원, 13~18세 900원, 6세 미만은 보호자 동반 시 무료. 카드는 등록해야 하고, 06:30 전엔 440·720원. 네 식구는 한 번에 4,200원. 2026년 12월 18일 확인.",
+   "summary": [
+    "6~12세는 550원, 13~18세는 900원, 어른은 1,550원입니다. 처음 10km, 생년월일을 등록한 교통카드 기준입니다.",
+    "등록하지 않은 T-money는 개찰구마다 어른 요금을 빼고, 어른이 어린이·청소년 카드를 쓰면 기본요금의 30배가 과태료입니다.",
+    "6세 미만은 보호자 한 명당 세 명까지 무료. 06:30 전 카드 요금은 20% 할인돼 어린이 440원, 청소년 720원입니다."
+   ],
+   "keywords": [
+    "서울 지하철 어린이 요금",
+    "한국 지하철 어린이 표",
+    "T-money 어린이 카드 등록",
+    "서울 지하철 청소년 요금",
+    "서울 지하철 가족 요금"
+   ],
+   "cover_alt": "서울 지하철 개찰구에서 교통카드를 대는 네 식구와 뒤쪽 안내소에서 웃는 역무원을 그린 따뜻한 겨울 일러스트",
+   "figure": {
+    "unit": "원",
+    "bars": [
+     {
+      "label": "어른 19세 이상",
+      "text": "1,550",
+      "value": 1550,
+      "note": "10km 이내, 카드"
+     },
+     {
+      "label": "청소년 13~18세",
+      "text": "900",
+      "value": 900,
+      "note": "등록한 카드"
+     },
+     {
+      "label": "어린이 6~12세",
+      "text": "550",
+      "value": 550,
+      "note": "등록한 카드"
+     },
+     {
+      "label": "06:30 전 어린이",
+      "text": "440",
+      "value": 440,
+      "note": "20% 할인, 카드만",
+      "tone": "accent"
+     }
+    ]
+   },
+   "figure_caption": "서울 지하철 처음 10km 교통카드 기본요금(나이별)과 06:30 전 20% 할인 어린이 요금. 서울특별시·Visit Seoul 요금표, 2026년 12월 18일 확인.",
+   "read_minutes": 5,
+   "faq": [
+    [
+     "서울 지하철 어린이 요금은 얼마인가요?",
+     "6~12세 550원, 13~18세 900원입니다. 생년월일을 등록한 교통카드로 처음 10km까지입니다. 어른은 같은 카드로 1,550원입니다."
+    ],
+    [
+     "T-money 카드를 아이 이름으로 꼭 등록해야 하나요?",
+     "네. 새 T-money는 어른 카드입니다. 편의점이나 지하철역 안내소에서 아이의 생년월일과 신분증을 보여 주고 등록하세요. 등록하지 않으면 개찰구가 1,550원을 뺍니다."
+    ],
+    [
+     "6세 미만은 지하철이 무료인가요?",
+     "네. 지하철과 서울 시내버스 모두 동반 보호자 한 명당 6세 미만 세 명까지 무료입니다. 네 번째 아이거나 혼자 타는 아이는 어린이 요금입니다."
+    ],
+    [
+     "청소년 1회권은 얼마인가요?",
+     "공식 표가 엇갈립니다. 서울시 물가정보는 청소년 할인이 1회권에는 적용되지 않아 일반 요금 1,650원이라고 하고, Visit Seoul은 1,500원으로 적습니다. 발매기 화면의 금액을 확인하세요."
+    ],
+    [
+     "06:30 전에는 어린이 요금이 싼가요?",
+     "네. 06:30 전 첫 승차를 카드로 하면 20% 할인돼 어린이 440원, 청소년 720원, 어른 1,240원입니다."
+    ],
+    [
+     "어른이 어린이 카드를 쓰면 어떻게 되나요?",
+     "T-money는 기본요금의 30배 과태료를 경고합니다. 카드는 쓰는 사람의 나이로 등록하세요."
+    ]
+   ],
+   "sources": [
+    [
+     "서울특별시 — 지하철 요금과 환승 할인(나이별 요금, 조조 할인)",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "서울특별시 — 교통수단(버스 나이별 요금, 6세 미만 무료, 환승)",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/"
+    ],
+    [
+     "서울특별시 — 대중교통 요금(청소년·어린이 기본요금과 추가요금)",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — 서울에서 이동하기(나이별 요금, 1회권, 한강버스)",
+     "https://english.visitseoul.net/getting-around-seoul/1184"
+    ],
+    [
+     "T-money — 외국인 안내(어린이·청소년 등록, 충전, 환불)",
+     "https://pay.tmoney.co.kr/ncs/pct/ugd/ReadFrgnGd.dev"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>결론: 세 나이, 안내소에서 한 번</h2>\n<p>서울 지하철 요금은 세 나이로 나뉩니다. 어른(19세 이상)은 교통카드로 처음 10km가 <strong>1,550원</strong>, 청소년(13~18세)은 <strong>900원</strong>, 어린이(6~12세)는 <strong>550원</strong>입니다. 6세 미만은 보호자와 함께면 무료이고, 어른 한 명당 세 명까지입니다.</p>\n<p>가정이 놓치는 단계는 카드입니다. 편의점에서 산 T-money는 어른 카드로 태어납니다. 아이의 생년월일을 등록하기 전까지 개찰구는 어른 카드로 읽고 1,550원을 뺍니다. 매번, 아이 둘 다요.</p>\n<p>편의점이나 지하철역 안내소에서 한 번 등록하면 그 여행 내내 같은 승차가 550원이나 900원이 됩니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>나이별 지갑에서 나가는 돈: 표와 시간</h2>\n<div class='table-wrap'><table class='data'>\n<caption>서울 지하철 처음 10km 나이·승차권별 요금(카드 요금은 2025년 6월 28일 시행, 2026년 12월 18일 확인)</caption>\n<thead><tr><th scope='col'>승객</th><th scope='col' class='num'>교통카드</th><th scope='col' class='num'>1회권</th><th scope='col' class='num'>06:30 전 카드</th></tr></thead>\n<tbody>\n<tr><td>어른(19세 이상)</td><td class='num'>1,550</td><td class='num'>1,650</td><td class='num'>1,240</td></tr>\n<tr><td>청소년(13~18세)</td><td class='num'>900</td><td class='num'>1,650*</td><td class='num'>720</td></tr>\n<tr><td>어린이(6~12세)</td><td class='num'>550</td><td class='num'>550</td><td class='num'>440</td></tr>\n<tr><td>6세 미만(보호자 동반)</td><td class='num'>무료, 어른 1인당 3명</td><td class='num'>—</td><td class='num'>—</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>카드·1회권 요금은 서울특별시 지하철 요금표와 서울시 물가정보에서. 조조 열은 06:30 전 첫 승차에 카드로 받는 20% 할인입니다. *서울시 물가정보는 청소년 1회권에 할인이 없어 어른 일반 요금 1,650원이라고 하지만 Visit Seoul은 1,500원으로 적습니다. 발매기 화면이 기준입니다.</p>\n<p>두 칸은 다시 볼 만합니다. 어린이 1회권은 카드와 같은 <strong>550원</strong>이라, 카드를 등록하기 싫은 가정도 손해가 없습니다. 청소년은 다릅니다. 서울시 물가정보는 청소년 할인이 1회권에는 적용되지 않는다고 해서 표에 1,650원이 적혔습니다(Visit Seoul의 관광객용 표는 1,500원). 내기 전에 발매기 화면을 보세요.</p>\n<p>조조 열은 <strong>06:30</strong> 전 첫 승차에 같은 20% 할인이 나이별로 붙습니다. 어른 1,240원, 청소년 720원, 어린이 440원입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='register'>550원을 유지시켜 주는 등록</h2>\n<p>T-money 자체 안내는 구체적입니다. 어린이와 청소년이 할인 요금을 받으려면 카드에 생년월일을 등록해야 합니다. 편의점이나 지하철역 안내소에서 카드와 신분증을 보여 주면 됩니다.</p>\n<p>아이의 여권이나 여권 사진을 챙기세요. 카드에 등록하는 생년월일을 보여 줘야 합니다. 카드 값은 약 <strong>3,000원</strong>이고 등록은 여행에 한 번이면 되며, 같은 곳에서 1,000~90,000원을 충전할 수 있습니다.</p>\n<p>과태료는 언급할 만큼 큽니다. T-money는 어른이 어린이·청소년 카드를 쓰면 <strong>기본요금의 30배</strong>를 과태료로 낸다고 경고합니다. 할인은 카드의 것이 아니라 카드에 적힌 나이의 것입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='distance'>10km를 넘으면 추가 요금도 작아진다</h2>\n<p>서울은 거리로 요금을 매깁니다. 처음 10km가 기본요금이고, 어른은 50km까지 5km마다 100원이 붙습니다. 나이 구간에도 각자의 추가 요금이 있습니다. 같은 거리 기준으로 청소년 <strong>80원</strong>, 어린이 <strong>50원</strong>, 어른 100원입니다.</p>\n{{FIGURE}}\n<p>서울 도심 대부분의 이동은 기본 구간 안에 들어오므로, 표의 550원과 900원이 개찰구에서 실제로 보는 숫자입니다. 도시를 가로지르는 장거리라면 어린이 추가 요금이 구간마다 100원이 아니라 50원씩 오릅니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='family'>네 식구는 얼마를 내나</h2>\n<p>어른 둘과 6~12세 아이 둘: 한 번에 <strong>4,200원</strong>(1,550+1,550+550+550)입니다. 넷 다 어른 요금을 내면 6,200원이니 한 번에 2,000원 차이, 하루 네 번 타는 날이면 <strong>8,000원</strong>이 남습니다.</p>\n<p>어른 둘에 15세와 8세: 한 번 4,550원. 어른 둘에 6세 미만 둘: 3,100원입니다. 같은 승차에 어른 한 명당 세 명까지 무료라서요. 6세 미만이 네 명이거나 혼자 타는 아이는 어린이 요금입니다.</p>\n<p>셈은 학년이 아니라 생년월일로 합니다. 여섯 살 생일이 지난 날부터 어린이 요금이고, 그 전날까지는 무료입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='buses'>버스, 그리고 조금 더 비싼 버스</h2>\n<p>서울 버스는 현금을 받지 않습니다. 타는 방법은 카드뿐입니다. 나이별로 간선·지선이 어른·청소년·어린이 <strong>1,500 / 900 / 550원</strong>입니다. 다른 버스는 요금이 따로 있고, 가정이 놀라는 곳이 바로 여기입니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>서울 시내버스 나이·종류별 요금(서울특별시 버스 요금표, 2023년 8월 12일 인상, 2026년 12월 18일 확인)</caption>\n<thead><tr><th scope='col'>버스</th><th scope='col' class='num'>어른</th><th scope='col' class='num'>청소년 13~18세</th><th scope='col' class='num'>어린이 6~12세</th></tr></thead>\n<tbody>\n<tr><td>간선·지선(파랑·초록)</td><td class='num'>1,500</td><td class='num'>900</td><td class='num'>550</td></tr>\n<tr><td>광역(빨강)</td><td class='num'>3,000</td><td class='num'>1,700</td><td class='num'>1,500</td></tr>\n<tr><td>순환(노랑)</td><td class='num'>1,400</td><td class='num'>800</td><td class='num'>500</td></tr>\n<tr><td>심야(올빼미버스)</td><td class='num'>2,500</td><td class='num'>1,600</td><td class='num'>1,400</td></tr>\n<tr><td>마을버스</td><td class='num'>1,200</td><td class='num'>600</td><td class='num'>400</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>서울특별시 버스 요금표. 간선·지선은 06:30 전 카드 요금이 어른 1,200원, 청소년 720원, 어린이 440원입니다. 올빼미버스는 심야 운행으로 조조 할인이 없습니다.</p>\n<p>가정과 관련해 두 가지가 있습니다. 간선·지선도 06:30 전에는 카드로 20% 할인돼 어른 1,200원, 청소년 720원, 어린이 440원입니다. 지하철과 같은 이른 아침 시간대입니다. 그리고 심야 올빼미버스는 요금이 따로라(어른 2,500원) 늦은 공연 뒤 귀갓길은 낮의 550원이 아닙니다.</p>\n<p>한강버스는 별도 요금입니다. 어른 3,000원, 청소년 1,800원, 어린이 1,100원입니다.</p>\n<p>환승은 늘 쓰는 규칙 그대로입니다. 타고 내릴 때 모두 카드를 찍으면, 같은 이동의 다음 승차는 낮 <strong>30분</strong> 안, 21:00~07:00에는 <strong>60분</strong> 안이면 포함됩니다.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='check'>첫 개찰구 앞에서 세 가지</h2>\n<p><strong>첫 편의점에서 아이 카드를 등록한다.</strong> 카드 두 장, 아이 생년월일, 여권을 들고 가면 1분이면 끝나고, 여행 내내 1,550원이 550원이 됩니다.</p>\n<p><strong>한 사람에 한 장.</strong> 아이는 각자 자기 카드를 찍습니다. 6세 미만은 어른과 함께 통과하면 표가 필요 없습니다.</p>\n<p><strong>여권을 손에.</strong> 카드에 등록한 생년월일이 확인 근거이고, 역무원이 보여 달라고 할 수 있습니다.</p>\n</section>"
+  }
+ }
+}

@@ -849,6 +849,77 @@ check(data.AREX_EXPRESS - data.AREX_T2_SEOUL == 7_650 and "7,650" in TERM,
 check(round((data.AREX_EXPRESS - data.AREX_T1_SEOUL) / 16) == 516 and "516" in TERM,
       "terminal post: won-per-minute no longer computes")
 
+# --- 2026-12-18 batch -------------------------------------------------------
+# Child fares: the adult base fare from data.py, the bands from the Seoul fare
+# tables, the 20% early-morning cut and the family arithmetic.
+KIDS = POSTS["korea-transit-card-for-kids-2026"]["langs"]["en"]["body"]
+check(f"{data.SUBWAY_FARE:,}" in KIDS, "kids post: adult subway fare drifted")
+for _v in (900, 550, 1_650, 1_240, 720, 440):
+    check(f"{_v:,}" in KIDS, f"kids post: fare {_v:,} missing")
+check(round(data.SUBWAY_FARE * 0.8) == 1_240, "kids post: early-morning adult fare")
+check(round(900 * 0.8) == 720 and round(550 * 0.8) == 440,
+      "kids post: early-morning youth and child fare")
+check(2 * data.SUBWAY_FARE + 2 * 550 == 4_200 and "4,200" in KIDS,
+      "kids post: family of four fare no longer computes")
+check(4 * data.SUBWAY_FARE == 6_200 and "6,200" in KIDS,
+      "kids post: four adult fares no longer compute")
+check(6_200 - 4_200 == 2_000 and "2,000" in KIDS,
+      "kids post: family saving per ride drifted")
+check((6_200 - 4_200) * 4 == 8_000 and "8,000" in KIDS,
+      "kids post: family saving over four rides drifted")
+check(2 * data.SUBWAY_FARE + 900 + 550 == 4_550 and "4,550" in KIDS,
+      "kids post: two adults, a teen and a child no longer adds to 4,550")
+check(data.SUBWAY_FARE + 100 == 1_650 and "1,650" in KIDS,
+      "kids post: the single-journey ticket drifted")
+check(data.TMONEY_CARD_PRICE == 3_000 and "3,000" in KIDS,
+      "kids post: the T-money card price drifted")
+check(data.BUS_FARE == 1_500 and "1,500" in KIDS, "kids post: trunk bus fare drifted")
+for _v in ("3,000", "1,800", "1,100", "2,500", "1,600", "1,200", "600", "400",
+           "1,400", "800", "500", "1,700"):
+    check(_v in KIDS, f"kids post: bus fare {_v} missing")
+check("30 times" in KIDS, "kids post: the child-card fine drifted")
+
+# Refund exclusions: caps from data.py, amounts from REFUND_TABLE, percentages.
+EXCL = POSTS["korea-tax-refund-excluded-items-2026"]["langs"]["en"]["body"]
+for _v in (data.REFUND_MIN, data.INSTANT_MAX_RECEIPT, data.INSTANT_MAX_TRIP,
+           data.DOWNTOWN_MAX_RECEIPT, data.CUSTOMS_CHECK_REFUND):
+    check(f"{_v:,}" in EXCL, f"refund-excluded post: cap {_v:,} missing")
+for _amount in (20_000, 50_000, 100_000, 300_000, 1_000_000):
+    check(f"{refund_for(_amount):,}" in EXCL,
+          f"refund-excluded post: {_amount:,} refund {refund_for(_amount):,} missing")
+check(round(refund_for(20_000) / 20_000 * 100, 1) == 5.0 and "5.0%" in EXCL,
+      "refund-excluded post: the 20,000 rate drifted")
+check(round(refund_for(100_000) / 100_000 * 100, 1) == 7.0 and "7.0%" in EXCL,
+      "refund-excluded post: the 100,000 rate drifted")
+check(round(refund_for(1_000_000) / 1_000_000 * 100, 1) == 7.5 and "7.5%" in EXCL,
+      "refund-excluded post: the 1,000,000 rate drifted")
+check("USD 800" in EXCL, "refund-excluded post: the duty-free allowance drifted")
+check("30 nights" in EXCL, "refund-excluded post: the accommodation cap drifted")
+
+# Food day: stop minutes from COURSES, fares from data.py, prices from SHOP_PRICES.
+FOODDAY = POSTS["seoul-food-day-gwangjang-noryangjin-2026"]["langs"]["en"]["body"]
+_FOOD_COURSE = {c["id"]: c for c in data.COURSES}["seoul-food-day"]
+_FOOD_MIN = sum(s[4] for s in _FOOD_COURSE["stops"])
+check(_FOOD_MIN == 340, f"food-day post: course minutes are {_FOOD_MIN}, not 340")
+for _stop in _FOOD_COURSE["stops"]:
+    check(f"{_stop[4]}" in FOODDAY, f"food-day post: stop minutes {_stop[4]} missing")
+check(4 * data.SUBWAY_FARE == 6_200 and "6,200" in FOODDAY,
+      "food-day post: four fares no longer add to 6,200")
+check(3 * data.SUBWAY_FARE == 4_650 and "4,650" in FOODDAY,
+      "food-day post: three fares no longer add to 4,650")
+check(data.SUBWAY_FARE + 100 == 1_650 and 4 * 1_650 == 6_600 and "6,600" in FOODDAY,
+      "food-day post: four single-journey tickets no longer add to 6,600")
+_SHOP = {s["key"]: s["won"] for s in data.SHOP_PRICES}
+check(_SHOP["coffee"] == 5_000 and _SHOP["convenience_lunch"] == 6_500
+      and "5,000" in FOODDAY and "6,500" in FOODDAY,
+      "food-day post: the price anchors drifted")
+check(2 * 5_000 + 6_500 == 16_500 and "16,500" in FOODDAY,
+      "food-day post: two coffees and a convenience lunch no longer add to 16,500")
+check(16_500 + 6_200 == 22_700 and "22,700" in FOODDAY,
+      "food-day post: the 22,700-won day drifted")
+check(340 + 3 * 15 == 385 and "385" in FOODDAY,
+      "food-day post: the 385-minute day drifted")
+
 # the hub must feature exactly one post
 check(sum(1 for p in POSTS.values() if p.get("featured")) == 1,
       "blog: more than one featured post")
