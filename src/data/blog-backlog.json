@@ -6,7 +6,7 @@
   "Rotate categories: never three posts in the same category in a row.",
   "Every schema field below is required: slug, category, priority, intent, query, tool, angle."
  ],
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "queue": [
   {
    "slug": "gimpo-airport-to-seoul-arrival-guide-2026",
@@ -240,7 +240,9 @@
    "intent": "Refund mechanics",
    "query": "tax refund korea clothing cosmetics difference",
    "tool": "tax-refund",
-   "angle": "The excluded-goods list by store type and how the refundable total shrinks."
+   "angle": "The excluded-goods list by store type and how the refundable total shrinks.",
+   "published": "2026-12-18",
+   "note": "published as korea-tax-refund-excluded-items-2026 (excluded items, who is not eligible, accommodation 30 nights)"
   },
   {
    "slug": "myeongdong-vs-hongdae-where-to-stay-2026",
@@ -288,7 +290,9 @@
    "intent": "Family travel",
    "query": "korea subway child fare age",
    "tool": "transit-card",
-   "angle": "Child fares and the free-entry age bands, with the operator source; keep numbers to what is published."
+   "angle": "Child fares and the free-entry age bands, with the operator source; keep numbers to what is published.",
+   "published": "2026-12-18",
+   "note": "written on 18 Dec 2026 (registered T-money card, early-morning 440/720, the youth single-ticket quirk)"
   },
   {
    "slug": "seoul-airport-arrival-first-hour-2026",
@@ -470,6 +474,17 @@
    "angle": "T2 is one station past T1: 5,350 vs 4,750 to Seoul Station, ~7 minutes more, last train 23:32 vs 23:38, express 22:40 vs 22:48, and the four-adult arithmetic.",
    "published": "2026-12-17",
    "note": "written off-queue on 17 Dec 2026; the airline decides the terminal, so the article covers only what the terminal changes"
+  },
+  {
+   "slug": "seoul-food-day-gwangjang-noryangjin-2026",
+   "category": "course",
+   "priority": 47,
+   "intent": "Food route",
+   "query": "seoul food day itinerary gwangjang ikseon dong seongsu noryangjin",
+   "tool": "live-korea",
+   "angle": "The seoul-food-day course in minutes (70/90/120/60 = 340), four fares at 1,550 = 6,200, and why each stop is a new trip.",
+   "published": "2026-12-18",
+   "note": "written off-queue on 18 Dec 2026 from data.COURSES seoul-food-day"
   }
  ]
 }
