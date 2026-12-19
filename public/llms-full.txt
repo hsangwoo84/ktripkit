@@ -652,13 +652,13 @@ A: Five stops mean four hops. At about 15 minutes a hop that is 60 minutes, so t
 How Koreans read won prices: 1,550 is 천오백오십 원, 15,000 is 만 오천 원, 100,000 is 십만 원. The eight prices a visitor meets first, the 만 unit, and why 십오천 is also heard. Checked 19 Dec 2026.
 
 Answer:
-- Prices are read in Sino-Korean numbers plus 원: 1,550 is 천오백오십 원 (cheon-baek-o-sip won), 3,000 is 삼천 원, 4,750 is 사천칠백오십 원, 4,800 is 사천팔백 원.
+- Prices are read in Sino-Korean numbers plus 원: 1,550 is 천오백오십 원 (cheon-o-baek-o-sip won), 3,000 is 삼천 원, 4,750 is 사천칠백오십 원, 4,800 is 사천팔백 원.
 - Korean groups digits by four, at 만 = 10,000: 15,000 is 만 오천 원, not 십오천; 17,000 is 만 칠천 원, 20,000 is 이만 원, 100,000 is 십만 원 and 1,000,000 is 백만 원.
 - There is no 일 (one) before a unit: 1,000 is 천, 10,000 is 만. For people and things the other set — 한, 두, 세, 네, 다섯, 열, 스무 — goes before the counter.
 
 FAQ:
 Q: How do you say 1,550 won in Korean?
-A: 천오백오십 원 (cheon-baek-o-sip won): 천 1,000, 오백 500, 오십 50. The word 원 (won) comes last.
+A: 천오백오십 원 (cheon-o-baek-o-sip won): 천 1,000, 오백 500, 오십 50. The word 원 (won) comes last.
 Q: Why is 15,000 만 오천 원 and not 십오천 원?
 A: Korean groups digits by four, so the unit above 1,000 is 만 (10,000): 15,000 is one 만 and five 천 — 만 오천. 십오천 is understood, and you may hear it on the street, but the counter and the receipt read 만 오천 원.
 Q: How do you say 100,000 and 1,000,000 won?
