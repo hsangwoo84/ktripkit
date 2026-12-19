@@ -133,9 +133,12 @@ GUIDE_AFF = {
 # Route cards that carry one bookable partner product of their own. R121: the
 # Gyeongju route is sold as a guided day tour with three morning pickup points
 # in Busan, so its card offers the tour under the route itself instead of in
-# the Seoul strip at the foot of the page.
+# the Seoul strip at the foot of the page. R122: the Busan route ends at the
+# Blueline Park sky capsule in Cheongsapo, so its card carries the two
+# Haeundae Klook tickets (Blueline Park, X the Sky) the same way.
 COURSE_AFF = {
     "gyeongju-palace-day": ("gyeongju",),
+    "busan-food-2d": ("blueline", "xthesky"),
 }
 
 # Booking blocks above the "How to use" section, and the one-line strip that

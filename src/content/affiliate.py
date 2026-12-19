@@ -46,6 +46,12 @@ LINKS = {
     # opened that day; one sub_id per product so each is measured on its own.
     "kps": _tp("k8a", "https://www.klook.com/en-US/activity/74595-seoul-pass/"),
     "gyeongju": _tp("k8b", "https://www.klook.com/en-US/activity/74147-gyeongju-oneday-tour-gyeongju/"),
+    # K9:a-b — the two Busan Klook products from S6's 19 December 2026 routine
+    # (downloads/s6-affiliate-2026-12-19.md, track A): 133293 Haeundae Blueline
+    # Park sky capsule & beach train and 81280 Busan X the Sky. One sub_id per
+    # product; same en-US pages the routine opened on 19 December.
+    "blueline": _tp("k9a", "https://www.klook.com/en-US/activity/133293-haeundae-blueline-park-ticket-in-busan/"),
+    "xthesky": _tp("k9b", "https://www.klook.com/en-US/activity/81280-busan-haeundae-lct-x-the-sky-admission-ticket/"),
 }
 
 # Icon per card (inline SVG path, 24×24 stroke icons drawn in the house style).
@@ -71,6 +77,12 @@ ICONS = {
     # temple gate (Gyeongju heritage day tour)
     "gyeongju": '<path d="M3.5 10 12 4l8.5 6"/><path d="M5.5 10h13"/><path d="M7 10v9"/>'
                 '<path d="M12 10v9"/><path d="M17 10v9"/><path d="M4.5 19h15"/>',
+    # sky capsule hanging from its 4.8 km rail
+    "blueline": '<path d="M3 4h18"/><path d="M12 4v2.5"/><rect x="4.5" y="6.5" width="15" height="9.5" rx="4.75"/>'
+                 '<path d="M4.5 11h15"/><path d="M8 20h8"/>',
+    # LCT landmark tower and its observation deck
+    "xthesky": '<path d="M7.5 21 9.2 8h5.6L16.5 21"/><path d="M8.4 12h7.2"/><path d="M12 8V3.5"/>'
+                '<path d="M5 21h14"/><path d="M10.5 16.5h3"/>',
 }
 
 AFF = {
@@ -82,6 +94,8 @@ AFF = {
         "top": "[Ad] This page has affiliate links. K-TripKit receives a commission on bookings made through them.",
         "checked": ("Prices checked on 18 December 2026 on Klook (USD, before date-specific taxes). "
                     "Hours, cancellation terms and attraction availability can change."),
+        "checked19": ("Prices checked on 19 December 2026 on Klook (USD, before date-specific taxes). "
+                      "Hours, cancellation terms and attraction availability can change."),
         "items": {
             "esim": {"name": "Korea eSIM", "line": "Install before you fly — data the moment you land.",
                      "cta": "See eSIM plans"},
@@ -111,6 +125,19 @@ AFF = {
                          "priced": True, "warn": ("For December–March dates pick the Oct–Mar package (Apr–Sep cannot be booked then). "
                                   "\"Busan Station Exit 2\" is not the KTX station exit — look for the Lecirt sign."),
                          "cta": "Choose package"},
+            "blueline": {"name": "Haeundae Blueline Park: Sky Capsule & Beach Train",
+                         "line": "Sky Capsule (one way, per capsule) 2 people US$37.25 · 3 US$40.95 · 4 US$44.65 · Beach Train 1 ride from US$7.45 · 2 rides US$10.45 · all-station US$11.90 · free cancellation 24 h before.",
+                         "priced": True, "on": "19",
+                         "warn": ("December Sky Capsule is sold out (checked 19 Dec: only 11–17 Jan 2027 left). Sky Capsule and Beach Train are separate tickets; "
+                                  "a capsule holds 4, so a group of 5 splits 2+3. Arriving 30+ min late means denied boarding, no refund. "
+                                  "For a 3/4-person capsule, entry is the 30 min before your slot (2-person: within 30 min of it). Children 3+ pay the adult fare."),
+                         "cta": "Check dates"},
+            "xthesky": {"name": "Busan X the Sky (Haeundae LCT)",
+                        "line": "US$14.10 (retail US$21.59) · adult 13+ and child 3–12 same price · 98–100F of the 411.6 m LCT Tower · daily 10:00–21:00, last entry 20:30 · free cancellation before redemption.",
+                        "priced": True, "on": "19",
+                        "warn": ("X the Sky: non-Korean passports only. All dates 19–31 Dec show US$14.10. No refund once redeemed or expired; "
+                                 "exchange the voucher at the Busan X the Sky Ticket Counter. No outside food or drink, no re-entry; under 36 months free with documents."),
+                        "cta": "Pick your date"},
         },
     },
     "es": {
@@ -122,6 +149,8 @@ AFF = {
                 "reservas hechas a través de ellos."),
         "checked": ("Precios comprobados el 18 de diciembre de 2026 en Klook (USD, antes de impuestos por fecha). "
                     "Los horarios, las condiciones de cancelación y las atracciones disponibles pueden cambiar."),
+        "checked19": ("Precios comprobados el 19 de diciembre de 2026 en Klook (USD, antes de impuestos por fecha). "
+                      "Los horarios, las condiciones de cancelación y las atracciones disponibles pueden cambiar."),
         "items": {
             "esim": {"name": "eSIM Corea", "line": "Instálala antes de volar: internet desde que aterrizas.",
                      "cta": "Ver planes eSIM"},
@@ -151,6 +180,21 @@ AFF = {
                          "priced": True, "warn": ("Para fechas de diciembre a marzo elige el paquete oct–mar (el de abr–sep no se puede reservar). "
                                   "La \"salida 2 de la estación de Busan\" no es la del KTX: busca el cartel de Lecirt."),
                          "cta": "Elegir paquete"},
+            "blueline": {"name": "Haeundae Blueline Park: Sky Capsule y Beach Train",
+                         "line": "Sky Capsule (ida, por cápsula) 2 pers. US$37,25 · 3 pers. US$40,95 · 4 pers. US$44,65 · Beach Train 1 viaje desde US$7,45 · 2 viajes US$10,45 · todas las paradas US$11,90 · cancelación gratis hasta 24 h antes.",
+                         "priced": True, "on": "19",
+                         "warn": ("En diciembre la Sky Capsule está agotada (comprobado el 19 de diciembre: solo quedan del 11 al 17 de enero de 2027). "
+                                  "La Sky Capsule y el Beach Train son boletos separados; la cápsula admite 4 personas y un grupo de 5 se divide 2+3. "
+                                  "Llegar 30 minutos tarde o más implica denegar el embarque sin reembolso. "
+                                  "En la opción de 3/4 personas el acceso es en los 30 minutos previos a tu turno (en la de 2, dentro de los 30 minutos). Niños de 3 años o más pagan tarifa de adulto."),
+                         "cta": "Ver fechas"},
+            "xthesky": {"name": "Busan X the Sky (Haeundae LCT)",
+                        "line": "US$14,10 (precio de lista US$21,59) · adulto 13+ y niño 3–12 al mismo precio · pisos 98–100 de la torre LCT de 411,6 m · todos los días 10:00–21:00, último acceso 20:30 · reembolso total antes de canjear.",
+                        "priced": True, "on": "19",
+                        "warn": ("X the Sky: solo pasaportes no coreanos. Todas las fechas del 19 al 31 de diciembre muestran US$14,10. "
+                                 "Sin reembolso tras canjear o si caduca; canjea el voucher por un boleto físico en el Busan X the Sky Ticket Counter. "
+                                 "No se permite comida ni bebida externa ni reentrada; menores de 36 meses gratis con documentos."),
+                        "cta": "Elegir fecha"},
         },
     },
     "id": {
@@ -162,6 +206,8 @@ AFF = {
                 "tautan tersebut."),
         "checked": ("Harga dicek pada 18 Desember 2026 di Klook (USD, sebelum pajak per tanggal). "
                     "Jam buka, ketentuan pembatalan, dan atraksi yang tersedia bisa berubah."),
+        "checked19": ("Harga dicek pada 19 Desember 2026 di Klook (USD, sebelum pajak per tanggal). "
+                      "Jam buka, ketentuan pembatalan, dan atraksi yang tersedia bisa berubah."),
         "items": {
             "esim": {"name": "eSIM Korea", "line": "Pasang sebelum terbang — internet langsung saat mendarat.",
                      "cta": "Lihat paket eSIM"},
@@ -191,6 +237,21 @@ AFF = {
                          "priced": True, "warn": ("Untuk tanggal Desember–Maret pilih paket Okt–Mar (paket Apr–Sep tidak bisa dipesan saat itu). "
                                   "\"Busan Station Exit 2\" bukan exit stasiun KTX — cari papan Lecirt."),
                          "cta": "Pilih paket"},
+            "blueline": {"name": "Haeundae Blueline Park: Sky Capsule & Beach Train",
+                         "line": "Sky Capsule (sekali jalan, per kapsul) 2 orang US$37,25 · 3 orang US$40,95 · 4 orang US$44,65 · Beach Train 1 kali naik mulai US$7,45 · 2 kali US$10,45 · semua stasiun US$11,90 · pembatalan gratis hingga 24 jam sebelum.",
+                         "priced": True, "on": "19",
+                         "warn": ("Sky Capsule bulan Desember sudah habis (dicek 19 Des: hanya tersisa 11–17 Jan 2027). "
+                                  "Sky Capsule dan Beach Train tiket terpisah; kapsul maksimal 4 orang, grup 5 orang harus terpisah 2+3. "
+                                  "Terlambat 30 menit atau lebih bisa ditolak naik tanpa refund. "
+                                  "Opsi 3/4 orang: masuk dalam 30 menit sebelum slot (opsi 2 orang: dalam 30 menit dari jam pilihan). Anak 3 tahun ke atas bayar tarif dewasa."),
+                         "cta": "Cek tanggal"},
+            "xthesky": {"name": "Busan X the Sky (Haeundae LCT)",
+                        "line": "US$14,10 (harga normal US$21,59) · dewasa 13+ dan anak 3–12 harga sama · lantai 98–100 menara LCT 411,6 m · setiap hari 10:00–21:00, masuk terakhir 20:30 · refund penuh sebelum voucher ditukar.",
+                        "priced": True, "on": "19",
+                        "warn": ("X the Sky: hanya untuk paspor asing (paspor Korea tidak bisa). Semua tanggal 19–31 Des menampilkan US$14,10. "
+                                 "Tanpa refund setelah ditukar atau kedaluwarsa; tukarkan voucher jadi tiket fisik di Busan X the Sky Ticket Counter. "
+                                 "Makanan/minuman luar dan masuk kembali tidak diizinkan; di bawah 36 bulan gratis dengan dokumen."),
+                        "cta": "Pilih tanggal"},
         },
     },
     "ja": {
@@ -201,6 +262,8 @@ AFF = {
         "top": "［広告］このページには、K-TripKit が手数料を受け取るアフィリエイトリンクがあります。",
         "checked": ("価格は2026年12月18日に Klook で確認（USD・日付別税を除く表示価格）。"
                     "営業時間・キャンセル条件・対象施設は変わることがあります。"),
+        "checked19": ("価格は2026年12月19日に Klook で確認（USD・日付別税を除く表示価格）。"
+                      "営業時間・キャンセル条件・対象施設は変わることがあります。"),
         "items": {
             "esim": {"name": "韓国 eSIM", "line": "出発前に設定、到着した瞬間から通信できます。",
                      "cta": "eSIM プランを見る"},
@@ -229,6 +292,21 @@ AFF = {
                          "priced": True, "warn": ("12〜3月の日程は10〜3月パッケージを選択（4〜9月は予約不可）。"
                                   "「釜山駅2番出口」はKTX駅の出口ではありません。Lecirtの看板を探してください。"),
                          "cta": "コースを選ぶ"},
+            "blueline": {"name": "海雲台ブルーラインパーク スカイカプセル＆ビーチトレイン",
+                         "line": "スカイカプセル（片道・1カプセル）2人 US$37.25・3人 US$40.95・4人 US$44.65・ビーチトレイン1回 US$7.45〜・2回 US$10.45・全区間 US$11.90・24時間前まで無料キャンセル。",
+                         "priced": True, "on": "19",
+                         "warn": ("12月のスカイカプセルは完売（12月19日確認：残りは2027年1月11〜17日のみ）。"
+                                  "スカイカプセルとビーチトレインは別チケット。1カプセル最大4人、5人なら2+3に分乗。"
+                                  "30分以上遅れると乗車拒否・返金なし。"
+                                  "3/4人用カプセルの入場は予約枠の30分前から（2人用は予約時刻から30分以内）。3歳以上は大人料金。"),
+                         "cta": "日付と料金を見る"},
+            "xthesky": {"name": "釜山 X the Sky（海雲台LCT）",
+                        "line": "US$14.10（定価 US$21.59）・大人13歳以上と子ども3〜12歳が同額・高さ411.6m LCTタワーの98〜100階・毎日10:00〜21:00（最終入場20:30）・引換前なら全額返金。",
+                        "priced": True, "on": "19",
+                        "warn": ("X the Sky は韓国パスポート不可。12月19〜31日は毎日 US$14.10。"
+                                 "引換後・有効期限切れは返金不可。Busan X the Sky Ticket Counter で実物チケットと交換。"
+                                 "外部の飲食物の持ち込み・再入場は不可。36か月未満は書類提示で無料。"),
+                        "cta": "日付を選ぶ"},
         },
     },
     "zh-tw": {
@@ -238,6 +316,8 @@ AFF = {
         "top": "【廣告】本頁含有聯盟行銷連結，K-TripKit 會從中獲得佣金。",
         "checked": ("價格於 2026 年 12 月 18 日在 Klook 確認（USD，未含依日期加收的稅費）。"
                     "營業時間、取消條件與可用設施可能變動。"),
+        "checked19": ("價格於 2026 年 12 月 19 日在 Klook 確認（USD，未含依日期加收的稅費）。"
+                      "營業時間、取消條件與可用設施可能變動。"),
         "items": {
             "esim": {"name": "韓國 eSIM", "line": "出發前先安裝，落地即可上網。", "cta": "查看 eSIM 方案"},
             "arex": {"name": "AREX 機場快線", "line": "仁川機場到首爾站 43 分鐘，手機票券。", "cta": "預訂 AREX"},
@@ -264,6 +344,21 @@ AFF = {
                          "priced": True, "warn": ("12–3 月請選 10–3 月方案（4–9 月方案此時無法預訂）。"
                                   "「釜山站 2 號出口」不是 KTX 站出口，請找 Lecirt 的牌子。"),
                          "cta": "選擇方案"},
+            "blueline": {"name": "海雲台 Blueline Park 天空艙與海灘列車",
+                         "line": "天空艙（單程・每艙）2 人 US$37.25・3 人 US$40.95・4 人 US$44.65・海灘列車 1 次 US$7.45 起・2 次 US$10.45・全區間 US$11.90・24 小時前免費取消。",
+                         "priced": True, "on": "19",
+                         "warn": ("12 月天空艙已售完（12 月 19 日確認：僅剩 2027 年 1 月 11–17 日）。"
+                                  "天空艙與海灘列車是分開的票券。每艙最多 4 人，5 人需分成 2+3。"
+                                  "遲到 30 分鐘以上可能拒絕搭乘且不退款。"
+                                  "3/4 人天空艙的入場時間為預約時段前 30 分鐘（2 人方案為預約時間起 30 分鐘內）。3 歲以上付成人價。"),
+                         "cta": "查看日期與價格"},
+            "xthesky": {"name": "釜山 X the Sky（海雲台 LCT）",
+                        "line": "US$14.10（原價 US$21.59）・成人 13 歲以上與兒童 3–12 歲同價・411.6 公尺 LCT 大樓 98–100 樓・每日 10:00–21:00（最後入場 20:30）・兌換前可全額退款。",
+                        "priced": True, "on": "19",
+                        "warn": ("X the Sky 僅限外國護照（韓國護照不可）。12 月 19–31 日皆為 US$14.10。"
+                                 "兌換後或逾期不可退款；請在 Busan X the Sky Ticket Counter 換實體票。"
+                                 "禁止外食與再次入場；36 個月以下出示證件免費。"),
+                        "cta": "選擇日期"},
         },
     },
     "zh-cn": {
@@ -273,6 +368,8 @@ AFF = {
         "top": "【广告】本页含有联盟营销链接，K-TripKit 会从中获得佣金。",
         "checked": ("价格于 2026 年 12 月 18 日在 Klook 确认（USD，未含按日期加收的税费）。"
                     "营业时间、取消条件与可用设施可能变动。"),
+        "checked19": ("价格于 2026 年 12 月 19 日在 Klook 确认（USD，未含按日期加收的税费）。"
+                      "营业时间、取消条件与可用设施可能变动。"),
         "items": {
             "esim": {"name": "韩国 eSIM", "line": "出发前安装，落地即可上网。", "cta": "查看 eSIM 套餐"},
             "arex": {"name": "AREX 机场快线", "line": "仁川机场到首尔站 43 分钟，手机票券。", "cta": "预订 AREX"},
@@ -299,6 +396,21 @@ AFF = {
                          "priced": True, "warn": ("12–3 月请选 10–3 月方案（4–9 月方案此时无法预订）。"
                                   "「釜山站 2 号出口」不是 KTX 站出口，请找 Lecirt 的牌子。"),
                          "cta": "选择方案"},
+            "blueline": {"name": "海云台 Blueline Park 天空舱与海滩列车",
+                         "line": "天空舱（单程・每舱）2 人 US$37.25・3 人 US$40.95・4 人 US$44.65・海滩列车 1 次 US$7.45 起・2 次 US$10.45・全区间 US$11.90・24 小时前免费取消。",
+                         "priced": True, "on": "19",
+                         "warn": ("12 月天空舱已售罄（12 月 19 日确认：仅剩 2027 年 1 月 11–17 日）。"
+                                  "天空舱与海滩列车是分开的票券。每舱最多 4 人，5 人需分为 2+3。"
+                                  "迟到 30 分钟以上可能拒绝登乘且不退款。"
+                                  "3/4 人天空舱的入场时间为预约时段前 30 分钟（2 人方案为预约时间起 30 分钟内）。3 岁以上付成人价。"),
+                         "cta": "查看日期与价格"},
+            "xthesky": {"name": "釜山 X the Sky（海云台 LCT）",
+                        "line": "US$14.10（原价 US$21.59）・成人 13 岁以上和儿童 3–12 岁同价・411.6 米 LCT 大厦 98–100 层・每日 10:00–21:00（最后入场 20:30）・兑换前可全额退款。",
+                        "priced": True, "on": "19",
+                        "warn": ("X the Sky 仅限外国护照（韩国护照不可）。12 月 19–31 日均为 US$14.10。"
+                                 "兑换后或过期不可退款；请在 Busan X the Sky Ticket Counter 换实体票。"
+                                 "禁止外带饮食和再次入场；36 个月以下出示证件免费。"),
+                        "cta": "选择日期"},
         },
     },
     "ko": {
@@ -309,6 +421,8 @@ AFF = {
         "top": "[광고] 이 글에는 K-TripKit이 수수료를 받는 제휴 링크가 있습니다.",
         "checked": ("가격은 2026년 12월 18일 Klook에서 확인한 USD 표시가(날짜별 세금 제외)입니다. "
                     "운영시간·취소 조건·운영 시설은 바뀔 수 있습니다."),
+        "checked19": ("가격은 2026년 12월 19일 Klook에서 확인한 USD 표시가(날짜별 세금 제외)입니다. "
+                      "운영시간·취소 조건·운영 시설은 바뀔 수 있습니다."),
         "items": {
             "esim": {"name": "한국 eSIM", "line": "출발 전에 설치하고 도착 즉시 데이터를 쓰세요.",
                      "cta": "eSIM 요금 보기"},
@@ -337,6 +451,21 @@ AFF = {
                          "priced": True, "warn": ("12~3월 일정은 10~3월 패키지로 예약(4~9월 패키지는 예약 불가). "
                                   "'부산역 2번 출구'는 부산KTX역 2번 출구가 아니니 Lecirt 간판을 확인하세요."),
                          "cta": "패키지 고르기"},
+            "blueline": {"name": "해운대 블루라인파크 스카이캡슐·해변열차",
+                         "line": "스카이캡슐(편도·캡슐당) 2인 US$37.25 · 3인 US$40.95 · 4인 US$44.65 · 해변열차 1회 US$7.45부터 · 2회 US$10.45 · 전 구간 US$11.90 · 24시간 전 전액 환불.",
+                         "priced": True, "on": "19",
+                         "warn": ("12월 스카이캡슐은 매진(12월 19일 확인 기준 잔여는 2027년 1월 11~17일뿐). "
+                                  "스카이캡슐과 해변열차는 서로 불포함인 별도 티켓. 캡슐은 최대 4인, 5인은 2+3으로 분리. "
+                                  "30분 이상 지각하면 탑승 거절·환불 불가. "
+                                  "3·4인 캡슐은 예약 시간 전 30분에 입장(2인은 선택 시각 기준 30분 이내). 3세 이상 성인 요금."),
+                         "cta": "날짜·가격 보기"},
+            "xthesky": {"name": "부산 엑스더스카이 (해운대 LCT)",
+                        "line": "US$14.10 (정가 US$21.59) · 성인 13세 이상·아동 3~12세 동일가 · 411.6m LCT 타워 98~100층 · 매일 10:00~21:00(입장 마감 20:30) · 교환 전 전액 환불.",
+                        "priced": True, "on": "19",
+                        "warn": ("엑스더스카이는 한국 여권 사용 불가. 12월 19~31일 전일 US$14.10. "
+                                 "교환 후·만료 후 환불 불가, Busan X the Sky Ticket Counter에서 실물 티켓으로 교환. "
+                                 "외부 음식·음료 반입과 재입장 불가. 36개월 미만은 서류 지참 시 무료."),
+                        "cta": "날짜 고르기"},
         },
     },
 }
@@ -403,14 +532,22 @@ def render(lang: str, keys, compact: bool = False) -> str:
             f'<span class="aff-go">{e(item["cta"])}<span aria-hidden="true"> →</span></span>'
             f'</a>')
     cls = "aff aff-compact" if compact else "aff"
-    checked = a.get("checked")
     # The checked-date line sits only where a price is printed on the card: the
     # AREX and eSIM cards carry no figure, and those fares were checked on a
-    # different day (content/booking.py CHECKED).
-    priced = any(a["items"][k].get("priced") for k in keys)
+    # different day (content/booking.py CHECKED). An item can carry its own
+    # check day ("on": "19" reads the `checked19` sentence), so a strip that
+    # mixes 18 and 19 December cards prints one line per day it shows.
+    lines: list[str] = []
+    for k in keys:
+        it = a["items"][k]
+        if not it.get("priced"):
+            continue
+        sentence = a.get("checked" + it.get("on", "18")) or a.get("checked")
+        if sentence and sentence not in lines:
+            lines.append(sentence)
     warns = [a["items"][k].get("warn") for k in keys if a["items"][k].get("warn")]
     warn = f'<p class="tiny muted">{e(" ".join(warns))}</p>' if warns else ""
-    src = f'<p class="tiny muted">{e(checked)}</p>' if (checked and priced) else ""
+    src = "".join(f'<p class="tiny muted">{e(line)}</p>' for line in lines)
     return (f'<section class="{cls}" aria-label="{e(a["head"])}">'
             f'<p class="aff-h">{e(a["head"])}</p>'
             f'<div class="aff-grid">{"".join(cards)}</div>'
