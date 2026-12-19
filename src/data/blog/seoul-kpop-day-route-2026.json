@@ -1,0 +1,797 @@
+{
+ "slug": "seoul-kpop-day-route-2026",
+ "category": "kpop",
+ "publish": "2026-12-19",
+ "updated": "2026-12-19",
+ "order": 99,
+ "cta": [
+  "concert-venues",
+  "ticketing-clock"
+ ],
+ "langs": {
+  "en": {
+   "short": "325 minutes, six stops, 9,300 won of subway fares",
+   "kicker": "K-TripKit Blog · K-pop & shows",
+   "h1": "A Seoul K-pop day: six stops, 325 minutes, and the subway line that ties them together",
+   "lead": "From the HYBE headquarters at Yongsan to a concert venue at Jamsil, the site's K-pop day course is six stops and 325 minutes — 5 hours 25 minutes — with stops on Line 1, the Suin–Bundang line, Line 2 and Line 4. Three of the six are on Line 2.",
+   "title": "Seoul K-pop day: six stops, 325 minutes, one subway fare at a time",
+   "headline": "Six stops, 325 minutes, four lines",
+   "description": "A Seoul K-pop day in 325 minutes: HYBE at Yongsan, K-Star Road, COEX, Hongdae, Myeongdong and Jamsil — six stops, six fares of 1,550 won = 9,300 won. Lines, minutes and last trains, checked 19 Dec 2026.",
+   "summary": [
+    "The K-pop day course is six stops and 325 minutes (5 h 25 min): HYBE at Yongsan 20, K-Star Road 45, COEX 70, Hongdae 90, Myeongdong 60 and Jamsil 40.",
+    "Six stops are six rides of 1,550 won = 9,300 won (a single-journey ticket at 1,650 would be 9,900), and three of the stops — COEX, Hongdae and Jamsil — sit on Line 2.",
+    "Add 15 minutes per hop between stops and the day is about 400 minutes; finish at a Jamsil venue and Line 2's last trains are 00:50 and 00:54 on weekdays, 23:50 and 23:54 at weekends."
+   ],
+   "keywords": [
+    "seoul kpop day itinerary",
+    "kpop landmarks seoul route",
+    "hongdae to jamsil subway",
+    "seoul kpop tour subway fare",
+    "k-star road how to get there"
+   ],
+   "cover_alt": "A warm winter watercolor illustration of a snowy Seoul street at dusk: K-pop fans in padded coats photograph a giant bear-like street statue among busking lights, with a subway station sign nearby",
+   "figure_alt": "Bar chart of minutes at the six stops: HYBE 20, K-Star Road 45, COEX 70, Hongdae 90, Myeongdong 60, Jamsil 40",
+   "figure_caption": "Minutes at each of the six stops of the K-pop day course (sum 325 minutes). Stops, stations and minutes from the site's K-pop day course, checked 19 Dec 2026.",
+   "figure": {
+    "unit": "min",
+    "bars": [
+     {
+      "label": "HYBE (Yongsan)",
+      "text": "20",
+      "value": 20,
+      "note": "Line 1, exterior stop"
+     },
+     {
+      "label": "K-Star Road",
+      "text": "45",
+      "value": 45,
+      "note": "Suin–Bundang line"
+     },
+     {
+      "label": "COEX",
+      "text": "70",
+      "value": 70,
+      "note": "Line 2"
+     },
+     {
+      "label": "Hongdae",
+      "text": "90",
+      "value": 90,
+      "note": "Line 2, longest stop",
+      "tone": "accent"
+     },
+     {
+      "label": "Myeongdong",
+      "text": "60",
+      "value": 60,
+      "note": "Line 4"
+     },
+     {
+      "label": "Jamsil",
+      "text": "40",
+      "value": 40,
+      "note": "Line 2, venue stop"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "How long does the K-pop day take?",
+     "The six stops add up to 325 minutes, 5 hours 25 minutes, before travel. Add about 15 minutes per hop between the six stops (five hops) and the day is about 400 minutes."
+    ],
+    [
+     "How much are the subway fares on the K-pop course?",
+     "Six rides of 1,550 won are 9,300 won on a transit card; six single-journey tickets at 1,650 are 9,900 won. You leave the paid area at every stop, so each stop starts a new fare."
+    ],
+    [
+     "How do I get from Hongdae to Myeongdong?",
+     "Line 2 from Hongdae to Dongdaemun History & Culture Park, then Line 4 two stops to Myeongdong. A change inside 30 minutes stays on one 1,550-won fare."
+    ],
+    [
+     "Which stop is the concert venue?",
+     "The course ends at Jamsil station on Line 2 (40 minutes). Jamsil Indoor Stadium is Exit 7; KSPO DOME at Olympic Park is on Lines 5 and 9, and its last train is 00:38 on weekdays and 23:49 at weekends."
+    ],
+    [
+     "What are the Starfield Library hours at COEX?",
+     "Starfield Library inside COEX is open 10:30–22:00. The course sets 70 minutes for COEX, which fits anywhere inside that window."
+    ]
+   ],
+   "sources": [
+    [
+     "Seoul Metropolitan Government — Subway fares and transfer discounts",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "Seoul Metropolitan Government — Public transport fares, distance bands",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — K-Star ROAD, Hallyu Star Street",
+     "https://english.visitseoul.net/Hallyu/K-star-ROAD/ENP015768"
+    ],
+    [
+     "Starfield COEX Mall — Starfield Library (hours 10:30–22:00)",
+     "https://www.starfield.co.kr/coexmall/starfieldLibrary/library.do?ud1=101933"
+    ],
+    [
+     "Korea Tourism Organization — KstarROAD Hallyu Star Road",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=192985"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>The short answer: six stops, 325 minutes, four lines</h2>\n<p>The K-pop day course is <strong>six stops and 325 minutes</strong> — 5 hours 25 minutes at the places themselves — from Yongsan to Jamsil: HYBE headquarters (20 minutes), K-Star Road (45), COEX and Starfield Library (70), Hongdae busking street (90), Myeongdong's K-pop shops (60) and the Jamsil / Olympic Park venue (40).</p>\n<p>The order follows the subway: Line 1 for Yongsan, the Suin–Bundang line for Apgujeong Rodeo, Line 2 for COEX, Hongdae and Jamsil, and Line 4 for Myeongdong. Three of the six stops are on Line 2.</p>\n<p>Six stops are six fares of <strong>1,550 won</strong> — 9,300 won on a transit card — because you leave the paid area at every stop.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>The six stops, the station and the line</h2>\n<div class='table-wrap'><table class='data'>\n<caption>The six stops of the Seoul K-pop day course, their stations, lines and minutes (checked 19 Dec 2026)</caption>\n<thead><tr><th scope='col'>Stop</th><th scope='col'>Station</th><th scope='col'>Line</th><th scope='col' class='num'>Minutes</th></tr></thead>\n<tbody>\n<tr><td>HYBE headquarters (exterior)</td><td>Yongsan</td><td>Line 1</td><td class='num'>20</td></tr>\n<tr><td>K-Star Road, Apgujeong</td><td>Apgujeong Rodeo</td><td>Suin–Bundang</td><td class='num'>45</td></tr>\n<tr><td>COEX &amp; Starfield Library</td><td>Samseong</td><td>Line 2</td><td class='num'>70</td></tr>\n<tr><td>Hongdae busking street</td><td>Hongdae</td><td>Line 2</td><td class='num'>90</td></tr>\n<tr><td>Myeongdong K-pop shops</td><td>Myeongdong</td><td>Line 4</td><td class='num'>60</td></tr>\n<tr><td>Jamsil / Olympic Park venue</td><td>Jamsil</td><td>Line 2</td><td class='num'>40</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Stop times, stations and lines from the site's K-pop day course. The course gives 325 minutes in total; the line is the subway line of the station named in the course.</p>\n<p>Two rows need a word of explanation. <strong>HYBE</strong> is listed as an exterior stop: the headquarters building at Yongsan is a working office, not a tour, so the course gives it 20 minutes. <strong>K-Star Road</strong> is a street rather than a building — the Korea Tourism Organization describes a strip of art-toy statues modelled on K-pop bands, with terminals pointing to the shops and restaurants celebrities visit — so its 45 minutes is a walk, not a queue.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='lines'>How the lines connect: five changes and one long Line 2 ride</h2>\n<p><strong>Yongsan to Apgujeong Rodeo.</strong> Line 1 from Yongsan to Wangsimni, then the Suin–Bundang line two stops to Apgujeong Rodeo. Wangsimni is the interchange where Line 1 meets the Suin–Bundang line.</p>\n<p><strong>Apgujeong Rodeo to Samseong.</strong> Ride the Suin–Bundang line to Seolleung, change to Line 2 and take one stop to Samseong — the COEX stop.</p>\n<p><strong>Samseong to Hongdae.</strong> No change: both stations are on Line 2, so this is one long ride around the circle line. The course allows 70 minutes at COEX and 90 at Hongdae.</p>\n<p><strong>Hongdae to Myeongdong.</strong> Line 2 to Dongdaemun History &amp; Culture Park, then Line 4 two stops to Myeongdong.</p>\n<p><strong>Myeongdong to Jamsil.</strong> Line 4 back to Dongdaemun History &amp; Culture Park, then Line 2 to Jamsil.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>Six rides, 9,300 won</h2>\n<p>You leave the paid area at each stop, so the day is six rides of <strong>1,550 won</strong>: <strong>9,300 won</strong>. Five of the six stops are 40 to 90 minutes long, well past the 30-minute transfer window, so each one starts a new fare. Only the 20-minute HYBE stop falls inside the window — budget six fares and treat any discount as a bonus.</p>\n{{FIGURE}}\n<p>A single-journey ticket is <strong>1,650 won</strong> (100 won more, plus a 500-won deposit that comes back at the exit machine): six of them are 9,900 won, 600 more over the day. Add one coffee from the site's price list (5,000 won) and the day is 14,300 won before food.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>What the clock says: 325 minutes at the stops, about 400 with the rides</h2>\n<p>The course sets aside <strong>325 minutes</strong> of stops — 5 hours 25 minutes. Five hops between six stops at roughly 15 minutes each add 75 minutes, which makes the day about <strong>400 minutes</strong> (6 hours 40 minutes) before the walk from each station.</p>\n<p>That is a full day, and the order is built for it: the short exterior stops at Yongsan and Apgujeong come first, COEX and Hongdae in the middle, Myeongdong in the late afternoon, and the venue at Jamsil last.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='venue'>The last stop is the venue — which one decides the last train</h2>\n<p>The final stop is recorded as <strong>Jamsil station, Line 2</strong> (40 minutes). Two venue answers sit behind that row.</p>\n<p><strong>Jamsil.</strong> Jamsil Indoor Stadium is Jamsil station (Lines 2 and 8), Exit 7, an 8-minute walk. The venue table notes it has been closed since <strong>21 September 2026</strong>, so check which Jamsil hall your show is in. Line 2's last trains from Jamsil are 00:50 and 00:54 on weekdays and 23:50 and 23:54 at weekends.</p>\n<p><strong>KSPO DOME at Olympic Park.</strong> Olympic Park station (Lines 5 and 9), Exit 3, a 10-minute walk. Its last train is <strong>00:38</strong> on weekdays and <strong>23:49</strong> at weekends — the weekend train is about 49 minutes earlier.</p>\n<p>If the show is still running at the weekend last train, the fallback is a taxi; the venue table's advice for Olympic Park is to walk to the station or to Bangi-dong, because the taxi rank is chaotic after a sold-out show.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='check'>Three things to do before the first gate</h2>\n<p><strong>Check the COEX hours.</strong> Starfield Library inside COEX is open <strong>10:30–22:00</strong>; the course's 70 minutes fit any time inside that window.</p>\n<p><strong>Know which station the venue is.</strong> Jamsil is Line 2; KSPO DOME at Olympic Park is Lines 5 and 9 — a different station from Jamsil, and a different last train (00:38 weekdays, 23:49 weekends).</p>\n<p><strong>Carry the card, not single tickets.</strong> Six rides at 1,550 are 9,300 won against 9,900 for six single-journey tickets, and the card keeps the transfer discount if you change plans mid-day.</p>\n</section>"
+  },
+  "es": {
+   "short": "325 minutos, seis paradas, 9.300 wones de metro",
+   "kicker": "Blog de K-TripKit · K-pop y espectáculos",
+   "h1": "Un día K-pop en Seúl: seis paradas, 325 minutos y la línea de metro que las une",
+   "lead": "Desde la sede de HYBE en Yongsan hasta un recinto de conciertos en Jamsil, el curso de un día K-pop del sitio son seis paradas y 325 minutos —5 horas 25 minutos— con paradas en la Línea 1, la Suin–Bundang, la Línea 2 y la Línea 4. Tres de las seis están en la Línea 2.",
+   "title": "Día K-pop en Seúl: seis paradas y 325 minutos de metro",
+   "headline": "Seis paradas, 325 minutos, cuatro líneas",
+   "description": "Un día K-pop en Seúl en 325 minutos: HYBE en Yongsan, K-Star Road, COEX, Hongdae, Myeongdong y Jamsil — seis paradas, seis tarifas de 1.550 wones = 9.300 wones. Líneas, minutos y últimos trenes, revisado el 19 dic 2026.",
+   "summary": [
+    "El curso de un día K-pop son seis paradas y 325 minutos (5 h 25 min): HYBE en Yongsan 20, K-Star Road 45, COEX 70, Hongdae 90, Myeongdong 60 y Jamsil 40.",
+    "Seis paradas son seis viajes de 1.550 wones = 9.300 wones (un billete sencillo a 1.650 serían 9.900), y tres de las paradas —COEX, Hongdae y Jamsil— están en la Línea 2.",
+    "Suma 15 minutos por tramo entre paradas y el día ronda los 400 minutos; si acabas en un recinto de Jamsil, los últimos trenes de la Línea 2 son 00:50 y 00:54 entre semana y 23:50 y 23:54 en fin de semana."
+   ],
+   "keywords": [
+    "itinerario día k-pop seúl",
+    "ruta kpop seúl",
+    "metro hongdae a jamsil",
+    "tarifa metro seúl kpop",
+    "k-star road cómo llegar"
+   ],
+   "cover_alt": "Ilustración invernal en acuarela de una calle nevada de Seúl al atardecer: admiradores de K-pop con abrigos acolchados fotografían una estatua gigante de oso entre luces de músicos callejeros, con un cartel de estación de metro cerca",
+   "figure_alt": "Gráfico de barras de los minutos en las seis paradas: HYBE 20, K-Star Road 45, COEX 70, Hongdae 90, Myeongdong 60, Jamsil 40",
+   "figure_caption": "Minutos en cada una de las seis paradas del curso de un día K-pop (suma 325 minutos). Paradas, estaciones y minutos del curso del sitio, revisado el 19 dic 2026.",
+   "figure": {
+    "unit": "min",
+    "bars": [
+     {
+      "label": "HYBE (Yongsan)",
+      "text": "20",
+      "value": 20,
+      "note": "Línea 1, parada exterior"
+     },
+     {
+      "label": "K-Star Road",
+      "text": "45",
+      "value": 45,
+      "note": "línea Suin–Bundang"
+     },
+     {
+      "label": "COEX",
+      "text": "70",
+      "value": 70,
+      "note": "Línea 2"
+     },
+     {
+      "label": "Hongdae",
+      "text": "90",
+      "value": 90,
+      "note": "Línea 2, parada más larga",
+      "tone": "accent"
+     },
+     {
+      "label": "Myeongdong",
+      "text": "60",
+      "value": 60,
+      "note": "Línea 4"
+     },
+     {
+      "label": "Jamsil",
+      "text": "40",
+      "value": 40,
+      "note": "Línea 2, recinto"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "¿Cuánto dura el día K-pop?",
+     "Las seis paradas suman 325 minutos, 5 horas 25 minutos, sin contar los trayectos. Suma unos 15 minutos por tramo entre las seis paradas (cinco tramos) y el día queda en unos 400 minutos."
+    ],
+    [
+     "¿Cuánto cuesta el metro en el curso K-pop?",
+     "Seis viajes de 1.550 wones son 9.300 wones con tarjeta de transporte; seis billetes sencillos de 1.650 son 9.900 wones. Sales del área de pago en cada parada, así que cada parada empieza una tarifa nueva."
+    ],
+    [
+     "¿Cómo se va de Hongdae a Myeongdong?",
+     "Línea 2 de Hongdae a Dongdaemun History & Culture Park y luego Línea 4 dos paradas hasta Myeongdong. Un transbordo dentro de 30 minutos se queda en una sola tarifa de 1.550 wones."
+    ],
+    [
+     "¿Cuál es la parada del recinto de conciertos?",
+     "El curso termina en la estación de Jamsil, Línea 2 (40 minutos). Jamsil Indoor Stadium es la salida 7; KSPO DOME, en Olympic Park, está en las líneas 5 y 9, y su último tren es 00:38 entre semana y 23:49 en fin de semana."
+    ],
+    [
+     "¿Cuál es el horario de Starfield Library en COEX?",
+     "Starfield Library, dentro de COEX, abre de 10:30 a 22:00. El curso le da 70 minutos, que caben en cualquier momento de ese horario."
+    ]
+   ],
+   "sources": [
+    [
+     "Gobierno Metropolitano de Seúl — tarifas del metro y descuentos por transbordo",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "Gobierno Metropolitano de Seúl — tarifas del transporte público, por distancia",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — K-Star ROAD, la calle de la ola hallyu",
+     "https://english.visitseoul.net/Hallyu/K-star-ROAD/ENP015768"
+    ],
+    [
+     "Starfield COEX Mall — Starfield Library (horario 10:30–22:00)",
+     "https://www.starfield.co.kr/coexmall/starfieldLibrary/library.do?ud1=101933"
+    ],
+    [
+     "Korea Tourism Organization — KstarROAD Hallyu Star Road",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=192985"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>Respuesta corta: seis paradas, 325 minutos, cuatro líneas</h2>\n<p>El curso de un día K-pop son <strong>seis paradas y 325 minutos</strong> —5 horas 25 minutos en los lugares— de Yongsan a Jamsil: sede de HYBE (20 minutos), K-Star Road (45), COEX y Starfield Library (70), la calle de artistas callejeros de Hongdae (90), las tiendas K-pop de Myeongdong (60) y el recinto de Jamsil / Olympic Park (40).</p>\n<p>El orden sigue el metro: Línea 1 para Yongsan, línea Suin–Bundang para Apgujeong Rodeo, Línea 2 para COEX, Hongdae y Jamsil, y Línea 4 para Myeongdong. Tres de las seis paradas están en la Línea 2.</p>\n<p>Seis paradas son seis tarifas de <strong>1.550 wones</strong> —9.300 wones con tarjeta de transporte— porque sales del área de pago en cada parada.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>Las seis paradas, la estación y la línea</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Las seis paradas del curso de un día K-pop de Seúl, con estación, línea y minutos (revisado el 19 dic 2026)</caption>\n<thead><tr><th scope='col'>Parada</th><th scope='col'>Estación</th><th scope='col'>Línea</th><th scope='col' class='num'>Minutos</th></tr></thead>\n<tbody>\n<tr><td>Sede de HYBE (exterior)</td><td>Yongsan</td><td>Línea 1</td><td class='num'>20</td></tr>\n<tr><td>K-Star Road, Apgujeong</td><td>Apgujeong Rodeo</td><td>Suin–Bundang</td><td class='num'>45</td></tr>\n<tr><td>COEX y Starfield Library</td><td>Samseong</td><td>Línea 2</td><td class='num'>70</td></tr>\n<tr><td>Calle de artistas callejeros de Hongdae</td><td>Hongdae</td><td>Línea 2</td><td class='num'>90</td></tr>\n<tr><td>Tiendas K-pop de Myeongdong</td><td>Myeongdong</td><td>Línea 4</td><td class='num'>60</td></tr>\n<tr><td>Recinto de Jamsil / Olympic Park</td><td>Jamsil</td><td>Línea 2</td><td class='num'>40</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Tiempos de parada, estaciones y líneas del curso de un día K-pop del sitio. El curso suma 325 minutos; la línea es la del metro de la estación que nombra el curso.</p>\n<p>Dos filas necesitan una explicación. <strong>HYBE</strong> figura como parada exterior: el edificio de la sede en Yongsan es una oficina en funcionamiento, no una visita, por eso el curso le da 20 minutos. <strong>K-Star Road</strong> es una calle, no un edificio: la Organización de Turismo de Corea la describe como una franja de estatuas de juguete inspiradas en bandas de K-pop, con terminales que señalan las tiendas y restaurantes que visitan las celebridades; sus 45 minutos son un paseo, no una cola.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='lines'>Cómo se conectan las líneas: cinco cambios y un tramo largo en la Línea 2</h2>\n<p><strong>De Yongsan a Apgujeong Rodeo.</strong> Línea 1 de Yongsan a Wangsimni y luego la Suin–Bundang dos paradas hasta Apgujeong Rodeo. Wangsimni es el intercambiador donde la Línea 1 cruza con la Suin–Bundang.</p>\n<p><strong>De Apgujeong Rodeo a Samseong.</strong> Suin–Bundang hasta Seolleung, cambio a la Línea 2 y una parada hasta Samseong, la estación de COEX.</p>\n<p><strong>De Samseong a Hongdae.</strong> Sin cambio: las dos estaciones están en la Línea 2, así que es un tramo largo por la línea circular. El curso da 70 minutos a COEX y 90 a Hongdae.</p>\n<p><strong>De Hongdae a Myeongdong.</strong> Línea 2 hasta Dongdaemun History &amp; Culture Park y Línea 4 dos paradas hasta Myeongdong.</p>\n<p><strong>De Myeongdong a Jamsil.</strong> Línea 4 de vuelta a Dongdaemun History &amp; Culture Park y Línea 2 hasta Jamsil.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>Seis viajes, 9.300 wones</h2>\n<p>Sales del área de pago en cada parada, así que el día son seis viajes de <strong>1.550 wones</strong>: <strong>9.300 wones</strong>. Cinco de las seis paradas duran de 40 a 90 minutos, muy por encima de la ventana de transbordo de 30 minutos, así que cada una abre una tarifa nueva. Solo la parada de HYBE, de 20 minutos, cae dentro de la ventana: presupuesta seis tarifas y toma cualquier descuento como extra.</p>\n{{FIGURE}}\n<p>Un billete sencillo cuesta <strong>1.650 wones</strong> (100 más, además de un depósito de 500 wones que se devuelve en la máquina de salida): seis son 9.900 wones, 600 más en el día. Añade un café de la lista de precios del sitio (5.000 wones) y el día son 14.300 wones antes de la comida.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>Lo que dice el reloj: 325 minutos en las paradas, unos 400 con los trayectos</h2>\n<p>El curso reserva <strong>325 minutos</strong> de paradas: 5 horas 25 minutos. Cinco tramos entre seis paradas, a unos 15 minutos cada uno, añaden 75 minutos y el día queda en unos <strong>400 minutos</strong> (6 horas 40 minutos) antes de caminar desde cada estación.</p>\n<p>Es un día completo, y el orden está pensado para eso: primero las paradas exteriores cortas de Yongsan y Apgujeong, en medio COEX y Hongdae, Myeongdong a última hora de la tarde y el recinto de Jamsil al final.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='venue'>La última parada es el recinto: cuál es decide el último tren</h2>\n<p>La última parada figura como <strong>estación de Jamsil, Línea 2</strong> (40 minutos). Detrás de esa fila hay dos respuestas de recinto.</p>\n<p><strong>Jamsil.</strong> Jamsil Indoor Stadium está en la estación de Jamsil (líneas 2 y 8), salida 7, a 8 minutos a pie. La tabla de recintos anota que está cerrado desde el <strong>21 de septiembre de 2026</strong>, así que mira en qué pabellón de Jamsil es tu concierto. Los últimos trenes de la Línea 2 desde Jamsil son 00:50 y 00:54 entre semana y 23:50 y 23:54 en fin de semana.</p>\n<p><strong>KSPO DOME, en Olympic Park.</strong> Estación de Olympic Park (líneas 5 y 9), salida 3, 10 minutos a pie. Su último tren es a las <strong>00:38</strong> entre semana y a las <strong>23:49</strong> en fin de semana: el de fin de semana sale unos 49 minutos antes.</p>\n<p>Si el concierto sigue en marcha cuando pasa el último tren de fin de semana, el recurso es un taxi; el consejo de la tabla para Olympic Park es caminar primero hasta la estación o hasta Bangi-dong, porque la parada de taxis es un caos tras un concierto con todas las entradas vendidas.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='check'>Tres cosas antes de la primera puerta</h2>\n<p><strong>Mira el horario de COEX.</strong> Starfield Library, dentro de COEX, abre de <strong>10:30 a 22:00</strong>; los 70 minutos del curso caben en cualquier momento de ese horario.</p>\n<p><strong>Sabe en qué estación está el recinto.</strong> Jamsil es Línea 2; KSPO DOME, en Olympic Park, es líneas 5 y 9: otra estación distinta de Jamsil y otro último tren (00:38 entre semana, 23:49 en fin de semana).</p>\n<p><strong>Lleva la tarjeta, no billetes sencillos.</strong> Seis viajes a 1.550 son 9.300 wones frente a 9.900 de seis billetes sencillos, y la tarjeta mantiene el descuento de transbordo si cambias de plan a media jornada.</p>\n</section>"
+  },
+  "id": {
+   "short": "325 menit, enam perhentian, 9.300 won kereta",
+   "kicker": "Blog K-TripKit · K-pop & pertunjukan",
+   "h1": "Sehari K-pop di Seoul: enam perhentian, 325 menit, dan jalur kereta yang menghubungkannya",
+   "lead": "Dari kantor pusat HYBE di Yongsan sampai venue konser di Jamsil, kursus sehari K-pop di situs ini terdiri dari enam perhentian dan 325 menit — 5 jam 25 menit — dengan perhentian di Jalur 1, jalur Suin–Bundang, Jalur 2, dan Jalur 4. Tiga dari enam perhentian ada di Jalur 2.",
+   "title": "Sehari K-pop di Seoul: enam perhentian, 325 menit",
+   "headline": "Enam perhentian, 325 menit, empat jalur",
+   "description": "Sehari K-pop di Seoul dalam 325 menit: HYBE di Yongsan, K-Star Road, COEX, Hongdae, Myeongdong, dan Jamsil — enam perhentian, enam tarif 1.550 won = 9.300 won. Jalur, menit, dan kereta terakhir, dicek 19 Des 2026.",
+   "summary": [
+    "Kursus sehari K-pop adalah enam perhentian dan 325 menit (5 jam 25 menit): HYBE di Yongsan 20, K-Star Road 45, COEX 70, Hongdae 90, Myeongdong 60, dan Jamsil 40.",
+    "Enam perhentian berarti enam perjalanan 1.550 won = 9.300 won (tiket sekali jalan 1.650 menjadi 9.900), dan tiga perhentian — COEX, Hongdae, dan Jamsil — ada di Jalur 2.",
+    "Tambahkan 15 menit per perpindahan antarpemberhentian, harinya jadi sekitar 400 menit; kalau berakhir di venue Jamsil, kereta terakhir Jalur 2 pukul 00:50 dan 00:54 hari kerja, 23:50 dan 23:54 akhir pekan."
+   ],
+   "keywords": [
+    "rute kpop seoul",
+    "itinerary kpop seoul",
+    "kereta hongdae ke jamsil",
+    "tarif kereta seoul kpop",
+    "k-star road cara ke sana"
+   ],
+   "cover_alt": "Ilustrasi cat air musim dingin yang hangat tentang jalanan Seoul bersalju saat senja: penggemar K-pop berjaket tebal memotret patung jalanan berbentuk beruang raksasa di antara lampu pengamen, dengan papan stasiun kereta di dekatnya",
+   "figure_alt": "Grafik batang menit di enam perhentian: HYBE 20, K-Star Road 45, COEX 70, Hongdae 90, Myeongdong 60, Jamsil 40",
+   "figure_caption": "Menit di setiap perhentian dari enam perhentian kursus sehari K-pop (total 325 menit). Perhentian, stasiun, dan menit dari kursus K-pop situs ini, dicek 19 Des 2026.",
+   "figure": {
+    "unit": "mnt",
+    "bars": [
+     {
+      "label": "HYBE (Yongsan)",
+      "text": "20",
+      "value": 20,
+      "note": "Jalur 1, perhentian luar"
+     },
+     {
+      "label": "K-Star Road",
+      "text": "45",
+      "value": 45,
+      "note": "jalur Suin–Bundang"
+     },
+     {
+      "label": "COEX",
+      "text": "70",
+      "value": 70,
+      "note": "Jalur 2"
+     },
+     {
+      "label": "Hongdae",
+      "text": "90",
+      "value": 90,
+      "note": "Jalur 2, perhentian terlama",
+      "tone": "accent"
+     },
+     {
+      "label": "Myeongdong",
+      "text": "60",
+      "value": 60,
+      "note": "Jalur 4"
+     },
+     {
+      "label": "Jamsil",
+      "text": "40",
+      "value": 40,
+      "note": "Jalur 2, venue"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Berapa lama sehari K-pop itu?",
+     "Enam perhentian berjumlah 325 menit, 5 jam 25 menit, belum termasuk perjalanan. Tambahkan sekitar 15 menit per perpindahan antara enam perhentian (lima perpindahan) dan harinya jadi sekitar 400 menit."
+    ],
+    [
+     "Berapa tarif kereta di kursus K-pop?",
+     "Enam perjalanan 1.550 won menjadi 9.300 won dengan kartu transportasi; enam tiket sekali jalan 1.650 menjadi 9.900 won. Anda keluar dari area berbayar di setiap perhentian, jadi setiap perhentian membuka tarif baru."
+    ],
+    [
+     "Bagaimana cara dari Hongdae ke Myeongdong?",
+     "Jalur 2 dari Hongdae ke Dongdaemun History & Culture Park, lalu Jalur 4 dua perhentian ke Myeongdong. Transfer dalam 30 menit tetap satu tarif 1.550 won."
+    ],
+    [
+     "Perhentian mana yang venue konser?",
+     "Kursus berakhir di stasiun Jamsil, Jalur 2 (40 menit). Jamsil Indoor Stadium ada di Exit 7; KSPO DOME di Olympic Park ada di Jalur 5 dan 9, kereta terakhirnya 00:38 hari kerja dan 23:49 akhir pekan."
+    ],
+    [
+     "Jam berapa Starfield Library di COEX buka?",
+     "Starfield Library di dalam COEX buka 10:30–22:00. Kursus memberi 70 menit untuk COEX, yang muat kapan saja di dalam jam itu."
+    ]
+   ],
+   "sources": [
+    [
+     "Pemerintah Metropolitan Seoul — tarif kereta bawah tanah dan diskon transfer",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "Pemerintah Metropolitan Seoul — tarif transportasi umum, berdasarkan jarak",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — K-Star ROAD, jalan Hallyu Star",
+     "https://english.visitseoul.net/Hallyu/K-star-ROAD/ENP015768"
+    ],
+    [
+     "Starfield COEX Mall — Starfield Library (jam buka 10:30–22:00)",
+     "https://www.starfield.co.kr/coexmall/starfieldLibrary/library.do?ud1=101933"
+    ],
+    [
+     "Korea Tourism Organization — KstarROAD Hallyu Star Road",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=192985"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>Jawaban singkat: enam perhentian, 325 menit, empat jalur</h2>\n<p>Kursus sehari K-pop adalah <strong>enam perhentian dan 325 menit</strong> — 5 jam 25 menit di tempat-tempatnya sendiri — dari Yongsan ke Jamsil: kantor pusat HYBE (20 menit), K-Star Road (45), COEX dan Starfield Library (70), jalan pengamen Hongdae (90), toko K-pop Myeongdong (60), dan venue Jamsil / Olympic Park (40).</p>\n<p>Urutannya mengikuti kereta: Jalur 1 untuk Yongsan, jalur Suin–Bundang untuk Apgujeong Rodeo, Jalur 2 untuk COEX, Hongdae, dan Jamsil, dan Jalur 4 untuk Myeongdong. Tiga dari enam perhentian ada di Jalur 2.</p>\n<p>Enam perhentian berarti enam tarif <strong>1.550 won</strong> — 9.300 won dengan kartu transportasi — karena Anda keluar dari area berbayar di setiap perhentian.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>Enam perhentian, stasiun, dan jalurnya</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Enam perhentian kursus sehari K-pop Seoul, stasiun, jalur, dan menitnya (dicek 19 Des 2026)</caption>\n<thead><tr><th scope='col'>Perhentian</th><th scope='col'>Stasiun</th><th scope='col'>Jalur</th><th scope='col' class='num'>Menit</th></tr></thead>\n<tbody>\n<tr><td>Kantor pusat HYBE (luar)</td><td>Yongsan</td><td>Jalur 1</td><td class='num'>20</td></tr>\n<tr><td>K-Star Road, Apgujeong</td><td>Apgujeong Rodeo</td><td>Suin–Bundang</td><td class='num'>45</td></tr>\n<tr><td>COEX &amp; Starfield Library</td><td>Samseong</td><td>Jalur 2</td><td class='num'>70</td></tr>\n<tr><td>Jalan pengamen Hongdae</td><td>Hongdae</td><td>Jalur 2</td><td class='num'>90</td></tr>\n<tr><td>Toko K-pop Myeongdong</td><td>Myeongdong</td><td>Jalur 4</td><td class='num'>60</td></tr>\n<tr><td>Venue Jamsil / Olympic Park</td><td>Jamsil</td><td>Jalur 2</td><td class='num'>40</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Waktu perhentian, stasiun, dan jalur dari kursus sehari K-pop situs ini. Kursusnya berjumlah 325 menit; jalurnya adalah jalur kereta dari stasiun yang disebut di kursus.</p>\n<p>Dua baris perlu penjelasan. <strong>HYBE</strong> dicatat sebagai perhentian luar: gedung kantor pusat di Yongsan adalah kantor yang beroperasi, bukan tur, jadi kursus memberinya 20 menit. <strong>K-Star Road</strong> adalah jalan, bukan gedung — Korea Tourism Organization mendeskripsikannya sebagai deretan patung mainan artistik yang dimodelkan dari band K-pop, dengan terminal yang menunjuk ke toko dan restoran yang dikunjungi selebriti — jadi 45 menitnya adalah jalan kaki, bukan antrean.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='lines'>Cara jalurnya tersambung: lima perpindahan dan satu perjalanan panjang di Jalur 2</h2>\n<p><strong>Yongsan ke Apgujeong Rodeo.</strong> Jalur 1 dari Yongsan ke Wangsimni, lalu jalur Suin–Bundang dua perhentian ke Apgujeong Rodeo. Wangsimni adalah stasiun transit tempat Jalur 1 bertemu jalur Suin–Bundang.</p>\n<p><strong>Apgujeong Rodeo ke Samseong.</strong> Naik Suin–Bundang ke Seolleung, pindah ke Jalur 2 dan satu perhentian ke Samseong — stasiun COEX.</p>\n<p><strong>Samseong ke Hongdae.</strong> Tanpa pindah: kedua stasiun ada di Jalur 2, jadi ini satu perjalanan panjang mengelilingi jalur lingkaran. Kursus memberi 70 menit di COEX dan 90 di Hongdae.</p>\n<p><strong>Hongdae ke Myeongdong.</strong> Jalur 2 ke Dongdaemun History &amp; Culture Park, lalu Jalur 4 dua perhentian ke Myeongdong.</p>\n<p><strong>Myeongdong ke Jamsil.</strong> Jalur 4 kembali ke Dongdaemun History &amp; Culture Park, lalu Jalur 2 ke Jamsil.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>Enam perjalanan, 9.300 won</h2>\n<p>Anda keluar dari area berbayar di setiap perhentian, jadi harinya adalah enam perjalanan <strong>1.550 won</strong>: <strong>9.300 won</strong>. Lima dari enam perhentian berlangsung 40 sampai 90 menit, jauh melewati jendela transfer 30 menit, jadi masing-masing membuka tarif baru. Hanya perhentian HYBE yang 20 menit yang masuk jendela itu — anggarkan enam tarif dan anggap diskon apa pun sebagai bonus.</p>\n{{FIGURE}}\n<p>Tiket sekali jalan <strong>1.650 won</strong> (100 lebih, ditambah deposit 500 won yang kembali di mesin keluar): enamnya 9.900 won, 600 lebih mahal dalam sehari. Tambahkan satu kopi dari daftar harga situs (5.000 won) dan harinya menjadi 14.300 won sebelum makan.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>Kata jam: 325 menit di perhentian, sekitar 400 dengan perjalanannya</h2>\n<p>Kursus menyisihkan <strong>325 menit</strong> perhentian — 5 jam 25 menit. Lima perpindahan antara enam perhentian dengan sekitar 15 menit masing-masing menambah 75 menit, sehingga harinya sekitar <strong>400 menit</strong> (6 jam 40 menit) sebelum menghitung jalan kaki dari tiap stasiun.</p>\n<p>Itu satu hari penuh, dan urutannya disusun untuk itu: perhentian luar yang singkat di Yongsan dan Apgujeong lebih dulu, COEX dan Hongdae di tengah, Myeongdong sore hari, dan venue di Jamsil paling akhir.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='venue'>Perhentian terakhir adalah venue — yang mana menentukan kereta terakhir</h2>\n<p>Perhentian terakhir dicatat sebagai <strong>stasiun Jamsil, Jalur 2</strong> (40 menit). Ada dua jawaban venue di balik baris itu.</p>\n<p><strong>Jamsil.</strong> Jamsil Indoor Stadium ada di stasiun Jamsil (Jalur 2 dan 8), Exit 7, jalan kaki 8 menit. Tabel venue mencatat tempat itu tutup sejak <strong>21 September 2026</strong>, jadi periksa gedung Jamsil mana yang dipakai konser Anda. Kereta terakhir Jalur 2 dari Jamsil pukul 00:50 dan 00:54 hari kerja, 23:50 dan 23:54 akhir pekan.</p>\n<p><strong>KSPO DOME di Olympic Park.</strong> Stasiun Olympic Park (Jalur 5 dan 9), Exit 3, jalan kaki 10 menit. Kereta terakhirnya <strong>00:38</strong> hari kerja dan <strong>23:49</strong> akhir pekan — kereta akhir pekan sekitar 49 menit lebih awal.</p>\n<p>Kalau konser masih berjalan saat kereta terakhir akhir pekan lewat, cadangannya taksi; saran tabel venue untuk Olympic Park adalah berjalan dulu ke stasiun atau ke Bangi-dong, karena pangkalan taksi kacau setelah konser yang terjual habis.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='check'>Tiga hal sebelum gerbang pertama</h2>\n<p><strong>Cek jam COEX.</strong> Starfield Library di dalam COEX buka <strong>10:30–22:00</strong>; 70 menit kursus muat kapan saja di dalam jam itu.</p>\n<p><strong>Ketahui stasiun venuenya.</strong> Jamsil ada di Jalur 2; KSPO DOME di Olympic Park ada di Jalur 5 dan 9 — stasiun yang berbeda dari Jamsil, dan kereta terakhir yang berbeda (00:38 hari kerja, 23:49 akhir pekan).</p>\n<p><strong>Bawa kartu, bukan tiket sekali jalan.</strong> Enam perjalanan 1.550 adalah 9.300 won dibanding 9.900 untuk enam tiket sekali jalan, dan kartu mempertahankan diskon transfer kalau Anda mengubah rencana di tengah hari.</p>\n</section>"
+  },
+  "ja": {
+   "short": "325分、6か所、地下鉄運賃9,300ウォン",
+   "kicker": "K-TripKitブログ · K-POP・公演",
+   "h1": "ソウルのK-POP一日コース：6か所、325分、それを結ぶ地下鉄",
+   "lead": "龍山（ヨンサン）のHYBE本社から蚕室（チャムシル）の公演会場まで、サイトのK-POP一日コースは6か所・325分（5時間25分）。1号線、水仁・盆唐線、2号線、4号線を使います。6か所のうち3か所は2号線です。",
+   "title": "ソウルK-POP一日コース：6か所・325分・運賃9,300ウォン",
+   "headline": "6か所、325分、4路線",
+   "description": "ソウルのK-POP一日コースを325分で：龍山のHYBE、K-Star Road、COEX、弘大、明洞、蚕室の6か所。6回×1,550ウォン＝9,300ウォン。路線・所要時間・終電、2026年12月19日確認。",
+   "summary": [
+    "K-POP一日コースは6か所・325分（5時間25分）：龍山のHYBE 20分、K-Star Road 45分、COEX 70分、弘大 90分、明洞 60分、蚕室 40分。",
+    "6か所は6回の乗車、1,550ウォン×6＝9,300ウォン（一回券1,650ウォンなら9,900ウォン）。6か所のうちCOEX・弘大・蚕室の3つは2号線です。",
+    "か所の間の移動を1区間15分と見ると、一日はおよそ400分。蚕室の会場で終わるなら、2号線の終電は平日00:50・00:54、週末23:50・23:54です。"
+   ],
+   "keywords": [
+    "ソウル K-POP 一日コース",
+    "K-POP 聖地 巡り ソウル",
+    "弘大 蚕室 地下鉄",
+    "ソウル 地下鉄 運賃 観光",
+    "K-Star Road 行き方"
+   ],
+   "cover_alt": "夕暮れの雪のソウルの街を描いた、あたたかい冬の水彩イラスト。防寒着のK-POPファンが、路上ライブの灯りのそばで大きなクマの街頭像を写真に収め、近くに地下鉄の駅看板が見える",
+   "figure_alt": "6か所の滞在分の棒グラフ：HYBE 20、K-Star Road 45、COEX 70、弘大 90、明洞 60、蚕室 40",
+   "figure_caption": "K-POP一日コース6か所それぞれの滞在分（合計325分）。か所・駅・分はサイトのK-POP一日コース、2026年12月19日確認。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "HYBE（龍山）",
+      "text": "20",
+      "value": 20,
+      "note": "1号線、外観のみ"
+     },
+     {
+      "label": "K-Star Road",
+      "text": "45",
+      "value": 45,
+      "note": "水仁・盆唐線"
+     },
+     {
+      "label": "COEX",
+      "text": "70",
+      "value": 70,
+      "note": "2号線"
+     },
+     {
+      "label": "弘大",
+      "text": "90",
+      "value": 90,
+      "note": "2号線、最長",
+      "tone": "accent"
+     },
+     {
+      "label": "明洞",
+      "text": "60",
+      "value": 60,
+      "note": "4号線"
+     },
+     {
+      "label": "蚕室",
+      "text": "40",
+      "value": 40,
+      "note": "2号線、会場"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "K-POP一日コースはどれくらい時間がかかりますか？",
+     "6か所の滞在分を合わせて325分、5時間25分です（移動を除く）。6か所の間の移動を1区間15分（5区間）と見ると、一日はおよそ400分になります。"
+    ],
+    [
+     "K-POPコースの地下鉄代はいくらですか？",
+     "1,550ウォンの乗車が6回で9,300ウォン（交通カード）。一回券1,650ウォンが6枚なら9,900ウォンです。か所ごとに改札の外に出るので、毎回新しい運賃になります。"
+    ],
+    [
+     "弘大から明洞へはどう行きますか？",
+     "2号線で東大門歴史文化公園まで行き、4号線に乗り換えて2駅で明洞です。30分以内の乗り換えなら1,550ウォンの一回の運賃のままです。"
+    ],
+    [
+     "公演会場になるのはどのか所ですか？",
+     "コースの終点は2号線の蚕室駅（40分）です。蚕室室内体育館は7番出口。オリンピック公園のKSPO DOMEは5号線・9号線で、終電は平日00:38、週末23:49です。"
+    ],
+    [
+     "COEXの星空図書館（別マダン図書館）の営業時間は？",
+     "COEX内の星空図書館は10:30〜22:00です。コースはCOEXに70分を割り当てていて、この時間帯のどこでも収まります。"
+    ]
+   ],
+   "sources": [
+    [
+     "ソウル特別市 — 地下鉄運賃と乗継割引",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "ソウル特別市 — 公共交通運賃（距離制）",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — K-Star ROAD（韓流スター通り）",
+     "https://english.visitseoul.net/Hallyu/K-star-ROAD/ENP015768"
+    ],
+    [
+     "Starfield COEX Mall — 星の図書館（별마당도서관、10:30–22:00）",
+     "https://www.starfield.co.kr/coexmall/starfieldLibrary/library.do?ud1=101933"
+    ],
+    [
+     "韓国観光公社 — KstarROAD 韓流スター通り",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=192985"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>結論：6か所、325分、4路線</h2>\n<p>K-POP一日コースは<strong>6か所・325分</strong>（滞在分だけで5時間25分）。龍山から蚕室まで、HYBE本社（20分）、K-Star Road（45分）、COEX・星空図書館（70分）、弘大の路上ライブ通り（90分）、明洞のK-POPグッズ店（60分）、蚕室・オリンピック公園の会場（40分）を回ります。</p>\n<p>順番は地下鉄に沿っています。龍山は1号線、狎鴎亭ロデオは水仁・盆唐線、COEX・弘大・蚕室は2号線、明洞は4号線。6か所のうち3か所が2号線です。</p>\n<p>6か所は<strong>1,550ウォン</strong>の運賃6回、交通カードで9,300ウォン。か所ごとに改札の外に出るからです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>6か所、駅、路線</h2>\n<div class='table-wrap'><table class='data'>\n<caption>ソウルK-POP一日コースの6か所、駅、路線、分（2026年12月19日確認）</caption>\n<thead><tr><th scope='col'>か所</th><th scope='col'>駅</th><th scope='col'>路線</th><th scope='col' class='num'>分</th></tr></thead>\n<tbody>\n<tr><td>HYBE本社（外観）</td><td>龍山</td><td>1号線</td><td class='num'>20</td></tr>\n<tr><td>K-Star Road（狎鴎亭）</td><td>狎鴎亭ロデオ</td><td>水仁・盆唐線</td><td class='num'>45</td></tr>\n<tr><td>COEX・星空図書館</td><td>三成</td><td>2号線</td><td class='num'>70</td></tr>\n<tr><td>弘大の路上ライブ通り</td><td>弘大入口</td><td>2号線</td><td class='num'>90</td></tr>\n<tr><td>明洞のK-POPショップ</td><td>明洞</td><td>4号線</td><td class='num'>60</td></tr>\n<tr><td>蚕室・オリンピック公園の会場</td><td>蚕室</td><td>2号線</td><td class='num'>40</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>滞在分・駅・路線はサイトのK-POP一日コースによります。合計は325分。路線はコースに記された駅の地下鉄路線です。</p>\n<p>2行だけ補足します。<strong>HYBE</strong>は外観だけの立ち寄りです。龍山の本社ビルは現役のオフィスで見学ツアーではないため、コースは20分としています。<strong>K-Star Road</strong>は建物ではなく通りで、韓国観光公社はK-POPバンドをかたどったアートおもちゃの像が並び、芸能人が通う店や飲食店を案内する端末が付いた通りと説明しています。45分は列に並ぶ時間ではなく、歩く時間です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='lines'>路線のつながり：乗り換え5回と、2号線の長い一区間</h2>\n<p><strong>龍山 → 狎鴎亭ロデオ。</strong>1号線で龍山から往十里（ワンシムニ）へ、水仁・盆唐線に乗り換えて2駅で狎鴎亭ロデオです。往十里は1号線と水仁・盆唐線が交わる乗換駅です。</p>\n<p><strong>狎鴎亭ロデオ → 三成。</strong>水仁・盆唐線で宣陵（ソルルン）まで行き、2号線に乗り換えて1駅で三成、COEXの駅です。</p>\n<p><strong>三成 → 弘大。</strong>乗り換えなし。両駅とも2号線なので、環状線を回る長い一区間になります。コースはCOEXに70分、弘大に90分を割いています。</p>\n<p><strong>弘大 → 明洞。</strong>2号線で東大門歴史文化公園へ、4号線に乗り換えて2駅で明洞です。</p>\n<p><strong>明洞 → 蚕室。</strong>4号線で東大門歴史文化公園に戻り、2号線で蚕室へ。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>6回乗車で9,300ウォン</h2>\n<p>か所ごとに改札の外に出るので、一日は<strong>1,550ウォン</strong>×6回＝<strong>9,300ウォン</strong>。6か所のうち5か所は40〜90分で、30分の乗換時間を大きく超えるため、それぞれが新しい運賃になります。20分のHYBEだけがその時間内に入りますが、6回分を見込んでおき、割引はあれば得、と考えてください。</p>\n{{FIGURE}}\n<p>一回券は<strong>1,650ウォン</strong>（100ウォン高く、出口の精算機で戻る500ウォンの保証金が別）。6枚で9,900ウォンと600ウォン余分にかかります。サイトの物価表のコーヒー1杯（5,000ウォン）を足すと、食事の前で14,300ウォンです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>時間の見立て：滞在325分、移動込みでおよそ400分</h2>\n<p>コースの滞在分は<strong>325分</strong>（5時間25分）。6か所の間の移動5区間をひと区間約15分とすると75分が加わり、駅から歩く時間を別にすれば一日はおよそ<strong>400分</strong>（6時間40分）になります。</p>\n<p>丸一日のコースで、順番もそれに合わせてあります。外観だけの短い龍山・狎鴎亭が最初、中盤にCOEXと弘大、午後遅くに明洞、最後に蚕室の会場です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='venue'>最後のか所は会場、どちらかで終電が変わる</h2>\n<p>最後のか所は<strong>蚕室駅、2号線</strong>（40分）と記録されています。この行の裏には会場の答えが2つあります。</p>\n<p><strong>蚕室。</strong>蚕室室内体育館は蚕室駅（2号線・8号線）7番出口から徒歩8分。会場表には<strong>2026年9月21日</strong>から休館と記されていますので、公演が蚕室のどのホールか確認してください。蚕室発の2号線の終電は平日00:50・00:54、週末23:50・23:54です。</p>\n<p><strong>オリンピック公園のKSPO DOME。</strong>オリンピック公園駅（5号線・9号線）3番出口から徒歩10分。終電は平日<strong>00:38</strong>、週末<strong>23:49</strong>で、週末は約49分早いです。</p>\n<p>週末の終電の時刻に公演がまだ続いているなら、代わりはタクシーです。会場表のオリンピック公園への助言は、まず駅か盤浦洞（バンジドン）方面へ歩くこと。完売公演のあとはタクシー乗り場が混乱します。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='check'>最初の改札の前に3つ</h2>\n<p><strong>COEXの時間を確認する。</strong>COEX内の星空図書館は<strong>10:30〜22:00</strong>。コースの70分はその時間帯のどこでも収まります。</p>\n<p><strong>会場の駅を覚える。</strong>蚕室は2号線、オリンピック公園のKSPO DOMEは5号線・9号線で、蚕室とは別の駅、終電も別です（平日00:38、週末23:49）。</p>\n<p><strong>一回券ではなくカードを持つ。</strong>1,550ウォン×6回は9,300ウォン、一回券6枚は9,900ウォン。途中で予定を変えても、カードなら乗換割引が残ります。</p>\n</section>"
+  },
+  "zh-tw": {
+   "short": "325 分鐘、六個停靠點、地鐵車資 9,300 韓元",
+   "kicker": "K-TripKit 部落格 · K-POP 與演出",
+   "h1": "首爾 K-POP 一日路線：六個停靠點、325 分鐘，以及串起它們的地鐵",
+   "lead": "從龍山的 HYBE 總部到蠶室的演唱會場館，本站的 K-POP 一日路線是六個停靠點、325 分鐘（5 小時 25 分），經過 1 號線、水仁・盆唐線、2 號線與 4 號線。六站之中有三站在 2 號線上。",
+   "title": "首爾 K-POP 一日路線：六站、325 分鐘、地鐵 9,300 韓元",
+   "headline": "六個停靠點、325 分鐘、四條線",
+   "description": "用 325 分鐘走完首爾 K-POP 一日路線：龍山 HYBE、K-Star Road、COEX、弘大、明洞與蠶室——六站、六次 1,550 韓元＝9,300 韓元。路線、分鐘與末班車，2026年12月19日確認。",
+   "summary": [
+    "K-POP 一日路線是六個停靠點、325 分鐘（5 小時 25 分）：龍山 HYBE 20、K-Star Road 45、COEX 70、弘大 90、明洞 60、蠶室 40。",
+    "六站就是六趟 1,550 韓元的車資＝9,300 韓元（單程票 1,650 韓元的話是 9,900），其中 COEX、弘大、蠶室三站都在 2 號線上。",
+    "停靠點之間每段以 15 分鐘計，一天約 400 分鐘；若在蠶室場館作結，2 號線末班車平日 00:50、00:54，週末 23:50、23:54。"
+   ],
+   "keywords": [
+    "首爾 K-POP 一日路線",
+    "韓國 K-POP 景點 路線",
+    "弘大 到 蠶室 地鐵",
+    "首爾 地鐵 車資 觀光",
+    "K-Star Road 怎麼去"
+   ],
+   "cover_alt": "溫暖的冬日水彩插畫：黃昏時飄雪的 首爾街道，穿厚外套的 K-POP 粉絲在街頭表演的燈光旁拍下一座巨大的熊造型街頭雕像，旁邊有地鐵站牌",
+   "figure_alt": "六個停靠點的分鐘數長條圖：HYBE 20、K-Star Road 45、COEX 70、弘大 90、明洞 60、蠶室 40",
+   "figure_caption": "K-POP 一日路線六個停靠點各自的分鐘數（合計 325 分鐘）。停靠點、車站與分鐘數取自本站 K-POP 一日路線，2026年12月19日確認。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "HYBE（龍山）",
+      "text": "20",
+      "value": 20,
+      "note": "1 號線，只看外觀"
+     },
+     {
+      "label": "K-Star Road",
+      "text": "45",
+      "value": 45,
+      "note": "水仁・盆唐線"
+     },
+     {
+      "label": "COEX",
+      "text": "70",
+      "value": 70,
+      "note": "2 號線"
+     },
+     {
+      "label": "弘大",
+      "text": "90",
+      "value": 90,
+      "note": "2 號線，最長一站",
+      "tone": "accent"
+     },
+     {
+      "label": "明洞",
+      "text": "60",
+      "value": 60,
+      "note": "4 號線"
+     },
+     {
+      "label": "蠶室",
+      "text": "40",
+      "value": 40,
+      "note": "2 號線，場館"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "K-POP 一日路線要花多久？",
+     "六個停靠點合計 325 分鐘，即 5 小時 25 分（不含交通）。六站之間共五段，每段以約 15 分鐘計，一天約 400 分鐘。"
+    ],
+    [
+     "K-POP 路線的地鐵車資是多少？",
+     "1,550 韓元的車程六趟＝9,300 韓元（交通卡）；六張 1,650 韓元的單程票是 9,900 韓元。每一站都走出付費區，所以每一站都重新起算車資。"
+    ],
+    [
+     "從弘大到明洞怎麼走？",
+     "2 號線搭到東大門歷史文化公園，轉 4 號線兩站到明洞。30 分鐘內轉乘仍算一趟 1,550 韓元的車資。"
+    ],
+    [
+     "哪一站是演唱會場館？",
+     "路線終點是 2 號線蠶室站（40 分鐘）。蠶室室內體育館是 7 號出口；奧林匹克公園的 KSPO DOME 在 5 號線與 9 號線，末班車平日 00:38、週末 23:49。"
+    ],
+    [
+     "COEX 的星空圖書館幾點開？",
+     "COEX 內的星空圖書館開放時間為 10:30–22:00。路線給 COEX 70 分鐘，落在這段時間內都可以。"
+    ]
+   ],
+   "sources": [
+    [
+     "首爾特別市 — 地鐵票價與轉乘優惠",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "首爾特別市 — 大眾運輸票價（距離制）",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — K-Star ROAD 韓流明星街",
+     "https://english.visitseoul.net/Hallyu/K-star-ROAD/ENP015768"
+    ],
+    [
+     "Starfield COEX Mall — 星空圖書館（10:30–22:00）",
+     "https://www.starfield.co.kr/coexmall/starfieldLibrary/library.do?ud1=101933"
+    ],
+    [
+     "韓國觀光公社 — KstarROAD 韓流明星街",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=192985"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>結論：六個停靠點、325 分鐘、四條線</h2>\n<p>K-POP 一日路線是<strong>六個停靠點、325 分鐘</strong>（停靠時間合計 5 小時 25 分），從龍山走到蠶室：HYBE 總部（20 分鐘）、K-Star Road（45 分鐘）、COEX 與星空圖書館（70 分鐘）、弘大街頭表演街（90 分鐘）、明洞的 K-POP 周邊店（60 分鐘）與蠶室／奧林匹克公園場館（40 分鐘）。</p>\n<p>順序照著地鐵走：龍山是 1 號線，狎鷗亭羅德奧是水仁・盆唐線，COEX、弘大、蠶室是 2 號線，明洞是 4 號線。六站之中有三站在 2 號線上。</p>\n<p>六站就是六趟 <strong>1,550 韓元</strong>的車資，交通卡合計 9,300 韓元——因為每一站都會走出付費區。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>六個停靠點、車站與路線</h2>\n<div class='table-wrap'><table class='data'>\n<caption>首爾 K-POP 一日路線的六個停靠點、車站、路線與分鐘數（2026年12月19日確認）</caption>\n<thead><tr><th scope='col'>停靠點</th><th scope='col'>車站</th><th scope='col'>路線</th><th scope='col' class='num'>分鐘</th></tr></thead>\n<tbody>\n<tr><td>HYBE 總部（外觀）</td><td>龍山</td><td>1 號線</td><td class='num'>20</td></tr>\n<tr><td>K-Star Road（狎鷗亭）</td><td>狎鷗亭羅德奧</td><td>水仁・盆唐線</td><td class='num'>45</td></tr>\n<tr><td>COEX 與星空圖書館</td><td>三成</td><td>2 號線</td><td class='num'>70</td></tr>\n<tr><td>弘大街頭表演街</td><td>弘大入口</td><td>2 號線</td><td class='num'>90</td></tr>\n<tr><td>明洞 K-POP 周邊店</td><td>明洞</td><td>4 號線</td><td class='num'>60</td></tr>\n<tr><td>蠶室／奧林匹克公園場館</td><td>蠶室</td><td>2 號線</td><td class='num'>40</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>停靠分鐘數、車站與路線取自本站 K-POP 一日路線。路線合計 325 分鐘；路線欄是路線中所列車站的地鐵線。</p>\n<p>有兩列需要說明一下。<strong>HYBE</strong> 列的是外觀停靠：龍山的總部大樓是仍在使用的辦公室，不是導覽行程，所以路線只給 20 分鐘。<strong>K-Star Road</strong> 是一條街而不是一棟建築——韓國觀光公社形容它是排列著以 K-POP 團體為原型的藝術玩偶雕像的街道，旁邊的導覽機指向藝人常去的店家與餐廳——所以 45 分鐘是散步，不是排隊。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='lines'>路線怎麼接：五次轉乘，加一段長的 2 號線</h2>\n<p><strong>龍山 → 狎鷗亭羅德奧。</strong>1 號線從龍山到往十里，轉水仁・盆唐線兩站到狎鷗亭羅德奧。往十里是 1 號線與水仁・盆唐線交會的轉乘站。</p>\n<p><strong>狎鷗亭羅德奧 → 三成。</strong>搭水仁・盆唐線到宣陵，轉 2 號線一站到三成，也就是 COEX 站。</p>\n<p><strong>三成 → 弘大。</strong>不必轉車：兩站都在 2 號線，是環狀線上一段較長的車程。路線給 COEX 70 分鐘、弘大 90 分鐘。</p>\n<p><strong>弘大 → 明洞。</strong>2 號線到東大門歷史文化公園，轉 4 號線兩站到明洞。</p>\n<p><strong>明洞 → 蠶室。</strong>4 號線回到東大門歷史文化公園，再搭 2 號線到蠶室。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>六趟車、9,300 韓元</h2>\n<p>每一站都走出付費區，所以一天是六趟 <strong>1,550 韓元</strong>的車程：<strong>9,300 韓元</strong>。六站之中有五站停 40 到 90 分鐘，遠超過 30 分鐘的轉乘時限，每一站都重新起算。只有 20 分鐘的 HYBE 落在時限內——六趟都算進預算，有折扣就當作賺到。</p>\n{{FIGURE}}\n<p>單程票是 <strong>1,650 韓元</strong>（多 100 韓元，另加 500 韓元保證金，出站時在機器退還）：六張 9,900 韓元，一天多花 600 韓元。再加一杯本站物價表的咖啡（5,000 韓元），吃飯之前一天是 14,300 韓元。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>時間怎麼算：停靠 325 分鐘，含車程約 400 分鐘</h2>\n<p>路線安排的停靠時間是<strong>325 分鐘</strong>（5 小時 25 分）。六站之間五段，每段約 15 分鐘，加上 75 分鐘，一天約<strong>400 分鐘</strong>（6 小時 40 分），還沒算從各站走到地點的路。</p>\n<p>那是一整天，順序也是照這個排的：先走龍山與狎鷗亭兩個只看外觀的短停，中間是 COEX 與弘大，傍晚到明洞，最後在蠶室場館作結。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='venue'>最後一站是場館——是哪一個，決定末班車</h2>\n<p>最後一站記錄為<strong>蠶室站，2 號線</strong>（40 分鐘）。這一列背後有兩種場館答案。</p>\n<p><strong>蠶室。</strong>蠶室室內體育館在蠶室站（2 號線與 8 號線）7 號出口，步行 8 分鐘。場館表記載該館自 <strong>2026 年 9 月 21 日</strong>起休館，請先確認你的演出是在蠶室的哪一個場館。蠶室發車的 2 號線末班車為平日 00:50、00:54，週末 23:50、23:54。</p>\n<p><strong>奧林匹克公園的 KSPO DOME。</strong>奧林匹克公園站（5 號線與 9 號線）3 號出口，步行 10 分鐘。末班車平日 <strong>00:38</strong>、週末 <strong>23:49</strong>，週末約早 49 分鐘。</p>\n<p>如果到了週末末班車時間演出還沒結束，替代方案是計程車；場館表對奧林匹克公園的建議是先走到車站或盤浦洞（Bangi-dong）方向，因為完售演出之後計程車排班區會很混亂。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='check'>進第一道閘門前的三件事</h2>\n<p><strong>確認 COEX 的時間。</strong>COEX 內的星空圖書館是 <strong>10:30–22:00</strong>；路線的 70 分鐘落在這段時間內的任何時刻都行。</p>\n<p><strong>記住場館的站。</strong>蠶室是 2 號線；奧林匹克公園的 KSPO DOME 是 5 號線與 9 號線——和蠶室是不同車站，末班車也不同（平日 00:38、週末 23:49）。</p>\n<p><strong>帶卡，不要買單程票。</strong>1,550 韓元六趟是 9,300 韓元，六張單程票是 9,900 韓元；中途改行程，卡片也還保有轉乘優惠。</p>\n</section>"
+  },
+  "zh-cn": {
+   "short": "325 分钟、六个停靠点、地铁车费 9,300 韩元",
+   "kicker": "K-TripKit 博客 · K-POP 与演出",
+   "h1": "首尔 K-POP 一日路线：六个停靠点、325 分钟，以及串起它们的地铁",
+   "lead": "从龙山的 HYBE 总部到蚕室的演唱会馆，本站的 K-POP 一日路线是六个停靠点、325 分钟（5 小时 25 分），经过 1 号线、水仁・盆唐线、2 号线与 4 号线。六站之中有三站在 2 号线上。",
+   "title": "首尔 K-POP 一日路线：六站、325 分钟、地铁 9,300 韩元",
+   "headline": "六个停靠点、325 分钟、四条线",
+   "description": "用 325 分钟走完首尔 K-POP 一日路线：龙山 HYBE、K-Star Road、COEX、弘大、明洞与蚕室——六站、六次 1,550 韩元＝9,300 韩元。路线、分钟与末班车，2026年12月19日核查。",
+   "summary": [
+    "K-POP 一日路线是六个停靠点、325 分钟（5 小时 25 分）：龙山 HYBE 20、K-Star Road 45、COEX 70、弘大 90、明洞 60、蚕室 40。",
+    "六站就是六趟 1,550 韩元的车费＝9,300 韩元（单程票 1,650 韩元的话是 9,900），其中 COEX、弘大、蚕室三站都在 2 号线上。",
+    "停靠点之间每段按 15 分钟计，一天约 400 分钟；若在蚕室场馆收尾，2 号线末班车平日 00:50、00:54，周末 23:50、23:54。"
+   ],
+   "keywords": [
+    "首尔 K-POP 一日路线",
+    "韩国 K-POP 景点 路线",
+    "弘大 到 蚕室 地铁",
+    "首尔 地铁 车费 观光",
+    "K-Star Road 怎么去"
+   ],
+   "cover_alt": "温暖的冬日水彩插画：黄昏时飘雪的首尔街道，穿厚外套的 K-POP 粉丝在街头表演的灯光旁拍下一座巨大的熊造型街头雕像，旁边有地铁站牌",
+   "figure_alt": "六个停靠点的分钟数条形图：HYBE 20、K-Star Road 45、COEX 70、弘大 90、明洞 60、蚕室 40",
+   "figure_caption": "K-POP 一日路线六个停靠点各自的分钟数（合计 325 分钟）。停靠点、车站与分钟数取自本站 K-POP 一日路线，2026年12月19日核查。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "HYBE（龙山）",
+      "text": "20",
+      "value": 20,
+      "note": "1 号线，只看外观"
+     },
+     {
+      "label": "K-Star Road",
+      "text": "45",
+      "value": 45,
+      "note": "水仁・盆唐线"
+     },
+     {
+      "label": "COEX",
+      "text": "70",
+      "value": 70,
+      "note": "2 号线"
+     },
+     {
+      "label": "弘大",
+      "text": "90",
+      "value": 90,
+      "note": "2 号线，最长一站",
+      "tone": "accent"
+     },
+     {
+      "label": "明洞",
+      "text": "60",
+      "value": 60,
+      "note": "4 号线"
+     },
+     {
+      "label": "蚕室",
+      "text": "40",
+      "value": 40,
+      "note": "2 号线，场馆"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "K-POP 一日路线要花多久？",
+     "六个停靠点合计 325 分钟，即 5 小时 25 分（不含交通）。六站之间共五段，每段按约 15 分钟计，一天约 400 分钟。"
+    ],
+    [
+     "K-POP 路线地铁车费是多少？",
+     "1,550 韩元的车程六趟＝9,300 韩元（交通卡）；六张 1,650 韩元的单程票是 9,900 韩元。每一站都要走出付费区，所以每一站重新起算车费。"
+    ],
+    [
+     "从弘大到明洞怎么走？",
+     "2 号线坐到东大门历史文化公园，换 4 号线两站到明洞。30 分钟内换乘仍算一趟 1,550 韩元的车费。"
+    ],
+    [
+     "哪一站是演唱会场馆？",
+     "路线终点是 2 号线蚕室站（40 分钟）。蚕室室内体育馆是 7 号出口；奥林匹克公园的 KSPO DOME 在 5 号线与 9 号线，末班车平日 00:38、周末 23:49。"
+    ],
+    [
+     "COEX 的星空图书馆几点开门？",
+     "COEX 内的星空图书馆开放时间为 10:30–22:00。路线给 COEX 70 分钟，落在这段时间内都可以。"
+    ]
+   ],
+   "sources": [
+    [
+     "首尔特别市 — 地铁票价与换乘优惠",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "首尔特别市 — 公共交通票价（距离制）",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — K-Star ROAD 韩流明星街",
+     "https://english.visitseoul.net/Hallyu/K-star-ROAD/ENP015768"
+    ],
+    [
+     "Starfield COEX Mall — 星空图书馆（10:30–22:00）",
+     "https://www.starfield.co.kr/coexmall/starfieldLibrary/library.do?ud1=101933"
+    ],
+    [
+     "韩国观光公社 — KstarROAD 韩流明星街",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=192985"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>结论：六个停靠点、325 分钟、四条线</h2>\n<p>K-POP 一日路线是<strong>六个停靠点、325 分钟</strong>（停靠时间合计 5 小时 25 分），从龙山走到蚕室：HYBE 总部（20 分钟）、K-Star Road（45 分钟）、COEX 与星空图书馆（70 分钟）、弘大街头表演街（90 分钟）、明洞的 K-POP 周边店（60 分钟）与蚕室／奥林匹克公园场馆（40 分钟）。</p>\n<p>顺序跟着地铁走：龙山是 1 号线，狎鸥亭罗德奥是水仁・盆唐线，COEX、弘大、蚕室是 2 号线，明洞是 4 号线。六站之中有三站在 2 号线上。</p>\n<p>六站就是六趟 <strong>1,550 韩元</strong>的车费，交通卡合计 9,300 韩元——因为每一站都会走出付费区。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>六个停靠点、车站与路线</h2>\n<div class='table-wrap'><table class='data'>\n<caption>首尔 K-POP 一日路线的六个停靠点、车站、路线与分钟数（2026年12月19日核查）</caption>\n<thead><tr><th scope='col'>停靠点</th><th scope='col'>车站</th><th scope='col'>路线</th><th scope='col' class='num'>分钟</th></tr></thead>\n<tbody>\n<tr><td>HYBE 总部（外观）</td><td>龙山</td><td>1 号线</td><td class='num'>20</td></tr>\n<tr><td>K-Star Road（狎鸥亭）</td><td>狎鸥亭罗德奥</td><td>水仁・盆唐线</td><td class='num'>45</td></tr>\n<tr><td>COEX 与星空图书馆</td><td>三成</td><td>2 号线</td><td class='num'>70</td></tr>\n<tr><td>弘大街头表演街</td><td>弘大入口</td><td>2 号线</td><td class='num'>90</td></tr>\n<tr><td>明洞 K-POP 周边店</td><td>明洞</td><td>4 号线</td><td class='num'>60</td></tr>\n<tr><td>蚕室／奥林匹克公园场馆</td><td>蚕室</td><td>2 号线</td><td class='num'>40</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>停靠分钟数、车站与路线取自本站 K-POP 一日路线。路线合计 325 分钟；路线栏是路线中所列车站的地铁线。</p>\n<p>有两行需要说明一下。<strong>HYBE</strong> 列的是外观停靠：龙山的总部大楼是仍在使用的办公室，不是参观行程，所以路线只给 20 分钟。<strong>K-Star Road</strong> 是一条街而不是一栋建筑——韩国观光公社形容它是排列着以 K-POP 团体为原型的艺术玩偶雕像的街道，旁边的导览器指向艺人常去的店铺与餐厅——所以 45 分钟是散步，不是排队。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='lines'>路线怎么接：五次换乘，加一段长的 2 号线</h2>\n<p><strong>龙山 → 狎鸥亭罗德奥。</strong>1 号线从龙山到往十里，换水仁・盆唐线两站到狎鸥亭罗德奥。往十里是 1 号线与水仁・盆唐线交会的换乘站。</p>\n<p><strong>狎鸥亭罗德奥 → 三成。</strong>坐水仁・盆唐线到宣陵，换 2 号线一站到三成，也就是 COEX 站。</p>\n<p><strong>三成 → 弘大。</strong>不用换车：两站都在 2 号线，是环线上一段较长的车程。路线给 COEX 70 分钟、弘大 90 分钟。</p>\n<p><strong>弘大 → 明洞。</strong>2 号线到东大门历史文化公园，换 4 号线两站到明洞。</p>\n<p><strong>明洞 → 蚕室。</strong>4 号线回到东大门历史文化公园，再坐 2 号线到蚕室。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>六趟车、9,300 韩元</h2>\n<p>每一站都要走出付费区，所以一天是六趟 <strong>1,550 韩元</strong>的车程：<strong>9,300 韩元</strong>。六站之中有五站停 40 到 90 分钟，远超 30 分钟的换乘时限，每一站都重新起算。只有 20 分钟的 HYBE 落在时限内——六趟都算进预算，有折扣就当作赚到。</p>\n{{FIGURE}}\n<p>单程票是 <strong>1,650 韩元</strong>（多 100 韩元，另加 500 韩元押金，出站时在机器退还）：六张 9,900 韩元，一天多花 600 韩元。再加一杯本站物价表的咖啡（5,000 韩元），吃饭之前一天是 14,300 韩元。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>时间怎么算：停靠 325 分钟，含车程约 400 分钟</h2>\n<p>路线安排的停靠时间是<strong>325 分钟</strong>（5 小时 25 分）。六站之间五段，每段约 15 分钟，加上 75 分钟，一天约<strong>400 分钟</strong>（6 小时 40 分），还没算从各站走到地点的路。</p>\n<p>那是一整天，顺序也是照这个排的：先走龙山与狎鸥亭两个只看外观的短停，中间是 COEX 与弘大，傍晚到明洞，最后在蚕室场馆收尾。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='venue'>最后一站是场馆——是哪一个，决定末班车</h2>\n<p>最后一站记录为<strong>蚕室站，2 号线</strong>（40 分钟）。这一行背后有两种场馆答案。</p>\n<p><strong>蚕室。</strong>蚕室室内体育馆在蚕室站（2 号线与 8 号线）7 号出口，步行 8 分钟。场馆表记载该馆自 <strong>2026 年 9 月 21 日</strong>起闭馆，请先确认你的演出是在蚕室的哪一个场馆。蚕室发车的 2 号线末班车为平日 00:50、00:54，周末 23:50、23:54。</p>\n<p><strong>奥林匹克公园的 KSPO DOME。</strong>奥林匹克公园站（5 号线与 9 号线）3 号出口，步行 10 分钟。末班车平日 <strong>00:38</strong>、周末 <strong>23:49</strong>，周末约早 49 分钟。</p>\n<p>如果到了周末末班车时间演出还没结束，替代方案是出租车；场馆表对奥林匹克公园的建议是先走到车站或盘浦洞（Bangi-dong）方向，因为售罄演出之后出租车候车区会很混乱。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='check'>进第一道闸机前的三件事</h2>\n<p><strong>确认 COEX 的时间。</strong>COEX 内的星空图书馆是 <strong>10:30–22:00</strong>；路线的 70 分钟落在这段时间内的任何时刻都行。</p>\n<p><strong>记住场馆的站。</strong>蚕室是 2 号线；奥林匹克公园的 KSPO DOME 是 5 号线与 9 号线——和蚕室是不同车站，末班车也不同（平日 00:38、周末 23:49）。</p>\n<p><strong>带卡，不要买单程票。</strong>1,550 韩元六趟是 9,300 韩元，六张单程票是 9,900 韩元；中途改行程，卡片也还保有换乘优惠。</p>\n</section>"
+  },
+  "ko": {
+   "short": "325분, 여섯 곳, 지하철 요금 9,300원",
+   "kicker": "K-TripKit 블로그 · K-POP·공연",
+   "h1": "서울 K-POP 하루 코스: 여섯 곳, 325분, 그리고 이들을 잇는 지하철",
+   "lead": "용산의 하이브 사옥에서 잠실의 공연장까지, 이 사이트의 K-POP 하루 코스는 여섯 곳, 325분(5시간 25분)입니다. 1호선, 수인분당선, 2호선, 4호선을 탑니다. 여섯 곳 중 셋이 2호선입니다.",
+   "title": "서울 K-POP 하루 코스: 여섯 곳, 325분, 지하철 9,300원",
+   "headline": "여섯 곳, 325분, 네 개 노선",
+   "description": "325분으로 도는 서울 K-POP 하루 코스: 용산 하이브, K스타로드, 코엑스, 홍대, 명동, 잠실. 여섯 곳, 1,550원×6회=9,300원. 노선·소요 시간·막차, 2026년 12월 19일 확인.",
+   "summary": [
+    "K-POP 하루 코스는 여섯 곳, 325분(5시간 25분)입니다. 용산 하이브 20, K스타로드 45, 코엑스 70, 홍대 90, 명동 60, 잠실 40분입니다.",
+    "여섯 곳은 1,550원짜리 승차 여섯 번, 9,300원입니다(1회권 1,650원이면 9,900원). 여섯 곳 중 코엑스·홍대·잠실 세 곳이 2호선입니다.",
+    "곳과 곳 사이 이동을 한 구간 15분으로 보면 하루는 약 400분. 잠실 공연장에서 끝나면 2호선 막차는 평일 00:50·00:54, 주말 23:50·23:54입니다."
+   ],
+   "keywords": [
+    "서울 K-POP 하루 코스",
+    "K-POP 성지 순례 서울",
+    "홍대 잠실 지하철",
+    "서울 지하철 요금 관광",
+    "K스타로드 가는 법"
+   ],
+   "cover_alt": "해 질 무렵 눈 내리는 서울 길을 그린 따뜻한 겨울 수채화. 패딩을 입은 K-POP 팬들이 버스킹 조명 옆에서 커다란 곰 모양 거리 조각을 사진에 담고, 근처에 지하철역 표지판이 보인다",
+   "figure_alt": "여섯 곳 체류 시간 막대 차트: 하이브 20, K스타로드 45, 코엑스 70, 홍대 90, 명동 60, 잠실 40",
+   "figure_caption": "K-POP 하루 코스 여섯 곳의 체류 시간(합계 325분). 곳·역·분은 이 사이트 K-POP 하루 코스, 2026년 12월 19일 확인.",
+   "figure": {
+    "unit": "분",
+    "bars": [
+     {
+      "label": "하이브(용산)",
+      "text": "20",
+      "value": 20,
+      "note": "1호선, 외관만"
+     },
+     {
+      "label": "K스타로드",
+      "text": "45",
+      "value": 45,
+      "note": "수인분당선"
+     },
+     {
+      "label": "코엑스",
+      "text": "70",
+      "value": 70,
+      "note": "2호선"
+     },
+     {
+      "label": "홍대",
+      "text": "90",
+      "value": 90,
+      "note": "2호선, 가장 긴 체류",
+      "tone": "accent"
+     },
+     {
+      "label": "명동",
+      "text": "60",
+      "value": 60,
+      "note": "4호선"
+     },
+     {
+      "label": "잠실",
+      "text": "40",
+      "value": 40,
+      "note": "2호선, 공연장"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "K-POP 하루 코스는 얼마나 걸리나요?",
+     "여섯 곳 체류 시간을 합하면 325분, 5시간 25분입니다(이동 제외). 여섯 곳 사이 다섯 구간을 각각 약 15분으로 잡으면 하루는 약 400분입니다."
+    ],
+    [
+     "K-POP 코스 지하철 요금은 얼마인가요?",
+     "1,550원 승차 여섯 번이면 교통카드로 9,300원입니다. 1,650원짜리 1회권 여섯 장은 9,900원입니다. 매 곳에서 개찰구 밖으로 나오므로 곳마다 새 요금이 붙습니다."
+    ],
+    [
+     "홍대에서 명동까지 어떻게 가나요?",
+     "2호선으로 동대문역사문화공원까지 간 뒤 4호선으로 갈아타고 두 정거장이면 명동입니다. 30분 안의 환승은 1,550원 한 번으로 붙습니다."
+    ],
+    [
+     "공연장이 되는 곳은 어디인가요?",
+     "코스의 마지막은 2호선 잠실역(40분)입니다. 잠실실내체육관은 7번 출구, 올림픽공원 KSPO DOME은 5호선·9호선이고 막차는 평일 00:38, 주말 23:49입니다."
+    ],
+    [
+     "코엑스 별마당도서관 운영 시간은?",
+     "코엑스 안 별마당도서관은 10:30–22:00에 엽니다. 코스는 코엑스에 70분을 두었고 그 시간 안 어디든 들어갑니다."
+    ]
+   ],
+   "sources": [
+    [
+     "서울특별시 — 지하철 요금과 환승 할인",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "서울특별시 — 대중교통 요금(거리 구간)",
+     "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021"
+    ],
+    [
+     "Visit Seoul — K-Star ROAD 한류스타거리",
+     "https://english.visitseoul.net/Hallyu/K-star-ROAD/ENP015768"
+    ],
+    [
+     "Starfield COEX Mall — 별마당도서관(10:30–22:00)",
+     "https://www.starfield.co.kr/coexmall/starfieldLibrary/library.do?ud1=101933"
+    ],
+    [
+     "한국관광공사 — KstarROAD 한류스타거리",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=192985"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>결론: 여섯 곳, 325분, 네 개 노선</h2>\n<p>K-POP 하루 코스는 <strong>여섯 곳, 325분</strong>(체류 시간만 5시간 25분)입니다. 용산에서 잠실까지 하이브 사옥(20분), K스타로드(45분), 코엑스·별마당도서관(70분), 홍대 버스킹 거리(90분), 명동 K-POP 굿즈 가게(60분), 잠실·올림픽공원 공연장(40분)을 돕니다.</p>\n<p>순서는 지하철을 따라갑니다. 용산은 1호선, 압구정로데오는 수인분당선, 코엑스·홍대·잠실은 2호선, 명동은 4호선입니다. 여섯 곳 중 셋이 2호선입니다.</p>\n<p>여섯 곳은 <strong>1,550원</strong>짜리 여섯 번, 교통카드로 9,300원입니다. 곳마다 개찰구 밖으로 나오기 때문입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>여섯 곳, 역, 노선</h2>\n<div class='table-wrap'><table class='data'>\n<caption>서울 K-POP 하루 코스의 여섯 곳, 역, 노선, 체류 분(2026년 12월 19일 확인)</caption>\n<thead><tr><th scope='col'>곳</th><th scope='col'>역</th><th scope='col'>노선</th><th scope='col' class='num'>분</th></tr></thead>\n<tbody>\n<tr><td>하이브 사옥(외관)</td><td>용산</td><td>1호선</td><td class='num'>20</td></tr>\n<tr><td>K스타로드(압구정)</td><td>압구정로데오</td><td>수인분당선</td><td class='num'>45</td></tr>\n<tr><td>코엑스·별마당도서관</td><td>삼성</td><td>2호선</td><td class='num'>70</td></tr>\n<tr><td>홍대 버스킹 거리</td><td>홍대입구</td><td>2호선</td><td class='num'>90</td></tr>\n<tr><td>명동 K-POP 굿즈 가게</td><td>명동</td><td>4호선</td><td class='num'>60</td></tr>\n<tr><td>잠실·올림픽공원 공연장</td><td>잠실</td><td>2호선</td><td class='num'>40</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>체류 시간·역·노선은 이 사이트 K-POP 하루 코스에서 가져왔습니다. 코스 합계는 325분이고, 노선은 코스에 적힌 역의 지하철 노선입니다.</p>\n<p>두 줄은 설명이 필요합니다. <strong>하이브</strong>는 외관만 보는 곳입니다. 용산의 사옥 건물은 쓰고 있는 사무실이지 투어가 아니라서 코스가 20분을 주었습니다. <strong>K스타로드</strong>는 건물이 아니라 거리입니다. 한국관광공사는 K-POP 그룹을 본뜬 아트 토이 조형물이 늘어서고, 옆의 안내 단말기가 연예인들이 드나드는 가게와 식당을 알려 주는 거리라고 설명합니다. 그래서 45분은 줄 서는 시간이 아니라 걷는 시간입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='lines'>노선은 어떻게 이어지나: 다섯 번의 환승, 그리고 2호선 긴 구간 하나</h2>\n<p><strong>용산 → 압구정로데오.</strong> 1호선으로 용산에서 왕십리까지 간 뒤 수인분당선으로 두 정거장, 압구정로데오입니다. 왕십리는 1호선과 수인분당선이 만나는 환승역입니다.</p>\n<p><strong>압구정로데오 → 삼성.</strong> 수인분당선으로 선릉까지 가서 2호선으로 갈아타고 한 정거장, 코엑스역인 삼성입니다.</p>\n<p><strong>삼성 → 홍대.</strong> 갈아타지 않습니다. 두 역이 모두 2호선이라 순환선을 도는 긴 구간 하나입니다. 코스는 코엑스에 70분, 홍대에 90분을 둡니다.</p>\n<p><strong>홍대 → 명동.</strong> 2호선으로 동대문역사문화공원까지, 4호선으로 갈아타고 두 정거장이면 명동입니다.</p>\n<p><strong>명동 → 잠실.</strong> 4호선으로 동대문역사문화공원까지 돌아온 뒤 2호선으로 잠실까지 갑니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>여섯 번, 9,300원</h2>\n<p>곳마다 개찰구 밖으로 나오므로 하루는 <strong>1,550원</strong>짜리 여섯 번, <strong>9,300원</strong>입니다. 여섯 곳 중 다섯 곳이 40~90분이라 30분 환승 시간을 훌쩍 넘고, 그곳마다 새 요금이 붙습니다. 20분인 하이브만 환승 시간 안에 들어오니, 여섯 번을 다 계산해 두고 할인이 붙으면 덤이라고 생각하세요.</p>\n{{FIGURE}}\n<p>1회권은 <strong>1,650원</strong>입니다(100원 비싸고, 나갈 때 정산기에서 돌려받는 보증금 500원이 따로 붙습니다). 여섯 장이면 9,900원으로 하루 600원을 더 냅니다. 사이트 물가표의 커피 한 잔(5,000원)을 더하면 식사 전까지 14,300원입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>시계로 보면: 체류 325분, 이동까지 넣으면 약 400분</h2>\n<p>코스의 체류 시간은 <strong>325분</strong>(5시간 25분)입니다. 여섯 곳 사이 다섯 구간을 한 구간 약 15분으로 잡으면 75분이 더해져, 각 역에서 걷는 시간을 빼고도 하루가 약 <strong>400분</strong>(6시간 40분)이 됩니다.</p>\n<p>하루를 꽉 채우는 코스이고, 순서도 그렇게 짰습니다. 외관만 보는 짧은 용산·압구정이 먼저, 중간에 코엑스와 홍대, 늦은 오후에 명동, 마지막이 잠실 공연장입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='venue'>마지막 곳은 공연장, 어느 공연장이냐가 막차를 가릅니다</h2>\n<p>마지막 곳은 <strong>2호선 잠실역</strong>(40분)으로 기록돼 있습니다. 이 줄 뒤에는 공연장 답이 둘 있습니다.</p>\n<p><strong>잠실.</strong> 잠실실내체육관은 잠실역(2호선·8호선) 7번 출구에서 걸어 8분입니다. 공연장 표에는 이곳이 <strong>2026년 9월 21일</strong>부터 휴관이라고 적혀 있으니, 공연이 잠실 어느 홀인지 먼저 확인하세요. 잠실발 2호선 막차는 평일 00:50·00:54, 주말 23:50·23:54입니다.</p>\n<p><strong>올림픽공원 KSPO DOME.</strong> 올림픽공원역(5호선·9호선) 3번 출구에서 걸어 10분입니다. 막차는 평일 <strong>00:38</strong>, 주말 <strong>23:49</strong>로 주말이 약 49분 빠릅니다.</p>\n<p>주말 막차 시간에 공연이 아직 끝나지 않았다면 대안은 택시입니다. 공연장 표의 올림픽공원 조언은 먼저 역이나 방이동 쪽으로 걸으라는 것인데, 매진 공연 뒤에는 택시 승강장이 엉망이 되기 때문입니다.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='check'>첫 개찰구 앞에서 세 가지</h2>\n<p><strong>코엑스 시간을 확인한다.</strong> 코엑스 안 별마당도서관은 <strong>10:30–22:00</strong>에 엽니다. 코스의 70분은 그 시간 안 어디든 들어갑니다.</p>\n<p><strong>공연장의 역을 외운다.</strong> 잠실은 2호선, 올림픽공원 KSPO DOME은 5호선·9호선으로 잠실과 다른 역이고 막차도 다릅니다(평일 00:38, 주말 23:49).</p>\n<p><strong>1회권 대신 카드를 챈다.</strong> 1,550원짜리 여섯 번이 9,300원, 1회권 여섯 장이 9,900원입니다. 중간에 계획을 바꿔도 카드면 환승 할인이 남습니다.</p>\n</section>"
+  }
+ }
+}

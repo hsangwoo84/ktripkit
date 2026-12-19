@@ -1,0 +1,762 @@
+{
+ "slug": "busan-two-day-itinerary-gamcheon-haeundae-2026",
+ "category": "course",
+ "publish": "2026-12-19",
+ "updated": "2026-12-19",
+ "order": 99,
+ "cta": [
+  "taxi-card",
+  "live-korea"
+ ],
+ "langs": {
+  "en": {
+   "short": "550 minutes, five stops, two subway lines",
+   "kicker": "K-TripKit Blog · Routes & areas",
+   "h1": "Busan in two days: five stops, 550 minutes, from Gamcheon to the Haeundae sky capsule",
+   "lead": "The site's Busan course is five stops and 550 minutes — 9 hours 10 minutes at the places themselves — over two days: Gamcheon Culture Village (100 minutes), Jagalchi Market (90), Gwangalli Beach (120), Haeundae Beach (120) and the Haeundae Blueline Park sky capsule at Cheongsapo (120).",
+   "title": "Busan in two days: five stops, 550 minutes, two subway lines",
+   "headline": "Five stops over two days, one hop without a subway station",
+   "description": "A two-day Busan course: Gamcheon 100, Jagalchi 90, Gwangalli 120, Haeundae 120, Blueline Park 120 = 550 minutes. Line 1 and Line 2, one hop by taxi. Fares and minutes, checked 19 Dec 2026.",
+   "summary": [
+    "The Busan course is five stops and 550 minutes (9 h 10 min) over two days: Gamcheon Culture Village 100, Jagalchi Market 90, Gwangalli Beach 120, Haeundae Beach 120, Blueline Park sky capsule at Cheongsapo 120.",
+    "Four stops sit on Busan Metro: Toseong and Jagalchi on Line 1, Gwangan and Haeundae on Line 2, and the two lines meet at Seomyeon. Cheongsapo, the sky capsule stop, has no subway station.",
+    "A Busan taxi starts at 4,800 won for 2 km and charges 100 won per 132 m: 5 km is 7,100 won by day, 10 km 10,900; at 23:30 add 20% (13,100 for 10 km), after midnight 30% (14,200)."
+   ],
+   "keywords": [
+    "busan two day itinerary",
+    "busan itinerary gamcheon haeundae",
+    "busan subway line 1 line 2",
+    "busan taxi fare 5 km",
+    "haeundae blueline park cheongsapo"
+   ],
+   "cover_alt": "A warm winter watercolor illustration of Busan's coast at sunset: a quiet pastel row of houses climbing a hillside at Gamcheon, a sky capsule gliding above the sea, and snow-dusted rooftops",
+   "figure_alt": "Bar chart of minutes at the five stops: Gamcheon 100, Jagalchi 90, Gwangalli 120, Haeundae 120, Cheongsapo 120",
+   "figure_caption": "Minutes at each of the five stops of the Busan course (sum 550 minutes). Stops, stations and minutes from the site's Busan course, checked 19 Dec 2026.",
+   "figure": {
+    "unit": "min",
+    "bars": [
+     {
+      "label": "Gamcheon",
+      "text": "100",
+      "value": 100,
+      "note": "Line 1, Toseong"
+     },
+     {
+      "label": "Jagalchi",
+      "text": "90",
+      "value": 90,
+      "note": "Line 1, Jagalchi"
+     },
+     {
+      "label": "Gwangalli",
+      "text": "120",
+      "value": 120,
+      "note": "Line 2, Gwangan"
+     },
+     {
+      "label": "Haeundae",
+      "text": "120",
+      "value": 120,
+      "note": "Line 2, Haeundae",
+      "tone": "accent"
+     },
+     {
+      "label": "Cheongsapo",
+      "text": "120",
+      "value": 120,
+      "note": "no subway, sky capsule",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "How many days do I need for this Busan course?",
+     "Two days: 550 minutes (9 h 10 min) at the stops in total — 310 minutes on Day 1 (Gamcheon, Jagalchi, Gwangalli) and 240 on Day 2 (Haeundae, Cheongsapo)."
+    ],
+    [
+     "Which Busan subway lines does the course use?",
+     "Line 1 for Toseong (Gamcheon) and Jagalchi, Line 2 for Gwangan and Haeundae. The two lines meet at Seomyeon. Cheongsapo has no subway station, so the last hop is bus or taxi."
+    ],
+    [
+     "How much is a taxi in Busan?",
+     "4,800 won for the first 2 km, then 100 won per 132 m: a 5 km ride is 7,100 won by day and 10 km is 10,900. At 23:30 a 10 km ride is about 13,100 won; at 01:00 about 14,200, because the night band rises to 30% from midnight."
+    ],
+    [
+     "What is the sky capsule stop?",
+     "Cheongsapo, the fifth stop: 120 minutes for the Haeundae Blueline Park sky capsule. It has no subway station, so the hop from Haeundae is by bus or taxi."
+    ],
+    [
+     "How long is the day with the rides?",
+     "Five stops mean four hops. At about 15 minutes a hop that is 60 minutes, so the course comes to about 610 minutes in total across the two days."
+    ]
+   ],
+   "sources": [
+    [
+     "Busan Tourism Organization — Visit Busan (city travel guide)",
+     "https://www.visitbusan.net/index.do?lang_cd=en"
+    ],
+    [
+     "Busan Transportation Corporation — Busan Metro lines and stations",
+     "https://www.humetro.busan.kr/homepage/default/eng/"
+    ],
+    [
+     "Haeundae Blueline Park — sky capsule and beach train (official)",
+     "https://www.bluelinepark.com/"
+    ],
+    [
+     "Busan Taxi Association — fare notice",
+     "https://www.bstaxi.co.kr/"
+    ],
+    [
+     "Korea Tourism Organization — Busan travel information",
+     "https://english.visitkorea.or.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>The short answer: five stops, 550 minutes, two subway lines</h2>\n<p>The site's Busan course is <strong>five stops and 550 minutes</strong> — 9 hours 10 minutes at the places themselves — over two days: Gamcheon Culture Village (100 minutes), Jagalchi Market (90), Gwangalli Beach (120), Haeundae Beach (120) and the Haeundae Blueline Park sky capsule at Cheongsapo (120).</p>\n<p>Four of the five stops are on Busan Metro: Toseong for Gamcheon and Jagalchi for the market on Line 1; Gwangan and Haeundae on Line 2. Cheongsapo, the sky capsule stop, has no subway station.</p>\n<p>The two lines meet at <strong>Seomyeon</strong>, and the taxi meter closes the last gap: a 5 km ride in Busan is 7,100 won by day.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>The five stops, the station and the line</h2>\n<div class='table-wrap'><table class='data'>\n<caption>The five stops of the Busan course, their stations, lines and minutes (checked 19 Dec 2026)</caption>\n<thead><tr><th scope='col'>Stop</th><th scope='col'>Station</th><th scope='col'>Line</th><th scope='col' class='num'>Minutes</th></tr></thead>\n<tbody>\n<tr><td>Gamcheon Culture Village</td><td>Toseong</td><td>Line 1</td><td class='num'>100</td></tr>\n<tr><td>Jagalchi Market</td><td>Jagalchi</td><td>Line 1</td><td class='num'>90</td></tr>\n<tr><td>Gwangalli Beach</td><td>Gwangan</td><td>Line 2</td><td class='num'>120</td></tr>\n<tr><td>Haeundae Beach</td><td>Haeundae</td><td>Line 2</td><td class='num'>120</td></tr>\n<tr><td>Blueline Park sky capsule</td><td>Cheongsapo</td><td>no subway</td><td class='num'>120</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Stop times, stations and lines from the site's Busan course. The course gives 550 minutes in total; the line is the subway line of the station named in the course, and Cheongsapo is listed without one.</p>\n<p>Two Line 1 stops sit next to each other: Toseong to Jagalchi is <strong>one stop</strong>, which is why the village and the market share a morning. Gwangan and Haeundae are on the same Line 2 but far apart along the coast, so the course gives each beach two hours.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='days'>How the 550 minutes split into two days: 310 and 240</h2>\n<p><strong>Day 1 — 310 minutes.</strong> Gamcheon Culture Village (100) + Jagalchi Market (90) + Gwangalli Beach (120). Line 1 carries the first two — one stop apart — and Line 2 takes you to Gwangan for the evening at the beach.</p>\n<p><strong>Day 2 — 240 minutes.</strong> Haeundae Beach (120) + the Blueline Park sky capsule at Cheongsapo (120). Two hours on the beach, two hours on the coast at Cheongsapo.</p>\n<p>310 + 240 = 550 minutes. Drop the sky capsule and the course falls to four stops and 430 minutes; drop Gwangalli as well and it is 310 (Gamcheon, Jagalchi, Haeundae).</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='hops'>The hops: three subway rides and one without a station</h2>\n<p><strong>Toseong to Jagalchi.</strong> One stop on Line 1 — the shortest ride of the two days.</p>\n<p><strong>Jagalchi to Gwangan.</strong> Line 1 to Seomyeon, change to Line 2, and ride to Gwangan. Seomyeon is the interchange where Busan's two metro lines cross.</p>\n<p><strong>Gwangan to Haeundae.</strong> Line 2 all the way — no change.</p>\n<p><strong>Haeundae to Cheongsapo.</strong> No subway station: the course lists Cheongsapo without a line, so this hop is a bus or a taxi.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>The taxi meter for the hop with no station</h2>\n<p>Busan's taxi meter starts at <strong>4,800 won for the first 2.0 km</strong>, then <strong>100 won per 132 m</strong> and 100 won per 33 seconds when the car is slow. The night bands add 20% from 23:00 to 00:00, <strong>30%</strong> from 00:00 to 02:00, and 20% again from 02:00 to 04:00.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Busan taxi, distance fare on the published meter (no waiting time), checked 19 Dec 2026</caption>\n<thead><tr><th scope='col' class='num'>Ride</th><th scope='col' class='num'>By day</th><th scope='col' class='num'>23:30</th><th scope='col' class='num'>01:00</th></tr></thead>\n<tbody>\n<tr><td class='num'>3 km</td><td class='num'>5,600</td><td class='num'>—</td><td class='num'>—</td></tr>\n<tr><td class='num'>5 km</td><td class='num'>7,100</td><td class='num'>—</td><td class='num'>—</td></tr>\n<tr><td class='num'>10 km</td><td class='num'>10,900</td><td class='num'>≈ 13,100</td><td class='num'>≈ 14,200</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Calculated from the published Busan base fare and distance step: 4,800 won to 2 km, then 100 won per 132 m, rounded to the nearest step. Night figures apply the published percentage to the daytime fare. Waiting time adds 100 won per 33 seconds, so a real ride in traffic lands above these figures.</p>\n<p>Read it as a shape. The first 2 km are inside the flag fall, so a 3 km ride is only 5,600. If the last hop on the meter runs to 5 km, the day fare is 7,100 won. And the midnight band is where Busan is gentler than Seoul: its top band is 30% and starts at midnight, not 40% from 23:00.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>What the clock says: 550 minutes at the stops, about 610 with the hops</h2>\n<p>Five stops mean four hops between them. At about 15 minutes a hop that is <strong>60 minutes</strong>, so the course comes to about <strong>610 minutes</strong> (10 hours 10 minutes) across the two days — roughly <strong>305 minutes</strong> a day before the walk from each station.</p>\n<p>That is a comfortable pace for a weekend: Day 1 is 310 minutes at the stops (plus two hops, about 340) and Day 2 is 240 (plus two hops, about 270).</p>\n</section>\n\n<section class='section prose'>\n<h2 id='check'>Three things to check before you set out</h2>\n<p><strong>Check the sky capsule.</strong> The course gives Cheongsapo 120 minutes for the Haeundae Blueline Park sky capsule; it has its own timetable and ticket rules on the operator's site.</p>\n<p><strong>Plan the transfer at Seomyeon.</strong> Line 1 and Line 2 only meet there, so every crossing between the Gamcheon/Jagalchi side and the Gwangalli/Haeundae side goes through Seomyeon.</p>\n<p><strong>Carry cash as a fallback.</strong> The meter prints a receipt and cards are normal, but a 30,000–50,000-won float covers a night of short rides in Busan.</p>\n</section>"
+  },
+  "es": {
+   "short": "550 minutos, cinco paradas, dos líneas de metro",
+   "kicker": "K-TripKit Blog · Rutas y barrios",
+   "h1": "Busan en dos días: cinco paradas, 550 minutos, de Gamcheon a la sky capsule de Haeundae",
+   "lead": "El curso de Busan del sitio son cinco paradas y 550 minutos —9 horas 10 minutos en los lugares— repartidos en dos días: Aldea Cultural de Gamcheon (100 minutos), Mercado de Jagalchi (90), Playa de Gwangalli (120), Playa de Haeundae (120) y la sky capsule de Haeundae Blueline Park en Cheongsapo (120).",
+   "title": "Busan en dos días: cinco paradas, 550 minutos, dos líneas",
+   "headline": "Cinco paradas en dos días, un tramo sin estación de metro",
+   "description": "Curso de Busan en dos días: Gamcheon 100, Jagalchi 90, Gwangalli 120, Haeundae 120, Blueline Park 120 = 550 minutos. Línea 1 y Línea 2, un tramo en taxi. Tarifas y minutos, revisado el 19 dic 2026.",
+   "summary": [
+    "El curso de Busan son cinco paradas y 550 minutos (9 h 10 min) en dos días: Aldea de Gamcheon 100, Mercado de Jagalchi 90, Playa de Gwangalli 120, Playa de Haeundae 120, sky capsule de Blueline Park en Cheongsapo 120.",
+    "Cuatro paradas están en el metro de Busan: Toseong y Jagalchi en la Línea 1, Gwangan y Haeundae en la Línea 2, y las dos líneas se cruzan en Seomyeon. Cheongsapo, la parada de la sky capsule, no tiene estación de metro.",
+    "El taxi de Busan cuesta 4.800 wones por los primeros 2 km y 100 wones cada 132 m: 5 km son 7.100 wones de día y 10 km 10.900; a las 23:30 suma 20% (13.100 por 10 km) y pasada la medianoche 30% (14.200)."
+   ],
+   "keywords": [
+    "itinerario busan dos días",
+    "busan gamcheon haeundae ruta",
+    "metro busan línea 1 línea 2",
+    "tarifa taxi busan 5 km",
+    "haeundae blueline park cheongsapo"
+   ],
+   "cover_alt": "Ilustración invernal en acuarela de la costa de Busan al atardecer: una hilera de casas pastel subiendo la ladera de Gamcheon, una sky capsule deslizándose sobre el mar y tejados con un toque de nieve",
+   "figure_alt": "Gráfico de barras de los minutos en las cinco paradas: Gamcheon 100, Jagalchi 90, Gwangalli 120, Haeundae 120, Cheongsapo 120",
+   "figure_caption": "Minutos en cada una de las cinco paradas del curso de Busan (suma 550 minutos). Paradas, estaciones y minutos del curso del sitio, revisado el 19 dic 2026.",
+   "figure": {
+    "unit": "min",
+    "bars": [
+     {
+      "label": "Gamcheon",
+      "text": "100",
+      "value": 100,
+      "note": "Línea 1, Toseong"
+     },
+     {
+      "label": "Jagalchi",
+      "text": "90",
+      "value": 90,
+      "note": "Línea 1, Jagalchi"
+     },
+     {
+      "label": "Gwangalli",
+      "text": "120",
+      "value": 120,
+      "note": "Línea 2, Gwangan"
+     },
+     {
+      "label": "Haeundae",
+      "text": "120",
+      "value": 120,
+      "note": "Línea 2, Haeundae",
+      "tone": "accent"
+     },
+     {
+      "label": "Cheongsapo",
+      "text": "120",
+      "value": 120,
+      "note": "sin metro, sky capsule",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "¿Cuántos días necesito para este curso de Busan?",
+     "Dos días: 550 minutos (9 h 10 min) de paradas en total — 310 minutos el primer día (Gamcheon, Jagalchi, Gwangalli) y 240 el segundo (Haeundae, Cheongsapo)."
+    ],
+    [
+     "¿Qué líneas del metro de Busan usa el curso?",
+     "La Línea 1 para Toseong (Gamcheon) y Jagalchi, la Línea 2 para Gwangan y Haeundae. Las dos líneas se cruzan en Seomyeon. Cheongsapo no tiene estación de metro: el último tramo es en autobús o en taxi."
+    ],
+    [
+     "¿Cuánto cuesta un taxi en Busan?",
+     "4.800 wones por los primeros 2 km y luego 100 wones cada 132 m: 5 km son 7.100 wones de día y 10 km son 10.900. A las 23:30, 10 km cuestan unos 13.100 wones; a la 01:00, unos 14.200, porque desde medianoche la banda nocturna sube al 30%."
+    ],
+    [
+     "¿Cuál es la parada de la sky capsule?",
+     "Cheongsapo, la quinta parada: 120 minutos para la sky capsule de Haeundae Blueline Park. No tiene estación de metro, así que el tramo desde Haeundae es en autobús o en taxi."
+    ],
+    [
+     "¿Cuánto dura el día con los trayectos?",
+     "Cinco paradas son cuatro tramos. A unos 15 minutos por tramo son 60 minutos, así que el curso suma unos 610 minutos en los dos días."
+    ]
+   ],
+   "sources": [
+    [
+     "Busan Tourism Organization — Visit Busan (guía de la ciudad)",
+     "https://www.visitbusan.net/index.do?lang_cd=en"
+    ],
+    [
+     "Busan Transportation Corporation — líneas y estaciones del metro de Busan",
+     "https://www.humetro.busan.kr/homepage/default/eng/"
+    ],
+    [
+     "Haeundae Blueline Park — sky capsule y tren de playa (oficial)",
+     "https://www.bluelinepark.com/"
+    ],
+    [
+     "Busan Taxi Association — tarifas de taxi",
+     "https://www.bstaxi.co.kr/"
+    ],
+    [
+     "Korea Tourism Organization — información turística de Busan",
+     "https://english.visitkorea.or.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>Respuesta corta: cinco paradas, 550 minutos, dos líneas de metro</h2>\n<p>El curso de Busan del sitio son <strong>cinco paradas y 550 minutos</strong> —9 horas 10 minutos en los lugares— en dos días: Aldea Cultural de Gamcheon (100 minutos), Mercado de Jagalchi (90), Playa de Gwangalli (120), Playa de Haeundae (120) y la sky capsule de Haeundae Blueline Park en Cheongsapo (120).</p>\n<p>Cuatro de las cinco paradas están en el metro de Busan: Toseong para Gamcheon y Jagalchi para el mercado, en la Línea 1; Gwangan y Haeundae, en la Línea 2. Cheongsapo, la parada de la sky capsule, no tiene estación de metro.</p>\n<p>Las dos líneas se cruzan en <strong>Seomyeon</strong>, y el taxímetro cierra el último hueco: un viaje de 5 km en Busan son 7.100 wones de día.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>Las cinco paradas, la estación y la línea</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Las cinco paradas del curso de Busan, con estación, línea y minutos (revisado el 19 dic 2026)</caption>\n<thead><tr><th scope='col'>Parada</th><th scope='col'>Estación</th><th scope='col'>Línea</th><th scope='col' class='num'>Minutos</th></tr></thead>\n<tbody>\n<tr><td>Aldea Cultural de Gamcheon</td><td>Toseong</td><td>Línea 1</td><td class='num'>100</td></tr>\n<tr><td>Mercado de Jagalchi</td><td>Jagalchi</td><td>Línea 1</td><td class='num'>90</td></tr>\n<tr><td>Playa de Gwangalli</td><td>Gwangan</td><td>Línea 2</td><td class='num'>120</td></tr>\n<tr><td>Playa de Haeundae</td><td>Haeundae</td><td>Línea 2</td><td class='num'>120</td></tr>\n<tr><td>Sky capsule de Blueline Park</td><td>Cheongsapo</td><td>sin metro</td><td class='num'>120</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Tiempos de parada, estaciones y líneas del curso de Busan del sitio. El curso suma 550 minutos; la línea es la del metro de la estación que nombra el curso, y Cheongsapo figura sin ninguna.</p>\n<p>Dos paradas de la Línea 1 están una al lado de la otra: de Toseong a Jagalchi hay <strong>una parada</strong>, por eso la aldea y el mercado comparten una mañana. Gwangan y Haeundae están en la misma Línea 2 pero lejos en la costa, así que el curso da dos horas a cada playa.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='days'>Cómo se reparten los 550 minutos en dos días: 310 y 240</h2>\n<p><strong>Día 1 — 310 minutos.</strong> Aldea Cultural de Gamcheon (100) + Mercado de Jagalchi (90) + Playa de Gwangalli (120). La Línea 1 lleva a las dos primeras —a una parada— y la Línea 2 te deja en Gwangan para la tarde en la playa.</p>\n<p><strong>Día 2 — 240 minutos.</strong> Playa de Haeundae (120) + la sky capsule de Blueline Park en Cheongsapo (120). Dos horas en la playa, dos horas en la costa de Cheongsapo.</p>\n<p>310 + 240 = 550 minutos. Si quitas la sky capsule, el curso baja a cuatro paradas y 430 minutos; si quitas también Gwangalli, quedan 310 (Gamcheon, Jagalchi, Haeundae).</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='hops'>Los tramos: tres en metro y uno sin estación</h2>\n<p><strong>Toseong a Jagalchi.</strong> Una parada en la Línea 1: el trayecto más corto de los dos días.</p>\n<p><strong>Jagalchi a Gwangan.</strong> Línea 1 hasta Seomyeon, cambio a la Línea 2 y hasta Gwangan. Seomyeon es el intercambiador donde se cruzan las dos líneas del metro de Busan.</p>\n<p><strong>Gwangan a Haeundae.</strong> Línea 2 todo el camino, sin cambio.</p>\n<p><strong>Haeundae a Cheongsapo.</strong> Sin estación de metro: el curso anota Cheongsapo sin línea, así que este tramo es en autobús o en taxi.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>El taxímetro para el tramo sin estación</h2>\n<p>El taxímetro de Busan arranca en <strong>4.800 wones por los primeros 2,0 km</strong>, luego <strong>100 wones cada 132 m</strong> y 100 wones cada 33 segundos cuando el coche va lento. Las bandas nocturnas suman 20% de 23:00 a 00:00, <strong>30%</strong> de 00:00 a 02:00 y 20% otra vez de 02:00 a 04:00.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Taxi de Busan, tarifa por distancia según el taxímetro publicado (sin tiempo de espera), revisado el 19 dic 2026</caption>\n<thead><tr><th scope='col' class='num'>Recorrido</th><th scope='col' class='num'>De día</th><th scope='col' class='num'>23:30</th><th scope='col' class='num'>01:00</th></tr></thead>\n<tbody>\n<tr><td class='num'>3 km</td><td class='num'>5.600</td><td class='num'>—</td><td class='num'>—</td></tr>\n<tr><td class='num'>5 km</td><td class='num'>7.100</td><td class='num'>—</td><td class='num'>—</td></tr>\n<tr><td class='num'>10 km</td><td class='num'>10.900</td><td class='num'>≈ 13.100</td><td class='num'>≈ 14.200</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Calculado con la tarifa base y el paso por distancia publicados de Busan: 4.800 wones hasta 2 km y luego 100 wones cada 132 m, redondeado al escalón más cercano. Las cifras nocturnas aplican el porcentaje publicado a la tarifa diurna. La espera suma 100 wones cada 33 segundos, así que un viaje real con tráfico queda por encima.</p>\n<p>Léelo como una forma. Los primeros 2 km van dentro de la bajada de bandera, por eso un viaje de 3 km son solo 5.600. Si el último tramo en el taxímetro llega a 5 km, la tarifa diurna es 7.100 wones. Y en la banda de medianoche Busan es más suave que Seúl: su banda máxima es del 30% y empieza a medianoche, no el 40% desde las 23:00.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>Lo que dice el reloj: 550 minutos en las paradas, unos 610 con los tramos</h2>\n<p>Cinco paradas son cuatro tramos entre ellas. A unos 15 minutos por tramo son <strong>60 minutos</strong>, así que el curso suma unos <strong>610 minutos</strong> (10 horas 10 minutos) en los dos días: unos <strong>305 minutos</strong> al día antes de caminar desde cada estación.</p>\n<p>Es un ritmo cómodo para un fin de semana: el día 1 son 310 minutos en las paradas (más dos tramos, unos 340) y el día 2 son 240 (más dos tramos, unos 270).</p>\n</section>\n\n<section class='section prose'>\n<h2 id='check'>Tres cosas que comprobar antes de salir</h2>\n<p><strong>Mira la sky capsule.</strong> El curso da 120 minutos a Cheongsapo para la sky capsule de Haeundae Blueline Park, que tiene su propio horario y sus normas de billetes en la web del operador.</p>\n<p><strong>Planea el cambio en Seomyeon.</strong> La Línea 1 y la Línea 2 solo se cruzan allí, así que cada paso entre el lado de Gamcheon/Jagalchi y el de Gwangalli/Haeundae pasa por Seomyeon.</p>\n<p><strong>Lleva efectivo de respaldo.</strong> El taxímetro imprime recibo y las tarjetas son normales, pero 30.000–50.000 wones cubren una noche de trayectos cortos en Busan.</p>\n</section>"
+  },
+  "id": {
+   "short": "550 menit, lima perhentian, dua jalur kereta",
+   "kicker": "Blog K-TripKit · Rute & kawasan",
+   "h1": "Busan dalam dua hari: lima perhentian, 550 menit, dari Gamcheon sampai sky capsule Haeundae",
+   "lead": "Kursus Busan di situs ini adalah lima perhentian dan 550 menit — 9 jam 10 menit di tempat-tempatnya sendiri — selama dua hari: Desa Budaya Gamcheon (100 menit), Pasar Jagalchi (90), Pantai Gwangalli (120), Pantai Haeundae (120), dan sky capsule Haeundae Blueline Park di Cheongsapo (120).",
+   "title": "Busan dalam dua hari: lima perhentian, 550 menit",
+   "headline": "Lima perhentian dua hari, satu perpindahan tanpa stasiun",
+   "description": "Kursus Busan dua hari: Gamcheon 100, Jagalchi 90, Gwangalli 120, Haeundae 120, Blueline Park 120 = 550 menit. Jalur 1 dan Jalur 2, satu perpindahan naik taksi. Tarif dan menit, dicek 19 Des 2026.",
+   "summary": [
+    "Kursus Busan adalah lima perhentian dan 550 menit (9 jam 10 menit) selama dua hari: Desa Gamcheon 100, Pasar Jagalchi 90, Pantai Gwangalli 120, Pantai Haeundae 120, sky capsule Blueline Park di Cheongsapo 120.",
+    "Empat perhentian ada di kereta Busan: Toseong dan Jagalchi di Jalur 1, Gwangan dan Haeundae di Jalur 2, dan kedua jalur bertemu di Seomyeon. Cheongsapo, perhentian sky capsule, tidak punya stasiun kereta.",
+    "Taksi Busan mulai 4.800 won untuk 2 km dan 100 won per 132 m: 5 km menjadi 7.100 won siang hari, 10 km 10.900; pukul 23:30 tambah 20% (13.100 untuk 10 km), lewat tengah malam 30% (14.200)."
+   ],
+   "keywords": [
+    "itinerary busan dua hari",
+    "rute busan gamcheon haeundae",
+    "kereta busan jalur 1 jalur 2",
+    "tarif taksi busan 5 km",
+    "haeundae blueline park cheongsapo"
+   ],
+   "cover_alt": "Ilustrasi cat air musim dingin yang hangat tentang pantai Busan saat matahari terbenam: deretan rumah pastel di lereng Gamcheon, sky capsule meluncur di atas laut, dan atap rumah berdebu salju",
+   "figure_alt": "Grafik batang menit di lima perhentian: Gamcheon 100, Jagalchi 90, Gwangalli 120, Haeundae 120, Cheongsapo 120",
+   "figure_caption": "Menit di setiap perhentian dari lima perhentian kursus Busan (total 550 menit). Perhentian, stasiun, dan menit dari kursus Busan situs ini, dicek 19 Des 2026.",
+   "figure": {
+    "unit": "mnt",
+    "bars": [
+     {
+      "label": "Gamcheon",
+      "text": "100",
+      "value": 100,
+      "note": "Jalur 1, Toseong"
+     },
+     {
+      "label": "Jagalchi",
+      "text": "90",
+      "value": 90,
+      "note": "Jalur 1, Jagalchi"
+     },
+     {
+      "label": "Gwangalli",
+      "text": "120",
+      "value": 120,
+      "note": "Jalur 2, Gwangan"
+     },
+     {
+      "label": "Haeundae",
+      "text": "120",
+      "value": 120,
+      "note": "Jalur 2, Haeundae",
+      "tone": "accent"
+     },
+     {
+      "label": "Cheongsapo",
+      "text": "120",
+      "value": 120,
+      "note": "tanpa kereta, sky capsule",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Berapa hari yang dibutuhkan untuk kursus Busan ini?",
+     "Dua hari: total 550 menit (9 jam 10 menit) di perhentian — 310 menit di Hari 1 (Gamcheon, Jagalchi, Gwangalli) dan 240 di Hari 2 (Haeundae, Cheongsapo)."
+    ],
+    [
+     "Jalur kereta Busan mana yang dipakai kursus ini?",
+     "Jalur 1 untuk Toseong (Gamcheon) dan Jagalchi, Jalur 2 untuk Gwangan dan Haeundae. Kedua jalur bertemu di Seomyeon. Cheongsapo tidak punya stasiun kereta, jadi perpindahan terakhir naik bus atau taksi."
+    ],
+    [
+     "Berapa tarif taksi di Busan?",
+     "4.800 won untuk 2 km pertama, lalu 100 won per 132 m: 5 km menjadi 7.100 won siang hari dan 10 km 10.900. Pukul 23:30, 10 km sekitar 13.100 won; pukul 01:00 sekitar 14.200, karena tarif malam naik ke 30% sejak tengah malam."
+    ],
+    [
+     "Apa perhentian sky capsule itu?",
+     "Cheongsapo, perhentian kelima: 120 menit untuk sky capsule Haeundae Blueline Park. Tidak ada stasiun kereta, jadi perpindahan dari Haeundae naik bus atau taksi."
+    ],
+    [
+     "Berapa lama harinya dengan perjalanannya?",
+     "Lima perhentian berarti empat perpindahan. Dengan sekitar 15 menit per perpindahan, itu 60 menit, jadi kursusnya menjadi sekitar 610 menit selama dua hari."
+    ]
+   ],
+   "sources": [
+    [
+     "Busan Tourism Organization — Visit Busan (panduan kota)",
+     "https://www.visitbusan.net/index.do?lang_cd=en"
+    ],
+    [
+     "Busan Transportation Corporation — jalur dan stasiun kereta Busan",
+     "https://www.humetro.busan.kr/homepage/default/eng/"
+    ],
+    [
+     "Haeundae Blueline Park — sky capsule dan beach train (resmi)",
+     "https://www.bluelinepark.com/"
+    ],
+    [
+     "Busan Taxi Association — tarif taksi",
+     "https://www.bstaxi.co.kr/"
+    ],
+    [
+     "Korea Tourism Organization — informasi wisata Busan",
+     "https://english.visitkorea.or.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>Jawaban singkat: lima perhentian, 550 menit, dua jalur kereta</h2>\n<p>Kursus Busan di situs ini adalah <strong>lima perhentian dan 550 menit</strong> — 9 jam 10 menit di tempat-tempatnya sendiri — selama dua hari: Desa Budaya Gamcheon (100 menit), Pasar Jagalchi (90), Pantai Gwangalli (120), Pantai Haeundae (120), dan sky capsule Haeundae Blueline Park di Cheongsapo (120).</p>\n<p>Empat dari lima perhentian ada di kereta Busan: Toseong untuk Gamcheon dan Jagalchi untuk pasar di Jalur 1; Gwangan dan Haeundae di Jalur 2. Cheongsapo, perhentian sky capsule, tidak punya stasiun kereta.</p>\n<p>Kedua jalur bertemu di <strong>Seomyeon</strong>, dan argo taksi menutup celah terakhir: perjalanan 5 km di Busan menjadi 7.100 won siang hari.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>Lima perhentian, stasiun, dan jalurnya</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Lima perhentian kursus Busan, stasiun, jalur, dan menitnya (dicek 19 Des 2026)</caption>\n<thead><tr><th scope='col'>Perhentian</th><th scope='col'>Stasiun</th><th scope='col'>Jalur</th><th scope='col' class='num'>Menit</th></tr></thead>\n<tbody>\n<tr><td>Desa Budaya Gamcheon</td><td>Toseong</td><td>Jalur 1</td><td class='num'>100</td></tr>\n<tr><td>Pasar Jagalchi</td><td>Jagalchi</td><td>Jalur 1</td><td class='num'>90</td></tr>\n<tr><td>Pantai Gwangalli</td><td>Gwangan</td><td>Jalur 2</td><td class='num'>120</td></tr>\n<tr><td>Pantai Haeundae</td><td>Haeundae</td><td>Jalur 2</td><td class='num'>120</td></tr>\n<tr><td>Sky capsule Blueline Park</td><td>Cheongsapo</td><td>tanpa kereta</td><td class='num'>120</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Waktu perhentian, stasiun, dan jalur dari kursus Busan situs ini. Kursusnya berjumlah 550 menit; jalurnya adalah jalur kereta dari stasiun yang disebut di kursus, dan Cheongsapo dicatat tanpa jalur.</p>\n<p>Dua perhentian Jalur 1 bersebelahan: dari Toseong ke Jagalchi hanya <strong>satu perhentian</strong>, karena itu desanya dan pasarnya berbagi satu pagi. Gwangan dan Haeundae ada di Jalur 2 yang sama tetapi berjauhan di pesisir, jadi kursus memberi dua jam untuk tiap pantai.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='days'>550 menit dibagi dua hari: 310 dan 240</h2>\n<p><strong>Hari 1 — 310 menit.</strong> Desa Budaya Gamcheon (100) + Pasar Jagalchi (90) + Pantai Gwangalli (120). Jalur 1 membawa ke dua yang pertama — terpisah satu perhentian — dan Jalur 2 mengantar ke Gwangan untuk sore di pantai.</p>\n<p><strong>Hari 2 — 240 menit.</strong> Pantai Haeundae (120) + sky capsule Blueline Park di Cheongsapo (120). Dua jam di pantai, dua jam di pesisir Cheongsapo.</p>\n<p>310 + 240 = 550 menit. Coret sky capsule dan kursusnya turun menjadi empat perhentian dan 430 menit; coret juga Gwangalli maka tinggal 310 (Gamcheon, Jagalchi, Haeundae).</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='hops'>Perpindahannya: tiga naik kereta, satu tanpa stasiun</h2>\n<p><strong>Toseong ke Jagalchi.</strong> Satu perhentian di Jalur 1 — perjalanan terpendek dari dua hari itu.</p>\n<p><strong>Jagalchi ke Gwangan.</strong> Jalur 1 ke Seomyeon, pindah ke Jalur 2, lalu naik ke Gwangan. Seomyeon adalah stasiun transit tempat dua jalur kereta Busan bertemu.</p>\n<p><strong>Gwangan ke Haeundae.</strong> Jalur 2 terus — tanpa pindah.</p>\n<p><strong>Haeundae ke Cheongsapo.</strong> Tidak ada stasiun kereta: kursus mencatat Cheongsapo tanpa jalur, jadi perpindahan ini naik bus atau taksi.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>Argo taksi untuk perpindahan tanpa stasiun</h2>\n<p>Argo taksi Busan mulai <strong>4.800 won untuk 2,0 km pertama</strong>, lalu <strong>100 won per 132 m</strong> dan 100 won per 33 detik saat mobil lambat. Tarif malam menambah 20% dari 23:00 sampai 00:00, <strong>30%</strong> dari 00:00 sampai 02:00, dan 20% lagi dari 02:00 sampai 04:00.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Taksi Busan, tarif jarak menurut argo yang terbit (tanpa waktu tunggu), dicek 19 Des 2026</caption>\n<thead><tr><th scope='col' class='num'>Perjalanan</th><th scope='col' class='num'>Siang</th><th scope='col' class='num'>23:30</th><th scope='col' class='num'>01:00</th></tr></thead>\n<tbody>\n<tr><td class='num'>3 km</td><td class='num'>5.600</td><td class='num'>—</td><td class='num'>—</td></tr>\n<tr><td class='num'>5 km</td><td class='num'>7.100</td><td class='num'>—</td><td class='num'>—</td></tr>\n<tr><td class='num'>10 km</td><td class='num'>10.900</td><td class='num'>≈ 13.100</td><td class='num'>≈ 14.200</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Dihitung dari tarif dasar dan langkah jarak Busan yang terbit: 4.800 won sampai 2 km, lalu 100 won per 132 m, dibulatkan ke langkah terdekat. Angka malam menerapkan persentase yang terbit pada tarif siang. Waktu tunggu menambah 100 won per 33 detik, jadi perjalanan nyata di lalu lintas ada di atas angka ini.</p>\n<p>Bacalah sebagai bentuk. Dua km pertama masuk di dalam tarif buka pintu, karena itu perjalanan 3 km hanya 5.600. Kalau perpindahan terakhir di argo sampai 5 km, tarif siangnya 7.100 won. Dan di band tengah malam Busan lebih ringan daripada Seoul: band puncaknya 30% dan mulai tengah malam, bukan 40% sejak pukul 23:00.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>Kata jam: 550 menit di perhentian, sekitar 610 dengan perpindahannya</h2>\n<p>Lima perhentian berarti empat perpindahan di antaranya. Dengan sekitar 15 menit per perpindahan, itu <strong>60 menit</strong>, jadi kursusnya menjadi sekitar <strong>610 menit</strong> (10 jam 10 menit) selama dua hari — kira-kira <strong>305 menit</strong> sehari sebelum menghitung jalan kaki dari tiap stasiun.</p>\n<p>Itu ritme yang nyaman untuk akhir pekan: Hari 1 adalah 310 menit di perhentian (ditambah dua perpindahan, sekitar 340) dan Hari 2 adalah 240 (ditambah dua perpindahan, sekitar 270).</p>\n</section>\n\n<section class='section prose'>\n<h2 id='check'>Tiga hal untuk dicek sebelum berangkat</h2>\n<p><strong>Cek sky capsule-nya.</strong> Kursus memberi Cheongsapo 120 menit untuk sky capsule Haeundae Blueline Park; jadwal dan aturan tiketnya ada di situs operator.</p>\n<p><strong>Rencanakan transfer di Seomyeon.</strong> Jalur 1 dan Jalur 2 hanya bertemu di sana, jadi setiap penyeberangan antara sisi Gamcheon/Jagalchi dan sisi Gwangalli/Haeundae lewat Seomyeon.</p>\n<p><strong>Bawa uang tunai sebagai cadangan.</strong> Argo mencetak struk dan kartu sudah biasa, tetapi uang 30.000–50.000 won cukup untuk semalam perjalanan pendek di Busan.</p>\n</section>"
+  },
+  "ja": {
+   "short": "550分、5か所、都市鉄道2路線",
+   "kicker": "K-TripKit ブログ · コース・街",
+   "h1": "釜山2日間：5か所、550分、甘川から海雲台のスカイカプセルまで",
+   "lead": "サイトの釜山コースは5か所・550分（滞在分だけで9時間10分）を2日で回ります。甘川文化村（100分）、チャガルチ市場（90分）、広安里海水浴場（120分）、海雲台海水浴場（120分）、青沙浦の海雲台ブルーラインパークのスカイカプセル（120分）です。",
+   "title": "釜山2日間コース：5か所・550分・都市鉄道2路線",
+   "headline": "2日で5か所、地下鉄駅のない移動が1つ",
+   "description": "釜山2日コース：甘川100、チャガルチ90、広安里120、海雲台120、ブルーラインパーク120＝550分。1号線と2号線、1区間はタクシー。運賃と所要分、2026年12月19日確認。",
+   "summary": [
+    "釜山コースは5か所・550分（9時間10分）を2日で：甘川文化村100、チャガルチ市場90、広安里海水浴場120、海雲台海水浴場120、青沙浦のブルーラインパーク・スカイカプセル120。",
+    "4か所は釜山都市鉄道：土城（甘川）とチャガルチが1号線、広安と海雲台が2号線で、2路線は西面（ソミョン）で交わります。スカイカプセルの青沙浦には地下鉄駅がありません。",
+    "釜山のタクシーは初乗り2kmまで4,800ウォン、以降100ウォン／132m。5kmは昼間7,100ウォン、10kmは10,900。23:30は+20%（10kmで13,100）、深夜0時を過ぎると+30%（14,200）です。"
+   ],
+   "keywords": [
+    "釜山 2日 モデルコース",
+    "釜山 甘川 海雲台 ルート",
+    "釜山 都市鉄道 1号線 2号線",
+    "釜山 タクシー 運賃 5km",
+    "海雲台 ブルーラインパーク 青沙浦"
+   ],
+   "cover_alt": "夕暮れの釜山の海を描いた、あたたかい冬の水彩イラスト。甘川の丘に並ぶパステル色の家並み、海の上を滑るスカイカプセル、うっすら雪の屋根",
+   "figure_alt": "5か所の滞在分の棒グラフ：甘川100、チャガルチ90、広安里120、海雲台120、青沙浦120",
+   "figure_caption": "釜山コース5か所それぞれの滞在分（合計550分）。か所・駅・分はサイトの釜山コース、2026年12月19日確認。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "甘川",
+      "text": "100",
+      "value": 100,
+      "note": "1号線・土城"
+     },
+     {
+      "label": "チャガルチ",
+      "text": "90",
+      "value": 90,
+      "note": "1号線・チャガルチ"
+     },
+     {
+      "label": "広安里",
+      "text": "120",
+      "value": 120,
+      "note": "2号線・広安"
+     },
+     {
+      "label": "海雲台",
+      "text": "120",
+      "value": 120,
+      "note": "2号線・海雲台",
+      "tone": "accent"
+     },
+     {
+      "label": "青沙浦",
+      "text": "120",
+      "value": 120,
+      "note": "地下鉄なし、スカイカプセル",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "この釜山コースは何日ですか？",
+     "2日間です。滞在分は合計550分（9時間10分）で、1日目が310分（甘川・チャガルチ・広安里）、2日目が240分（海雲台・青沙浦）です。"
+    ],
+    [
+     "コースが使う釜山の都市鉄道は？",
+     "土城（甘川）とチャガルチが1号線、広安と海雲台が2号線です。2路線は西面で交わります。青沙浦には地下鉄駅がないので、最後の移動はバスかタクシーです。"
+    ],
+    [
+     "釜山のタクシーはいくらですか？",
+     "初乗り2kmは4,800ウォン、以降100ウォン／132m。5kmは昼間7,100ウォン、10kmは10,900ウォン。23:30の10kmは約13,100ウォン、01:00は約14,200ウォンで、深夜0時から夜間割増が30%に上がります。"
+    ],
+    [
+     "スカイカプセルのか所はどこですか？",
+     "コースの5番目、青沙浦です。海雲台ブルーラインパークのスカイカプセルに120分。地下鉄駅がないので海雲台からの移動はバスかタクシーです。"
+    ],
+    [
+     "移動込みで一日どれくらいですか？",
+     "5か所なら移動は4区間。1区間約15分として60分、2日間の合計はおよそ610分になります。"
+    ]
+   ],
+   "sources": [
+    [
+     "釜山観光公社 — Visit Busan（釜山旅行ガイド）",
+     "https://www.visitbusan.net/index.do?lang_cd=en"
+    ],
+    [
+     "釜山交通公社 — 釜山都市鉄道の路線と駅",
+     "https://www.humetro.busan.kr/homepage/default/eng/"
+    ],
+    [
+     "海雲台ブルーラインパーク — スカイカプセルとビーチトレイン（公式）",
+     "https://www.bluelinepark.com/"
+    ],
+    [
+     "釜山タクシー組合 — 運賃案内",
+     "https://www.bstaxi.co.kr/"
+    ],
+    [
+     "韓国観光公社 — 釜山の旅行情報",
+     "https://english.visitkorea.or.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>結論：5か所、550分、都市鉄道2路線</h2>\n<p>サイトの釜山コースは<strong>5か所・550分</strong>（滞在分だけで9時間10分）を2日で回ります。甘川文化村（100分）、チャガルチ市場（90分）、広安里海水浴場（120分）、海雲台海水浴場（120分）、青沙浦の海雲台ブルーラインパークのスカイカプセル（120分）です。</p>\n<p>5か所のうち4か所は釜山都市鉄道です。甘川は土城、市場はチャガルチの1号線、広安と海雲台は2号線。スカイカプセルの青沙浦には地下鉄駅がありません。</p>\n<p>2路線は<strong>西面（ソミョン）</strong>で交わり、最後の区間はタクシーのメーターが埋めます。釜山の5kmは昼間7,100ウォンです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>5か所、駅、路線</h2>\n<div class='table-wrap'><table class='data'>\n<caption>釜山コースの5か所、駅、路線、分（2026年12月19日確認）</caption>\n<thead><tr><th scope='col'>か所</th><th scope='col'>駅</th><th scope='col'>路線</th><th scope='col' class='num'>分</th></tr></thead>\n<tbody>\n<tr><td>甘川文化村</td><td>土城</td><td>1号線</td><td class='num'>100</td></tr>\n<tr><td>チャガルチ市場</td><td>チャガルチ</td><td>1号線</td><td class='num'>90</td></tr>\n<tr><td>広安里海水浴場</td><td>広安</td><td>2号線</td><td class='num'>120</td></tr>\n<tr><td>海雲台海水浴場</td><td>海雲台</td><td>2号線</td><td class='num'>120</td></tr>\n<tr><td>ブルーラインパーク スカイカプセル</td><td>青沙浦</td><td>地下鉄なし</td><td class='num'>120</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>滞在分・駅・路線はサイトの釜山コースによります。合計は550分。路線はコースに記された駅の都市鉄道路線で、青沙浦は路線なしと記されています。</p>\n<p>1号線の2か所は隣り合っています。土城からチャガルチは<strong>1駅</strong>なので、村と市場は午前中を分け合います。広安と海雲台は同じ2号線でも海岸沿いに離れているため、コースはそれぞれの海に2時間ずつ割り当てています。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='days'>550分を2日へ：310分と240分</h2>\n<p><strong>1日目 — 310分。</strong>甘川文化村（100）＋チャガルチ市場（90）＋広安里海水浴場（120）。最初の2か所は1号線の1駅違い、夕方は2号線で広安へ出て海辺で過ごします。</p>\n<p><strong>2日目 — 240分。</strong>海雲台海水浴場（120）＋青沙浦のブルーラインパーク・スカイカプセル（120）。海辺で2時間、青沙浦の海岸で2時間です。</p>\n<p>310＋240＝550分。スカイカプセルを外せば4か所・430分、広安里も外せば310分（甘川・チャガルチ・海雲台）になります。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='hops'>移動：地下鉄が3回、駅のない移動が1回</h2>\n<p><strong>土城 → チャガルチ。</strong>1号線で1駅。2日間で最も短い移動です。</p>\n<p><strong>チャガルチ → 広安。</strong>1号線で西面へ、2号線に乗り換えて広安まで。西面は釜山の2路線が交わる乗換駅です。</p>\n<p><strong>広安 → 海雲台。</strong>2号線でそのまま、乗り換えなし。</p>\n<p><strong>海雲台 → 青沙浦。</strong>地下鉄駅はありません。コースは青沙浦を路線なしとしているので、この区間はバスかタクシーです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>駅のない区間はタクシーのメーターで</h2>\n<p>釜山のタクシーメーターは<strong>初乗り2.0kmまで4,800ウォン</strong>、以降<strong>100ウォン／132m</strong>、渋滞で時速が落ちると100ウォン／33秒です。夜間は23:00〜00:00が+20%、<strong>00:00〜02:00が+30%</strong>、02:00〜04:00が再び+20%です。</p>\n<div class='table-wrap'><table class='data'>\n<caption>釜山タクシー、公開メーターによる距離運賃（待ち時間なし）、2026年12月19日確認</caption>\n<thead><tr><th scope='col' class='num'>走行</th><th scope='col' class='num'>昼間</th><th scope='col' class='num'>23:30</th><th scope='col' class='num'>01:00</th></tr></thead>\n<tbody>\n<tr><td class='num'>3 km</td><td class='num'>5,600</td><td class='num'>—</td><td class='num'>—</td></tr>\n<tr><td class='num'>5 km</td><td class='num'>7,100</td><td class='num'>—</td><td class='num'>—</td></tr>\n<tr><td class='num'>10 km</td><td class='num'>10,900</td><td class='num'>≈ 13,100</td><td class='num'>≈ 14,200</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>釜山の公開初乗り運賃と距離ステップから計算：2kmまで4,800ウォン、以降100ウォン／132m、最も近いステップに四捨五入。夜間値は公開の割増率を昼間運賃に掛けています。待ち時間は100ウォン／33秒で加算されるため、実際の渋滞した走行はこの数字より上になります。</p>\n<p>形として読んでください。最初の2kmは初乗りに含まれるので、3kmは5,600ウォンだけです。最後の区間がメーターで5km走るなら昼間は7,100ウォン。深夜帯では釜山はソウルより穏やかで、最高は30%かつ0時から（ソウルは23:00から40%）です。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>時間の見立て：滞在550分、移動込みでおよそ610分</h2>\n<p>5か所なら間の移動は4区間です。1区間約15分として<strong>60分</strong>、2日間の合計はおよそ<strong>610分</strong>（10時間10分）になります。駅から歩く時間を別にして、一日あたり<strong>305分</strong>ほどです。</p>\n<p>週末にはちょうどいい速さです。1日目は滞在310分（移動2区間で約340分）、2日目は240分（移動2区間で約270分）です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='check'>出発前に確認する3つ</h2>\n<p><strong>スカイカプセルを確認する。</strong>コースは青沙浦に海雲台ブルーラインパークのスカイカプセルで120分を割いています。時刻表とチケットの規則は運営会社のサイトにあります。</p>\n<p><strong>西面での乗り換えを計画する。</strong>1号線と2号線は西面でしか交わらないので、甘川・チャガルチ側と広安・海雲台側を行き来するときは必ず西面を通ります。</p>\n<p><strong>現金を予備に持つ。</strong>メーターはレシートが出てカードも普通に使えますが、30,000〜50,000ウォンあれば釜山での夜の短い移動は足ります。</p>\n</section>"
+  },
+  "zh-tw": {
+   "short": "550 分鐘、五個停靠點、兩條都市鐵路線",
+   "kicker": "K-TripKit 部落格 · 路線與街區",
+   "h1": "釜山兩天：五個停靠點、550 分鐘，從甘川到海雲台天空膠囊",
+   "lead": "本站的釜山路線是五個停靠點、550 分鐘（停靠時間合計 9 小時 10 分），分成兩天：甘川文化村（100 分鐘）、札嘎其市場（90）、廣安里海水浴場（120）、海雲台海水浴場（120），以及青沙浦的海雲台 Blueline Park 天空膠囊（120）。",
+   "title": "釜山兩天路線：五個停靠點、550 分鐘、兩條線",
+   "headline": "兩天五個停靠點，一段沒有地鐵站的移動",
+   "description": "釜山兩天路線：甘川 100、札嘎其 90、廣安里 120、海雲台 120、Blueline Park 120＝550 分鐘。1 號線與 2 號線，一段搭計程車。車資與分鐘，2026年12月19日確認。",
+   "summary": [
+    "釜山路線是五個停靠點、550 分鐘（9 小時 10 分），分成兩天：甘川文化村 100、札嘎其市場 90、廣安里海水浴場 120、海雲台海水浴場 120、青沙浦 Blueline Park 天空膠囊 120。",
+    "五站之中有四站在釜山都市鐵道：土城（甘川）與札嘎其在 1 號線，廣安與海雲台在 2 號線，兩條線在 西面（Seomyeon）交會。天空膠囊所在的青沙浦沒有地鐵站。",
+    "釜山計程車起跳 2 公里 4,800 韓元，之後每 132 公尺 100 韓元：5 公里白天 7,100、10 公里 10,900；23:30 加 20%（10 公里 13,100），過午夜加 30%（14,200）。"
+   ],
+   "keywords": [
+    "釜山 兩天 行程",
+    "釜山 甘川 海雲台 路線",
+    "釜山 地鐵 1號線 2號線",
+    "釜山 計程車 車資 5公里",
+    "海雲台 Blueline Park 青沙浦"
+   ],
+   "cover_alt": "溫暖的冬日水彩插畫：黃昏的釜山海岸，甘川山坡上一排粉彩小屋，海上滑過一節天空膠囊，屋頂覆著薄雪",
+   "figure_alt": "五個停靠點的分鐘數長條圖：甘川 100、札嘎其 90、廣安里 120、海雲台 120、青沙浦 120",
+   "figure_caption": "釜山路線五個停靠點各自的分鐘數（合計 550 分鐘）。停靠點、車站與分鐘數取自本站釜山路線，2026年12月19日確認。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "甘川",
+      "text": "100",
+      "value": 100,
+      "note": "1 號線・土城"
+     },
+     {
+      "label": "札嘎其",
+      "text": "90",
+      "value": 90,
+      "note": "1 號線・札嘎其"
+     },
+     {
+      "label": "廣安里",
+      "text": "120",
+      "value": 120,
+      "note": "2 號線・廣安"
+     },
+     {
+      "label": "海雲台",
+      "text": "120",
+      "value": 120,
+      "note": "2 號線・海雲台",
+      "tone": "accent"
+     },
+     {
+      "label": "青沙浦",
+      "text": "120",
+      "value": 120,
+      "note": "無地鐵，天空膠囊",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "這條釜山路線要幾天？",
+     "兩天：停靠時間合計 550 分鐘（9 小時 10 分）——第一天 310 分鐘（甘川、札嘎其、廣安里），第二天 240 分鐘（海雲台、青沙浦）。"
+    ],
+    [
+     "路線用到釜山哪些地鐵線？",
+     "土城（甘川）與札嘎其在 1 號線，廣安與海雲台在 2 號線。兩條線在 西面交會。青沙浦沒有地鐵站，最後一段搭公車或計程車。"
+    ],
+    [
+     "釜山計程車多少錢？",
+     "前 2 公里 4,800 韓元，之後每 132 公尺 100 韓元：5 公里白天 7,100、10 公里 10,900。23:30 搭 10 公里約 13,100；01:00 約 14,200，因為午夜起夜間加成升到 30%。"
+    ],
+    [
+     "天空膠囊是哪一站？",
+     "第五站青沙浦：海雲台 Blueline Park 天空膠囊停 120 分鐘。那裡沒有地鐵站，從海雲台過來要搭公車或計程車。"
+    ],
+    [
+     "加上車程一天要多久？",
+     "五個停靠點之間有四段移動。每段約 15 分鐘就是 60 分鐘，兩天下來路線合計約 610 分鐘。"
+    ]
+   ],
+   "sources": [
+    [
+     "釜山觀光公社 — Visit Busan（釜山旅遊指南）",
+     "https://www.visitbusan.net/index.do?lang_cd=en"
+    ],
+    [
+     "釜山交通公社 — 釜山都市鐵路線與車站",
+     "https://www.humetro.busan.kr/homepage/default/eng/"
+    ],
+    [
+     "海雲台 Blueline Park — 天空膠囊與海岸列車（官方）",
+     "https://www.bluelinepark.com/"
+    ],
+    [
+     "釜山計程車協會 — 車資公告",
+     "https://www.bstaxi.co.kr/"
+    ],
+    [
+     "韓國觀光公社 — 釜山旅遊資訊",
+     "https://english.visitkorea.or.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>結論：五個停靠點、550 分鐘、兩條都市鐵路線</h2>\n<p>本站的釜山路線是<strong>五個停靠點、550 分鐘</strong>（停靠時間合計 9 小時 10 分），分成兩天：甘川文化村（100 分鐘）、札嘎其市場（90）、廣安里海水浴場（120）、海雲台海水浴場（120），以及青沙浦的海雲台 Blueline Park 天空膠囊（120）。</p>\n<p>五個停靠點中有四個在釜山都市鐵道：甘川在土城、市場在札嘎其，均為 1 號線；廣安與海雲台在 2 號線。天空膠囊所在的青沙浦沒有地鐵站。</p>\n<p>兩條線在<strong>西面（Seomyeon）</strong>交會，最後一段由計程車跳表補上：釜山 5 公里白天是 7,100 韓元。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>五個停靠點、車站與路線</h2>\n<div class='table-wrap'><table class='data'>\n<caption>釜山路線的五個停靠點、車站、路線與分鐘數（2026年12月19日確認）</caption>\n<thead><tr><th scope='col'>停靠點</th><th scope='col'>車站</th><th scope='col'>路線</th><th scope='col' class='num'>分鐘</th></tr></thead>\n<tbody>\n<tr><td>甘川文化村</td><td>土城</td><td>1 號線</td><td class='num'>100</td></tr>\n<tr><td>札嘎其市場</td><td>札嘎其</td><td>1 號線</td><td class='num'>90</td></tr>\n<tr><td>廣安里海水浴場</td><td>廣安</td><td>2 號線</td><td class='num'>120</td></tr>\n<tr><td>海雲台海水浴場</td><td>海雲台</td><td>2 號線</td><td class='num'>120</td></tr>\n<tr><td>Blueline Park 天空膠囊</td><td>青沙浦</td><td>無地鐵</td><td class='num'>120</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>停靠分鐘數、車站與路線取自本站釜山路線。路線合計 550 分鐘；路線欄是路線中所列車站的地鐵線，青沙浦記為沒有路線。</p>\n<p>1 號線的兩個停靠點彼此相鄰：土城到札嘎其只有<strong>一站</strong>，所以村子與市場共用一個上午。廣安與海雲台在同一條 2 號線上，但沿海相隔較遠，所以路線各給兩個海灘兩小時。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='days'>550 分鐘怎麼分成兩天：310 與 240</h2>\n<p><strong>第一天 — 310 分鐘。</strong>甘川文化村（100）＋札嘎其市場（90）＋廣安里海水浴場（120）。前兩站在 1 號線上只差一站，傍晚搭 2 號線到廣安去海邊。</p>\n<p><strong>第二天 — 240 分鐘。</strong>海雲台海水浴場（120）＋青沙浦的 Blueline Park 天空膠囊（120）。海邊兩小時，青沙浦海岸兩小時。</p>\n<p>310＋240＝550 分鐘。拿掉天空膠囊，路線就變成四個停靠點、430 分鐘；再把廣安里也拿掉，剩 310 分鐘（甘川、札嘎其、海雲台）。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='hops'>怎麼移動：三趟地鐵，一趟沒有車站</h2>\n<p><strong>土城 → 札嘎其。</strong>1 號線一站，是兩天裡最短的一程。</p>\n<p><strong>札嘎其 → 廣安。</strong>1 號線到西面，轉 2 號線到廣安。西面是釜山兩條地鐵線交會的轉乘站。</p>\n<p><strong>廣安 → 海雲台。</strong>2 號線直達，不必換車。</p>\n<p><strong>海雲台 → 青沙浦。</strong>沒有地鐵站：路線把青沙浦記為沒有路線，所以這一段搭公車或計程車。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>沒有車站的那一段，看計程車跳表</h2>\n<p>釜山計程車起跳是<strong>前 2.0 公里 4,800 韓元</strong>，之後<strong>每 132 公尺 100 韓元</strong>，塞車時每 33 秒 100 韓元。夜間加成為 23:00–00:00 加 20%、<strong>00:00–02:00 加 30%</strong>、02:00–04:00 再加 20%。</p>\n<div class='table-wrap'><table class='data'>\n<caption>釜山計程車，依公告跳表的距離車資（不含等候時間），2026年12月19日確認</caption>\n<thead><tr><th scope='col' class='num'>車程</th><th scope='col' class='num'>白天</th><th scope='col' class='num'>23:30</th><th scope='col' class='num'>01:00</th></tr></thead>\n<tbody>\n<tr><td class='num'>3 km</td><td class='num'>5,600</td><td class='num'>—</td><td class='num'>—</td></tr>\n<tr><td class='num'>5 km</td><td class='num'>7,100</td><td class='num'>—</td><td class='num'>—</td></tr>\n<tr><td class='num'>10 km</td><td class='num'>10,900</td><td class='num'>≈ 13,100</td><td class='num'>≈ 14,200</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>依釜山公告的起跳價與距離級距計算：2 公里內 4,800 韓元，之後每 132 公尺 100 韓元，四捨五入到最近的級距。夜間數字是把公告的加成比例套在白天車資上。等候時間每 33 秒加 100 韓元，實際塞車會比這些數字高。</p>\n<p>把它當形狀來讀。前 2 公里已含在起跳價裡，所以 3 公里只要 5,600。若最後一段跳表走到 5 公里，白天是 7,100 韓元。午夜時段釜山比首爾溫和：最高加成 30% 且從午夜起算，不是首爾的 23:00 起 40%。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>時間怎麼算：停靠 550 分鐘，含移動約 610 分鐘</h2>\n<p>五個停靠點之間有四段移動。每段約 15 分鐘就是<strong>60 分鐘</strong>，兩天下來路線合計約<strong>610 分鐘</strong>（10 小時 10 分）。還沒算從各站走到地點的路，平均一天約<strong>305 分鐘</strong>。</p>\n<p>對一個週末來說步調剛好：第一天停靠 310 分鐘（加兩段移動約 340），第二天 240 分鐘（加兩段移動約 270）。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='check'>出發前確認三件事</h2>\n<p><strong>確認天空膠囊。</strong>路線在青沙浦給海雲台 Blueline Park 天空膠囊 120 分鐘；時刻表和購票規則在營運單位的網站上。</p>\n<p><strong>規劃在西面轉乘。</strong>1 號線與 2 號線只在西面交會，所以在甘川／札嘎其一側與廣安／海雲台一側之間往返，都要經過西面。</p>\n<p><strong>帶一點現金備用。</strong>跳表會印收據，刷卡也很普通，但 30,000–50,000 韓元就夠應付釜山晚上幾趟短程。</p>\n</section>"
+  },
+  "zh-cn": {
+   "short": "550 分钟、五个停靠点、两条都市铁路线",
+   "kicker": "K-TripKit 博客 · 路线与街区",
+   "h1": "釜山两天：五个停靠点、550 分钟，从甘川到海云台天空胶囊",
+   "lead": "本站的釜山路线是五个停靠点、550 分钟（停靠时间合计 9 小时 10 分），分成两天：甘川文化村（100 分钟）、札嘎其市场（90）、广安里海水浴场（120）、海云台海水浴场（120），以及青沙浦的海云台 Blueline Park 天空胶囊（120）。",
+   "title": "釜山两天路线：五个停靠点、550 分钟、两条线",
+   "headline": "两天五个停靠点，一段没有地铁站的移动",
+   "description": "釜山两天路线：甘川 100、札嘎其 90、广安里 120、海云台 120、Blueline Park 120＝550 分钟。1 号线与 2 号线，一段坐出租车。车费与分钟，2026年12月19日核查。",
+   "summary": [
+    "釜山路线是五个停靠点、550 分钟（9 小时 10 分），分成两天：甘川文化村 100、札嘎其市场 90、广安里海水浴场 120、海云台海水浴场 120、青沙浦 Blueline Park 天空胶囊 120。",
+    "五站之中有四站在釜山都市铁道：土城（甘川）与札嘎其在 1 号线，广安与海云台在 2 号线，两条线在 西面（Seomyeon）交会。天空胶囊所在的青沙浦没有地铁站。",
+    "釜山出租车起步 2 公里 4,800 韩元，之后每 132 米 100 韩元：5 公里白天 7,100、10 公里 10,900；23:30 加 20%（10 公里 13,100），过午夜加 30%（14,200）。"
+   ],
+   "keywords": [
+    "釜山 两天 行程",
+    "釜山 甘川 海云台 路线",
+    "釜山 地铁 1号线 2号线",
+    "釜山 出租车 车费 5公里",
+    "海云台 Blueline Park 青沙浦"
+   ],
+   "cover_alt": "温暖的冬日水彩插画：黄昏的釜山海岸，甘川山坡上一排粉彩小屋，海上滑过一节天空胶囊，屋顶覆着薄雪",
+   "figure_alt": "五个停靠点的分钟数条形图：甘川 100、札嘎其 90、广安里 120、海云台 120、青沙浦 120",
+   "figure_caption": "釜山路线五个停靠点各自的分钟数（合计 550 分钟）。停靠点、车站与分钟数取自本站釜山路线，2026年12月19日核查。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "甘川",
+      "text": "100",
+      "value": 100,
+      "note": "1 号线・土城"
+     },
+     {
+      "label": "札嘎其",
+      "text": "90",
+      "value": 90,
+      "note": "1 号线・札嘎其"
+     },
+     {
+      "label": "广安里",
+      "text": "120",
+      "value": 120,
+      "note": "2 号线・广安"
+     },
+     {
+      "label": "海云台",
+      "text": "120",
+      "value": 120,
+      "note": "2 号线・海云台",
+      "tone": "accent"
+     },
+     {
+      "label": "青沙浦",
+      "text": "120",
+      "value": 120,
+      "note": "无地铁，天空胶囊",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "这条釜山路线要几天？",
+     "两天：停靠时间合计 550 分钟（9 小时 10 分）——第一天 310 分钟（甘川、札嘎其、广安里），第二天 240 分钟（海云台、青沙浦）。"
+    ],
+    [
+     "路线用到釜山哪些地铁线？",
+     "土城（甘川）与札嘎其在 1 号线，广安与海云台在 2 号线。两条线在 西面交会。青沙浦没有地铁站，最后一段坐公交或出租车。"
+    ],
+    [
+     "釜山出租车多少钱？",
+     "前 2 公里 4,800 韩元，之后每 132 米 100 韩元：5 公里白天 7,100、10 公里 10,900。23:30 坐 10 公里约 13,100；01:00 约 14,200，因为午夜起夜间加成升到 30%。"
+    ],
+    [
+     "天空胶囊是哪一站？",
+     "第五站青沙浦：海云台 Blueline Park 天空胶囊停 120 分钟。那里没有地铁站，从海云台过来要坐公交或出租车。"
+    ],
+    [
+     "加上车程一天要多久？",
+     "五个停靠点之间有四段移动。每段约 15 分钟就是 60 分钟，两天下来路线合计约 610 分钟。"
+    ]
+   ],
+   "sources": [
+    [
+     "釜山观光公社 — Visit Busan（釜山旅游指南）",
+     "https://www.visitbusan.net/index.do?lang_cd=en"
+    ],
+    [
+     "釜山交通公社 — 釜山都市铁路线与车站",
+     "https://www.humetro.busan.kr/homepage/default/eng/"
+    ],
+    [
+     "海云台 Blueline Park — 天空胶囊与海岸列车（官方）",
+     "https://www.bluelinepark.com/"
+    ],
+    [
+     "釜山出租车协会 — 车费公告",
+     "https://www.bstaxi.co.kr/"
+    ],
+    [
+     "韩国观光公社 — 釜山旅游信息",
+     "https://english.visitkorea.or.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>结论：五个停靠点、550 分钟、两条都市铁路线</h2>\n<p>本站的釜山路线是<strong>五个停靠点、550 分钟</strong>（停靠时间合计 9 小时 10 分），分成两天：甘川文化村（100 分钟）、札嘎其市场（90）、广安里海水浴场（120）、海云台海水浴场（120），以及青沙浦的海云台 Blueline Park 天空胶囊（120）。</p>\n<p>五个停靠点中有四个在釜山都市铁道：甘川在土城、市场在札嘎其，均为 1 号线；广安与海云台在 2 号线。天空胶囊所在的青沙浦没有地铁站。</p>\n<p>两条线在<strong>西面（Seomyeon）</strong>交会，最后一段由出租车跳表补上：釜山 5 公里白天是 7,100 韩元。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>五个停靠点、车站与路线</h2>\n<div class='table-wrap'><table class='data'>\n<caption>釜山路线的五个停靠点、车站、路线与分钟数（2026年12月19日核查）</caption>\n<thead><tr><th scope='col'>停靠点</th><th scope='col'>车站</th><th scope='col'>路线</th><th scope='col' class='num'>分钟</th></tr></thead>\n<tbody>\n<tr><td>甘川文化村</td><td>土城</td><td>1 号线</td><td class='num'>100</td></tr>\n<tr><td>札嘎其市场</td><td>札嘎其</td><td>1 号线</td><td class='num'>90</td></tr>\n<tr><td>广安里海水浴场</td><td>广安</td><td>2 号线</td><td class='num'>120</td></tr>\n<tr><td>海云台海水浴场</td><td>海云台</td><td>2 号线</td><td class='num'>120</td></tr>\n<tr><td>Blueline Park 天空胶囊</td><td>青沙浦</td><td>无地铁</td><td class='num'>120</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>停靠分钟数、车站与路线取自本站釜山路线。路线合计 550 分钟；路线栏是路线中所列车站的地铁线，青沙浦记为没有路线。</p>\n<p>1 号线的两个停靠点彼此相邻：土城到札嘎其只有<strong>一站</strong>，所以村子与市场共用一个上午。广安与海云台在同一条 2 号线上，但沿海相隔较远，所以路线各给两个海滩两小时。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='days'>550 分钟怎么分成两天：310 与 240</h2>\n<p><strong>第一天 — 310 分钟。</strong>甘川文化村（100）＋札嘎其市场（90）＋广安里海水浴场（120）。前两站在 1 号线上只差一站，傍晚坐 2 号线到广安去海边。</p>\n<p><strong>第二天 — 240 分钟。</strong>海云台海水浴场（120）＋青沙浦的 Blueline Park 天空胶囊（120）。海边两小时，青沙浦海岸两小时。</p>\n<p>310＋240＝550 分钟。去掉天空胶囊，路线就变成四个停靠点、430 分钟；再把广安里也去掉，剩 310 分钟（甘川、札嘎其、海云台）。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='hops'>怎么移动：三趟地铁，一趟没有车站</h2>\n<p><strong>土城 → 札嘎其。</strong>1 号线一站，是两天里最短的一程。</p>\n<p><strong>札嘎其 → 广安。</strong>1 号线到西面，换 2 号线到广安。西面是釜山两条地铁线交会的换乘站。</p>\n<p><strong>广安 → 海云台。</strong>2 号线直达，不用换车。</p>\n<p><strong>海云台 → 青沙浦。</strong>没有地铁站：路线把青沙浦记为没有路线，所以这一段坐公交或出租车。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>没有车站的那一段，看出租车跳表</h2>\n<p>釜山出租车起步是<strong>前 2.0 公里 4,800 韩元</strong>，之后<strong>每 132 米 100 韩元</strong>，堵车时每 33 秒 100 韩元。夜间加成为 23:00–00:00 加 20%、<strong>00:00–02:00 加 30%</strong>、02:00–04:00 再加 20%。</p>\n<div class='table-wrap'><table class='data'>\n<caption>釜山出租车，按公告跳表的距离车费（不含等候时间），2026年12月19日核查</caption>\n<thead><tr><th scope='col' class='num'>车程</th><th scope='col' class='num'>白天</th><th scope='col' class='num'>23:30</th><th scope='col' class='num'>01:00</th></tr></thead>\n<tbody>\n<tr><td class='num'>3 km</td><td class='num'>5,600</td><td class='num'>—</td><td class='num'>—</td></tr>\n<tr><td class='num'>5 km</td><td class='num'>7,100</td><td class='num'>—</td><td class='num'>—</td></tr>\n<tr><td class='num'>10 km</td><td class='num'>10,900</td><td class='num'>≈ 13,100</td><td class='num'>≈ 14,200</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>按釜山公告的起步价与距离级距计算：2 公里内 4,800 韩元，之后每 132 米 100 韩元，四舍五入到最近的级距。夜间数字是把公告的加成比例套在白天车费上。等候时间每 33 秒加 100 韩元，实际堵车会比这些数字高。</p>\n<p>把它当形状来读。前 2 公里已含在起步价里，所以 3 公里只要 5,600。若最后一段跳表走到 5 公里，白天是 7,100 韩元。午夜时段釜山比首尔温和：最高加成 30% 且从午夜起算，不是首尔的 23:00 起 40%。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>时间怎么算：停靠 550 分钟，含移动约 610 分钟</h2>\n<p>五个停靠点之间有四段移动。每段约 15 分钟就是<strong>60 分钟</strong>，两天下来路线合计约<strong>610 分钟</strong>（10 小时 10 分）。还没算从各站走到地点的路，平均一天约<strong>305 分钟</strong>。</p>\n<p>对一个周末来说步调刚好：第一天停靠 310 分钟（加两段移动约 340），第二天 240 分钟（加两段移动约 270）。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='check'>出发前确认三件事</h2>\n<p><strong>确认天空胶囊。</strong>路线在青沙浦给海云台 Blueline Park 天空胶囊 120 分钟；时刻表和购票规则在运营单位的网站上。</p>\n<p><strong>规划在西面换乘。</strong>1 号线与 2 号线只在西面交会，所以在甘川／札嘎其一侧与广安／海云台一侧之间往返，都要经过西面。</p>\n<p><strong>带一点现金备用。</strong>跳表会打印收据，刷卡也很普通，但 30,000–50,000 韩元就够应付釜山晚上几趟短途。</p>\n</section>"
+  },
+  "ko": {
+   "short": "550분, 다섯 곳, 도시철도 두 노선",
+   "kicker": "K-TripKit 블로그 · 코스·동네",
+   "h1": "부산 이틀: 다섯 곳, 550분, 감천에서 해운대 스카이캡슐까지",
+   "lead": "이 사이트의 부산 코스는 다섯 곳, 550분(체류 시간만 9시간 10분)을 이틀에 나눠 돕니다. 감천문화마을(100분), 자갈치시장(90분), 광안리해수욕장(120분), 해운대해수욕장(120분), 청사포의 해운대 블루라인파크 스카이캡슐(120분)입니다.",
+   "title": "부산 이틀 코스: 다섯 곳, 550분, 도시철도 두 노선",
+   "headline": "이틀에 다섯 곳, 지하철역 없는 이동 하나",
+   "description": "부산 이틀 코스: 감천 100, 자갈치 90, 광안리 120, 해운대 120, 블루라인파크 120=550분. 1호선과 2호선, 한 구간은 택시. 요금과 분, 2026년 12월 19일 확인.",
+   "summary": [
+    "부산 코스는 다섯 곳, 550분(9시간 10분)을 이틀에 돕니다. 감천문화마을 100, 자갈치시장 90, 광안리해수욕장 120, 해운대해수욕장 120, 청사포 블루라인파크 스카이캡슐 120분입니다.",
+    "다섯 곳 중 넷은 부산 도시철도에 있습니다. 감천은 토성, 시장은 자갈치로 1호선, 광안과 해운대는 2호선이고 두 노선은 서면에서 만납니다. 스카이캡슐의 청사포에는 지하철역이 없습니다.",
+    "부산 택시는 2km까지 4,800원, 이후 132m마다 100원입니다. 5km는 낮 7,100원, 10km는 10,900원. 23:30에는 20% 더해 10km 13,100원, 자정을 넘으면 30%로 14,200원입니다."
+   ],
+   "keywords": [
+    "부산 이틀 여행 코스",
+    "부산 감천 해운대 코스",
+    "부산 도시철도 1호선 2호선",
+    "부산 택시 요금 5km",
+    "해운대 블루라인파크 청사포"
+   ],
+   "cover_alt": "해 질 무렵 부산 바다를 그린 따뜻한 겨울 수채화. 감천 언덕에 파스텔빛 집들이 줄지어 서 있고, 바다 위로 스카이캡슐이 미끄러지며, 지붕에는 눈이 살짝 얹혀 있다",
+   "figure_alt": "다섯 곳 체류 시간 막대 차트: 감천 100, 자갈치 90, 광안리 120, 해운대 120, 청사포 120",
+   "figure_caption": "부산 코스 다섯 곳의 체류 시간(합계 550분). 곳·역·분은 이 사이트 부산 코스, 2026년 12월 19일 확인.",
+   "figure": {
+    "unit": "분",
+    "bars": [
+     {
+      "label": "감천",
+      "text": "100",
+      "value": 100,
+      "note": "1호선 토성"
+     },
+     {
+      "label": "자갈치",
+      "text": "90",
+      "value": 90,
+      "note": "1호선 자갈치"
+     },
+     {
+      "label": "광안리",
+      "text": "120",
+      "value": 120,
+      "note": "2호선 광안"
+     },
+     {
+      "label": "해운대",
+      "text": "120",
+      "value": 120,
+      "note": "2호선 해운대",
+      "tone": "accent"
+     },
+     {
+      "label": "청사포",
+      "text": "120",
+      "value": 120,
+      "note": "지하철 없음, 스카이캡슐",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "이 부산 코스는 며칠짜리인가요?",
+     "이틀입니다. 체류 시간 합계 550분(9시간 10분)으로, 첫날 310분(감천·자갈치·광안리), 둘째 날 240분(해운대·청사포)입니다."
+    ],
+    [
+     "코스는 부산 도시철도 어느 노선을 쓰나요?",
+     "토성(감천)과 자갈치는 1호선, 광안과 해운대는 2호선입니다. 두 노선은 서면에서 만납니다. 청사포에는 지하철역이 없어 마지막 이동은 버스나 택시입니다."
+    ],
+    [
+     "부산 택시 요금은 얼마인가요?",
+     "처음 2km 4,800원, 이후 132m마다 100원입니다. 5km는 낮 7,100원, 10km는 10,900원입니다. 23:30의 10km는 약 13,100원, 01:00에는 약 14,200원으로 자정부터 야간 할증이 30%로 오릅니다."
+    ],
+    [
+     "스카이캡슐은 어느 곳인가요?",
+     "코스의 다섯 번째 곳, 청사포입니다. 해운대 블루라인파크 스카이캡슐에 120분을 둡니다. 지하철역이 없어 해운대에서 오는 이동은 버스나 택시입니다."
+    ],
+    [
+     "이동까지 넣으면 하루에 얼마나 걸리나요?",
+     "다섯 곳이면 사이 이동은 네 구간입니다. 한 구간 약 15분으로 잡으면 60분이라 이틀 합계는 약 610분이 됩니다."
+    ]
+   ],
+   "sources": [
+    [
+     "부산관광공사 — Visit Busan(부산 여행 안내)",
+     "https://www.visitbusan.net/index.do?lang_cd=en"
+    ],
+    [
+     "부산교통공사 — 부산 도시철도 노선과 역",
+     "https://www.humetro.busan.kr/homepage/default/eng/"
+    ],
+    [
+     "해운대 블루라인파크 — 스카이캡슐·해변열차(공식)",
+     "https://www.bluelinepark.com/"
+    ],
+    [
+     "부산택시조합 — 요금 안내",
+     "https://www.bstaxi.co.kr/"
+    ],
+    [
+     "한국관광공사 — 부산 여행 정보",
+     "https://english.visitkorea.or.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short'>결론: 다섯 곳, 550분, 도시철도 두 노선</h2>\n<p>이 사이트의 부산 코스는 <strong>다섯 곳, 550분</strong>(체류 시간만 9시간 10분)을 이틀에 나눠 돕니다. 감천문화마을(100분), 자갈치시장(90분), 광안리해수욕장(120분), 해운대해수욕장(120분), 청사포의 해운대 블루라인파크 스카이캡슐(120분)입니다.</p>\n<p>다섯 곳 중 넷은 부산 도시철도에 있습니다. 감천은 토성, 시장은 자갈치로 1호선이고 광안과 해운대는 2호선입니다. 스카이캡슐의 청사포에는 지하철역이 없습니다.</p>\n<p>두 노선은 <strong>서면</strong>에서 만나고, 마지막 빈 구간은 택시 미터기가 채웁니다. 부산 5km는 낮에 7,100원입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>다섯 곳, 역, 노선</h2>\n<div class='table-wrap'><table class='data'>\n<caption>부산 코스의 다섯 곳, 역, 노선, 체류 분(2026년 12월 19일 확인)</caption>\n<thead><tr><th scope='col'>곳</th><th scope='col'>역</th><th scope='col'>노선</th><th scope='col' class='num'>분</th></tr></thead>\n<tbody>\n<tr><td>감천문화마을</td><td>토성</td><td>1호선</td><td class='num'>100</td></tr>\n<tr><td>자갈치시장</td><td>자갈치</td><td>1호선</td><td class='num'>90</td></tr>\n<tr><td>광안리해수욕장</td><td>광안</td><td>2호선</td><td class='num'>120</td></tr>\n<tr><td>해운대해수욕장</td><td>해운대</td><td>2호선</td><td class='num'>120</td></tr>\n<tr><td>블루라인파크 스카이캡슐</td><td>청사포</td><td>지하철 없음</td><td class='num'>120</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>체류 시간·역·노선은 이 사이트 부산 코스에서 가져왔습니다. 코스 합계는 550분이고, 노선은 코스에 적힌 역의 도시철도 노선이며 청사포는 노선 없음으로 적혀 있습니다.</p>\n<p>1호선 두 곳은 바로 옆입니다. 토성에서 자갈치는 <strong>한 정거장</strong>이라, 마을과 시장이 오전을 나눠 씁니다. 광안과 해운대는 같은 2호선이지만 해안을 따라 멀리 떨어져 있어, 코스는 각 해수욕장에 두 시간씩을 둡니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='days'>550분을 이틀로: 310분과 240분</h2>\n<p><strong>첫날 — 310분.</strong> 감천문화마을(100) + 자갈치시장(90) + 광안리해수욕장(120). 앞의 두 곳은 1호선 한 정거장 차이고, 저녁에는 2호선으로 광안에 나가 바다를 봅니다.</p>\n<p><strong>둘째 날 — 240분.</strong> 해운대해수욕장(120) + 청사포의 블루라인파크 스카이캡슐(120). 바다에서 두 시간, 청사포 해안에서 두 시간입니다.</p>\n<p>310 + 240 = 550분. 스카이캡슐을 빼면 네 곳, 430분이 되고 광안리까지 빼면 310분입니다(감천·자갈치·해운대).</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='hops'>이동: 지하철 세 번, 역 없는 이동 하나</h2>\n<p><strong>토성 → 자갈치.</strong> 1호선 한 정거장. 이틀 중 가장 짧은 이동입니다.</p>\n<p><strong>자갈치 → 광안.</strong> 1호선으로 서면까지, 2호선으로 갈아타 광안까지. 서면은 부산 두 도시철도가 교차하는 환승역입니다.</p>\n<p><strong>광안 → 해운대.</strong> 2호선으로 계속, 갈아타지 않습니다.</p>\n<p><strong>해운대 → 청사포.</strong> 지하철역이 없습니다. 코스가 청사포를 노선 없음으로 적어 두었으니 이 구간은 버스나 택시입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>역 없는 구간은 택시 미터기로</h2>\n<p>부산 택시 미터기는 <strong>처음 2.0km까지 4,800원</strong>, 이후 <strong>132m마다 100원</strong>, 차가 느려질 때는 33초마다 100원입니다. 야간 할증은 23:00~00:00 20%, <strong>00:00~02:00 30%</strong>, 02:00~04:00 다시 20%입니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>부산 택시, 공개 미터기의 거리 요금(대기 시간 제외), 2026년 12월 19일 확인</caption>\n<thead><tr><th scope='col' class='num'>주행</th><th scope='col' class='num'>낮</th><th scope='col' class='num'>23:30</th><th scope='col' class='num'>01:00</th></tr></thead>\n<tbody>\n<tr><td class='num'>3 km</td><td class='num'>5,600</td><td class='num'>—</td><td class='num'>—</td></tr>\n<tr><td class='num'>5 km</td><td class='num'>7,100</td><td class='num'>—</td><td class='num'>—</td></tr>\n<tr><td class='num'>10 km</td><td class='num'>10,900</td><td class='num'>≈ 13,100</td><td class='num'>≈ 14,200</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>부산의 공개 기본요금과 거리 구간으로 계산했습니다. 2km까지 4,800원, 이후 132m마다 100원, 가장 가까운 구간으로 반올림. 야간 값은 공개된 할증률을 낮 요금에 적용한 값입니다. 대기 시간은 33초마다 100원이 붙어 실제 막히는 길은 이 숫자보다 높습니다.</p>\n<p>모양으로 읽으면 됩니다. 처음 2km는 기본요금에 들어 있어 3km는 5,600원뿐입니다. 마지막 구간이 미터기로 5km라면 낮 요금은 7,100원입니다. 자정 시간대는 부산이 서울보다 완만합니다. 최고 할증이 30%이고 자정부터 시작합니다. 서울은 23:00부터 40%입니다.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>시계로 보면: 체류 550분, 이동까지 넣어 약 610분</h2>\n<p>다섯 곳이면 사이 이동은 네 구간입니다. 한 구간 약 15분으로 잡으면 <strong>60분</strong>이라 이틀 합계는 약 <strong>610분</strong>(10시간 10분)이 됩니다. 각 역에서 걷는 시간을 빼고 하루 약 <strong>305분</strong>입니다.</p>\n<p>주말에 딱 좋은 속도입니다. 첫날은 체류 310분(이동 두 구간 포함 약 340분), 둘째 날은 240분(이동 두 구간 포함 약 270분)입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='check'>출발 전에 확인할 세 가지</h2>\n<p><strong>스카이캡슐을 확인한다.</strong> 코스는 청사포에 해운대 블루라인파크 스카이캡슐로 120분을 두었습니다. 시각표와 표 규칙은 운영사 사이트에 있습니다.</p>\n<p><strong>서면 환승을 계획한다.</strong> 1호선과 2호선은 서면에서만 만나기 때문에, 감천·자갈치 쪽과 광안·해운대 쪽을 오갈 때마다 서면을 지납니다.</p>\n<p><strong>현금을 예비로 챈다.</strong> 미터기는 영수증을 뽑고 카드도 보통 되지만, 30,000~50,000원이면 부산에서 밤에 짧게 몇 번 오가는 데는 충분합니다.</p>\n</section>"
+  }
+ }
+}

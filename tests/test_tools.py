@@ -920,6 +920,105 @@ check(16_500 + 6_200 == 22_700 and "22,700" in FOODDAY,
 check(340 + 3 * 15 == 385 and "385" in FOODDAY,
       "food-day post: the 385-minute day drifted")
 
+# --- 2026-12-19 batch -------------------------------------------------------
+# K-pop day: stop minutes from COURSES seoul-kpop-day, fares from data.py,
+# the venue last trains and closure date from VENUES.
+KPOPDAY = POSTS["seoul-kpop-day-route-2026"]["langs"]["en"]["body"]
+_KP_COURSE = {c["id"]: c for c in data.COURSES}["seoul-kpop-day"]
+_KP_MIN = sum(s[4] for s in _KP_COURSE["stops"])
+check(_KP_MIN == 325, f"kpop-day post: course minutes are {_KP_MIN}, not 325")
+check(len(_KP_COURSE["stops"]) == 6, "kpop-day post: stop count drifted")
+for _stop in _KP_COURSE["stops"]:
+    check(f"{_stop[4]}" in KPOPDAY, f"kpop-day post: stop minutes {_stop[4]} missing")
+check(6 * data.SUBWAY_FARE == 9_300 and "9,300" in KPOPDAY,
+      "kpop-day post: six fares no longer add to 9,300")
+check(data.SUBWAY_FARE + 100 == 1_650 and 6 * 1_650 == 9_900 and "9,900" in KPOPDAY,
+      "kpop-day post: six single tickets no longer add to 9,900")
+check(9_900 - 9_300 == 600 and "600" in KPOPDAY,
+      "kpop-day post: the single-ticket difference drifted")
+check("500-won deposit" in KPOPDAY, "kpop-day post: the deposit is missing")
+_SHOP = {s["key"]: s["won"] for s in data.SHOP_PRICES}
+check(_SHOP["coffee"] == 5_000 and "5,000" in KPOPDAY, "kpop-day post: coffee anchor drifted")
+check(9_300 + 5_000 == 14_300 and "14,300" in KPOPDAY,
+      "kpop-day post: the coffee-day total drifted")
+check(325 + 5 * 15 == 400 and "400" in KPOPDAY,
+      "kpop-day post: the 400-minute day drifted")
+check("30-minute transfer window" in KPOPDAY, "kpop-day post: transfer window missing")
+check(V["kspo"]["last_wd"] == "00:38" and "00:38" in KPOPDAY
+      and V["kspo"]["last_we"] == "23:49" and "23:49" in KPOPDAY,
+      "kpop-day post: KSPO last trains drifted")
+check(V["jamsil"]["last_wd"] == "00:50 / 00:54" and "00:50" in KPOPDAY and "00:54" in KPOPDAY,
+      "kpop-day post: Jamsil weekday last trains drifted")
+check(V["jamsil"]["last_we"] == "23:50 / 23:54" and "23:50" in KPOPDAY and "23:54" in KPOPDAY,
+      "kpop-day post: Jamsil weekend last trains drifted")
+check(V["jamsil"].get("closed") == "2026-09-21" and "21 September 2026" in KPOPDAY,
+      "kpop-day post: the Jamsil closure date drifted")
+check(V["kspo"]["walk"] == 10 and "10-minute walk" in KPOPDAY
+      and V["jamsil"]["walk"] == 8 and "8-minute walk" in KPOPDAY,
+      "kpop-day post: venue walk times drifted")
+check("10:30–22:00" in KPOPDAY, "kpop-day post: Starfield Library hours drifted")
+
+# Busan two-day course: stop minutes from COURSES busan-food-2d, taxi meter
+# figures from TAXI_CITIES busan.
+BUSAN = POSTS["busan-two-day-itinerary-gamcheon-haeundae-2026"]["langs"]["en"]["body"]
+_BS_COURSE = {c["id"]: c for c in data.COURSES}["busan-food-2d"]
+_BS_MIN = sum(s[4] for s in _BS_COURSE["stops"])
+check(_BS_MIN == 550, f"busan post: course minutes are {_BS_MIN}, not 550")
+check(len(_BS_COURSE["stops"]) == 5, "busan post: stop count drifted")
+for _stop in _BS_COURSE["stops"]:
+    check(f"{_stop[4]}" in BUSAN, f"busan post: stop minutes {_stop[4]} missing")
+check(100 + 90 + 120 == 310 and "310" in BUSAN, "busan post: day 1 minutes drifted")
+check(120 + 120 == 240 and "240" in BUSAN, "busan post: day 2 minutes drifted")
+check(310 + 240 == 550, "busan post: days no longer add to 550")
+check(550 - 120 == 430 and "430" in BUSAN, "busan post: the no-capsule course drifted")
+check(430 - 120 == 310 and "310" in BUSAN, "busan post: the three-stop course drifted")
+check(550 + 4 * 15 == 610 and "610" in BUSAN, "busan post: the 610-minute total drifted")
+check(610 // 2 == 305 and "305" in BUSAN, "busan post: the per-day average drifted")
+_BT = data.TAXI_CITIES["busan"]
+check(_BT["base"] == 4_800 and _BT["base_km"] == 2.0 and "4,800" in BUSAN and "2.0 km" in BUSAN,
+      "busan post: taxi base drifted")
+check(_BT["per_m"] == 132 and _BT["per_won"] == 100 and "132 m" in BUSAN,
+      "busan post: taxi distance step drifted")
+def _busan_fare(km: float) -> int:
+    return _BT["base"] + math.ceil(max(0.0, km - _BT["base_km"]) * 1000 / _BT["per_m"]) * _BT["per_won"]
+for _km, _won in ((3, 5_600), (5, 7_100), (10, 10_900)):
+    check(_busan_fare(_km) == _won, f"busan post: {_km} km taxi fare computed {_busan_fare(_km)}")
+    check(f"{_won:,}" in BUSAN, f"busan post: {_won:,} taxi fare missing")
+check(round(10_900 * 1.2 / 100) * 100 == 13_100 and "13,100" in BUSAN,
+      "busan post: the 23:30 night fare drifted")
+check(round(10_900 * 1.3 / 100) * 100 == 14_200 and "14,200" in BUSAN,
+      "busan post: the 01:00 night fare drifted")
+check(_BT["night"][1][2] == 0.3, "busan post: the 30% night band drifted")
+for _band in ("23:00", "00:00", "02:00", "04:00"):
+    check(_band in BUSAN, f"busan post: night band time {_band} missing")
+
+# Korean numbers for prices: the eight NUMBER_PRICES readings, the unit words
+# and the native counting forms all come from data.py.
+WON = POSTS["korean-won-numbers-pronunciation-2026"]["langs"]["en"]["body"]
+for _p in data.NUMBER_PRICES:
+    check(_p["ko"] in WON, f"won post: reading {_p['ko']!r} missing")
+    check(f"{_p['won']:,}" in WON, f"won post: amount {_p['won']:,} missing")
+check(data.SUBWAY_FARE == 1_550 and data.TMONEY_CARD_PRICE == 3_000
+      and data.AREX_T1_SEOUL == 4_750 and data.AIRPORT_BUS_FARE == 17_000
+      and data.REFUND_MIN == 15_000 and data.CLIMATE_PASS[7] == 20_000
+      and data.TAXI_CITIES["seoul"]["base"] == 4_800 and data.CLIMATE_PASS[1] == 5_000,
+      "won post: the eight price anchors drifted from data.py")
+for _u in data.NUMBER_UNITS:
+    check(_u["ko"] in WON, f"won post: unit {_u['ko']} missing")
+    check(f"{_u['won']:,}" in WON, f"won post: unit value {_u['won']:,} missing")
+for _c in data.NUMBER_COUNTING:
+    check(_c["ko"] in WON, f"won post: counting word {_c['ko']} missing")
+check("십만 원" in WON and "백만 원" in WON, "won post: the ten-thousand readings drifted")
+check("십오천" in WON, "won post: the colloquial 십오천 is missing")
+
+# Gimpo guide backfill: es/id now exist with the same sources.
+_GG = POSTS["gimpo-airport-to-seoul-arrival-guide-2026"]["langs"]
+check("es" in _GG and "id" in _GG, "gimpo post: es/id backfill missing")
+check("₩1.750" in _GG["es"]["body"] and "₩1.650" in _GG["es"]["body"],
+      "gimpo post: es fare figures missing")
+check("₩1.750" in _GG["id"]["body"] and "₩1.650" in _GG["id"]["body"],
+      "gimpo post: id fare figures missing")
+
 # the hub must feature exactly one post
 check(sum(1 for p in POSTS.values() if p.get("featured")) == 1,
       "blog: more than one featured post")
