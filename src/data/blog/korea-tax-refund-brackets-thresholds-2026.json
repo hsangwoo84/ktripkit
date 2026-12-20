@@ -2,7 +2,7 @@
  "slug": "korea-tax-refund-brackets-thresholds-2026",
  "category": "money",
  "publish": "2026-12-13",
- "updated": "2026-12-13",
+ "updated": "2026-12-20",
  "order": 85,
  "cta": [
   "tax-refund",
@@ -518,6 +518,210 @@
     ]
    ],
    "body": "<section class='section prose'>\n<h2 id='short-answer'>먼저 결론</h2>\n<p>한국의 세금환급은 영수증 금액의 비율이 아닙니다. <strong>80구간</strong> 표이고, 구간마다 정해진 금액을 돌려줍니다. 그래서 구간의 경계에서 돈이 생기고 사라집니다.</p>\n<p>가장 선명한 예는 <strong>74,999</strong>원 영수증이 <strong>3,000</strong>원, <strong>75,000</strong>원 영수증이 <strong>5,000</strong>원이라는 것입니다. 1원 더 쓰고 2,000원을 더 받습니다. 같은 절벽이 <strong>30,000</strong>·<strong>50,000</strong>·<strong>100,000</strong>원에도 있습니다.</p>\n<p>한 장이냐 여러 장이냐도 표가 정합니다. <strong>30만</strong> 원은 10만 원 세 장이면 <strong>21,000</strong>원, 한 장이면 <strong>19,000</strong>원입니다. 반대로 <strong>75만</strong> 원은 한 장이 <strong>3,000</strong>원 더 많습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cliffs'>네 개의 절벽</h2>\n<p>환급이 더 쓴 돈보다 크게 뛰는 경계입니다. 장바구니가 바로 아래에서 멈추면 손해가 나는 지점이기도 합니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>경계별 환급액(공표 80구간 표, 2026년 12월 13일 확인)</caption>\n<thead><tr><th scope='col' class='num'>1원 전</th><th scope='col' class='num'>환급</th><th scope='col' class='num'>경계</th><th scope='col' class='num'>환급</th><th scope='col' class='num'>증가</th></tr></thead>\n<tbody>\n<tr><td class='num'>29,999</td><td class='num'>1,000</td><td class='num'>30,000</td><td class='num'>2,000</td><td class='num'>+1,000</td></tr>\n<tr><td class='num'>49,999</td><td class='num'>2,000</td><td class='num'>50,000</td><td class='num'>3,000</td><td class='num'>+1,000</td></tr>\n<tr><td class='num'>74,999</td><td class='num'>3,000</td><td class='num'>75,000</td><td class='num'>5,000</td><td class='num'>+2,000</td></tr>\n<tr><td class='num'>99,999</td><td class='num'>5,000</td><td class='num'>100,000</td><td class='num'>7,000</td><td class='num'>+2,000</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>금액은 영수증 1장 기준, 부가세 포함, 사업자 공표표에 따릅니다. 다른 사업자는 자체 표를 쓰므로 같은 금액에서도 수천 원 차이가 날 수 있습니다.</p>\n<p>75,000원에는 두 번째 의미가 있습니다. 공항에서 체크인 전에 세관 확인을 받아야 하는 기준입니다. 그 아래는 보안검색 뒤 환급 카운터에서 서류만으로 끝납니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='size'>장바구니는 실제로 얼마 돌려받나</h2>\n<p>표 전체로 보면 환급은 결제액의 <strong>5%</strong>에서 <strong>7.5%</strong> 사이입니다. 고정 비율이 아니라서 많이 산다고 비율이 좋아지지는 않습니다.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>영수증 금액별 환급액과 실효 비율(2026년 12월 13일 확인)</caption>\n<thead><tr><th scope='col' class='num'>영수증</th><th scope='col' class='num'>환급</th><th scope='col' class='num'>실효</th><th scope='col'>읽는 법</th></tr></thead>\n<tbody>\n<tr><td class='num'>15,000</td><td class='num'>1,000</td><td class='num'>6.7%</td><td>환급되는 최저 금액</td></tr>\n<tr><td class='num'>20,000</td><td class='num'>1,000</td><td class='num'>5.0%</td><td>표에서 가장 나쁜 비율</td></tr>\n<tr><td class='num'>50,000</td><td class='num'>3,000</td><td class='num'>6.0%</td><td></td></tr>\n<tr><td class='num'>100,000</td><td class='num'>7,000</td><td class='num'>7.0%</td><td>처음 만나는 좋은 구간</td></tr>\n<tr><td class='num'>200,000</td><td class='num'>12,000</td><td class='num'>6.0%</td><td>10만 원보다 낮아짐</td></tr>\n<tr><td class='num'>300,000</td><td class='num'>19,000</td><td class='num'>6.3%</td><td></td></tr>\n<tr><td class='num'>500,000</td><td class='num'>35,000</td><td class='num'>7.0%</td><td></td></tr>\n<tr><td class='num'>1,000,000</td><td class='num'>75,000</td><td class='num'>7.5%</td><td>가장 위 구간</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>실효 비율은 환급액을 영수증 금액으로 나눠 소수 첫째 자리로 반올림했습니다. 표가 계단이라 비율은 꾸준히 오르지 않고 줄마다 오르내립니다.</p>\n<p>20만 원 줄을 보세요. 실효가 <strong>6.0%</strong>로 10만 원의 <strong>7.0%</strong>보다 낮습니다. 구간 바로 위에 걸친 장바구니는 그 구간 전체 값을 치르는 셈입니다. 그래서 구매 금액보다 위 절벽들이 더 중요합니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='split'>한 장이냐 세 장이냐</h2>\n<p>표가 영수증 단위라서 장수는 조절할 수 있는 변수입니다. 다만 특정 금액대에서만 효과가 있습니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>한 장과 균등 분할의 비교(2026년 12월 13일 확인)</caption>\n<thead><tr><th scope='col' class='num'>장바구니</th><th scope='col' class='num'>한 장</th><th scope='col' class='num'>분할</th><th scope='col' class='num'>차이</th></tr></thead>\n<tbody>\n<tr><td class='num'>200,000</td><td class='num'>12,000</td><td class='num'>14,000(10만 원 × 2)</td><td class='num'>+2,000</td></tr>\n<tr><td class='num'>300,000</td><td class='num'>19,000</td><td class='num'>21,000(10만 원 × 3)</td><td class='num'>+2,000</td></tr>\n<tr><td class='num'>400,000</td><td class='num'>27,000</td><td class='num'>28,000(10만 원 × 4)</td><td class='num'>+1,000</td></tr>\n<tr><td class='num'>500,000</td><td class='num'>35,000</td><td class='num'>35,000(10만 원 × 5)</td><td class='num'>0</td></tr>\n<tr><td class='num'>750,000</td><td class='num'>53,000</td><td class='num'>50,000(37만 5,000 × 2)</td><td class='num'>−3,000</td></tr>\n<tr><td class='num'>1,000,000</td><td class='num'>75,000</td><td class='num'>70,000(50만 × 2)</td><td class='num'>−5,000</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>분할은 금액을 균등하게, 1,000원 단위로 내림, 각각 15,000원 이상으로 나눈 경우입니다. 실제 매장은 거래 1건에 1장을 발급하므로, 계산대에서 강요할 수 있는 규칙이 아니라 '두 번에 나눠 결제할 이유'입니다.</p>\n<p>기억할 구간은 좁습니다. <strong>15만~40만 원</strong>을 10만 원 안팎 영수증으로 나누면 1,000~2,000원이 늘어납니다. <strong>50만 원</strong>을 넘으면 표는 큰 영수증 한 장을 우대합니다. 위쪽 구간이 아래보다 비율이 좋기 때문입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='caps'>표보다 우선하는 한도</h2>\n<div class='table-wrap'><table class='data'>\n<caption>환급 한도(2026년 12월 13일 확인)</caption>\n<thead><tr><th scope='col' class='num'>한도</th><th scope='col'>의미</th></tr></thead>\n<tbody>\n<tr><td class='num'>15,000원</td><td>환급되는 최저 영수증 금액. 이보다 적으면 대상이 아님</td></tr>\n<tr><td class='num'>1,000,000원</td><td>계산대 즉시환급은 장당 이 금액 <em>미만</em>. 정확히 100만 원은 해당 없음</td></tr>\n<tr><td class='num'>5,000,000원</td><td>여행 중 즉시환급 합계(모든 매장)</td></tr>\n<tr><td class='num'>6,000,000원</td><td>시내 환급 데스크의 장당 한도</td></tr>\n<tr><td class='num'>75,000원</td><td>환급액이 이 이상이면 공항 보안검색 전 세관 확인</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>즉시환급 한도는 계산대에서 먼저 받는 경우입니다. 전액 결제하고 시내 데스크나 공항에서 청구하면 아래 두 줄의 한도가 적용됩니다.</p>\n<p>정확히 <strong>100만</strong> 원이 애매합니다. 규정이 '100만 원 미만'이라 즉시환급이 안 되므로, 전액 결제하고 서류를 챙겨 데스크나 공항에서 청구해야 합니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='worth'>구간에 맞추려고 더 사기</h2>\n<p>절벽은 이미 근처에 있을 때만 쓸모가 있습니다. 75,000원 경계는 1원으로 2,000원이 늘지만, 5,000원을 더 쓰고 2,000원을 받으면 손해입니다.</p>\n<p>규칙은 간단합니다. <strong>늘어나는 환급이 늘어나는 지출보다 커야 합니다.</strong> 74,000원 장바구니에 1,000원짜리를 더하면 2,000원 이득이지만, 6,000원짜리를 더하면 4,000원을 낸 셈입니다.</p>\n{{CTA}}\n</section>\n"
+  },
+  "es": {
+   "short": "Acantilados de devolución: 75.000 → 5.000",
+   "kicker": "Blog de K-TripKit · Dinero y devoluciones",
+   "h1": "Un recibo de 74.999 devuelve 3.000; uno de 75.000 devuelve 5.000",
+   "lead": "La devolución de impuestos de Corea es una tabla escalonada de 80 bandas, no un porcentaje fijo. Eso crea cuatro acantilados que conviene conocer, dos tamaños de compra en los que dividir el pago conviene y uno en el que cuesta dinero.",
+   "title": "La tabla de devolución tiene acantilados: 1 won más puede devolver 2.000 más",
+   "headline": "La tabla de devolución es escalonada, y en los escalones está el dinero",
+   "description": "74.999 devuelve 3.000 y 75.000 devuelve 5.000. Devoluciones por importe, el recibo de 300.000 que paga 2.000 más dividido en tres y los límites: mínimo 15.000, instantánea 1.000.000, aduana 75.000. Revisado el 13 dic 2026.",
+   "summary": [
+    "La tabla es escalonada: un recibo de 74.999 devuelve 3.000 y uno de 75.000 devuelve 5.000 —un won más, 2.000 más de vuelta—; el mismo acantilado está en 30.000, 50.000 y 100.000.",
+    "Una compra de 300.000 en un recibo devuelve 19.000; tres recibos de 100.000 devuelven 21.000. En 500.000 dividir no cambia nada, y desde 750.000 gana el recibo único.",
+    "Los límites deciden el resto: mínimo 15.000 por recibo, devolución instantánea solo bajo 1.000.000 por recibo y 5.000.000 por viaje, y control de aduana cuando la devolución llega a 75.000."
+   ],
+   "keywords": [
+    "devolucion impuestos corea cuanto",
+    "devolucion impuestos 100000 wones",
+    "dividir recibos devolucion impuestos",
+    "minimo devolucion impuestos corea",
+    "aduana corea devolucion 75000"
+   ],
+   "cover_alt": "Un mostrador de devolución de impuestos de unos grandes almacenes coreanos con luz invernal baja, un viajero con un recibo largo y el pasaporte, latón cálido y bolsas de papel en el mostrador",
+   "figure_alt": "Gráfico de devolución por importe: 100.000 devuelve 7.000, 200.000 devuelve 12.000, 300.000 devuelve 19.000, 500.000 devuelve 35.000, 1.000.000 devuelve 75.000",
+   "figure_caption": "Devolución por recibo frente al total del recibo, de la tabla publicada de 80 bandas, revisado el 13 dic 2026.",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "100.000",
+      "text": "₩7.000",
+      "value": 7000,
+      "note": "7,0%"
+     },
+     {
+      "label": "200.000",
+      "text": "₩12.000",
+      "value": 12000,
+      "note": "6,0%"
+     },
+     {
+      "label": "300.000",
+      "text": "₩19.000",
+      "value": 19000,
+      "note": "6,3%"
+     },
+     {
+      "label": "500.000",
+      "text": "₩35.000",
+      "value": 35000,
+      "note": "7,0%"
+     },
+     {
+      "label": "1.000.000",
+      "text": "₩75.000",
+      "value": 75000,
+      "note": "7,5%",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "¿Cuánta devolución recibo por un recibo de 100.000 wones?",
+     "7.000 wones, el 7,0% de lo pagado. Un recibo de 50.000 devuelve 3.000 y uno de 200.000 devuelve 12.000."
+    ],
+    [
+     "¿La devolución es un porcentaje del precio?",
+     "No. Es una tabla de 80 bandas publicada por el operador; el porcentaje efectivo se mueve entre aproximadamente el 5% y el 7,5% según dónde caiga el recibo."
+    ],
+    [
+     "¿Conviene dividir las compras en recibos separados?",
+     "Solo entre unos 150.000 y 400.000. Tres recibos de 100.000 devuelven 21.000 frente a 19.000 de un recibo de 300.000. En 500.000 no cambia nada y en 750.000 un solo recibo devuelve 3.000 más."
+    ],
+    [
+     "¿Cuáles son los límites?",
+     "Mínimo 15.000 por recibo, devolución instantánea solo bajo 1.000.000 por recibo y 5.000.000 por viaje, y en el aeropuerto control de aduana cuando la devolución llega a 75.000."
+    ],
+    [
+     "¿Merece la pena gastar más para llegar a la siguiente banda?",
+     "Solo si ibas a gastarlo de todos modos y la devolución extra es mayor que el gasto extra —lo cual ocurre en los acantilados de 75.000 y 100.000, donde 1 won más devuelve 2.000 más."
+    ]
+   ],
+   "sources": [
+    [
+     "Global Tax Free — tabla de devolución publicada (80 bandas)",
+     "https://www.global-taxfree.com/"
+    ],
+    [
+     "Servicio de Aduanas de Corea — devolución de impuestos y confirmación de aduana",
+     "https://www.customs.go.kr/kcs/main.do"
+    ],
+    [
+     "Servicio Nacional de Impuestos — devolución de IVA para turistas extranjeros",
+     "https://www.nts.go.kr/"
+    ],
+    [
+     "Organización de Turismo de Corea — compras y devolución de impuestos",
+     "https://english.visitkorea.or.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>La respuesta corta</h2>\n<p>La devolución de impuestos de Corea no es un porcentaje del recibo. Es una tabla de <strong>80 bandas</strong>, y cada banda paga una cantidad fija, así que la línea entre dos bandas es donde aparece y desaparece el dinero.</p>\n<p>El ejemplo más claro: un recibo de <strong>74.999</strong> devuelve <strong>3.000</strong> y uno de <strong>75.000</strong> devuelve <strong>5.000</strong>. Un won más, dos mil más de vuelta. El mismo acantilado está en <strong>30.000</strong>, <strong>50.000</strong> y <strong>100.000</strong>.</p>\n<p>La tabla también decide si conviene un recibo grande o varios pequeños: en <strong>300.000</strong> tres recibos de 100.000 devuelven <strong>21.000</strong> frente a <strong>19.000</strong> de uno solo, mientras que en <strong>750.000</strong> un recibo único va <strong>3.000</strong> por delante.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cliffs'>Los cuatro acantilados</h2>\n<p>Son los límites donde la devolución salta más que el gasto extra. Cada uno es un punto donde una compra puede quedarse justo por debajo y perder dinero por ello.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Devolución en cada umbral, tabla publicada de 80 bandas, revisado el 13 dic 2026</caption>\n<thead><tr><th scope='col' class='num'>Justo por debajo</th><th scope='col' class='num'>Devolución</th><th scope='col' class='num'>En la línea</th><th scope='col' class='num'>Devolución</th><th scope='col' class='num'>Ganancia</th></tr></thead>\n<tbody>\n<tr><td class='num'>29.999</td><td class='num'>1.000</td><td class='num'>30.000</td><td class='num'>2.000</td><td class='num'>+1.000</td></tr>\n<tr><td class='num'>49.999</td><td class='num'>2.000</td><td class='num'>50.000</td><td class='num'>3.000</td><td class='num'>+1.000</td></tr>\n<tr><td class='num'>74.999</td><td class='num'>3.000</td><td class='num'>75.000</td><td class='num'>5.000</td><td class='num'>+2.000</td></tr>\n<tr><td class='num'>99.999</td><td class='num'>5.000</td><td class='num'>100.000</td><td class='num'>7.000</td><td class='num'>+2.000</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Importes por recibo, IVA incluido, de la tabla publicada por el operador. Otros operadores publican sus propias tablas y pueden diferir en unos miles de wones con el mismo total de recibo.</p>\n<p>La línea de 75.000 tiene un segundo significado: también es el punto en el que el aeropuerto pide sello de aduana antes de facturar. Por debajo, el mostrador de devolución tras el control de seguridad hace el trámite solo.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='size'>Qué devuelve realmente una compra</h2>\n<p>A lo largo de toda la tabla, la devolución va de aproximadamente el <strong>5%</strong> al <strong>7,5%</strong> de lo pagado. No es una tasa fija, así que una compra más grande no siempre es una tasa mejor.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>Devolución por total de recibo, con la tasa efectiva, revisado el 13 dic 2026</caption>\n<thead><tr><th scope='col' class='num'>Recibo</th><th scope='col' class='num'>Devolución</th><th scope='col' class='num'>Efectiva</th><th scope='col'>Lectura</th></tr></thead>\n<tbody>\n<tr><td class='num'>15.000</td><td class='num'>₩1.000</td><td class='num'>6,7%</td><td>el mínimo que califica</td></tr>\n<tr><td class='num'>20.000</td><td class='num'>₩1.000</td><td class='num'>5,0%</td><td>la peor tasa de la tabla</td></tr>\n<tr><td class='num'>50.000</td><td class='num'>₩3.000</td><td class='num'>6,0%</td><td></td></tr>\n<tr><td class='num'>100.000</td><td class='num'>₩7.000</td><td class='num'>7,0%</td><td>la primera banda fuerte</td></tr>\n<tr><td class='num'>200.000</td><td class='num'>₩12.000</td><td class='num'>6,0%</td><td>vuelve por debajo de la tasa de 100.000</td></tr>\n<tr><td class='num'>300.000</td><td class='num'>₩19.000</td><td class='num'>6,3%</td><td></td></tr>\n<tr><td class='num'>500.000</td><td class='num'>₩35.000</td><td class='num'>7,0%</td><td></td></tr>\n<tr><td class='num'>1.000.000</td><td class='num'>₩75.000</td><td class='num'>7,5%</td><td>la banda más alta</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>La tasa efectiva es la devolución dividida por el total del recibo, redondeada a un decimal. Como la tabla es escalonada, la tasa sube y baja entre filas en lugar de subir de forma constante.</p>\n<p>Fíjate en la fila de 200.000: devuelve <strong>6,0%</strong>, menos que el <strong>7,0%</strong> de un recibo de 100.000. Una compra que cae justo por encima de un escalón paga todo el escalón, y por eso los acantilados de la sección anterior importan más que el tamaño de la compra.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='split'>Un recibo o tres</h2>\n<p>Como la tabla es por recibo, el número de recibos es una palanca —pero solo entre ciertos totales.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Un recibo frente a recibos más pequeños iguales, revisado el 13 dic 2026</caption>\n<thead><tr><th scope='col' class='num'>Compra</th><th scope='col' class='num'>Un recibo</th><th scope='col' class='num'>Dividido</th><th scope='col' class='num'>Diferencia</th></tr></thead>\n<tbody>\n<tr><td class='num'>200.000</td><td class='num'>₩12.000</td><td class='num'>₩14.000 (2 × 100.000)</td><td class='num'>+2.000</td></tr>\n<tr><td class='num'>300.000</td><td class='num'>₩19.000</td><td class='num'>₩21.000 (3 × 100.000)</td><td class='num'>+2.000</td></tr>\n<tr><td class='num'>400.000</td><td class='num'>₩27.000</td><td class='num'>₩28.000 (4 × 100.000)</td><td class='num'>+1.000</td></tr>\n<tr><td class='num'>500.000</td><td class='num'>₩35.000</td><td class='num'>₩35.000 (5 × 100.000)</td><td class='num'>0</td></tr>\n<tr><td class='num'>750.000</td><td class='num'>₩53.000</td><td class='num'>₩50.000 (2 × 375.000)</td><td class='num'>−3.000</td></tr>\n<tr><td class='num'>1.000.000</td><td class='num'>₩75.000</td><td class='num'>₩70.000 (2 × 500.000)</td><td class='num'>−5.000</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Los repartos son recibos iguales, redondeados a la baja a 1.000 wones, cada uno por encima del mínimo de 15.000. En la práctica una tienda puede emitir un recibo por transacción, así que esto es una razón para pagar en dos veces y no una regla que se pueda imponer en la caja.</p>\n<p>La ventana es estrecha y vale la pena recordarla: <strong>de 150.000 a 400.000</strong>, dividido en recibos de unos 100.000, devuelve 1.000–2.000 más. Por encima de <strong>500.000</strong> la tabla premia el recibo grande, porque las bandas altas pagan mejor que las pequeñas.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='caps'>Los límites que se imponen a la tabla</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Límites de devolución, revisado el 13 dic 2026</caption>\n<thead><tr><th scope='col' class='num'>Límite</th><th scope='col'>Qué significa</th></tr></thead>\n<tbody>\n<tr><td class='num'>₩15.000</td><td>recibo mínimo para cualquier devolución — por debajo no hay nada que reclamar</td></tr>\n<tr><td class='num'>₩1.000.000</td><td>devolución instantánea en caja solo <em>bajo</em> este importe por recibo; exactamente 1.000.000 no califica</td></tr>\n<tr><td class='num'>₩5.000.000</td><td>total de devoluciones instantáneas por viaje, en todas las tiendas</td></tr>\n<tr><td class='num'>₩6.000.000</td><td>tope del mostrador de devolución de la ciudad por recibo</td></tr>\n<tr><td class='num'>₩75.000</td><td>una devolución igual o mayor necesita control de aduana en el aeropuerto antes de seguridad</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Los límites de devolución instantánea son para la devolución tomada en caja. Pagar completo y reclamar en un mostrador de la ciudad o en el aeropuerto tiene sus propios topes, que son las dos filas siguientes.</p>\n<p>Una compra de exactamente <strong>1.000.000</strong> es el caso incómodo: supera el límite instantáneo porque la regla es «bajo 1.000.000», así que pagas completo, guardas los documentos y reclamas en un mostrador o en el aeropuerto.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='worth'>Gastar para llegar a una línea</h2>\n<p>Los acantilados solo sirven si estabas cerca de ellos. En la línea de 75.000, 1 won más devuelve 2.000 más, pero gastar 5.000 más para recuperar 2.000 es una pérdida.</p>\n<p>La regla es simple: <strong>la devolución extra debe ser mayor que el gasto extra</strong>. Añade un artículo de 1.000 wones a una compra de 74.000 y ganas 2.000; añade uno de 6.000 y pagas 4.000 netos por él.</p>\n{{CTA}}\n</section>"
+  },
+  "id": {
+   "short": "Tebing pengembalian: 75.000 → 5.000",
+   "kicker": "Blog K-TripKit · Uang & pengembalian pajak",
+   "h1": "Struk 74.999 kembali 3.000; struk 75.000 kembali 5.000",
+   "lead": "Pengembalian pajak Korea adalah tabel bertingkat berisi 80 band, bukan persentase rata. Itu menciptakan empat tebing yang perlu diketahui, dua ukuran belanja di mana memecah pembayaran menguntungkan, dan satu di mana memecahnya merugikan.",
+   "title": "Tabel pengembalian punya tebing: 1 won lebih bisa kembali 2.000 lebih",
+   "headline": "Tabel pengembalian bertingkat — dan di tingkat itulah uangnya",
+   "description": "74.999 kembali 3.000 dan 75.000 kembali 5.000. Pengembalian per nominal, struk 300.000 yang membayar 2.000 lebih kalau dipecah tiga, dan batasnya: minimum 15.000, langsung 1.000.000, bea cukai 75.000. Dicek 13 Des 2026.",
+   "summary": [
+    "Tabelnya bertingkat, jadi struk 74.999 kembali 3.000 dan struk 75.000 kembali 5.000 — satu won lebih, 2.000 lebih kembali; tebing yang sama ada di 30.000, 50.000, dan 100.000.",
+    "Belanja 300.000 dalam satu struk kembali 19.000; tiga struk 100.000 kembali 21.000. Di 500.000 memecah tidak mengubah apa-apa, dan mulai 750.000 satu struk menang.",
+    "Batasnya menentukan sisanya: minimum 15.000 per struk, pengembalian langsung hanya di bawah 1.000.000 per struk dan 5.000.000 per perjalanan, dan pemeriksaan bea cukai begitu pengembalian mencapai 75.000."
+   ],
+   "keywords": [
+    "pengembalian pajak korea berapa",
+    "pengembalian pajak 100000 won korea",
+    "pecah struk pengembalian pajak",
+    "minimum pengembalian pajak korea",
+    "bea cukai korea 75000"
+   ],
+   "cover_alt": "Meja pengembalian pajak department store Korea dalam cahaya musim dingin yang lembut, traveler memegang struk panjang dan paspor, kuningan hangat dan tas kertas di meja",
+   "figure_alt": "Grafik batang pengembalian per nominal: 100.000 kembali 7.000, 200.000 kembali 12.000, 300.000 kembali 19.000, 500.000 kembali 35.000, 1.000.000 kembali 75.000",
+   "figure_caption": "Pengembalian per struk dibandingkan total struk, dari tabel publik 80 band, dicek 13 Des 2026.",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "100.000",
+      "text": "₩7.000",
+      "value": 7000,
+      "note": "7,0%"
+     },
+     {
+      "label": "200.000",
+      "text": "₩12.000",
+      "value": 12000,
+      "note": "6,0%"
+     },
+     {
+      "label": "300.000",
+      "text": "₩19.000",
+      "value": 19000,
+      "note": "6,3%"
+     },
+     {
+      "label": "500.000",
+      "text": "₩35.000",
+      "value": 35000,
+      "note": "7,0%"
+     },
+     {
+      "label": "1.000.000",
+      "text": "₩75.000",
+      "value": 75000,
+      "note": "7,5%",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Berapa pengembalian untuk struk 100.000 won?",
+     "7.000 won, yaitu 7,0% dari yang Anda bayar. Struk 50.000 kembali 3.000 dan struk 200.000 kembali 12.000."
+    ],
+    [
+     "Apakah pengembalian berupa persentase dari harga?",
+     "Bukan. Ini tabel 80 band yang dipublikasikan operator; persentase efektifnya bergerak antara sekitar 5% dan 7,5% tergantung posisi struk di tabel."
+    ],
+    [
+     "Sebaiknya belanja dipecah jadi beberapa struk?",
+     "Hanya antara sekitar 150.000 dan 400.000. Tiga struk 100.000 kembali 21.000 lawan 19.000 untuk satu struk 300.000. Di 500.000 tidak ada bedanya, dan di 750.000 satu struk kembali 3.000 lebih."
+    ],
+    [
+     "Apa saja batasnya?",
+     "Minimum 15.000 per struk, pengembalian langsung hanya di bawah 1.000.000 per struk dan 5.000.000 per perjalanan, dan di bandara pemeriksaan bea cukai begitu pengembalian mencapai 75.000."
+    ],
+    [
+     "Apakah layak belanja lebih untuk mencapai band berikutnya?",
+     "Hanya kalau memang mau belanja barang itu dan pengembalian ekstranya lebih besar dari belanja ekstra — yang terjadi di tebing 75.000 dan 100.000, di mana 1 won lebih kembali 2.000 lebih."
+    ]
+   ],
+   "sources": [
+    [
+     "Global Tax Free — tabel pengembalian yang dipublikasikan (80 band)",
+     "https://www.global-taxfree.com/"
+    ],
+    [
+     "Bea Cukai Korea — pengembalian pajak dan konfirmasi bea cukai",
+     "https://www.customs.go.kr/kcs/main.do"
+    ],
+    [
+     "Layanan Pajak Nasional — pengembalian PPN untuk turis asing",
+     "https://www.nts.go.kr/"
+    ],
+    [
+     "Organisasi Pariwisata Korea — belanja dan pengembalian pajak",
+     "https://english.visitkorea.or.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>Jawaban singkat</h2>\n<p>Pengembalian pajak Korea bukan persentase dari struk Anda. Ini tabel <strong>80 band</strong>, dan tiap band membayar jumlah tetap, jadi garis di antara dua band adalah tempat uang muncul dan hilang.</p>\n<p>Contoh paling jelas: struk <strong>74.999</strong> kembali <strong>3.000</strong>, dan struk <strong>75.000</strong> kembali <strong>5.000</strong>. Satu won lebih, dua ribu lebih kembali. Tebing yang sama ada di <strong>30.000</strong>, <strong>50.000</strong>, dan <strong>100.000</strong>.</p>\n<p>Tabel juga menentukan apakah satu struk besar atau beberapa struk kecil lebih untung: di <strong>300.000</strong> tiga struk 100.000 kembali <strong>21.000</strong> lawan <strong>19.000</strong> untuk satu struk, sedangkan di <strong>750.000</strong> satu struk unggul <strong>3.000</strong>.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='cliffs'>Empat tebing</h2>\n<p>Ini batas di mana pengembalian melompat lebih besar dari belanja tambahan. Masing-masing adalah titik di mana belanja bisa duduk tepat di bawahnya dan kehilangan uang karenanya.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Pengembalian di setiap ambang, tabel publik 80 band, dicek 13 Des 2026</caption>\n<thead><tr><th scope='col' class='num'>Tepat di bawah</th><th scope='col' class='num'>Kembali</th><th scope='col' class='num'>Di garis</th><th scope='col' class='num'>Kembali</th><th scope='col' class='num'>Selisih</th></tr></thead>\n<tbody>\n<tr><td class='num'>29.999</td><td class='num'>1.000</td><td class='num'>30.000</td><td class='num'>2.000</td><td class='num'>+1.000</td></tr>\n<tr><td class='num'>49.999</td><td class='num'>2.000</td><td class='num'>50.000</td><td class='num'>3.000</td><td class='num'>+1.000</td></tr>\n<tr><td class='num'>74.999</td><td class='num'>3.000</td><td class='num'>75.000</td><td class='num'>5.000</td><td class='num'>+2.000</td></tr>\n<tr><td class='num'>99.999</td><td class='num'>5.000</td><td class='num'>100.000</td><td class='num'>7.000</td><td class='num'>+2.000</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Jumlah per struk, termasuk PPN, dari tabel yang dipublikasikan operator. Operator lain mempublikasikan tabelnya sendiri dan bisa berbeda beberapa ribu won untuk total struk yang sama.</p>\n<p>Garis 75.000 punya arti kedua: itu juga titik di mana bandara meminta stempel bea cukai sebelum check-in. Di bawahnya, meja pengembalian setelah pemeriksaan keamanan mengurus dokumennya sendiri.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='size'>Berapa yang benar-benar kembali dari belanja</h2>\n<p>Di sepanjang tabel, pengembalian berkisar sekitar <strong>5%</strong> sampai <strong>7,5%</strong> dari yang Anda bayar. Bukan tarif tetap, jadi belanja lebih besar tidak selalu berarti tarif lebih baik.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>Pengembalian per total struk, dengan tarif efektif, dicek 13 Des 2026</caption>\n<thead><tr><th scope='col' class='num'>Struk</th><th scope='col' class='num'>Kembali</th><th scope='col' class='num'>Efektif</th><th scope='col'>Bacaan</th></tr></thead>\n<tbody>\n<tr><td class='num'>15.000</td><td class='num'>₩1.000</td><td class='num'>6,7%</td><td>minimum yang memenuhi</td></tr>\n<tr><td class='num'>20.000</td><td class='num'>₩1.000</td><td class='num'>5,0%</td><td>tarif terburuk di tabel</td></tr>\n<tr><td class='num'>50.000</td><td class='num'>₩3.000</td><td class='num'>6,0%</td><td></td></tr>\n<tr><td class='num'>100.000</td><td class='num'>₩7.000</td><td class='num'>7,0%</td><td>band kuat pertama</td></tr>\n<tr><td class='num'>200.000</td><td class='num'>₩12.000</td><td class='num'>6,0%</td><td>turun lagi di bawah tarif 100.000</td></tr>\n<tr><td class='num'>300.000</td><td class='num'>₩19.000</td><td class='num'>6,3%</td><td></td></tr>\n<tr><td class='num'>500.000</td><td class='num'>₩35.000</td><td class='num'>7,0%</td><td></td></tr>\n<tr><td class='num'>1.000.000</td><td class='num'>₩75.000</td><td class='num'>7,5%</td><td>band teratas</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Tarif efektif adalah pengembalian dibagi total struk, dibulatkan ke satu desimal. Karena tabelnya bertingkat, tarifnya naik dan turun antar baris alih-alih menanjak stabil.</p>\n<p>Perhatikan baris 200.000: kembali <strong>6,0%</strong>, lebih rendah dari <strong>7,0%</strong> yang dikembalikan struk 100.000. Belanja yang jatuh tepat di atas satu tingkat membayar seluruh tingkat itu, dan itulah sebabnya tebing di bagian sebelumnya lebih penting daripada ukuran belanja.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='split'>Satu struk atau tiga</h2>\n<p>Karena tabelnya per struk, jumlah struk adalah tuas — tetapi hanya di antara total tertentu.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Satu struk lawan beberapa struk kecil yang sama, dicek 13 Des 2026</caption>\n<thead><tr><th scope='col' class='num'>Belanja</th><th scope='col' class='num'>Satu struk</th><th scope='col' class='num'>Dipecah</th><th scope='col' class='num'>Selisih</th></tr></thead>\n<tbody>\n<tr><td class='num'>200.000</td><td class='num'>₩12.000</td><td class='num'>₩14.000 (2 × 100.000)</td><td class='num'>+2.000</td></tr>\n<tr><td class='num'>300.000</td><td class='num'>₩19.000</td><td class='num'>₩21.000 (3 × 100.000)</td><td class='num'>+2.000</td></tr>\n<tr><td class='num'>400.000</td><td class='num'>₩27.000</td><td class='num'>₩28.000 (4 × 100.000)</td><td class='num'>+1.000</td></tr>\n<tr><td class='num'>500.000</td><td class='num'>₩35.000</td><td class='num'>₩35.000 (5 × 100.000)</td><td class='num'>0</td></tr>\n<tr><td class='num'>750.000</td><td class='num'>₩53.000</td><td class='num'>₩50.000 (2 × 375.000)</td><td class='num'>−3.000</td></tr>\n<tr><td class='num'>1.000.000</td><td class='num'>₩75.000</td><td class='num'>₩70.000 (2 × 500.000)</td><td class='num'>−5.000</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Pembagiannya berupa struk sama besar, dibulatkan ke bawah ke 1.000 won, masing-masing di atas minimum 15.000. Dalam praktik toko mungkin menerbitkan satu struk per transaksi, jadi ini alasan untuk membayar dua kali, bukan aturan yang bisa dipaksakan di kasir.</p>\n<p>Jendelanya sempit dan layak diingat: <strong>150.000 sampai 400.000</strong>, dipecah jadi struk sekitar 100.000, kembali 1.000–2.000 lebih. Di atas <strong>500.000</strong> tabel menghargai satu struk besar, karena band atas membayar lebih baik dari band kecil.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='caps'>Batas yang mengalahkan tabel</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Batas pengembalian, dicek 13 Des 2026</caption>\n<thead><tr><th scope='col' class='num'>Batas</th><th scope='col'>Artinya</th></tr></thead>\n<tbody>\n<tr><td class='num'>₩15.000</td><td>struk minimum untuk pengembalian apa pun — di bawah itu tidak ada yang bisa diklaim</td></tr>\n<tr><td class='num'>₩1.000.000</td><td>pengembalian langsung di kasir hanya <em>di bawah</em> ini per struk; tepat 1.000.000 tidak memenuhi</td></tr>\n<tr><td class='num'>₩5.000.000</td><td>total pengembalian langsung per perjalanan, di semua toko</td></tr>\n<tr><td class='num'>₩6.000.000</td><td>batas meja pengembalian kota per struk</td></tr>\n<tr><td class='num'>₩75.000</td><td>pengembalian sebesar ini atau lebih butuh pemeriksaan bea cukai di bandara sebelum keamanan</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Batas pengembalian langsung berlaku untuk pengembalian yang diambil di kasir. Membayar penuh lalu mengklaim di meja kota atau bandara punya batas sendiri, yaitu dua baris berikutnya.</p>\n<p>Belanja tepat <strong>1.000.000</strong> adalah kasus yang canggung: melewati batas langsung karena aturannya «di bawah 1.000.000», jadi Anda membayar penuh, menyimpan dokumen, dan mengklaim di meja atau di bandara.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='worth'>Belanja untuk mencapai garis</h2>\n<p>Tebing hanya berguna kalau Anda sudah dekat dengannya. Di garis 75.000, 1 won lebih kembali 2.000 lebih — tetapi belanja 5.000 lebih untuk mendapat 2.000 kembali adalah kerugian.</p>\n<p>Aturannya sederhana: <strong>pengembalian ekstra harus lebih besar dari belanja ekstra</strong>. Tambahkan barang 1.000 won ke belanja 74.000 dan Anda dapat 2.000; tambahkan barang 6.000 won dan Anda membayar 4.000 bersih untuknya.</p>\n{{CTA}}\n</section>"
   }
  }
 }

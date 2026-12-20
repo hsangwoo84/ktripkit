@@ -1,0 +1,713 @@
+{
+ "slug": "korea-trip-savings-price-rules-2026",
+ "category": "money",
+ "publish": "2026-12-20",
+ "updated": "2026-12-20",
+ "order": 99,
+ "cta": [
+  "tax-refund",
+  "transit-card"
+ ],
+ "langs": {
+  "en": {
+   "short": "Nine numbers that change the bill",
+   "kicker": "K-TripKit Blog · Money & refunds",
+   "h1": "Nine price rules that cut a Korea trip bill: from 1,550 won a ride to 75,000 won back",
+   "lead": "Most of a Korea trip's bill is set by a handful of choices, and each one has a number attached: 1,550 against 1,650 for a ride, 20% off before 06:30, 4,550 for a family of four, 7,000 back on 100,000, 8,250 for 16 minutes faster, and 40% on a taxi after 23:00.",
+   "title": "Nine price rules that cut a Korea trip bill: 1,550 to 75,000 won",
+   "headline": "Where small choices change the won: nine rules, each one number",
+   "description": "T-money 1,550 vs 1,650, 20% off before 06:30, Climate Card 5,000 to 20,000, family fare 4,550, refund from 15,000 to 75,000 on 1M, airport 4,750 vs 13,000, taxi +40% at night. Checked 20 Dec 2026.",
+   "summary": [
+    "Three transport rules decide half the bill: a transit card is 1,550 a ride against 1,650 for a paper ticket (the 3,000 card pays back on the 30th ride), rides before 06:30 are 20% off at 1,240, and one 1,550 fare covers a transfer inside 30 minutes.",
+    "For a group, age fares do more: ages 6–12 pay 550 and 13–18 pay 900, so two adults, a teen and a child ride for 4,550 against 6,200, and under-6s ride free up to three per adult.",
+    "Refunds start at 15,000 per receipt and return 7,000 of 100,000 (7.0%) or 75,000 of 1,000,000 (7.5%); the airport train is 4,750 against 13,000 for 16 minutes faster, and the Seoul taxi meter adds 40% from 23:00 to 02:00."
+   ],
+   "keywords": [
+    "how to save money in korea",
+    "korea travel budget tips",
+    "seoul subway fare discount",
+    "korea tax refund 100000",
+    "korea climate card vs tmoney"
+   ],
+   "cover_alt": "A warm winter watercolor illustration of a snowy Seoul street at dusk: a traveler holding a receipt and a transit card near a yellow taxi, a subway entrance and a steaming street food stall",
+   "figure_alt": "Bar chart of a 5 km ride in Seoul against the subway: subway 1,550, taxi at 15:00 7,400, at 22:30 8,920, at 23:30 10,340",
+   "figure_caption": "A 5 km ride in Seoul by time band, distance component only, against one subway fare (Seoul Metropolitan Government rate table, checked 20 Dec 2026).",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "Subway",
+      "text": "₩1,550",
+      "value": 1550,
+      "note": "one ride"
+     },
+     {
+      "label": "Taxi 15:00",
+      "text": "₩7,400",
+      "value": 7400,
+      "note": "5 km, day"
+     },
+     {
+      "label": "Taxi 22:30",
+      "text": "₩8,920",
+      "value": 8920,
+      "note": "+20% band"
+     },
+     {
+      "label": "Taxi 23:30",
+      "text": "₩10,340",
+      "value": 10340,
+      "note": "+40% band",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "Is T-money cheaper than a single ticket?",
+     "Yes. A card ride is 1,550 won and a single-journey ticket is 1,650. The card costs 3,000, so the 100 won saving pays it back on the 30th ride."
+    ],
+    [
+     "What is the cheapest time to ride the subway?",
+     "Before 06:30, when the card fare drops 20%: 1,240 for an adult, 720 for a teen and 440 for a child."
+    ],
+    [
+     "How much tax refund do I get on 100,000 won?",
+     "7,000 won, which is 7.0%. The minimum qualifying receipt is 15,000 won, and a 1,000,000 receipt returns 75,000 (7.5%)."
+    ],
+    [
+     "Is the airport express worth 8,250 won more?",
+     "It saves 16 minutes (43 against 59): that is 516 won a minute. For four adults the gap is 33,000 won, which is where the all-stop wins."
+    ],
+    [
+     "Do I tip in Korea?",
+     "No. The price already includes 10% VAT — 5,000 won of coffee carries 455 won of VAT — and no tip is expected."
+    ]
+   ],
+   "sources": [
+    [
+     "Seoul Metropolitan Government — subway fares and transfer discounts",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "Seoul Metropolitan Government — public transport fare information",
+     "https://sftc.seoul.go.kr/"
+    ],
+    [
+     "Global Tax Free — published refund table",
+     "https://www.global-taxfree.com/"
+    ],
+    [
+     "Korea Customs Service — tax refund and customs confirmation",
+     "https://www.customs.go.kr/kcs/main.do"
+    ],
+    [
+     "Airport Railroad (AREX) — fares",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer: nine rules, nine numbers</h2>\n<p>A Korea trip bill is mostly a few repeated prices: the subway, a coffee, a convenience-store lunch, a taxi and the tax refund at the end. Each one has a rule that moves it, and most travellers leave two or three of them unused.</p>\n<p>Here are the nine that change the total, in the order you meet them: <strong>1,550</strong> against 1,650 a ride; <strong>20%</strong> off before 06:30; one fare for <strong>30 minutes</strong> of transfer; a <strong>5,000</strong> one-day pass; <strong>550</strong> for a child; <strong>7,000</strong> back on 100,000; <strong>8,250</strong> for 16 minutes; <strong>40%</strong> on a night taxi; and <strong>455</strong> VAT already inside a 5,000-won coffee.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rides'>Rules 1–4: the subway and the card</h2>\n<p><strong>1. Use a transit card, not a paper ticket.</strong> A card ride is <strong>1,550 won</strong> and a single-journey ticket is <strong>1,650</strong> — 100 won more each time. The card costs 3,000, so ten rides save 1,000 and the card pays for itself on the <strong>30th ride</strong>.</p>\n<p><strong>2. Ride before 06:30.</strong> The card fare drops 20% before 06:30: an adult pays <strong>1,240</strong>, a teen 720 and a child 440. Four early rides save 1,240.</p>\n<p><strong>3. Use the transfer window.</strong> One fare covers a transfer inside <strong>30 minutes</strong> from 07:00 to 21:00 and inside <strong>60 minutes</strong> from 21:00 to 07:00, up to four transfers and five rides. Subway to bus counts as one ride: two rides cost 1,550, not 3,100.</p>\n<p><strong>4. Count your taps before buying a Climate Card.</strong> The pass pays from the 4th tap in one day (5,000), the 7th tap on three days (10,000) and the 13th tap on seven days (20,000), plus the 3,000 card. Seven days at three taps a day is 21 taps: 32,550 on T-money against 23,000 for the pass and card — 9,550 saved.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Seoul subway options on one card, checked 20 Dec 2026</caption>\n<thead><tr><th scope='col'>Option</th><th scope='col' class='num'>Price</th><th scope='col'>Pays from</th></tr></thead>\n<tbody>\n<tr><td>Single-journey ticket</td><td class='num'>1,650</td><td>every ride, plus a 500 won deposit</td></tr>\n<tr><td>T-money card ride</td><td class='num'>1,550</td><td>any ride; 3,000 card, break-even 30 rides</td></tr>\n<tr><td>Card before 06:30</td><td class='num'>1,240</td><td>20% off, adult fare</td></tr>\n<tr><td>Climate Card 1 day</td><td class='num'>5,000</td><td>the 4th tap</td></tr>\n<tr><td>Climate Card 3 days</td><td class='num'>10,000</td><td>the 7th tap</td></tr>\n<tr><td>Climate Card 7 days</td><td class='num'>20,000</td><td>the 13th tap</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Seoul fares on a transit card, checked 20 Dec 2026. The Climate Card also costs 3,000 to buy if you do not have one. Single-journey tickets add a 100 won deposit, refunded at the machine on exit.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='family'>Rule 5: age fares for a family</h2>\n<p>Seoul charges by age on a registered transit card: an adult <strong>1,550</strong>, a teen (13–18) <strong>900</strong>, a child (6–12) <strong>550</strong>, and under six rides free — up to three children per adult.</p>\n<p>Two adults, one teen and one child therefore ride for <strong>4,550</strong> instead of 6,200 for four adults: 1,650 less every single ride. With two children of 6–12 the four become <strong>4,200</strong>.</p>\n<p>One caution: the child and teen fares need the card registered with the traveller's date of birth. An adult using a child card is treated as fare evasion.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='refund'>Rule 6: spend 15,000 or more, and land on the right band</h2>\n<p>Tax refunds start at a <strong>15,000 won</strong> receipt. The table is stepped, not flat: <strong>20,000</strong> returns <strong>1,000</strong> (5.0%), <strong>50,000</strong> returns 3,000 (6.0%), <strong>100,000</strong> returns <strong>7,000</strong> (7.0%), <strong>300,000</strong> returns 19,000 (6.3%) and <strong>1,000,000</strong> returns <strong>75,000</strong> (7.5%).</p>\n<p>Because it is per receipt, splitting can pay: 300,000 in one receipt returns 19,000, while three receipts of 100,000 return <strong>21,000</strong>. Above 500,000 the single receipt wins again.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Refund by receipt and the limits, published 80-band table, checked 20 Dec 2026</caption>\n<thead><tr><th scope='col' class='num'>Receipt</th><th scope='col' class='num'>Refund</th><th scope='col' class='num'>Rate</th><th scope='col'>Limit</th></tr></thead>\n<tbody>\n<tr><td class='num'>15,000</td><td class='num'>1,000</td><td class='num'>6.7%</td><td>minimum that qualifies</td></tr>\n<tr><td class='num'>20,000</td><td class='num'>1,000</td><td class='num'>5.0%</td><td>the worst rate in the table</td></tr>\n<tr><td class='num'>50,000</td><td class='num'>3,000</td><td class='num'>6.0%</td><td></td></tr>\n<tr><td class='num'>100,000</td><td class='num'>7,000</td><td class='num'>7.0%</td><td>instant refund under 1,000,000 per receipt</td></tr>\n<tr><td class='num'>300,000</td><td class='num'>19,000</td><td class='num'>6.3%</td><td>three 100,000 receipts return 21,000</td></tr>\n<tr><td class='num'>1,000,000</td><td class='num'>75,000</td><td class='num'>7.5%</td><td>over the instant cap: claim at a desk</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Caps: instant refund only under 1,000,000 per receipt and 5,000,000 per trip; downtown counters up to 6,000,000 per receipt; a customs check at the airport once the refund reaches 75,000.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='airport'>Rule 7: the airport train, and what 8,250 buys</h2>\n<p>The airport all-stop train is <strong>4,750</strong> to Terminal 1 (59 minutes) and 5,350 to Terminal 2; the express is <strong>13,000</strong> and 43 minutes. The gap is <strong>8,250</strong> for <strong>16 minutes</strong>: 516 won a minute.</p>\n<p>For four adults the gap becomes 19,000 against 52,000 — 33,000 won — and the airport bus at 17,000 is neither cheaper than the train nor, from Gangnam and Jamsil, faster. A taxi from Myeongdong is 65,000–75,000, or <strong>16,250–18,750</strong> a head for four.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>Rule 8: the taxi meter by time of day</h2>\n<p>A Seoul taxi starts at <strong>4,800 won for 1.6 km</strong>, then charges 100 won per 131 m and 100 won per 30 seconds in slow traffic. A 5 km ride is <strong>7,400</strong> by day, 8,920 in the 20% bands, and <strong>10,340</strong> between 23:00 and 02:00, when the meter switches to the 40% night rate.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Seoul taxi, 5 km on the published meter (distance only, no waiting time), checked 20 Dec 2026</caption>\n<thead><tr><th scope='col' class='num'>Time</th><th scope='col' class='num'>Fare</th><th scope='col'>Band</th></tr></thead>\n<tbody>\n<tr><td class='num'>15:00</td><td class='num'>7,400</td><td>none</td></tr>\n<tr><td class='num'>22:30</td><td class='num'>8,920</td><td>+20% (22:00–23:00, 02:00–04:00)</td></tr>\n<tr><td class='num'>23:30</td><td class='num'>10,340</td><td>+40% (23:00–02:00)</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Distance component only; waiting time adds 100 won per 30 seconds and trips outside Seoul add 20% (capped at 60% together with the night rate).</p>\n{{FIGURE}}\n<p>At midnight a 5 km taxi is about six and a half subway rides (10,340 against 1,550), but split two ways it is 5,170 each — close enough that the door-to-door time wins when the trains have stopped.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='till'>Rule 9: the till — no tip, and the VAT is already in</h2>\n<p>There is no tipping in Korea, and the price on the menu includes 10% VAT: divide by 11 to see the tax. A <strong>5,000</strong> coffee carries <strong>455</strong> of VAT, a <strong>6,500</strong> convenience-store lunch 591, and 10,000 won 909. On a 100,000 receipt the VAT is 9,091, and the 7,000 refund is 77% of it.</p>\n<p>The exception is a service charge printed on the bill at hotels and some upscale restaurants — usually 10%, added on top, not a tip you choose.</p>\n{{CTA}}\n</section>"
+  },
+  "ko": {
+   "short": "계산서를 바꾸는 9개 숫자",
+   "kicker": "K-TripKit 블로그 · 결제·환급",
+   "h1": "한국 여행 경비를 줄이는 9개 가격 규칙: 1,550원 한 번부터 75,000원 환급까지",
+   "lead": "한국 여행 경비는 몇 가지 선택으로 거의 정해지고, 각 선택에는 숫자가 붙어 있습니다. 한 번 1,550원 대 1,650원, 06:30 이전 20% 할인, 네 식구 4,550원, 10만 원에 7,000원 환급, 16분 아끼는 8,250원, 23시 이후 택시 40%.",
+   "title": "한국 여행 경비를 줄이는 9개 숫자: 1,550원부터 75,000원까지",
+   "headline": "작은 선택이 원을 바꾸는 곳: 규칙 아홉, 숫자 아홉",
+   "description": "T-money 1,550 대 1회권 1,650, 06:30 이전 20% 할인 1,240, 기후동행카드 5,000~20,000, 가족 4,550, 환급 15,000부터 100만 원에 75,000, 공항 4,750 대 13,000, 심야 택시 +40%. 2026-12-20 확인.",
+   "summary": [
+    "교통 규칙 셋이 경비의 절반을 정한다. 교통카드는 1회 1,550원으로 종이 승차권 1,650원보다 100원 싸고(카드 3,000원은 30회째에 본전), 06:30 이전에는 20% 할인된 1,240원이며, 한 번 1,550원으로 30분 안의 환승까지 탄다.",
+    "여럿이면 나이 요금이 더 크다. 6~12세 550원, 13~18세 900원이라 어른 둘·청소년 하나·어린이 하나가 6,200원 대신 4,550원이다. 6세 미만은 어른 한 명당 세 명까지 무료.",
+    "환급은 영수증 15,000원부터 시작해 10만 원에 7,000원(7.0%), 100만 원에 75,000원(7.5%)이다. 공항철도는 4,750원, 16분 빠른 직통은 13,000원이고, 서울 택시는 23:00~02:00에 40%가 붙는다."
+   ],
+   "keywords": [
+    "한국 여행 경비 절약",
+    "서울 지하철 할인",
+    "한국 세금환급 10만원",
+    "기후동행카드 티머니",
+    "서울 택시 심야 할증"
+   ],
+   "cover_alt": "눈 내리는 서울 거리를 그린 따뜻한 겨울 수채화. 영수증과 교통카드를 든 여행자가 노란 택시, 지하철 입구, 김이 나는 길거리 음식 노점 옆에 서 있다",
+   "figure_alt": "서울 5km 요금 비교 막대 차트: 지하철 1,550, 택시 15:00 7,400, 22:30 8,920, 23:30 10,340",
+   "figure_caption": "서울 5km 택시 요금(거리 요금만)을 시간대별로, 지하철 한 번 요금과 비교(서울시 요금표, 2026-12-20 확인).",
+   "figure": {
+    "unit": "원",
+    "bars": [
+     {
+      "label": "지하철",
+      "text": "₩1,550",
+      "value": 1550,
+      "note": "한 번"
+     },
+     {
+      "label": "택시 15:00",
+      "text": "₩7,400",
+      "value": 7400,
+      "note": "5km, 낮"
+     },
+     {
+      "label": "택시 22:30",
+      "text": "₩8,920",
+      "value": 8920,
+      "note": "+20% 구간"
+     },
+     {
+      "label": "택시 23:30",
+      "text": "₩10,340",
+      "value": 10340,
+      "note": "+40% 구간",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "T-money가 1회권보다 싼가요?",
+     "네. 교통카드는 1,550원, 1회용 승차권은 1,650원입니다. 카드 값이 3,000원이라 매번 아끼는 100원이 30회째에 본전을 채웁니다."
+    ],
+    [
+     "지하철이 가장 싼 시간은 언제인가요?",
+     "06:30 이전입니다. 카드 요금이 20% 내려 어른 1,240원, 청소년 720원, 어린이 440원입니다."
+    ],
+    [
+     "10만 원 영수증으로 환급을 얼마 받나요?",
+     "7,000원, 7.0%입니다. 최저 영수증은 15,000원이고, 100만 원 영수증은 75,000원(7.5%)입니다."
+    ],
+    [
+     "공항철도 직통열차가 8,250원 더 낼 값이 있나요?",
+     "16분(43 대 59분)을 아깝니다. 1분당 516원입니다. 어른 넷이면 차이가 33,000원이라 일반열차가 이깁니다."
+    ],
+    [
+     "한국에서 팁을 주나요?",
+     "아니요. 가격에 이미 부가세 10%가 포함돼 있습니다(커피 5,000원에 부가세 455원). 팁은 기대하지 않습니다."
+    ]
+   ],
+   "sources": [
+    [
+     "서울특별시 — 지하철 요금과 환승 할인",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "서울특별시 — 대중교통 요금 정보",
+     "https://sftc.seoul.go.kr/"
+    ],
+    [
+     "Global Tax Free — 공표 환급표",
+     "https://www.global-taxfree.com/"
+    ],
+    [
+     "관세청 — 세금환급과 세관 확인",
+     "https://www.customs.go.kr/kcs/main.do"
+    ],
+    [
+     "공항철도(AREX) — 운임",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>결론: 규칙 아홉, 숫자 아홉</h2>\n<p>한국 여행 경비는 몇 번 반복되는 가격, 곧 지하철·커피·편의점 점심·택시·마지막 세금환급으로 거의 정해집니다. 각각에 값을 바꾸는 규칙이 하나씩 있고, 여행자는 대개 그중 두세 개를 쓰지 않고 지나갑니다.</p>\n<p>마주치는 순서대로 총액을 바꾸는 아홉 가지입니다: 한 번 <strong>1,550</strong> 대 1,650원, 06:30 이전 <strong>20%</strong> 할인, <strong>30분</strong> 환승 한 요금, <strong>5,000</strong>원 1일권, 어린이 <strong>550</strong>원, 10만 원에 <strong>7,000</strong>원 환급, 16분에 <strong>8,250</strong>원, 심야 택시 <strong>40%</strong>, 그리고 5,000원 커피 안에 이미 든 부가세 <strong>455</strong>원.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rides'>규칙 1~4: 지하철과 교통카드</h2>\n<p><strong>1. 종이 승차권 대신 교통카드를 쓰세요.</strong> 카드 요금은 <strong>1,550원</strong>, 1회용 승차권은 <strong>1,650원</strong>으로 매번 100원 차이입니다. 카드가 3,000원이라 열 번 타면 1,000원을 아끼고, <strong>30회째</strong>에 본전을 채웁니다.</p>\n<p><strong>2. 06:30 이전에 타세요.</strong> 06:30 전에는 카드 요금이 20% 내려 어른 <strong>1,240원</strong>, 청소년 720원, 어린이 440원입니다. 어른이 네 번 일찍 타면 1,240원을 아낍니다.</p>\n<p><strong>3. 환승 시간을 쓰세요.</strong> 한 요금으로 07:00~21:00에는 <strong>30분</strong>, 21:00~07:00에는 <strong>60분</strong> 안의 환승을 탑니다. 환승 4회·승차 5회까지이고, 지하철에서 버스로 갈아타는 것도 한 번입니다. 두 번 타도 3,100원이 아니라 1,550원입니다.</p>\n<p><strong>4. 기후동행카드 전에 탑승 횟수를 세세요.</strong> 1일권 5,000원은 4회째, 3일권 10,000원은 7회째, 7일권 20,000원은 13회째부터 이득입니다(카드 3,000원 별도). 7일 동안 하루 세 번이면 21회다. T-money 32,550원 대 카드·권 합계 23,000원으로 <strong>9,550원</strong>을 아낍니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>서울 지하철 선택지(교통카드 기준), 2026-12-20 확인</caption>\n<thead><tr><th scope='col'>선택지</th><th scope='col' class='num'>요금</th><th scope='col'>이득 시작</th></tr></thead>\n<tbody>\n<tr><td>1회용 승차권</td><td class='num'>1,650</td><td>매번, 보증금 500원 별도</td></tr>\n<tr><td>T-money 카드</td><td class='num'>1,550</td><td>매번, 카드 3,000원·30회 본전</td></tr>\n<tr><td>06:30 이전 카드</td><td class='num'>1,240</td><td>20% 할인, 어른 요금</td></tr>\n<tr><td>기후동행카드 1일</td><td class='num'>5,000</td><td>4회째 탑승</td></tr>\n<tr><td>기후동행카드 3일</td><td class='num'>10,000</td><td>7회째 탑승</td></tr>\n<tr><td>기후동행카드 7일</td><td class='num'>20,000</td><td>13회째 탑승</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>교통카드 기준 서울 요금, 2026-12-20 확인. 기후동행카드도 카드가 없으면 3,000원입니다. 1회용 승차권은 100원 보증금이 붙고 나갈 때 발매기에서 돌려받습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='family'>규칙 5: 가족의 나이 요금</h2>\n<p>서울은 등록한 교통카드에서 나이로 요금을 받습니다. 어른 <strong>1,550</strong>원, 청소년(13~18세) <strong>900</strong>원, 어린이(6~12세) <strong>550</strong>원, 6세 미만은 무료이고 어른 한 명당 세 명까지입니다.</p>\n<p>그래서 어른 둘·청소년 하나·어린이 하나는 어른 넷 6,200원 대신 <strong>4,550원</strong>으로, 한 번 탈 때마다 1,650원을 아낍니다. 6~12세 둘이면 <strong>4,200원</strong>입니다.</p>\n<p>주의할 점은 어린이·청소년 요금에 카드에 생년월일을 등록해야 한다는 것입니다. 어른이 어린이 카드를 쓰면 부정승차로 처리됩니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='refund'>규칙 6: 15,000원 이상 쓰고, 맞는 구간에 넣기</h2>\n<p>세금환급은 <strong>15,000원</strong> 영수증부터 시작합니다. 표는 비율이 아니라 구간제입니다. <strong>20,000</strong>원은 <strong>1,000</strong>원(5.0%), 50,000원은 3,000원(6.0%), <strong>100,000</strong>원은 <strong>7,000</strong>원(7.0%), 300,000원은 19,000원(6.3%), <strong>1,000,000</strong>원은 <strong>75,000</strong>원(7.5%)입니다.</p>\n<p>영수증 단위라 쪼개면 유리할 때가 있습니다. 300,000원을 한 장에 담으면 19,000원이지만, 100,000원짜리 세 장이면 <strong>21,000원</strong>입니다. 500,000원을 넘으면 다시 한 장이 유리합니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>영수증별 환급과 한도(공표 80구간 표), 2026-12-20 확인</caption>\n<thead><tr><th scope='col' class='num'>영수증</th><th scope='col' class='num'>환급</th><th scope='col' class='num'>비율</th><th scope='col'>한도</th></tr></thead>\n<tbody>\n<tr><td class='num'>15,000</td><td class='num'>1,000</td><td class='num'>6.7%</td><td>최저 영수증</td></tr>\n<tr><td class='num'>20,000</td><td class='num'>1,000</td><td class='num'>5.0%</td><td>표에서 가장 낮은 비율</td></tr>\n<tr><td class='num'>50,000</td><td class='num'>3,000</td><td class='num'>6.0%</td><td></td></tr>\n<tr><td class='num'>100,000</td><td class='num'>7,000</td><td class='num'>7.0%</td><td>즉시환급은 건당 1,000,000원 미만</td></tr>\n<tr><td class='num'>300,000</td><td class='num'>19,000</td><td class='num'>6.3%</td><td>100,000원 세 장이면 21,000원</td></tr>\n<tr><td class='num'>1,000,000</td><td class='num'>75,000</td><td class='num'>7.5%</td><td>즉시 한도 초과: 환급 창구에서</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>한도: 즉시환급은 건당 1,000,000원 미만·여행당 5,000,000원, 시내 환급 창구는 건당 6,000,000원, 공항에서는 환급액이 75,000원 이상이면 세관 확인.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='airport'>규칙 7: 공항철도, 8,250원이 사는 것</h2>\n<p>공항철도 일반열차는 제1터미널 <strong>4,750원</strong>(59분), 제2터미널 5,350원이고, 직통열차는 <strong>13,000원</strong>·43분입니다. 차이는 <strong>8,250원</strong>으로 <strong>16분</strong>, 1분당 516원입니다.</p>\n<p>어른 넷이면 19,000원 대 52,000원으로 33,000원 차이이고, 공항버스 17,000원은 열차보다 싸지도, 강남·잠실에서는 더 빠르지도 않습니다. 명동에서 택시는 65,000~75,000원, 넷이 나누면 1인 <strong>16,250~18,750원</strong>입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>규칙 8: 시간대별 택시 미터기</h2>\n<p>서울 택시는 <strong>1.6km에 4,800원</strong>으로 시작해 131m당 100원, 정체 시 30초당 100원입니다. 5km 요금은 낮 <strong>7,400</strong>원, 20% 구간 8,920원, 23:00~02:00에는 40% 심야 요금으로 바뀌어 <strong>10,340</strong>원입니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>서울 택시 5km(공표 미터기, 거리 요금만, 대기 없음), 2026-12-20 확인</caption>\n<thead><tr><th scope='col' class='num'>시각</th><th scope='col' class='num'>요금</th><th scope='col'>구간</th></tr></thead>\n<tbody>\n<tr><td class='num'>15:00</td><td class='num'>7,400</td><td>없음</td></tr>\n<tr><td class='num'>22:30</td><td class='num'>8,920</td><td>+20% (22:00~23:00, 02:00~04:00)</td></tr>\n<tr><td class='num'>23:30</td><td class='num'>10,340</td><td>+40% (23:00~02:00)</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>거리 요금만 반영했습니다. 대기 시 30초당 100원이 붙고, 서울 밖으로 나가면 20%가 더해지며 심야 할증과 합쳐 최대 60%입니다.</p>\n{{FIGURE}}\n<p>자정의 5km 택시는 지하철 여섯 번 반(10,340 대 1,550)이지만, 둘이 나누면 5,170원씩이라 열차가 끊긴 뒤에는 문 앞까지의 시간이 이깁니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='till'>규칙 9: 계산대 — 팁은 없고 부가세는 이미 안에 있다</h2>\n<p>한국에는 팁이 없고, 메뉴판 가격에 부가세 10%가 포함돼 있습니다. 11로 나누면 세금이 보입니다. <strong>5,000</strong>원 커피에 부가세 <strong>455</strong>원, <strong>6,500</strong>원 편의점 점심에 591원, 10,000원에 909원입니다. 100,000원 영수증의 부가세는 9,091원이고, 환급 7,000원은 그 77%입니다.</p>\n<p>예외는 호텔과 일부 고급 식당의 계산서에 찍히는 봉사료입니다. 보통 10%가 위에 더해지며, 손님이 고르는 팁이 아닙니다.</p>\n{{CTA}}\n</section>"
+  },
+  "ja": {
+   "short": "請求を変える9つの数字",
+   "kicker": "K-TripKitブログ · 支払い・免税",
+   "h1": "韓国旅行の出費を抑える9つの価格ルール：1回1,550ウォンから75,000ウォンの還付まで",
+   "lead": "韓国旅行の出費はいくつかの選択でほぼ決まり、それぞれに数字が付いています。1回1,550ウォン対1,650ウォン、06:30前は20%引き、4人家族4,550ウォン、10万ウォンで7,000ウォン還付、16分を買う8,250ウォン、23時以降のタクシー40%。",
+   "title": "韓国旅行の出費を抑える9つの数字：1,550から75,000ウォン",
+   "headline": "小さな選択がウォンを変える場所：ルール9つ、数字9つ",
+   "description": "T-money 1,550対1回券1,650、06:30前20%引き1,240、気候同行カード5,000〜20,000、家族4,550、還付15,000から100万で75,000、空港4,750対13,000、深夜タクシー+40%。2026年12月20日確認。",
+   "summary": [
+    "交通のルール3つで出費の半分が決まる。交通カードは1回1,550ウォンで紙の乗車券1,650ウォンより100ウォン安く（3,000ウォンのカードは30回目で元が取れる）、06:30前は20%引きの1,240ウォン、1回の1,550ウォンで30分以内の乗り換えまで乗れる。",
+    "人数が増えると年齢運賃の差が大きい。6〜12歳550ウォン、13〜18歳900ウォンなので、大人2人・青少年1人・子ども1人は6,200ウォンではなく4,550ウォン。6歳未満は大人1人につき3人まで無料。",
+    "還付はレシート15,000ウォンから始まり、10万ウォンで7,000ウォン（7.0%）、100万ウォンで75,000ウォン（7.5%）。空港鉄道は4,750ウォン、16分速い直通は13,000ウォンで、ソウルのタクシーは23:00〜02:00に40%上がる。"
+   ],
+   "keywords": [
+    "韓国旅行 節約",
+    "ソウル 地下鉄 割引",
+    "韓国 免税還付 10万ウォン",
+    "気候同行カード T-money",
+    "ソウル タクシー 深夜割増"
+   ],
+   "cover_alt": "雪の降るソウルの通りを描いた温かい冬の水彩画。レシートと交通カードを持つ旅行者が、黄色いタクシー、地下鉄の入口、湯気の立つ屋台のそばに立っている",
+   "figure_alt": "ソウル5kmの料金比較の棒グラフ：地下鉄1,550、タクシー15:00 7,400、22:30 8,920、23:30 10,340",
+   "figure_caption": "ソウルのタクシー5km料金（距離運賃のみ）を時間帯別に、地下鉄1回の運賃と比較（ソウル市の料金表、2026年12月20日確認）。",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "地下鉄",
+      "text": "₩1,550",
+      "value": 1550,
+      "note": "1回"
+     },
+     {
+      "label": "タクシー15:00",
+      "text": "₩7,400",
+      "value": 7400,
+      "note": "5km、昼"
+     },
+     {
+      "label": "タクシー22:30",
+      "text": "₩8,920",
+      "value": 8920,
+      "note": "+20%帯"
+     },
+     {
+      "label": "タクシー23:30",
+      "text": "₩10,340",
+      "value": 10340,
+      "note": "+40%帯",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "T-moneyは1回券より安いですか？",
+     "はい。カードは1,550ウォン、1回用乗車券は1,650ウォンです。カード代3,000ウォンは、毎回の100ウォンで30回目に元が取れます。"
+    ],
+    [
+     "地下鉄が一番安い時間はいつですか？",
+     "06:30前です。カード運賃が20%下がり、大人1,240ウォン、青少年720ウォン、子ども440ウォンになります。"
+    ],
+    [
+     "10万ウォンのレシートで還付はいくらですか？",
+     "7,000ウォン、7.0%です。最低レシートは15,000ウォンで、100万ウォンのレシートは75,000ウォン（7.5%）です。"
+    ],
+    [
+     "空港鉄道の直通列車は8,250ウォン払う価値がありますか？",
+     "16分（43対59分）を買います。1分516ウォンです。大人4人なら差は33,000ウォンで、普通列車が勝ちます。"
+    ],
+    [
+     "韓国でチップを払いますか？",
+     "いいえ。価格にすでに付加価値税10%が含まれています（コーヒー5,000ウォンに税455ウォン）。チップは期待されていません。"
+    ]
+   ],
+   "sources": [
+    [
+     "ソウル特別市 — 地下鉄運賃と乗り換え割引",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "ソウル特別市 — 公共交通の料金情報",
+     "https://sftc.seoul.go.kr/"
+    ],
+    [
+     "Global Tax Free — 公表還付表",
+     "https://www.global-taxfree.com/"
+    ],
+    [
+     "韓国関税庁 — 税還付と税関確認",
+     "https://www.customs.go.kr/kcs/main.do"
+    ],
+    [
+     "空港鉄道（AREX）— 運賃",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論：ルール9つ、数字9つ</h2>\n<p>韓国旅行の出費は、何度も繰り返す価格——地下鉄、コーヒー、コンビニの昼食、タクシー、最後の税還付——でほぼ決まります。それぞれに金額を動かすルールが1つあり、旅行者はたいていそのうち2〜3を使わずに通り過ぎます。</p>\n<p>出会う順に、合計を変える9つです：1回<strong>1,550</strong>対1,650ウォン、06:30前<strong>20%</strong>引き、<strong>30分</strong>の乗り換えが1運賃、<strong>5,000</strong>ウォンの1日券、子どもの<strong>550</strong>ウォン、10万ウォンで<strong>7,000</strong>ウォン還付、16分に<strong>8,250</strong>ウォン、深夜タクシー<strong>40%</strong>、そして5,000ウォンのコーヒーにすでに含まれる付加価値税<strong>455</strong>ウォン。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rides'>ルール1〜4：地下鉄と交通カード</h2>\n<p><strong>1. 紙の乗車券ではなく交通カードを。</strong>カード運賃は<strong>1,550ウォン</strong>、1回用乗車券は<strong>1,650ウォン</strong>で毎回100ウォン差です。カードは3,000ウォンなので、10回で1,000ウォンを節約し、<strong>30回目</strong>に元が取れます。</p>\n<p><strong>2. 06:30前に乗る。</strong>06:30前はカード運賃が20%下がり、大人<strong>1,240ウォン</strong>、青少年720ウォン、子ども440ウォンです。大人が4回早く乗れば1,240ウォンの節約です。</p>\n<p><strong>3. 乗り換え時間を使う。</strong>1運賃で07:00〜21:00は<strong>30分</strong>、21:00〜07:00は<strong>60分</strong>以内の乗り換えができます。乗り換え4回・乗車5回までで、地下鉄からバスへの乗り換えも1回です。2回乗っても3,100ウォンではなく1,550ウォンです。</p>\n<p><strong>4. 気候同行カードの前に乗る回数を数える。</strong>1日券5,000ウォンは4回目、3日券10,000ウォンは7回目、7日券20,000ウォンは13回目から得です（カード3,000ウォン別）。7日で1日3回なら21回。T-money 32,550ウォン対カード・券23,000ウォンで<strong>9,550ウォン</strong>の節約です。</p>\n<div class='table-wrap'><table class='data'>\n<caption>ソウル地下鉄の選択肢（交通カード基準）、2026年12月20日確認</caption>\n<thead><tr><th scope='col'>選択肢</th><th scope='col' class='num'>料金</th><th scope='col'>得になる回</th></tr></thead>\n<tbody>\n<tr><td>1回用乗車券</td><td class='num'>1,650</td><td>毎回、預り金500ウォン別</td></tr>\n<tr><td>T-moneyカード</td><td class='num'>1,550</td><td>毎回、カード3,000・30回で元取り</td></tr>\n<tr><td>06:30前カード</td><td class='num'>1,240</td><td>20%引き、大人運賃</td></tr>\n<tr><td>気候同行カード1日</td><td class='num'>5,000</td><td>4回目の乗車</td></tr>\n<tr><td>気候同行カード3日</td><td class='num'>10,000</td><td>7回目の乗車</td></tr>\n<tr><td>気候同行カード7日</td><td class='num'>20,000</td><td>13回目の乗車</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>交通カード基準のソウルの運賃、2026年12月20日確認。気候同行カードも持っていなければ3,000ウォンです。1回用乗車券は100ウォンの預り金が付き、出るときに券売機で戻ります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='family'>ルール5：家族の年齢運賃</h2>\n<p>ソウルは登録した交通カードで年齢別に運賃を取ります。大人<strong>1,550</strong>ウォン、青少年（13〜18歳）<strong>900</strong>ウォン、子ども（6〜12歳）<strong>550</strong>ウォン、6歳未満は無料で大人1人につき3人までです。</p>\n<p>だから大人2人・青少年1人・子ども1人は大人4人の6,200ウォンではなく<strong>4,550ウォン</strong>で、1回乗るたびに1,650ウォン得です。6〜12歳が2人なら<strong>4,200ウォン</strong>です。</p>\n<p>注意点は、子ども・青少年運賃にはカードへの生年月日登録が必要なことです。大人が子どものカードを使うと不正乗車として扱われます。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='refund'>ルール6：15,000ウォン以上使い、正しい帯に入れる</h2>\n<p>税還付は<strong>15,000ウォン</strong>のレシートから始まります。表は割合ではなく段階制です。<strong>20,000</strong>ウォンは<strong>1,000</strong>ウォン（5.0%）、50,000ウォンは3,000ウォン（6.0%）、<strong>100,000</strong>ウォンは<strong>7,000</strong>ウォン（7.0%）、300,000ウォンは19,000ウォン（6.3%）、<strong>1,000,000</strong>ウォンは<strong>75,000</strong>ウォン（7.5%）です。</p>\n<p>レシート単位なので、分けると得な場合があります。300,000ウォンを1枚にすると19,000ウォンですが、100,000ウォン3枚なら<strong>21,000ウォン</strong>です。500,000ウォンを超えるとまた1枚が得になります。</p>\n<div class='table-wrap'><table class='data'>\n<caption>レシート別の還付と上限（公表80段階の表）、2026年12月20日確認</caption>\n<thead><tr><th scope='col' class='num'>レシート</th><th scope='col' class='num'>還付</th><th scope='col' class='num'>率</th><th scope='col'>上限</th></tr></thead>\n<tbody>\n<tr><td class='num'>15,000</td><td class='num'>1,000</td><td class='num'>6.7%</td><td>最低のレシート</td></tr>\n<tr><td class='num'>20,000</td><td class='num'>1,000</td><td class='num'>5.0%</td><td>表で最も低い率</td></tr>\n<tr><td class='num'>50,000</td><td class='num'>3,000</td><td class='num'>6.0%</td><td></td></tr>\n<tr><td class='num'>100,000</td><td class='num'>7,000</td><td class='num'>7.0%</td><td>即時還付は1枚1,000,000未満</td></tr>\n<tr><td class='num'>300,000</td><td class='num'>19,000</td><td class='num'>6.3%</td><td>100,000を3枚なら21,000</td></tr>\n<tr><td class='num'>1,000,000</td><td class='num'>75,000</td><td class='num'>7.5%</td><td>即時上限超え：窓口で申請</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>上限：即時還付は1枚1,000,000未満・旅行あたり5,000,000、市内還付窓口は1枚6,000,000、空港では還付が75,000以上で税関確認。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='airport'>ルール7：空港鉄道、8,250ウォンで買うもの</h2>\n<p>空港鉄道の普通列車は第1ターミナル<strong>4,750ウォン</strong>（59分）、第2ターミナル5,350ウォン、直通列車は<strong>13,000ウォン</strong>・43分です。差は<strong>8,250ウォン</strong>で<strong>16分</strong>、1分516ウォンです。</p>\n<p>大人4人なら19,000ウォン対52,000ウォンで33,000ウォン差。空港バス17,000ウォンは列車より安くもなく、江南・蚕室からは速くもありません。明洞からのタクシーは65,000〜75,000ウォン、4人で割ると1人<strong>16,250〜18,750ウォン</strong>です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>ルール8：時間帯別のタクシーメーター</h2>\n<p>ソウルのタクシーは<strong>1.6kmで4,800ウォン</strong>から始まり、131mごとに100ウォン、渋滞時は30秒ごとに100ウォンです。5kmは昼<strong>7,400</strong>ウォン、20%帯8,920ウォン、23:00〜02:00は40%の深夜料金に切り替わって<strong>10,340</strong>ウォンです。</p>\n<div class='table-wrap'><table class='data'>\n<caption>ソウルのタクシー5km（公表メーター、距離運賃のみ、待ち時間なし）、2026年12月20日確認</caption>\n<thead><tr><th scope='col' class='num'>時刻</th><th scope='col' class='num'>料金</th><th scope='col'>帯</th></tr></thead>\n<tbody>\n<tr><td class='num'>15:00</td><td class='num'>7,400</td><td>なし</td></tr>\n<tr><td class='num'>22:30</td><td class='num'>8,920</td><td>+20%（22:00〜23:00、02:00〜04:00）</td></tr>\n<tr><td class='num'>23:30</td><td class='num'>10,340</td><td>+40%（23:00〜02:00）</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>距離運賃のみ。待ち時間は30秒ごとに100ウォン、ソウル外へ出ると20%が加わり、深夜割増と合わせて最大60%です。</p>\n{{FIGURE}}\n<p>深夜0時の5kmタクシーは地下鉄6回半（10,340対1,550）ですが、2人で割れば5,170ウォンずつ。電車が止まった後はドア・トゥ・ドアの時間が勝ちます。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='till'>ルール9：レジ——チップはなく、付加価値税はもう中にある</h2>\n<p>韓国にチップはなく、メニューの価格には付加価値税10%が含まれています。11で割ると税が見えます。<strong>5,000</strong>ウォンのコーヒーに税<strong>455</strong>ウォン、<strong>6,500</strong>ウォンのコンビニ昼食に591ウォン、10,000ウォンに909ウォンです。100,000ウォンのレシートの税は9,091ウォンで、還付7,000ウォンはその77%です。</p>\n<p>例外はホテルや一部の高級レストランの伝票に印字されるサービス料です。ふつう10%が上に加わり、客が選ぶチップではありません。</p>\n{{CTA}}\n</section>"
+  },
+  "zh-tw": {
+   "short": "改變帳單的九個數字",
+   "kicker": "K-TripKit 部落格 · 付款・退稅",
+   "h1": "省下韓國旅費的九條價格規則：從一趟 1,550 韓元到退稅 75,000 韓元",
+   "lead": "韓國旅行的花費多半由幾個選擇決定，每個選擇都有一個數字：一趟 1,550 對 1,650 韓元、06:30 前 20% 折扣、一家四口 4,550、10 萬退 7,000、多花 8,250 省 16 分鐘、23 點後計程車加 40%。",
+   "title": "省下韓國旅費的九條規則：從 1,550 到 75,000 韓元",
+   "headline": "小選擇改變韓元的地方：九條規則、九個數字",
+   "description": "T-money 1,550 對單程票 1,650，06:30 前 20% 折 1,240，氣候同行卡 5,000～20,000，家庭 4,550，退稅 15,000 起、100 萬退 75,000，機場 4,750 對 13,000，夜間計程車 +40%。2026-12-20 確認。",
+   "summary": [
+    "三條交通規則決定一半帳單：交通卡一趟 1,550 韓元，比紙本單程票 1,650 便宜（3,000 韓元的卡第 30 趟回本）；06:30 前打 8 折為 1,240；一趟 1,550 的票價涵蓋 30 分鐘內轉乘。",
+    "人多時年齡票價差距更大：6～12 歲 550 韓元、13～18 歲 900 韓元，所以兩個大人加一個青少年、一個小孩是 4,550 而不是 6,200；未滿 6 歲免費，每位大人最多帶三名。",
+    "退稅從每張收據 15,000 韓元起，10 萬退 7,000（7.0%）、100 萬退 75,000（7.5%）；機場列車 4,750，快 16 分鐘的直達車 13,000，首爾計程車 23:00 至 02:00 加 40%。"
+   ],
+   "keywords": [
+    "韓國旅遊 省錢",
+    "首爾地鐵 折扣",
+    "韓國退稅 10萬",
+    "氣候同行卡 T-money",
+    "首爾計程車 夜間加成"
+   ],
+   "cover_alt": "下雪的韓國街道冬日光水彩插畫：拿著收據與交通卡的旅行者站在黃色計程車、地鐵入口和冒著熱氣的小吃攤旁",
+   "figure_alt": "首爾 5 公里乘車與地鐵的比較長條圖：地鐵 1,550、計程車 15:00 7,400、22:30 8,920、23:30 10,340",
+   "figure_caption": "首爾 5 公里計程車費（僅計距離）依時段，與一趟地鐵票價比較（首爾市費率表，2026-12-20 確認）。",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "地鐵",
+      "text": "₩1,550",
+      "value": 1550,
+      "note": "一趟"
+     },
+     {
+      "label": "計程車 15:00",
+      "text": "₩7,400",
+      "value": 7400,
+      "note": "5 公里、白天"
+     },
+     {
+      "label": "計程車 22:30",
+      "text": "₩8,920",
+      "value": 8920,
+      "note": "+20% 時段"
+     },
+     {
+      "label": "計程車 23:30",
+      "text": "₩10,340",
+      "value": 10340,
+      "note": "+40% 時段",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "T-money 比單程票便宜嗎？",
+     "是。刷卡的車資 1,550 韓元，單程票 1,650 韓元。卡片 3,000 韓元，每趟省 100，第 30 趟就回本。"
+    ],
+    [
+     "地鐵什麼時段最便宜？",
+     "06:30 之前，刷卡車資打 8 折：大人 1,240、青少年 720、小孩 440 韓元。"
+    ],
+    [
+     "10 萬韓元的收據能退多少？",
+     "7,000 韓元，即 7.0%。最低收據是 15,000 韓元，100 萬韓元收據退 75,000（7.5%）。"
+    ],
+    [
+     "機場直達車多花 8,250 韓元值得嗎？",
+     "它省下 16 分鐘（43 對 59），等於每分鐘 516 韓元。四位成人差 33,000 韓元，那時普通列車勝出。"
+    ],
+    [
+     "在韓國要給小費嗎？",
+     "不用。價格已含 10% 增值稅（5,000 韓元的咖啡含稅 455 韓元），不會期待小費。"
+    ]
+   ],
+   "sources": [
+    [
+     "首爾特別市 — 地鐵票價與轉乘折扣",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "首爾特別市 — 大眾運輸票價資訊",
+     "https://sftc.seoul.go.kr/"
+    ],
+    [
+     "Global Tax Free — 公告退稅表",
+     "https://www.global-taxfree.com/"
+    ],
+    [
+     "韓國關稅廳 — 退稅與海關確認",
+     "https://www.customs.go.kr/kcs/main.do"
+    ],
+    [
+     "空港鐵道（AREX）— 票價",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論：九條規則、九個數字</h2>\n<p>韓國旅行的帳單主要是幾個重複出現的價格：地鐵、咖啡、便利商店午餐、計程車，以及最後的退稅。每一個都有一條改變它的規則，而多數旅客會漏掉其中兩三條。</p>\n<p>依你遇到它們的順序，改變總額的九條如下：一趟 <strong>1,550</strong> 對 1,650、06:30 前打 <strong>20%</strong> 折、<strong>30 分鐘</strong>內轉乘一個票價、<strong>5,000</strong> 韓元一日券、小孩 <strong>550</strong>、10 萬退 <strong>7,000</strong>、16 分鐘值 <strong>8,250</strong>、夜間計程車 <strong>40%</strong>，以及 5,000 韓元咖啡裡已含的增值稅 <strong>455</strong>。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rides'>規則 1～4：地鐵與交通卡</h2>\n<p><strong>1. 用交通卡，不用紙本票。</strong>刷卡一趟 <strong>1,550 韓元</strong>，單程票 <strong>1,650</strong>，每次多 100 韓元。卡片 3,000 韓元，搭十趟省 1,000，<strong>第 30 趟</strong>回本。</p>\n<p><strong>2. 06:30 前搭車。</strong>06:30 前刷卡打 8 折：大人 <strong>1,240</strong>、青少年 720、小孩 440 韓元。四趟早起就省 1,240 韓元。</p>\n<p><strong>3. 利用轉乘時間。</strong>一個票價涵蓋 07:00 至 21:00 的 <strong>30 分鐘</strong>內、21:00 至 07:00 的 <strong>60 分鐘</strong>內轉乘，最多轉乘四次、搭乘五次。地鐵轉巴士算一次，兩趟只要 1,550 而不是 3,100。</p>\n<p><strong>4. 買氣候同行卡前先數搭乘次數。</strong>一日券 5,000 韓元從第 4 次、三日券 10,000 從第 7 次、七日券 20,000 從第 13 次開始划算（另加 3,000 韓元卡片）。七天一天三次是 21 次：T-money 32,550 對卡加券 23,000，省下 <strong>9,550</strong> 韓元。</p>\n<div class='table-wrap'><table class='data'>\n<caption>首爾地鐵選項（以交通卡計），2026-12-20 確認</caption>\n<thead><tr><th scope='col'>選項</th><th scope='col' class='num'>票價</th><th scope='col'>從這裡開始划算</th></tr></thead>\n<tbody>\n<tr><td>單程票</td><td class='num'>1,650</td><td>每趟，另押金 500 韓元</td></tr>\n<tr><td>T-money 卡</td><td class='num'>1,550</td><td>每趟，卡片 3,000、30 趟回本</td></tr>\n<tr><td>06:30 前刷卡</td><td class='num'>1,240</td><td>打 8 折，大人票價</td></tr>\n<tr><td>氣候同行卡 1 日</td><td class='num'>5,000</td><td>第 4 次搭乘</td></tr>\n<tr><td>氣候同行卡 3 日</td><td class='num'>10,000</td><td>第 7 次搭乘</td></tr>\n<tr><td>氣候同行卡 7 日</td><td class='num'>20,000</td><td>第 13 次搭乘</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>以交通卡計的首爾票價，2026-12-20 確認。氣候同行卡若沒有卡也是 3,000 韓元。單程票另收 100 韓元押金，出站時在售票機退還。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='family'>規則 5：一家人的年齡票價</h2>\n<p>首爾依登錄的交通卡年齡收費：大人 <strong>1,550</strong>、青少年（13～18 歲）<strong>900</strong>、小孩（6～12 歲）<strong>550</strong>，未滿 6 歲免費，每位大人最多三名。</p>\n<p>所以兩個大人、一個青少年、一個小孩是 <strong>4,550</strong>，而不是四個大人的 6,200，每趟省 1,650。若是兩個 6～12 歲的小孩，四人共 <strong>4,200</strong>。</p>\n<p>要注意：小孩與青少年票價需要把卡登記出生日期。大人用小孩卡會被視為逃票。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='refund'>規則 6：花 15,000 以上，並落在對的級距</h2>\n<p>退稅從 <strong>15,000 韓元</strong>的收據開始。表是級距式而非固定比例：<strong>20,000</strong> 退 <strong>1,000</strong>（5.0%）、50,000 退 3,000（6.0%）、<strong>100,000</strong> 退 <strong>7,000</strong>（7.0%）、300,000 退 19,000（6.3%）、<strong>1,000,000</strong> 退 <strong>75,000</strong>（7.5%）。</p>\n<p>因為是以每張收據計，分開有時更划算：300,000 一張退 19,000，三張 100,000 則退 <strong>21,000</strong>。超過 500,000 時又是單張划算。</p>\n<div class='table-wrap'><table class='data'>\n<caption>依收據的退稅與上限（公告 80 級距表），2026-12-20 確認</caption>\n<thead><tr><th scope='col' class='num'>收據</th><th scope='col' class='num'>退稅</th><th scope='col' class='num'>比例</th><th scope='col'>上限</th></tr></thead>\n<tbody>\n<tr><td class='num'>15,000</td><td class='num'>1,000</td><td class='num'>6.7%</td><td>最低收據門檻</td></tr>\n<tr><td class='num'>20,000</td><td class='num'>1,000</td><td class='num'>5.0%</td><td>表中最低比例</td></tr>\n<tr><td class='num'>50,000</td><td class='num'>3,000</td><td class='num'>6.0%</td><td></td></tr>\n<tr><td class='num'>100,000</td><td class='num'>7,000</td><td class='num'>7.0%</td><td>即時退稅每張未滿 1,000,000</td></tr>\n<tr><td class='num'>300,000</td><td class='num'>19,000</td><td class='num'>6.3%</td><td>三張 100,000 退 21,000</td></tr>\n<tr><td class='num'>1,000,000</td><td class='num'>75,000</td><td class='num'>7.5%</td><td>超過即時上限：到櫃檯申請</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>上限：即時退稅每張未滿 1,000,000、每趟 5,000,000；市區退稅櫃檯每張 6,000,000；機場退稅達 75,000 需海關確認。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='airport'>規則 7：機場列車，8,250 韓元買到什麼</h2>\n<p>機場鐵路普通列車到第 1 航廈 <strong>4,750 韓元</strong>（59 分鐘）、第 2 航廈 5,350；直達車 <strong>13,000 韓元</strong>・43 分鐘。差額 <strong>8,250</strong> 買 <strong>16 分鐘</strong>，每分鐘 516 韓元。</p>\n<p>四位成人差成 19,000 對 52,000，共 33,000 韓元；機場巴士 17,000 既不比火車便宜，從江南、蠶室出發也不更快。明洞的計程車 65,000～75,000，四人分攤每人 <strong>16,250～18,750</strong>。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>規則 8：依時段的計程車跳表</h2>\n<p>首爾計程車<strong>1.6 公里 4,800 韓元</strong>起跳，之後每 131 公尺 100 韓元、塞車時每 30 秒 100 韓元。5 公里白天 <strong>7,400</strong>、20% 時段 8,920、23:00 至 02:00 切換為 40% 夜間費率後 <strong>10,340</strong>。</p>\n<div class='table-wrap'><table class='data'>\n<caption>首爾計程車 5 公里（公告跳表，僅計距離、不含等候），2026-12-20 確認</caption>\n<thead><tr><th scope='col' class='num'>時間</th><th scope='col' class='num'>車資</th><th scope='col'>加成時段</th></tr></thead>\n<tbody>\n<tr><td class='num'>15:00</td><td class='num'>7,400</td><td>無</td></tr>\n<tr><td class='num'>22:30</td><td class='num'>8,920</td><td>+20%（22:00～23:00、02:00～04:00）</td></tr>\n<tr><td class='num'>23:30</td><td class='num'>10,340</td><td>+40%（23:00～02:00）</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>僅計距離部分；等候每 30 秒加 100 韓元，開出首爾加 20%，與夜間加成合計上限 60%。</p>\n{{FIGURE}}\n<p>半夜的 5 公里計程車約等於六趟半地鐵（10,340 對 1,550），但兩人分攤每人 5,170 韓元，列車停駛後門到門的時間就勝出了。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='till'>規則 9：收銀台——沒有小費，增值稅已在裡面</h2>\n<p>韓國沒有小費，菜單價格已含 10% 增值稅：除以 11 就是稅。一杯 <strong>5,000</strong> 韓元的咖啡含稅 <strong>455</strong>，<strong>6,500</strong> 韓元的便利商店午餐含 591，10,000 韓元含 909。100,000 韓元收據的稅是 9,091，退 7,000 等於其中 77%。</p>\n<p>例外是飯店與部分高級餐廳帳單上印的服務費，通常是外加的 10%，不是客人選給的小費。</p>\n{{CTA}}\n</section>"
+  },
+  "zh-cn": {
+   "short": "改变账单的九个数字",
+   "kicker": "K-TripKit 博客 · 支付·退税",
+   "h1": "省下韩国旅费的九条价格规则：从一趟 1,550 韩元到退税 75,000 韩元",
+   "lead": "韩国旅行的花费多半由几个选择决定，每个选择都有一个数字：一趟 1,550 对 1,650 韩元、06:30 前 20% 折扣、一家四口 4,550、10 万退 7,000、多花 8,250 省 16 分钟、23 点后出租车加 40%。",
+   "title": "省下韩国旅费的九条规则：从 1,550 到 75,000 韩元",
+   "headline": "小选择改变韩元的地方：九条规则、九个数字",
+   "description": "T-money 1,550 对单程票 1,650，06:30 前 20% 折 1,240，气候同行卡 5,000～20,000，家庭 4,550，退税 15,000 起、100 万退 75,000，机场 4,750 对 13,000，夜间出租车 +40%。2026-12-20 确认。",
+   "summary": [
+    "三条交通规则决定一半账单：交通卡一趟 1,550 韩元，比纸质单程票 1,650 便宜（3,000 韩元的卡第 30 趟回本）；06:30 前打 8 折为 1,240；一趟 1,550 的票价涵盖 30 分钟内换乘。",
+    "人多时年龄票价差距更大：6～12 岁 550 韩元、13～18 岁 900 韩元，所以两个大人加一个青少年、一个小孩是 4,550 而不是 6,200；未满 6 岁免费，每位大人最多带三名。",
+    "退税从每张收据 15,000 韩元起，10 万退 7,000（7.0%）、100 万退 75,000（7.5%）；机场列车 4,750，快 16 分钟的直达车 13,000，首尔出租车 23:00 至 02:00 加 40%。"
+   ],
+   "keywords": [
+    "韩国旅游 省钱",
+    "首尔地铁 折扣",
+    "韩国退税 10万",
+    "气候同行卡 T-money",
+    "首尔出租车 夜间加价"
+   ],
+   "cover_alt": "下雪的韩国街道冬日光水彩插画：拿着收据与交通卡的旅行者站在黄色出租车、地铁入口和冒着热气的小吃摊旁",
+   "figure_alt": "首尔 5 公里乘车与地铁的比较柱状图：地铁 1,550、出租车 15:00 7,400、22:30 8,920、23:30 10,340",
+   "figure_caption": "首尔 5 公里出租车费（仅计距离）按时段，与一趟地铁票价比较（首尔市费率表，2026-12-20 确认）。",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "地铁",
+      "text": "₩1,550",
+      "value": 1550,
+      "note": "一趟"
+     },
+     {
+      "label": "出租车 15:00",
+      "text": "₩7,400",
+      "value": 7400,
+      "note": "5 公里、白天"
+     },
+     {
+      "label": "出租车 22:30",
+      "text": "₩8,920",
+      "value": 8920,
+      "note": "+20% 时段"
+     },
+     {
+      "label": "出租车 23:30",
+      "text": "₩10,340",
+      "value": 10340,
+      "note": "+40% 时段",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "T-money 比单程票便宜吗？",
+     "是。刷卡的票价 1,550 韩元，单程票 1,650 韩元。卡 3,000 韩元，每趟省 100，第 30 趟回本。"
+    ],
+    [
+     "地铁什么时段最便宜？",
+     "06:30 之前，刷卡票价打 8 折：大人 1,240、青少年 720、小孩 440 韩元。"
+    ],
+    [
+     "10 万韩元的收据能退多少？",
+     "7,000 韩元，即 7.0%。最低收据是 15,000 韩元，100 万韩元收据退 75,000（7.5%）。"
+    ],
+    [
+     "机场直达车多花 8,250 韩元值得吗？",
+     "它省下 16 分钟（43 对 59），等于每分钟 516 韩元。四位成人差 33,000 韩元，那时普通列车胜出。"
+    ],
+    [
+     "在韩国要给小费吗？",
+     "不用。价格已含 10% 增值税（5,000 韩元的咖啡含税 455 韩元），不会期待小费。"
+    ]
+   ],
+   "sources": [
+    [
+     "首尔特别市 — 地铁票价与换乘折扣",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "首尔特别市 — 公共交通票价信息",
+     "https://sftc.seoul.go.kr/"
+    ],
+    [
+     "Global Tax Free — 公告退税表",
+     "https://www.global-taxfree.com/"
+    ],
+    [
+     "韩国关税厅 — 退税与海关确认",
+     "https://www.customs.go.kr/kcs/main.do"
+    ],
+    [
+     "机场铁路（AREX）— 票价",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>结论：九条规则、九个数字</h2>\n<p>韩国旅行的账单主要是几个重复出现的价格：地铁、咖啡、便利店午餐、出租车，以及最后的退税。每一个都有一条改变它的规则，而多数旅客会漏掉其中两三条。</p>\n<p>按你遇到它们的顺序，改变总额的九条如下：一趟 <strong>1,550</strong> 对 1,650、06:30 前打 <strong>20%</strong> 折、<strong>30 分钟</strong>内换乘一个票价、<strong>5,000</strong> 韩元一日券、小孩 <strong>550</strong>、10 万退 <strong>7,000</strong>、16 分钟值 <strong>8,250</strong>、夜间出租车 <strong>40%</strong>，以及 5,000 韩元咖啡里已含的增值税 <strong>455</strong>。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rides'>规则 1～4：地铁与交通卡</h2>\n<p><strong>1. 用交通卡，不用纸质票。</strong>刷卡一趟 <strong>1,550 韩元</strong>，单程票 <strong>1,650</strong>，每次多 100 韩元。卡 3,000 韩元，坐十趟省 1,000，<strong>第 30 趟</strong>回本。</p>\n<p><strong>2. 06:30 前坐车。</strong>06:30 前刷卡打 8 折：大人 <strong>1,240</strong>、青少年 720、小孩 440 韩元。四趟早起就省 1,240 韩元。</p>\n<p><strong>3. 利用换乘时间。</strong>一个票价涵盖 07:00 至 21:00 的 <strong>30 分钟</strong>内、21:00 至 07:00 的 <strong>60 分钟</strong>内换乘，最多换乘四次、乘坐五次。地铁换公交算一次，两趟只要 1,550 而不是 3,100。</p>\n<p><strong>4. 买气候同行卡前先数乘坐次数。</strong>一日券 5,000 韩元从第 4 次、三日券 10,000 从第 7 次、七日券 20,000 从第 13 次开始划算（另加 3,000 韩元卡费）。七天一天三次是 21 次：T-money 32,550 对卡加券 23,000，省下 <strong>9,550</strong> 韩元。</p>\n<div class='table-wrap'><table class='data'>\n<caption>首尔地铁选项（以交通卡计），2026-12-20 确认</caption>\n<thead><tr><th scope='col'>选项</th><th scope='col' class='num'>票价</th><th scope='col'>从这里开始划算</th></tr></thead>\n<tbody>\n<tr><td>单程票</td><td class='num'>1,650</td><td>每趟，另押金 500 韩元</td></tr>\n<tr><td>T-money 卡</td><td class='num'>1,550</td><td>每趟，卡片 3,000、30 趟回本</td></tr>\n<tr><td>06:30 前刷卡</td><td class='num'>1,240</td><td>打 8 折，大人票价</td></tr>\n<tr><td>气候同行卡 1 日</td><td class='num'>5,000</td><td>第 4 次乘坐</td></tr>\n<tr><td>气候同行卡 3 日</td><td class='num'>10,000</td><td>第 7 次乘坐</td></tr>\n<tr><td>气候同行卡 7 日</td><td class='num'>20,000</td><td>第 13 次乘坐</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>以交通卡计的首尔票价，2026-12-20 确认。气候同行卡若无卡也是 3,000 韩元。单程票另收 100 韩元押金，出站时在售票机退还。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='family'>规则 5：一家人的年龄票价</h2>\n<p>首尔按登记的交通卡年龄收费：大人 <strong>1,550</strong>、青少年（13～18 岁）<strong>900</strong>、小孩（6～12 岁）<strong>550</strong>，未满 6 岁免费，每位大人最多三名。</p>\n<p>所以两个大人、一个青少年、一个小孩是 <strong>4,550</strong>，而不是四个大人的 6,200，每趟省 1,650。若是两个 6～12 岁的小孩，四人共 <strong>4,200</strong>。</p>\n<p>要注意：小孩与青少年票价需要把卡登记出生日期。大人用小孩卡会被视为逃票。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='refund'>规则 6：花 15,000 以上，并落在对的区间</h2>\n<p>退税从 <strong>15,000 韩元</strong>的收据开始。表是分段式而非固定比例：<strong>20,000</strong> 退 <strong>1,000</strong>（5.0%）、50,000 退 3,000（6.0%）、<strong>100,000</strong> 退 <strong>7,000</strong>（7.0%）、300,000 退 19,000（6.3%）、<strong>1,000,000</strong> 退 <strong>75,000</strong>（7.5%）。</p>\n<p>因为是按每张收据计，分开有时更划算：300,000 一张退 19,000，三张 100,000 则退 <strong>21,000</strong>。超过 500,000 时又是单张划算。</p>\n<div class='table-wrap'><table class='data'>\n<caption>按收据的退税与上限（公告 80 级距表），2026-12-20 确认</caption>\n<thead><tr><th scope='col' class='num'>收据</th><th scope='col' class='num'>退税</th><th scope='col' class='num'>比例</th><th scope='col'>上限</th></tr></thead>\n<tbody>\n<tr><td class='num'>15,000</td><td class='num'>1,000</td><td class='num'>6.7%</td><td>最低收据门槛</td></tr>\n<tr><td class='num'>20,000</td><td class='num'>1,000</td><td class='num'>5.0%</td><td>表中最低比例</td></tr>\n<tr><td class='num'>50,000</td><td class='num'>3,000</td><td class='num'>6.0%</td><td></td></tr>\n<tr><td class='num'>100,000</td><td class='num'>7,000</td><td class='num'>7.0%</td><td>即时退税每张未满 1,000,000</td></tr>\n<tr><td class='num'>300,000</td><td class='num'>19,000</td><td class='num'>6.3%</td><td>三张 100,000 退 21,000</td></tr>\n<tr><td class='num'>1,000,000</td><td class='num'>75,000</td><td class='num'>7.5%</td><td>超过即时上限：到柜台申请</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>上限：即时退税每张未满 1,000,000、每趟 5,000,000；市区退税柜台每张 6,000,000；机场退税达 75,000 需海关确认。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='airport'>规则 7：机场列车，8,250 韩元买到什么</h2>\n<p>机场铁路普通列车到第 1 航站楼 <strong>4,750 韩元</strong>（59 分钟）、第 2 航站楼 5,350；直达车 <strong>13,000 韩元</strong>・43 分钟。差额 <strong>8,250</strong> 买 <strong>16 分钟</strong>，每分钟 516 韩元。</p>\n<p>四位成人差成 19,000 对 52,000，共 33,000 韩元；机场巴士 17,000 既不比火车便宜，从江南、蚕室出发也不更快。明洞的出租车 65,000～75,000，四人分摊每人 <strong>16,250～18,750</strong>。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>规则 8：按时段的出租车计价</h2>\n<p>首尔出租车<strong>1.6 公里 4,800 韩元</strong>起步，之后每 131 米 100 韩元、堵车时每 30 秒 100 韩元。5 公里白天 <strong>7,400</strong>、20% 时段 8,920、23:00 至 02:00 切换为 40% 夜间费率后 <strong>10,340</strong>。</p>\n<div class='table-wrap'><table class='data'>\n<caption>首尔出租车 5 公里（公告计价器，仅计距离、不含等候），2026-12-20 确认</caption>\n<thead><tr><th scope='col' class='num'>时间</th><th scope='col' class='num'>车费</th><th scope='col'>加价时段</th></tr></thead>\n<tbody>\n<tr><td class='num'>15:00</td><td class='num'>7,400</td><td>无</td></tr>\n<tr><td class='num'>22:30</td><td class='num'>8,920</td><td>+20%（22:00～23:00、02:00～04:00）</td></tr>\n<tr><td class='num'>23:30</td><td class='num'>10,340</td><td>+40%（23:00～02:00）</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>仅计距离部分；等候每 30 秒加 100 韩元，开出首尔加 20%，与夜间加价合计上限 60%。</p>\n{{FIGURE}}\n<p>半夜的 5 公里出租车约等于六趟半地铁（10,340 对 1,550），但两人分摊每人 5,170 韩元，列车停驶后门到门的时间就胜出了。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='till'>规则 9：收银台——没有小费，增值税已在里面</h2>\n<p>韩国没有小费，菜单价格已含 10% 增值税：除以 11 就是税。一杯 <strong>5,000</strong> 韩元的咖啡含税 <strong>455</strong>，<strong>6,500</strong> 韩元的便利店午餐含 591，10,000 韩元含 909。100,000 韩元收据的税是 9,091，退 7,000 等于其中 77%。</p>\n<p>例外是酒店与部分高档餐厅账单上印的服务费，通常是外加的 10%，不是客人选择给的小费。</p>\n{{CTA}}\n</section>"
+  },
+  "es": {
+   "short": "Nueve números que cambian la cuenta",
+   "kicker": "Blog de K-TripKit · Dinero y devoluciones",
+   "h1": "Nueve reglas de precio que bajan la cuenta de un viaje a Corea: de 1.550 wones por viaje a 75.000 devueltos",
+   "lead": "La cuenta de un viaje a Corea la deciden unas pocas elecciones, y cada una lleva un número: 1.550 frente a 1.650 por viaje, 20% menos antes de las 06:30, 4.550 para una familia de cuatro, 7.000 de vuelta por 100.000, 8.250 por 16 minutos más rápido y 40% en el taxi después de las 23:00.",
+   "title": "Nueve reglas de precio que bajan la cuenta: de 1.550 a 75.000 wones",
+   "headline": "Donde las decisiones pequeñas cambian el won: nueve reglas, un número cada una",
+   "description": "T-money 1.550 frente a 1.650, 20% menos antes de las 06:30, Climate Card de 5.000 a 20.000, familia 4.550, devolución desde 15.000 hasta 75.000 en 1 millón, aeropuerto 4.750 frente a 13.000, taxi +40% de noche. 20 dic 2026.",
+   "summary": [
+    "Tres reglas de transporte deciden la mitad de la cuenta: la tarjeta de transporte cuesta 1.550 por viaje frente a 1.650 del billete de papel (la tarjeta de 3.000 se paga en el viaje 30), antes de las 06:30 el precio baja 20% a 1.240 y un billete de 1.550 cubre un transbordo en 30 minutos.",
+    "En grupo las tarifas por edad pesan más: de 6 a 12 años pagan 550 y de 13 a 18 pagan 900, así que dos adultos, un adolescente y un niño viajan por 4.550 frente a 6.200, y los menores de 6 viajan gratis hasta tres por adulto.",
+    "Las devoluciones empiezan en 15.000 por recibo y devuelven 7.000 de 100.000 (7,0%) o 75.000 de 1.000.000 (7,5%); el tren del aeropuerto cuesta 4.750 frente a 13.000 por 16 minutos menos, y el taxímetro de Seúl suma 40% entre las 23:00 y las 02:00."
+   ],
+   "keywords": [
+    "ahorrar dinero corea",
+    "presupuesto viaje corea",
+    "descuento metro seul",
+    "devolucion impuestos corea 100000",
+    "climate card tmoney"
+   ],
+   "cover_alt": "Ilustración acuarela invernal de una calle nevada de Seúl al atardecer: un viajero con un recibo y una tarjeta de transporte junto a un taxi amarillo, la entrada del metro y un puesto de comida callejera humeante",
+   "figure_alt": "Gráfico de un trayecto de 5 km en Seúl contra el metro: metro 1.550, taxi 15:00 7.400, 22:30 8.920, 23:30 10.340",
+   "figure_caption": "Un trayecto de 5 km en taxi en Seúl por franja horaria, solo componente de distancia, frente a una tarifa de metro (tabla del Gobierno de Seúl, revisado el 20 dic 2026).",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "Metro",
+      "text": "₩1.550",
+      "value": 1550,
+      "note": "un viaje"
+     },
+     {
+      "label": "Taxi 15:00",
+      "text": "₩7.400",
+      "value": 7400,
+      "note": "5 km, día"
+     },
+     {
+      "label": "Taxi 22:30",
+      "text": "₩8.920",
+      "value": 8920,
+      "note": "banda +20%"
+     },
+     {
+      "label": "Taxi 23:30",
+      "text": "₩10.340",
+      "value": 10340,
+      "note": "banda +40%",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "¿Es T-money más barato que el billete sencillo?",
+     "Sí. El viaje con tarjeta cuesta 1.550 wones y el billete sencillo 1.650. La tarjeta cuesta 3.000, así que los 100 wones ahorrados cada vez la pagan en el viaje 30."
+    ],
+    [
+     "¿Cuál es la hora más barata para el metro?",
+     "Antes de las 06:30, cuando la tarifa con tarjeta baja 20%: 1.240 para un adulto, 720 para un adolescente y 440 para un niño."
+    ],
+    [
+     "¿Cuánta devolución de impuestos recibo por 100.000 wones?",
+     "7.000 wones, el 7,0%. El recibo mínimo es de 15.000 wones y uno de 1.000.000 devuelve 75.000 (7,5%)."
+    ],
+    [
+     "¿Merecen la pena 8.250 wones más por el expreso del aeropuerto?",
+     "Ahorra 16 minutos (43 frente a 59): son 516 wones por minuto. Para cuatro adultos la diferencia es 33.000 wones, y ahí gana el tren de todas las paradas."
+    ],
+    [
+     "¿Se deja propina en Corea?",
+     "No. El precio ya incluye el IVA del 10% —un café de 5.000 lleva 455 de IVA— y no se espera propina."
+    ]
+   ],
+   "sources": [
+    [
+     "Gobierno Metropolitano de Seúl — tarifas de metro y descuentos de transbordo",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "Gobierno Metropolitano de Seúl — información de tarifas del transporte público",
+     "https://sftc.seoul.go.kr/"
+    ],
+    [
+     "Global Tax Free — tabla de devolución publicada",
+     "https://www.global-taxfree.com/"
+    ],
+    [
+     "Servicio de Aduanas de Corea — devolución de impuestos y confirmación de aduana",
+     "https://www.customs.go.kr/kcs/main.do"
+    ],
+    [
+     "Airport Railroad (AREX) — tarifas",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>La respuesta corta: nueve reglas, nueve números</h2>\n<p>La cuenta de un viaje a Corea se compone sobre todo de unos pocos precios repetidos: el metro, un café, un almuerzo de tienda de conveniencia, un taxi y la devolución de impuestos al final. Cada uno tiene una regla que lo mueve, y casi todos los viajeros dejan dos o tres sin usar.</p>\n<p>Estas son las nueve que cambian el total, en el orden en que las encuentras: <strong>1.550</strong> frente a 1.650 por viaje; <strong>20%</strong> menos antes de las 06:30; un billete para <strong>30 minutos</strong> de transbordo; un pase de un día por <strong>5.000</strong>; <strong>550</strong> por un niño; <strong>7.000</strong> de vuelta por 100.000; <strong>8.250</strong> por 16 minutos; <strong>40%</strong> en un taxi nocturno; y <strong>455</strong> de IVA ya dentro de un café de 5.000.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rides'>Reglas 1–4: el metro y la tarjeta</h2>\n<p><strong>1. Usa tarjeta de transporte, no billete de papel.</strong> El viaje con tarjeta cuesta <strong>1.550 wones</strong> y el billete sencillo <strong>1.650</strong>: 100 más cada vez. La tarjeta cuesta 3.000, así que diez viajes ahorran 1.000 y se paga sola en el viaje <strong>30</strong>.</p>\n<p><strong>2. Viaja antes de las 06:30.</strong> La tarifa con tarjeta baja 20%: un adulto paga <strong>1.240</strong>, un adolescente 720 y un niño 440. Cuatro viajes tempranos ahorran 1.240.</p>\n<p><strong>3. Usa la ventana de transbordo.</strong> Un billete cubre un transbordo dentro de <strong>30 minutos</strong> de 07:00 a 21:00 y dentro de <strong>60 minutos</strong> de 21:00 a 07:00, hasta cuatro transbordos y cinco viajes. Metro a bus cuenta como un viaje: dos viajes cuestan 1.550, no 3.100.</p>\n<p><strong>4. Cuenta tus viajes antes de comprar el Climate Card.</strong> El pase conviene desde el 4.º viaje en un día (5.000), el 7.º en tres días (10.000) y el 13.º en siete días (20.000), más la tarjeta de 3.000. Siete días a tres viajes diarios son 21 viajes: 32.550 en T-money frente a 23.000 del pase y la tarjeta — 9.550 ahorrados.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Opciones del metro de Seúl con una tarjeta, revisado el 20 dic 2026</caption>\n<thead><tr><th scope='col'>Opción</th><th scope='col' class='num'>Precio</th><th scope='col'>Conviene desde</th></tr></thead>\n<tbody>\n<tr><td>Billete sencillo</td><td class='num'>1.650</td><td>cada viaje, más 500 de depósito</td></tr>\n<tr><td>Viaje con T-money</td><td class='num'>1.550</td><td>cualquier viaje; tarjeta 3.000, se paga en 30</td></tr>\n<tr><td>Tarjeta antes de 06:30</td><td class='num'>1.240</td><td>20% menos, tarifa de adulto</td></tr>\n<tr><td>Climate Card 1 día</td><td class='num'>5.000</td><td>el 4.º viaje</td></tr>\n<tr><td>Climate Card 3 días</td><td class='num'>10.000</td><td>el 7.º viaje</td></tr>\n<tr><td>Climate Card 7 días</td><td class='num'>20.000</td><td>el 13.º viaje</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Tarifas de Seúl con tarjeta de transporte, revisado el 20 dic 2026. El Climate Card también cuesta 3.000 si no tienes uno. El billete sencillo añade un depósito de 100 wones que se devuelve en la máquina al salir.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='family'>Regla 5: tarifas por edad para una familia</h2>\n<p>Seúl cobra por edad en una tarjeta registrada: adulto <strong>1.550</strong>, adolescente (13–18) <strong>900</strong>, niño (6–12) <strong>550</strong>, y menores de seis gratis, hasta tres niños por adulto.</p>\n<p>Dos adultos, un adolescente y un niño viajan por <strong>4.550</strong> en lugar de 6.200 de cuatro adultos: 1.650 menos en cada viaje. Con dos niños de 6–12, los cuatro pagan <strong>4.200</strong>.</p>\n<p>Un aviso: las tarifas de niño y adolescente piden registrar la fecha de nacimiento en la tarjeta. Un adulto que usa una tarjeta de niño es tratado como evasión de tarifa.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='refund'>Regla 6: gasta 15.000 o más y cae en la banda correcta</h2>\n<p>Las devoluciones empiezan con un recibo de <strong>15.000 wones</strong>. La tabla es escalonada, no plana: <strong>20.000</strong> devuelve <strong>1.000</strong> (5,0%), <strong>50.000</strong> devuelve 3.000 (6,0%), <strong>100.000</strong> devuelve <strong>7.000</strong> (7,0%), <strong>300.000</strong> devuelve 19.000 (6,3%) y <strong>1.000.000</strong> devuelve <strong>75.000</strong> (7,5%).</p>\n<p>Como es por recibo, dividir puede convenir: 300.000 en un recibo devuelve 19.000, mientras tres recibos de 100.000 devuelven <strong>21.000</strong>. Por encima de 500.000 vuelve a ganar el recibo único.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Devolución por recibo y límites, tabla publicada de 80 bandas, revisado el 20 dic 2026</caption>\n<thead><tr><th scope='col' class='num'>Recibo</th><th scope='col' class='num'>Devolución</th><th scope='col' class='num'>Tasa</th><th scope='col'>Límite</th></tr></thead>\n<tbody>\n<tr><td class='num'>15.000</td><td class='num'>1.000</td><td class='num'>6,7%</td><td>mínimo que califica</td></tr>\n<tr><td class='num'>20.000</td><td class='num'>1.000</td><td class='num'>5,0%</td><td>la peor tasa de la tabla</td></tr>\n<tr><td class='num'>50.000</td><td class='num'>3.000</td><td class='num'>6,0%</td><td></td></tr>\n<tr><td class='num'>100.000</td><td class='num'>7.000</td><td class='num'>7,0%</td><td>devolución instantánea con recibo menor de 1.000.000</td></tr>\n<tr><td class='num'>300.000</td><td class='num'>19.000</td><td class='num'>6,3%</td><td>tres recibos de 100.000 devuelven 21.000</td></tr>\n<tr><td class='num'>1.000.000</td><td class='num'>75.000</td><td class='num'>7,5%</td><td>sobre el tope instantáneo: reclama en un mostrador</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Límites: devolución instantánea solo bajo 1.000.000 por recibo y 5.000.000 por viaje; mostradores de la ciudad hasta 6.000.000 por recibo; revisión de aduana en el aeropuerto cuando la devolución llega a 75.000.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='airport'>Regla 7: el tren del aeropuerto y qué compran 8.250</h2>\n<p>El tren de todas las paradas del aeropuerto cuesta <strong>4.750</strong> a la Terminal 1 (59 minutos) y 5.350 a la Terminal 2; el expreso <strong>13.000</strong> y 43 minutos. La diferencia es <strong>8.250</strong> por <strong>16 minutos</strong>: 516 wones por minuto.</p>\n<p>Para cuatro adultos pasa a 19.000 frente a 52.000 — 33.000 wones — y el bus del aeropuerto a 17.000 ni es más barato que el tren ni, desde Gangnam y Jamsil, más rápido. Un taxi desde Myeongdong cuesta 65.000–75.000, o <strong>16.250–18.750</strong> por cabeza entre cuatro.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>Regla 8: el taxímetro según la hora</h2>\n<p>Un taxi de Seúl parte de <strong>4.800 wones por 1,6 km</strong>, luego cobra 100 wones cada 131 m y 100 wones cada 30 segundos en tráfico lento. Un viaje de 5 km cuesta <strong>7.400</strong> de día, 8.920 en las bandas del 20% y <strong>10.340</strong> entre las 23:00 y las 02:00, cuando el taxímetro pasa a la tarifa nocturna del 40%.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Taxi de Seúl, 5 km en el taxímetro publicado (solo distancia, sin espera), revisado el 20 dic 2026</caption>\n<thead><tr><th scope='col' class='num'>Hora</th><th scope='col' class='num'>Tarifa</th><th scope='col'>Banda</th></tr></thead>\n<tbody>\n<tr><td class='num'>15:00</td><td class='num'>7.400</td><td>ninguna</td></tr>\n<tr><td class='num'>22:30</td><td class='num'>8.920</td><td>+20% (22:00–23:00, 02:00–04:00)</td></tr>\n<tr><td class='num'>23:30</td><td class='num'>10.340</td><td>+40% (23:00–02:00)</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Solo componente de distancia; la espera suma 100 wones cada 30 segundos y los viajes fuera de Seúl suman 20% (tope del 60% junto con la tarifa nocturna).</p>\n{{FIGURE}}\n<p>A medianoche un taxi de 5 km equivale a unos seis viajes y medio de metro (10.340 frente a 1.550), pero entre dos son 5.170 cada uno: lo bastante cerca para que gane el puerta a puerta cuando los trenes ya no salen.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='till'>Regla 9: en la caja — sin propina y con el IVA ya dentro</h2>\n<p>En Corea no se da propina y el precio del menú incluye el IVA del 10%: divide entre 11 para ver el impuesto. Un café de <strong>5.000</strong> lleva <strong>455</strong> de IVA, un almuerzo de tienda de <strong>6.500</strong> lleva 591 y 10.000 llevan 909. En un recibo de 100.000 el IVA es 9.091, y la devolución de 7.000 es el 77% de él.</p>\n<p>La excepción es el cargo por servicio impreso en la cuenta en hoteles y algunos restaurantes de alta gama: suele ser un 10% añadido, no una propina que elijas.</p>\n{{CTA}}\n</section>"
+  },
+  "id": {
+   "short": "Sembilan angka yang mengubah tagihan",
+   "kicker": "Blog K-TripKit · Uang & pengembalian pajak",
+   "h1": "Sembilan aturan harga yang menurunkan tagihan perjalanan ke Korea: dari 1.550 won sekali naik sampai 75.000 won kembali",
+   "lead": "Tagihan perjalanan ke Korea sebagian besar ditentukan oleh beberapa pilihan, dan masing-masing punya angka: 1.550 lawan 1.650 per naik, diskon 20% sebelum 06:30, 4.550 untuk keluarga berempat, 7.000 kembali dari 100.000, 8.250 untuk 16 menit lebih cepat, dan 40% pada taksi setelah pukul 23:00.",
+   "title": "Sembilan aturan harga yang menurunkan tagihan: 1.550 sampai 75.000 won",
+   "headline": "Di mana pilihan kecil mengubah won: sembilan aturan, satu angka masing-masing",
+   "description": "T-money 1.550 lawan 1.650, diskon 20% sebelum 06:30, Climate Card 5.000–20.000, keluarga 4.550, pengembalian dari 15.000 sampai 75.000 di 1 juta, bandara 4.750 lawan 13.000, taksi +40% malam. Dicek 20 Des 2026.",
+   "summary": [
+    "Tiga aturan transportasi menentukan separuh tagihan: kartu transportasi 1.550 sekali naik lawan 1.650 untuk tiket kertas (kartu 3.000 kembali modal di naik ke-30), naik sebelum 06:30 diskon 20% jadi 1.240, dan satu tarif 1.550 mencakup transit dalam 30 menit.",
+    "Kalau berkelompok, tarif usia lebih terasa: usia 6–12 membayar 550 dan 13–18 membayar 900, jadi dua dewasa, seorang remaja, dan seorang anak naik dengan 4.550 lawan 6.200, dan di bawah 6 tahun gratis sampai tiga anak per orang dewasa.",
+    "Pengembalian mulai dari 15.000 per struk dan mengembalikan 7.000 dari 100.000 (7,0%) atau 75.000 dari 1.000.000 (7,5%); kereta bandara 4.750 lawan 13.000 untuk 16 menit lebih cepat, dan meteran taksi Seoul menambah 40% antara pukul 23:00 dan 02:00."
+   ],
+   "keywords": [
+    "hemat uang di korea",
+    "tips anggaran korea",
+    "diskon kereta bawah tanah seoul",
+    "pengembalian pajak korea 100000",
+    "climate card tmoney"
+   ],
+   "cover_alt": "Ilustrasi cat air musim dingin jalan Seoul bersalju saat senja: traveler memegang struk dan kartu transportasi dekat taksi kuning, pintu masuk kereta bawah tanah, dan gerobak makanan beruap",
+   "figure_alt": "Grafik batang perjalanan 5 km di Seoul lawan kereta bawah tanah: kereta 1.550, taksi 15:00 7.400, 22:30 8.920, 23:30 10.340",
+   "figure_caption": "Perjalanan taksi 5 km di Seoul menurut rentang waktu, hanya komponen jarak, dibandingkan satu tarif kereta bawah tanah (tabel tarif Pemerintah Seoul, dicek 20 Des 2026).",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "Kereta",
+      "text": "₩1.550",
+      "value": 1550,
+      "note": "sekali naik"
+     },
+     {
+      "label": "Taksi 15:00",
+      "text": "₩7.400",
+      "value": 7400,
+      "note": "5 km, siang"
+     },
+     {
+      "label": "Taksi 22:30",
+      "text": "₩8.920",
+      "value": 8920,
+      "note": "tarif +20%"
+     },
+     {
+      "label": "Taksi 23:30",
+      "text": "₩10.340",
+      "value": 10340,
+      "note": "tarif +40%",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "Apakah T-money lebih murah dari tiket sekali jalan?",
+     "Ya. Naik dengan kartu 1.550 won dan tiket sekali jalan 1.650. Kartu 3.000, jadi selisih 100 won tiap naik kembali modal di naik ke-30."
+    ],
+    [
+     "Kapan waktu termurah naik kereta bawah tanah?",
+     "Sebelum 06:30, saat tarif kartu turun 20%: 1.240 untuk dewasa, 720 untuk remaja, 440 untuk anak."
+    ],
+    [
+     "Berapa pengembalian pajak untuk 100.000 won?",
+     "7.000 won, yaitu 7,0%. Struk minimum 15.000 won, dan struk 1.000.000 mengembalikan 75.000 (7,5%)."
+    ],
+    [
+     "Apakah kereta ekspres bandara layak 8.250 won lebih?",
+     "Ia menghemat 16 menit (43 lawan 59): artinya 516 won per menit. Untuk empat dewasa selisihnya 33.000 won, di situ kereta semua stanza menang."
+    ],
+    [
+     "Apakah saya memberi tip di Korea?",
+     "Tidak. Harga sudah termasuk PPN 10% — kopi 5.000 membawa PPN 455 — dan tip tidak diharapkan."
+    ]
+   ],
+   "sources": [
+    [
+     "Pemerintah Metropolitan Seoul — tarif kereta bawah tanah dan diskon transit",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/"
+    ],
+    [
+     "Pemerintah Metropolitan Seoul — informasi tarif transportasi umum",
+     "https://sftc.seoul.go.kr/"
+    ],
+    [
+     "Global Tax Free — tabel pengembalian yang dipublikasikan",
+     "https://www.global-taxfree.com/"
+    ],
+    [
+     "Bea Cukai Korea — pengembalian pajak dan konfirmasi bea cukai",
+     "https://www.customs.go.kr/kcs/main.do"
+    ],
+    [
+     "Airport Railroad (AREX) — tarif",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>Jawaban singkat: sembilan aturan, sembilan angka</h2>\n<p>Tagihan perjalanan ke Korea sebagian besar terdiri dari beberapa harga yang berulang: kereta bawah tanah, kopi, makan siang minimarket, taksi, dan pengembalian pajak di akhir. Masing-masing punya satu aturan yang menggesernya, dan kebanyakan traveler membiarkan dua atau tiga di antaranya tidak terpakai.</p>\n<p>Inilah sembilan yang mengubah total, sesuai urutan Anda bertemu: <strong>1.550</strong> lawan 1.650 sekali naik; diskon <strong>20%</strong> sebelum 06:30; satu tarif untuk <strong>30 menit</strong> transit; tiket harian <strong>5.000</strong>; <strong>550</strong> untuk anak; <strong>7.000</strong> kembali dari 100.000; <strong>8.250</strong> untuk 16 menit; <strong>40%</strong> di taksi malam; dan <strong>455</strong> PPN yang sudah ada di dalam kopi 5.000 won.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rides'>Aturan 1–4: kereta bawah tanah dan kartu</h2>\n<p><strong>1. Pakai kartu transportasi, bukan tiket kertas.</strong> Naik dengan kartu <strong>1.550 won</strong> dan tiket sekali jalan <strong>1.650</strong> — 100 won lebih mahal setiap kali. Kartu 3.000, jadi sepuluh kali naik menghemat 1.000 dan kartu kembali modal di naik ke-<strong>30</strong>.</p>\n<p><strong>2. Naik sebelum 06:30.</strong> Tarif kartu turun 20% sebelum 06:30: dewasa <strong>1.240</strong>, remaja 720, anak 440. Empat kali naik pagi menghemat 1.240.</p>\n<p><strong>3. Pakai jendela transit.</strong> Satu tarif mencakup transit dalam <strong>30 menit</strong> pukul 07:00–21:00 dan <strong>60 menit</strong> pukul 21:00–07:00, hingga empat kali transit dan lima kali naik. Kereta ke bus dihitung satu kali: dua kali naik 1.550, bukan 3.100.</p>\n<p><strong>4. Hitung naik Anda sebelum membeli Climate Card.</strong> Kartu harian untung dari naik ke-4 dalam sehari (5.000), ke-7 untuk tiga hari (10.000), dan ke-13 untuk tujuh hari (20.000), ditambah kartu 3.000. Tujuh hari tiga kali sehari adalah 21 kali: 32.550 di T-money lawan 23.000 untuk kartu dan tiket — hemat 9.550.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Pilihan kereta bawah tanah Seoul dengan satu kartu, dicek 20 Des 2026</caption>\n<thead><tr><th scope='col'>Pilihan</th><th scope='col' class='num'>Harga</th><th scope='col'>Untung mulai</th></tr></thead>\n<tbody>\n<tr><td>Tiket sekali jalan</td><td class='num'>1.650</td><td>setiap naik, plus deposit 500</td></tr>\n<tr><td>Naik dengan T-money</td><td class='num'>1.550</td><td>setiap naik; kartu 3.000, modal di 30</td></tr>\n<tr><td>Kartu sebelum 06:30</td><td class='num'>1.240</td><td>diskon 20%, tarif dewasa</td></tr>\n<tr><td>Climate Card 1 hari</td><td class='num'>5.000</td><td>naik ke-4</td></tr>\n<tr><td>Climate Card 3 hari</td><td class='num'>10.000</td><td>naik ke-7</td></tr>\n<tr><td>Climate Card 7 hari</td><td class='num'>20.000</td><td>naik ke-13</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Tarif Seoul dengan kartu transportasi, dicek 20 Des 2026. Climate Card juga berharga 3.000 kalau belum punya kartunya. Tiket sekali jalan menambah deposit 100 won yang dikembalikan di mesin saat keluar.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='family'>Aturan 5: tarif usia untuk keluarga</h2>\n<p>Seoul menagih menurut usia pada kartu transportasi terdaftar: dewasa <strong>1.550</strong>, remaja (13–18) <strong>900</strong>, anak (6–12) <strong>550</strong>, dan di bawah enam tahun gratis — sampai tiga anak per orang dewasa.</p>\n<p>Jadi dua dewasa, seorang remaja, dan seorang anak naik dengan <strong>4.550</strong> alih-alih 6.200 untuk empat dewasa: lebih hemat 1.650 setiap kali naik. Dengan dua anak usia 6–12, empat orang menjadi <strong>4.200</strong>.</p>\n<p>Satu catatan: tarif anak dan remaja perlu kartu yang didaftarkan dengan tanggal lahir. Dewasa yang memakai kartu anak dianggap mencurangi tarif.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='refund'>Aturan 6: belanja 15.000 atau lebih, dan masuk ke band yang tepat</h2>\n<p>Pengembalian pajak mulai dari struk <strong>15.000 won</strong>. Tabelnya bertingkat, bukan rata: <strong>20.000</strong> mengembalikan <strong>1.000</strong> (5,0%), <strong>50.000</strong> mengembalikan 3.000 (6,0%), <strong>100.000</strong> mengembalikan <strong>7.000</strong> (7,0%), <strong>300.000</strong> mengembalikan 19.000 (6,3%), dan <strong>1.000.000</strong> mengembalikan <strong>75.000</strong> (7,5%).</p>\n<p>Karena dihitung per struk, memecah bisa menguntungkan: 300.000 dalam satu struk mengembalikan 19.000, sedangkan tiga struk 100.000 mengembalikan <strong>21.000</strong>. Di atas 500.000 struk tunggal kembali menang.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Pengembalian per struk dan batasnya, tabel publik 80 band, dicek 20 Des 2026</caption>\n<thead><tr><th scope='col' class='num'>Struk</th><th scope='col' class='num'>Kembali</th><th scope='col' class='num'>Tarif</th><th scope='col'>Batas</th></tr></thead>\n<tbody>\n<tr><td class='num'>15.000</td><td class='num'>1.000</td><td class='num'>6,7%</td><td>minimum yang memenuhi</td></tr>\n<tr><td class='num'>20.000</td><td class='num'>1.000</td><td class='num'>5,0%</td><td>tarif terburuk di tabel</td></tr>\n<tr><td class='num'>50.000</td><td class='num'>3.000</td><td class='num'>6,0%</td><td></td></tr>\n<tr><td class='num'>100.000</td><td class='num'>7.000</td><td class='num'>7,0%</td><td>pengembalian langsung di bawah 1.000.000 per struk</td></tr>\n<tr><td class='num'>300.000</td><td class='num'>19.000</td><td class='num'>6,3%</td><td>tiga struk 100.000 mengembalikan 21.000</td></tr>\n<tr><td class='num'>1.000.000</td><td class='num'>75.000</td><td class='num'>7,5%</td><td>lewat batas langsung: klaim di loket</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Batas: pengembalian langsung hanya di bawah 1.000.000 per struk dan 5.000.000 per perjalanan; loket kota sampai 6.000.000 per struk; pemeriksaan bea cukai di bandara begitu pengembalian mencapai 75.000.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='airport'>Aturan 7: kereta bandara, dan apa yang dibeli 8.250</h2>\n<p>Kereta semua stanza bandara <strong>4.750</strong> ke Terminal 1 (59 menit) dan 5.350 ke Terminal 2; ekspres <strong>13.000</strong> dan 43 menit. Selisihnya <strong>8.250</strong> untuk <strong>16 menit</strong>: 516 won per menit.</p>\n<p>Untuk empat dewasa selisihnya jadi 19.000 lawan 52.000 — 33.000 won — dan bus bandara 17.000 tidak lebih murah dari kereta maupun lebih cepat dari Gangnam dan Jamsil. Taksi dari Myeongdong 65.000–75.000, atau <strong>16.250–18.750</strong> per kepala untuk berempat.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>Aturan 8: meteran taksi menurut waktu</h2>\n<p>Taksi Seoul mulai dari <strong>4.800 won untuk 1,6 km</strong>, lalu 100 won per 131 m dan 100 won per 30 detik saat macet. Perjalanan 5 km <strong>7.400</strong> siang, 8.920 di band 20%, dan <strong>10.340</strong> antara pukul 23:00 dan 02:00 saat meteran beralih ke tarif malam 40%.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Taksi Seoul, 5 km pada meteran yang dipublikasikan (hanya jarak, tanpa tunggu), dicek 20 Des 2026</caption>\n<thead><tr><th scope='col' class='num'>Waktu</th><th scope='col' class='num'>Tarif</th><th scope='col'>Band</th></tr></thead>\n<tbody>\n<tr><td class='num'>15:00</td><td class='num'>7.400</td><td>tidak ada</td></tr>\n<tr><td class='num'>22:30</td><td class='num'>8.920</td><td>+20% (22:00–23:00, 02:00–04:00)</td></tr>\n<tr><td class='num'>23:30</td><td class='num'>10.340</td><td>+40% (23:00–02:00)</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Hanya komponen jarak; waktu tunggu menambah 100 won per 30 detik dan perjalanan keluar Seoul menambah 20% (dibatasi 60% bersama tarif malam).</p>\n{{FIGURE}}\n<p>Pada tengah malam taksi 5 km sekitar enam setengah kali naik kereta bawah tanah (10.340 lawan 1.550), tetapi dibagi dua 5.170 seorang: cukup dekat sehingga waktu pintu ke pintu menang saat kereta sudah berhenti.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='till'>Aturan 9: kasir — tanpa tip, dan PPN sudah di dalam</h2>\n<p>Di Korea tidak ada tip, dan harga di menu sudah termasuk PPN 10%: bagi 11 untuk melihat pajaknya. Kopi <strong>5.000</strong> membawa PPN <strong>455</strong>, makan siang minimarket <strong>6.500</strong> membawa 591, dan 10.000 membawa 909. Pada struk 100.000, PPN-nya 9.091 dan pengembalian 7.000 adalah 77% darinya.</p>\n<p>Pengecualiannya adalah biaya layanan yang tercetak di tagihan hotel dan beberapa restoran mewah — biasanya 10% ditambahkan di atas, bukan tip yang Anda pilih.</p>\n{{CTA}}\n</section>"
+  }
+ }
+}

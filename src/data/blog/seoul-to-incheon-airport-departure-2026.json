@@ -1,0 +1,755 @@
+{
+ "slug": "seoul-to-incheon-airport-departure-2026",
+ "category": "transit",
+ "publish": "2026-12-20",
+ "updated": "2026-12-20",
+ "order": 100,
+ "cta": [
+  "airport-transfer",
+  "taxi-card"
+ ],
+ "langs": {
+  "en": {
+   "short": "05:20 first, 23:40 last, 4,750 won",
+   "kicker": "K-TripKit Blog · Airport & transit",
+   "h1": "Seoul to Incheon Airport: the 05:20 first train, the 23:40 last, and the 22:48 express",
+   "lead": "Departure day runs on a different timetable from arrival. From Seoul Station the airport-bound all-stop leaves at 05:20 first and 23:40 last — 4,750 won to Terminal 1 in 59 minutes, 5,350 to Terminal 2. The express is 13,000 won and 43 minutes, but its last run is 22:48.",
+   "title": "Seoul to Incheon Airport: first train 05:20, last 23:40, express 22:48",
+   "headline": "Departure day: the airport-bound train ends at 23:40",
+   "description": "Seoul Station to Incheon Airport: all-stop 4,750 (T1) / 5,350 (T2), 59 min; express 13,000, 43 min; bus 17,000; taxi 55,000–95,000 by area. First train 05:20, last 23:40, express last 22:48. Checked 20 Dec 2026.",
+   "summary": [
+    "The airport-bound all-stop leaves Seoul Station at 05:20 first and 23:40 last: 4,750 won to T1 (59 min) and 5,350 to T2; the express is 13,000 and 43 minutes, but its last run is 22:48.",
+    "From a hotel area the whole trip is 55 min (Hongdae), 59 (Seoul Station), 70 (Myeongdong), 85 (Gangnam) or 95 (Jamsil) by train — the same minutes as the bus, which costs 17,000 won.",
+    "A taxi is 55,000–65,000 from Hongdae to 80,000–95,000 from Jamsil, tolls included; between 23:00 and 02:00 the Seoul meter runs 40% higher."
+   ],
+   "keywords": [
+    "seoul to incheon airport",
+    "seoul station to incheon airport train",
+    "incheon airport first train",
+    "incheon airport last train",
+    "incheon airport bus 6015"
+   ],
+   "cover_alt": "A warm winter watercolor illustration of an airport train crossing a sea bridge toward a control tower at sunrise, a traveler with a suitcase waiting on the platform",
+   "figure_alt": "Bar chart of door-to-door minutes to Incheon Airport by area: Hongdae 55, Seoul Station 59, Myeongdong 70, Gangnam 85, Jamsil 95",
+   "figure_caption": "Door-to-door minutes from each area to Incheon Airport by airport train (K-TripKit transfer tool estimates), checked 20 Dec 2026.",
+   "figure": {
+    "unit": "min",
+    "bars": [
+     {
+      "label": "Hongdae",
+      "text": "55",
+      "value": 55,
+      "note": "6002 bus 65"
+     },
+     {
+      "label": "Seoul Station",
+      "text": "59",
+      "value": 59,
+      "note": "all-stop 4,750"
+     },
+     {
+      "label": "Myeongdong",
+      "text": "70",
+      "value": 70,
+      "note": "6015 bus 80",
+      "tone": "accent"
+     },
+     {
+      "label": "Gangnam",
+      "text": "85",
+      "value": 85,
+      "note": "6103 bus 85"
+     },
+     {
+      "label": "Jamsil",
+      "text": "95",
+      "value": 95,
+      "note": "6006 bus 95"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "What time is the first train from Seoul Station to Incheon Airport?",
+     "05:20. The all-stop reaches Terminal 1 in 59 minutes, about 06:20."
+    ],
+    [
+     "What is the last train from Seoul Station to Incheon Airport?",
+     "23:40 for the all-stop. The last express leaves at 22:48, and later departures end at Geomam, short of the terminals."
+    ],
+    [
+     "How much is the train from Seoul to Incheon Airport?",
+     "4,750 won to Terminal 1 and 5,350 to Terminal 2 on the all-stop; 13,000 on the express."
+    ],
+    [
+     "Is the airport bus cheaper than the train?",
+     "No. The airport bus is 17,000 won; the all-stop train is 4,750. The minutes are close: 80 against 70 to Myeongdong, 65 against 55 to Hongdae, 85 against 85 to Gangnam, 95 against 95 to Jamsil."
+    ],
+    [
+     "How much is a taxi to Incheon Airport?",
+     "Estimates including tolls: 55,000–65,000 from Hongdae, 65,000–75,000 from Myeongdong or Seoul Station, 75,000–90,000 from Gangnam and 80,000–95,000 from Jamsil."
+    ]
+   ],
+   "sources": [
+    [
+     "Airport Railroad (AREX) — Seoul Station timetable (airport-bound)",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "Airport Railroad (AREX) — all-stop train fares",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ],
+    [
+     "Airport Railroad (AREX) — express train: 13,000 won, 43 minutes",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Incheon International Airport — airport bus and terminal guide",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "Seoul Metropolitan Government — taxi fares and night surcharge",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer: one timetable decides departure day</h2>\n<p>Going to Incheon Airport is a different question from arriving. From Seoul Station the airport-bound <strong>all-stop leaves at 05:20 first and 23:40 last</strong>: <strong>4,750 won</strong> to Terminal 1 (59 minutes) and <strong>5,350 won</strong> to Terminal 2.</p>\n<p>The <strong>express</strong> is <strong>13,000 won</strong> and 43 minutes to T1 — but its <strong>last run is 22:48</strong>. After 23:40 the trains that still leave Seoul Station end at Geomam, short of the terminals.</p>\n<p>If the clock does not fit, the bus is 17,000 won and a taxi runs 55,000–95,000 by area, tolls included.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>The departure clock: 05:20, 22:48, 23:40</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Seoul Station to Incheon Airport, by option (checked 20 Dec 2026)</caption>\n<thead><tr><th scope='col'>Option</th><th scope='col' class='num'>To T1</th><th scope='col' class='num'>To T2</th><th scope='col' class='num'>Fare</th><th scope='col' class='num'>Last</th></tr></thead>\n<tbody>\n<tr><td>All-stop train</td><td class='num'>59 min</td><td class='num'>≈ 66 min</td><td class='num'>4,750 / 5,350</td><td class='num'>23:40</td></tr>\n<tr><td>Express train</td><td class='num'>43 min</td><td class='num'>51 min</td><td class='num'>13,000</td><td class='num'>22:48</td></tr>\n<tr><td>Airport bus</td><td class='num'>80 min</td><td class='num'>—</td><td class='num'>17,000</td><td class='num'>—</td></tr>\n<tr><td>Taxi</td><td class='num'>50–80 min</td><td class='num'>—</td><td class='num'>55,000–95,000</td><td class='num'>all night</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Train times and fares from Airport Railroad (AREX); bus minutes are the K-TripKit transfer tool estimates for the 6015 to Myeongdong; taxi range covers the five areas below, tolls included. All-stop is 4,750 to T1 and 5,350 to T2.</p>\n<p>The first train leaves at <strong>05:20</strong> and reaches T1 in 59 minutes — about <strong>06:20</strong>. A flight that boards before that has no train: it is the bus or a taxi.</p>\n<p>The last all-stop is <strong>23:40</strong>. Anything later leaves you at Geomam, not at a terminal, so the useful question is whether you can be at Seoul Station by 23:40.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='areas'>From five bases: train, bus and taxi</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Seoul to Incheon Airport from five bases, door to door (K-TripKit transfer tool estimates, checked 20 Dec 2026)</caption>\n<thead><tr><th scope='col'>Base</th><th scope='col' class='num'>Train</th><th scope='col'>Bus</th><th scope='col' class='num'>Taxi (incl. tolls)</th><th scope='col' class='num'>Taxi time</th></tr></thead>\n<tbody>\n<tr><td>Hongdae</td><td class='num'>55 min</td><td>6002 · 65 min</td><td class='num'>55,000–65,000</td><td class='num'>50 min</td></tr>\n<tr><td>Seoul Station</td><td class='num'>59 min</td><td>no direct bus</td><td class='num'>65,000–75,000</td><td class='num'>60 min</td></tr>\n<tr><td>Myeongdong</td><td class='num'>70 min</td><td>6015 · 80 min</td><td class='num'>65,000–75,000</td><td class='num'>65 min</td></tr>\n<tr><td>Gangnam</td><td class='num'>85 min</td><td>6103 · 85 min</td><td class='num'>75,000–90,000</td><td class='num'>75 min</td></tr>\n<tr><td>Jamsil</td><td class='num'>95 min</td><td>6006 · 95 min</td><td class='num'>80,000–95,000</td><td class='num'>80 min</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Door-to-door estimates including waiting, walking and the transfer inside Seoul. Traffic on the airport expressway can add 20–30 minutes to a bus in the evening rush. Figures checked 20 Dec 2026.</p>\n{{FIGURE}}\n<p>Gangnam and Jamsil are the rows where the bus matches the train on time and still costs 17,000: on those routes the extra money buys luggage space, not speed. Hongdae is the one base where the train is clearly faster (55 against 65 minutes).</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>What the extra 8,250 won buys</h2>\n<p>Express 13,000 minus all-stop 4,750 is <strong>8,250 won</strong>; 59 minutes minus 43 is <strong>16 minutes</strong>. That is <strong>516 won a minute</strong> for a reserved seat and a non-stop run from Seoul Station to the terminals.</p>\n<p>For four adults the gap becomes 19,000 against 52,000 — <strong>33,000 won</strong> for the same 16 minutes. The T2 fare is 600 won more than T1 (5,350 against 4,750) and about seven minutes more, because T2 is one station beyond T1.</p>\n<p>The all-stop needs no booking: tap a transit card at the gate. The express is a reserved seat, so buy it before you reach the platform rather than at the gate.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>After 23:40: the taxi and the night meter</h2>\n<p>From 23:40 the only way out is a car. The published estimates to the airport run from <strong>55,000–65,000</strong> from Hongdae to <strong>80,000–95,000</strong> from Jamsil, tolls included.</p>\n<p>Seoul's night bands: <strong>+20%</strong> from 22:00 to 23:00, <strong>+40%</strong> from 23:00 to 02:00, and <strong>+20%</strong> again from 02:00 to 04:00. A ride taken between 23:00 and 02:00 lands at the top of its range, not the bottom.</p>\n<p>Split four ways, 65,000–75,000 from Myeongdong is <strong>16,250–18,750</strong> a person — cheaper than the express per head if the group is four and the taxi is shared.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='pay'>Three checks on departure morning</h2>\n<p><strong>Check the terminal.</strong> T1 and T2 are one stop and 600 won apart on the train; the airline decides which one you need, so check it before you buy the ticket.</p>\n<p><strong>Check the last train against your flight.</strong> The all-stop ends at Seoul Station at 23:40 and the express at 22:48; a late-night flight needs one of those or a taxi.</p>\n<p><strong>Check the first train against an early flight.</strong> The 05:20 reaches T1 at about 06:20, so an early-morning departure falls outside the train entirely.</p>\n</section>"
+  },
+  "ko": {
+   "short": "첫차 05:20, 막차 23:40, 4,750원",
+   "kicker": "K-TripKit 블로그 · 교통·공항",
+   "h1": "서울에서 인천공항까지: 첫차 05:20, 막차 23:40, 직통열차 22:48",
+   "lead": "출국일은 도착일과 다른 시간표로 움직입니다. 서울역에서 공항행 일반열차는 첫차 05:20, 막차 23:40이고, 제1터미널까지 4,750원·59분, 제2터미널까지 5,350원입니다. 직통열차는 13,000원·43분이지만 막차가 22:48입니다.",
+   "title": "서울에서 인천공항까지: 첫차 05:20, 막차 23:40, 직통 22:48",
+   "headline": "출국일: 공항행 열차는 23:40에 끝난다",
+   "description": "서울역→인천공항: 일반열차 4,750(T1)/5,350(T2)·59분, 직통 13,000·43분, 버스 17,000, 택시 55,000~95,000(지역별). 첫차 05:20, 막차 23:40, 직통 막차 22:48. 2026-12-20 확인.",
+   "summary": [
+    "서울역 공항행 일반열차는 첫차 05:20, 막차 23:40이다. T1까지 4,750원·59분, T2까지 5,350원이고, 직통열차는 13,000원·43분이지만 막차가 22:48이다.",
+    "숙소 지역에서 문 앞까지는 열차로 홍대 55분, 서울역 59분, 명동 70분, 강남 85분, 잠실 95분이다. 버스와 분은 비슷하지만 요금은 17,000원.",
+    "택시는 홍대 55,000~65,000원부터 잠실 80,000~95,000원까지(통행료 포함)이고, 23:00~02:00에는 서울 미터기가 40% 더 올라간다."
+   ],
+   "keywords": [
+    "서울에서 인천공항",
+    "서울역 인천공항 열차",
+    "인천공항 첫차",
+    "인천공항 막차",
+    "공항버스 6015"
+   ],
+   "cover_alt": "해 뜨는 새벽, 바다 위 다리를 건너 관제탑으로 향하는 공항열차와 플랫폼에서 캐리어를 기다리는 여행자를 그린 따뜻한 겨울 수채화",
+   "figure_alt": "지역별 인천공항까지 문 앞 시간 막대 차트: 홍대 55, 서울역 59, 명동 70, 강남 85, 잠실 95",
+   "figure_caption": "지역별 인천공항까지 공항철도 문 앞 기준 소요 시간(K-TripKit 공항 이동 도구 추정), 2026-12-20 확인.",
+   "figure": {
+    "unit": "분",
+    "bars": [
+     {
+      "label": "홍대",
+      "text": "55",
+      "value": 55,
+      "note": "6002 버스 65분"
+     },
+     {
+      "label": "서울역",
+      "text": "59",
+      "value": 59,
+      "note": "일반열차 4,750"
+     },
+     {
+      "label": "명동",
+      "text": "70",
+      "value": 70,
+      "note": "6015 버스 80분",
+      "tone": "accent"
+     },
+     {
+      "label": "강남",
+      "text": "85",
+      "value": 85,
+      "note": "6103 버스 85분"
+     },
+     {
+      "label": "잠실",
+      "text": "95",
+      "value": 95,
+      "note": "6006 버스 95분"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "서울역에서 인천공항까지 첫차는 몇 시인가요?",
+     "05:20입니다. 일반열차로 제1터미널까지 59분 걸려 약 06:20에 닿습니다."
+    ],
+    [
+     "서울역에서 인천공항까지 막차는 몇 시인가요?",
+     "일반열차 23:40입니다. 직통열차 막차는 22:48이고, 그 뒤 출발하는 열차는 터미널이 아닌 검암에서 끝납니다."
+    ],
+    [
+     "서울에서 인천공항까지 기차 요금은 얼마인가요?",
+     "일반열차는 제1터미널 4,750원, 제2터미널 5,350원이고 직통열차는 13,000원입니다."
+    ],
+    [
+     "공항버스가 기차보다 싼가요?",
+     "아니요. 공항버스는 17,000원, 일반열차는 4,750원입니다. 시간은 비슷합니다. 명동 80 대 70분, 홍대 65 대 55분, 강남 85 대 85분, 잠실 95 대 95분."
+    ],
+    [
+     "인천공항까지 택시 요금은 얼마인가요?",
+     "통행료를 포함한 추정치로 홍대 55,000~65,000원, 명동·서울역 65,000~75,000원, 강남 75,000~90,000원, 잠실 80,000~95,000원입니다."
+    ]
+   ],
+   "sources": [
+    [
+     "공항철도(AREX) — 서울역 열차시각표(인천공항 방면)",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "공항철도(AREX) — 일반열차 운임",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ],
+    [
+     "공항철도(AREX) — 직통열차 13,000원·43분",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "인천국제공항 — 공항버스·터미널 안내",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "서울특별시 — 택시 요금과 심야 할증",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>결론: 출국일은 시간표 하나가 결정한다</h2>\n<p>인천공항으로 가는 일은 도착하는 일과 다른 질문입니다. 서울역에서 공항행 <strong>일반열차는 첫차 05:20, 막차 23:40</strong>이고, 제1터미널까지 <strong>4,750원</strong>(59분), 제2터미널까지 <strong>5,350원</strong>입니다.</p>\n<p><strong>직통열차</strong>는 <strong>13,000원</strong>·T1까지 43분이지만 <strong>막차가 22:48</strong>입니다. 23:40 이후에도 서울역을 떠나는 열차는 있지만 터미널이 아닌 검암에서 끝납니다.</p>\n<p>시간이 맞지 않으면 버스가 17,000원, 택시가 지역별 55,000~95,000원(통행료 포함)입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>출국일의 시계: 05:20, 22:48, 23:40</h2>\n<div class='table-wrap'><table class='data'>\n<caption>서울역→인천공항, 수단별(2026-12-20 확인)</caption>\n<thead><tr><th scope='col'>수단</th><th scope='col' class='num'>T1까지</th><th scope='col' class='num'>T2까지</th><th scope='col' class='num'>요금</th><th scope='col' class='num'>막차</th></tr></thead>\n<tbody>\n<tr><td>일반열차</td><td class='num'>59분</td><td class='num'>≈ 66분</td><td class='num'>4,750 / 5,350</td><td class='num'>23:40</td></tr>\n<tr><td>직통열차</td><td class='num'>43분</td><td class='num'>51분</td><td class='num'>13,000</td><td class='num'>22:48</td></tr>\n<tr><td>공항버스</td><td class='num'>80분</td><td class='num'>—</td><td class='num'>17,000</td><td class='num'>—</td></tr>\n<tr><td>택시</td><td class='num'>50~80분</td><td class='num'>—</td><td class='num'>55,000~95,000</td><td class='num'>밤샘</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>열차 시간과 요금은 공항철도(AREX), 버스 시간은 명동행 6015의 K-TripKit 공항 이동 도구 추정치, 택시 범위는 아래 다섯 지역 기준으로 통행료를 포함합니다. 일반열차는 T1 4,750원, T2 5,350원입니다.</p>\n<p>첫차는 <strong>05:20</strong>에 떠서 59분 뒤 T1에 닿습니다. 약 <strong>06:20</strong>입니다. 그보다 먼저 탑승하는 항공편에는 열차가 없습니다. 버스 아니면 택시입니다.</p>\n<p>일반열차 막차는 <strong>23:40</strong>입니다. 그 뒤의 열차는 터미널이 아니라 검암에 닿으므로, 쓸모 있는 질문은 \"23:40까지 서울역에 닿을 수 있는가\"입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='areas'>다섯 지역에서: 열차, 버스, 택시</h2>\n<div class='table-wrap'><table class='data'>\n<caption>다섯 지역에서 인천공항까지 문 앞 기준(K-TripKit 공항 이동 도구 추정, 2026-12-20 확인)</caption>\n<thead><tr><th scope='col'>지역</th><th scope='col' class='num'>열차</th><th scope='col'>버스</th><th scope='col' class='num'>택시(통행료 포함)</th><th scope='col' class='num'>택시 시간</th></tr></thead>\n<tbody>\n<tr><td>홍대</td><td class='num'>55분</td><td>6002 · 65분</td><td class='num'>55,000~65,000</td><td class='num'>50분</td></tr>\n<tr><td>서울역</td><td class='num'>59분</td><td>직행 버스 없음</td><td class='num'>65,000~75,000</td><td class='num'>60분</td></tr>\n<tr><td>명동</td><td class='num'>70분</td><td>6015 · 80분</td><td class='num'>65,000~75,000</td><td class='num'>65분</td></tr>\n<tr><td>강남</td><td class='num'>85분</td><td>6103 · 85분</td><td class='num'>75,000~90,000</td><td class='num'>75분</td></tr>\n<tr><td>잠실</td><td class='num'>95분</td><td>6006 · 95분</td><td class='num'>80,000~95,000</td><td class='num'>80분</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>대기·도보·서울 시내 환승을 포함한 문 앞 추정치입니다. 저녁 혼잡 시간대에는 공항고속도로 정체로 버스에 20~30분이 더 붙을 수 있습니다. 2026-12-20 확인.</p>\n{{FIGURE}}\n<p>버스가 시간에서 열차와 대등하면서도 17,000원을 더 받는 행은 강남과 잠실입니다. 이 노선에서 비싼 값은 속도가 아니라 짐 칸을 사는 것입니다. 열차가 분명히 빠른 곳은 홍대(55 대 65분)입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>8,250원이 사는 것</h2>\n<p>직통 13,000원에서 일반 4,750원을 빼면 <strong>8,250원</strong>, 59분에서 43분을 빼면 <strong>16분</strong>입니다. 서울역에서 터미널까지 논스톱·지정석을 위해 <strong>1분당 516원</strong>을 내는 셈입니다.</p>\n<p>어른 넷이면 차이는 19,000원 대 52,000원, 같은 16분에 <strong>33,000원</strong>입니다. T2 요금은 T1보다 600원 더(5,350원 대 4,750원)이고 시간도 약 7분 더 걸리는데, T2가 T1 다음 역이기 때문입니다.</p>\n<p>일반열차는 예약이 필요 없습니다. 개찰구에서 교통카드를 대면 됩니다. 직통열차는 지정석이라 승강장에 오기 전에 미리 사 두세요.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>23:40 이후: 택시와 심야 미터기</h2>\n<p>23:40이 지나면 남은 건 자동차뿐입니다. 공항까지 공개된 추정치는 홍대 <strong>55,000~65,000원</strong>부터 잠실 <strong>80,000~95,000원</strong>까지이고 통행료가 포함됩니다.</p>\n<p>서울의 심야 구간은 <strong>22:00~23:00 +20%</strong>, <strong>23:00~02:00 +40%</strong>, <strong>02:00~04:00 +20%</strong>입니다. 23:00~02:00에 타는 택시는 범위의 아래가 아니라 위쪽에 붙습니다.</p>\n<p>명동에서 65,000~75,000원을 넷이 나누면 <strong>1인 16,250~18,750원</strong>입니다. 네 명이 함께 탄다면 직통열차 1인 요금보다 쌉니다.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='pay'>출국 당일 아침 확인할 세 가지</h2>\n<p><strong>터미널을 확인하세요.</strong> T1과 T2는 열차로 한 역, 600원 차이입니다. 어느 쪽인지는 항공사가 정하므로 표를 사기 전에 확인하세요.</p>\n<p><strong>막차를 항공편과 맞춰 보세요.</strong> 일반열차는 서울역 23:40, 직통열차는 22:48에 끝납니다. 늦은 밤 비행기는 이 두 편 아니면 택시입니다.</p>\n<p><strong>첫차를 이른 아침 비행기와 맞춰 보세요.</strong> 05:20은 약 06:20에 T1에 닿으므로, 그보다 이른 출발편에는 열차가 아예 없습니다.</p>\n</section>"
+  },
+  "ja": {
+   "short": "始発05:20、終電23:40、4,750ウォン",
+   "kicker": "K-TripKitブログ · 空港・交通",
+   "h1": "ソウルから仁川空港へ：始発05:20、終電23:40、直通列車は22:48",
+   "lead": "出発日は到着日とは別の時刻表で動きます。ソウル駅発の空港行き普通列車は始発05:20、終電23:40で、第1ターミナルまで4,750ウォン・59分、第2ターミナルまで5,350ウォン。直通列車は13,000ウォン・43分ですが、終電は22:48です。",
+   "title": "ソウルから仁川空港へ：始発05:20、終電23:40、直通22:48",
+   "headline": "出発日：空港行き列車は23:40で終わる",
+   "description": "ソウル駅→仁川空港：普通列車4,750（T1）/5,350（T2）・59分、直通13,000・43分、バス17,000、タクシー55,000〜95,000（地域別）。始発05:20、終電23:40、直通終電22:48。2026年12月20日確認。",
+   "summary": [
+    "ソウル駅発の空港行き普通列車は始発05:20、終電23:40。T1まで4,750ウォン（59分）、T2まで5,350ウォン。直通列車は13,000ウォン・43分だが、終電は22:48。",
+    "ホテル地域からドア・トゥ・ドアで、弘大55分、ソウル駅59分、明洞70分、江南85分、蚕室95分。バスと分数はほぼ同じで、料金は17,000ウォン。",
+    "タクシーは弘大55,000〜65,000ウォンから蚕室80,000〜95,000ウォンまで（通行料込み）。23:00〜02:00はソウルのメーターが40%上がる。"
+   ],
+   "keywords": [
+    "ソウル 仁川空港",
+    "ソウル駅 仁川空港 列車",
+    "仁川空港 始発",
+    "仁川空港 終電",
+    "空港バス 6015"
+   ],
+   "cover_alt": "夜明けの海の橋を渡り管制塔へ向かう空港列車と、ホームでスーツケースを待つ旅行者を描いた温かい冬の水彩画",
+   "figure_alt": "地域別の仁川空港までのドア・トゥ・ドア時間の棒グラフ：弘大55、ソウル駅59、明洞70、江南85、蚕室95",
+   "figure_caption": "各地域から仁川空港までの空港鉄道ドア・トゥ・ドア時間（K-TripKit空港移動ツールの推定）、2026年12月20日確認。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "弘大",
+      "text": "55",
+      "value": 55,
+      "note": "6002バス65分"
+     },
+     {
+      "label": "ソウル駅",
+      "text": "59",
+      "value": 59,
+      "note": "普通列車4,750"
+     },
+     {
+      "label": "明洞",
+      "text": "70",
+      "value": 70,
+      "note": "6015バス80分",
+      "tone": "accent"
+     },
+     {
+      "label": "江南",
+      "text": "85",
+      "value": 85,
+      "note": "6103バス85分"
+     },
+     {
+      "label": "蚕室",
+      "text": "95",
+      "value": 95,
+      "note": "6006バス95分"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "ソウル駅から仁川空港への始発は何時ですか？",
+     "05:20です。普通列車は第1ターミナルまで59分で、約06:20に着きます。"
+    ],
+    [
+     "ソウル駅から仁川空港への終電は何時ですか？",
+     "普通列車は23:40です。直通列車の終電は22:48で、それ以降の列車はターミナルではなく黔岩（コムアム）止まりです。"
+    ],
+    [
+     "ソウルから仁川空港までの列車運賃はいくらですか？",
+     "普通列車は第1ターミナル4,750ウォン、第2ターミナル5,350ウォン、直通列車は13,000ウォンです。"
+    ],
+    [
+     "空港バスは列車より安いですか？",
+     "いいえ。空港バスは17,000ウォン、普通列車は4,750ウォンです。分数は近く、明洞80対70分、弘大65対55分、江南85対85分、蚕室95対95分です。"
+    ],
+    [
+     "仁川空港までのタクシー代はいくらですか？",
+     "通行料込みの推定で、弘大55,000〜65,000ウォン、明洞・ソウル駅65,000〜75,000ウォン、江南75,000〜90,000ウォン、蚕室80,000〜95,000ウォンです。"
+    ]
+   ],
+   "sources": [
+    [
+     "空港鉄道（AREX）— ソウル駅時刻表（仁川空港方面）",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "空港鉄道（AREX）— 普通列車運賃",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ],
+    [
+     "空港鉄道（AREX）— 直通列車 13,000ウォン・43分",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "仁川国際空港 — 空港バス・ターミナル案内",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "ソウル特別市 — タクシー運賃と深夜割増",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論：出発日は1つの時刻表が決める</h2>\n<p>仁川空港へ行くことは、到着することとは別の問いです。ソウル駅発の空港行き<strong>普通列車は始発05:20、終電23:40</strong>で、第1ターミナルまで<strong>4,750ウォン</strong>（59分）、第2ターミナルまで<strong>5,350ウォン</strong>です。</p>\n<p><strong>直通列車</strong>は<strong>13,000ウォン</strong>・T1まで43分ですが、<strong>終電は22:48</strong>です。23:40以降もソウル駅を出る列車はありますが、ターミナルではなく黔岩止まりです。</p>\n<p>時間が合わなければバスが17,000ウォン、タクシーは地域別55,000〜95,000ウォン（通行料込み）です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>出発日の時計：05:20、22:48、23:40</h2>\n<div class='table-wrap'><table class='data'>\n<caption>ソウル駅→仁川空港、手段別（2026年12月20日確認）</caption>\n<thead><tr><th scope='col'>手段</th><th scope='col' class='num'>T1まで</th><th scope='col' class='num'>T2まで</th><th scope='col' class='num'>運賃</th><th scope='col' class='num'>終電</th></tr></thead>\n<tbody>\n<tr><td>普通列車</td><td class='num'>59分</td><td class='num'>≈ 66分</td><td class='num'>4,750 / 5,350</td><td class='num'>23:40</td></tr>\n<tr><td>直通列車</td><td class='num'>43分</td><td class='num'>51分</td><td class='num'>13,000</td><td class='num'>22:48</td></tr>\n<tr><td>空港バス</td><td class='num'>80分</td><td class='num'>—</td><td class='num'>17,000</td><td class='num'>—</td></tr>\n<tr><td>タクシー</td><td class='num'>50〜80分</td><td class='num'>—</td><td class='num'>55,000〜95,000</td><td class='num'>終夜</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>列車の時間と運賃は空港鉄道（AREX）、バスの分数は明洞行き6015のK-TripKit空港移動ツールの推定、タクシーの範囲は下の5地域で通行料込み。普通列車はT1 4,750ウォン、T2 5,350ウォン。</p>\n<p>始発は<strong>05:20</strong>に出て59分後、T1に着きます。およそ<strong>06:20</strong>です。それより早い便に列車はありません。バスかタクシーです。</p>\n<p>普通列車の終電は<strong>23:40</strong>です。それ以降の列車はターミナルではなく黔岩に着くので、意味のある問いは「23:40までにソウル駅に来られるか」です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='areas'>5つの地域から：列車、バス、タクシー</h2>\n<div class='table-wrap'><table class='data'>\n<caption>5つの地域から仁川空港までドア・トゥ・ドア（K-TripKit空港移動ツールの推定、2026年12月20日確認）</caption>\n<thead><tr><th scope='col'>地域</th><th scope='col' class='num'>列車</th><th scope='col'>バス</th><th scope='col' class='num'>タクシー（通行料込み）</th><th scope='col' class='num'>タクシー時間</th></tr></thead>\n<tbody>\n<tr><td>弘大</td><td class='num'>55分</td><td>6002・65分</td><td class='num'>55,000〜65,000</td><td class='num'>50分</td></tr>\n<tr><td>ソウル駅</td><td class='num'>59分</td><td>直行バスなし</td><td class='num'>65,000〜75,000</td><td class='num'>60分</td></tr>\n<tr><td>明洞</td><td class='num'>70分</td><td>6015・80分</td><td class='num'>65,000〜75,000</td><td class='num'>65分</td></tr>\n<tr><td>江南</td><td class='num'>85分</td><td>6103・85分</td><td class='num'>75,000〜90,000</td><td class='num'>75分</td></tr>\n<tr><td>蚕室</td><td class='num'>95分</td><td>6006・95分</td><td class='num'>80,000〜95,000</td><td class='num'>80分</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>待ち時間・徒歩・ソウル市内の乗り換えを含むドア・トゥ・ドアの推定です。夕方の混雑時は空港高速道路の渋滞でバスに20〜30分余分にかかることがあります。2026年12月20日確認。</p>\n{{FIGURE}}\n<p>バスが時間で列車に並びながら17,000ウォンを余分に取るのが江南と蚕室の行です。この区間で払う上乗せは速さではなく荷物置き場を買うものです。列車がはっきり速いのは弘大（55対65分）です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>8,250ウォンで買うもの</h2>\n<p>直通13,000ウォンから普通4,750ウォンを引くと<strong>8,250ウォン</strong>、59分から43分を引くと<strong>16分</strong>です。ソウル駅からターミナルまでノンストップ・指定席のために<strong>1分516ウォン</strong>を払う計算です。</p>\n<p>大人4人なら差は19,000ウォン対52,000ウォン、同じ16分に<strong>33,000ウォン</strong>です。T2の運賃はT1より600ウォン高く（5,350対4,750）、時間も約7分長いのは、T2がT1の次の駅だからです。</p>\n<p>普通列車は予約不要で、改札で交通カードをタッチします。直通列車は指定席なので、ホームに来る前に買ってください。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>23:40以降：タクシーと深夜メーター</h2>\n<p>23:40を過ぎると残るのは車だけです。空港までの公表推定は弘大<strong>55,000〜65,000ウォン</strong>から蚕室<strong>80,000〜95,000ウォン</strong>までで、通行料込みです。</p>\n<p>ソウルの深夜帯は<strong>22:00〜23:00 +20%</strong>、<strong>23:00〜02:00 +40%</strong>、<strong>02:00〜04:00 +20%</strong>です。23:00〜02:00に乗るタクシーは範囲の下ではなく上に寄ります。</p>\n<p>明洞から65,000〜75,000ウォンを4人で割ると<strong>1人16,250〜18,750ウォン</strong>です。4人で相乗りするなら直通列車の1人分より安くなります。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='pay'>出発日の朝に確認する3つのこと</h2>\n<p><strong>ターミナルを確認する。</strong>T1とT2は列車で1駅、600ウォン差です。どちらかは航空会社が決めるので、切符を買う前に確認してください。</p>\n<p><strong>終電をフライトと照らし合わせる。</strong>普通列車はソウル駅23:40、直通列車は22:48で終わります。深夜便はこの2本かタクシーです。</p>\n<p><strong>始発を早朝便と照らし合わせる。</strong>05:20は約06:20にT1に着くので、それより早い便には列車がありません。</p>\n</section>"
+  },
+  "zh-tw": {
+   "short": "首班 05:20、末班 23:40、4,750 韓元",
+   "kicker": "K-TripKit 部落格 · 機場・交通",
+   "h1": "首爾到仁川機場：首班車 05:20、末班車 23:40，直達車 22:48",
+   "lead": "出發日和抵達日跑的是不同的時刻表。從首爾站出發的機場普通列車首班 05:20、末班 23:40，到第 1 航廈 4,750 韓元・59 分鐘，到第 2 航廈 5,350 韓元。直達車 13,000 韓元・43 分鐘，但末班是 22:48。",
+   "title": "首爾到仁川機場：首班車 05:20、末班車 23:40、直達 22:48",
+   "headline": "出發日：開往機場的列車 23:40 就結束了",
+   "description": "首爾站→仁川機場：普通列車 4,750（T1）/5,350（T2）・59 分鐘，直達 13,000・43 分鐘，巴士 17,000，計程車 55,000～95,000（依地區）。首班 05:20、末班 23:40、直達末班 22:48。2026-12-20 確認。",
+   "summary": [
+    "首爾站開往機場的普通列車首班 05:20、末班 23:40：到 T1 4,750 韓元（59 分鐘），到 T2 5,350 韓元；直達車 13,000 韓元・43 分鐘，但末班是 22:48。",
+    "從住宿地區出發，門到門時間為弘大 55 分、首爾站 59 分、明洞 70 分、江南 85 分、蠶室 95 分，和巴士幾乎相同，但巴士要 17,000 韓元。",
+    "計程車從弘大 55,000～65,000 韓元到蠶室 80,000～95,000 韓元（含通行費）；23:00 至 02:00 首爾計程車跳表加 40%。"
+   ],
+   "keywords": [
+    "首爾 仁川機場",
+    "首爾站 仁川機場 列車",
+    "仁川機場 首班車",
+    "仁川機場 末班車",
+    "機場巴士 6015"
+   ],
+   "cover_alt": "日出時分機場列車駛過海上大橋朝管制塔前進，旅客在月台上等著行李箱的溫暖冬日光水彩插畫",
+   "figure_alt": "各地區到仁川機場的門到門分鐘數長條圖：弘大 55、首爾站 59、明洞 70、江南 85、蠶室 95",
+   "figure_caption": "各地區搭機場鐵路到仁川機場的門到門分鐘數（K-TripKit 機場移動工具估算），2026-12-20 確認。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "弘大",
+      "text": "55",
+      "value": 55,
+      "note": "6002 巴士 65 分"
+     },
+     {
+      "label": "首爾站",
+      "text": "59",
+      "value": 59,
+      "note": "普通列車 4,750"
+     },
+     {
+      "label": "明洞",
+      "text": "70",
+      "value": 70,
+      "note": "6015 巴士 80 分",
+      "tone": "accent"
+     },
+     {
+      "label": "江南",
+      "text": "85",
+      "value": 85,
+      "note": "6103 巴士 85 分"
+     },
+     {
+      "label": "蠶室",
+      "text": "95",
+      "value": 95,
+      "note": "6006 巴士 95 分"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "首爾站到仁川機場的首班車是幾點？",
+     "05:20。普通列車 59 分鐘抵達第 1 航廈，約 06:20。"
+    ],
+    [
+     "首爾站到仁川機場的末班車是幾點？",
+     "普通列車 23:40。直達車末班 22:48，之後的列車只到黔岩，不到航廈。"
+    ],
+    [
+     "首爾到仁川機場的火車票價多少？",
+     "普通列車到第 1 航廈 4,750 韓元、第 2 航廈 5,350 韓元；直達車 13,000 韓元。"
+    ],
+    [
+     "機場巴士比火車便宜嗎？",
+     "沒有。機場巴士 17,000 韓元，普通列車 4,750 韓元。時間相近：明洞 80 對 70 分、弘大 65 對 55 分、江南 85 對 85 分、蠶室 95 對 95 分。"
+    ],
+    [
+     "到仁川機場的計程車多少錢？",
+     "含通行費的估算：弘大 55,000～65,000 韓元、明洞或首爾站 65,000～75,000 韓元、江南 75,000～90,000 韓元、蠶室 80,000～95,000 韓元。"
+    ]
+   ],
+   "sources": [
+    [
+     "空港鐵道（AREX）— 首爾站時刻表（往仁川機場）",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "空港鐵道（AREX）— 普通列車票價",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ],
+    [
+     "空港鐵道（AREX）— 直達車 13,000 韓元・43 分鐘",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "仁川國際機場 — 機場巴士與航廈指南",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "首爾特別市 — 計程車費率與夜間加成",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論：出發日由一份時刻表決定</h2>\n<p>去仁川機場和抵達仁川機場是兩個不同的問題。從首爾站出發的機場<strong>普通列車首班 05:20、末班 23:40</strong>，到第 1 航廈 <strong>4,750 韓元</strong>（59 分鐘），到第 2 航廈 <strong>5,350 韓元</strong>。</p>\n<p><strong>直達車</strong>是 <strong>13,000 韓元</strong>、到 T1 43 分鐘，但<strong>末班是 22:48</strong>。23:40 之後仍有列車離開首爾站，但只到黔岩，不到航廈。</p>\n<p>時間對不上就搭巴士 17,000 韓元，或計程車依地區 55,000～95,000 韓元（含通行費）。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>出發日的時鐘：05:20、22:48、23:40</h2>\n<div class='table-wrap'><table class='data'>\n<caption>首爾站→仁川機場，依交通方式（2026-12-20 確認）</caption>\n<thead><tr><th scope='col'>方式</th><th scope='col' class='num'>到 T1</th><th scope='col' class='num'>到 T2</th><th scope='col' class='num'>票價</th><th scope='col' class='num'>末班</th></tr></thead>\n<tbody>\n<tr><td>普通列車</td><td class='num'>59 分</td><td class='num'>≈ 66 分</td><td class='num'>4,750 / 5,350</td><td class='num'>23:40</td></tr>\n<tr><td>直達車</td><td class='num'>43 分</td><td class='num'>51 分</td><td class='num'>13,000</td><td class='num'>22:48</td></tr>\n<tr><td>機場巴士</td><td class='num'>80 分</td><td class='num'>—</td><td class='num'>17,000</td><td class='num'>—</td></tr>\n<tr><td>計程車</td><td class='num'>50～80 分</td><td class='num'>—</td><td class='num'>55,000～95,000</td><td class='num'>整夜</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>列車時間與票價來自機場鐵道（AREX）；巴士分鐘數為 K-TripKit 機場移動工具對明洞 6015 的估算；計程車範圍以本文五個地區為準、含通行費。普通列車 T1 4,750 韓元、T2 5,350 韓元。</p>\n<p>首班 <strong>05:20</strong> 出發，59 分鐘後到 T1，約 <strong>06:20</strong>。比這更早登機的班機沒有火車，只能搭巴士或計程車。</p>\n<p>普通列車末班是 <strong>23:40</strong>。之後的列車到黔岩而不是航廈，所以真正有用的問題是「能不能在 23:40 前到首爾站」。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='areas'>從五個地區出發：火車、巴士、計程車</h2>\n<div class='table-wrap'><table class='data'>\n<caption>五個地區到仁川機場的門到門時間（K-TripKit 機場移動工具估算，2026-12-20 確認）</caption>\n<thead><tr><th scope='col'>地區</th><th scope='col' class='num'>火車</th><th scope='col'>巴士</th><th scope='col' class='num'>計程車（含通行費）</th><th scope='col' class='num'>計程車時間</th></tr></thead>\n<tbody>\n<tr><td>弘大</td><td class='num'>55 分</td><td>6002・65 分</td><td class='num'>55,000～65,000</td><td class='num'>50 分</td></tr>\n<tr><td>首爾站</td><td class='num'>59 分</td><td>無直達巴士</td><td class='num'>65,000～75,000</td><td class='num'>60 分</td></tr>\n<tr><td>明洞</td><td class='num'>70 分</td><td>6015・80 分</td><td class='num'>65,000～75,000</td><td class='num'>65 分</td></tr>\n<tr><td>江南</td><td class='num'>85 分</td><td>6103・85 分</td><td class='num'>75,000～90,000</td><td class='num'>75 分</td></tr>\n<tr><td>蠶室</td><td class='num'>95 分</td><td>6006・95 分</td><td class='num'>80,000～95,000</td><td class='num'>80 分</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>含等候、步行與首爾市內轉乘的門到門估算。傍晚尖峰時段機場高速公路壅塞，巴士可能多花 20～30 分鐘。2026-12-20 確認。</p>\n{{FIGURE}}\n<p>巴士時間和火車打平、卻仍多收 17,000 韓元的，是江南和蠶室這兩列。這兩條線上多付的錢買的是行李空間，不是速度。火車明顯較快的是弘大（55 對 65 分）。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>多付的 8,250 韓元買到什麼</h2>\n<p>直達 13,000 減普通 4,750 是 <strong>8,250 韓元</strong>；59 分鐘減 43 分鐘是 <strong>16 分鐘</strong>。等於每分鐘 <strong>516 韓元</strong>，買的是首爾站到航廈的中途不停的指定席。</p>\n<p>四位成人就差成 19,000 對 52,000，同樣 16 分鐘要 <strong>33,000 韓元</strong>。T2 票價比 T1 多 600 韓元（5,350 對 4,750）、時間多約 7 分鐘，因為 T2 是 T1 的下一站。</p>\n<p>普通列車不用訂位，在閘門刷交通卡即可；直達車是指定席，請在上月台前先買好票。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>23:40 之後：計程車與夜間跳表</h2>\n<p>23:40 過後只剩車。到機場的公開估算從弘大 <strong>55,000～65,000 韓元</strong>到蠶室 <strong>80,000～95,000 韓元</strong>，含通行費。</p>\n<p>首爾的夜間加價時段為：<strong>22:00～23:00 +20%</strong>、<strong>23:00～02:00 +40%</strong>、<strong>02:00～04:00 +20%</strong>。在 23:00 至 02:00 搭的車會落在範圍的上緣，不是下緣。</p>\n<p>明洞的 65,000～75,000 韓元四人分攤，每人 <strong>16,250～18,750 韓元</strong>；四個人一起搭，比每人一張直達車票便宜。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='pay'>出發日早上要確認的三件事</h2>\n<p><strong>確認航廈。</strong>T1 和 T2 在火車上差一站、600 韓元；去哪個由航空公司決定，買票前先確認。</p>\n<p><strong>把末班和班機對起來。</strong>普通列車首爾站 23:40 結束，直達車 22:48。深夜班機只有這兩班或計程車。</p>\n<p><strong>把首班和早班機對起來。</strong>05:20 約 06:20 才到 T1，比這更早的班機完全搭不到火車。</p>\n</section>"
+  },
+  "zh-cn": {
+   "short": "首班 05:20、末班 23:40、4,750 韩元",
+   "kicker": "K-TripKit 博客 · 机场·交通",
+   "h1": "首尔到仁川机场：首班车 05:20、末班车 23:40，直达车 22:48",
+   "lead": "出发日和抵达日跑的是不同的时刻表。从首尔站出发的机场普通列车首班 05:20、末班 23:40，到第 1 航站楼 4,750 韩元・59 分钟，到第 2 航站楼 5,350 韩元。直达车 13,000 韩元・43 分钟，但末班是 22:48。",
+   "title": "首尔到仁川机场：首班车 05:20、末班车 23:40、直达 22:48",
+   "headline": "出发日：开往机场的列车 23:40 就结束了",
+   "description": "首尔站→仁川机场：普通列车 4,750（T1）/5,350（T2）・59 分钟，直达 13,000・43 分钟，巴士 17,000，出租车 55,000～95,000（按地区）。首班 05:20、末班 23:40、直达末班 22:48。2026-12-20 确认。",
+   "summary": [
+    "首尔站开往机场的普通列车首班 05:20、末班 23:40：到 T1 4,750 韩元（59 分钟），到 T2 5,350 韩元；直达车 13,000 韩元・43 分钟，但末班是 22:48。",
+    "从住宿地区出发，门到门时间为弘大 55 分、首尔站 59 分、明洞 70 分、江南 85 分、蚕室 95 分，和巴士几乎相同，但巴士要 17,000 韩元。",
+    "出租车从弘大 55,000～65,000 韩元到蚕室 80,000～95,000 韩元（含通行费）；23:00 至 02:00 首尔计价器加 40%。"
+   ],
+   "keywords": [
+    "首尔 仁川机场",
+    "首尔站 仁川机场 列车",
+    "仁川机场 首班车",
+    "仁川机场 末班车",
+    "机场巴士 6015"
+   ],
+   "cover_alt": "日出时分机场列车驶过海上大桥朝管制塔前进，旅客在站台等着行李箱的温暖冬日光水彩插画",
+   "figure_alt": "各地区到仁川机场的门到门分钟数柱状图：弘大 55、首尔站 59、明洞 70、江南 85、蚕室 95",
+   "figure_caption": "各地区搭机场铁路到仁川机场的门到门分钟数（K-TripKit 机场移动工具估算），2026-12-20 确认。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "弘大",
+      "text": "55",
+      "value": 55,
+      "note": "6002 巴士 65 分"
+     },
+     {
+      "label": "首尔站",
+      "text": "59",
+      "value": 59,
+      "note": "普通列车 4,750"
+     },
+     {
+      "label": "明洞",
+      "text": "70",
+      "value": 70,
+      "note": "6015 巴士 80 分",
+      "tone": "accent"
+     },
+     {
+      "label": "江南",
+      "text": "85",
+      "value": 85,
+      "note": "6103 巴士 85 分"
+     },
+     {
+      "label": "蚕室",
+      "text": "95",
+      "value": 95,
+      "note": "6006 巴士 95 分"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "首尔站到仁川机场的首班车是几点？",
+     "05:20。普通列车 59 分钟抵达第 1 航站楼，约 06:20。"
+    ],
+    [
+     "首尔站到仁川机场的末班车是几点？",
+     "普通列车 23:40。直达车末班 22:48，之后的列车只到黔岩，不到航站楼。"
+    ],
+    [
+     "首尔到仁川机场的火车票价多少？",
+     "普通列车到第 1 航站楼 4,750 韩元、第 2 航站楼 5,350 韩元；直达车 13,000 韩元。"
+    ],
+    [
+     "机场巴士比火车便宜吗？",
+     "不。机场巴士 17,000 韩元，普通列车 4,750 韩元。时间相近：明洞 80 对 70 分、弘大 65 对 55 分、江南 85 对 85 分、蚕室 95 对 95 分。"
+    ],
+    [
+     "到仁川机场的出租车多少钱？",
+     "含通行费的估算：弘大 55,000～65,000 韩元、明洞或首尔站 65,000～75,000 韩元、江南 75,000～90,000 韩元、蚕室 80,000～95,000 韩元。"
+    ]
+   ],
+   "sources": [
+    [
+     "机场铁路（AREX）— 首尔站时刻表（往仁川机场）",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "机场铁路（AREX）— 普通列车票价",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ],
+    [
+     "机场铁路（AREX）— 直达车 13,000 韩元・43 分钟",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "仁川国际机场 — 机场巴士与航站楼指南",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "首尔特别市 — 出租车费率与夜间加价",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>结论：出发日由一张时刻表决定</h2>\n<p>去仁川机场和抵达仁川机场是两个不同的问题。从首尔站出发的机场<strong>普通列车首班 05:20、末班 23:40</strong>，到第 1 航站楼 <strong>4,750 韩元</strong>（59 分钟），到第 2 航站楼 <strong>5,350 韩元</strong>。</p>\n<p><strong>直达车</strong>是 <strong>13,000 韩元</strong>、到 T1 43 分钟，但<strong>末班是 22:48</strong>。23:40 之后仍有列车离开首尔站，但只到黔岩，不到航站楼。</p>\n<p>时间对不上就坐巴士 17,000 韩元，或出租车按地区 55,000～95,000 韩元（含通行费）。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>出发日的时钟：05:20、22:48、23:40</h2>\n<div class='table-wrap'><table class='data'>\n<caption>首尔站→仁川机场，按交通方式（2026-12-20 确认）</caption>\n<thead><tr><th scope='col'>方式</th><th scope='col' class='num'>到 T1</th><th scope='col' class='num'>到 T2</th><th scope='col' class='num'>票价</th><th scope='col' class='num'>末班</th></tr></thead>\n<tbody>\n<tr><td>普通列车</td><td class='num'>59 分</td><td class='num'>≈ 66 分</td><td class='num'>4,750 / 5,350</td><td class='num'>23:40</td></tr>\n<tr><td>直达车</td><td class='num'>43 分</td><td class='num'>51 分</td><td class='num'>13,000</td><td class='num'>22:48</td></tr>\n<tr><td>机场巴士</td><td class='num'>80 分</td><td class='num'>—</td><td class='num'>17,000</td><td class='num'>—</td></tr>\n<tr><td>出租车</td><td class='num'>50～80 分</td><td class='num'>—</td><td class='num'>55,000～95,000</td><td class='num'>整夜</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>列车时间与票价来自机场铁路（AREX）；巴士分钟数为 K-TripKit 机场移动工具对明洞 6015 的估算；出租车范围以本文五个地区为准、含通行费。普通列车 T1 4,750 韩元、T2 5,350 韩元。</p>\n<p>首班 <strong>05:20</strong> 出发，59 分钟后到 T1，约 <strong>06:20</strong>。比这更早登机的航班没有火车，只能坐巴士或出租车。</p>\n<p>普通列车末班是 <strong>23:40</strong>。之后的列车到黔岩而不是航站楼，所以真正有用的问题是「能不能在 23:40 前到首尔站」。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='areas'>从五个地区出发：火车、巴士、出租车</h2>\n<div class='table-wrap'><table class='data'>\n<caption>五个地区到仁川机场的门到门时间（K-TripKit 机场移动工具估算，2026-12-20 确认）</caption>\n<thead><tr><th scope='col'>地区</th><th scope='col' class='num'>火车</th><th scope='col'>巴士</th><th scope='col' class='num'>出租车（含通行费）</th><th scope='col' class='num'>出租车时间</th></tr></thead>\n<tbody>\n<tr><td>弘大</td><td class='num'>55 分</td><td>6002・65 分</td><td class='num'>55,000～65,000</td><td class='num'>50 分</td></tr>\n<tr><td>首尔站</td><td class='num'>59 分</td><td>无直达巴士</td><td class='num'>65,000～75,000</td><td class='num'>60 分</td></tr>\n<tr><td>明洞</td><td class='num'>70 分</td><td>6015・80 分</td><td class='num'>65,000～75,000</td><td class='num'>65 分</td></tr>\n<tr><td>江南</td><td class='num'>85 分</td><td>6103・85 分</td><td class='num'>75,000～90,000</td><td class='num'>75 分</td></tr>\n<tr><td>蚕室</td><td class='num'>95 分</td><td>6006・95 分</td><td class='num'>80,000～95,000</td><td class='num'>80 分</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>含等候、步行与首尔市内换乘的门到门估算。傍晚高峰时段机场高速公路拥堵，巴士可能多花 20～30 分钟。2026-12-20 确认。</p>\n{{FIGURE}}\n<p>巴士时间与火车打平、却仍多收 17,000 韩元的，是江南和蚕室这两行。这两条线上多付的钱买的是行李空间，不是速度。火车明显更快的是弘大（55 对 65 分）。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>多付的 8,250 韩元买到什么</h2>\n<p>直达 13,000 减普通 4,750 是 <strong>8,250 韩元</strong>；59 分钟减 43 分钟是 <strong>16 分钟</strong>。等于每分钟 <strong>516 韩元</strong>，买的是首尔站到航站楼中途不停的指定席。</p>\n<p>四位成人就差成 19,000 对 52,000，同样 16 分钟要 <strong>33,000 韩元</strong>。T2 票价比 T1 多 600 韩元（5,350 对 4,750）、时间多约 7 分钟，因为 T2 是 T1 的下一站。</p>\n<p>普通列车不用订座，在闸机刷交通卡即可；直达车是指定席，请在上站台前先买好票。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>23:40 之后：出租车与夜间计价</h2>\n<p>23:40 过后只剩车。到机场的公开估算从弘大 <strong>55,000～65,000 韩元</strong>到蚕室 <strong>80,000～95,000 韩元</strong>，含通行费。</p>\n<p>首尔的夜间加价时段为：<strong>22:00～23:00 +20%</strong>、<strong>23:00～02:00 +40%</strong>、<strong>02:00～04:00 +20%</strong>。在 23:00 至 02:00 坐的车会落在范围的上缘，不是下缘。</p>\n<p>明洞的 65,000～75,000 韩元四人分摊，每人 <strong>16,250～18,750 韩元</strong>；四个人一起坐，比每人一张直达车票便宜。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='pay'>出发日早上要确认的三件事</h2>\n<p><strong>确认航站楼。</strong>T1 和 T2 在火车上差一站、600 韩元；去哪个由航空公司决定，买票前先确认。</p>\n<p><strong>把末班和航班对起来。</strong>普通列车首尔站 23:40 结束，直达车 22:48。深夜航班只有这两班或出租车。</p>\n<p><strong>把首班和早班机对起来。</strong>05:20 约 06:20 才到 T1，比这更早的航班完全坐不到火车。</p>\n</section>"
+  },
+  "es": {
+   "short": "Primero 05:20, último 23:40, 4.750 wones",
+   "kicker": "Blog de K-TripKit · Aeropuerto y transporte",
+   "h1": "De Seúl al aeropuerto de Incheon: primer tren 05:20, último 23:40 y expreso 22:48",
+   "lead": "El día de salida corre con otro horario que el de llegada. Desde la Estación de Seúl, el tren de todas las paradas hacia el aeropuerto sale a las 05:20 y por última vez a las 23:40: 4.750 wones a la Terminal 1 en 59 minutos, 5.350 a la Terminal 2. El expreso cuesta 13.000 wones y tarda 43 minutos, pero su última salida es a las 22:48.",
+   "title": "De Seúl al aeropuerto de Incheon: primer tren 05:20, último 23:40, expreso 22:48",
+   "headline": "Día de salida: el tren al aeropuerto termina a las 23:40",
+   "description": "De la Estación de Seúl al aeropuerto de Incheon: todas las paradas 4.750 (T1) / 5.350 (T2), 59 min; expreso 13.000, 43 min; bus 17.000; taxi 55.000–95.000 por zona. Primer tren 05:20, último 23:40, expreso 22:48. 20 dic 2026.",
+   "summary": [
+    "El tren de todas las paradas hacia el aeropuerto sale de la Estación de Seúl por primera vez a las 05:20 y por última a las 23:40: 4.750 wones a T1 (59 min) y 5.350 a T2; el expreso cuesta 13.000 y tarda 43 minutos, pero su última salida es a las 22:48.",
+    "Desde una zona de hoteles el viaje puerta a puerta es de 55 min (Hongdae), 59 (Estación de Seúl), 70 (Myeongdong), 85 (Gangnam) o 95 (Jamsil) en tren, los mismos minutos que el bus, que cuesta 17.000 wones.",
+    "El taxi va de 55.000–65.000 desde Hongdae a 80.000–95.000 desde Jamsil, con peajes incluidos; entre las 23:00 y las 02:00 el taxímetro de Seúl sube un 40%."
+   ],
+   "keywords": [
+    "seul a aeropuerto incheon",
+    "estacion de seul aeropuerto tren",
+    "primer tren incheon",
+    "ultimo tren incheon",
+    "bus aeropuerto 6015"
+   ],
+   "cover_alt": "Ilustración acuarela invernal de un tren de aeropuerto cruzando un puente sobre el mar hacia una torre de control al amanecer, un viajero con maleta en el andén",
+   "figure_alt": "Gráfico de minutos puerta a puerta al aeropuerto de Incheon por zona: Hongdae 55, Estación de Seúl 59, Myeongdong 70, Gangnam 85, Jamsil 95",
+   "figure_caption": "Minutos puerta a puerta de cada zona al aeropuerto de Incheon en tren del aeropuerto (estimaciones de la herramienta de traslado de K-TripKit), revisado el 20 dic 2026.",
+   "figure": {
+    "unit": "min",
+    "bars": [
+     {
+      "label": "Hongdae",
+      "text": "55",
+      "value": 55,
+      "note": "bus 6002, 65"
+     },
+     {
+      "label": "Est. de Seúl",
+      "text": "59",
+      "value": 59,
+      "note": "todas las paradas 4.750"
+     },
+     {
+      "label": "Myeongdong",
+      "text": "70",
+      "value": 70,
+      "note": "bus 6015, 80",
+      "tone": "accent"
+     },
+     {
+      "label": "Gangnam",
+      "text": "85",
+      "value": 85,
+      "note": "bus 6103, 85"
+     },
+     {
+      "label": "Jamsil",
+      "text": "95",
+      "value": 95,
+      "note": "bus 6006, 95"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "¿A qué hora sale el primer tren de la Estación de Seúl al aeropuerto de Incheon?",
+     "A las 05:20. El de todas las paradas llega a la Terminal 1 en 59 minutos, hacia las 06:20."
+    ],
+    [
+     "¿Cuál es el último tren de la Estación de Seúl al aeropuerto de Incheon?",
+     "A las 23:40, el de todas las paradas. El último expreso sale a las 22:48 y las salidas posteriores terminan en Geomam, sin llegar a las terminales."
+    ],
+    [
+     "¿Cuánto cuesta el tren de Seúl al aeropuerto de Incheon?",
+     "4.750 wones a la Terminal 1 y 5.350 a la Terminal 2 en el de todas las paradas; 13.000 en el expreso."
+    ],
+    [
+     "¿El bus del aeropuerto es más barato que el tren?",
+     "No. El bus cuesta 17.000 wones y el tren de todas las paradas 4.750. Los minutos son parecidos: 80 frente a 70 a Myeongdong, 65 frente a 55 a Hongdae, 85 frente a 85 a Gangnam y 95 frente a 95 a Jamsil."
+    ],
+    [
+     "¿Cuánto cuesta un taxi al aeropuerto de Incheon?",
+     "Estimaciones con peajes: 55.000–65.000 desde Hongdae, 65.000–75.000 desde Myeongdong o la Estación de Seúl, 75.000–90.000 desde Gangnam y 80.000–95.000 desde Jamsil."
+    ]
+   ],
+   "sources": [
+    [
+     "Airport Railroad (AREX) — horario de la Estación de Seúl (dirección aeropuerto)",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "Airport Railroad (AREX) — tarifas del tren de todas las paradas",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ],
+    [
+     "Airport Railroad (AREX) — tren expreso: 13.000 wones, 43 minutos",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Aeropuerto Internacional de Incheon — buses y guía de terminales",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "Gobierno Metropolitano de Seúl — tarifas de taxi y recargo nocturno",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>La respuesta corta: un horario decide el día de salida</h2>\n<p>Ir al aeropuerto de Incheon es otra pregunta que llegar. Desde la Estación de Seúl, el <strong>tren de todas las paradas</strong> hacia el aeropuerto <strong>sale a las 05:20 por primera vez y a las 23:40 por última</strong>: <strong>4.750 wones</strong> a la Terminal 1 (59 minutos) y <strong>5.350 wones</strong> a la Terminal 2.</p>\n<p>El <strong>expreso</strong> cuesta <strong>13.000 wones</strong> y tarda 43 minutos a T1, pero su <strong>última salida es a las 22:48</strong>. Después de las 23:40, los trenes que aún salen de la Estación de Seúl terminan en Geomam, sin llegar a las terminales.</p>\n<p>Si el reloj no encaja, el bus cuesta 17.000 wones y un taxi va de 55.000 a 95.000 según la zona, con peajes incluidos.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>El reloj del día de salida: 05:20, 22:48, 23:40</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Estación de Seúl al aeropuerto de Incheon, por opción (revisado el 20 dic 2026)</caption>\n<thead><tr><th scope='col'>Opción</th><th scope='col' class='num'>A T1</th><th scope='col' class='num'>A T2</th><th scope='col' class='num'>Tarifa</th><th scope='col' class='num'>Último</th></tr></thead>\n<tbody>\n<tr><td>Tren, todas las paradas</td><td class='num'>59 min</td><td class='num'>≈ 66 min</td><td class='num'>4.750 / 5.350</td><td class='num'>23:40</td></tr>\n<tr><td>Tren expreso</td><td class='num'>43 min</td><td class='num'>51 min</td><td class='num'>13.000</td><td class='num'>22:48</td></tr>\n<tr><td>Bus de aeropuerto</td><td class='num'>80 min</td><td class='num'>—</td><td class='num'>17.000</td><td class='num'>—</td></tr>\n<tr><td>Taxi</td><td class='num'>50–80 min</td><td class='num'>—</td><td class='num'>55.000–95.000</td><td class='num'>toda la noche</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Horarios y tarifas del tren: Airport Railroad (AREX); los minutos del bus son estimaciones de la herramienta de traslado de K-TripKit para el 6015 a Myeongdong; el rango del taxi cubre las cinco zonas de abajo, con peajes. El de todas las paradas cuesta 4.750 a T1 y 5.350 a T2.</p>\n<p>El primer tren sale a las <strong>05:20</strong> y llega a T1 en 59 minutos: hacia las <strong>06:20</strong>. Un vuelo que embarque antes no tiene tren: es el bus o un taxi.</p>\n<p>El último tren de todas las paradas es a las <strong>23:40</strong>. Después te deja en Geomam, no en una terminal, así que la pregunta útil es si puedes estar en la Estación de Seúl a las 23:40.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='areas'>Desde cinco bases: tren, bus y taxi</h2>\n<div class='table-wrap'><table class='data'>\n<caption>De Seúl al aeropuerto de Incheon desde cinco bases, puerta a puerta (estimaciones de la herramienta de K-TripKit, revisado el 20 dic 2026)</caption>\n<thead><tr><th scope='col'>Base</th><th scope='col' class='num'>Tren</th><th scope='col'>Bus</th><th scope='col' class='num'>Taxi (con peajes)</th><th scope='col' class='num'>Tiempo de taxi</th></tr></thead>\n<tbody>\n<tr><td>Hongdae</td><td class='num'>55 min</td><td>6002 · 65 min</td><td class='num'>55.000–65.000</td><td class='num'>50 min</td></tr>\n<tr><td>Estación de Seúl</td><td class='num'>59 min</td><td>sin bus directo</td><td class='num'>65.000–75.000</td><td class='num'>60 min</td></tr>\n<tr><td>Myeongdong</td><td class='num'>70 min</td><td>6015 · 80 min</td><td class='num'>65.000–75.000</td><td class='num'>65 min</td></tr>\n<tr><td>Gangnam</td><td class='num'>85 min</td><td>6103 · 85 min</td><td class='num'>75.000–90.000</td><td class='num'>75 min</td></tr>\n<tr><td>Jamsil</td><td class='num'>95 min</td><td>6006 · 95 min</td><td class='num'>80.000–95.000</td><td class='num'>80 min</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Estimaciones puerta a puerta con espera, caminata y transbordo dentro de Seúl. El tráfico en la autopista del aeropuerto puede sumar 20–30 minutos a un bus en hora punta. Datos revisados el 20 dic 2026.</p>\n{{FIGURE}}\n<p>Gangnam y Jamsil son las filas donde el bus iguala al tren en tiempo y aun así cuesta 17.000: en esas rutas el dinero extra compra espacio para maletas, no velocidad. Hongdae es la única base donde el tren es claramente más rápido (55 frente a 65 minutos).</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>Qué compran los 8.250 wones de más</h2>\n<p>Expreso 13.000 menos todas las paradas 4.750 son <strong>8.250 wones</strong>; 59 minutos menos 43 son <strong>16 minutos</strong>. Son <strong>516 wones por minuto</strong> por un asiento reservado y un viaje sin paradas de la Estación de Seúl a las terminales.</p>\n<p>Para cuatro adultos la diferencia pasa a 19.000 frente a 52.000: <strong>33.000 wones</strong> por los mismos 16 minutos. La tarifa de T2 es 600 wones más que la de T1 (5.350 frente a 4.750) y unos siete minutos más, porque T2 es una estación después de T1.</p>\n<p>El de todas las paradas no necesita reserva: se pasa la tarjeta de transporte en el molinete. El expreso es asiento reservado, así que cómpralo antes de llegar al andén.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>Después de las 23:40: el taxi y el taxímetro nocturno</h2>\n<p>Desde las 23:40 la única salida es un coche. Las estimaciones publicadas al aeropuerto van de <strong>55.000–65.000</strong> desde Hongdae a <strong>80.000–95.000</strong> desde Jamsil, con peajes.</p>\n<p>Las franjas nocturnas de Seúl: <strong>+20%</strong> de 22:00 a 23:00, <strong>+40%</strong> de 23:00 a 02:00 y <strong>+20%</strong> otra vez de 02:00 a 04:00. Un viaje entre las 23:00 y las 02:00 cae en el tope de su rango, no en el suelo.</p>\n<p>Entre cuatro, 65.000–75.000 desde Myeongdong son <strong>16.250–18.750</strong> por persona: sale más barato que el expreso por cabeza si el grupo es de cuatro y comparte taxi.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='pay'>Tres comprobaciones la mañana de la salida</h2>\n<p><strong>Comprueba la terminal.</strong> T1 y T2 están a una parada y 600 wones en el tren; la aerolínea decide cuál necesitas, así que míralo antes de comprar el billete.</p>\n<p><strong>Comprueba el último tren frente a tu vuelo.</strong> El de todas las paradas termina en la Estación de Seúl a las 23:40 y el expreso a las 22:48; un vuelo de madrugada necesita uno de esos o un taxi.</p>\n<p><strong>Comprueba el primer tren frente a un vuelo temprano.</strong> El de las 05:20 llega a T1 hacia las 06:20, así que una salida muy temprano queda fuera del tren.</p>\n</section>"
+  },
+  "id": {
+   "short": "Pertama 05:20, terakhir 23:40, 4.750 won",
+   "kicker": "Blog K-TripKit · Bandara & transportasi",
+   "h1": "Seoul ke Bandara Incheon: kereta pertama 05:20, terakhir 23:40, ekspres 22:48",
+   "lead": "Hari keberangkatan memakai jadwal yang berbeda dari hari kedatangan. Dari Stasiun Seoul, kereta bandara yang berhenti di semua stasiun berangkat pertama pukul 05:20 dan terakhir 23:40 — 4.750 won ke Terminal 1 dalam 59 menit, 5.350 ke Terminal 2. Kereta ekspres 13.000 won dan 43 menit, tetapi keberangkatan terakhirnya 22:48.",
+   "title": "Seoul ke Bandara Incheon: kereta pertama 05:20, terakhir 23:40, ekspres 22:48",
+   "headline": "Hari keberangkatan: kereta ke bandara berakhir pukul 23:40",
+   "description": "Stasiun Seoul ke Bandara Incheon: semua stanza 4.750 (T1) / 5.350 (T2), 59 mnt; ekspres 13.000, 43 mnt; bus 17.000; taksi 55.000–95.000 per kawasan. Kereta pertama 05:20, terakhir 23:40, ekspres 22:48. Dicek 20 Des 2026.",
+   "summary": [
+    "Kereta bandara yang berhenti di semua stasiun berangkat dari Stasiun Seoul pertama pukul 05:20 dan terakhir 23:40: 4.750 won ke T1 (59 menit) dan 5.350 ke T2; kereta ekspres 13.000 dan 43 menit, tetapi keberangkatan terakhirnya 22:48.",
+    "Dari kawasan hotel, perjalanan pintu ke pintu 55 menit (Hongdae), 59 (Stasiun Seoul), 70 (Myeongdong), 85 (Gangnam), atau 95 (Jamsil) naik kereta — menit yang sama dengan bus, yang berharga 17.000 won.",
+    "Taksi 55.000–65.000 dari Hongdae sampai 80.000–95.000 dari Jamsil, termasuk tol; antara pukul 23:00 dan 02:00 meteran Seoul naik 40%."
+   ],
+   "keywords": [
+    "seoul ke bandara incheon",
+    "stasiun seoul bandara incheon kereta",
+    "kereta pertama incheon",
+    "kereta terakhir incheon",
+    "bus bandara 6015"
+   ],
+   "cover_alt": "Ilustrasi cat air musim dingin kereta bandara melintasi jembatan di atas laut menuju menara kontrol saat matahari terbit, traveler dengan koper di peron",
+   "figure_alt": "Grafik batang menit pintu ke pintu ke Bandara Incheon per kawasan: Hongdae 55, Stasiun Seoul 59, Myeongdong 70, Gangnam 85, Jamsil 95",
+   "figure_caption": "Menit pintu ke pintu dari tiap kawasan ke Bandara Incheon dengan kereta bandara (estimasi alat transfer K-TripKit), dicek 20 Des 2026.",
+   "figure": {
+    "unit": "mnt",
+    "bars": [
+     {
+      "label": "Hongdae",
+      "text": "55",
+      "value": 55,
+      "note": "bus 6002, 65"
+     },
+     {
+      "label": "St. Seoul",
+      "text": "59",
+      "value": 59,
+      "note": "semua stanza 4.750"
+     },
+     {
+      "label": "Myeongdong",
+      "text": "70",
+      "value": 70,
+      "note": "bus 6015, 80",
+      "tone": "accent"
+     },
+     {
+      "label": "Gangnam",
+      "text": "85",
+      "value": 85,
+      "note": "bus 6103, 85"
+     },
+     {
+      "label": "Jamsil",
+      "text": "95",
+      "value": 95,
+      "note": "bus 6006, 95"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Jam berapa kereta pertama dari Stasiun Seoul ke Bandara Incheon?",
+     "05:20. Kereta semua stanza tiba di Terminal 1 dalam 59 menit, sekitar 06:20."
+    ],
+    [
+     "Kapan kereta terakhir dari Stasiun Seoul ke Bandara Incheon?",
+     "23:40 untuk kereta semua stanza. Ekspres terakhir 22:48, dan keberangkatan setelahnya berakhir di Geomam, belum sampai terminal."
+    ],
+    [
+     "Berapa tarif kereta dari Seoul ke Bandara Incheon?",
+     "4.750 won ke Terminal 1 dan 5.350 ke Terminal 2 untuk semua stanza; 13.000 untuk ekspres."
+    ],
+    [
+     "Apakah bus bandara lebih murah dari kereta?",
+     "Tidak. Bus bandara 17.000 won, kereta semua stanza 4.750. Menitnya mirip: 80 lawan 70 ke Myeongdong, 65 lawan 55 ke Hongdae, 85 lawan 85 ke Gangnam, 95 lawan 95 ke Jamsil."
+    ],
+    [
+     "Berapa tarif taksi ke Bandara Incheon?",
+     "Estimasi termasuk tol: 55.000–65.000 dari Hongdae, 65.000–75.000 dari Myeongdong atau Stasiun Seoul, 75.000–90.000 dari Gangnam, dan 80.000–95.000 dari Jamsil."
+    ]
+   ],
+   "sources": [
+    [
+     "Airport Railroad (AREX) — jadwal Stasiun Seoul (arah bandara)",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "Airport Railroad (AREX) — tarif kereta semua stanza",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ],
+    [
+     "Airport Railroad (AREX) — kereta ekspres: 13.000 won, 43 menit",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Bandara Internasional Incheon — bus bandara dan panduan terminal",
+     "https://www.airport.kr/ap/en/index.do"
+    ],
+    [
+     "Pemerintah Metropolitan Seoul — tarif taksi dan tarif malam",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>Jawaban singkat: satu jadwal menentukan hari keberangkatan</h2>\n<p>Pergi ke Bandara Incheon adalah pertanyaan yang berbeda dari tiba di sana. Dari Stasiun Seoul, <strong>kereta semua stanza</strong> arah bandara <strong>berangkat pertama pukul 05:20 dan terakhir 23:40</strong>: <strong>4.750 won</strong> ke Terminal 1 (59 menit) dan <strong>5.350 won</strong> ke Terminal 2.</p>\n<p><strong>Kereta ekspres</strong> <strong>13.000 won</strong> dan 43 menit ke T1 — tetapi <strong>keberangkatan terakhirnya 22:48</strong>. Setelah 23:40, kereta yang masih berangkat dari Stasiun Seoul berakhir di Geomam, belum sampai terminal.</p>\n<p>Kalau jamnya tidak cocok, bus 17.000 won dan taksi 55.000–95.000 per kawasan, termasuk tol.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>Jam keberangkatan: 05:20, 22:48, 23:40</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Stasiun Seoul ke Bandara Incheon, per pilihan (dicek 20 Des 2026)</caption>\n<thead><tr><th scope='col'>Pilihan</th><th scope='col' class='num'>Ke T1</th><th scope='col' class='num'>Ke T2</th><th scope='col' class='num'>Tarif</th><th scope='col' class='num'>Terakhir</th></tr></thead>\n<tbody>\n<tr><td>Kereta semua stanza</td><td class='num'>59 mnt</td><td class='num'>≈ 66 mnt</td><td class='num'>4.750 / 5.350</td><td class='num'>23:40</td></tr>\n<tr><td>Kereta ekspres</td><td class='num'>43 mnt</td><td class='num'>51 mnt</td><td class='num'>13.000</td><td class='num'>22:48</td></tr>\n<tr><td>Bus bandara</td><td class='num'>80 mnt</td><td class='num'>—</td><td class='num'>17.000</td><td class='num'>—</td></tr>\n<tr><td>Taksi</td><td class='num'>50–80 mnt</td><td class='num'>—</td><td class='num'>55.000–95.000</td><td class='num'>sepanjang malam</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Waktu dan tarif kereta dari Airport Railroad (AREX); menit bus adalah estimasi alat transfer K-TripKit untuk 6015 ke Myeongdong; rentang taksi mencakup lima kawasan di bawah, termasuk tol. Semua stanza 4.750 ke T1 dan 5.350 ke T2.</p>\n<p>Kereta pertama berangkat <strong>05:20</strong> dan tiba di T1 59 menit kemudian — sekitar <strong>06:20</strong>. Penerbangan yang boarding sebelum itu tidak punya kereta: pilihannya bus atau taksi.</p>\n<p>Kereta semua stanza terakhir <strong>23:40</strong>. Setelah itu kereta menurunkan Anda di Geomam, bukan terminal, jadi pertanyaan yang berguna adalah apakah Anda bisa tiba di Stasiun Seoul sebelum 23:40.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='areas'>Dari lima kawasan: kereta, bus, dan taksi</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Seoul ke Bandara Incheon dari lima kawasan, pintu ke pintu (estimasi alat transfer K-TripKit, dicek 20 Des 2026)</caption>\n<thead><tr><th scope='col'>Kawasan</th><th scope='col' class='num'>Kereta</th><th scope='col'>Bus</th><th scope='col' class='num'>Taksi (termasuk tol)</th><th scope='col' class='num'>Waktu taksi</th></tr></thead>\n<tbody>\n<tr><td>Hongdae</td><td class='num'>55 mnt</td><td>6002 · 65 mnt</td><td class='num'>55.000–65.000</td><td class='num'>50 mnt</td></tr>\n<tr><td>Stasiun Seoul</td><td class='num'>59 mnt</td><td>tanpa bus langsung</td><td class='num'>65.000–75.000</td><td class='num'>60 mnt</td></tr>\n<tr><td>Myeongdong</td><td class='num'>70 mnt</td><td>6015 · 80 mnt</td><td class='num'>65.000–75.000</td><td class='num'>65 mnt</td></tr>\n<tr><td>Gangnam</td><td class='num'>85 mnt</td><td>6103 · 85 mnt</td><td class='num'>75.000–90.000</td><td class='num'>75 mnt</td></tr>\n<tr><td>Jamsil</td><td class='num'>95 mnt</td><td>6006 · 95 mnt</td><td class='num'>80.000–95.000</td><td class='num'>80 mnt</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Estimasi pintu ke pintu termasuk menunggu, berjalan, dan transit di dalam Seoul. Kemacetan di jalan tol bandara bisa menambah 20–30 menit pada bus saat jam sibuk sore. Dicek 20 Des 2026.</p>\n{{FIGURE}}\n<p>Gangnam dan Jamsil adalah baris di mana bus menyamai kereta dalam waktu tetapi tetap berharga 17.000: di rute itu uang ekstra membeli ruang koper, bukan kecepatan. Hongdae satu-satunya kawasan yang keretanya jelas lebih cepat (55 lawan 65 menit).</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>Apa yang dibeli 8.250 won ekstra</h2>\n<p>Ekspres 13.000 dikurangi semua stanza 4.750 adalah <strong>8.250 won</strong>; 59 menit dikurangi 43 adalah <strong>16 menit</strong>. Itu <strong>516 won per menit</strong> untuk kursi yang dipesan dan perjalanan tanpa henti dari Stasiun Seoul ke terminal.</p>\n<p>Untuk empat orang dewasa selisihnya jadi 19.000 lawan 52.000 — <strong>33.000 won</strong> untuk 16 menit yang sama. Tarif T2 600 won lebih mahal dari T1 (5.350 lawan 4.750) dan sekitar tujuh menit lebih lama, karena T2 satu stasiun setelah T1.</p>\n<p>Kereta semua stanza tidak perlu reservasi: tempel kartu transportasi di gerbang. Kereta ekspres memakai kursi pesanan, jadi beli sebelum sampai di peron.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>Setelah 23:40: taksi dan meteran malam</h2>\n<p>Dari 23:40 satu-satunya jalan keluar adalah mobil. Estimasi yang dipublikasikan ke bandara mulai dari <strong>55.000–65.000</strong> dari Hongdae sampai <strong>80.000–95.000</strong> dari Jamsil, termasuk tol.</p>\n<p>Tarif malam Seoul: <strong>+20%</strong> pukul 22:00–23:00, <strong>+40%</strong> pukul 23:00–02:00, dan <strong>+20%</strong> lagi pukul 02:00–04:00. Perjalanan antara pukul 23:00 dan 02:00 jatuh di ujung atas rentangnya, bukan bawah.</p>\n<p>Dibagi empat, 65.000–75.000 dari Myeongdong menjadi <strong>16.250–18.750</strong> per orang — lebih murah daripada ekspres per kepala kalau berempat dan berbagi taksi.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='pay'>Tiga hal yang perlu dicek pagi hari keberangkatan</h2>\n<p><strong>Cek terminal.</strong> T1 dan T2 berjarak satu stasiun dan 600 won di kereta; maskapai yang menentukan mana yang Anda butuhkan, jadi cek sebelum membeli tiket.</p>\n<p><strong>Cocokkan kereta terakhir dengan penerbangan.</strong> Semua stanza berakhir di Stasiun Seoul pukul 23:40 dan ekspres 22:48; penerbangan tengah malam butuh salah satunya atau taksi.</p>\n<p><strong>Cocokkan kereta pertama dengan penerbangan pagi.</strong> 05:20 tiba di T1 sekitar 06:20, jadi keberangkatan lebih pagi sama sekali di luar jangkauan kereta.</p>\n</section>"
+  }
+ }
+}

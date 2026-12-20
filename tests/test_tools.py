@@ -1019,6 +1019,109 @@ check("₩1.750" in _GG["es"]["body"] and "₩1.650" in _GG["es"]["body"],
 check("₩1.750" in _GG["id"]["body"] and "₩1.650" in _GG["id"]["body"],
       "gimpo post: id fare figures missing")
 
+# Jeju three-day course: stop minutes from COURSES jeju-3d, taxi fares from
+# TAXI_CITIES jeju, one night band 23:00-04:00 at 20%.
+JEJU = POSTS["jeju-three-day-itinerary-hamdeok-seongsan-2026"]["langs"]["en"]["body"]
+_JJ = {c["id"]: c for c in data.COURSES}["jeju-3d"]
+_JJ_MIN = sum(s[4] for s in _JJ["stops"])
+check(_JJ_MIN == 430, f"jeju post: course minutes are {_JJ_MIN}, not 430")
+check(len(_JJ["stops"]) == 5, "jeju post: stop count drifted")
+check(all(s[3] == "" for s in _JJ["stops"]), "jeju post: a stop now has a subway line")
+for _stop in _JJ["stops"]:
+    check(f"{_stop[4]}" in JEJU, f"jeju post: stop minutes {_stop[4]} missing")
+check(90 + 120 == 210 and "210" in JEJU, "jeju post: Day 1 minutes drifted")
+check(90 + 60 == 150 and "150" in JEJU, "jeju post: Day 2 minutes drifted")
+check(210 + 150 + 70 == 430, "jeju post: days no longer add to 430")
+check(430 - 70 == 360 and "360" in JEJU, "jeju post: the two-day course drifted")
+check(90 + 120 + 90 == 300 and "300" in JEJU, "jeju post: the three-stop course drifted")
+_JT = data.TAXI_CITIES["jeju"]
+check(_JT["base"] == 4_300 and _JT["base_km"] == 2.0 and "4,300" in JEJU and "2.0 km" in JEJU,
+      "jeju post: taxi base drifted")
+check(_JT["per_m"] == 126 and _JT["per_won"] == 100 and "126 m" in JEJU,
+      "jeju post: taxi distance step drifted")
+check(_JT["time_sec"] == 31 and "31 seconds" in JEJU, "jeju post: taxi time step drifted")
+def _jeju_fare(km: float) -> int:
+    return _JT["base"] + round(max(0.0, km - _JT["base_km"]) * 1000 / _JT["per_m"]) * _JT["per_won"]
+for _km, _won in ((3, 5_100), (5, 6_700), (10, 10_600)):
+    check(_jeju_fare(_km) == _won, f"jeju post: {_km} km taxi fare computed {_jeju_fare(_km)}")
+    check(f"{_won:,}" in JEJU, f"jeju post: {_won:,} taxi fare missing")
+check(round(_jeju_fare(10) * 1.2 / 100) * 100 == 12_700 and "12,700" in JEJU,
+      "jeju post: the 23:30 night fare drifted")
+check(_JT["night"] == [("23:00", "04:00", 0.20)], "jeju post: the single 20% night band drifted")
+for _t in ("23:00", "04:00"):
+    check(_t in JEJU, f"jeju post: night band time {_t} missing")
+
+# Seoul to Incheon Airport: AREX fares, first/last trains, AIRPORT_AREAS
+# minutes and taxi ranges, and the express premium arithmetic.
+TOICN = POSTS["seoul-to-incheon-airport-departure-2026"]["langs"]["en"]["body"]
+check(data.AREX_T1_SEOUL == 4_750 and data.AREX_T2_SEOUL == 5_350 and data.AREX_EXPRESS == 13_000,
+      "to-airport post: AREX fares drifted")
+for _v in ("4,750", "5,350", "13,000", "17,000", "05:20", "23:40", "22:48", "43", "59"):
+    check(_v in TOICN, f"to-airport post: {_v} missing")
+for _a in data.AIRPORT_AREAS:
+    check(f"{_a['arex_min']} min" in TOICN, f"to-airport post: train {_a['arex_min']} min missing")
+    lo, hi = _a["taxi"]
+    check(f"{lo:,}–{hi:,}" in TOICN, f"to-airport post: taxi range {lo:,}–{hi:,} missing")
+    if _a.get("bus"):
+        check(f"{_a['bus']}" in TOICN and f"{_a['bus_min']} min" in TOICN,
+              f"to-airport post: bus {_a['bus']} {_a['bus_min']} min missing")
+_ga = data.AIRPORT_AREAS
+check(data.AIRPORT_BUS_FARE == 17_000 and "17,000" in TOICN, "to-airport post: bus fare drifted")
+check(data.AREX_EXPRESS - data.AREX_T1_SEOUL == 8_250 and "8,250" in TOICN,
+      "to-airport post: the express premium drifted")
+check(59 - 43 == 16 and round(8_250 / 16) == 516 and "516" in TOICN,
+      "to-airport post: the 516 won a minute figure drifted")
+check(data.AREX_T1_SEOUL * 4 == 19_000 and data.AREX_EXPRESS * 4 == 52_000
+      and "19,000" in TOICN and "52,000" in TOICN, "to-airport post: four-adult totals drifted")
+_my = {a["id"]: a for a in data.AIRPORT_AREAS}["myeongdong"]["taxi"]
+check(_my == (65_000, 75_000) and "16,250" in TOICN and "18,750" in TOICN,
+      "to-airport post: four-way taxi split drifted")
+_se = data.TAXI_CITIES["seoul"]
+check(_se["night"] == [("22:00", "23:00", 0.20), ("23:00", "02:00", 0.40), ("02:00", "04:00", 0.20)],
+      "to-airport post: Seoul night bands drifted")
+
+# Savings post: nine price rules, all from data.py values.
+SAVE = POSTS["korea-trip-savings-price-rules-2026"]["langs"]["en"]["body"]
+check(data.SUBWAY_FARE == 1_550 and data.TMONEY_CARD_PRICE == 3_000
+      and "1,550" in SAVE and "1,650" in SAVE and "1,240" in SAVE,
+      "savings post: subway fare anchors drifted")
+check(data.TMONEY_CARD_PRICE // (1_650 - 1_550) == 30 and "30th ride" in SAVE,
+      "savings post: the 30-ride break-even drifted")
+for _p, _taps in ((1, 4), (3, 7), (7, 13)):
+    check(math.ceil(data.CLIMATE_PASS[_p] / data.SUBWAY_FARE) == _taps,
+          f"savings post: Climate Card {_p}-day break-even drifted")
+for _v in ("5,000", "10,000", "20,000", "32,550", "23,000", "9,550"):
+    check(_v in SAVE, f"savings post: {_v} missing")
+check(1_550 * 21 == 32_550 and 20_000 + 3_000 == 23_000 and 32_550 - 23_000 == 9_550,
+      "savings post: the 7-day Climate Card arithmetic drifted")
+check(2 * 1_550 + 900 + 550 == 4_550 and 4 * 1_550 == 6_200 and 2 * 1_550 + 2 * 550 == 4_200,
+      "savings post: family fare arithmetic drifted")
+for _v in ("4,550", "6,200", "4,200", "550", "900"):
+    check(_v in SAVE, f"savings post: family figure {_v} missing")
+for _amt in (15_000, 20_000, 50_000, 100_000, 300_000, 1_000_000):
+    check(f"{refund_for(_amt):,}" in SAVE, f"savings post: refund for {_amt:,} missing")
+check(refund_for(100_000) * 3 == 21_000 and "21,000" in SAVE, "savings post: split refund drifted")
+for _v in (data.REFUND_MIN, data.INSTANT_MAX_RECEIPT, data.INSTANT_MAX_TRIP,
+           data.DOWNTOWN_MAX_RECEIPT, data.CUSTOMS_CHECK_REFUND):
+    check(f"{_v:,}" in SAVE, f"savings post: cap {_v:,} missing")
+_ST = data.TAXI_CITIES["seoul"]
+check(_ST["base"] == 4_800 and _ST["base_km"] == 1.6 and "4,800" in SAVE and "1.6 km" in SAVE,
+      "savings post: Seoul taxi base drifted")
+def _seoul_fare5() -> int:
+    return _ST["base"] + round((5 - _ST["base_km"]) * 1000 / _ST["per_m"]) * _ST["per_won"]
+check(_seoul_fare5() == 7_400 and "7,400" in SAVE, "savings post: 5 km daytime fare drifted")
+check("8,920" in SAVE and "10,340" in SAVE, "savings post: 5 km night fares missing")
+for _v in ("455", "591", "909", "9,091", "77%"):
+    check(_v in SAVE, f"savings post: VAT figure {_v} missing")
+
+# Brackets-post es/id backfill: both languages present with the same table.
+_BK = POSTS["korea-tax-refund-brackets-thresholds-2026"]["langs"]
+check("es" in _BK and "id" in _BK, "brackets post: es/id backfill missing")
+check("₩7.000" in _BK["es"]["body"] and "74.999" in _BK["es"]["body"],
+      "brackets post: es figures missing")
+check("₩7.000" in _BK["id"]["body"] and "74.999" in _BK["id"]["body"],
+      "brackets post: id figures missing")
+
 # the hub must feature exactly one post
 check(sum(1 for p in POSTS.values() if p.get("featured")) == 1,
       "blog: more than one featured post")
