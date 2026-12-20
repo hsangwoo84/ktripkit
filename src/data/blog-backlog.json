@@ -6,7 +6,7 @@
   "Rotate categories: never three posts in the same category in a row.",
   "Every schema field below is required: slug, category, priority, intent, query, tool, angle."
  ],
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "queue": [
   {
    "slug": "gimpo-airport-to-seoul-arrival-guide-2026",
@@ -385,7 +385,7 @@
    "tool": "tax-refund",
    "angle": "The table is stepped: the 30,000 / 50,000 / 75,000 / 100,000 cliffs, split receipts between 150,000 and 400,000, and the caps.",
    "published": "2026-12-13",
-   "note": "written off-queue on 13 Dec 2026 (the bracket-table angle was not in the list)"
+   "note": "written off-queue on 13 Dec 2026 (the bracket-table angle was not in the list); es/id added 2026-12-20"
   },
   {
    "slug": "seoul-evening-route-hongdae-mangwon-hangang-2026",
@@ -518,6 +518,39 @@
    "angle": "The eight NUMBER_PRICES read aloud (1,550 천오백오십 원 ... 20,000 이만 원), the 만 = 10,000 grouping, no 일 before a unit, and the native counting forms.",
    "published": "2026-12-19",
    "note": "written off-queue on 19 Dec 2026 to give the korean-numbers tool its first blog CTA; added korean-numbers label to blogcopy cta_tool (7 languages)"
+  },
+  {
+   "slug": "jeju-three-day-itinerary-hamdeok-seongsan-2026",
+   "category": "course",
+   "priority": 51,
+   "intent": "Multi-day course",
+   "query": "jeju three day itinerary hamdeok seongsan",
+   "tool": "taxi-card",
+   "angle": "The jeju-3d course in minutes (90/120/90/60/70 = 430), no subway line at any stop, the 210/150/70 three-day split, and the Jeju taxi meter (4,300 for 2 km; 3/5/10 km 5,100/6,700/10,600; +20% 23:00-04:00).",
+   "published": "2026-12-20",
+   "note": "written off-queue on 20 Dec 2026 from data.COURSES jeju-3d"
+  },
+  {
+   "slug": "seoul-to-incheon-airport-departure-2026",
+   "category": "transit",
+   "priority": 52,
+   "intent": "Airport departure",
+   "query": "seoul to incheon airport first train",
+   "tool": "airport-transfer",
+   "angle": "Departure day from Seoul Station: all-stop first 05:20, last 23:40 (T1 4,750/59 min, T2 5,350/~66), express 13,000/43 min last 22:48, bus 17,000, taxi 55,000-95,000 by area, and the 8,250 = 16 min = 516 won/min arithmetic.",
+   "published": "2026-12-20",
+   "note": "written off-queue on 20 Dec 2026; twin of the 14 Dec Seoul Station arrival post, from the AREX station timetable"
+  },
+  {
+   "slug": "korea-trip-savings-price-rules-2026",
+   "category": "money",
+   "priority": 53,
+   "intent": "Budget rules",
+   "query": "how to save money in korea",
+   "tool": "tax-refund",
+   "angle": "Nine price rules in numbers: T-money 1,550 vs single 1,650 (3,000 card, 30 rides), 06:30 20% off 1,240, 30/60-minute transfers, Climate Card 5,000/10,000/20,000, age fares 550/900 (family 4,550 vs 6,200), refunds 15,000 minimum to 75,000 on 1M, airport 4,750 vs 13,000, taxi 5 km 7,400/8,920/10,340, VAT inside 5,000 = 455.",
+   "published": "2026-12-20",
+   "note": "written off-queue on 20 Dec 2026 as a price-rules pillar from data.py values"
   }
  ]
 }
