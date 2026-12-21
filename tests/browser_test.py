@@ -470,8 +470,10 @@ def main() -> int:
         if not page.is_visible("#mnav"):
             fail("mobile menu did not open")
         links = page.eval_on_selector_all("#mnav a", "e => e.filter(a => a.getBoundingClientRect().height > 0).length")
-        if links != 6:
+        if links != 7:
             fail(f"mobile menu links {links}")
+        if page.eval_on_selector_all("#mnav a[href='/ko/kpop/']", "e => e.length") != 1:
+            fail("mobile menu is missing the K-POP hub link")
         page.click("#mnav a[href='/ko/guides/']")
         page.wait_for_load_state("networkidle")
         if "/ko/guides/" not in page.url:

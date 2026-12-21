@@ -108,6 +108,11 @@ INDEXNOW_KEY_FILE = SRC / "indexnow.txt"
 TOOLS = data.ALL_TOOLS
 GUIDES = data.ALL_GUIDES
 CATEGORIES = data.CATEGORIES
+# Home "Jump straight in" tile order. The 2026-12-21 7-day K-POP vs travel
+# check put the two K-POP tools first (the ticket clock is the hero button);
+# the footer, tools index and sitemap keep data.ALL_TOOLS order.
+HOME_TILES = ["ticketing-clock", "concert-venues", "tax-refund", "airport-transfer",
+              "transit-card", "taxi-card", "korean-numbers", "live-korea", "diet-card", "emergency"]
 # Booking-partner cards per tool page (content/affiliate.py). Only the pages a
 # visitor reaches right before booking carry them, so the tools stay the subject.
 AFFILIATE_TOOLS = {
@@ -466,9 +471,11 @@ def layout(C: dict, lang: str, *, title: str, desc: str, body: str, suffix: str,
     nav = C["nav"]
     foot_tools = "".join(f'<a href="{path(lang, "/tools/" + s + "/")}">{e(C["tools"][s]["name"])}</a>' for s in TOOLS)
     foot_guides = "".join(f'<a href="{path(lang, "/guides/" + s + "/")}">{e(C["guides"][s]["name"])}</a>' for s in GUIDES)
-    cur = {"tools": "", "courses": "", "guides": "", "about": "", "blog": ""}
-    if page.startswith("tool") or page == "tools" or page == "kpop":
+    cur = {"tools": "", "courses": "", "guides": "", "about": "", "blog": "", "kpop": ""}
+    if page.startswith("tool") or page == "tools":
         cur["tools"] = ' class="is-cur" aria-current="page"'
+    elif page == "kpop":
+        cur["kpop"] = ' class="is-cur" aria-current="page"'
     elif page == "courses":
         cur["courses"] = ' class="is-cur" aria-current="page"'
     elif page.startswith("guide") or page == "guides":
@@ -495,6 +502,7 @@ def layout(C: dict, lang: str, *, title: str, desc: str, body: str, suffix: str,
         jsonld=jsonld(jsonld_objs),
         skip=e(C["common"]["skip"]),
         tools_cur=cur["tools"], courses_cur=cur["courses"], guides_cur=cur["guides"], about_cur=cur["about"],
+        kpop_cur=cur["kpop"], nav_kpop="K-POP",
         nav_tools=e(nav["tools"]), nav_courses=e(nav["courses"]), nav_guides=e(nav["guides"]), nav_about=e(nav["about"]),
         nav_menu=e(C["common"]["menu"]), nav_feedback=e(C["common"]["feedback"]),
         lang_switch=e(C["common"]["lang_switch"]), lang_items=lang_items(suffix, lang, langs),
@@ -600,7 +608,7 @@ def course_mini_card(C: dict, lang: str, cid: str) -> str:
 def home_page(C: dict, lang: str) -> str:
     h = C["home"]
     s = C["slim"]
-    tiles = "".join(quick_tile(C, lang, slug) for slug in TOOLS)
+    tiles = "".join(quick_tile(C, lang, slug) for slug in HOME_TILES)
     minis = "".join(course_mini_card(C, lang, cid)
                     for cid in ("seoul-kpop-day", "seoul-palace-half", "busan-food-2d"))
     body = f"""
@@ -618,14 +626,14 @@ def home_page(C: dict, lang: str) -> str:
 
 <section class="sec quick-sec" id="tools">
   <div class="wrap">
-    <header class="sec-head sec-head-sm"><h2>{e(h['quick_title'])}</h2><p>{e(h['quick_sub'])}</p></header>
-    <div class="quick-grid">{tiles}</div>
-    <p class="home-more-row"><a class="btn btn-link" href="{path(lang, "/tools/")}">{e(C['common']['all_tools'])} <span aria-hidden="true">→</span></a></p>
-    <a class="home-kpop" href="{path(lang, "/kpop/")}">
+    <a class="home-kpop home-kpop-top" href="{path(lang, "/kpop/")}">
       <span class="home-kpop-badge" aria-hidden="true">K-POP</span>
       <span class="home-kpop-body"><b>{e(C['kpop']['home_kpop_title'])}</b><span>{e(C['kpop']['home_kpop_line'])}</span></span>
       <span class="card-go" aria-hidden="true">→</span>
     </a>
+    <header class="sec-head sec-head-sm"><h2>{e(h['quick_title'])}</h2><p>{e(h['quick_sub'])}</p></header>
+    <div class="quick-grid">{tiles}</div>
+    <p class="home-more-row"><a class="btn btn-link" href="{path(lang, "/tools/")}">{e(C['common']['all_tools'])} <span aria-hidden="true">→</span></a></p>
   </div>
 </section>
 
@@ -1260,6 +1268,7 @@ def root_page() -> str:
                         "alternateName": "Korea, Unlocked.", "url": BASE + "/",
                         "inLanguage": [LANG_META[c]["html"] for c in LANGS]}]),
         skip=e(C["common"]["skip"]), tools_cur="", courses_cur="", guides_cur="", about_cur="",
+        kpop_cur="", nav_kpop="K-POP",
         nav_tools=e(nav["tools"]), nav_courses=e(nav["courses"]), nav_guides=e(nav["guides"]), nav_about=e(nav["about"]),
         nav_menu=e(C["common"]["menu"]), nav_feedback=e(C["common"]["feedback"]),
         lang_switch=e(C["common"]["lang_switch"]), lang_items=lang_items("/", "en"),
@@ -1584,6 +1593,7 @@ def write_404():
         nav_blog="Blog", blog_cur="", blog_more_note="",
         head_extra=HEAD_EXTRA, css_v=asset_v("css/style.css"), app_v=asset_v("js/app.js"), ga_v=asset_v("js/ga.js"), jsonld="",
         skip=e(C["common"]["skip"]), tools_cur="", courses_cur="", guides_cur="", about_cur="",
+        kpop_cur="", nav_kpop="K-POP",
         nav_tools="Tools", nav_courses="Courses", nav_guides="Guides", nav_about="About",
         nav_menu="Menu", nav_feedback="Feedback",
         lang_switch="Language", lang_items=lang_items("/", "en"),
