@@ -45,6 +45,13 @@ export async function onRequest(context) {
   const method = request.method;
   const readable = method === 'GET' || method === 'HEAD';
 
+  // /404 and /404.html are the error page itself: answer them with a 404
+  // status, never as a normal 200 page that a crawler could index.
+  if (readable && (url.pathname === '/404' || url.pathname === '/404.html')) {
+    const res = await next();
+    return new Response(res.body, { status: 404, statusText: 'Not Found', headers: res.headers });
+  }
+
   // Bare section paths: /blog/ → /en/blog/ (301, query string kept).
   if (readable) {
     const first = url.pathname.split('/')[1] || '';

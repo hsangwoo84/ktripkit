@@ -75,7 +75,7 @@ Hand a taxi driver a full-screen Korean name and road address for 50 places in S
 
 Summary:
 - Pick the place and turn the phone around: the Korean name and road address fill the screen, readable from the front seat.
-- Seoul's meter starts at ₩4,800 for 1.6 km, then ₩100 per 131 m; between 23:00 and 02:00 every meter runs 40% higher.
+- Seoul's meter starts at ₩4,800 for 1.6 km, then ₩100 per 131 m; the night surcharge is 20% from 22:00 to 23:00 and from 02:00 to 04:00, and 40% from 23:00 to 02:00.
 - Fares here are distance estimates without tolls or waiting time — the meter in the car decides the price.
 
 FAQ:

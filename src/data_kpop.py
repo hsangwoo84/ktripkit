@@ -158,10 +158,6 @@ VENUE_STATUS = [
 
 # ---------------------------------------------------------------- pop-ups
 POPUP_SOURCES = {
-    "kuute": ("Weverse notice · KUUTE MANTE POP-UP",
-              "https://weverse.io/seventeen/notice/41633"),
-    "mark": ("The Hyundai Seoul · event page",
-             "https://www.ehyundai.com/mobile/dm.do?BS=Y&d=D4002612472152"),
     "chiikawa": ("The Hyundai Seoul · pop-up list (Dec 2026)",
                  "https://popga.co.kr/content/magazine/609"),
     "ganadi": ("The Hyundai Seoul · pop-up list (Dec 2026)",
@@ -171,20 +167,6 @@ POPUP_SOURCES = {
 }
 
 POPUPS = [
-    {
-        "id": "kuute", "name": "KUUTE MANTE", "by": "SEVENTEEN S.Coups × Mingyu",
-        "place": "Musinsa Empty Seongsu, 1F", "place_ko": "무신사 엠프티 성수 1층 (성수이로 97)",
-        "area": "Seongsu-dong", "dates": ("2026-12-10", "2026-12-16"),
-        "hours": "11:00 – 21:00",
-        "entry": "weverse", "note": "booking_60", "source": POPUP_SOURCES["kuute"],
-    },
-    {
-        "id": "mark", "name": "Mark Lee · WINDMILL", "by": "THE GOOD KIDS CLUB",
-        "place": "The Hyundai Seoul, B2 POP-UP@ICONIC", "place_ko": "더현대 서울 지하 2층 POP-UP@ICONIC",
-        "area": "Yeouido", "dates": ("2026-12-03", "2026-12-16"),
-        "hours": "dept",
-        "entry": "listing", "note": "", "source": POPUP_SOURCES["mark"],
-    },
     {
         "id": "chiikawa", "name": "Chiikawa Clinic", "by": "character pop-up",
         "place": "The Hyundai Seoul, 5F WAVE SEOUL", "place_ko": "더현대 서울 5층 웨이브서울",
@@ -204,7 +186,7 @@ POPUPS = [
         "place": "The Hyundai Seoul, 5F Sounds Forest", "place_ko": "더현대 서울 5층 사운즈포레스트",
         "area": "Yeouido", "dates": ("2026-11-10", "2026-12-31"),
         "hours": "10:30 – 19:30",
-        "entry": "app", "note": "closed_dec18", "source": POPUP_SOURCES["hville"],
+        "entry": "app", "note": "", "source": POPUP_SOURCES["hville"],
     },
 ]
 

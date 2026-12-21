@@ -335,7 +335,7 @@ C = {
                 "next": "Next bracket",
                 "next_body": "Spend ₩{amount} more and the refund rises to ₩{refund} (+₩{gain}). Only worth it if you were buying it anyway.",
                 "next_none": "This is the top bracket. At ₩6,000,000 and above you get 90% of the VAT.",
-                "big": "At ₩6,000,000 or more, the refund is 90% of the VAT, rounded down to ₩1,000.",
+                "big": "At ₩6,000,000 or more, the refund is 90% of the VAT, rounded down to ₩100.",
                 "table_title": "The brackets that matter",
                 "table_head": ["Receipt total", "Refund", "Share"],
                 "empty": "Enter an amount to see the refund.",

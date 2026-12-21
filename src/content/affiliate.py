@@ -52,6 +52,12 @@ LINKS = {
     # product; same en-US pages the routine opened on 19 December.
     "blueline": _tp("k9a", "https://www.klook.com/en-US/activity/133293-haeundae-blueline-park-ticket-in-busan/"),
     "xthesky": _tp("k9b", "https://www.klook.com/en-US/activity/81280-busan-haeundae-lct-x-the-sky-admission-ticket/"),
+    # K10:a-b — the two Busan Klook products from S6's 21 December 2026 routine
+    # (downloads/s6-affiliate-2026-12-21.md, track A): 33180 Spa Land Centum
+    # City and 95929 Skyline Luge Busan. One sub_id per product; same en-US
+    # pages the routine opened on 21 December.
+    "spaland": _tp("k10a", "https://www.klook.com/en-US/activity/33180-spa-land-centum-city-ticket-busan/"),
+    "luge": _tp("k10b", "https://www.klook.com/en-US/activity/95929-skyline-luge-ticket-busan/"),
 }
 
 # Icon per card (inline SVG path, 24×24 stroke icons drawn in the house style).
@@ -83,6 +89,12 @@ ICONS = {
     # LCT landmark tower and its observation deck
     "xthesky": '<path d="M7.5 21 9.2 8h5.6L16.5 21"/><path d="M8.4 12h7.2"/><path d="M12 8V3.5"/>'
                 '<path d="M5 21h14"/><path d="M10.5 16.5h3"/>',
+    # steamy bath (Spa Land jjimjilbang)
+    "spaland": '<path d="M4 19.5h16"/><path d="M5.5 19.5v-3.5a6.5 6.5 0 0 1 13 0v3.5"/><path d="M8.5 12c0-1.6 1.2-1.9 1.2-3.4"/>'
+               '<path d="M12 11c0-1.6 1.2-1.9 1.2-3.4"/><path d="M15.5 12c0-1.6 1.2-1.9 1.2-3.4"/>',
+    # luge cart sliding down a slope (Skyline Luge)
+    "luge": '<path d="M3 6.5l18 8.5"/><path d="M5.5 14h7.5a2.5 2.5 0 0 0 2.2-1.3l1-2"/><circle cx="8" cy="18.5" r="1.6"/>'
+            '<circle cx="14.5" cy="18.5" r="1.6"/>',
 }
 
 AFF = {
@@ -95,6 +107,8 @@ AFF = {
         "checked": ("Prices checked on 18 December 2026 on Klook (USD, before date-specific taxes). "
                     "Hours, cancellation terms and attraction availability can change."),
         "checked19": ("Prices checked on 19 December 2026 on Klook (USD, before date-specific taxes). "
+                      "Hours, cancellation terms and attraction availability can change."),
+        "checked21": ("Prices checked on 21 December 2026 on Klook (USD, before date-specific taxes). "
                       "Hours, cancellation terms and attraction availability can change."),
         "items": {
             "esim": {"name": "Korea eSIM", "line": "Install before you fly — data the moment you land.",
@@ -138,6 +152,21 @@ AFF = {
                         "warn": ("X the Sky: non-Korean passports only. All dates 19–31 Dec show US$14.10. No refund once redeemed or expired; "
                                  "exchange the voucher at the Busan X the Sky Ticket Counter. No outside food or drink, no re-entry; under 36 months free with documents."),
                         "cta": "Pick your date"},
+            "spaland": {"name": "Spa Land Centum City (Busan)",
+                        "line": "US$14.99 (retail US$19.39) · 4-hour admission to 18 hot-spring baths & 13 jjimjil rooms · voucher valid until 30 Sep 2027 · daily 08:00–23:00, last entry 22:00 · no cancellation or refund.",
+                        "priced": True, "on": "21",
+                        "warn": ("Same price all ages. Born 2019 or earlier (7+) only; children born 2014–2019 need a same-gender paying adult. "
+                                 "Entry limited to 4 h; overtime KRW 5,000 per hour. No refunds — the voucher is an open-date ticket. "
+                                 "Centum City Stn Exit 12, Shinsegae Centum City 1F."),
+                        "cta": "Check the ticket"},
+            "luge": {"name": "Skyline Luge Busan",
+                     "line": "[Promotion] 5-ride pass US$22.39 · 3 rides from US$26.85 · 4 from US$29.09 · 5 from US$31.29 · luge rides + Skyride lift included · valid only on the chosen date · free cancellation before redemption.",
+                     "priced": True, "on": "21",
+                     "warn": ("110 cm+ pays the adult fare and rides alone; 85–110 cm with a paying adult (150 cm+, child ticket sold on site only). "
+                              "Exchange the Klook voucher for a physical ticket — all rides must be used the same day. "
+                              "Daily 10:00–18:00, last admission 30 min before closing (ticket sales close 45 min before). "
+                              "Some tracks may close; check the official site on the day. Gijang, east Busan."),
+                     "cta": "See dates & passes"},
         },
     },
     "es": {
@@ -150,6 +179,8 @@ AFF = {
         "checked": ("Precios comprobados el 18 de diciembre de 2026 en Klook (USD, antes de impuestos por fecha). "
                     "Los horarios, las condiciones de cancelación y las atracciones disponibles pueden cambiar."),
         "checked19": ("Precios comprobados el 19 de diciembre de 2026 en Klook (USD, antes de impuestos por fecha). "
+                      "Los horarios, las condiciones de cancelación y las atracciones disponibles pueden cambiar."),
+        "checked21": ("Precios comprobados el 21 de diciembre de 2026 en Klook (USD, antes de impuestos por fecha). "
                       "Los horarios, las condiciones de cancelación y las atracciones disponibles pueden cambiar."),
         "items": {
             "esim": {"name": "eSIM Corea", "line": "Instálala antes de volar: internet desde que aterrizas.",
@@ -195,6 +226,21 @@ AFF = {
                                  "Sin reembolso tras canjear o si caduca; canjea el voucher por un boleto físico en el Busan X the Sky Ticket Counter. "
                                  "No se permite comida ni bebida externa ni reentrada; menores de 36 meses gratis con documentos."),
                         "cta": "Elegir fecha"},
+            "spaland": {"name": "Spa Land Centum City (Busan)",
+                        "line": "US$14,99 (precio de lista US$19,39) · entrada de 4 h a 18 baños termales y 13 salas de jjimjil · voucher válido hasta el 30 de sep. de 2027 · todos los días 08:00–23:00, última entrada 22:00 · sin cancelación ni reembolso.",
+                        "priced": True, "on": "21",
+                        "warn": ("Mismo precio para todas las edades. Solo nacidos en 2019 o antes (7+ años); los nacidos entre 2014 y 2019 deben ir con un adulto de pago del mismo sexo. "
+                                 "La entrada es de 4 h; cada hora extra cuesta KRW 5.000. Sin reembolsos: el voucher es de fecha abierta. "
+                                 "Salida 12 de la estación Centum City, 1.er piso de Shinsegae Centum City."),
+                        "cta": "Ver entrada"},
+            "luge": {"name": "Skyline Luge Busan",
+                     "line": "[Promoción] pase de 5 bajadas US$22,39 · 3 bajadas desde US$26,85 · 4 desde US$29,09 · 5 desde US$31,29 · bajadas en luge + Skyride (telesilla) incluido · válido solo la fecha elegida · cancelación gratis antes del canje.",
+                     "priced": True, "on": "21",
+                     "warn": ("110 cm o más paga tarifa de adulto y baja solo; 85–110 cm con un adulto de pago (más de 150 cm; el boleto de acompañante solo se vende en taquilla). "
+                              "Canjea el voucher de Klook por un boleto físico; todas las bajadas se usan el mismo día. "
+                              "Todos los días 10:00–18:00, última entrada 30 min antes del cierre (la venta de boletos cierra 45 min antes). "
+                              "Algunas pistas pueden cerrar; consulta la web oficial el mismo día. Gijang, este de Busan."),
+                     "cta": "Ver fechas y pases"},
         },
     },
     "id": {
@@ -207,6 +253,8 @@ AFF = {
         "checked": ("Harga dicek pada 18 Desember 2026 di Klook (USD, sebelum pajak per tanggal). "
                     "Jam buka, ketentuan pembatalan, dan atraksi yang tersedia bisa berubah."),
         "checked19": ("Harga dicek pada 19 Desember 2026 di Klook (USD, sebelum pajak per tanggal). "
+                      "Jam buka, ketentuan pembatalan, dan atraksi yang tersedia bisa berubah."),
+        "checked21": ("Harga dicek pada 21 Desember 2026 di Klook (USD, sebelum pajak per tanggal). "
                       "Jam buka, ketentuan pembatalan, dan atraksi yang tersedia bisa berubah."),
         "items": {
             "esim": {"name": "eSIM Korea", "line": "Pasang sebelum terbang — internet langsung saat mendarat.",
@@ -252,6 +300,21 @@ AFF = {
                                  "Tanpa refund setelah ditukar atau kedaluwarsa; tukarkan voucher jadi tiket fisik di Busan X the Sky Ticket Counter. "
                                  "Makanan/minuman luar dan masuk kembali tidak diizinkan; di bawah 36 bulan gratis dengan dokumen."),
                         "cta": "Pilih tanggal"},
+            "spaland": {"name": "Spa Land Centum City (Busan)",
+                        "line": "US$14,99 (harga normal US$19,39) · tiket masuk 4 jam ke 18 kolam air panas dan 13 ruang jjimjil · voucher berlaku sampai 30 Sep 2027 · setiap hari 08:00–23:00, masuk terakhir 22:00 · tanpa pembatalan atau refund.",
+                        "priced": True, "on": "21",
+                        "warn": ("Harga sama untuk semua usia. Hanya kelahiran 2019 atau sebelumnya (7+ tahun); kelahiran 2014–2019 wajib dengan dewasa berbayar berjenis kelamin sama. "
+                                 "Kunjungan dibatasi 4 jam; kelebihan KRW 5.000 per jam. Tanpa refund — voucher berlaku tanggal bebas. "
+                                 "Exit 12 Stasiun Centum City, lantai 1 Shinsegae Centum City."),
+                        "cta": "Lihat tiket"},
+            "luge": {"name": "Skyline Luge Busan",
+                     "line": "[Promo] paket 5 kali meluncur US$22,39 · 3 kali mulai US$26,85 · 4 mulai US$29,09 · 5 mulai US$31,29 · luncuran luge + Skyride (kursi gantung) termasuk · berlaku hanya tanggal yang dipilih · pembatalan gratis sebelum ditukar.",
+                     "priced": True, "on": "21",
+                     "warn": ("Tinggi 110 cm ke atas bayar tarif dewasa dan bisa meluncur sendiri; 85–110 cm harus dengan dewasa berbayar (di atas 150 cm; tiket pendamping hanya dijual di lokasi). "
+                              "Tukarkan voucher Klook dengan tiket fisik; semua luncuran wajib dipakai di hari yang sama. "
+                              "Setiap hari 10:00–18:00, entri terakhir 30 menit sebelum tutup (penjualan tiket tutup 45 menit sebelum). "
+                              "Sebagian lintasan bisa ditutup; cek situs resmi pada hari kunjungan. Gijang, Busan timur."),
+                     "cta": "Lihat tanggal & paket"},
         },
     },
     "ja": {
@@ -263,6 +326,8 @@ AFF = {
         "checked": ("価格は2026年12月18日に Klook で確認（USD・日付別税を除く表示価格）。"
                     "営業時間・キャンセル条件・対象施設は変わることがあります。"),
         "checked19": ("価格は2026年12月19日に Klook で確認（USD・日付別税を除く表示価格）。"
+                      "営業時間・キャンセル条件・対象施設は変わることがあります。"),
+        "checked21": ("価格は2026年12月21日に Klook で確認（USD・日付別税を除く表示価格）。"
                       "営業時間・キャンセル条件・対象施設は変わることがあります。"),
         "items": {
             "esim": {"name": "韓国 eSIM", "line": "出発前に設定、到着した瞬間から通信できます。",
@@ -307,6 +372,21 @@ AFF = {
                                  "引換後・有効期限切れは返金不可。Busan X the Sky Ticket Counter で実物チケットと交換。"
                                  "外部の飲食物の持ち込み・再入場は不可。36か月未満は書類提示で無料。"),
                         "cta": "日付を選ぶ"},
+            "spaland": {"name": "スパランド センタムシティ（釜山）",
+                        "line": "US$14.99（定価 US$19.39）・温泉18種とチムジルバン13室を4時間利用・バウチャー有効期限2027年9月30日・毎日08:00〜23:00（最終入場22:00）・キャンセル・返金不可。",
+                        "priced": True, "on": "21",
+                        "warn": ("年齢を問わず同額。2019年生まれ以前（7歳以上）のみ入場可、2014〜2019年生まれは同性の有料大人同伴。"
+                                 "利用は4時間まで、超過は1時間KRW 5,000。返金不可（日付指定なしのオープンチケット）。"
+                                 "地下鉄2号線センタムシティ駅12番出口、新世界百貨店センタムシティ1F。"),
+                        "cta": "チケットを見る"},
+            "luge": {"name": "スカイライン ルージュ 釜山",
+                     "line": "[プロモーション] 5回券 US$22.39・3回券 US$26.85〜・4回券 US$29.09・5回券 US$31.29・ルージュ＋SKYRIDE（リフト）付き・選んだ日付のみ有効・引換前は無料キャンセル。",
+                     "priced": True, "on": "21",
+                     "warn": ("身長110cm以上は大人料金・1人で乗車可、85〜110cmは有料大人（150cm以上）同伴（同伴チケットは現地販売のみ）。"
+                              "Klookのバウチャーを現地で実物チケットに交換、当日中にすべて乗車。"
+                              "毎日10:00〜18:00、最終入場は閉園30分前（チケット販売は45分前まで）。"
+                              "一部コースは休止の場合あり、当日に公式サイトを確認。釜山・機張。"),
+                     "cta": "日付と券種を見る"},
         },
     },
     "zh-tw": {
@@ -317,6 +397,8 @@ AFF = {
         "checked": ("價格於 2026 年 12 月 18 日在 Klook 確認（USD，未含依日期加收的稅費）。"
                     "營業時間、取消條件與可用設施可能變動。"),
         "checked19": ("價格於 2026 年 12 月 19 日在 Klook 確認（USD，未含依日期加收的稅費）。"
+                      "營業時間、取消條件與可用設施可能變動。"),
+        "checked21": ("價格於 2026 年 12 月 21 日在 Klook 確認（USD，未含依日期加收的稅費）。"
                       "營業時間、取消條件與可用設施可能變動。"),
         "items": {
             "esim": {"name": "韓國 eSIM", "line": "出發前先安裝，落地即可上網。", "cta": "查看 eSIM 方案"},
@@ -359,6 +441,21 @@ AFF = {
                                  "兌換後或逾期不可退款；請在 Busan X the Sky Ticket Counter 換實體票。"
                                  "禁止外食與再次入場；36 個月以下出示證件免費。"),
                         "cta": "選擇日期"},
+            "spaland": {"name": "釜山 Spa Land 新世界 Centum City 汗蒸幕",
+                        "line": "US$14.99（原價 US$19.39）・18 種溫泉與 13 間汗蒸幕 4 小時入場・票券有效至 2027 年 9 月 30 日・每日 08:00–23:00（最後入場 22:00）・不可取消或退款。",
+                        "priced": True, "on": "21",
+                        "warn": ("全年齡同價。僅 2019 年以前出生（7 歲以上）可入場，2014–2019 年出生須由同性付費成人陪同。"
+                                 "限用 4 小時，超時每小時 KRW 5,000。不可退款（未指定日期的開放票券）。"
+                                 "地鐵 2 號線 Centum City 站 12 號出口，新世界百貨 Centum City 1 樓。"),
+                        "cta": "查看票券"},
+            "luge": {"name": "釜山 Skyline Luge 斜坡滑車",
+                     "line": "[促銷] 5 趟 US$22.39・3 趟 US$26.85 起・4 趟 US$29.09・5 趟 US$31.29・含斜坡滑車與 SKYRIDE 纜椅・僅選定日期有效・兌換前可免費取消。",
+                     "priced": True, "on": "21",
+                     "warn": ("身高 110 公分以上付成人價、可單獨乘坐；85–110 公分須由付費成人（150 公分以上）陪同（陪同票僅現場販售）。"
+                              "Klook 票券於現場兌換實體票，所有趟次須當日用完。"
+                              "每日 10:00–18:00，最後入場為閉園前 30 分鐘（售票至閉園前 45 分鐘）。"
+                              "部分賽道可能停用，當天請查官網。位於釜山機張。"),
+                     "cta": "查看日期與票種"},
         },
     },
     "zh-cn": {
@@ -369,6 +466,8 @@ AFF = {
         "checked": ("价格于 2026 年 12 月 18 日在 Klook 确认（USD，未含按日期加收的税费）。"
                     "营业时间、取消条件与可用设施可能变动。"),
         "checked19": ("价格于 2026 年 12 月 19 日在 Klook 确认（USD，未含按日期加收的税费）。"
+                      "营业时间、取消条件与可用设施可能变动。"),
+        "checked21": ("价格于 2026 年 12 月 21 日在 Klook 确认（USD，未含按日期加收的税费）。"
                       "营业时间、取消条件与可用设施可能变动。"),
         "items": {
             "esim": {"name": "韩国 eSIM", "line": "出发前安装，落地即可上网。", "cta": "查看 eSIM 套餐"},
@@ -411,6 +510,21 @@ AFF = {
                                  "兑换后或过期不可退款；请在 Busan X the Sky Ticket Counter 换实体票。"
                                  "禁止外带饮食和再次入场；36 个月以下出示证件免费。"),
                         "cta": "选择日期"},
+            "spaland": {"name": "釜山 Spa Land 新世界 Centum City 汗蒸幕",
+                        "line": "US$14.99（原价 US$19.39）・18 种温泉与 13 间汗蒸房 4 小时入场・票券有效至 2027 年 9 月 30 日・每日 08:00–23:00（最后入场 22:00）・不可取消或退款。",
+                        "priced": True, "on": "21",
+                        "warn": ("全年龄同价。仅 2019 年以前出生（7 岁以上）可入场，2014–2019 年出生须由同性付费成人陪同。"
+                                 "限用 4 小时，超时每小时 KRW 5,000。不可退款（未指定日期的开放票券）。"
+                                 "地铁 2 号线 Centum City 站 12 号出口，新世界百货 Centum City 1 楼。"),
+                        "cta": "查看票券"},
+            "luge": {"name": "釜山 Skyline Luge 斜坡滑车",
+                     "line": "[促销] 5 趟 US$22.39・3 趟 US$26.85 起・4 趟 US$29.09・5 趟 US$31.29・含斜坡滑车与 SKYRIDE 缆椅・仅选定日期有效・兑换前可免费取消。",
+                     "priced": True, "on": "21",
+                     "warn": ("身高 110 厘米以上付成人价、可单独乘坐；85–110 厘米须由付费成人（150 厘米以上）陪同（陪同票仅现场出售）。"
+                              "Klook 票券于现场兑换实体票，所有趟次须当日用完。"
+                              "每日 10:00–18:00，最后入场为闭园前 30 分钟（售票至闭园前 45 分钟）。"
+                              "部分赛道可能停用，当天请查官网。位于釜山机张。"),
+                     "cta": "查看日期与票种"},
         },
     },
     "ko": {
@@ -422,6 +536,8 @@ AFF = {
         "checked": ("가격은 2026년 12월 18일 Klook에서 확인한 USD 표시가(날짜별 세금 제외)입니다. "
                     "운영시간·취소 조건·운영 시설은 바뀔 수 있습니다."),
         "checked19": ("가격은 2026년 12월 19일 Klook에서 확인한 USD 표시가(날짜별 세금 제외)입니다. "
+                      "운영시간·취소 조건·운영 시설은 바뀔 수 있습니다."),
+        "checked21": ("가격은 2026년 12월 21일 Klook에서 확인한 USD 표시가(날짜별 세금 제외)입니다. "
                       "운영시간·취소 조건·운영 시설은 바뀔 수 있습니다."),
         "items": {
             "esim": {"name": "한국 eSIM", "line": "출발 전에 설치하고 도착 즉시 데이터를 쓰세요.",
@@ -466,6 +582,21 @@ AFF = {
                                  "교환 후·만료 후 환불 불가, Busan X the Sky Ticket Counter에서 실물 티켓으로 교환. "
                                  "외부 음식·음료 반입과 재입장 불가. 36개월 미만은 서류 지참 시 무료."),
                         "cta": "날짜 고르기"},
+            "spaland": {"name": "부산 스파랜드 센텀시티",
+                        "line": "US$14.99(정가 US$19.39) · 온천 18종·찜질방 13실 4시간 입장권 · 바우처 2027년 9월 30일까지 유효 · 매일 08:00~23:00(입장 마감 22:00) · 취소·환불 불가.",
+                        "priced": True, "on": "21",
+                        "warn": ("전 연령 동일가. 2019년생 이전(2026년 만 7세 이상)만 입장 가능, 2014~2019년생은 같은 성별 유료 성인 동반. "
+                                 "4시간 이용, 초과 시 1시간당 KRW 5,000. 환불 불가(날짜 지정 없는 오픈형 바우처). "
+                                 "지하철 2호선 센텀시티역 12번 출구, 신세계 센텀시티 1층."),
+                        "cta": "입장권 보기"},
+            "luge": {"name": "부산 스카이라인 루지",
+                     "line": "[프로모션] 5회권 US$22.39 · 3회권 US$26.85부터 · 4회권 US$29.09 · 5회권 US$31.29 · 루지 + SKYRIDE(리프트) 포함 · 선택한 날짜에만 유효 · 교환 전 무료 취소.",
+                     "priced": True, "on": "21",
+                     "warn": ("키 110cm 이상은 성인 요금·단독 탑승, 85~110cm는 유료 성인(150cm 이상) 동반(동반권은 현장 판매만). "
+                              "Klook 바우처를 현장에서 실물 티켓으로 교환, 모든 탑승은 당일 사용. "
+                              "매일 10:00~18:00, 마지막 입장은 마감 30분 전(티켓 판매는 마감 45분 전). "
+                              "일부 트랙은 휴장할 수 있으니 당일 공식 홈페이지 확인. 부산 기장."),
+                     "cta": "날짜·권종 보기"},
         },
     },
 }

@@ -138,7 +138,7 @@ GUIDE_AFF = {
 # Haeundae Klook tickets (Blueline Park, X the Sky) the same way.
 COURSE_AFF = {
     "gyeongju-palace-day": ("gyeongju",),
-    "busan-food-2d": ("blueline", "xthesky"),
+    "busan-food-2d": ("blueline", "xthesky", "spaland", "luge"),
 }
 
 # Booking blocks above the "How to use" section, and the one-line strip that
@@ -1576,7 +1576,7 @@ def write_404():
 </div>
 """
     pwa = C["common"]["pwa"]
-    (PUBLIC / "404.html").write_text(BASE_T.substitute(
+    page = BASE_T.substitute(
         html_lang="en", lang="en", lang_short="EN", og_locale="en_US", page="404",
         title="404 — K-TripKit", desc="Page not found.", canonical=BASE + "/404.html",
         hreflang="", og_type="website", og_title="404 — K-TripKit", base=BASE,
@@ -1593,7 +1593,13 @@ def write_404():
         pwa_json=json.dumps(pwa, ensure_ascii=False).replace("</", "<\\/"),
         footer_note=e(C["common"]["footer_note"]), updated=e(C["common"]["updated"]),
         privacy="Privacy", disclaimer=e(C["common"]["disclaimer"]),
-        foot_tools="", foot_guides="", body=body, scripts="", bottom_nav=""))
+        foot_tools="", foot_guides="", body=body, scripts="", bottom_nav="")
+    # A 404 is an error response, not a page to index: keep it out of the index
+    # and drop the canonical (the template's default is a normal page's).
+    page = page.replace('<meta name="robots" content="index,follow,max-image-preview:large">',
+                        '<meta name="robots" content="noindex,follow">', 1)
+    page = page.replace(f'<link rel="canonical" href="{BASE}/404.html">\n', "", 1)
+    (PUBLIC / "404.html").write_text(page)
 
 
 def write_ads_txt():
