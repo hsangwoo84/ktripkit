@@ -1,0 +1,741 @@
+{
+ "slug": "gyeongju-day-trip-seoul-ktx-2026",
+ "category": "course",
+ "publish": "2026-12-21",
+ "updated": "2026-12-21",
+ "order": 103,
+ "cta": [
+  "transit-card",
+  "live-korea"
+ ],
+ "langs": {
+  "en": {
+   "short": "KTX 44,500 won, 2 hours, four stops in 290 minutes",
+   "kicker": "K-TripKit Blog · Routes & areas",
+   "h1": "Gyeongju day trip from Seoul: KTX 44,500 won, two hours, four stops in 290 minutes",
+   "title": "Gyeongju day trip from Seoul: KTX 44,500 won, four stops in 290 minutes",
+   "headline": "Gyeongju in a day: two hours by KTX, then four stops",
+   "lead": "Gyeongju is a day trip from Seoul: the KTX leaves Seoul Station from 05:13 first to 21:33 last, about two hours and 44,500 won one way for an adult. The course is 290 minutes over four stops — Bulguksa 100, Daereungwon 60, Cheomseongdae 40, Hwangnidan-gil 90 — and all of them are free except Cheonmachong at 3,000 won.",
+   "description": "Gyeongju day trip: KTX Seoul–Gyeongju 44,500 won, about 2 h, first 05:13, last 21:33. Bulguksa 100, Daereungwon 60, Cheomseongdae 40, Hwangnidan-gil 90 = 290 min. Bus 1,450 won card, 1,500 cash. Checked 21 Dec 2026.",
+   "summary": [
+    "The KTX from Seoul Station to Gyeongju takes about two hours and costs 44,500 won one way (89,000 return): first train 05:13, last 21:33. Gyeongju Station is the old Singyeongju Station, about 10 km west of the old town.",
+    "The Gyeongju course is four stops and 290 minutes: Bulguksa 100, Daereungwon 60, Cheomseongdae 40, Hwangnidan-gil 90 — and no stop is on a subway line.",
+    "City buses are 1,450 won with a card (1,500 cash) with one free transfer within 30 minutes; Bulguksa, Daereungwon and Cheomseongdae are free, and only Cheonmachong charges 3,000 won."
+   ],
+   "keywords": [
+    "gyeongju day trip from seoul",
+    "ktx seoul to gyeongju",
+    "gyeongju one day itinerary",
+    "bulguksa daereungwon cheomseongdae",
+    "gyeongju city bus fare"
+   ],
+   "cover_alt": "A warm winter watercolor of Gyeongju at sunrise: the stone terraces of Bulguksa below a wooded mountain, a royal burial mound in the city centre, and a KTX train crossing the fields",
+   "figure_alt": "Bar chart of minutes at the four Gyeongju stops: Bulguksa 100, Daereungwon 60, Cheomseongdae 40, Hwangnidan-gil 90",
+   "figure_caption": "Minutes at each of the four stops of the Gyeongju course (sum 290 minutes). Stops and minutes from the site's Gyeongju course; checked 21 Dec 2026.",
+   "figure": {
+    "unit": "min",
+    "bars": [
+     {
+      "label": "Bulguksa",
+      "text": "100",
+      "value": 100,
+      "note": "free"
+     },
+     {
+      "label": "Daereungwon",
+      "text": "60",
+      "value": 60,
+      "note": "free"
+     },
+     {
+      "label": "Cheomseongdae",
+      "text": "40",
+      "value": 40,
+      "note": "free"
+     },
+     {
+      "label": "Hwangnidan-gil",
+      "text": "90",
+      "value": 90,
+      "note": "street",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "How much is the KTX from Seoul to Gyeongju?",
+     "44,500 won one way in standard class for an adult, about two hours; 89,000 won return. From Seoul Station the first train is 05:13 and the last 21:33."
+    ],
+    [
+     "Is there a subway in Gyeongju?",
+     "No. None of the four course stops is on a subway line. City buses are 1,450 won with a transit card and 1,500 won in cash, with one free transfer within 30 minutes after tapping off."
+    ],
+    [
+     "Is Bulguksa free to enter?",
+     "Yes — admission has been free since 4 May 2023. In November to January the gate closes at 17:00, and parking is 2,000 won for a car."
+    ],
+    [
+     "Is Gyeongju Station in the city centre?",
+     "No. Today's Gyeongju Station is the former Singyeongju Station (renamed in December 2023), about 10 km west of the old town; buses 50, 51 and 70 go downtown and 700, 710 and 711 go to Bulguksa."
+    ],
+    [
+     "What does the day cost?",
+     "KTX return 89,000 won plus four city bus rides at 1,450 won (5,800 won) is 94,800 won; add 3,000 won if you go inside Cheonmachong. The other three sites are free."
+    ]
+   ],
+   "sources": [
+    [
+     "Korail — KTX timetable and fares",
+     "https://www.letskorail.com/"
+    ],
+    [
+     "Gyeongju City — city bus fares (1,500 won / 1,450 won with card)",
+     "https://its.gyeongju.go.kr/busCharge.do"
+    ],
+    [
+     "Gyeongju City — free bus transfer within 30 minutes",
+     "https://www.gyeongju.go.kr/area/page.do?mnu_uid=4407"
+    ],
+    [
+     "Bulguksa Temple — hours and fee (free since 4 May 2023)",
+     "http://www.bulguksa.or.kr/bbs/content.php?co_id=application"
+    ],
+    [
+     "Visit Gyeongju — Daereungwon and Cheonmachong hours and fees",
+     "https://visitgyeongju.or.kr/kr/enjoy_gyeongju/gyeongju_attractions/2f3472764756756638583750504b723847577a6d59506647796379626a6f5a42"
+    ],
+    [
+     "Gyeongju City — Cheomseongdae hours and free admission",
+     "https://www.gyeongju.go.kr/tour/page.do?area_uid=47&cmd=2&code_uid=1012&mnu_uid=4716"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer: a day trip that works by KTX</h2>\n<p><strong>Gyeongju is a day trip from Seoul.</strong> The KTX leaves Seoul Station from <strong>05:13</strong> to <strong>21:33</strong>, takes about <strong>two hours</strong>, and costs <strong>44,500 won</strong> one way in standard class for an adult — <strong>89,000 won</strong> return.</p>\n<p>The city course is four stops and <strong>290 minutes</strong> (4 h 50 min): Bulguksa 100, Daereungwon 60, Cheomseongdae 40 and Hwangnidan-gil 90. None of the four sits on a subway line.</p>\n<p>Money is simple: Bulguksa, Daereungwon, Cheomseongdae and Hwangnidan-gil are <strong>free</strong>; only Cheonmachong, inside Daereungwon, charges <strong>3,000 won</strong>. City buses are <strong>1,450 won</strong> with a transit card and <strong>1,500 won</strong> in cash.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='course'>The course: four stops, 290 minutes</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Gyeongju course stops and minutes (checked 21 Dec 2026)</caption>\n<thead><tr><th scope='col'>Stop</th><th scope='col' class='num'>Minutes</th><th scope='col'>Admission</th><th scope='col'>Hours</th></tr></thead>\n<tbody>\n<tr><td>Bulguksa Temple</td><td class='num'>100</td><td>free</td><td>09:00–17:00 (Nov–Jan, last entry)</td></tr>\n<tr><td>Daereungwon tombs</td><td class='num'>60</td><td>free (Cheonmachong 3,000)</td><td>09:00–22:00, last entry 21:30</td></tr>\n<tr><td>Cheomseongdae observatory</td><td class='num'>40</td><td>free</td><td>09:00–22:00 (winter to 21:00)</td></tr>\n<tr><td>Hwangnidan-gil</td><td class='num'>90</td><td>free (street)</td><td>open all day</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Stops and minutes from the K-TripKit Gyeongju course; hours and fees from Bulguksa Temple, Gyeongju City and Visit Gyeongju, checked 21 Dec 2026.</p>\n{{FIGURE}}\n<p>The arithmetic is <strong>100 + 60 + 40 + 90 = 290 minutes</strong>, or 4 h 50 min at the sites themselves — a full day once the trains, buses and lunch are added.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='ktx'>The train: 44,500 won, two hours, 05:13 to 21:33</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Seoul Station to Gyeongju Station by KTX (checked 21 Dec 2026)</caption>\n<thead><tr><th scope='col'>Item</th><th scope='col'>Detail</th></tr></thead>\n<tbody>\n<tr><td>First train from Seoul Station</td><td>05:13</td></tr>\n<tr><td>Last train from Seoul Station</td><td>21:33</td></tr>\n<tr><td>Journey time</td><td>about 2 hours (fastest just under)</td></tr>\n<tr><td>Standard fare, adult</td><td>44,500 won one way / 89,000 won return</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Timetable and standard fare from Korail, checked 21 Dec 2026. Journey time varies by train; check the arrival time on the ticket.</p>\n<p>One name trap: today's <strong>Gyeongju Station is the former Singyeongju Station</strong> (renamed in December 2023), about <strong>10 km west of the old town</strong> — not in the city centre. The old city-centre station closed in 2021. Search for \"Gyeongju\" when you book.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='buses'>Getting around: 1,450 won a ride, one free transfer</h2>\n<p>Gyeongju has no subway. City buses cost <strong>1,450 won</strong> with a transit card and <strong>1,500 won</strong> in cash; children aged 6–18 ride free with a registered card. Tap off and you get <strong>one free transfer within 30 minutes</strong> to a different route — cash and the same route do not qualify.</p>\n<p>From Gyeongju Station, buses <strong>50, 51 and 70</strong> run to the old town and <strong>700, 710 and 711</strong> go to Bulguksa. Frequencies are low, so check the day's timetable before leaving the station.</p>\n<p>This is what the day costs: KTX return <strong>89,000 won</strong> plus four bus rides at 1,450 won (<strong>5,800 won</strong>) is <strong>94,800 won</strong>, or <strong>97,800 won</strong> with Cheonmachong. T-money works on Gyeongju buses, so the card you bought at the airport is enough.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='tickets'>Tickets: what is free and what is not</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Gyeongju admission fees, adult (checked 21 Dec 2026)</caption>\n<thead><tr><th scope='col'>Site</th><th scope='col'>Adult</th><th scope='col'>Youth / child</th><th scope='col'>Hours</th></tr></thead>\n<tbody>\n<tr><td>Bulguksa Temple</td><td>free since 4 May 2023</td><td>free</td><td>09:00–17:00 (Nov–Jan)</td></tr>\n<tr><td>Daereungwon tombs</td><td>free since 4 May 2023</td><td>free</td><td>09:00–22:00, last entry 21:30</td></tr>\n<tr><td>Cheonmachong (inside Daereungwon)</td><td>3,000 won</td><td>2,000 / 1,000 won</td><td>09:00–22:00, last entry 21:30</td></tr>\n<tr><td>Cheomseongdae observatory</td><td>free</td><td>free</td><td>09:00–22:00 (winter to 21:00)</td></tr>\n<tr><td>Hwangnidan-gil</td><td>free (street)</td><td>free</td><td>open all day</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Fees and hours from Bulguksa Temple, Gyeongju City and Visit Gyeongju, checked 21 Dec 2026. Parking at Bulguksa is 2,000 won for a car.</p>\n<p><strong>Bulguksa has been free since 4 May 2023</strong>, as have Daereungwon and Cheomseongdae. Inside Daereungwon, <strong>Cheonmachong</strong> is the one paid stop: <strong>3,000 won</strong> for an adult, 2,000 for a youth and 1,000 for a child. Hwangnidan-gil is a street of cafés and shops with no ticket at all.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='day'>A workable order for the day</h2>\n<p>Take an early train — the first leaves Seoul Station at <strong>05:13</strong> — and go to <strong>Bulguksa first</strong>: the winter gate closes at <strong>17:00</strong> and it is the one stop that cannot wait for the evening.</p>\n<p>Then come back to the centre for <strong>Daereungwon</strong>, walk to <strong>Cheomseongdae</strong> (both stay open late) and finish on <strong>Hwangnidan-gil</strong>. Be at Gyeongju Station for a train leaving before the <strong>21:33</strong> last departure; the ride home is about two hours.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>Three checks before the day</h2>\n<ol>\n<li>Book the KTX both ways: 44,500 won each way, first 05:13 and last 21:33 from Seoul Station.</li>\n<li>Set the Bulguksa cut-off: in November to January the gate closes at 17:00.</li>\n<li>Carry a transit card: 1,450 won a bus ride instead of 1,500 in cash, with one free transfer in 30 minutes.</li>\n</ol>\n</section>"
+  },
+  "es": {
+   "short": "KTX 44.500 wones, 2 horas, cuatro paradas en 290 minutos",
+   "kicker": "Blog de K-TripKit · Rutas y barrios",
+   "h1": "Excursión de un día a Gyeongju desde Seúl: KTX 44.500 wones, dos horas, cuatro paradas en 290 minutos",
+   "title": "Gyeongju en un día desde Seúl: KTX 44.500 wones, 290 minutos",
+   "headline": "Gyeongju en un día: dos horas de KTX y cuatro paradas",
+   "lead": "Gyeongju es una excursión de un día desde Seúl: el KTX sale de la Estación de Seúl desde las 05:13 hasta las 21:33, tarda unas dos horas y cuesta 44.500 wones por adulto en clase estándar. El recorrido son 290 minutos en cuatro paradas — Bulguksa 100, Daereungwon 60, Cheomseongdae 40, Hwangnidan-gil 90 — y todas son gratis salvo Cheonmachong, 3.000 wones.",
+   "description": "Gyeongju en un día: KTX Seúl–Gyeongju 44.500 wones, 2 h, primera 05:13, última 21:33. Bulguksa 100, Daereungwon 60, Cheomseongdae 40, Hwangnidan-gil 90 = 290 min. Bus 1.450 wones tarjeta, 1.500 efectivo. Revisado 21 dic 2026.",
+   "summary": [
+    "El KTX de la Estación de Seúl a Gyeongju tarda unas dos horas y cuesta 44.500 wones por adulto en clase estándar (89.000 ida y vuelta): primer tren 05:13, último 21:33. La Estación de Gyeongju es la antigua Singyeongju, a unos 10 km al oeste del casco antiguo.",
+    "El recorrido de Gyeongju son cuatro paradas y 290 minutos: Bulguksa 100, Daereungwon 60, Cheomseongdae 40, Hwangnidan-gil 90, y ninguna parada tiene línea de metro.",
+    "El bus urbano cuesta 1.450 wones con tarjeta (1.500 en efectivo) con un transbordo gratis en 30 minutos; Bulguksa, Daereungwon y Cheomseongdae son gratis y solo Cheonmachong cobra 3.000 wones."
+   ],
+   "keywords": [
+    "excursión gyeongju desde seúl",
+    "ktx seúl gyeongju",
+    "gyeongju en un día",
+    "bulguksa daereungwon cheomseongdae",
+    "bus urbano gyeongju precio"
+   ],
+   "cover_alt": "Ilustración acuarela invernal de Gyeongju al amanecer: las terrazas de piedra de Bulguksa bajo una montaña arbolada, un túmulo real en el centro y un tren KTX cruzando los campos",
+   "figure_alt": "Gráfico de barras de minutos en las cuatro paradas de Gyeongju: Bulguksa 100, Daereungwon 60, Cheomseongdae 40, Hwangnidan-gil 90",
+   "figure_caption": "Minutos en cada una de las cuatro paradas del recorrido de Gyeongju (suma 290 minutos). Paradas y minutos del recorrido del sitio; revisado el 21 dic 2026.",
+   "figure": {
+    "unit": "min",
+    "bars": [
+     {
+      "label": "Bulguksa",
+      "text": "100",
+      "value": 100,
+      "note": "gratis"
+     },
+     {
+      "label": "Daereungwon",
+      "text": "60",
+      "value": 60,
+      "note": "gratis"
+     },
+     {
+      "label": "Cheomseongdae",
+      "text": "40",
+      "value": 40,
+      "note": "gratis"
+     },
+     {
+      "label": "Hwangnidan-gil",
+      "text": "90",
+      "value": 90,
+      "note": "calle",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "¿Cuánto cuesta el KTX de Seúl a Gyeongju?",
+     "44.500 wones por adulto en clase estándar, unas dos horas; 89.000 wones ida y vuelta. Desde la Estación de Seúl el primer tren sale a las 05:13 y el último a las 21:33."
+    ],
+    [
+     "¿Hay metro en Gyeongju?",
+     "No. Ninguna de las cuatro paradas está en una línea de metro. El bus urbano cuesta 1.450 wones con tarjeta de transporte y 1.500 en efectivo, con un transbordo gratis dentro de 30 minutos tras marcar la salida."
+    ],
+    [
+     "¿Es gratis entrar a Bulguksa?",
+     "Sí: la entrada es gratis desde el 4 de mayo de 2023. De noviembre a enero la puerta cierra a las 17:00 y el aparcamiento de coche cuesta 2.000 wones."
+    ],
+    [
+     "¿Está la Estación de Gyeongju en el centro?",
+     "No. La Estación de Gyeongju actual es la antigua Singyeongju (renombrada en diciembre de 2023), a unos 10 km al oeste del casco antiguo; los buses 50, 51 y 70 van al centro y el 700, 710 y 711 a Bulguksa."
+    ],
+    [
+     "¿Cuánto cuesta el día?",
+     "KTX ida y vuelta 89.000 wones más cuatro viajes de bus a 1.450 wones (5.800 wones) son 94.800 wones; añade 3.000 wones si entras a Cheonmachong. Las otras tres paradas son gratis."
+    ]
+   ],
+   "sources": [
+    [
+     "Korail — horario y tarifas del KTX",
+     "https://www.letskorail.com/"
+    ],
+    [
+     "Ciudad de Gyeongju — tarifas del bus urbano (1.500 wones / 1.450 con tarjeta)",
+     "https://its.gyeongju.go.kr/busCharge.do"
+    ],
+    [
+     "Ciudad de Gyeongju — transbordo gratis en 30 minutos",
+     "https://www.gyeongju.go.kr/area/page.do?mnu_uid=4407"
+    ],
+    [
+     "Templo Bulguksa — horario y tarifa (gratis desde el 4 de mayo de 2023)",
+     "http://www.bulguksa.or.kr/bbs/content.php?co_id=application"
+    ],
+    [
+     "Visit Gyeongju — horario y tarifas de Daereungwon y Cheonmachong",
+     "https://visitgyeongju.or.kr/kr/enjoy_gyeongju/gyeongju_attractions/2f3472764756756638583750504b723847577a6d59506647796379626a6f5a42"
+    ],
+    [
+     "Turismo de Gyeongju — horario y entrada gratis de Cheomseongdae",
+     "https://www.gyeongju.go.kr/tour/page.do?area_uid=47&cmd=2&code_uid=1012&mnu_uid=4716"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>La respuesta corta: una excursión de un día en KTX</h2>\n<p><strong>Gyeongju es una excursión de un día desde Seúl.</strong> El KTX sale de la Estación de Seúl desde las <strong>05:13</strong> hasta las <strong>21:33</strong>, tarda unas <strong>dos horas</strong> y cuesta <strong>44.500 wones</strong> por adulto en clase estándar: <strong>89.000 wones</strong> ida y vuelta.</p>\n<p>El recorrido de la ciudad son cuatro paradas y <strong>290 minutos</strong> (4 h 50 min): Bulguksa 100, Daereungwon 60, Cheomseongdae 40 y Hwangnidan-gil 90. Ninguna de las cuatro está en una línea de metro.</p>\n<p>El dinero es sencillo: Bulguksa, Daereungwon, Cheomseongdae y Hwangnidan-gil son <strong>gratis</strong>; solo Cheonmachong, dentro de Daereungwon, cobra <strong>3.000 wones</strong>. El bus urbano cuesta <strong>1.450 wones</strong> con tarjeta de transporte y <strong>1.500 wones</strong> en efectivo.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='course'>El recorrido: cuatro paradas, 290 minutos</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Paradas y minutos del recorrido de Gyeongju (revisado el 21 dic 2026)</caption>\n<thead><tr><th scope='col'>Parada</th><th scope='col' class='num'>Minutos</th><th scope='col'>Entrada</th><th scope='col'>Horario</th></tr></thead>\n<tbody>\n<tr><td>Templo Bulguksa</td><td class='num'>100</td><td>gratis</td><td>09:00–17:00 (nov–ene, última entrada)</td></tr>\n<tr><td>Túmulos de Daereungwon</td><td class='num'>60</td><td>gratis (Cheonmachong 3.000)</td><td>09:00–22:00, última entrada 21:30</td></tr>\n<tr><td>Observatorio Cheomseongdae</td><td class='num'>40</td><td>gratis</td><td>09:00–22:00 (invierno hasta 21:00)</td></tr>\n<tr><td>Hwangnidan-gil</td><td class='num'>90</td><td>gratis (calle)</td><td>todo el día</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Paradas y minutos del recorrido de Gyeongju de K-TripKit; horarios y tarifas del Templo Bulguksa, la Ciudad de Gyeongju y Visit Gyeongju, revisados el 21 dic 2026.</p>\n{{FIGURE}}\n<p>La cuenta es <strong>100 + 60 + 40 + 90 = 290 minutos</strong>, 4 h 50 min solo en los lugares: un día completo cuando se añaden los trenes, los buses y la comida.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='ktx'>El tren: 44.500 wones, dos horas, 05:13 a 21:33</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Estación de Seúl a Estación de Gyeongju en KTX (revisado el 21 dic 2026)</caption>\n<thead><tr><th scope='col'>Concepto</th><th scope='col'>Detalle</th></tr></thead>\n<tbody>\n<tr><td>Primer tren desde la Estación de Seúl</td><td>05:13</td></tr>\n<tr><td>Último tren desde la Estación de Seúl</td><td>21:33</td></tr>\n<tr><td>Duración</td><td>unas 2 horas (el más rápido, algo menos)</td></tr>\n<tr><td>Tarifa estándar, adulto</td><td>44.500 wones por trayecto / 89.000 ida y vuelta</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Horario y tarifa estándar de Korail, revisados el 21 dic 2026. La duración varía según el tren; comprueba la hora de llegada en el billete.</p>\n<p>Una trampa de nombre: la <strong>Estación de Gyeongju actual es la antigua Singyeongju</strong> (renombrada en diciembre de 2023), a unos <strong>10 km al oeste del casco antiguo</strong>, no en el centro. La antigua estación del centro cerró en 2021. Busca «Gyeongju» al reservar.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='buses'>Moverse: 1.450 wones por viaje, un transbordo gratis</h2>\n<p>Gyeongju no tiene metro. El bus urbano cuesta <strong>1.450 wones</strong> con tarjeta de transporte y <strong>1.500 wones</strong> en efectivo; los niños de 6 a 18 años viajan gratis con tarjeta registrada. Marca al bajar y tendrás <strong>un transbordo gratis dentro de 30 minutos</strong> a otra línea; el efectivo y la misma línea no valen.</p>\n<p>Desde la Estación de Gyeongju, los buses <strong>50, 51 y 70</strong> van al casco antiguo y el <strong>700, 710 y 711</strong> a Bulguksa. Las frecuencias son bajas: mira el horario del día antes de salir de la estación.</p>\n<p>La cuenta del día: KTX ida y vuelta <strong>89.000 wones</strong> más cuatro viajes de bus a 1.450 wones (<strong>5.800 wones</strong>) son <strong>94.800 wones</strong>, o <strong>97.800 wones</strong> con Cheonmachong. T-money sirve en los buses de Gyeongju, así que basta la tarjeta que compraste en el aeropuerto.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='tickets'>Entradas: qué es gratis y qué no</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Tarifas de Gyeongju, adulto (revisado el 21 dic 2026)</caption>\n<thead><tr><th scope='col'>Lugar</th><th scope='col'>Adulto</th><th scope='col'>Joven / niño</th><th scope='col'>Horario</th></tr></thead>\n<tbody>\n<tr><td>Templo Bulguksa</td><td>gratis desde el 4 may 2023</td><td>gratis</td><td>09:00–17:00 (nov–ene)</td></tr>\n<tr><td>Túmulos de Daereungwon</td><td>gratis desde el 4 may 2023</td><td>gratis</td><td>09:00–22:00, última entrada 21:30</td></tr>\n<tr><td>Cheonmachong (dentro de Daereungwon)</td><td>3.000 wones</td><td>2.000 / 1.000 wones</td><td>09:00–22:00, última entrada 21:30</td></tr>\n<tr><td>Observatorio Cheomseongdae</td><td>gratis</td><td>gratis</td><td>09:00–22:00 (invierno hasta 21:00)</td></tr>\n<tr><td>Hwangnidan-gil</td><td>gratis (calle)</td><td>gratis</td><td>todo el día</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Tarifas y horarios del Templo Bulguksa, la Ciudad de Gyeongju y Visit Gyeongju, revisados el 21 dic 2026. El aparcamiento de Bulguksa cuesta 2.000 wones por coche.</p>\n<p><strong>Bulguksa es gratis desde el 4 de mayo de 2023</strong>, al igual que Daereungwon y Cheomseongdae. Dentro de Daereungwon, <strong>Cheonmachong</strong> es la única parada de pago: <strong>3.000 wones</strong> adulto, 2.000 joven y 1.000 niño. Hwangnidan-gil es una calle de cafés y tiendas sin entrada.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='day'>Un orden que funciona para el día</h2>\n<p>Toma un tren temprano —el primero sale de Seúl a las <strong>05:13</strong>— y ve <strong>primero a Bulguksa</strong>: en invierno la puerta cierra a las <strong>17:00</strong> y es la parada que no puede esperar a la tarde.</p>\n<p>Después vuelve al centro para <strong>Daereungwon</strong>, camina hasta <strong>Cheomseongdae</strong> (ambos abren hasta tarde) y termina en <strong>Hwangnidan-gil</strong>. Estate en la Estación de Gyeongju para un tren antes de la última salida de las <strong>21:33</strong>; el viaje de vuelta dura unas dos horas.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>Tres comprobaciones antes del día</h2>\n<ol>\n<li>Reserva el KTX en los dos sentidos: 44.500 wones por trayecto, primero 05:13 y último 21:33 desde la Estación de Seúl.</li>\n<li>Fija el límite de Bulguksa: de noviembre a enero la puerta cierra a las 17:00.</li>\n<li>Lleva tarjeta de transporte: 1.450 wones por viaje en vez de 1.500 en efectivo, con un transbordo gratis en 30 minutos.</li>\n</ol>\n</section>"
+  },
+  "id": {
+   "short": "KTX 44.500 won, 2 jam, empat perhentian 290 menit",
+   "kicker": "Blog K-TripKit · Rute & kawasan",
+   "h1": "Wisata sehari ke Gyeongju dari Seoul: KTX 44.500 won, dua jam, empat perhentian 290 menit",
+   "title": "Gyeongju sehari dari Seoul: KTX 44.500 won, 290 menit",
+   "headline": "Gyeongju sehari: dua jam naik KTX, lalu empat perhentian",
+   "lead": "Gyeongju bisa jadi wisata sehari dari Seoul: KTX berangkat dari Stasiun Seoul dari 05:13 sampai 21:33, sekitar dua jam, dan 44.500 won sekali jalan untuk dewasa kelas standar. Rutenya 290 menit di empat perhentian — Bulguksa 100, Daereungwon 60, Cheomseongdae 40, Hwangnidan-gil 90 — dan semuanya gratis kecuali Cheonmachong 3.000 won.",
+   "description": "Gyeongju sehari: KTX Seoul–Gyeongju 44.500 won, sekitar 2 jam, pertama 05:13, terakhir 21:33. Bulguksa 100, Daereungwon 60, Cheomseongdae 40, Hwangnidan-gil 90 = 290 menit. Bus 1.450 won kartu, 1.500 tunai. Dicek 21 Des 2026.",
+   "summary": [
+    "KTX dari Stasiun Seoul ke Stasiun Gyeongju sekitar dua jam dan 44.500 won sekali jalan untuk dewasa (89.000 won pulang pergi): kereta pertama 05:13, terakhir 21:33. Stasiun Gyeongju adalah bekas Stasiun Singyeongju, sekitar 10 km barat kota lama.",
+    "Rute Gyeongju empat perhentian 290 menit: Bulguksa 100, Daereungwon 60, Cheomseongdae 40, Hwangnidan-gil 90 — dan tak satu pun ada di jalur kereta bawah tanah.",
+    "Bus kota 1.450 won dengan kartu (1.500 tunai) dan satu kali transit gratis dalam 30 menit; Bulguksa, Daereungwon, dan Cheomseongdae gratis, hanya Cheonmachong yang 3.000 won."
+   ],
+   "keywords": [
+    "wisata sehari gyeongju dari seoul",
+    "ktx seoul gyeongju",
+    "rute sehari gyeongju",
+    "bulguksa daereungwon cheomseongdae",
+    "tarif bus kota gyeongju"
+   ],
+   "cover_alt": "Ilustrasi cat air musim dingin Gyeongju saat matahari terbit: teras batu Bulguksa di bawah gunung berhutan, gundukan makam raja di pusat kota, dan kereta KTX melintasi sawah",
+   "figure_alt": "Grafik batang menit di empat perhentian Gyeongju: Bulguksa 100, Daereungwon 60, Cheomseongdae 40, Hwangnidan-gil 90",
+   "figure_caption": "Menit di tiap perhentian rute Gyeongju (jumlah 290 menit). Perhentian dan menit dari rute Gyeongju situs ini; dicek 21 Des 2026.",
+   "figure": {
+    "unit": "mnt",
+    "bars": [
+     {
+      "label": "Bulguksa",
+      "text": "100",
+      "value": 100,
+      "note": "gratis"
+     },
+     {
+      "label": "Daereungwon",
+      "text": "60",
+      "value": 60,
+      "note": "gratis"
+     },
+     {
+      "label": "Cheomseongdae",
+      "text": "40",
+      "value": 40,
+      "note": "gratis"
+     },
+     {
+      "label": "Hwangnidan-gil",
+      "text": "90",
+      "value": 90,
+      "note": "jalan",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Berapa harga KTX dari Seoul ke Gyeongju?",
+     "44.500 won sekali jalan untuk dewasa kelas standar, sekitar dua jam; 89.000 won pulang pergi. Dari Stasiun Seoul kereta pertama 05:13 dan terakhir 21:33."
+    ],
+    [
+     "Apakah ada kereta bawah tanah di Gyeongju?",
+     "Tidak. Tak satu pun dari empat perhentian rute ini ada di jalur kereta bawah tanah. Bus kota 1.450 won dengan kartu transportasi dan 1.500 won tunai, dengan satu kali transit gratis dalam 30 menit setelah tap turun."
+    ],
+    [
+     "Apakah masuk Bulguksa gratis?",
+     "Ya — tiket masuk gratis sejak 4 Mei 2023. Pada November–Januari gerbang tutup pukul 17:00, dan parkir mobil 2.000 won."
+    ],
+    [
+     "Apakah Stasiun Gyeongju di pusat kota?",
+     "Tidak. Stasiun Gyeongju sekarang adalah bekas Stasiun Singyeongju (berganti nama Desember 2023), sekitar 10 km barat kota lama; bus 50, 51, 70 ke pusat kota dan 700, 710, 711 ke Bulguksa."
+    ],
+    [
+     "Berapa biaya sehari itu?",
+     "KTX pulang pergi 89.000 won ditambah empat kali bus kota 1.450 won (5.800 won) menjadi 94.800 won; tambah 3.000 won kalau masuk Cheonmachong. Tiga tempat lain gratis."
+    ]
+   ],
+   "sources": [
+    [
+     "Korail — jadwal dan tarif KTX",
+     "https://www.letskorail.com/"
+    ],
+    [
+     "Kota Gyeongju — tarif bus kota (1.500 won / 1.450 won dengan kartu)",
+     "https://its.gyeongju.go.kr/busCharge.do"
+    ],
+    [
+     "Kota Gyeongju — transit bus gratis dalam 30 menit",
+     "https://www.gyeongju.go.kr/area/page.do?mnu_uid=4407"
+    ],
+    [
+     "Kuil Bulguksa — jam buka dan tarif (gratis sejak 4 Mei 2023)",
+     "http://www.bulguksa.or.kr/bbs/content.php?co_id=application"
+    ],
+    [
+     "Visit Gyeongju — jam buka dan tarif Daereungwon serta Cheonmachong",
+     "https://visitgyeongju.or.kr/kr/enjoy_gyeongju/gyeongju_attractions/2f3472764756756638583750504b723847577a6d59506647796379626a6f5a42"
+    ],
+    [
+     "Pariwisata Gyeongju — jam buka dan masuk gratis Cheomseongdae",
+     "https://www.gyeongju.go.kr/tour/page.do?area_uid=47&cmd=2&code_uid=1012&mnu_uid=4716"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>Jawaban singkat: wisata sehari dengan KTX</h2>\n<p><strong>Gyeongju bisa jadi wisata sehari dari Seoul.</strong> KTX berangkat dari Stasiun Seoul dari <strong>05:13</strong> sampai <strong>21:33</strong>, sekitar <strong>dua jam</strong>, dan <strong>44.500 won</strong> sekali jalan untuk dewasa kelas standar — <strong>89.000 won</strong> pulang pergi.</p>\n<p>Rute kotanya empat perhentian dan <strong>290 menit</strong> (4 jam 50 menit): Bulguksa 100, Daereungwon 60, Cheomseongdae 40, dan Hwangnidan-gil 90. Tak satu pun dari keempatnya ada di jalur kereta bawah tanah.</p>\n<p>Soal uang sederhana: Bulguksa, Daereungwon, Cheomseongdae, dan Hwangnidan-gil <strong>gratis</strong>; hanya Cheonmachong di dalam Daereungwon yang <strong>3.000 won</strong>. Bus kota <strong>1.450 won</strong> dengan kartu transportasi dan <strong>1.500 won</strong> tunai.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='course'>Rutenya: empat perhentian, 290 menit</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Perhentian dan menit rute Gyeongju (dicek 21 Des 2026)</caption>\n<thead><tr><th scope='col'>Perhentian</th><th scope='col' class='num'>Menit</th><th scope='col'>Tiket masuk</th><th scope='col'>Jam buka</th></tr></thead>\n<tbody>\n<tr><td>Kuil Bulguksa</td><td class='num'>100</td><td>gratis</td><td>09:00–17:00 (Nov–Jan, masuk terakhir)</td></tr>\n<tr><td>Makam Daereungwon</td><td class='num'>60</td><td>gratis (Cheonmachong 3.000)</td><td>09:00–22:00, masuk terakhir 21:30</td></tr>\n<tr><td>Observatorium Cheomseongdae</td><td class='num'>40</td><td>gratis</td><td>09:00–22:00 (musim dingin sampai 21:00)</td></tr>\n<tr><td>Hwangnidan-gil</td><td class='num'>90</td><td>gratis (jalan)</td><td>sepanjang hari</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Perhentian dan menit dari rute Gyeongju K-TripKit; jam buka dan tarif dari Kuil Bulguksa, Kota Gyeongju, dan Visit Gyeongju, dicek 21 Des 2026.</p>\n{{FIGURE}}\n<p>Hitungannya <strong>100 + 60 + 40 + 90 = 290 menit</strong>, 4 jam 50 menit hanya di tempatnya — sehari penuh kalau kereta, bus, dan makan siang ditambahkan.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='ktx'>Keretanya: 44.500 won, dua jam, 05:13 sampai 21:33</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Stasiun Seoul ke Stasiun Gyeongju dengan KTX (dicek 21 Des 2026)</caption>\n<thead><tr><th scope='col'>Hal</th><th scope='col'>Rincian</th></tr></thead>\n<tbody>\n<tr><td>Kereta pertama dari Stasiun Seoul</td><td>05:13</td></tr>\n<tr><td>Kereta terakhir dari Stasiun Seoul</td><td>21:33</td></tr>\n<tr><td>Lama perjalanan</td><td>sekitar 2 jam (tercepat sedikit di bawah)</td></tr>\n<tr><td>Tarif standar, dewasa</td><td>44.500 won sekali jalan / 89.000 won pulang pergi</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Jadwal dan tarif standar dari Korail, dicek 21 Des 2026. Lama perjalanan berbeda per kereta; cek jam tiba di tiket.</p>\n<p>Satu jebakan nama: <strong>Stasiun Gyeongju sekarang adalah bekas Stasiun Singyeongju</strong> (berganti nama Desember 2023), sekitar <strong>10 km barat kota lama</strong> — bukan di pusat kota. Stasiun lama di pusat kota tutup pada 2021. Cari \"Gyeongju\" saat memesan.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='buses'>Bergerak: 1.450 won sekali naik, satu transit gratis</h2>\n<p>Gyeongju tidak punya kereta bawah tanah. Bus kota <strong>1.450 won</strong> dengan kartu transportasi dan <strong>1.500 won</strong> tunai; anak usia 6–18 tahun gratis dengan kartu terdaftar. Tap saat turun dan Anda dapat <strong>satu transit gratis dalam 30 menit</strong> ke jalur lain — tunai dan jalur yang sama tidak berlaku.</p>\n<p>Dari Stasiun Gyeongju, bus <strong>50, 51, dan 70</strong> menuju kota lama dan <strong>700, 710, dan 711</strong> ke Bulguksa. Frekuensinya jarang, jadi cek jadwal hari itu sebelum keluar dari stasiun.</p>\n<p>Hitungan harinya: KTX pulang pergi <strong>89.000 won</strong> ditambah empat kali bus 1.450 won (<strong>5.800 won</strong>) menjadi <strong>94.800 won</strong>, atau <strong>97.800 won</strong> dengan Cheonmachong. T-money bisa dipakai di bus Gyeongju, jadi kartu yang Anda beli di bandara sudah cukup.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='tickets'>Tiket: mana yang gratis dan mana yang tidak</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Tarif masuk Gyeongju, dewasa (dicek 21 Des 2026)</caption>\n<thead><tr><th scope='col'>Tempat</th><th scope='col'>Dewasa</th><th scope='col'>Remaja / anak</th><th scope='col'>Jam buka</th></tr></thead>\n<tbody>\n<tr><td>Kuil Bulguksa</td><td>gratis sejak 4 Mei 2023</td><td>gratis</td><td>09:00–17:00 (Nov–Jan)</td></tr>\n<tr><td>Makam Daereungwon</td><td>gratis sejak 4 Mei 2023</td><td>gratis</td><td>09:00–22:00, masuk terakhir 21:30</td></tr>\n<tr><td>Cheonmachong (di dalam Daereungwon)</td><td>3.000 won</td><td>2.000 / 1.000 won</td><td>09:00–22:00, masuk terakhir 21:30</td></tr>\n<tr><td>Observatorium Cheomseongdae</td><td>gratis</td><td>gratis</td><td>09:00–22:00 (musim dingin sampai 21:00)</td></tr>\n<tr><td>Hwangnidan-gil</td><td>gratis (jalan)</td><td>gratis</td><td>sepanjang hari</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Tarif dan jam buka dari Kuil Bulguksa, Kota Gyeongju, dan Visit Gyeongju, dicek 21 Des 2026. Parkir mobil di Bulguksa 2.000 won.</p>\n<p><strong>Bulguksa gratis sejak 4 Mei 2023</strong>, begitu juga Daereungwon dan Cheomseongdae. Di dalam Daereungwon, <strong>Cheonmachong</strong> adalah satu-satunya perhentian berbayar: <strong>3.000 won</strong> dewasa, 2.000 remaja, dan 1.000 anak. Hwangnidan-gil adalah jalan berisi kafe dan toko tanpa tiket sama sekali.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='day'>Urutan yang masuk akal untuk sehari</h2>\n<p>Naik kereta pagi — yang pertama berangkat dari Seoul pukul <strong>05:13</strong> — dan pergi ke <strong>Bulguksa lebih dulu</strong>: pada musim dingin gerbang tutup pukul <strong>17:00</strong> dan ini satu-satunya perhentian yang tidak bisa menunggu sore.</p>\n<p>Lalu kembali ke pusat kota untuk <strong>Daereungwon</strong>, jalan ke <strong>Cheomseongdae</strong> (keduanya buka sampai malam), dan tutup dengan makan di <strong>Hwangnidan-gil</strong>. Berada di Stasiun Gyeongju untuk kereta sebelum keberangkatan terakhir pukul <strong>21:33</strong>; perjalanan pulang sekitar dua jam.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>Tiga cek sebelum berangkat</h2>\n<ol>\n<li>Pesan KTX dua arah: 44.500 won sekali jalan, pertama 05:13 dan terakhir 21:33 dari Stasiun Seoul.</li>\n<li>Ingat batas Bulguksa: November–Januari gerbang tutup pukul 17:00.</li>\n<li>Bawa kartu transportasi: 1.450 won sekali naik, bukan 1.500 tunai, dengan satu transit gratis dalam 30 menit.</li>\n</ol>\n</section>"
+  },
+  "ja": {
+   "short": "KTX 44,500ウォン、2時間、4か所290分",
+   "kicker": "K-TripKitブログ · コース・街歩き",
+   "h1": "慶州日帰り旅行：KTX 44,500ウォン、2時間、4か所290分",
+   "title": "慶州日帰り：KTX 44,500ウォン、4か所290分",
+   "headline": "ソウルから日帰り慶州：KTXで2時間、4か所",
+   "lead": "慶州はソウルから日帰りできます。KTXはソウル駅を05:13始発・21:33終発で走り、約2時間、大人の普通席片道44,500ウォンです。コースは4か所290分（仏国寺100、大陵苑60、瞻星台40、皇理団通り90）で、千馬塚3,000ウォンを除けばすべて無料です。",
+   "description": "慶州日帰り：KTXソウル–慶州44,500ウォン、約2時間、始発05:13・終発21:33。仏国寺100・大陵苑60・瞻星台40・皇理団通り90＝290分。市内バスはカード1,450ウォン・現金1,500ウォン、仏国寺と大陵苑は無料。2026年12月21日確認。",
+   "summary": [
+    "ソウル駅から慶州駅までのKTXは約2時間、大人普通席の片道が44,500ウォン（往復89,000ウォン）で、始発は05:13、終発は21:33です。慶州駅は旧・新慶州駅で、旧市街地の西約10kmにあります。",
+    "慶州コースは4か所290分です。仏国寺100、大陵苑60、瞻星台40、皇理団通り90で、4か所とも地下鉄路線はありません。",
+    "市内バスは交通カード1,450ウォン（現金1,500ウォン）で、30分以内に1回無料乗り換えができます。仏国寺・大陵苑・瞻星台は無料で、有料は千馬塚の3,000ウォンだけです。"
+   ],
+   "keywords": [
+    "慶州 日帰り ソウル",
+    "KTX ソウル 慶州",
+    "慶州 1日コース",
+    "仏国寺 大陵苑 瞻星台",
+    "慶州 市内バス 運賃"
+   ],
+   "cover_alt": "日の出の慶州を描いた温かい冬の水彩画：木々の山の下に広がる仏国寺の石段、都心の王陵の墳丘、田園を走るKTX",
+   "figure_alt": "慶州コース4か所の所要時間の棒グラフ：仏国寺100分、大陵苑60分、瞻星台40分、皇理団通り90分",
+   "figure_caption": "慶州コース4か所の所要時間（合計290分）。場所と時間はサイトの慶州コース、2026年12月21日確認。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "仏国寺",
+      "text": "100",
+      "value": 100,
+      "note": "無料"
+     },
+     {
+      "label": "大陵苑",
+      "text": "60",
+      "value": 60,
+      "note": "無料"
+     },
+     {
+      "label": "瞻星台",
+      "text": "40",
+      "value": 40,
+      "note": "無料"
+     },
+     {
+      "label": "皇理団通り",
+      "text": "90",
+      "value": 90,
+      "note": "通り",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "ソウルから慶州までのKTX運賃はいくらですか？",
+     "大人普通席の片道が44,500ウォン、約2時間で、往復89,000ウォンです。ソウル駅発の始発は05:13、終発は21:33です。"
+    ],
+    [
+     "慶州に地下鉄はありますか？",
+     "ありません。コースの4か所とも地下鉄路線はありません。市内バスは交通カード1,450ウォン、現金1,500ウォンで、降車時にタッチすると30分以内に別路線へ1回無料で乗り換えられます。"
+    ],
+    [
+     "仏国寺の拝観料は無料ですか？",
+     "はい。2023年5月4日から無料です。11月から1月は17:00に拝観が締め切られ、乗用車の駐車場は2,000ウォンです。"
+    ],
+    [
+     "慶州駅は市内中心部にありますか？",
+     "いいえ。今の慶州駅は旧・新慶州駅（2023年12月に改称）で、旧市街地の西約10kmにあります。市内へは50・51・70番、仏国寺へは700・710・711番のバスが走っています。"
+    ],
+    [
+     "1日の費用はいくらですか？",
+     "KTX往復89,000ウォンと市内バス4回分1,450ウォン（5,800ウォン）で94,800ウォン、千馬塚に入るなら3,000ウォンを足して97,800ウォンです。ほかの3か所は無料です。"
+    ]
+   ],
+   "sources": [
+    [
+     "コレイル（Korail）— KTX時刻表・運賃",
+     "https://www.letskorail.com/"
+    ],
+    [
+     "慶州市 — 市内バス運賃（1,500ウォン／交通カード1,450ウォン）",
+     "https://its.gyeongju.go.kr/busCharge.do"
+    ],
+    [
+     "慶州市 — 30分以内の無料乗り換え案内",
+     "https://www.gyeongju.go.kr/area/page.do?mnu_uid=4407"
+    ],
+    [
+     "仏国寺 — 拝観時間及び料金（2023年5月4日から無料）",
+     "http://www.bulguksa.or.kr/bbs/content.php?co_id=application"
+    ],
+    [
+     "VISIT GYEONGJU — 大陵苑・千馬塚の拝観時間と料金",
+     "https://visitgyeongju.or.kr/kr/enjoy_gyeongju/gyeongju_attractions/2f3472764756756638583750504b723847577a6d59506647796379626a6f5a42"
+    ],
+    [
+     "慶州文化観光 — 瞻星台の拝観時間・無料入場",
+     "https://www.gyeongju.go.kr/tour/page.do?area_uid=47&cmd=2&code_uid=1012&mnu_uid=4716"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論：KTXで行く日帰り旅行</h2>\n<p><strong>慶州はソウルから日帰りできます。</strong>KTXはソウル駅を<strong>05:13</strong>から<strong>21:33</strong>まで出ていて、約<strong>2時間</strong>、大人普通席の片道が<strong>44,500ウォン</strong>（往復<strong>89,000ウォン</strong>）です。</p>\n<p>コースは4か所<strong>290分</strong>（4時間50分）です。仏国寺100、大陵苑60、瞻星台40、皇理団通り90で、4か所とも地下鉄路線はありません。</p>\n<p>お金はシンプルです。仏国寺・大陵苑・瞻星台・皇理団通りは<strong>無料</strong>で、有料は大陵苑の中の千馬塚<strong>3,000ウォン</strong>だけです。市内バスは交通カード<strong>1,450ウォン</strong>、現金<strong>1,500ウォン</strong>です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='course'>コース：4か所、290分</h2>\n<div class='table-wrap'><table class='data'>\n<caption>慶州コースの訪問地と所要時間（2026年12月21日確認）</caption>\n<thead><tr><th scope='col'>場所</th><th scope='col' class='num'>分</th><th scope='col'>拝観料</th><th scope='col'>時間</th></tr></thead>\n<tbody>\n<tr><td>仏国寺</td><td class='num'>100</td><td>無料</td><td>09:00–17:00（11–1月の最終入場）</td></tr>\n<tr><td>大陵苑</td><td class='num'>60</td><td>無料（千馬塚3,000）</td><td>09:00–22:00、最終入場21:30</td></tr>\n<tr><td>瞻星台</td><td class='num'>40</td><td>無料</td><td>09:00–22:00（冬は21:00まで）</td></tr>\n<tr><td>皇理団通り</td><td class='num'>90</td><td>無料（通り）</td><td>終日</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>訪問地・時間はK-TripKitの慶州コース、時間・料金は仏国寺・慶州市・VISIT GYEONGJU基準、2026年12月21日確認。</p>\n{{FIGURE}}\n<p>計算は<strong>100 + 60 + 40 + 90 = 290分</strong>、場所にいる時間だけで4時間50分です。列車とバス、昼食を加えると1日が埋まります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='ktx'>列車：44,500ウォン、2時間、05:13〜21:33</h2>\n<div class='table-wrap'><table class='data'>\n<caption>ソウル駅→慶州駅のKTX（2026年12月21日確認）</caption>\n<thead><tr><th scope='col'>項目</th><th scope='col'>内容</th></tr></thead>\n<tbody>\n<tr><td>ソウル駅の始発</td><td>05:13</td></tr>\n<tr><td>ソウル駅の終発</td><td>21:33</td></tr>\n<tr><td>所要時間</td><td>約2時間（最速は2時間弱）</td></tr>\n<tr><td>大人普通席</td><td>片道44,500ウォン／往復89,000ウォン</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>時刻表と普通席運賃はコレイル（Korail）基準、2026年12月21日確認。所要時間は列車により異なるので、乗車券の到着時刻を確認してください。</p>\n<p>名前の落とし穴が一つあります。今の<strong>慶州駅は旧・新慶州駅</strong>（2023年12月改称）で、<strong>旧市街地の西約10km</strong>にあります。市内にあった旧・慶州駅は2021年に閉まりました。予約のときは「慶州」で検索してください。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='buses'>移動：1回1,450ウォン、無料乗り換え1回</h2>\n<p>慶州に地下鉄はありません。市内バスは交通カード<strong>1,450ウォン</strong>、現金<strong>1,500ウォン</strong>で、6〜18歳は生年月日を登録したカードで無料です。降りるときにタッチすると<strong>30分以内に別路線へ1回無料</strong>で乗り換えられます。現金と同一路線は対象外です。</p>\n<p>慶州駅からは<strong>50・51・70番</strong>が旧市街地へ、<strong>700・710・711番</strong>が仏国寺へ行きます。本数が少ないので、駅を出る前にその日の時刻表を確認してください。</p>\n<p>1日の費用はこうなります。KTX往復<strong>89,000ウォン</strong>に市内バス4回1,450ウォン（<strong>5,800ウォン</strong>）を足して<strong>94,800ウォン</strong>、千馬塚まで見ると<strong>97,800ウォン</strong>です。T-moneyは慶州のバスでも使えるので、空港で買ったカードで足ります。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='tickets'>入場料：無料の場所とそうでない場所</h2>\n<div class='table-wrap'><table class='data'>\n<caption>慶州の入場料、大人（2026年12月21日確認）</caption>\n<thead><tr><th scope='col'>場所</th><th scope='col'>大人</th><th scope='col'>青少年／子ども</th><th scope='col'>時間</th></tr></thead>\n<tbody>\n<tr><td>仏国寺</td><td>2023年5月4日から無料</td><td>無料</td><td>09:00–17:00（11–1月）</td></tr>\n<tr><td>大陵苑</td><td>2023年5月4日から無料</td><td>無料</td><td>09:00–22:00、最終入場21:30</td></tr>\n<tr><td>千馬塚（大陵苑内）</td><td>3,000ウォン</td><td>2,000／1,000ウォン</td><td>09:00–22:00、最終入場21:30</td></tr>\n<tr><td>瞻星台</td><td>無料</td><td>無料</td><td>09:00–22:00（冬は21:00まで）</td></tr>\n<tr><td>皇理団通り</td><td>無料（通り）</td><td>無料</td><td>終日</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>料金・時間は仏国寺・慶州市・VISIT GYEONGJU基準、2026年12月21日確認。仏国寺の乗用車駐車場は2,000ウォンです。</p>\n<p><strong>仏国寺は2023年5月4日から無料</strong>で、大陵苑と瞻星台も無料です。大陵苑の中でお金を払うのは<strong>千馬塚</strong>だけで、大人<strong>3,000ウォン</strong>、青少年2,000ウォン、子ども1,000ウォンです。皇理団通りはカフェと店が並ぶ通りなので、切符はありません。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='day'>1日の回り方</h2>\n<p>早い列車に乗りましょう。ソウル駅の始発は<strong>05:13</strong>です。そして<strong>仏国寺を先に</strong>回ります。冬は<strong>17:00</strong>に拝観が締め切られるので、夕方まで待てない場所です。</p>\n<p>そのあと中心部に戻って<strong>大陵苑</strong>を見て、<strong>瞻星台</strong>まで歩き（どちらも遅くまで開いています）、<strong>皇理団通り</strong>で食事をして締めくくります。帰りの列車は慶州駅<strong>21:33</strong>の終発までに乗り、ソウルまで約2時間です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>行く前の3つの確認</h2>\n<ol>\n<li>KTXを往復で予約しましょう。片道44,500ウォン、ソウル駅の始発は05:13、終発は21:33です。</li>\n<li>仏国寺の締め切りを覚えておきましょう。11月〜1月は17:00の最終入場です。</li>\n<li>交通カードを持ちましょう。現金1,500ウォンより1,450ウォンで乗れ、30分以内に1回無料乗り換えができます。</li>\n</ol>\n</section>"
+  },
+  "zh-tw": {
+   "short": "KTX 44,500 韓元、2 小時、四站 290 分鐘",
+   "kicker": "K-TripKit 部落格 · 路線與街區",
+   "h1": "慶州一日遊：KTX 44,500 韓元、2 小時、四站 290 分鐘",
+   "title": "慶州一日遊：KTX 44,500 韓元、四站 290 分鐘",
+   "headline": "從首爾一日往返慶州：KTX 2 小時，再走四站",
+   "lead": "慶州可以從首爾一日往返。KTX 從首爾站 05:13 頭班車到 21:33 末班車，車程約 2 小時，成人普通座單程 44,500 韓元。路線共四站 290 分鐘——佛國寺 100、大陵苑 60、瞻星台 40、皇理團路 90，除了千馬塚 3,000 韓元以外全部免費。",
+   "description": "慶州一日遊：KTX 首爾–慶州 44,500 韓元、約 2 小時、頭班 05:13・末班 21:33。佛國寺 100・大陵苑 60・瞻星台 40・皇理團路 90＝290 分鐘。市區公車卡 1,450 韓元・現金 1,500 韓元，佛國寺與大陵苑免費。2026-12-21 確認。",
+   "summary": [
+    "首爾站到慶州站的 KTX 約 2 小時，成人普通座單程 44,500 韓元（來回 89,000 韓元），頭班 05:13、末班 21:33。慶州站就是舊的新慶州站，位於舊市區以西約 10 公里。",
+    "慶州路線是四站 290 分鐘：佛國寺 100、大陵苑 60、瞻星台 40、皇理團路 90，四站都不在地鐵路線上。",
+    "市區公車用交通卡 1,450 韓元（現金 1,500 韓元），30 分鐘內可免費轉乘一次；佛國寺、大陵苑、瞻星台免費，只有千馬塚收 3,000 韓元。"
+   ],
+   "keywords": [
+    "慶州一日遊 首爾",
+    "首爾 慶州 KTX",
+    "慶州一日路線",
+    "佛國寺 大陵苑 瞻星台",
+    "慶州市區公車票價"
+   ],
+   "cover_alt": "日出時分慶州的溫暖冬季水彩畫：林木山下的佛國寺石階、市中心的新羅王陵墳丘，以及穿過田野的 KTX 列車",
+   "figure_alt": "慶州路線四站時間長條圖：佛國寺 100 分、大陵苑 60 分、瞻星台 40 分、皇理團路 90 分",
+   "figure_caption": "慶州路線四站的停留時間（合計 290 分鐘）。地點與時間依本站慶州路線，2026-12-21 確認。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "佛國寺",
+      "text": "100",
+      "value": 100,
+      "note": "免費"
+     },
+     {
+      "label": "大陵苑",
+      "text": "60",
+      "value": 60,
+      "note": "免費"
+     },
+     {
+      "label": "瞻星台",
+      "text": "40",
+      "value": 40,
+      "note": "免費"
+     },
+     {
+      "label": "皇理團路",
+      "text": "90",
+      "value": 90,
+      "note": "街道",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "從首爾到慶州的 KTX 票價是多少？",
+     "成人普通座單程 44,500 韓元，約 2 小時，來回 89,000 韓元。首爾站頭班 05:13、末班 21:33。"
+    ],
+    [
+     "慶州有地鐵嗎？",
+     "沒有。路線上的四站都不在地鐵路線上。市區公車用交通卡 1,450 韓元、現金 1,500 韓元，下車刷卡後 30 分鐘內可免費轉乘其他路線一次。"
+    ],
+    [
+     "佛國寺免門票嗎？",
+     "是。自 2023 年 5 月 4 日起免門票。11 月至 1 月 17:00 截止入場，自小客車停車費 2,000 韓元。"
+    ],
+    [
+     "慶州站在市中心嗎？",
+     "不在。現在的慶州站是舊的新慶州站（2023 年 12 月改名），位於舊市區以西約 10 公里；市區搭 50、51、70 號，佛國寺搭 700、710、711 號公車。"
+    ],
+    [
+     "一天要花多少？",
+     "KTX 來回 89,000 韓元加市區公車四趟 1,450 韓元（5,800 韓元）共 94,800 韓元；進千馬塚再加 3,000 韓元，為 97,800 韓元。其餘三處免費。"
+    ]
+   ],
+   "sources": [
+    [
+     "Korail（韓國鐵道公社）— KTX 時刻表與票價",
+     "https://www.letskorail.com/"
+    ],
+    [
+     "慶州市 — 市區公車票價（1,500 韓元／交通卡 1,450 韓元）",
+     "https://its.gyeongju.go.kr/busCharge.do"
+    ],
+    [
+     "慶州市 — 30 分鐘內免費轉乘說明",
+     "https://www.gyeongju.go.kr/area/page.do?mnu_uid=4407"
+    ],
+    [
+     "佛國寺 — 參觀時間與費用（2023 年 5 月 4 日起免費）",
+     "http://www.bulguksa.or.kr/bbs/content.php?co_id=application"
+    ],
+    [
+     "VISIT GYEONGJU — 大陵苑、千馬塚參觀時間與費用",
+     "https://visitgyeongju.or.kr/kr/enjoy_gyeongju/gyeongju_attractions/2f3472764756756638583750504b723847577a6d59506647796379626a6f5a42"
+    ],
+    [
+     "慶州文化觀光 — 瞻星台參觀時間與免費入場",
+     "https://www.gyeongju.go.kr/tour/page.do?area_uid=47&cmd=2&code_uid=1012&mnu_uid=4716"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論：搭 KTX 的一日遊</h2>\n<p><strong>慶州可以從首爾一日往返。</strong>KTX 從首爾站 <strong>05:13</strong> 到 <strong>21:33</strong> 發車，車程約 <strong>2 小時</strong>，成人普通座單程 <strong>44,500 韓元</strong>（來回 <strong>89,000 韓元</strong>）。</p>\n<p>路線是四站 <strong>290 分鐘</strong>（4 小時 50 分）：佛國寺 100、大陵苑 60、瞻星台 40、皇理團路 90，四站都不在地鐵路線上。</p>\n<p>費用很單純：佛國寺、大陵苑、瞻星台、皇理團路<strong>免費</strong>，只有大陵苑裡的千馬塚收 <strong>3,000 韓元</strong>。市區公車交通卡 <strong>1,450 韓元</strong>、現金 <strong>1,500 韓元</strong>。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='course'>路線：四站、290 分鐘</h2>\n<div class='table-wrap'><table class='data'>\n<caption>慶州路線地點與時間（2026-12-21 確認）</caption>\n<thead><tr><th scope='col'>地點</th><th scope='col' class='num'>分鐘</th><th scope='col'>門票</th><th scope='col'>開放時間</th></tr></thead>\n<tbody>\n<tr><td>佛國寺</td><td class='num'>100</td><td>免費</td><td>09:00–17:00（11–1 月最後入場）</td></tr>\n<tr><td>大陵苑</td><td class='num'>60</td><td>免費（千馬塚 3,000）</td><td>09:00–22:00，最後入場 21:30</td></tr>\n<tr><td>瞻星台</td><td class='num'>40</td><td>免費</td><td>09:00–22:00（冬季至 21:00）</td></tr>\n<tr><td>皇理團路</td><td class='num'>90</td><td>免費（街道）</td><td>全天</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>地點與時間依 K-TripKit 慶州路線；時間與費用依佛國寺、慶州市與 VISIT GYEONGJU，2026-12-21 確認。</p>\n{{FIGURE}}\n<p>算式是 <strong>100 + 60 + 40 + 90 = 290 分鐘</strong>，只算停留在景點的時間就是 4 小時 50 分；加上火車、公車與午餐，正好一整天。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='ktx'>火車：44,500 韓元、2 小時、05:13 到 21:33</h2>\n<div class='table-wrap'><table class='data'>\n<caption>首爾站→慶州站 KTX（2026-12-21 確認）</caption>\n<thead><tr><th scope='col'>項目</th><th scope='col'>內容</th></tr></thead>\n<tbody>\n<tr><td>首爾站頭班車</td><td>05:13</td></tr>\n<tr><td>首爾站末班車</td><td>21:33</td></tr>\n<tr><td>車程</td><td>約 2 小時（最快略少於 2 小時）</td></tr>\n<tr><td>成人普通座</td><td>單程 44,500 韓元／來回 89,000 韓元</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>時刻表與普通座票價依 Korail，2026-12-21 確認。車程因列車而異，請看車票上的抵達時間。</p>\n<p>有一個名稱陷阱：現在的<strong>慶州站是舊的新慶州站</strong>（2023 年 12 月改名），在<strong>舊市區以西約 10 公里</strong>，不在市中心。原本在市中心的舊慶州站已於 2021 年關閉。訂票時請搜尋「慶州」。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='buses'>交通：一趟 1,450 韓元，免費轉乘一次</h2>\n<p>慶州沒有地鐵。市區公車交通卡 <strong>1,450 韓元</strong>、現金 <strong>1,500 韓元</strong>，6–18 歲用登記出生日期的卡片免費。下車刷卡後 <strong>30 分鐘內可免費轉乘一次</strong>其他路線；現金與同一路線不適用。</p>\n<p>從慶州站出發，<strong>50、51、70 號</strong>開往舊市區，<strong>700、710、711 號</strong>開往佛國寺。班次不密，出站前先確認當天的時刻表。</p>\n<p>一天的費用這樣算：KTX 來回 <strong>89,000 韓元</strong>加市區公車四趟 1,450 韓元（<strong>5,800 韓元</strong>）是 <strong>94,800 韓元</strong>，加上千馬塚則為 <strong>97,800 韓元</strong>。T-money 在慶州公車也能用，在機場買的一張卡就夠。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='tickets'>門票：哪些免費、哪些要錢</h2>\n<div class='table-wrap'><table class='data'>\n<caption>慶州門票，成人（2026-12-21 確認）</caption>\n<thead><tr><th scope='col'>地點</th><th scope='col'>成人</th><th scope='col'>青少年／兒童</th><th scope='col'>開放時間</th></tr></thead>\n<tbody>\n<tr><td>佛國寺</td><td>2023 年 5 月 4 日起免費</td><td>免費</td><td>09:00–17:00（11–1 月）</td></tr>\n<tr><td>大陵苑</td><td>2023 年 5 月 4 日起免費</td><td>免費</td><td>09:00–22:00，最後入場 21:30</td></tr>\n<tr><td>千馬塚（大陵苑內）</td><td>3,000 韓元</td><td>2,000／1,000 韓元</td><td>09:00–22:00，最後入場 21:30</td></tr>\n<tr><td>瞻星台</td><td>免費</td><td>免費</td><td>09:00–22:00（冬季至 21:00）</td></tr>\n<tr><td>皇理團路</td><td>免費（街道）</td><td>免費</td><td>全天</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>費用與時間依佛國寺、慶州市與 VISIT GYEONGJU，2026-12-21 確認。佛國寺自小客車停車費 2,000 韓元。</p>\n<p><strong>佛國寺自 2023 年 5 月 4 日起免費</strong>，大陵苑與瞻星台也免費。大陵苑裡要付錢的只有<strong>千馬塚</strong>：成人 <strong>3,000 韓元</strong>、青少年 2,000 韓元、兒童 1,000 韓元。皇理團路是咖啡店與商店組成的街道，根本沒有票。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='day'>一天的走法</h2>\n<p>搭早班車：首爾站頭班 <strong>05:13</strong>。然後<strong>先去佛國寺</strong>，冬季 <strong>17:00</strong> 截止入場，是唯一不能留到晚上的地方。</p>\n<p>接著回到市中心看<strong>大陵苑</strong>，走到<strong>瞻星台</strong>（兩處都開到很晚），最後在<strong>皇理團路</strong>用餐收尾。回程要在慶州站 <strong>21:33</strong> 末班車之前上車，回首爾約 2 小時。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>出發前的三個確認</h2>\n<ol>\n<li>訂好 KTX 來回票：單程 44,500 韓元，首爾站頭班 05:13、末班 21:33。</li>\n<li>記住佛國寺的截止時間：11 月到 1 月 17:00 最後入場。</li>\n<li>帶張交通卡：公車 1,450 韓元而不是現金 1,500 韓元，30 分鐘內可免費轉乘一次。</li>\n</ol>\n</section>"
+  },
+  "zh-cn": {
+   "short": "KTX 44,500 韩元、2 小时、四站 290 分钟",
+   "kicker": "K-TripKit 博客 · 路线与街区",
+   "h1": "庆州一日游：KTX 44,500 韩元、2 小时、四站 290 分钟",
+   "title": "庆州一日游：KTX 44,500 韩元、四站 290 分钟",
+   "headline": "从首尔一日往返庆州：KTX 2 小时，再走四站",
+   "lead": "庆州可以从首尔一日往返。KTX 从首尔站 05:13 头班车到 21:33 末班车，车程约 2 小时，成人普通座单程 44,500 韩元。路线共四站 290 分钟——佛国寺 100、大陵苑 60、瞻星台 40、皇理团路 90，除了千马冢 3,000 韩元以外全部免费。",
+   "description": "庆州一日游：KTX 首尔–庆州 44,500 韩元、约 2 小时、头班 05:13・末班 21:33。佛国寺 100・大陵苑 60・瞻星台 40・皇理团路 90＝290 分钟。市区公交卡 1,450 韩元・现金 1,500 韩元，佛国寺与大陵苑免费。2026-12-21 确认。",
+   "summary": [
+    "首尔站到庆州站的 KTX 约 2 小时，成人普通座单程 44,500 韩元（往返 89,000 韩元），头班 05:13、末班 21:33。庆州站就是旧的新庆州站，位于旧市区以西约 10 公里。",
+    "庆州路线是四站 290 分钟：佛国寺 100、大陵苑 60、瞻星台 40、皇理团路 90，四站都不在地铁线路上。",
+    "市区公交用交通卡 1,450 韩元（现金 1,500 韩元），30 分钟内可免费换乘一次；佛国寺、大陵苑、瞻星台免费，只有千马冢收 3,000 韩元。"
+   ],
+   "keywords": [
+    "庆州一日游 首尔",
+    "首尔 庆州 KTX",
+    "庆州一日路线",
+    "佛国寺 大陵苑 瞻星台",
+    "庆州市区公交票价"
+   ],
+   "cover_alt": "日出时分庆州的温暖冬季水彩画：林木山下的佛国寺石阶、市中心的新罗王陵坟丘，以及穿过田野的 KTX 列车",
+   "figure_alt": "庆州路线四站时间柱状图：佛国寺 100 分、大陵苑 60 分、瞻星台 40 分、皇理团路 90 分",
+   "figure_caption": "庆州路线四站的停留时间（合计 290 分钟）。地点与时间依本站庆州路线，2026-12-21 确认。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "佛国寺",
+      "text": "100",
+      "value": 100,
+      "note": "免费"
+     },
+     {
+      "label": "大陵苑",
+      "text": "60",
+      "value": 60,
+      "note": "免费"
+     },
+     {
+      "label": "瞻星台",
+      "text": "40",
+      "value": 40,
+      "note": "免费"
+     },
+     {
+      "label": "皇理团路",
+      "text": "90",
+      "value": 90,
+      "note": "街道",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "从首尔到庆州的 KTX 票价是多少？",
+     "成人普通座单程 44,500 韩元，约 2 小时，往返 89,000 韩元。首尔站头班 05:13、末班 21:33。"
+    ],
+    [
+     "庆州有地铁吗？",
+     "没有。路线上的四站都不在地铁线路上。市区公交用交通卡 1,450 韩元、现金 1,500 韩元，下车刷卡后 30 分钟内可免费换乘其他线路一次。"
+    ],
+    [
+     "佛国寺免门票吗？",
+     "是。自 2023 年 5 月 4 日起免门票。11 月至 1 月 17:00 截止入场，小客车停车费 2,000 韩元。"
+    ],
+    [
+     "庆州站在市中心吗？",
+     "不在。现在的庆州站是旧的新庆州站（2023 年 12 月改名），位于旧市区以西约 10 公里；市区乘 50、51、70 路，佛国寺乘 700、710、711 路公交。"
+    ],
+    [
+     "一天要花多少？",
+     "KTX 往返 89,000 韩元加市区公交四趟 1,450 韩元（5,800 韩元）共 94,800 韩元；进千马冢再加 3,000 韩元，为 97,800 韩元。其余三处免费。"
+    ]
+   ],
+   "sources": [
+    [
+     "Korail（韩国铁道公社）— KTX 时刻表与票价",
+     "https://www.letskorail.com/"
+    ],
+    [
+     "庆州市 — 市区公交票价（1,500 韩元／交通卡 1,450 韩元）",
+     "https://its.gyeongju.go.kr/busCharge.do"
+    ],
+    [
+     "庆州市 — 30 分钟内免费换乘说明",
+     "https://www.gyeongju.go.kr/area/page.do?mnu_uid=4407"
+    ],
+    [
+     "佛国寺 — 参观时间与费用（2023 年 5 月 4 日起免费）",
+     "http://www.bulguksa.or.kr/bbs/content.php?co_id=application"
+    ],
+    [
+     "VISIT GYEONGJU — 大陵苑、千马冢参观时间与费用",
+     "https://visitgyeongju.or.kr/kr/enjoy_gyeongju/gyeongju_attractions/2f3472764756756638583750504b723847577a6d59506647796379626a6f5a42"
+    ],
+    [
+     "庆州文化观光 — 瞻星台参观时间与免费入场",
+     "https://www.gyeongju.go.kr/tour/page.do?area_uid=47&cmd=2&code_uid=1012&mnu_uid=4716"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>结论：坐 KTX 的一日游</h2>\n<p><strong>庆州可以从首尔一日往返。</strong>KTX 从首尔站 <strong>05:13</strong> 到 <strong>21:33</strong> 发车，车程约 <strong>2 小时</strong>，成人普通座单程 <strong>44,500 韩元</strong>（往返 <strong>89,000 韩元</strong>）。</p>\n<p>路线是四站 <strong>290 分钟</strong>（4 小时 50 分）：佛国寺 100、大陵苑 60、瞻星台 40、皇理团路 90，四站都不在地铁线路上。</p>\n<p>费用很简单：佛国寺、大陵苑、瞻星台、皇理团路<strong>免费</strong>，只有大陵苑里的千马冢收 <strong>3,000 韩元</strong>。市区公交交通卡 <strong>1,450 韩元</strong>、现金 <strong>1,500 韩元</strong>。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='course'>路线：四站、290 分钟</h2>\n<div class='table-wrap'><table class='data'>\n<caption>庆州路线地点与时间（2026-12-21 确认）</caption>\n<thead><tr><th scope='col'>地点</th><th scope='col' class='num'>分钟</th><th scope='col'>门票</th><th scope='col'>开放时间</th></tr></thead>\n<tbody>\n<tr><td>佛国寺</td><td class='num'>100</td><td>免费</td><td>09:00–17:00（11–1 月最后入场）</td></tr>\n<tr><td>大陵苑</td><td class='num'>60</td><td>免费（千马冢 3,000）</td><td>09:00–22:00，最后入场 21:30</td></tr>\n<tr><td>瞻星台</td><td class='num'>40</td><td>免费</td><td>09:00–22:00（冬季至 21:00）</td></tr>\n<tr><td>皇理团路</td><td class='num'>90</td><td>免费（街道）</td><td>全天</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>地点与时间依 K-TripKit 庆州路线；时间与费用依佛国寺、庆州市与 VISIT GYEONGJU，2026-12-21 确认。</p>\n{{FIGURE}}\n<p>算式是 <strong>100 + 60 + 40 + 90 = 290 分钟</strong>，只算停留在景点的时间就是 4 小时 50 分；加上火车、公交和午餐，正好一整天。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='ktx'>火车：44,500 韩元、2 小时、05:13 到 21:33</h2>\n<div class='table-wrap'><table class='data'>\n<caption>首尔站→庆州站 KTX（2026-12-21 确认）</caption>\n<thead><tr><th scope='col'>项目</th><th scope='col'>内容</th></tr></thead>\n<tbody>\n<tr><td>首尔站头班车</td><td>05:13</td></tr>\n<tr><td>首尔站末班车</td><td>21:33</td></tr>\n<tr><td>车程</td><td>约 2 小时（最快略少于 2 小时）</td></tr>\n<tr><td>成人普通座</td><td>单程 44,500 韩元／往返 89,000 韩元</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>时刻表与普通座票价依 Korail，2026-12-21 确认。车程因列车而异，请看车票上的到达时间。</p>\n<p>有一个名称陷阱：现在的<strong>庆州站是旧的新庆州站</strong>（2023 年 12 月改名），在<strong>旧市区以西约 10 公里</strong>，不在市中心。原本在市中心的旧庆州站已于 2021 年关闭。订票时请搜索“庆州”。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='buses'>交通：一趟 1,450 韩元，免费换乘一次</h2>\n<p>庆州没有地铁。市区公交交通卡 <strong>1,450 韩元</strong>、现金 <strong>1,500 韩元</strong>，6–18 岁用登记出生日期的卡片免费。下车刷卡后 <strong>30 分钟内可免费换乘一次</strong>其他线路；现金与同一线路不适用。</p>\n<p>从庆州站出发，<strong>50、51、70 路</strong>开往旧市区，<strong>700、710、711 路</strong>开往佛国寺。班次不密，出站前先确认当天时刻表。</p>\n<p>一天的费用这样算：KTX 往返 <strong>89,000 韩元</strong>加市区公交四趟 1,450 韩元（<strong>5,800 韩元</strong>）是 <strong>94,800 韩元</strong>，加上千马冢则为 <strong>97,800 韩元</strong>。T-money 在庆州公交也能用，在机场买的一张卡就够。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='tickets'>门票：哪些免费、哪些收费</h2>\n<div class='table-wrap'><table class='data'>\n<caption>庆州门票，成人（2026-12-21 确认）</caption>\n<thead><tr><th scope='col'>地点</th><th scope='col'>成人</th><th scope='col'>青少年／儿童</th><th scope='col'>开放时间</th></tr></thead>\n<tbody>\n<tr><td>佛国寺</td><td>2023 年 5 月 4 日起免费</td><td>免费</td><td>09:00–17:00（11–1 月）</td></tr>\n<tr><td>大陵苑</td><td>2023 年 5 月 4 日起免费</td><td>免费</td><td>09:00–22:00，最后入场 21:30</td></tr>\n<tr><td>千马冢（大陵苑内）</td><td>3,000 韩元</td><td>2,000／1,000 韩元</td><td>09:00–22:00，最后入场 21:30</td></tr>\n<tr><td>瞻星台</td><td>免费</td><td>免费</td><td>09:00–22:00（冬季至 21:00）</td></tr>\n<tr><td>皇理团路</td><td>免费（街道）</td><td>免费</td><td>全天</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>费用与时间依佛国寺、庆州市与 VISIT GYEONGJU，2026-12-21 确认。佛国寺小客车停车费 2,000 韩元。</p>\n<p><strong>佛国寺自 2023 年 5 月 4 日起免费</strong>，大陵苑与瞻星台也免费。大陵苑里要付钱的只有<strong>千马冢</strong>：成人 <strong>3,000 韩元</strong>、青少年 2,000 韩元、儿童 1,000 韩元。皇理团路是咖啡店与商店组成的街道，没有门票。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='day'>一天的走法</h2>\n<p>坐早班车：首尔站头班 <strong>05:13</strong>。然后<strong>先去佛国寺</strong>，冬季 <strong>17:00</strong> 截止入场，是唯一不能留到晚上的地方。</p>\n<p>接着回到市中心看<strong>大陵苑</strong>，走到<strong>瞻星台</strong>（两处都开到很晚），最后在<strong>皇理团路</strong>吃饭收尾。回程要在庆州站 <strong>21:33</strong> 末班车之前上车，回首尔约 2 小时。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>出发前的三个确认</h2>\n<ol>\n<li>订好 KTX 往返票：单程 44,500 韩元，首尔站头班 05:13、末班 21:33。</li>\n<li>记住佛国寺的截止时间：11 月到 1 月 17:00 最后入场。</li>\n<li>带张交通卡：公交 1,450 韩元而不是现金 1,500 韩元，30 分钟内可免费换乘一次。</li>\n</ol>\n</section>"
+  },
+  "ko": {
+   "short": "KTX 44,500원, 2시간, 네 곳 290분",
+   "kicker": "K-TripKit 블로그 · 코스·동네",
+   "h1": "경주 당일치기: KTX 44,500원, 2시간, 네 곳 290분",
+   "title": "경주 당일치기: KTX 44,500원, 네 곳 290분",
+   "headline": "하루로 가는 경주: KTX 2시간, 그리고 네 곳",
+   "lead": "경주는 서울에서 당일치기가 됩니다. KTX는 서울역에서 첫차 05:13, 막차 21:33에 출발해 약 2시간 걸리고, 어른 일반실 편도 44,500원입니다. 코스는 네 곳 290분 — 불국사 100, 대릉원 60, 첨성대 40, 황리단길 90 — 이고, 천마총 3,000원만 빼면 모두 무료입니다.",
+   "description": "경주 당일치기: KTX 서울–경주 44,500원, 약 2시간, 첫차 05:13·막차 21:33. 코스는 불국사 100·대릉원 60·첨성대 40·황리단길 90=290분. 시내버스 카드 1,450원·현금 1,500원, 불국사·대릉원 무료. 2026-12-21 확인.",
+   "summary": [
+    "서울역에서 경주역까지 KTX는 약 2시간, 어른 일반실 편도 44,500원(왕복 89,000원)이고 첫차 05:13, 막차 21:33이다. 경주역은 옛 신경주역으로, 구도심에서 서쪽으로 약 10km 떨어져 있다.",
+    "경주 코스는 네 곳 290분이다. 불국사 100, 대릉원 60, 첨성대 40, 황리단길 90이며, 네 곳 모두 지하철 노선이 없다.",
+    "시내버스는 교통카드 1,450원(현금 1,500원)이고 30분 안에 1회 무료환승이 된다. 불국사·대릉원·첨성대는 무료, 유료는 천마총 3,000원뿐이다."
+   ],
+   "keywords": [
+    "경주 당일치기",
+    "서울 경주 KTX",
+    "경주 하루 코스",
+    "불국사 대릉원 첨성대",
+    "경주 시내버스 요금"
+   ],
+   "cover_alt": "일출 무렵 경주의 따뜻한 겨울 수채화: 숲이 우거진 산 아래 불국사의 돌계단, 도심 한가운데의 왕릉 봉분, 들판을 가로지르는 KTX 열차",
+   "figure_alt": "경주 코스 네 곳의 소요 시간 막대 차트: 불국사 100분, 대릉원 60분, 첨성대 40분, 황리단길 90분",
+   "figure_caption": "경주 코스 네 곳의 소요 시간(합 290분). 정류지·시간은 사이트의 경주 코스 기준, 2026-12-21 확인.",
+   "figure": {
+    "unit": "분",
+    "bars": [
+     {
+      "label": "불국사",
+      "text": "100",
+      "value": 100,
+      "note": "무료"
+     },
+     {
+      "label": "대릉원",
+      "text": "60",
+      "value": 60,
+      "note": "무료"
+     },
+     {
+      "label": "첨성대",
+      "text": "40",
+      "value": 40,
+      "note": "무료"
+     },
+     {
+      "label": "황리단길",
+      "text": "90",
+      "value": 90,
+      "note": "거리",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "서울에서 경주까지 KTX 요금은 얼마인가요?",
+     "어른 일반실 편도 44,500원, 약 2시간이고 왕복 89,000원입니다. 서울역 출발 첫차는 05:13, 막차는 21:33입니다."
+    ],
+    [
+     "경주에 지하철이 있나요?",
+     "없습니다. 코스 네 곳 모두 지하철 노선이 없습니다. 시내버스는 교통카드 1,450원, 현금 1,500원이고 하차 태그 후 30분 안에 다른 노선으로 1회 무료환승이 됩니다."
+    ],
+    [
+     "불국사 입장료가 무료인가요?",
+     "네. 2023년 5월 4일부터 관람료가 무료입니다. 11월~1월에는 17:00에 입장이 마감되고, 승용차 주차료는 2,000원입니다."
+    ],
+    [
+     "경주역이 시내에 있나요?",
+     "아니요. 지금의 경주역은 옛 신경주역(2023년 12월 개명)으로 구도심에서 서쪽으로 약 10km 떨어져 있습니다. 시내로는 50·51·70번, 불국사로는 700·710·711번 버스가 다닙니다."
+    ],
+    [
+     "하루 경비는 얼마인가요?",
+     "KTX 왕복 89,000원에 시내버스 4회 1,450원(5,800원)을 더해 94,800원이고, 천마총에 들어가면 3,000원을 더해 97,800원입니다. 나머지 세 곳은 무료입니다."
+    ]
+   ],
+   "sources": [
+    [
+     "코레일(Korail) — KTX 시간표·운임",
+     "https://www.letskorail.com/"
+    ],
+    [
+     "경주시 — 시내버스 요금(1,500원 / 교통카드 1,450원)",
+     "https://its.gyeongju.go.kr/busCharge.do"
+    ],
+    [
+     "경주시 — 30분 이내 무료환승 안내",
+     "https://www.gyeongju.go.kr/area/page.do?mnu_uid=4407"
+    ],
+    [
+     "불국사 — 관람시간 및 요금(2023년 5월 4일부터 무료)",
+     "http://www.bulguksa.or.kr/bbs/content.php?co_id=application"
+    ],
+    [
+     "VISIT GYEONGJU — 대릉원·천마총 관람시간 및 요금",
+     "https://visitgyeongju.or.kr/kr/enjoy_gyeongju/gyeongju_attractions/2f3472764756756638583750504b723847577a6d59506647796379626a6f5a42"
+    ],
+    [
+     "경주문화관광 — 첨성대 관람시간·무료 입장",
+     "https://www.gyeongju.go.kr/tour/page.do?area_uid=47&cmd=2&code_uid=1012&mnu_uid=4716"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>결론: KTX로 다녀오는 당일치기</h2>\n<p><strong>경주는 서울에서 당일치기가 됩니다.</strong> KTX는 서울역에서 <strong>05:13</strong>부터 <strong>21:33</strong>까지 출발하고, 약 <strong>2시간</strong> 걸리며, 어른 일반실 편도 <strong>44,500원</strong> — 왕복 <strong>89,000원</strong>입니다.</p>\n<p>코스는 네 곳 <strong>290분</strong>(4시간 50분)입니다. 불국사 100, 대릉원 60, 첨성대 40, 황리단길 90이며, 네 곳 모두 지하철 노선이 없습니다.</p>\n<p>돈은 단순합니다. 불국사, 대릉원, 첨성대, 황리단길은 <strong>무료</strong>이고, 대릉원 안 천마총만 <strong>3,000원</strong>입니다. 시내버스는 교통카드 <strong>1,450원</strong>, 현금 <strong>1,500원</strong>입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='course'>코스: 네 곳, 290분</h2>\n<div class='table-wrap'><table class='data'>\n<caption>경주 코스 정류지와 소요 시간(2026-12-21 확인)</caption>\n<thead><tr><th scope='col'>장소</th><th scope='col' class='num'>분</th><th scope='col'>입장료</th><th scope='col'>운영 시간</th></tr></thead>\n<tbody>\n<tr><td>불국사</td><td class='num'>100</td><td>무료</td><td>09:00~17:00(11~1월 입장 마감)</td></tr>\n<tr><td>대릉원</td><td class='num'>60</td><td>무료(천마총 3,000)</td><td>09:00~22:00, 입장 마감 21:30</td></tr>\n<tr><td>첨성대</td><td class='num'>40</td><td>무료</td><td>09:00~22:00(동절기 21:00까지)</td></tr>\n<tr><td>황리단길</td><td class='num'>90</td><td>무료(거리)</td><td>하루 종일</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>정류지·소요 시간은 K-TripKit 경주 코스, 운영 시간·요금은 불국사·경주시·VISIT GYEONGJU 기준, 2026-12-21 확인.</p>\n{{FIGURE}}\n<p>계산은 <strong>100 + 60 + 40 + 90 = 290분</strong>, 장소에 머무는 시간만 4시간 50분입니다. 열차와 버스, 점심을 더하면 하루가 꽉 찹니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='ktx'>열차: 44,500원, 2시간, 05:13~21:33</h2>\n<div class='table-wrap'><table class='data'>\n<caption>서울역→경주역 KTX(2026-12-21 확인)</caption>\n<thead><tr><th scope='col'>항목</th><th scope='col'>내용</th></tr></thead>\n<tbody>\n<tr><td>서울역 첫차</td><td>05:13</td></tr>\n<tr><td>서울역 막차</td><td>21:33</td></tr>\n<tr><td>소요 시간</td><td>약 2시간(가장 빠른 편은 2시간 안팎)</td></tr>\n<tr><td>어른 일반실</td><td>편도 44,500원 / 왕복 89,000원</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>시간표·일반실 운임은 코레일(Korail) 기준, 2026-12-21 확인. 소요 시간은 열차마다 다르니 승차권의 도착 시각을 확인하세요.</p>\n<p>이름 함정이 하나 있습니다. 지금의 <strong>경주역은 옛 신경주역</strong>(2023년 12월 개명)으로, <strong>구도심에서 서쪽으로 약 10km</strong> 떨어져 있습니다. 시내에 있던 옛 경주역은 2021년에 문을 닫았습니다. 예매할 때는 \"경주\"로 검색하세요.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='buses'>이동: 한 번 1,450원, 무료환승 한 번</h2>\n<p>경주에는 지하철이 없습니다. 시내버스는 교통카드 <strong>1,450원</strong>, 현금 <strong>1,500원</strong>이고, 만 6~18세는 생년월일을 등록한 카드로 무료입니다. 내릴 때 태그하면 <strong>30분 안에 다른 노선으로 1회 무료환승</strong>이 됩니다. 현금과 같은 노선은 해당되지 않습니다.</p>\n<p>경주역에서는 <strong>50·51·70번</strong>이 구도심으로, <strong>700·710·711번</strong>이 불국사로 갑니다. 배차가 길어 역을 나서기 전에 그날 시간표를 확인하세요.</p>\n<p>하루 경비는 이렇게 나옵니다. KTX 왕복 <strong>89,000원</strong>에 시내버스 4회 1,450원(<strong>5,800원</strong>)을 더하면 <strong>94,800원</strong>, 천마총까지 보면 <strong>97,800원</strong>입니다. T-money는 경주 버스에서도 되니 공항에서 산 카드 하나면 충분합니다.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='tickets'>입장료: 무료인 곳과 아닌 곳</h2>\n<div class='table-wrap'><table class='data'>\n<caption>경주 입장료, 어른 기준(2026-12-21 확인)</caption>\n<thead><tr><th scope='col'>장소</th><th scope='col'>어른</th><th scope='col'>청소년 / 어린이</th><th scope='col'>운영 시간</th></tr></thead>\n<tbody>\n<tr><td>불국사</td><td>2023년 5월 4일부터 무료</td><td>무료</td><td>09:00~17:00(11~1월)</td></tr>\n<tr><td>대릉원</td><td>2023년 5월 4일부터 무료</td><td>무료</td><td>09:00~22:00, 입장 마감 21:30</td></tr>\n<tr><td>천마총(대릉원 안)</td><td>3,000원</td><td>2,000 / 1,000원</td><td>09:00~22:00, 입장 마감 21:30</td></tr>\n<tr><td>첨성대</td><td>무료</td><td>무료</td><td>09:00~22:00(동절기 21:00까지)</td></tr>\n<tr><td>황리단길</td><td>무료(거리)</td><td>무료</td><td>하루 종일</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>요금·시간은 불국사·경주시·VISIT GYEONGJU 기준, 2026-12-21 확인. 불국사 승용차 주차료는 2,000원입니다.</p>\n<p><strong>불국사는 2023년 5월 4일부터 무료</strong>이고 대릉원·첨성대도 무료입니다. 대릉원 안에서 돈을 내는 곳은 <strong>천마총</strong> 하나로, 어른 <strong>3,000원</strong>, 청소년 2,000원, 어린이 1,000원입니다. 황리단길은 카페와 가게가 이어진 거리라 표가 아예 없습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='day'>하루의 순서</h2>\n<p>이른 열차를 타세요. 서울역 첫차가 <strong>05:13</strong>입니다. 그리고 <strong>불국사를 먼저</strong> 가세요. 겨울에는 <strong>17:00</strong>에 입장이 마감되므로 저녁까지 기다릴 수 없는 곳입니다.</p>\n<p>그다음 도심으로 돌아와 <strong>대릉원</strong>을 보고 <strong>첨성대</strong>까지 걸은 뒤(둘 다 늦게까지 엽니다) <strong>황리단길</strong>에서 점심이나 저녁을 먹으며 하루를 마무리하세요. 돌아오는 열차는 경주역 <strong>21:33</strong> 막차 전에 타야 하고, 서울까지 약 2시간 걸립니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>가기 전 세 가지</h2>\n<ol>\n<li>KTX 왕복을 예약하세요. 편도 44,500원, 서울역 첫차 05:13·막차 21:33입니다.</li>\n<li>불국사 마감을 기억하세요. 11월~1월은 17:00 입장 마감입니다.</li>\n<li>교통카드를 챙기세요. 버스가 현금 1,500원 대신 1,450원이고, 30분 안에 1회 무료환승이 됩니다.</li>\n</ol>\n</section>"
+  }
+ }
+}

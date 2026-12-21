@@ -1122,6 +1122,57 @@ check("₩7.000" in _BK["es"]["body"] and "74.999" in _BK["es"]["body"],
 check("₩7.000" in _BK["id"]["body"] and "74.999" in _BK["id"]["body"],
       "brackets post: id figures missing")
 
+# --- 2026-12-21 batch -------------------------------------------------------
+_SEVEN = {"en", "es", "id", "ja", "zh-tw", "zh-cn", "ko"}
+CT = POSTS["seoul-station-city-airport-terminal-2026"]["langs"]
+check(set(CT) == _SEVEN, "city terminal post: 7 languages missing")
+CTT = CT["en"]["body"]
+for _v in ("05:20", "19:00", "18:50", "05:30", "3 h 20", "13,000", "9,500", "43 min", "51 min",
+           "06:10", "22:50", "4,750", "5,350", "18,500", "19,100", "150 cm", "50 kg",
+           "06:30", "17:00", "05:00", "20:20", "1599-7788", "1544-7788"):
+    check(_v in CTT, f"city terminal post: {_v} missing")
+check(f"{data.AREX_EXPRESS:,}" in CTT and f"{data.AREX_T1_SEOUL:,}" in CTT
+      and f"{data.AREX_T2_SEOUL:,}" in CTT, "city terminal post: AREX fares drifted")
+check("14:00" in CTT and "13:40" in CTT, "city terminal post: 17:00 worked example missing")
+check("21:50" in CTT and "22:10" in CTT, "city terminal post: last-flight arithmetic drifted")
+
+D4 = POSTS["seoul-4-day-first-itinerary-2026"]["langs"]
+check("es" in D4 and "id" in D4, "4-day post: es/id backfill missing")
+check("960" in D4["es"]["body"] and "960" in D4["id"]["body"]
+      and "12.400" in D4["es"]["body"] and "12.400" in D4["id"]["body"],
+      "4-day post: es/id figures missing")
+
+GJ = POSTS["gyeongju-day-trip-seoul-ktx-2026"]["langs"]
+check(set(GJ) == _SEVEN, "gyeongju post: 7 languages missing")
+GJT = GJ["en"]["body"]
+_GJ_COURSE = next(c for c in data.COURSES if c["id"] == "gyeongju-palace-day")
+_check_mins = [s[4] for s in _GJ_COURSE["stops"]]
+check(_check_mins == [100, 60, 40, 90] and sum(_check_mins) == 290,
+      "gyeongju post: course minutes drifted from data.py")
+for _v in ("100", "60", "40", "90", "290", "44,500", "89,000", "05:13", "21:33",
+           "1,450", "1,500", "5,800", "94,800", "97,800", "3,000", "30 minutes",
+           "17:00", "21:30", "4 May 2023", "10 km", "50, 51 and 70", "700, 710 and 711"):
+    check(_v in GJT, f"gyeongju post: {_v} missing")
+check(2 * 44_500 == 89_000 and 4 * 1_450 == 5_800 and 89_000 + 5_800 == 94_800
+      and 94_800 + 3_000 == 97_800, "gyeongju post: arithmetic drifted")
+
+KC = POSTS["seoul-kpop-year-end-calendar-2026-2027"]["langs"]
+check(set(KC) == _SEVEN, "kpop calendar post: 7 languages missing")
+KCT = KC["en"]["body"]
+import data_kpop  # noqa: E402
+_ups = [s for s in data_kpop.STAGES if any(d >= "2026-12-21" for d, _ in s["shows"])]
+check(len(_ups) == 11, f"kpop calendar post: {len(_ups)} upcoming shows (want 11)")
+check(sum(1 for s in _ups for d, _ in s["shows"] if d >= "2026-12-21") == 29,
+      "kpop calendar post: night count drifted")
+check(V["kspo"]["last_wd"] in KCT and V["kspo"]["last_we"] in KCT,
+      "kpop calendar post: KSPO last trains drifted")
+check(V["gocheok"]["last_wd"] in KCT and V["gocheok"]["last_we"] in KCT,
+      "kpop calendar post: Gocheok last trains drifted")
+check("23:30" in KCT and "23:32" in KCT and "70,000–90,000" in KCT,
+      "kpop calendar post: Inspire shuttle values missing")
+check("25 December" in KCT and "1 January" in KCT and "holiday" in KCT,
+      "kpop calendar post: holiday rule missing")
+
 # the hub must feature exactly one post
 check(sum(1 for p in POSTS.values() if p.get("featured")) == 1,
       "blog: more than one featured post")

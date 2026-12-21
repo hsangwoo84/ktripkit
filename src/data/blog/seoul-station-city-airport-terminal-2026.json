@@ -1,0 +1,601 @@
+{
+ "slug": "seoul-station-city-airport-terminal-2026",
+ "category": "transit",
+ "publish": "2026-12-21",
+ "updated": "2026-12-20",
+ "order": 104,
+ "cta": [
+  "airport-transfer",
+  "taxi-card"
+ ],
+ "langs": {
+  "en": {
+   "short": "Check-in 05:20–19:00, express ticket only",
+   "kicker": "K-TripKit Blog · Airport & transit",
+   "h1": "Seoul Station city check-in: 05:20–19:00, 3 hours before a T1 flight, express ticket only",
+   "title": "Seoul Station city check-in: 05:20–19:00, express ticket only",
+   "headline": "Check in at Seoul Station: 05:20 to 19:00, and only with the express",
+   "lead": "You can drop your bag, check in and clear immigration at Seoul Station before boarding the non-stop express to Incheon Airport — if you hold an express ticket, on the day you fly, inside one window: check-in 05:20–19:00 (last intake 18:50), immigration 05:30–19:00. It closes 3 hours before a Terminal 1 departure and 3 h 20 before a Terminal 2 one.",
+   "description": "Seoul Station City Airport Terminal: check-in 05:20–19:00 (last intake 18:50), immigration 05:30–19:00, T1 cut-off 3 h, T2 3 h 20. Express ticket holders only; 13,000 won, 43 min to T1, 51 min to T2. Checked 20 Dec 2026.",
+   "summary": [
+    "The Seoul Station City Airport Terminal takes check-in, baggage and immigration for same-day Incheon departures from 05:20 to 19:00 (last intake 18:50), with immigration 05:30–19:00 — for express train ticket holders only.",
+    "Check-in closes 3 hours before a Terminal 1 departure and 3 h 20 before a Terminal 2 one: a 17:00 flight must be checked in by 14:00 at T1 or 13:40 at T2.",
+    "The express is 13,000 won (children 6–13: 9,500), 43 minutes to T1 and 51 to T2; US routes such as Guam and Saipan, and bags over 150 cm or 50 kg, are excluded."
+   ],
+   "cover_alt": "A warm winter watercolor of Seoul Station's underground airport terminal at dawn: a traveller handing a suitcase over a check-in counter, an express train waiting below, and a plane rising over Incheon in the distance",
+   "figure_alt": "Bar chart of Seoul Station to Incheon Airport train times: express to T1 43 min, express to T2 51 min, all-stop to T1 59 min",
+   "figure_caption": "Ride time from Seoul Station to Incheon Airport by AREX train, checked 20 Dec 2026. City-terminal check-in is open only to express ticket holders.",
+   "figure": {
+    "unit": "min",
+    "bars": [
+     {
+      "label": "Express · T1",
+      "text": "43",
+      "value": 43,
+      "note": "13,000 won"
+     },
+     {
+      "label": "Express · T2",
+      "text": "51",
+      "value": 51,
+      "note": "13,000 won",
+      "tone": "accent"
+     },
+     {
+      "label": "All-stop · T1",
+      "text": "59",
+      "value": 59,
+      "note": "4,750 won"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Can I check in at Seoul Station for an Incheon Airport flight?",
+     "Yes — for a same-day international departure from Incheon, with an express train ticket. Check-in and baggage drop run 05:20–19:00 (last intake 18:50) and immigration 05:30–19:00, on the B2 level of Seoul Station."
+    ],
+    [
+     "When does city check-in close before my flight?",
+     "Three hours before a Terminal 1 departure and 3 h 20 before a Terminal 2 departure. A 17:00 flight can check in until 14:00 from T1 or 13:40 from T2; the desk's own last intake is 18:50."
+    ],
+    [
+     "How much is the AREX express and how long does it take?",
+     "13,000 won for an adult and 9,500 for a child aged 6–13: 43 minutes to Terminal 1 and 51 minutes to Terminal 2, non-stop."
+    ],
+    [
+     "Who cannot use the city terminal?",
+     "US-bound routes including Guam and Saipan at T1 and T2; bags longer than 150 cm or over 50 kg, sports equipment needing care and instruments; ticket purchase is not available. Confirm your airline and route before you go."
+    ],
+    [
+     "Is there a city terminal at Gwangmyeong Station too?",
+     "Yes: KTX Gwangmyeong Station, west side B1, check-in 06:30–17:00 with the same 3 h / 3 h 20 cut-offs, open to anyone flying from Incheon. Immigration is not done there — it is handled at Incheon Airport."
+    ]
+   ],
+   "sources": [
+    [
+     "Airport Railroad (AREX) — City Airport Terminal guide",
+     "https://www.airportrailroad.com/train/express/city/info"
+    ],
+    [
+     "Airport Railroad (AREX) — Express train: 13,000 won, 43 min to T1 / 51 min to T2",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Incheon International Airport — City Airport Terminal (Seoul Station and Gwangmyeong)",
+     "https://iasc.airport.kr/ap_ko/893/subview.do"
+    ],
+    [
+     "Airport Railroad (AREX) — All-stop train fares (4,750 / 5,350 won)",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer: who can check in at Seoul Station</h2>\n<p>The City Airport Terminal sits on <strong>B2 of Seoul Station</strong>, on the Airport Railroad. It takes <strong>check-in, baggage drop and immigration</strong> for <strong>same-day international departures from Incheon Airport</strong> — so you arrive at the airport as a passenger who has already cleared exit immigration.</p>\n<p>Three conditions decide whether it works for you. You need an <strong>express train ticket</strong> (the all-stop and a T-money card do not qualify), you fly <strong>that day</strong> from Incheon, and you get there inside the counter's window: <strong>check-in 05:20–19:00 (last intake 18:50)</strong>, <strong>immigration 05:30–19:00</strong>.</p>\n<p>The cutoff is the number to carry: check-in closes <strong>3 hours before a Terminal 1 departure</strong> and <strong>3 hours 20 minutes before a Terminal 2 one</strong>. The express is <strong>13,000 won</strong> and takes <strong>43 minutes to T1</strong> or <strong>51 minutes to T2</strong>, non-stop.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>The clock: 05:20 to 19:00, last intake 18:50</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Seoul Station City Airport Terminal — hours, train and fare (checked 20 Dec 2026)</caption>\n<thead><tr><th scope='col'>Item</th><th scope='col'>Detail</th><th scope='col'>Note</th></tr></thead>\n<tbody>\n<tr><td>Check-in &amp; baggage</td><td>05:20–19:00 (last intake 18:50)</td><td>close 3 h before T1, 3 h 20 before T2</td></tr>\n<tr><td>Immigration</td><td>05:30–19:00</td><td>then dedicated lane at Incheon, level 3</td></tr>\n<tr><td>Express train</td><td>06:10–22:50, every 30–40 min</td><td>ticket gate B2, platform B7</td></tr>\n<tr><td>Express fare</td><td>13,000 won adult / 9,500 won age 6–13</td><td>43 min T1 / 51 min T2</td></tr>\n<tr><td>All-stop train</td><td>4,750 won T1 / 5,350 won T2</td><td>cannot use the city terminal</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Hours, express schedule and fares from Airport Railroad (AREX) and Incheon International Airport; all-stop fares from the AREX fare table. Checked 20 Dec 2026. The adult express standard fare is 18,500 won (T1) and 19,100 won (T2); the fare applied is 13,000.</p>\n<p>The official worked example is the easiest way to use the rule: for a <strong>17:00 departure</strong>, check-in at Seoul Station runs <strong>05:20–14:00 for T1</strong> and <strong>05:20–13:40 for T2</strong>.</p>\n<p>Count backwards for anything else. The last intake is 18:50, so the latest flight the desk can still take is one leaving at <strong>21:50 from T1</strong> or <strong>22:10 from T2</strong>. A late-night departure cannot use the city terminal at all.</p>\n<p>In the morning it runs the other way: the counter opens at <strong>05:20</strong>, but the first express does not leave Seoul Station until <strong>06:10</strong> — early check-in means waiting at the station before you board.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='baggage'>What can be checked in — and what is turned away</h2>\n<p>The counter handles <strong>same-day Incheon departures only</strong>, and the airline list differs by terminal. In both terminals, <strong>US-bound routes (Guam, Saipan and others) are excluded</strong>.</p>\n<p>Not accepted at the counter: <strong>ticket purchases</strong>, <strong>sports equipment that needs careful handling</strong>, <strong>musical instruments</strong>, any bag longer than <strong>150 cm</strong>, and large baggage at or over <strong>45 cm (width) × 90 cm (length) × 60 cm (height)</strong> or <strong>50 kg</strong>.</p>\n<p>Terminal 1 lists every route except the US routes, plus codeshare flights operated by Trinity (TW) and all flights operated by Eastar Jet. Terminal 2 lists codeshare flights operated by Korean Air, Jin Air, Air Busan and Air Seoul — again with US routes excluded. Charter flights are handled only when the airline has an agreement with Airport Railroad.</p>\n<p>The rule that overrides the rest: <strong>check with your airline before you go</strong>. If your flight is a codeshare or a charter, the list on the wall is not enough.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='after'>After check-in: the dedicated lane at Incheon</h2>\n<p>Once you have checked in and cleared immigration at Seoul Station, you board the express downstairs — ticket gate on <strong>B2</strong>, platform on <strong>B7</strong>. The ride is <strong>43 minutes to Terminal 1</strong> and <strong>51 minutes to Terminal 2</strong>, with a train every <strong>30–40 minutes</strong> between 06:10 and 22:50.</p>\n<p>At Incheon Airport, passengers who cleared immigration in the city use the <strong>dedicated departure lane on level 3</strong> of T1 or T2 and go straight into the duty-free area. Your bag is checked at the Seoul Station counter for your Incheon flight.</p>\n<p>Express tickets are sold at the Seoul Station B2 customer centre, and at the transport centres on B1 of Terminal 1 and Terminal 2. The ticket is also the key to the city terminal: the QR code is scanned at its gate.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='gwangmyeong'>The second city terminal: Gwangmyeong Station</h2>\n<p>Seoul Station is not the only one. There is a city terminal on the west side of <strong>KTX Gwangmyeong Station, B1</strong>, and it has one rule Seoul Station does not: <strong>anyone flying from Incheon can use it</strong> — no express ticket required. Immigration is not handled there; it is done at Incheon Airport.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Seoul Station and Gwangmyeong Station city terminals, checked 20 Dec 2026</caption>\n<thead><tr><th scope='col'>Item</th><th scope='col'>Seoul Station</th><th scope='col'>Gwangmyeong Station</th></tr></thead>\n<tbody>\n<tr><td>Location</td><td>AREX Seoul Station, B2</td><td>KTX Gwangmyeong Station, west side B1</td></tr>\n<tr><td>Check-in &amp; baggage</td><td>05:20–19:00 (last intake 18:50)</td><td>06:30–17:00</td></tr>\n<tr><td>Immigration</td><td>05:30–19:00</td><td>not at the terminal (done at Incheon)</td></tr>\n<tr><td>Who can use it</td><td>express ticket holders only</td><td>anyone flying from Incheon that day</td></tr>\n<tr><td>Cutoff</td><td>T1 3 h / T2 3 h 20 before</td><td>T1 3 h / T2 3 h 20 before</td></tr>\n<tr><td>Train / bus</td><td>express 06:10–22:50, every 30–40 min</td><td>KTX-airport bus 05:00–20:20, every 20–30 min</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Location, hours and services from Incheon International Airport's City Airport Terminal guide and Airport Railroad (AREX), checked 20 Dec 2026.</p>\n<p>The Gwangmyeong shuttle leaves from exit 4, west side 1F, and runs every 20–30 minutes from 05:00 to 20:20. Coming the other way, arrivals at Incheon can take the same KTX-airport bus to Gwangmyeong and continue on a KTX. The two terminals take questions on <strong>1599-7788 (Seoul Station)</strong> and <strong>1544-7788 (Gwangmyeong)</strong>.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='limits'>When the city terminal is not for you</h2>\n<ul>\n<li><strong>You arrive in Korea, not depart.</strong> The service is for same-day Incheon departures only.</li>\n<li><strong>Your flight leaves late at night.</strong> With the last intake at 18:50, a departure after 21:50 from T1 or 22:10 from T2 has no city check-in.</li>\n<li><strong>You are flying a US route</strong> (Guam, Saipan and others). Both terminals exclude them.</li>\n<li><strong>Your bag is oversized or special.</strong> Anything over 150 cm, or at least 45 × 90 × 60 cm or 50 kg, and sports equipment or instruments needing care, are turned away.</li>\n<li><strong>You hold an all-stop ticket or T-money only.</strong> City check-in requires an express ticket.</li>\n<li><strong>Your airline is not on the list.</strong> Check it before you plan the morning around it.</li>\n</ul>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>Three checks before you go</h2>\n<ol>\n<li>Confirm your airline checks in at Seoul Station — terminal lists differ and US routes are excluded.</li>\n<li>Work backwards from your flight: 3 hours before a T1 departure, 3 h 20 before T2, and in any case before 18:50.</li>\n<li>Buy the express ticket first: the QR code opens the city terminal gate, and the fare is 13,000 won.</li>\n</ol>\n</section>",
+   "keywords": "[\"seoul station city airport terminal\", \"seoul station check in incheon airport\", \"city airport terminal seoul\", \"arex express check in\", \"gwangmyeong city airport terminal\"]"
+  },
+  "es": {
+   "short": "Facturación 05:20–19:00, solo con billete expreso",
+   "kicker": "Blog de K-TripKit · Aeropuerto y transporte",
+   "h1": "La terminal urbana de la Estación de Seúl: facturación 05:20–19:00, cierre 3 horas antes en T1, solo con billete expreso",
+   "title": "Terminal urbana de la Estación de Seúl: check-in 05:20–19:00, solo con expreso",
+   "headline": "Check-in en la Estación de Seúl: de 05:20 a 19:00 y solo con el expreso",
+   "lead": "Puedes facturar el equipaje, hacer el check-in y pasar el control de salida en la Estación de Seúl antes de subir al expreso directo al aeropuerto de Incheon, si tienes billete de tren expreso, vuelas ese mismo día y llegas dentro de una única ventana: facturación 05:20–19:00 (último ingreso 18:50), control de salida 05:30–19:00. Cierra 3 horas antes de un vuelo desde la Terminal 1 y 3 h 20 antes de uno desde la Terminal 2.",
+   "description": "Terminal urbana de la Estación de Seúl: facturación 05:20–19:00 (último ingreso 18:50), control de salida 05:30–19:00; cierre T1 3 h, T2 3 h 20. Solo billete expreso; 13.000 wones, 43 min a T1, 51 a T2. Revisado 20 dic 2026.",
+   "summary": [
+    "La Terminal Urbana del Aeropuerto de la Estación de Seúl factura, recibe equipaje y hace el control de salida para vuelos internacionales de ese día desde Incheon, de 05:20 a 19:00 (último ingreso 18:50), con control de salida 05:30–19:00: solo para titulares de billete de tren expreso.",
+    "La facturación cierra 3 horas antes de un vuelo desde la Terminal 1 y 3 h 20 antes de uno desde la Terminal 2: un vuelo de las 17:00 debe facturarse antes de las 14:00 en T1 o de las 13:40 en T2.",
+    "El expreso cuesta 13.000 wones (niños de 6 a 13 años: 9.500), tarda 43 minutos a T1 y 51 a T2; quedan fuera las rutas a Estados Unidos (Guam, Saipán, etc.) y las maletas de más de 150 cm o 50 kg."
+   ],
+   "cover_alt": "Ilustración acuarela invernal de la terminal urbana subterránea de la Estación de Seúl al amanecer: un viajero entrega una maleta en el mostrador, un tren expreso espera abajo y un avión sube por el cielo de Incheon a lo lejos",
+   "figure_alt": "Gráfico de barras del tiempo de tren de la Estación de Seúl al aeropuerto de Incheon: expreso a T1 43 min, expreso a T2 51 min, todas las paradas a T1 59 min",
+   "figure_caption": "Tiempo de viaje de la Estación de Seúl al aeropuerto de Incheon en tren de AREX, revisado el 20 dic 2026. El check-in de la terminal urbana es solo para titulares de billete expreso.",
+   "figure": {
+    "unit": "min",
+    "bars": [
+     {
+      "label": "Expreso · T1",
+      "text": "43",
+      "value": 43,
+      "note": "13.000 wones"
+     },
+     {
+      "label": "Expreso · T2",
+      "text": "51",
+      "value": 51,
+      "note": "13.000 wones",
+      "tone": "accent"
+     },
+     {
+      "label": "Todas las paradas · T1",
+      "text": "59",
+      "value": 59,
+      "note": "4.750 wones"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "¿Puedo hacer el check-in en la Estación de Seúl para un vuelo desde el aeropuerto de Incheon?",
+     "Sí: para un vuelo internacional del mismo día desde Incheon y con billete de tren expreso. La facturación y el equipaje funcionan de 05:20 a 19:00 (último ingreso 18:50) y el control de salida de 05:30 a 19:00, en la planta B2 de la Estación de Seúl."
+    ],
+    [
+     "¿Cuándo cierra el check-in urbano antes de mi vuelo?",
+     "Tres horas antes de un vuelo desde la Terminal 1 y 3 h 20 antes de uno desde la Terminal 2. Un vuelo de las 17:00 puede facturarse hasta las 14:00 en T1 o las 13:40 en T2; el último ingreso del mostrador es a las 18:50."
+    ],
+    [
+     "¿Cuánto cuesta el expreso de AREX y cuánto tarda?",
+     "13.000 wones el adulto y 9.500 el niño de 6 a 13 años: 43 minutos a la Terminal 1 y 51 minutos a la Terminal 2, sin paradas."
+    ],
+    [
+     "¿Quién no puede usar la terminal urbana?",
+     "Las rutas a Estados Unidos, incluidos Guam y Saipán, en T1 y T2; las maletas de más de 150 cm o más de 50 kg, el material deportivo delicado y los instrumentos musicales; y no se pueden comprar billetes de avión. Confirma con tu aerolínea antes de ir."
+    ],
+    [
+     "¿Hay también terminal urbana en la Estación de Gwangmyeong?",
+     "Sí: en el lado oeste del nivel B1 de la Estación de Gwangmyeong del KTX, facturación de 06:30 a 17:00 con los mismos cierres de 3 h / 3 h 20, abierta a cualquiera que vuele desde Incheon. Allí no hay control de salida: se hace en el aeropuerto de Incheon."
+    ]
+   ],
+   "sources": [
+    [
+     "Airport Railroad (AREX) — guía de la Terminal Urbana del Aeropuerto",
+     "https://www.airportrailroad.com/train/express/city/info"
+    ],
+    [
+     "Airport Railroad (AREX) — tren expreso (13.000 wones, 43/51 minutos)",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Aeropuerto Internacional de Incheon — Terminal Urbana del Aeropuerto (Estación de Seúl y Gwangmyeong)",
+     "https://iasc.airport.kr/ap_ko/893/subview.do"
+    ],
+    [
+     "Airport Railroad (AREX) — tarifas del tren de todas las paradas (4.750/5.350 wones)",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>La respuesta corta: quién puede facturar en la Estación de Seúl</h2>\n<p>La Terminal Urbana del Aeropuerto está en la <strong>planta B2 de la Estación de Seúl</strong>, en el tren del aeropuerto. Allí se hace el <strong>check-in, la facturación del equipaje y el control de salida</strong> para <strong>vuelos internacionales del mismo día desde el aeropuerto de Incheon</strong>: llegas al aeropuerto como un pasajero que ya pasó el control de salida.</p>\n<p>Tres condiciones deciden si te sirve. Necesitas un <strong>billete de tren expreso</strong> (el tren de todas las paradas y la tarjeta T-money no valen), vuelas <strong>ese mismo día</strong> desde Incheon y llegas dentro de la ventana del mostrador: <strong>facturación 05:20–19:00 (último ingreso 18:50)</strong>, <strong>control de salida 05:30–19:00</strong>.</p>\n<p>El número que hay que llevarse es el cierre: la facturación termina <strong>3 horas antes de un vuelo desde la Terminal 1</strong> y <strong>3 horas 20 minutos antes de uno desde la Terminal 2</strong>. El expreso cuesta <strong>13.000 wones</strong> y tarda <strong>43 minutos a T1</strong> o <strong>51 minutos a T2</strong>, sin paradas.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>El reloj: de 05:20 a 19:00, último ingreso 18:50</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Terminal Urbana del Aeropuerto de la Estación de Seúl — horario, tren y tarifa (revisado el 20 dic 2026)</caption>\n<thead><tr><th scope='col'>Concepto</th><th scope='col'>Detalle</th><th scope='col'>Nota</th></tr></thead>\n<tbody>\n<tr><td>Facturación y equipaje</td><td>05:20–19:00 (último ingreso 18:50)</td><td>cierra 3 h antes en T1, 3 h 20 en T2</td></tr>\n<tr><td>Control de salida</td><td>05:30–19:00</td><td>después, pasillo exclusivo en Incheon, 3.ª planta</td></tr>\n<tr><td>Tren expreso</td><td>06:10–22:50, cada 30–40 min</td><td>torniquete en B2, andén en B7</td></tr>\n<tr><td>Tarifa del expreso</td><td>13.000 wones adulto / 9.500 de 6 a 13 años</td><td>43 min a T1 / 51 min a T2</td></tr>\n<tr><td>Tren de todas las paradas</td><td>4.750 wones T1 / 5.350 wones T2</td><td>no sirve para la terminal urbana</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Horarios, servicio del expreso y tarifas de Airport Railroad (AREX) y del Aeropuerto Internacional de Incheon; tarifas del tren de todas las paradas, de la tabla de tarifas de AREX. Revisado el 20 dic 2026. La tarifa normal del expreso para adulto es 18.500 wones (T1) y 19.100 (T2); la tarifa aplicada es 13.000.</p>\n<p>El ejemplo oficial es la forma más fácil de usar la regla: para un <strong>vuelo de las 17:00</strong>, la facturación en la Estación de Seúl va de <strong>05:20 a 14:00 para T1</strong> y de <strong>05:20 a 13:40 para T2</strong>.</p>\n<p>Para cualquier otra hora, cuenta hacia atrás. El último ingreso es a las 18:50, así que el último vuelo que el mostrador puede tomar sale a las <strong>21:50 de T1</strong> o a las <strong>22:10 de T2</strong>. Un vuelo de madrugada no puede usar la terminal urbana.</p>\n<p>Por la mañana es al revés: el mostrador abre a las <strong>05:20</strong>, pero el primer expreso no sale de la Estación de Seúl hasta las <strong>06:10</strong>; si facturas temprano, esperas en la estación antes de subir.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='baggage'>Qué se puede facturar y qué se rechaza</h2>\n<p>El mostrador atiende <strong>solo vuelos del mismo día desde Incheon</strong>, y la lista de aerolíneas cambia según la terminal. En las dos terminales <strong>quedan excluidas las rutas a Estados Unidos (Guam, Saipán y otras)</strong>.</p>\n<p>No se acepta: <strong>compra de billetes de avión</strong>, <strong>material deportivo que necesita cuidado</strong>, <strong>instrumentos musicales</strong>, cualquier bulto de más de <strong>150 cm</strong> y el equipaje grande de <strong>45 cm (ancho) × 90 cm (largo) × 60 cm (alto)</strong> o más, o de <strong>50 kg</strong> o más.</p>\n<p>La Terminal 1 indica todas las rutas salvo las de Estados Unidos, más los vuelos en código compartido operados por Trinity (TW) y todos los vuelos operados por Eastar Jet. La Terminal 2 indica los vuelos en código compartido operados por Korean Air, Jin Air, Air Busan y Air Seoul, también con las rutas a Estados Unidos excluidas. Los vuelos chárter solo se atienden si la aerolínea tiene acuerdo con Airport Railroad.</p>\n<p>La regla que manda sobre las demás: <strong>confirma con tu aerolínea antes de ir</strong>. Si tu vuelo es en código compartido o chárter, la lista de la pared no basta.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='after'>Después del check-in: el pasillo exclusivo en Incheon</h2>\n<p>Cuando hayas facturado y pasado el control de salida en la Estación de Seúl, subes al expreso en el piso de abajo: torniquete en <strong>B2</strong>, andén en <strong>B7</strong>. El viaje dura <strong>43 minutos a la Terminal 1</strong> y <strong>51 minutos a la Terminal 2</strong>, con un tren cada <strong>30–40 minutos</strong> entre las 06:10 y las 22:50.</p>\n<p>En el aeropuerto de Incheon, los pasajeros que ya pasaron el control de salida en la ciudad usan el <strong>pasillo de salida exclusivo de la 3.ª planta</strong> de T1 o T2 y entran directos a la zona libre de impuestos. El equipaje se factura en la Estación de Seúl para tu vuelo de Incheon.</p>\n<p>Los billetes del expreso se venden en el centro de atención al cliente de la Estación de Seúl, B2, y en los centros de transporte de la planta B1 de la Terminal 1 y de la Terminal 2. El billete también abre la terminal urbana: su código QR se escanea en el torniquete de entrada.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='gwangmyeong'>La segunda terminal urbana: la Estación de Gwangmyeong</h2>\n<p>La Estación de Seúl no es la única. Hay una terminal urbana en el lado oeste del <strong>nivel B1 de la Estación de Gwangmyeong del KTX</strong>, y tiene una regla que la de Seúl no tiene: <strong>puede usarla cualquiera que vuele desde Incheon</strong>, sin billete de expreso. Allí no hay control de salida: se hace en el aeropuerto de Incheon.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Terminales urbanas de la Estación de Seúl y la Estación de Gwangmyeong, revisado el 20 dic 2026</caption>\n<thead><tr><th scope='col'>Concepto</th><th scope='col'>Estación de Seúl</th><th scope='col'>Estación de Gwangmyeong</th></tr></thead>\n<tbody>\n<tr><td>Ubicación</td><td>AREX Estación de Seúl, B2</td><td>KTX Estación de Gwangmyeong, lado oeste, B1</td></tr>\n<tr><td>Facturación y equipaje</td><td>05:20–19:00 (último ingreso 18:50)</td><td>06:30–17:00</td></tr>\n<tr><td>Control de salida</td><td>05:30–19:00</td><td>no en la terminal (se hace en Incheon)</td></tr>\n<tr><td>Quién puede usarla</td><td>solo titulares de billete expreso</td><td>cualquiera que vuele desde Incheon ese día</td></tr>\n<tr><td>Cierre</td><td>T1 3 h / T2 3 h 20 antes</td><td>T1 3 h / T2 3 h 20 antes</td></tr>\n<tr><td>Tren / bus</td><td>expreso 06:10–22:50, cada 30–40 min</td><td>bus KTX-aeropuerto 05:00–20:20, cada 20–30 min</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Ubicación, horarios y servicios de la guía de la Terminal Urbana del Aeropuerto del Aeropuerto Internacional de Incheon y de Airport Railroad (AREX), revisado el 20 dic 2026.</p>\n<p>El autobús de Gwangmyeong sale de la salida 4, lado oeste, planta 1, y pasa cada 20–30 minutos de 05:00 a 20:20. Al revés, los pasajeros que llegan a Incheon pueden tomar el mismo bus KTX-aeropuerto hasta Gwangmyeong y seguir en KTX. Las consultas son al <strong>1599-7788 (Estación de Seúl)</strong> y al <strong>1544-7788 (Gwangmyeong)</strong>.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='limits'>Cuándo la terminal urbana no es para ti</h2>\n<ul>\n<li><strong>Llegas a Corea, no sales.</strong> El servicio es solo para vuelos del mismo día desde Incheon.</li>\n<li><strong>Tu vuelo sale tarde de noche.</strong> Con el último ingreso a las 18:50, un vuelo después de las 21:50 desde T1 o de las 22:10 desde T2 no tiene check-in urbano.</li>\n<li><strong>Vuelas una ruta a Estados Unidos</strong> (Guam, Saipán y otras). Las dos terminales las excluyen.</li>\n<li><strong>Tu equipaje es grande o especial.</strong> Más de 150 cm, o al menos 45 × 90 × 60 cm o 50 kg, y el material deportivo o los instrumentos que necesitan cuidado, se rechazan.</li>\n<li><strong>Solo tienes billete de todas las paradas o T-money.</strong> El check-in urbano exige billete de expreso.</li>\n<li><strong>Tu aerolínea no está en la lista.</strong> Compruébalo antes de organizar la mañana en torno a esto.</li>\n</ul>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>Tres comprobaciones antes de ir</h2>\n<ol>\n<li>Confirma que tu aerolínea factura en la Estación de Seúl: las listas cambian por terminal y las rutas a Estados Unidos quedan excluidas.</li>\n<li>Cuenta hacia atrás desde tu vuelo: 3 horas antes de un vuelo de T1, 3 h 20 antes de T2, y en cualquier caso antes de las 18:50.</li>\n<li>Compra primero el billete del expreso: el código QR abre el torniquete de la terminal urbana y cuesta 13.000 wones.</li>\n</ol>\n</section>",
+   "keywords": "[\"terminal urbana estación de seúl\", \"check in estación de seúl aeropuerto incheon\", \"city airport terminal seúl\", \"check in tren expreso arex\", \"terminal urbana estación de gwangmyeong\"]"
+  },
+  "id": {
+   "short": "Check-in 05:20–19:00, hanya dengan tiket ekspres",
+   "kicker": "Blog K-TripKit · Bandara & transportasi",
+   "h1": "Terminal kota di Stasiun Seoul: check-in 05:20–19:00, tutup 3 jam sebelum penerbangan T1, hanya dengan tiket ekspres",
+   "title": "Terminal kota Stasiun Seoul: check-in 05:20–19:00, hanya tiket ekspres",
+   "headline": "Check-in di Stasiun Seoul: 05:20 sampai 19:00, hanya dengan ekspres",
+   "lead": "Anda bisa menitipkan bagasi, check-in, dan melewati pemeriksaan imigrasi di Stasiun Seoul sebelum naik kereta ekspres langsung ke Bandara Incheon — asalkan memegang tiket kereta ekspres, berangkat pada hari yang sama, dan datang dalam satu jendela waktu: check-in 05:20–19:00 (batas penerimaan 18:50), imigrasi 05:30–19:00. Check-in ditutup 3 jam sebelum keberangkatan Terminal 1 dan 3 jam 20 menit sebelum Terminal 2.",
+   "description": "Terminal Kota Bandara di Stasiun Seoul: check-in 05:20–19:00 (batas 18:50), imigrasi 05:30–19:00, tutup T1 3 jam, T2 3 jam 20. Hanya pemegang tiket ekspres; 13.000 won, 43 mnt ke T1, 51 mnt ke T2. Dicek 20 Des 2026.",
+   "summary": [
+    "Terminal Kota Bandara Stasiun Seoul melayani check-in, penitipan bagasi, dan imigrasi untuk penerbangan internasional hari itu dari Incheon, pukul 05:20–19:00 (batas penerimaan 18:50), dengan imigrasi 05:30–19:00 — hanya bagi pemegang tiket kereta ekspres.",
+    "Check-in ditutup 3 jam sebelum keberangkatan Terminal 1 dan 3 jam 20 menit sebelum Terminal 2: penerbangan pukul 17:00 harus selesai check-in pukul 14:00 di T1 atau 13:40 di T2.",
+    "Kereta ekspres 13.000 won (anak usia 6–13 tahun: 9.500), 43 menit ke T1 dan 51 menit ke T2; rute Amerika Serikat (Guam, Saipan, dll.) dan bagasi di atas 150 cm atau 50 kg tidak diterima."
+   ],
+   "cover_alt": "Ilustrasi cat air musim dingin terminal kota bawah tanah Stasiun Seoul saat fajar: traveler menyerahkan koper di konter check-in, kereta ekspres menunggu di lantai bawah, dan pesawat naik di langit Incheon di kejauhan",
+   "figure_alt": "Grafik batang waktu kereta dari Stasiun Seoul ke Bandara Incheon: ekspres ke T1 43 mnt, ekspres ke T2 51 mnt, semua stanza ke T1 59 mnt",
+   "figure_caption": "Waktu tempuh kereta AREX dari Stasiun Seoul ke Bandara Incheon, dicek 20 Des 2026. Check-in terminal kota hanya untuk pemegang tiket ekspres.",
+   "figure": {
+    "unit": "mnt",
+    "bars": [
+     {
+      "label": "Ekspres · T1",
+      "text": "43",
+      "value": 43,
+      "note": "13.000 won"
+     },
+     {
+      "label": "Ekspres · T2",
+      "text": "51",
+      "value": 51,
+      "note": "13.000 won",
+      "tone": "accent"
+     },
+     {
+      "label": "Semua stanza · T1",
+      "text": "59",
+      "value": 59,
+      "note": "4.750 won"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Bisakah check-in di Stasiun Seoul untuk penerbangan dari Bandara Incheon?",
+     "Bisa — untuk penerbangan internasional hari yang sama dari Incheon, dengan tiket kereta ekspres. Check-in dan penitipan bagasi berjalan 05:20–19:00 (batas penerimaan 18:50) dan imigrasi 05:30–19:00, di lantai B2 Stasiun Seoul."
+    ],
+    [
+     "Kapan check-in terminal kota ditutup sebelum penerbangan saya?",
+     "Tiga jam sebelum keberangkatan Terminal 1 dan 3 jam 20 menit sebelum Terminal 2. Penerbangan pukul 17:00 bisa check-in sampai pukul 14:00 di T1 atau 13:40 di T2; batas penerimaan konter sendiri pukul 18:50."
+    ],
+    [
+     "Berapa tarif kereta ekspres AREX dan berapa lama?",
+     "13.000 won untuk dewasa dan 9.500 untuk anak usia 6–13 tahun: 43 menit ke Terminal 1 dan 51 menit ke Terminal 2, tanpa berhenti."
+    ],
+    [
+     "Siapa yang tidak bisa memakai terminal kota?",
+     "Rute Amerika Serikat termasuk Guam dan Saipan di T1 dan T2; bagasi lebih dari 150 cm atau lebih dari 50 kg, perlengkapan olahraga yang perlu penanganan khusus, dan alat musik; pembelian tiket pesawat juga tidak tersedia. Konfirmasi ke maskapai sebelum pergi."
+    ],
+    [
+     "Apakah ada juga terminal kota di Stasiun Gwangmyeong?",
+     "Ada: di sisi barat lantai B1 Stasiun KTX Gwangmyeong, check-in 06:30–17:00 dengan batas yang sama 3 jam / 3 jam 20, terbuka untuk siapa pun yang terbang dari Incheon. Imigrasi tidak dilakukan di sana — dilakukan di Bandara Incheon."
+    ]
+   ],
+   "sources": [
+    [
+     "Airport Railroad (AREX) — panduan Terminal Kota Bandara",
+     "https://www.airportrailroad.com/train/express/city/info"
+    ],
+    [
+     "Airport Railroad (AREX) — kereta ekspres (13.000 won, 43/51 menit)",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Bandara Internasional Incheon — Terminal Kota Bandara (Stasiun Seoul dan Gwangmyeong)",
+     "https://iasc.airport.kr/ap_ko/893/subview.do"
+    ],
+    [
+     "Airport Railroad (AREX) — tarif kereta semua stanza (4.750/5.350 won)",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>Jawaban singkat: siapa yang bisa check-in di Stasiun Seoul</h2>\n<p>Terminal Kota Bandara berada di <strong>lantai B2 Stasiun Seoul</strong>, di kereta bandara. Terminal ini melayani <strong>check-in, penitipan bagasi, dan imigrasi</strong> untuk <strong>penerbangan internasional hari yang sama dari Bandara Incheon</strong> — jadi Anda tiba di bandara sebagai penumpang yang sudah melewati pemeriksaan imigrasi.</p>\n<p>Tiga syarat menentukan apakah ini cocok. Anda perlu <strong>tiket kereta ekspres</strong> (kereta semua stanza dan kartu T-money tidak berlaku), terbang <strong>hari itu</strong> dari Incheon, dan tiba dalam jendela waktu konter: <strong>check-in 05:20–19:00 (batas penerimaan 18:50)</strong>, <strong>imigrasi 05:30–19:00</strong>.</p>\n<p>Angka yang perlu diingat adalah batas tutupnya: check-in ditutup <strong>3 jam sebelum keberangkatan Terminal 1</strong> dan <strong>3 jam 20 menit sebelum Terminal 2</strong>. Kereta ekspres <strong>13.000 won</strong> dan menempuh <strong>43 menit ke T1</strong> atau <strong>51 menit ke T2</strong>, tanpa berhenti.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>Jam operasional: 05:20 sampai 19:00, batas penerimaan 18:50</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Terminal Kota Bandara Stasiun Seoul — jam, kereta, dan tarif (dicek 20 Des 2026)</caption>\n<thead><tr><th scope='col'>Item</th><th scope='col'>Rincian</th><th scope='col'>Catatan</th></tr></thead>\n<tbody>\n<tr><td>Check-in &amp; bagasi</td><td>05:20–19:00 (batas 18:50)</td><td>tutup 3 jam sebelum T1, 3 jam 20 sebelum T2</td></tr>\n<tr><td>Imigrasi</td><td>05:30–19:00</td><td>sesudahnya jalur khusus di Incheon lantai 3</td></tr>\n<tr><td>Kereta ekspres</td><td>06:10–22:50, tiap 30–40 mnt</td><td>gerbang tiket B2, peron B7</td></tr>\n<tr><td>Tarif ekspres</td><td>13.000 won dewasa / 9.500 won usia 6–13</td><td>43 mnt T1 / 51 mnt T2</td></tr>\n<tr><td>Kereta semua stanza</td><td>4.750 won T1 / 5.350 won T2</td><td>tidak bisa untuk terminal kota</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Jam, jadwal ekspres, dan tarif dari Airport Railroad (AREX) dan Bandara Internasional Incheon; tarif semua stanza dari tabel tarif AREX. Dicek 20 Des 2026. Tarif normal ekspres dewasa 18.500 won (T1) dan 19.100 won (T2); tarif yang berlaku 13.000.</p>\n<p>Contoh resmi adalah cara termudah memakai aturannya: untuk <strong>keberangkatan pukul 17:00</strong>, check-in di Stasiun Seoul berjalan <strong>05:20–14:00 untuk T1</strong> dan <strong>05:20–13:40 untuk T2</strong>.</p>\n<p>Untuk jam lain, hitung mundur. Batas penerimaan 18:50, jadi penerbangan terakhir yang masih bisa diterima konter adalah yang berangkat <strong>pukul 21:50 dari T1</strong> atau <strong>pukul 22:10 dari T2</strong>. Penerbangan tengah malam sama sekali tidak bisa memakai terminal kota.</p>\n<p>Pagi hari sebaliknya: konter buka pukul <strong>05:20</strong>, tetapi kereta ekspres pertama baru berangkat dari Stasiun Seoul pukul <strong>06:10</strong> — check-in pagi berarti menunggu di stasiun sebelum naik.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='baggage'>Apa yang bisa dititipkan — dan apa yang ditolak</h2>\n<p>Konter hanya melayani <strong>penerbangan hari itu dari Incheon</strong>, dan daftar maskapai berbeda menurut terminal. Di kedua terminal, <strong>rute Amerika Serikat (Guam, Saipan, dll.) dikecualikan</strong>.</p>\n<p>Tidak diterima di konter: <strong>pembelian tiket pesawat</strong>, <strong>perlengkapan olahraga yang perlu penanganan khusus</strong>, <strong>alat musik</strong>, bagasi lebih dari <strong>150 cm</strong>, dan bagasi besar setinggi atau lebih dari <strong>45 cm (lebar) × 90 cm (panjang) × 60 cm (tinggi)</strong> atau <strong>50 kg</strong>.</p>\n<p>Terminal 1 mencantumkan semua rute kecuali rute Amerika Serikat, ditambah penerbangan codeshare yang dioperasikan Trinity (TW) dan semua penerbangan yang dioperasikan Eastar Jet. Terminal 2 mencantumkan penerbangan codeshare yang dioperasikan Korean Air, Jin Air, Air Busan, dan Air Seoul — sekali lagi tanpa rute Amerika Serikat. Penerbangan carter hanya dilayani bila maskapai punya perjanjian dengan Airport Railroad.</p>\n<p>Aturan yang mengalahkan sisanya: <strong>konfirmasi ke maskapai sebelum pergi</strong>. Kalau penerbangan Anda codeshare atau carter, daftar di dinding tidak cukup.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='after'>Setelah check-in: jalur khusus di Incheon</h2>\n<p>Setelah check-in dan melewati imigrasi di Stasiun Seoul, Anda naik kereta ekspres di lantai bawah — gerbang tiket di <strong>B2</strong>, peron di <strong>B7</strong>. Perjalanannya <strong>43 menit ke Terminal 1</strong> dan <strong>51 menit ke Terminal 2</strong>, dengan kereta tiap <strong>30–40 menit</strong> antara pukul 06:10 dan 22:50.</p>\n<p>Di Bandara Incheon, penumpang yang sudah melewati imigrasi di kota memakai <strong>jalur keberangkatan khusus di lantai 3</strong> T1 atau T2 dan langsung masuk area bebas bea. Bagasi Anda dititipkan di Stasiun Seoul untuk penerbangan Incheon Anda.</p>\n<p>Tiket ekspres dijual di pusat layanan pelanggan Stasiun Seoul B2, dan di pusat transportasi lantai B1 Terminal 1 dan Terminal 2. Tiket itu juga membuka terminal kota: kode QR-nya dipindai di gerbang masuk.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='gwangmyeong'>Terminal kota kedua: Stasiun Gwangmyeong</h2>\n<p>Stasiun Seoul bukan satu-satunya. Ada terminal kota di sisi barat <strong>Stasiun KTX Gwangmyeong, lantai B1</strong>, dengan satu aturan yang tidak dimiliki Stasiun Seoul: <strong>siapa pun yang terbang dari Incheon bisa memakainya</strong> — tanpa tiket ekspres. Imigrasi tidak dilakukan di sana; dilakukan di Bandara Incheon.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Terminal kota Stasiun Seoul dan Stasiun Gwangmyeong, dicek 20 Des 2026</caption>\n<thead><tr><th scope='col'>Item</th><th scope='col'>Stasiun Seoul</th><th scope='col'>Stasiun Gwangmyeong</th></tr></thead>\n<tbody>\n<tr><td>Lokasi</td><td>AREX Stasiun Seoul, B2</td><td>KTX Stasiun Gwangmyeong, sisi barat B1</td></tr>\n<tr><td>Check-in &amp; bagasi</td><td>05:20–19:00 (batas 18:50)</td><td>06:30–17:00</td></tr>\n<tr><td>Imigrasi</td><td>05:30–19:00</td><td>tidak di terminal (dilakukan di Incheon)</td></tr>\n<tr><td>Siapa yang bisa</td><td>hanya pemegang tiket ekspres</td><td>siapa pun yang terbang dari Incheon hari itu</td></tr>\n<tr><td>Batas tutup</td><td>T1 3 jam / T2 3 jam 20 sebelum</td><td>T1 3 jam / T2 3 jam 20 sebelum</td></tr>\n<tr><td>Kereta / bus</td><td>ekspres 06:10–22:50, tiap 30–40 mnt</td><td>bus KTX-bandara 05:00–20:20, tiap 20–30 mnt</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Lokasi, jam, dan layanan dari panduan Terminal Kota Bandara Bandara Internasional Incheon dan Airport Railroad (AREX), dicek 20 Des 2026.</p>\n<p>Bus Gwangmyeong berangkat dari pintu keluar 4, sisi barat lantai 1, dan berjalan tiap 20–30 menit dari pukul 05:00 sampai 20:20. Sebaliknya, penumpang yang tiba di Incheon bisa naik bus KTX-bandara yang sama ke Gwangmyeong lalu melanjutkan dengan KTX. Pertanyaan ke <strong>1599-7788 (Stasiun Seoul)</strong> dan <strong>1544-7788 (Gwangmyeong)</strong>.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='limits'>Kapan terminal kota bukan untuk Anda</h2>\n<ul>\n<li><strong>Anda tiba di Korea, bukan berangkat.</strong> Layanan ini hanya untuk keberangkatan hari itu dari Incheon.</li>\n<li><strong>Penerbangan Anda berangkat tengah malam.</strong> Dengan batas penerimaan 18:50, keberangkatan setelah 21:50 dari T1 atau 22:10 dari T2 tidak punya check-in kota.</li>\n<li><strong>Anda terbang rute Amerika Serikat</strong> (Guam, Saipan, dll.). Kedua terminal mengecualikannya.</li>\n<li><strong>Bagasi Anda terlalu besar atau khusus.</strong> Lebih dari 150 cm, atau minimal 45 × 90 × 60 cm atau 50 kg, serta perlengkapan olahraga atau alat musik yang perlu penanganan khusus, ditolak.</li>\n<li><strong>Anda hanya punya tiket semua stanza atau T-money.</strong> Check-in kota membutuhkan tiket ekspres.</li>\n<li><strong>Maskapai Anda tidak ada di daftar.</strong> Cek sebelum menyusun pagi Anda berdasarkan layanan ini.</li>\n</ul>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>Tiga pengecekan sebelum pergi</h2>\n<ol>\n<li>Pastikan maskapai Anda melayani check-in di Stasiun Seoul — daftar berbeda per terminal dan rute Amerika Serikat dikecualikan.</li>\n<li>Hitung mundur dari penerbangan: 3 jam sebelum keberangkatan T1, 3 jam 20 sebelum T2, dan bagaimanapun sebelum pukul 18:50.</li>\n<li>Beli tiket ekspres lebih dulu: kode QR-nya membuka gerbang terminal kota, dan tarifnya 13.000 won.</li>\n</ol>\n</section>",
+   "keywords": "[\"terminal kota stasiun seoul\", \"check in stasiun seoul bandara incheon\", \"city airport terminal seoul\", \"check in kereta ekspres arex\", \"terminal kota stasiun gwangmyeong\"]"
+  },
+  "ja": {
+   "short": "チェックイン 05:20〜19:00、直通列車の切符のみ",
+   "kicker": "K-TripKitブログ · 空港・交通",
+   "h1": "ソウル駅都心空港ターミナル：チェックイン05:20〜19:00、T1は3時間前締切、直通列車の切符が必要",
+   "title": "ソウル駅都心空港ターミナル：チェックイン05:20〜19:00、直通列車の切符のみ",
+   "headline": "ソウル駅でチェックイン：05:20〜19:00、直通列車の切符がある人だけ",
+   "lead": "ソウル駅で荷物を預け、チェックインと出国審査を済ませてから、仁川空港へ直通列車で向かえます。ただし直通列車の切符が必要で、出発日当日に限られ、窓口の時間内に着く必要があります。チェックイン05:20〜19:00（受付締切18:50）、出国審査05:30〜19:00、締切は第1ターミナル出発の3時間前、第2ターミナル出発の3時間20分前です。",
+   "description": "ソウル駅都心空港ターミナル：チェックイン05:20〜19:00（受付締切18:50）、出国審査05:30〜19:00、T1は3時間前・T2は3時間20分前締切。直通列車の切符購入者のみ、13,000ウォン、T1 43分・T2 51分。2026年12月20日確認。",
+   "summary": [
+    "ソウル駅都心空港ターミナルは、当日の仁川空港発国際線に限り、05:20〜19:00（受付締切18:50）にチェックインと手荷物預け、05:30〜19:00に出国審査を行います。直通列車の切符を持つ人だけが利用できます。",
+    "チェックインは第1ターミナル出発の3時間前、第2ターミナル出発の3時間20分前に締め切ります。17:00発ならT1は14:00まで、T2は13:40までに手続きを終える必要があります。",
+    "直通列車は13,000ウォン（6〜13歳9,500ウォン）、T1まで43分・T2まで51分。米州路線（グアム・サイパンなど）と、150cm超または50kg以上の荷物は預けられません。"
+   ],
+   "cover_alt": "夜明けのソウル駅地下の都心空港ターミナルを描いた温かい冬の水彩画：チェックインカウンターにスーツケースを預ける旅行者、下の階で待つ直通列車、遠く仁川の空に上がる飛行機",
+   "figure_alt": "ソウル駅から仁川空港までの列車所要時間の棒グラフ：直通T1 43分、直通T2 51分、普通T1 59分",
+   "figure_caption": "ソウル駅から仁川空港までの空港鉄道の所要時間（AREX）、2026年12月20日確認。都心空港ターミナルのチェックインは直通列車の切符購入者のみ。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "直通 · T1",
+      "text": "43",
+      "value": 43,
+      "note": "13,000ウォン"
+     },
+     {
+      "label": "直通 · T2",
+      "text": "51",
+      "value": 51,
+      "note": "13,000ウォン",
+      "tone": "accent"
+     },
+     {
+      "label": "普通 · T1",
+      "text": "59",
+      "value": 59,
+      "note": "4,750ウォン"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "ソウル駅で仁川空港のフライトのチェックインはできますか？",
+     "できます。当日の仁川空港発国際線に限り、直通列車の切符があれば利用できます。チェックインと手荷物預けは05:20〜19:00（受付締切18:50）、出国審査は05:30〜19:00で、場所はソウル駅地下2階です。"
+    ],
+    [
+     "チェックインは出発の何時間前に締め切られますか？",
+     "第1ターミナル出発は3時間前、第2ターミナル出発は3時間20分前です。17:00発ならT1は14:00まで、T2は13:40まで。窓口自体の受付締切は18:50です。"
+    ],
+    [
+     "空港鉄道の直通列車の運賃と所要時間は？",
+     "大人13,000ウォン、6〜13歳の子ども9,500ウォン。第1ターミナルまで43分、第2ターミナルまで51分の無停車運行です。"
+    ],
+    [
+     "都心空港ターミナルを利用できないのはどんな場合ですか？",
+     "T1・T2とも米州路線（グアム・サイパンなど）は対象外です。150cm超または50kg以上の荷物、取り扱い注意のスポーツ用具、楽器は預けられません。航空券の購入もできません。行く前に航空会社へ確認してください。"
+    ],
+    [
+     "光明駅にも都心空港ターミナルはありますか？",
+     "あります。KTX光明駅西側地下1階にあり、チェックインは06:30〜17:00、締切は同じ3時間・3時間20分です。仁川空港発のフライトなら誰でも利用でき、出国審査はありません（仁川空港で実施）。"
+    ]
+   ],
+   "sources": [
+    [
+     "空港鉄道（AREX）— 都心空港ターミナル利用案内",
+     "https://www.airportrailroad.com/train/express/city/info"
+    ],
+    [
+     "空港鉄道（AREX）— 直通列車のご案内（13,000ウォン・43分/51分）",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "仁川国際空港 — 都心空港ターミナル利用（ソウル駅・光明駅）",
+     "https://iasc.airport.kr/ap_ko/893/subview.do"
+    ],
+    [
+     "空港鉄道（AREX）— 普通列車運賃（4,750/5,350ウォン）",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論：ソウル駅でチェックインできる人</h2>\n<p>都心空港ターミナルは空港鉄道の<strong>ソウル駅地下2階</strong>にあります。<strong>当日の仁川空港発国際線</strong>を対象に<strong>チェックイン、手荷物預け、出国審査</strong>を行うので、空港には出国審査を済ませた乗客として到着します。</p>\n<p>使えるかどうかは3つの条件で決まります。<strong>直通列車の切符</strong>が必要で（普通列車やT-moneyは対象外）、<strong>その日</strong>に仁川空港から出発し、窓口の時間内に着くこと。<strong>チェックイン05:20〜19:00（受付締切18:50）</strong>、<strong>出国審査05:30〜19:00</strong>です。</p>\n<p>覚える数字は締切です。チェックインは<strong>第1ターミナル出発の3時間前</strong>、<strong>第2ターミナル出発の3時間20分前</strong>に締め切られます。直通列車は<strong>13,000ウォン</strong>、<strong>T1まで43分</strong>、<strong>T2まで51分</strong>の無停車運行です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>時間割：05:20〜19:00、受付締切18:50</h2>\n<div class='table-wrap'><table class='data'>\n<caption>ソウル駅都心空港ターミナル — 時間・列車・運賃（2026年12月20日確認）</caption>\n<thead><tr><th scope='col'>項目</th><th scope='col'>内容</th><th scope='col'>備考</th></tr></thead>\n<tbody>\n<tr><td>チェックイン・手荷物</td><td>05:20〜19:00（受付締切18:50）</td><td>T1は3時間前、T2は3時間20分前締切</td></tr>\n<tr><td>出国審査</td><td>05:30〜19:00</td><td>その後は仁川3階の専用出国通路へ</td></tr>\n<tr><td>直通列車</td><td>06:10〜22:50、30〜40分間隔</td><td>B2で改札、B7ホーム</td></tr>\n<tr><td>直通列車運賃</td><td>大人13,000ウォン／6〜13歳9,500ウォン</td><td>43分 T1／51分 T2</td></tr>\n<tr><td>普通列車</td><td>T1 4,750ウォン／T2 5,350ウォン</td><td>都心空港ターミナルは利用不可</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>時間・直通列車の時刻と運賃は空港鉄道（AREX）と仁川国際空港の案内、普通列車運賃はAREX運賃表による。2026年12月20日確認。直通列車の大人正規運賃は18,500ウォン（T1）・19,100ウォン（T2）で、適用運賃が13,000ウォンです。</p>\n<p>公式の例がこのルールをいちばん簡単に使う方法です。<strong>17:00発</strong>なら、ソウル駅のチェックインは<strong>T1 05:20〜14:00</strong>、<strong>T2 05:20〜13:40</strong>です。</p>\n<p>ほかの時刻は逆算します。受付締切が18:50なので、窓口が受けられる最後の便は<strong>T1 21:50発</strong>、<strong>T2 22:10発</strong>です。深夜発の便は都心空港ターミナルをまったく使えません。</p>\n<p>朝は逆です。窓口は<strong>05:20</strong>に開きますが、最初の直通列車は<strong>06:10</strong>までソウル駅を出ません。早く手続きを終えると、駅で待ってから乗ることになります。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='baggage'>預けられるもの、断られるもの</h2>\n<p>窓口が扱うのは<strong>当日の仁川空港発のみ</strong>で、チェックインできる航空会社の一覧はターミナルごとに違います。両ターミナルとも<strong>米州路線（グアム・サイパンなど）は除外</strong>です。</p>\n<p>窓口で受け付けないもの：<strong>航空券の購入</strong>、<strong>取り扱い注意が必要なスポーツ用具</strong>、<strong>楽器</strong>、長さ<strong>150cm超</strong>の荷物、そして<strong>幅45cm×長さ90cm×高さ60cm</strong>以上または<strong>50kg</strong>以上の大型荷物。</p>\n<p>第1ターミナルは米州路線を除く全路線に加え、トリニティ（TW）運航の共同運航便、イースター航空運航の全便を案内しています。第2ターミナルは大韓航空・ジンエアー・エアプサン・エアソウル運航の共同運航便を案内し、ここでも米州路線は除外されます。チャーター便は空港鉄道と協議が済んだ便のみ扱います。</p>\n<p>ほかのすべてのルールより先に見ること：<strong>行く前に航空会社へ確認</strong>してください。共同運航便やチャーター便なら、壁の一覧だけでは足りません。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='after'>チェックインの後：仁川空港の専用出国通路</h2>\n<p>ソウル駅でチェックインと出国審査を済ませたら、下の階で直通列車に乗ります。<strong>B2</strong>で改札し、<strong>B7</strong>ホームから乗車。<strong>T1まで43分</strong>、<strong>T2まで51分</strong>で、06:10〜22:50の間<strong>30〜40分間隔</strong>で運行します。</p>\n<p>仁川空港では、都心で出国審査を済ませた乗客がT1・T2の<strong>3階の専用出国通路</strong>から免税エリアへ直接入れます。手荷物はソウル駅で仁川空港のフライトとして預けられます。</p>\n<p>直通列車の切符はソウル駅地下2階の直通列車カスタマーセンターと、仁川空港T1・T2地下1階の交通センターで販売しています。切符のQRコードが都心空港ターミナルの入場ゲートを開けます。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='gwangmyeong'>2つ目の都心空港ターミナル：光明駅</h2>\n<p>ソウル駅だけではありません。<strong>KTX光明駅の西側地下1階</strong>にも都心空港ターミナルがあり、ソウル駅と違うルールが1つあります。<strong>仁川空港発のフライトなら誰でも</strong>利用できます（直通列車の切符は不要）。出国審査はここでは行わず、仁川空港で行います。</p>\n<div class='table-wrap'><table class='data'>\n<caption>ソウル駅・光明駅の都心空港ターミナル比較（2026年12月20日確認）</caption>\n<thead><tr><th scope='col'>項目</th><th scope='col'>ソウル駅</th><th scope='col'>光明駅</th></tr></thead>\n<tbody>\n<tr><td>場所</td><td>空港鉄道 ソウル駅 地下2階</td><td>KTX光明駅 西側 地下1階</td></tr>\n<tr><td>チェックイン・手荷物</td><td>05:20〜19:00（受付締切18:50）</td><td>06:30〜17:00</td></tr>\n<tr><td>出国審査</td><td>05:30〜19:00</td><td>なし（仁川空港で実施）</td></tr>\n<tr><td>利用対象</td><td>直通列車の切符購入者のみ</td><td>当日の仁川空港発フライト利用者なら誰でも</td></tr>\n<tr><td>締切</td><td>T1は3時間前／T2は3時間20分前</td><td>T1は3時間前／T2は3時間20分前</td></tr>\n<tr><td>列車・バス</td><td>直通列車 06:10〜22:50、30〜40分間隔</td><td>KTX空港バス 05:00〜20:20、20〜30分間隔</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>場所・時間・サービスは仁川国際空港の都心空港ターミナル案内と空港鉄道（AREX）による、2026年12月20日確認。</p>\n<p>光明駅のリムジンは西側1階4番出口から05:00〜20:20、20〜30分間隔で走ります。逆方向に仁川空港へ着いた乗客も、同じKTX空港バスで光明駅まで行き、KTXに乗り継げます。問い合わせは<strong>ソウル駅 1599-7788</strong>、<strong>光明駅 1544-7788</strong>です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='limits'>都心空港ターミナルが向かない場合</h2>\n<ul>\n<li><strong>韓国に到着する日</strong>です。当日の仁川空港発のみ扱います。</li>\n<li><strong>フライトが深夜に出発</strong>します。受付締切が18:50なので、T1 21:50、T2 22:10より後の便は都心チェックインがありません。</li>\n<li><strong>米州路線</strong>（グアム・サイパンなど）に乗ります。両ターミナルとも対象外です。</li>\n<li><strong>荷物が大きすぎる、または特殊</strong>です。長さ150cm超、幅45×長さ90×高さ60cm以上または50kg以上、取り扱い注意のスポーツ用具・楽器は受け付けません。</li>\n<li><strong>普通列車の切符かT-moneyだけ</strong>です。都心チェックインには直通列車の切符が必要です。</li>\n<li><strong>航空会社が一覧にない</strong>です。朝の予定を組む前に確認してください。</li>\n</ul>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>行く前の3つの確認</h2>\n<ol>\n<li>自分の航空会社がソウル駅でチェックインできるか確認する。ターミナルごとに一覧が違い、米州路線は除外されます。</li>\n<li>フライト時刻から逆算する。T1は3時間前、T2は3時間20分前締切で、いずれにしても18:50より前。</li>\n<li>直通列車の切符を先に買う。QRコードが都心空港ターミナルのゲートを開き、運賃は13,000ウォンです。</li>\n</ol>\n</section>",
+   "keywords": "[\"ソウル駅 都心空港ターミナル\", \"ソウル駅 仁川空港 チェックイン\", \"都心空港ターミナル 利用時間\", \"空港鉄道 直通列車 チェックイン\", \"光明駅 都心空港ターミナル\"]"
+  },
+  "zh-tw": {
+   "short": "報到 05:20–19:00，須持直達車票",
+   "kicker": "K-TripKit 部落格 · 機場・交通",
+   "h1": "首爾站都心機場航廈：報到 05:20–19:00，T1 起飛前 3 小時截止，須持直達車票",
+   "title": "首爾站都心機場航廈：報到 05:20–19:00，只限直達車票",
+   "headline": "在首爾站報到：05:20 到 19:00，只限直達車票",
+   "lead": "在首爾站先託運行李、辦理登機和出境審查，再搭直達車前往仁川機場。但必須持有直達車票、限當天從仁川機場出發的國際線，並在櫃檯時間內抵達：報到 05:20–19:00（受理截止 18:50），出境審查 05:30–19:00；第 1 航廈起飛前 3 小時、第 2 航廈起飛前 3 小時 20 分截止。",
+   "description": "首爾站都心機場航廈：報到 05:20–19:00（受理截止 18:50），出境審查 05:30–19:00，T1 起飛前 3 小時、T2 3 小時 20 分截止。只限直達車票旅客；13,000 韓元，T1 43 分、T2 51 分。2026-12-20 確認。",
+   "summary": [
+    "首爾站都心機場航廈為當天從仁川機場出發的國際線辦理報到、行李託運與出境審查：報到 05:20–19:00（受理截止 18:50），出境審查 05:30–19:00——只限持有直達車票的旅客。",
+    "報到在第 1 航廈起飛前 3 小時、第 2 航廈起飛前 3 小時 20 分截止：17:00 起飛的班機，T1 須在 14:00 前、T2 須在 13:40 前完成報到。",
+    "直達車 13,000 韓元（6–13 歲 9,500 韓元），到 T1 43 分鐘、到 T2 51 分鐘；美洲航線（關島、塞班等）及超過 150 公分或 50 公斤的行李不受理。"
+   ],
+   "cover_alt": "黎明時分首爾站地下都心機場航廈的溫暖冬季水彩畫：旅客在報到櫃檯託運行李箱、下層等候的直達車，以及遠處仁川上空升起的飛機",
+   "figure_alt": "首爾站到仁川機場列車時間長條圖：直達 T1 43 分、直達 T2 51 分、普通 T1 59 分",
+   "figure_caption": "首爾站到仁川機場的機場鐵路行車時間（AREX），2026-12-20 確認。都心機場航廈報到只限直達車票旅客。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "直達 · T1",
+      "text": "43",
+      "value": 43,
+      "note": "13,000 韓元"
+     },
+     {
+      "label": "直達 · T2",
+      "text": "51",
+      "value": 51,
+      "note": "13,000 韓元",
+      "tone": "accent"
+     },
+     {
+      "label": "普通 · T1",
+      "text": "59",
+      "value": 59,
+      "note": "4,750 韓元"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "可以在首爾站辦理仁川機場班機的報到嗎？",
+     "可以。限當天從仁川機場出發的國際線，且須持有直達車票。報到與行李託運時間為 05:20–19:00（受理截止 18:50），出境審查 05:30–19:00，地點在首爾站地下 2 樓。"
+    ],
+    [
+     "都心報到在班機起飛前多久截止？",
+     "第 1 航廈起飛前 3 小時、第 2 航廈起飛前 3 小時 20 分。17:00 起飛的班機，T1 可報到至 14:00、T2 至 13:40；櫃檯本身的受理截止是 18:50。"
+    ],
+    [
+     "機場鐵路直達車的票價和時間是？",
+     "成人 13,000 韓元、6–13 歲兒童 9,500 韓元；到第 1 航廈 43 分鐘、第 2 航廈 51 分鐘，直達不停靠。"
+    ],
+    [
+     "什麼情況不能使用都心機場航廈？",
+     "T1、T2 都排除美洲航線（關島、塞班等）；超過 150 公分或 50 公斤以上的行李、需小心處理的運動器材與樂器不受理，也不能購買機票。出發前請向航空公司確認。"
+    ],
+    [
+     "光明站也有都心機場航廈嗎？",
+     "有。位於 KTX 光明站西側地下 1 樓，報到 06:30–17:00，截止標準同為 3 小時／3 小時 20 分，搭仁川機場出發班機的旅客皆可使用；當地沒有出境審查，於仁川機場辦理。"
+    ]
+   ],
+   "sources": [
+    [
+     "空港鐵道（AREX）— 都心機場航廈使用指南",
+     "https://www.airportrailroad.com/train/express/city/info"
+    ],
+    [
+     "空港鐵道（AREX）— 直達車介紹（13,000 韓元・43/51 分鐘）",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "仁川國際機場 — 都心機場航廈使用（首爾站・光明站）",
+     "https://iasc.airport.kr/ap_ko/893/subview.do"
+    ],
+    [
+     "空港鐵道（AREX）— 普通列車票價（4,750/5,350 韓元）",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論：誰可以在首爾站辦理報到</h2>\n<p>都心機場航廈位於機場鐵路<strong>首爾站地下 2 樓</strong>。這裡為<strong>當天從仁川機場出發的國際線</strong>辦理<strong>報到、行李託運與出境審查</strong>，讓抵達機場時已經完成出境審查。</p>\n<p>能不能用取決於三個條件：必須持有<strong>直達車票</strong>（普通列車與 T-money 不適用）、必須<strong>當天</strong>從仁川機場出發、並在櫃檯時間內抵達：<strong>報到 05:20–19:00（受理截止 18:50）</strong>、<strong>出境審查 05:30–19:00</strong>。</p>\n<p>要記住的數字是截止時間：報到在第<strong> 1 航廈起飛前 3 小時</strong>、第<strong> 2 航廈起飛前 3 小時 20 分</strong>截止。直達車 <strong>13,000 韓元</strong>，到 <strong>T1 43 分鐘</strong>、到 <strong>T2 51 分鐘</strong>，直達不停靠。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>時間表：05:20 到 19:00，受理截止 18:50</h2>\n<div class='table-wrap'><table class='data'>\n<caption>首爾站都心機場航廈 — 時間、列車與票價（2026-12-20 確認）</caption>\n<thead><tr><th scope='col'>項目</th><th scope='col'>內容</th><th scope='col'>備註</th></tr></thead>\n<tbody>\n<tr><td>報到與行李</td><td>05:20–19:00（受理截止 18:50）</td><td>T1 起飛前 3 小時、T2 3 小時 20 分截止</td></tr>\n<tr><td>出境審查</td><td>05:30–19:00</td><td>之後走仁川 3 樓專用出境通道</td></tr>\n<tr><td>直達車</td><td>06:10–22:50，每 30–40 分</td><td>B2 剪票、B7 月台</td></tr>\n<tr><td>直達車票價</td><td>成人 13,000 韓元／6–13 歲 9,500 韓元</td><td>43 分 T1／51 分 T2</td></tr>\n<tr><td>普通列車</td><td>T1 4,750 韓元／T2 5,350 韓元</td><td>不能使用都心機場航廈</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>時間、直達車時刻與票價依空港鐵道（AREX）與仁川國際機場公告，普通列車票價依 AREX 票價表。2026-12-20 確認。直達車成人原價為 18,500 韓元（T1）、19,100 韓元（T2），適用票價為 13,000 韓元。</p>\n<p>官方例子是使用規則最簡單的方法：<strong>17:00 起飛</strong>的班機，首爾站報到時間為 <strong>T1 05:20–14:00</strong>、<strong>T2 05:20–13:40</strong>。</p>\n<p>其他時間就往回推。受理截止是 18:50，所以櫃檯能受理的最後班機是 <strong>T1 21:50 起飛</strong>、<strong>T2 22:10 起飛</strong>。深夜起飛的班機完全不能用都心機場航廈。</p>\n<p>早上則相反：櫃檯 <strong>05:20</strong> 就開，但第一班直達車要到 <strong>06:10</strong> 才離開首爾站，提早報到就要在車站等車。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='baggage'>可以託運的，以及會被拒絕的</h2>\n<p>櫃檯只處理<strong>當天從仁川機場出發的班機</strong>，可報到的航空公司名單也依航廈而異。兩個航廈都<strong>排除美洲航線（關島、塞班等）</strong>。</p>\n<p>櫃檯不受理：<strong>購買機票</strong>、<strong>需小心處理的運動器材</strong>、<strong>樂器</strong>、長度超過 <strong>150 公分</strong>的行李，以及寬 <strong>45 公分 × 長 90 公分 × 高 60 公分</strong>以上或 <strong>50 公斤</strong>以上的大型行李。</p>\n<p>第 1 航廈列出美洲航線以外的所有航線，加上 Trinity（TW）營運的聯營航班與 Eastar Jet 營運的所有航班。第 2 航廈列出大韓航空、Jin Air、Air Busan、Air Seoul 營運的聯營航班，同樣排除美洲航線。包機只在航空公司與空港鐵道完成協議時受理。</p>\n<p>比所有規則都優先的一條：<strong>出發前向航空公司確認</strong>。若是聯營或包機，牆上的名單並不足夠。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='after'>報到之後：仁川機場專用出境通道</h2>\n<p>在首爾站完成報到與出境審查後，到樓下搭直達車：<strong>B2</strong> 剪票、<strong>B7</strong> 月台上車。車程 <strong>T1 43 分鐘</strong>、<strong>T2 51 分鐘</strong>，06:10 至 22:50 間每 <strong>30–40 分鐘</strong>一班。</p>\n<p>在仁川機場，已在市區完成出境審查的旅客可走 T1、T2 <strong>3 樓的專用出境通道</strong>，直接進入免稅區。行李已在首爾站以其仁川航班託運。</p>\n<p>直達車票在首爾站地下 2 樓直達車旅客服務中心，以及仁川機場 T1、T2 地下 1 樓交通中心販售。車票的 QR 碼也是都心機場航廈的入場憑證，在入口閘門掃描。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='gwangmyeong'>第二個都心機場航廈：光明站</h2>\n<p>不只有首爾站。<strong>KTX 光明站西側地下 1 樓</strong>也有都心機場航廈，而且有一條首爾站沒有的規則：<strong>搭仁川機場出發班機的任何人都能用</strong>，不需直達車票。當地沒有出境審查，於仁川機場辦理。</p>\n<div class='table-wrap'><table class='data'>\n<caption>首爾站與光明站都心機場航廈比較（2026-12-20 確認）</caption>\n<thead><tr><th scope='col'>項目</th><th scope='col'>首爾站</th><th scope='col'>光明站</th></tr></thead>\n<tbody>\n<tr><td>位置</td><td>空港鐵道 首爾站 地下 2 樓</td><td>KTX 光明站 西側 地下 1 樓</td></tr>\n<tr><td>報到與行李</td><td>05:20–19:00（受理截止 18:50）</td><td>06:30–17:00</td></tr>\n<tr><td>出境審查</td><td>05:30–19:00</td><td>無（於仁川機場辦理）</td></tr>\n<tr><td>使用對象</td><td>只限直達車票旅客</td><td>當天搭仁川機場出發班機的任何人</td></tr>\n<tr><td>截止</td><td>T1 起飛前 3 小時／T2 3 小時 20 分</td><td>T1 起飛前 3 小時／T2 3 小時 20 分</td></tr>\n<tr><td>列車／巴士</td><td>直達車 06:10–22:50，每 30–40 分</td><td>KTX 機場巴士 05:00–20:20，每 20–30 分</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>位置、時間與服務依仁川國際機場都心機場航廈指南與空港鐵道（AREX），2026-12-20 確認。</p>\n<p>光明站接駁車從西側 1 樓 4 號出口出發，05:00–20:20 每 20–30 分鐘一班。反方向，抵達仁川機場的旅客也可搭同一條 KTX 機場巴士到光明站再轉 KTX。洽詢電話 <strong>1599-7788（首爾站）</strong>、<strong>1544-7788（光明站）</strong>。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='limits'>什麼情況不適合使用都心機場航廈</h2>\n<ul>\n<li><strong>你是抵達韓國，不是出發。</strong> 只處理當天從仁川機場出發的班機。</li>\n<li><strong>班機深夜起飛。</strong> 受理截止 18:50，T1 21:50、T2 22:10 之後起飛就沒有都心報到。</li>\n<li><strong>你搭美洲航線</strong>（關島、塞班等）。兩個航廈都排除。</li>\n<li><strong>行李過大或特殊。</strong> 超過 150 公分、寬 45 × 長 90 × 高 60 公分以上或 50 公斤以上，以及需小心處理的運動器材與樂器都不受理。</li>\n<li><strong>只有普通列車票或 T-money。</strong> 都心報到需要直達車票。</li>\n<li><strong>航空公司不在名單上。</strong> 安排早上行程前先確認。</li>\n</ul>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>出發前三個確認</h2>\n<ol>\n<li>確認你的航空公司可在首爾站報到：各航廈名單不同，美洲航線也排除在外。</li>\n<li>從班機時間往回推：T1 起飛前 3 小時、T2 3 小時 20 分，且無論如何要在 18:50 前。</li>\n<li>先買直達車票：QR 碼用來開啟都心機場航廈閘門，票價 13,000 韓元。</li>\n</ol>\n</section>",
+   "keywords": "[\"首爾站 都心機場航廈\", \"首爾站 仁川機場 報到\", \"都心機場航廈 時間\", \"機場鐵路 直達車 報到\", \"光明站 都心機場航廈\"]"
+  },
+  "zh-cn": {
+   "short": "值机 05:20–19:00，须持直达车票",
+   "kicker": "K-TripKit 博客 · 机场·交通",
+   "h1": "首尔站市区机场航站楼：值机 05:20–19:00，T1 起飞前 3 小时截止，须持直达车票",
+   "title": "首尔站市区机场航站楼：值机 05:20–19:00，只限直达车票",
+   "headline": "在首尔站值机：05:20 到 19:00，只限直达车票",
+   "lead": "在首尔站先托运行李、办理值机和出境审查，再乘直达车前往仁川机场。但必须持有直达车票，限当天从仁川机场出发的国际航班，并在柜台时间内到达：值机 05:20–19:00（受理截止 18:50），出境审查 05:30–19:00；第 1 航站楼起飞前 3 小时、第 2 航站楼起飞前 3 小时 20 分截止。",
+   "description": "首尔站市区机场航站楼：值机 05:20–19:00（受理截止 18:50），出境审查 05:30–19:00，T1 起飞前 3 小时、T2 3 小时 20 分截止。只限直达车票旅客；13,000 韩元，T1 43 分、T2 51 分。2026-12-20 确认。",
+   "summary": [
+    "首尔站市区机场航站楼为当天从仁川机场出发的国际航班办理值机、行李托运和出境审查：值机 05:20–19:00（受理截止 18:50），出境审查 05:30–19:00——只限持直达车票的旅客。",
+    "值机在第 1 航站楼起飞前 3 小时、第 2 航站楼起飞前 3 小时 20 分截止：17:00 起飞的航班，T1 须在 14:00 前、T2 须在 13:40 前办完值机。",
+    "直达车 13,000 韩元（6–13 岁 9,500 韩元），到 T1 43 分钟、到 T2 51 分钟；美洲航线（关岛、塞班等）以及超过 150 厘米或 50 公斤的行李不受理。"
+   ],
+   "cover_alt": "黎明时分首尔站地下市区机场航站楼的温暖冬季水彩画：旅客在值机柜台托运行李箱、下层等候的直达车，以及远处仁川上空升起的飞机",
+   "figure_alt": "首尔站到仁川机场列车时间柱状图：直达 T1 43 分、直达 T2 51 分、普通 T1 59 分",
+   "figure_caption": "首尔站到仁川机场的机场铁路行车时间（AREX），2026-12-20 确认。市区机场航站楼值机只限直达车票旅客。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "直达 · T1",
+      "text": "43",
+      "value": 43,
+      "note": "13,000 韩元"
+     },
+     {
+      "label": "直达 · T2",
+      "text": "51",
+      "value": 51,
+      "note": "13,000 韩元",
+      "tone": "accent"
+     },
+     {
+      "label": "普通 · T1",
+      "text": "59",
+      "value": 59,
+      "note": "4,750 韩元"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "可以在首尔站办理仁川机场航班的值机吗？",
+     "可以。限当天从仁川机场出发的国际航班，且须持有直达车票。值机与行李托运时间为 05:20–19:00（受理截止 18:50），出境审查 05:30–19:00，地点在首尔站地下 2 层。"
+    ],
+    [
+     "市区值机在航班起飞前多久截止？",
+     "第 1 航站楼起飞前 3 小时、第 2 航站楼起飞前 3 小时 20 分。17:00 起飞的航班，T1 可值机到 14:00、T2 到 13:40；柜台本身的受理截止是 18:50。"
+    ],
+    [
+     "机场铁路直达车的票价和时间是？",
+     "成人 13,000 韩元、6–13 岁儿童 9,500 韩元；到第 1 航站楼 43 分钟、第 2 航站楼 51 分钟，直达不停靠。"
+    ],
+    [
+     "什么情况不能使用市区机场航站楼？",
+     "T1、T2 都排除美洲航线（关岛、塞班等）；超过 150 厘米或 50 公斤以上的行李、需小心处理的运动器材和乐器不受理，也不能购买机票。出发前请向航空公司确认。"
+    ],
+    [
+     "光明站也有市区机场航站楼吗？",
+     "有。位于 KTX 光明站西侧地下 1 层，值机 06:30–17:00，截止标准同为 3 小时／3 小时 20 分，乘仁川机场出发航班的旅客均可使用；当地没有出境审查，在仁川机场办理。"
+    ]
+   ],
+   "sources": [
+    [
+     "空港铁道（AREX）— 市区机场航站楼使用指南",
+     "https://www.airportrailroad.com/train/express/city/info"
+    ],
+    [
+     "空港铁道（AREX）— 直达车介绍（13,000 韩元・43/51 分钟）",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "仁川国际机场 — 市区机场航站楼使用（首尔站・光明站）",
+     "https://iasc.airport.kr/ap_ko/893/subview.do"
+    ],
+    [
+     "空港铁道（AREX）— 普通列车票价（4,750/5,350 韩元）",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>结论：谁可以在首尔站办理值机</h2>\n<p>市区机场航站楼位于机场铁路<strong>首尔站地下 2 层</strong>。这里为<strong>当天从仁川机场出发的国际航班</strong>办理<strong>值机、行李托运和出境审查</strong>，让抵达机场时已经完成出境审查。</p>\n<p>能不能用取决于三个条件：必须持有<strong>直达车票</strong>（普通列车和 T-money 不适用）、必须<strong>当天</strong>从仁川机场出发、并在柜台时间内到达：<strong>值机 05:20–19:00（受理截止 18:50）</strong>、<strong>出境审查 05:30–19:00</strong>。</p>\n<p>要记住的数字是截止时间：值机在第<strong> 1 航站楼起飞前 3 小时</strong>、第<strong> 2 航站楼起飞前 3 小时 20 分</strong>截止。直达车 <strong>13,000 韩元</strong>，到 <strong>T1 43 分钟</strong>、到 <strong>T2 51 分钟</strong>，直达不停靠。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>时间表：05:20 到 19:00，受理截止 18:50</h2>\n<div class='table-wrap'><table class='data'>\n<caption>首尔站市区机场航站楼 — 时间、列车和票价（2026-12-20 确认）</caption>\n<thead><tr><th scope='col'>项目</th><th scope='col'>内容</th><th scope='col'>备注</th></tr></thead>\n<tbody>\n<tr><td>值机与行李</td><td>05:20–19:00（受理截止 18:50）</td><td>T1 起飞前 3 小时、T2 3 小时 20 分截止</td></tr>\n<tr><td>出境审查</td><td>05:30–19:00</td><td>之后走仁川 3 层专用出境通道</td></tr>\n<tr><td>直达车</td><td>06:10–22:50，每 30–40 分</td><td>B2 检票、B7 站台</td></tr>\n<tr><td>直达车票价</td><td>成人 13,000 韩元／6–13 岁 9,500 韩元</td><td>43 分 T1／51 分 T2</td></tr>\n<tr><td>普通列车</td><td>T1 4,750 韩元／T2 5,350 韩元</td><td>不能使用市区机场航站楼</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>时间、直达车时刻和票价依空港铁道（AREX）与仁川国际机场公告，普通列车票价依 AREX 票价表。2026-12-20 确认。直达车成人原价为 18,500 韩元（T1）、19,100 韩元（T2），适用票价为 13,000 韩元。</p>\n<p>官方例子是使用规则最简单的方法：<strong>17:00 起飞</strong>的航班，首尔站值机时间为 <strong>T1 05:20–14:00</strong>、<strong>T2 05:20–13:40</strong>。</p>\n<p>其他时间就往前倒推。受理截止是 18:50，所以柜台能受理的最后航班是 <strong>T1 21:50 起飞</strong>、<strong>T2 22:10 起飞</strong>。深夜起飞的航班完全不能用市区机场航站楼。</p>\n<p>早上则相反：柜台 <strong>05:20</strong> 就开，但第一班直达车要到 <strong>06:10</strong> 才离开首尔站，提早值机就要在车站等车。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='baggage'>可以托运的，以及会被拒绝的</h2>\n<p>柜台只处理<strong>当天从仁川机场出发的航班</strong>，可值机的航空公司名单也依航站楼而异。两个航站楼都<strong>排除美洲航线（关岛、塞班等）</strong>。</p>\n<p>柜台不受理：<strong>购买机票</strong>、<strong>需小心处理的运动器材</strong>、<strong>乐器</strong>、长度超过 <strong>150 厘米</strong>的行李，以及宽 <strong>45 厘米 × 长 90 厘米 × 高 60 厘米</strong>以上或 <strong>50 公斤</strong>以上的大型行李。</p>\n<p>第 1 航站楼列出美洲航线以外的所有航线，加上 Trinity（TW）运营的联营航班与 Eastar Jet 运营的所有航班。第 2 航站楼列出大韩航空、Jin Air、Air Busan、Air Seoul 运营的联营航班，同样排除美洲航线。包机只在航空公司与空港铁道完成协议时受理。</p>\n<p>比所有规则都优先的一条：<strong>出发前向航空公司确认</strong>。若是联营或包机，墙上的名单并不够。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='after'>值机之后：仁川机场专用出境通道</h2>\n<p>在首尔站完成值机和出境审查后，到楼下乘直达车：<strong>B2</strong> 检票、<strong>B7</strong> 站台上车。车程 <strong>T1 43 分钟</strong>、<strong>T2 51 分钟</strong>，06:10 至 22:50 间每 <strong>30–40 分钟</strong>一班。</p>\n<p>在仁川机场，已在市区完成出境审查的旅客可走 T1、T2 <strong>3 层的专用出境通道</strong>，直接进入免税区。行李已在首尔站按其仁川航班托运。</p>\n<p>直达车票在首尔站地下 2 层直达车旅客服务中心，以及仁川机场 T1、T2 地下 1 层交通中心销售。车票的 QR 码也是市区机场航站楼的入场凭证，在入口闸门扫描。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='gwangmyeong'>第二个市区机场航站楼：光明站</h2>\n<p>不只有首尔站。<strong>KTX 光明站西侧地下 1 层</strong>也有市区机场航站楼，而且有一条首尔站没有的规则：<strong>乘仁川机场出发航班的任何人都能用</strong>，不需直达车票。当地没有出境审查，在仁川机场办理。</p>\n<div class='table-wrap'><table class='data'>\n<caption>首尔站与光明站市区机场航站楼比较（2026-12-20 确认）</caption>\n<thead><tr><th scope='col'>项目</th><th scope='col'>首尔站</th><th scope='col'>光明站</th></tr></thead>\n<tbody>\n<tr><td>位置</td><td>空港铁道 首尔站 地下 2 层</td><td>KTX 光明站 西侧 地下 1 层</td></tr>\n<tr><td>值机与行李</td><td>05:20–19:00（受理截止 18:50）</td><td>06:30–17:00</td></tr>\n<tr><td>出境审查</td><td>05:30–19:00</td><td>无（在仁川机场办理）</td></tr>\n<tr><td>使用对象</td><td>只限直达车票旅客</td><td>当天乘仁川机场出发航班的任何人</td></tr>\n<tr><td>截止</td><td>T1 起飞前 3 小时／T2 3 小时 20 分</td><td>T1 起飞前 3 小时／T2 3 小时 20 分</td></tr>\n<tr><td>列车／巴士</td><td>直达车 06:10–22:50，每 30–40 分</td><td>KTX 机场巴士 05:00–20:20，每 20–30 分</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>位置、时间和服务依仁川国际机场市区机场航站楼指南与空港铁道（AREX），2026-12-20 确认。</p>\n<p>光明站接驳车从西侧 1 层 4 号出口出发，05:00–20:20 每 20–30 分钟一班。反方向，抵达仁川机场的旅客也可乘同一条 KTX 机场巴士到光明站再转 KTX。咨询电话 <strong>1599-7788（首尔站）</strong>、<strong>1544-7788（光明站）</strong>。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='limits'>什么情况不适合使用市区机场航站楼</h2>\n<ul>\n<li><strong>你是抵达韩国，不是出发。</strong> 只处理当天从仁川机场出发的航班。</li>\n<li><strong>航班深夜起飞。</strong> 受理截止 18:50，T1 21:50、T2 22:10 之后起飞就没有市区值机。</li>\n<li><strong>你乘美洲航线</strong>（关岛、塞班等）。两个航站楼都排除。</li>\n<li><strong>行李过大或特殊。</strong> 超过 150 厘米、宽 45 × 长 90 × 高 60 厘米以上或 50 公斤以上，以及需小心处理的运动器材和乐器都不受理。</li>\n<li><strong>只有普通列车票或 T-money。</strong> 市区值机需要直达车票。</li>\n<li><strong>航空公司不在名单上。</strong> 安排早上行程前先确认。</li>\n</ul>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>出发前三个确认</h2>\n<ol>\n<li>确认你的航空公司可在首尔站值机：各航站楼名单不同，美洲航线也排除在外。</li>\n<li>从航班时间往前倒推：T1 起飞前 3 小时、T2 3 小时 20 分，且无论如何要在 18:50 前。</li>\n<li>先买直达车票：QR 码用来开启市区机场航站楼闸门，票价 13,000 韩元。</li>\n</ol>\n</section>",
+   "keywords": "[\"首尔站 市区机场航站楼\", \"首尔站 仁川机场 值机\", \"市区机场航站楼 时间\", \"机场铁路 直达车 值机\", \"光明站 市区机场航站楼\"]"
+  },
+  "ko": {
+   "short": "탑승수속 05:20~19:00, 직통열차 승차권만",
+   "kicker": "K-TripKit 블로그 · 교통·공항",
+   "h1": "서울역 도심공항터미널: 탑승수속 05:20~19:00, T1은 3시간 전 마감, 직통열차 승차권만",
+   "title": "서울역 도심공항터미널: 탑승수속 05:20~19:00, 직통열차 승차권만",
+   "headline": "서울역에서 탑승수속: 05:20~19:00, 직통열차 승차권으로만",
+   "lead": "서울역에서 짐을 맡기고 탑승수속과 출국심사를 마친 뒤 인천공항까지 직통열차로 갈 수 있습니다. 단, 직통열차 승차권이 있어야 하고, 출국 당일이어야 하며, 창구 운영 시간 안에 도착해야 합니다. 탑승수속 05:20~19:00(접수 마감 18:50), 출국심사 05:30~19:00이고, 제1터미널 출발은 3시간 전, 제2터미널 출발은 3시간 20분 전에 마감합니다.",
+   "description": "서울역 도심공항터미널: 탑승수속 05:20~19:00(접수 마감 18:50), 출국심사 05:30~19:00, T1 3시간 전·T2 3시간 20분 전 마감. 직통열차 승차권 고객만, 13,000원, T1 43분·T2 51분. 2026-12-20 확인.",
+   "summary": [
+    "서울역 도심공항터미널은 당일 인천공항 출발 국제선에 한해 05:20~19:00(접수 마감 18:50) 탑승수속과 수하물 위탁을, 05:30~19:00 출국심사를 처리한다. 직통열차 승차권 고객만 이용할 수 있다.",
+    "탑승수속은 제1터미널 출발 3시간 전, 제2터미널 출발 3시간 20분 전에 마감한다. 17:00 출발편은 T1이면 14:00까지, T2면 13:40까지 수속을 마쳐야 한다.",
+    "직통열차는 13,000원(만 6~13세 9,500원), T1까지 43분·T2까지 51분이다. 미주 노선(괌·사이판 등)과 150cm 초과 또는 50kg 이상 수하물은 맡길 수 없다."
+   ],
+   "cover_alt": "새벽 서울역 지하 도심공항터미널의 따뜻한 겨울 수채화: 탑승수속 카운터에 캐리어를 맡기는 여행자, 아래층에서 기다리는 직통열차, 멀리 인천 하늘로 오르는 비행기",
+   "figure_alt": "서울역에서 인천공항까지 열차 소요 시간 막대 차트: 직통 T1 43분, 직통 T2 51분, 일반 T1 59분",
+   "figure_caption": "서울역에서 인천공항까지 공항철도 열차 소요 시간(AREX), 2026-12-20 확인. 도심공항터미널 탑승수속은 직통열차 승차권 고객만 이용할 수 있다.",
+   "figure": {
+    "unit": "분",
+    "bars": [
+     {
+      "label": "직통 · T1",
+      "text": "43",
+      "value": 43,
+      "note": "13,000원"
+     },
+     {
+      "label": "직통 · T2",
+      "text": "51",
+      "value": 51,
+      "note": "13,000원",
+      "tone": "accent"
+     },
+     {
+      "label": "일반 · T1",
+      "text": "59",
+      "value": 59,
+      "note": "4,750원"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "서울역에서 인천공항 항공편 탑승수속을 할 수 있나요?",
+     "네. 당일 인천공항 출발 국제선에 한해 직통열차 승차권이 있으면 가능합니다. 탑승수속·수하물 위탁은 05:20~19:00(접수 마감 18:50), 출국심사는 05:30~19:00이며 장소는 서울역 지하 2층입니다."
+    ],
+    [
+     "탑승수속은 출발 몇 시간 전에 마감하나요?",
+     "제1터미널 출발은 3시간 전, 제2터미널 출발은 3시간 20분 전에 마감합니다. 17:00 출발편은 T1이면 14:00까지, T2면 13:40까지이며, 창구 자체의 접수 마감은 18:50입니다."
+    ],
+    [
+     "공항철도 직통열차 요금과 소요 시간은?",
+     "어른 13,000원, 만 6~13세 어린이 9,500원이고 제1터미널까지 43분, 제2터미널까지 51분, 무정차입니다."
+    ],
+    [
+     "도심공항터미널을 이용할 수 없는 경우는?",
+     "T1·T2 모두 미주 노선(괌·사이판 등)이 제외되고, 길이 150cm 초과 또는 50kg 이상 수하물, 취급주의 스포츠 장비와 악기류는 맡길 수 없습니다. 항공권 구매도 안 됩니다. 방문 전 항공사에 확인하세요."
+    ],
+    [
+     "광명역에도 도심공항터미널이 있나요?",
+     "네. KTX 광명역 서편 지하 1층에 있으며 탑승수속은 06:30~17:00, 마감 기준은 같은 3시간/3시간 20분입니다. 인천공항 출발 항공편이면 누구나 이용할 수 있고, 출국심사는 없으며 인천공항에서 합니다."
+    ]
+   ],
+   "sources": [
+    [
+     "공항철도(AREX) — 도심공항터미널 이용안내",
+     "https://www.airportrailroad.com/train/express/city/info"
+    ],
+    [
+     "공항철도(AREX) — 직통열차 소개(13,000원·43분/51분)",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "인천국제공항 — 도심공항터미널 이용(서울역·광명역)",
+     "https://iasc.airport.kr/ap_ko/893/subview.do"
+    ],
+    [
+     "공항철도(AREX) — 일반열차 운임(4,750원/5,350원)",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>결론: 서울역에서 탑승수속을 할 수 있는 사람</h2>\n<p>도심공항터미널은 공항철도 <strong>서울역 지하 2층</strong>에 있습니다. <strong>당일 인천공항 출발 국제선</strong>을 대상으로 <strong>탑승수속, 수하물 위탁, 출국심사</strong>를 처리하므로, 공항에는 출국심사까지 마친 승객으로 도착합니다.</p>\n<p>이용 가능 여부를 정하는 조건은 세 가지입니다. <strong>직통열차 승차권</strong>이 있어야 하고(일반열차와 T-money는 해당 없음), <strong>그날</strong> 인천공항에서 출발해야 하며, 창구 운영 시간 안에 도착해야 합니다. <strong>탑승수속 05:20~19:00(접수 마감 18:50)</strong>, <strong>출국심사 05:30~19:00</strong>입니다.</p>\n<p>기억할 숫자는 마감 시각입니다. 탑승수속은 <strong>제1터미널 출발 3시간 전</strong>, <strong>제2터미널 출발 3시간 20분 전</strong>에 마감합니다. 직통열차는 <strong>13,000원</strong>이고 <strong>T1까지 43분</strong>, <strong>T2까지 51분</strong> 무정차로 갑니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='clock'>시간표: 05:20~19:00, 접수 마감 18:50</h2>\n<div class='table-wrap'><table class='data'>\n<caption>서울역 도심공항터미널 — 운영 시간·열차·요금(2026-12-20 확인)</caption>\n<thead><tr><th scope='col'>항목</th><th scope='col'>내용</th><th scope='col'>비고</th></tr></thead>\n<tbody>\n<tr><td>탑승수속·수하물</td><td>05:20~19:00(접수 마감 18:50)</td><td>T1 3시간 전·T2 3시간 20분 전 마감</td></tr>\n<tr><td>출국심사</td><td>05:30~19:00</td><td>이후 인천 3층 전용 출국통로</td></tr>\n<tr><td>직통열차</td><td>06:10~22:50, 30~40분 간격</td><td>B2 개표, B7 승강장</td></tr>\n<tr><td>직통열차 요금</td><td>어른 13,000원 / 만 6~13세 9,500원</td><td>43분 T1 / 51분 T2</td></tr>\n<tr><td>일반열차</td><td>T1 4,750원 / T2 5,350원</td><td>도심공항터미널 이용 불가</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>운영 시간과 직통열차 시각·요금은 공항철도(AREX)와 인천국제공항 안내, 일반열차 운임은 AREX 운임표 기준. 2026-12-20 확인. 직통열차 어른 정상운임은 18,500원(T1)·19,100원(T2)이고 적용 운임이 13,000원입니다.</p>\n<p>공식 예시가 규칙을 쓰는 가장 쉬운 방법입니다. <strong>17:00 출발편</strong>이면 서울역 탑승수속은 <strong>T1 05:20~14:00</strong>, <strong>T2 05:20~13:40</strong>입니다.</p>\n<p>다른 시각은 거꾸로 세면 됩니다. 접수 마감이 18:50이므로 창구가 받을 수 있는 마지막 항공편은 <strong>T1 21:50 출발</strong>, <strong>T2 22:10 출발</strong>입니다. 늦은 밤 출발편은 도심공항터미널을 전혀 쓸 수 없습니다.</p>\n<p>아침에는 반대입니다. 창구는 <strong>05:20</strong>에 열지만 첫 직통열차는 <strong>06:10</strong>에야 서울역을 떠납니다. 일찍 수속을 마치면 역에서 기다렸다가 타게 됩니다.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='baggage'>맡길 수 있는 것 — 그리고 거절되는 것</h2>\n<p>창구는 <strong>당일 인천공항 출발편만</strong> 처리하고, 탑승수속 가능 항공사 목록은 터미널마다 다릅니다. 두 터미널 모두 <strong>미주 노선(괌·사이판 등)은 제외</strong>됩니다.</p>\n<p>창구에서 받지 않는 것: <strong>항공권 구매</strong>, <strong>취급주의가 필요한 스포츠 장비</strong>, <strong>악기류</strong>, 길이 <strong>150cm 초과</strong> 수하물, 그리고 <strong>가로 45cm × 세로 90cm × 높이 60cm</strong> 이상이거나 <strong>50kg</strong> 이상인 대형 수하물.</p>\n<p>제1터미널은 미주 노선을 뺀 모든 노선에 더해 트리니티(TW) 운항 공동운항편, 이스타항공 운항 모든 노선을 안내합니다. 제2터미널은 대한항공·진에어·에어부산·에어서울 운항 공동운항편을 안내하며, 여기서도 미주 노선은 제외됩니다. 전세기는 공항철도와 협의가 끝난 건만 처리합니다.</p>\n<p>다른 모든 규칙보다 먼저 볼 것: <strong>방문 전에 항공사에 확인</strong>하세요. 공동운항편이나 전세기라면 벽에 붙은 목록만으로는 부족합니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='after'>수속 후: 인천공항 전용 출국통로</h2>\n<p>서울역에서 탑승수속과 출국심사를 마치면 아래층에서 직통열차를 탑니다. <strong>B2</strong>에서 개표하고 <strong>B7</strong> 승강장에서 타며, <strong>T1까지 43분</strong>, <strong>T2까지 51분</strong>, 06:10~22:50 사이 <strong>30~40분 간격</strong>으로 운행합니다.</p>\n<p>인천공항에서는 도심에서 출국심사를 마친 승객이 T1·T2 <strong>3층의 전용 출국통로</strong>로 면세구역에 바로 들어갑니다. 수하물은 서울역에서 인천공항 항공편으로 위탁 처리됩니다.</p>\n<p>직통열차 승차권은 서울역 지하 2층 직통열차 고객안내센터와 인천공항 T1·T2 지하 1층 교통센터에서 팝니다. 승차권 QR코드가 도심공항터미널 출입 게이트를 엽니다.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='gwangmyeong'>두 번째 도심공항터미널: 광명역</h2>\n<p>서울역만 있는 것이 아닙니다. <strong>KTX 광명역 서편 지하 1층</strong>에 도심공항터미널이 있고, 서울역과 다른 규칙이 하나 있습니다. <strong>인천공항에서 출발하는 항공편이면 누구나</strong> 이용할 수 있습니다(직통열차 승차권 불필요). 출국심사는 여기서 하지 않고 인천공항에서 합니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>서울역·광명역 도심공항터미널 비교(2026-12-20 확인)</caption>\n<thead><tr><th scope='col'>항목</th><th scope='col'>서울역</th><th scope='col'>광명역</th></tr></thead>\n<tbody>\n<tr><td>위치</td><td>공항철도 서울역 지하 2층</td><td>KTX 광명역 서편 지하 1층</td></tr>\n<tr><td>탑승수속·수하물</td><td>05:20~19:00(접수 마감 18:50)</td><td>06:30~17:00</td></tr>\n<tr><td>출국심사</td><td>05:30~19:00</td><td>없음(인천공항에서 시행)</td></tr>\n<tr><td>이용 대상</td><td>직통열차 승차권 고객만</td><td>당일 인천공항 출발 항공편 이용객 누구나</td></tr>\n<tr><td>마감 기준</td><td>T1 3시간 전 / T2 3시간 20분 전</td><td>T1 3시간 전 / T2 3시간 20분 전</td></tr>\n<tr><td>열차·버스</td><td>직통열차 06:10~22:50, 30~40분 간격</td><td>KTX-공항버스 05:00~20:20, 20~30분 간격</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>위치·운영 시간·서비스는 인천국제공항 도심공항터미널 안내와 공항철도(AREX) 기준, 2026-12-20 확인.</p>\n<p>광명역 리무진은 서편 1층 4번 출구에서 05:00~20:20, 20~30분 간격으로 다닙니다. 반대 방향으로 인천공항에 도착한 승객도 같은 KTX-공항버스로 광명역까지 간 뒤 KTX로 갈아탈 수 있습니다. 문의는 <strong>서울역 1599-7788</strong>, <strong>광명역 1544-7788</strong>입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='limits'>도심공항터미널이 맞지 않는 경우</h2>\n<ul>\n<li><strong>한국에 도착하는 날</strong>입니다. 당일 인천공항 출발편만 처리합니다.</li>\n<li><strong>항공편이 늦은 밤에 출발</strong>합니다. 접수 마감이 18:50이므로 T1 21:50, T2 22:10 이후 출발편은 도심 탑승수속이 없습니다.</li>\n<li><strong>미주 노선</strong>(괌·사이판 등)을 탑니다. 두 터미널 모두 제외합니다.</li>\n<li><strong>짐이 너무 크거나 특수</strong>합니다. 길이 150cm 초과, 가로 45×세로 90×높이 60cm 또는 50kg 이상, 취급주의 스포츠 장비와 악기류는 받지 않습니다.</li>\n<li><strong>일반열차 승차권이나 T-money만</strong> 있습니다. 도심 탑승수속은 직통열차 승차권이 필요합니다.</li>\n<li><strong>항공사가 목록에 없습니다.</strong> 아침 일정을 짜기 전에 확인하세요.</li>\n</ul>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>가기 전 세 가지 확인</h2>\n<ol>\n<li>내 항공사가 서울역에서 탑승수속을 하는지 확인하세요. 터미널별 목록이 다르고 미주 노선은 제외됩니다.</li>\n<li>항공편 시각에서 거꾸로 세세요. T1은 3시간 전, T2는 3시간 20분 전 마감이고 어느 경우든 18:50 전이어야 합니다.</li>\n<li>직통열차 승차권을 먼저 사세요. QR코드가 도심공항터미널 게이트를 열고 요금은 13,000원입니다.</li>\n</ol>\n</section>",
+   "keywords": "[\"서울역 도심공항터미널\", \"서울역 공항 탑승수속\", \"도심공항터미널 이용시간\", \"공항철도 직통열차 수속\", \"광명역 도심공항터미널\"]"
+  }
+ }
+}

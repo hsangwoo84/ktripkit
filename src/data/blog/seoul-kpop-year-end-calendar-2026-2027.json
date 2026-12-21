@@ -1,0 +1,727 @@
+{
+ "slug": "seoul-kpop-year-end-calendar-2026-2027",
+ "category": "kpop",
+ "publish": "2026-12-21",
+ "updated": "2026-12-21",
+ "order": 102,
+ "cta": [
+  "concert-venues",
+  "ticketing-clock"
+ ],
+ "langs": {
+  "en": {
+   "short": "11 shows, 29 nights, 24 Dec – 24 Jan",
+   "kicker": "K-TripKit Blog · K-pop & shows",
+   "h1": "Seoul K-pop year-end calendar: 11 shows over 29 nights, 24 December to 24 January",
+   "title": "Seoul K-pop year-end calendar: 11 shows, 29 nights, venue by venue",
+   "headline": "Year-end and New Year shows: 29 nights in five venues",
+   "lead": "Between 24 December and 24 January the K-pop calendar lists 11 shows over 29 nights in five Seoul-area venues: KSPO DOME (8 nights), Gocheok Sky Dome (8), Inspire Arena (7), Olympic Hall (3) and Jamsil Students' Gymnasium (3). The last train decides the end of each night — and on Christmas Day (25 December) and New Year's Day (1 January) the weekend timetable applies.",
+   "description": "Seoul K-pop calendar 24 Dec–24 Jan: 11 shows, 29 nights — KSPO 8, Gocheok 8, Inspire 7, Olympic Hall 3, Jamsil 3. Last trains: KSPO 00:38 weekday, 23:49 weekend; Gocheok 23:07–00:27, 23:10–00:19. Checked 14 Dec 2026.",
+   "summary": [
+    "From 24 December to 24 January the calendar lists 11 shows over 29 nights: KSPO DOME 8 nights, Gocheok Sky Dome 8, Inspire Arena 7, Olympic Hall 3 and Jamsil Students' Gymnasium 3.",
+    "Christmas Day and New Year's Day fall on weekdays but use the weekend timetable: KSPO DOME's last train is 23:49 instead of 00:38, and Gocheok's is 23:10–00:19 instead of 23:07–00:27.",
+    "Inspire Arena ends with the 23:30 shuttle to Terminal 2 and the 23:32 airport train to Seoul; at Gocheok, express trains skip Guil Station and walking 15 minutes to Gaebong often beats the queue."
+   ],
+   "keywords": [
+    "seoul kpop concert december 2026",
+    "seoul concerts january 2027",
+    "kspo dome last train",
+    "gocheok sky dome last train",
+    "inspire arena shuttle"
+   ],
+   "cover_alt": "A warm winter watercolor of a Seoul concert night: a lit dome arena, a line of fans in padded coats, a last subway train and snow falling over the city",
+   "figure_alt": "Bar chart of show nights by venue from 24 December to 24 January: KSPO DOME 8, Gocheok Sky Dome 8, Inspire Arena 7, Olympic Hall 3, Jamsil Students' Gymnasium 3",
+   "figure_caption": "Show nights per venue between 24 Dec 2026 and 24 Jan 2027, from the site's K-pop stage calendar, checked 14 Dec 2026 (sum 29 nights).",
+   "figure": {
+    "unit": "nights",
+    "bars": [
+     {
+      "label": "KSPO DOME",
+      "text": "8",
+      "value": 8,
+      "note": "Line 5·9"
+     },
+     {
+      "label": "Gocheok",
+      "text": "8",
+      "value": 8,
+      "note": "Line 1"
+     },
+     {
+      "label": "Inspire Arena",
+      "text": "7",
+      "value": 7,
+      "note": "AREX shuttle",
+      "tone": "accent"
+     },
+     {
+      "label": "Olympic Hall",
+      "text": "3",
+      "value": 3,
+      "note": "Olympic Park"
+     },
+     {
+      "label": "Jamsil Students'",
+      "text": "3",
+      "value": 3,
+      "note": "Jamsil"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Which K-pop shows are in Seoul over New Year?",
+     "29 nights across 11 shows: THE BOYZ and J.Y. Park from 24 December, Sung Si-kyung, NELL and Stray Kids over 31 December–3 January, HANRORO on 2–3 January, Fujii Kaze on 9 January, NCT WISH on 15–16 January, Kenshi Yonezu on 14, 16 and 17 January, SUPER JUNIOR-D&E on 9–10 January and PLAVE on 22–24 January."
+    ],
+    [
+     "What time is the last train after a show at KSPO DOME?",
+     "00:38 on a weekday and 23:49 on Saturday, Sunday or a holiday — Line 5 toward Wangsimni, from Olympic Park Station Exit 3 (10 minutes on foot)."
+    ],
+    [
+     "Does the weekend timetable apply on Christmas Day and New Year's Day?",
+     "Yes. The venue table treats holidays like weekends, so on 25 December and 1 January the last trains are the weekend ones."
+    ],
+    [
+     "How do I get back from Inspire Arena at night?",
+     "The free arena shuttle goes to Terminal 2 only and the last one is 23:30; the last Seoul-bound airport train from T2 is 23:32. A taxi to Seoul is about 70,000–90,000 won and 60–80 minutes."
+    ],
+    [
+     "What is the last train from Gocheok Sky Dome?",
+     "Weekdays 23:07–00:27 and weekends 23:10–00:19, from Guil Station (Line 1) Exit 2, a 3-minute walk. Express trains skip Guil, and walking 15 minutes to Gaebong often beats the queue."
+    ]
+   ],
+   "sources": [
+    [
+     "KSPO DOME · Olympic Park calendar",
+     "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoList?mid=a20301010100"
+    ],
+    [
+     "KOPIS concert listing · Gocheok Sky Dome",
+     "https://nuggets.kr/venues/%EA%B3%A0%EC%B2%99%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%8F%94"
+    ],
+    [
+     "Inspire Arena — performances (HANRORO, Kenshi Yonezu)",
+     "https://www.inspireresorts.com/ko/entertainment/performance"
+    ],
+    [
+     "KOPIS listing · Jamsil Students' Gymnasium",
+     "https://nuggets.kr/venues/%EC%9E%A0%EC%8B%A4%ED%95%99%EC%83%9D%EC%B2%B4%EC%9C%A1%EA%B4%80%20(%EB%B3%B8%EA%B4%80)"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer: 11 shows, 29 nights, five venues</h2>\n<p>From <strong>24 December 2026 to 24 January 2027</strong> the K-pop calendar lists <strong>11 shows over 29 nights</strong> in five Seoul-area venues: KSPO DOME (8 nights), Gocheok Sky Dome (8), Inspire Arena (7), Olympic Hall (3) and Jamsil Students' Gymnasium (3).</p>\n<p>What shapes a night is the last train: KSPO DOME ends at <strong>00:38</strong> on a weekday but <strong>23:49</strong> on Saturday, Sunday or a <strong>holiday</strong> — and that includes Christmas Day (25 December) and New Year's Day (1 January).</p>\n<p>Inspire Arena ends earlier: the free shuttle to Terminal 2 runs last at 23:30 and the last Seoul-bound airport train from T2 is 23:32.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='calendar'>The calendar, venue by venue</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Upcoming shows in the K-TripKit K-pop stage calendar, 24 Dec 2026 – 24 Jan 2027 (checked 14 Dec 2026; times KST)</caption>\n<thead><tr><th scope='col'>Artist</th><th scope='col'>Show</th><th scope='col'>Venue</th><th scope='col'>Dates and times</th></tr></thead>\n<tbody>\n<tr><td>THE BOYZ</td><td>ZENERATION III</td><td>KSPO DOME</td><td>24 Dec 19:30 · 25 Dec 18:00 · 26 Dec 17:00 · 27 Dec 16:00</td></tr>\n<tr><td>J.Y. Park</td><td>WET</td><td>Olympic Hall</td><td>24 Dec 20:00 · 25 Dec 17:00 · 26 Dec 18:00</td></tr>\n<tr><td>Sung Si-kyung</td><td>Year-end concert</td><td>KSPO DOME</td><td>31 Dec 21:00 · 1 Jan 19:00 · 2 Jan 18:00 · 3 Jan 18:00</td></tr>\n<tr><td>NELL</td><td>Goodbye, Hello in NELL'S ROOM</td><td>Jamsil Students' Gymnasium</td><td>31 Dec 19:30 · 1 Jan 18:00 · 2 Jan 18:00</td></tr>\n<tr><td>Stray Kids</td><td>RUN IT SEOUL SPECIAL</td><td>Gocheok Sky Dome</td><td>1 Jan 18:00 · 2 Jan 17:00</td></tr>\n<tr><td>HANRORO</td><td>Question Mark</td><td>Inspire Arena</td><td>2 Jan 18:00 · 3 Jan 17:00</td></tr>\n<tr><td>Fujii Kaze</td><td>Prema World Tour</td><td>Gocheok Sky Dome</td><td>9 Jan (time tba)</td></tr>\n<tr><td>SUPER JUNIOR-D&amp;E</td><td>D&amp;ESTIVAL: The 15/15</td><td>Inspire Arena</td><td>9 Jan · 10 Jan (time tba)</td></tr>\n<tr><td>Kenshi Yonezu</td><td>GHOST World Tour</td><td>Inspire Arena</td><td>14 Jan 19:30 · 16 Jan 19:00 · 17 Jan 19:00</td></tr>\n<tr><td>NCT WISH</td><td>INTO THE WISH</td><td>Gocheok Sky Dome</td><td>15 Jan 18:00 · 16 Jan 17:00</td></tr>\n<tr><td>PLAVE</td><td>KEEP IT MANIC · Encore</td><td>Gocheok Sky Dome</td><td>22–24 Jan (time tba)</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Dates and times from each venue's own calendar (KSPO DOME/Olympic Park, KOPIS, Inspire Arena), checked 14 Dec 2026. \"tba\" means the venue had published the dates but not the start time. Confirm with the venue before booking.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='venue-nights'>Show nights by venue</h2>\n{{FIGURE}}\n<p>KSPO DOME and Gocheok Sky Dome split the calendar evenly at 8 nights each; Inspire Arena follows with 7. Jamsil Students' Gymnasium is a separate building from Jamsil Indoor Stadium, which has been closed since 21 September 2026 — none of these 29 nights is there.</p>\n<p>The two listed prices are both at Inspire Arena: HANRORO (2–3 January) at <strong>132,000–143,000 won</strong> and Kenshi Yonezu (14, 16, 17 January) at <strong>143,000–172,000 won</strong>, both sold through NOL.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last-trains'>Last trains after the show</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Last trains and routes by venue (checked 8 Dec 2026)</caption>\n<thead><tr><th scope='col'>Venue</th><th scope='col'>Station and walk</th><th scope='col'>Weekday last</th><th scope='col'>Sat/Sun/holiday last</th><th scope='col'>Myeongdong / Hongdae / Gangnam</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME</td><td>Olympic Park Stn (Line 5 &amp; 9), Exit 3 · 10 min</td><td>00:38</td><td>23:49</td><td>50 / 50 / 40 min (2 / 1 / 1 transfers)</td></tr>\n<tr><td>Gocheok Sky Dome</td><td>Guil Stn (Line 1), Exit 2 · 3 min</td><td>23:07–00:27</td><td>23:10–00:19</td><td>45 / 35 / 45 min (1 transfer)</td></tr>\n<tr><td>Inspire Arena</td><td>AREX Cargo Terminal Stn → free shuttle · 0 min</td><td>23:30 shuttle</td><td>23:30 shuttle</td><td>90 / 55 / 90 min (1 transfer)</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Timetable values from the K-TripKit venue table, checked 8 Dec 2026. Weekend values apply on Saturday, Sunday and holidays. KSPO DOME's weekend last train is about 49 minutes earlier than its weekday one; the Inspire shuttle goes to Terminal 2 only, where the last Seoul-bound AREX train is 23:32.</p>\n<p>At Gocheok the express trains skip Guil Station, so check the stopping train; walking 15 minutes to Gaebong often beats the queue at the taxi rank. At KSPO DOME the walk is 10 minutes to Olympic Park Station Exit 3 on Line 5.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='holidays'>The two dates that catch people out: 25 December and 1 January</h2>\n<p>Both fall on a Friday, but the venue timetable counts holidays as weekends. On those nights KSPO DOME's last train is <strong>23:49</strong> instead of 00:38, and Gocheok's is <strong>23:10–00:19</strong> instead of 23:07–00:27 — about 49 minutes earlier at KSPO.</p>\n<p>The 31 December shows use the weekday timetable: Sung Si-kyung starts at 21:00 at KSPO DOME with the 00:38 train after it, and NELL at 19:30 at Jamsil Students' Gymnasium. If a show runs past the last train, the fallback is a taxi: from Inspire Arena to Seoul it is 70,000–90,000 won and 60–80 minutes.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='tickets'>Tickets and times to confirm</h2>\n<p>Four dates still show \"tba\" for the start time: Fujii Kaze on 9 January, SUPER JUNIOR-D&amp;E on 9–10 January and PLAVE on 22–24 January. Re-check the venue page before planning the evening around the last train.</p>\n<p>For the other shows the calendar lists only dates and times; prices are published per show by the ticketing page, not here. The winter shows are indoors, and the wait on the platform after a sold-out dome is part of the timetable.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>Four checks before a winter show night</h2>\n<ol>\n<li>Confirm the date and start time on the venue's own calendar — the listing here was checked 14 December 2026.</li>\n<li>Check whether the night is a weekday or a holiday: 25 December and 1 January run the weekend timetable.</li>\n<li>Count backwards from the venue's last train: KSPO DOME 00:38 weekday / 23:49 weekend, Gocheok 23:07–00:27 / 23:10–00:19, Inspire 23:30 shuttle to T2 and the 23:32 train.</li>\n<li>Book before you travel: global sales for these shows run on the venue or ticketing page, and year-end nights sell out first.</li>\n</ol>\n</section>"
+  },
+  "es": {
+   "short": "11 conciertos, 29 noches, 24 dic – 24 ene",
+   "kicker": "Blog de K-TripKit · K-pop y espectáculos",
+   "h1": "Calendario K-pop de fin de año en Seúl: 11 conciertos en 29 noches, del 24 de diciembre al 24 de enero",
+   "title": "Calendario K-pop de fin de año en Seúl: 11 conciertos, 29 noches",
+   "headline": "Conciertos de fin de año y Año Nuevo: 29 noches en cinco recintos",
+   "lead": "Del 24 de diciembre al 24 de enero el calendario K-pop reúne 11 conciertos en 29 noches en cinco recintos de Seúl: KSPO DOME (8 noches), Gocheok Sky Dome (8), Inspire Arena (7), Olympic Hall (3) y Jamsil Students' Gymnasium (3). El último tren decide el final de cada noche, y el día de Navidad (25 de diciembre) y el día de Año Nuevo (1 de enero) rige el horario de fin de semana.",
+   "description": "Calendario K-pop Seúl 24 dic–24 ene: 11 conciertos, 29 noches — KSPO 8, Gocheok 8, Inspire 7, Olympic Hall 3, Jamsil 3. Trenes: KSPO 00:38 laborable, 23:49 finde; Gocheok 23:07–00:27, 23:10–00:19. Revisado 14 dic 2026.",
+   "summary": [
+    "Del 24 de diciembre al 24 de enero el calendario reúne 11 conciertos en 29 noches: KSPO DOME 8 noches, Gocheok Sky Dome 8, Inspire Arena 7, Olympic Hall 3 y Jamsil Students' Gymnasium 3.",
+    "Navidad y Año Nuevo caen en día laborable pero usan el horario de fin de semana: el último tren de KSPO DOME es 23:49 en vez de 00:38, y el de Gocheok 23:10–00:19 en vez de 23:07–00:27.",
+    "Inspire Arena termina con el autobús lanzadera de 23:30 a la Terminal 2 y el tren de 23:32 a Seúl; en Gocheok los expresos no paran en Guil y caminar 15 minutos a Gaebong suele ganarle a la cola."
+   ],
+   "keywords": [
+    "conciertos kpop seúl diciembre 2026",
+    "conciertos seúl enero 2027",
+    "último tren kspo dome",
+    "último tren gocheok",
+    "lanzadera inspire arena"
+   ],
+   "cover_alt": "Ilustración acuarela invernal de una noche de concierto en Seúl: un estadio cubierto iluminado, una fila de fans con abrigos, el último tren de metro y nieve cayendo sobre la ciudad",
+   "figure_alt": "Gráfico de barras de noches de concierto por recinto del 24 de diciembre al 24 de enero: KSPO DOME 8, Gocheok Sky Dome 8, Inspire Arena 7, Olympic Hall 3, Jamsil Students' Gymnasium 3",
+   "figure_caption": "Noches de concierto por recinto entre el 24 dic 2026 y el 24 ene 2027, según el calendario K-pop del sitio, revisado el 14 dic 2026 (suma 29 noches).",
+   "figure": {
+    "unit": "noches",
+    "bars": [
+     {
+      "label": "KSPO DOME",
+      "text": "8",
+      "value": 8,
+      "note": "línea 5·9"
+     },
+     {
+      "label": "Gocheok",
+      "text": "8",
+      "value": 8,
+      "note": "línea 1"
+     },
+     {
+      "label": "Inspire Arena",
+      "text": "7",
+      "value": 7,
+      "note": "lanzadera AREX",
+      "tone": "accent"
+     },
+     {
+      "label": "Olympic Hall",
+      "text": "3",
+      "value": 3,
+      "note": "Olympic Park"
+     },
+     {
+      "label": "Jamsil Students'",
+      "text": "3",
+      "value": 3,
+      "note": "Jamsil"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "¿Qué conciertos K-pop hay en Seúl en fin de año?",
+     "29 noches en 11 conciertos: THE BOYZ y J.Y. Park desde el 24 de diciembre, Sung Si-kyung, NELL y Stray Kids del 31 de diciembre al 3 de enero, HANRORO el 2–3 de enero, Fujii Kaze el 9 de enero, NCT WISH el 15–16 de enero, Kenshi Yonezu el 14, 16 y 17 de enero, SUPER JUNIOR-D&E el 9–10 de enero y PLAVE el 22–24 de enero."
+    ],
+    [
+     "¿A qué hora es el último tren tras un concierto en KSPO DOME?",
+     "00:38 en día laborable y 23:49 en sábado, domingo o festivo, línea 5 hacia Wangsimni, desde la salida 3 de Olympic Park (10 minutos a pie)."
+    ],
+    [
+     "¿Rige el horario de fin de semana en Navidad y Año Nuevo?",
+     "Sí. La tabla de recintos trata los festivos como fin de semana, así que el 25 de diciembre y el 1 de enero los últimos trenes son los del fin de semana."
+    ],
+    [
+     "¿Cómo se vuelve de Inspire Arena de noche?",
+     "La lanzadera gratuita va solo a la Terminal 2 y la última sale a las 23:30; el último tren del aeropuerto hacia Seúl desde T2 es 23:32. Un taxi a Seúl cuesta unos 70.000–90.000 wones y 60–80 minutos."
+    ],
+    [
+     "¿Cuál es el último tren desde Gocheok Sky Dome?",
+     "Laborables 23:07–00:27 y fines de semana 23:10–00:19, desde la salida 2 de Guil (línea 1), a 3 minutos a pie. Los expresos no paran en Guil y caminar 15 minutos a Gaebong suele ganarle a la cola."
+    ]
+   ],
+   "sources": [
+    [
+     "KSPO DOME · calendario de Olympic Park",
+     "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoList?mid=a20301010100"
+    ],
+    [
+     "Listado de conciertos KOPIS · Gocheok Sky Dome",
+     "https://nuggets.kr/venues/%EA%B3%A0%EC%B2%99%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%8F%94"
+    ],
+    [
+     "Inspire Arena — conciertos (HANRORO, Kenshi Yonezu)",
+     "https://www.inspireresorts.com/ko/entertainment/performance"
+    ],
+    [
+     "Listado KOPIS · Jamsil Students' Gymnasium",
+     "https://nuggets.kr/venues/%EC%9E%A0%EC%8B%A4%ED%95%99%EC%83%9D%EC%B2%B4%EC%9C%A1%EA%B4%80%20(%EB%B3%B8%EA%B4%80)"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>La respuesta corta: 11 conciertos, 29 noches, cinco recintos</h2>\n<p>Del <strong>24 de diciembre de 2026 al 24 de enero de 2027</strong> el calendario K-pop reúne <strong>11 conciertos en 29 noches</strong> en cinco recintos de Seúl: KSPO DOME (8 noches), Gocheok Sky Dome (8), Inspire Arena (7), Olympic Hall (3) y Jamsil Students' Gymnasium (3).</p>\n<p>Lo que marca la noche es el último tren: KSPO DOME cierra a las <strong>00:38</strong> en laborable pero a las <strong>23:49</strong> en sábado, domingo o <strong>festivo</strong>, y eso incluye Navidad (25 de diciembre) y Año Nuevo (1 de enero).</p>\n<p>Inspire Arena termina antes: la lanzadera gratuita a la Terminal 2 sale por última vez a las 23:30 y el último tren del aeropuerto a Seúl desde T2 es 23:32.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='calendar'>El calendario, recinto por recinto</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Próximos conciertos del calendario K-pop de K-TripKit, 24 dic 2026 – 24 ene 2027 (revisado el 14 dic 2026; horas KST)</caption>\n<thead><tr><th scope='col'>Artista</th><th scope='col'>Concierto</th><th scope='col'>Recinto</th><th scope='col'>Fechas y horas</th></tr></thead>\n<tbody>\n<tr><td>THE BOYZ</td><td>ZENERATION III</td><td>KSPO DOME</td><td>24 dic 19:30 · 25 dic 18:00 · 26 dic 17:00 · 27 dic 16:00</td></tr>\n<tr><td>J.Y. Park</td><td>WET</td><td>Olympic Hall</td><td>24 dic 20:00 · 25 dic 17:00 · 26 dic 18:00</td></tr>\n<tr><td>Sung Si-kyung</td><td>Concierto de fin de año</td><td>KSPO DOME</td><td>31 dic 21:00 · 1 ene 19:00 · 2 ene 18:00 · 3 ene 18:00</td></tr>\n<tr><td>NELL</td><td>Goodbye, Hello in NELL'S ROOM</td><td>Jamsil Students' Gymnasium</td><td>31 dic 19:30 · 1 ene 18:00 · 2 ene 18:00</td></tr>\n<tr><td>Stray Kids</td><td>RUN IT SEOUL SPECIAL</td><td>Gocheok Sky Dome</td><td>1 ene 18:00 · 2 ene 17:00</td></tr>\n<tr><td>HANRORO</td><td>Question Mark</td><td>Inspire Arena</td><td>2 ene 18:00 · 3 ene 17:00</td></tr>\n<tr><td>Fujii Kaze</td><td>Prema World Tour</td><td>Gocheok Sky Dome</td><td>9 ene (hora por confirmar)</td></tr>\n<tr><td>SUPER JUNIOR-D&amp;E</td><td>D&amp;ESTIVAL: The 15/15</td><td>Inspire Arena</td><td>9 ene · 10 ene (hora por confirmar)</td></tr>\n<tr><td>Kenshi Yonezu</td><td>GHOST World Tour</td><td>Inspire Arena</td><td>14 ene 19:30 · 16 ene 19:00 · 17 ene 19:00</td></tr>\n<tr><td>NCT WISH</td><td>INTO THE WISH</td><td>Gocheok Sky Dome</td><td>15 ene 18:00 · 16 ene 17:00</td></tr>\n<tr><td>PLAVE</td><td>KEEP IT MANIC · Encore</td><td>Gocheok Sky Dome</td><td>22–24 ene (hora por confirmar)</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Fechas y horas del calendario propio de cada recinto (KSPO DOME/Olympic Park, KOPIS, Inspire Arena), revisadas el 14 dic 2026. «Hora por confirmar» significa que el recinto publicó las fechas pero aún no la hora de inicio. Confirma con el recinto antes de reservar.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='venue-nights'>Noches de concierto por recinto</h2>\n{{FIGURE}}\n<p>KSPO DOME y Gocheok Sky Dome se reparten el calendario con 8 noches cada uno; Inspire Arena sigue con 7. Jamsil Students' Gymnasium es un edificio distinto del Jamsil Indoor Stadium, cerrado desde el 21 de septiembre de 2026: ninguna de estas 29 noches es allí.</p>\n<p>Los dos precios publicados son ambos en Inspire Arena: HANRORO (2–3 de enero) <strong>132.000–143.000 wones</strong> y Kenshi Yonezu (14, 16 y 17 de enero) <strong>143.000–172.000 wones</strong>, ambos a la venta en NOL.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last-trains'>Últimos trenes después del concierto</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Últimos trenes y rutas por recinto (revisado el 8 dic 2026)</caption>\n<thead><tr><th scope='col'>Recinto</th><th scope='col'>Estación y caminata</th><th scope='col'>Último laborable</th><th scope='col'>Último sáb/dom/festivo</th><th scope='col'>Myeongdong / Hongdae / Gangnam</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME</td><td>Olympic Park (línea 5 y 9), salida 3 · 10 min</td><td>00:38</td><td>23:49</td><td>50 / 50 / 40 min (2 / 1 / 1 transbordos)</td></tr>\n<tr><td>Gocheok Sky Dome</td><td>Guil (línea 1), salida 2 · 3 min</td><td>23:07–00:27</td><td>23:10–00:19</td><td>45 / 35 / 45 min (1 transbordo)</td></tr>\n<tr><td>Inspire Arena</td><td>AREX Cargo Terminal → lanzadera gratis · 0 min</td><td>lanzadera 23:30</td><td>lanzadera 23:30</td><td>90 / 55 / 90 min (1 transbordo)</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Valores de la tabla de recintos de K-TripKit, revisados el 8 dic 2026. Los valores de fin de semana rigen sábado, domingo y festivos. El último tren de fin de semana de KSPO DOME es unos 49 minutos antes que el de laborable; la lanzadera de Inspire va solo a la Terminal 2, donde el último AREX a Seúl es 23:32.</p>\n<p>En Gocheok los expresos no paran en Guil: comprueba el tren que para; caminar 15 minutos a Gaebong suele ganarle a la cola del taxi. En KSPO DOME la caminata es de 10 minutos a la salida 3 de Olympic Park, línea 5.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='holidays'>Las dos fechas que sorprenden: 25 de diciembre y 1 de enero</h2>\n<p>Ambas caen en viernes, pero la tabla de recintos trata los festivos como fin de semana. Esas noches el último tren de KSPO DOME es <strong>23:49</strong> en vez de 00:38, y el de Gocheok <strong>23:10–00:19</strong> en vez de 23:07–00:27: unos 49 minutos antes en KSPO.</p>\n<p>Los conciertos del 31 de diciembre usan el horario de laborable: Sung Si-kyung empieza a las 21:00 en KSPO DOME con el tren de 00:38 después, y NELL a las 19:30 en Jamsil Students' Gymnasium. Si el concierto pasa del último tren, el recurso es un taxi: de Inspire Arena a Seúl cuesta 70.000–90.000 wones y 60–80 minutos.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='tickets'>Entradas y horas por confirmar</h2>\n<p>Cuatro fechas aún indican «hora por confirmar»: Fujii Kaze el 9 de enero, SUPER JUNIOR-D&amp;E el 9–10 de enero y PLAVE el 22–24 de enero. Vuelve a mirar la página del recinto antes de armar la noche en torno al último tren.</p>\n<p>Del resto de conciertos el calendario solo da fechas y horas; el precio lo publica la página de entradas de cada show. Los conciertos de invierno son bajo techo, y la espera en el andén tras un estadio lleno también es parte del horario.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>Cuatro comprobaciones antes de una noche de concierto</h2>\n<ol>\n<li>Confirma la fecha y la hora de inicio en el calendario del propio recinto: la lista de aquí es del 14 de diciembre de 2026.</li>\n<li>Mira si la noche es laborable o festivo: el 25 de diciembre y el 1 de enero rige el horario de fin de semana.</li>\n<li>Cuenta hacia atrás desde el último tren del recinto: KSPO DOME 00:38 laborable / 23:49 finde, Gocheok 23:07–00:27 / 23:10–00:19, Inspire lanzadera 23:30 a T2 y tren 23:32.</li>\n<li>Reserva antes de viajar: la venta global corre por el recinto o la página de entradas, y las noches de fin de año se agotan primero.</li>\n</ol>\n</section>"
+  },
+  "id": {
+   "short": "11 pertunjukan, 29 malam, 24 Des – 24 Jan",
+   "kicker": "Blog K-TripKit · K-pop & pertunjukan",
+   "h1": "Kalender K-pop akhir tahun Seoul: 11 pertunjukan dalam 29 malam, 24 Desember sampai 24 Januari",
+   "title": "Kalender K-pop akhir tahun Seoul: 11 pertunjukan, 29 malam",
+   "headline": "Pertunjukan akhir tahun dan Tahun Baru: 29 malam di lima venue",
+   "lead": "Dari 24 Desember sampai 24 Januari kalender K-pop mencatat 11 pertunjukan dalam 29 malam di lima venue kawasan Seoul: KSPO DOME (8 malam), Gocheok Sky Dome (8), Inspire Arena (7), Olympic Hall (3), dan Jamsil Students' Gymnasium (3). Kereta terakhir yang menentukan akhir malam — dan pada Hari Natal (25 Desember) dan Tahun Baru (1 Januari) jadwal akhir pekan berlaku.",
+   "description": "Kalender K-pop Seoul 24 Des–24 Jan: 11 pertunjukan, 29 malam — KSPO 8, Gocheok 8, Inspire 7, Olympic Hall 3, Jamsil 3. Kereta terakhir: KSPO 00:38 weekday, 23:49 weekend; Gocheok 23:07–00:27, 23:10–00:19. Dicek 14 Des 2026.",
+   "summary": [
+    "Dari 24 Desember sampai 24 Januari kalender mencatat 11 pertunjukan dalam 29 malam: KSPO DOME 8 malam, Gocheok Sky Dome 8, Inspire Arena 7, Olympic Hall 3, dan Jamsil Students' Gymnasium 3.",
+    "Hari Natal dan Tahun Baru jatuh pada hari kerja tetapi memakai jadwal akhir pekan: kereta terakhir KSPO DOME 23:49 bukan 00:38, dan Gocheok 23:10–00:19 bukan 23:07–00:27.",
+    "Inspire Arena berakhir dengan shuttle 23:30 ke Terminal 2 dan kereta bandara 23:32 ke Seoul; di Gocheok kereta ekspres tidak berhenti di Guil dan berjalan 15 menit ke Gaebong sering lebih cepat daripada antre."
+   ],
+   "keywords": [
+    "konser kpop seoul desember 2026",
+    "konser seoul januari 2027",
+    "kereta terakhir kspo dome",
+    "kereta terakhir gocheok",
+    "shuttle inspire arena"
+   ],
+   "cover_alt": "Ilustrasi cat air musim dingin malam konser di Seoul: arena kubah yang terang, barisan penggemar berjaket tebal, kereta bawah tanah terakhir, dan salju turun di kota",
+   "figure_alt": "Grafik batang malam pertunjukan per venue dari 24 Desember sampai 24 Januari: KSPO DOME 8, Gocheok Sky Dome 8, Inspire Arena 7, Olympic Hall 3, Jamsil Students' Gymnasium 3",
+   "figure_caption": "Malam pertunjukan per venue antara 24 Des 2026 dan 24 Jan 2027, dari kalender panggung K-pop situs ini, dicek 14 Des 2026 (jumlah 29 malam).",
+   "figure": {
+    "unit": "malam",
+    "bars": [
+     {
+      "label": "KSPO DOME",
+      "text": "8",
+      "value": 8,
+      "note": "jalur 5·9"
+     },
+     {
+      "label": "Gocheok",
+      "text": "8",
+      "value": 8,
+      "note": "jalur 1"
+     },
+     {
+      "label": "Inspire Arena",
+      "text": "7",
+      "value": 7,
+      "note": "shuttle AREX",
+      "tone": "accent"
+     },
+     {
+      "label": "Olympic Hall",
+      "text": "3",
+      "value": 3,
+      "note": "Olympic Park"
+     },
+     {
+      "label": "Jamsil Students'",
+      "text": "3",
+      "value": 3,
+      "note": "Jamsil"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Pertunjukan K-pop apa yang ada di Seoul saat akhir tahun?",
+     "29 malam dalam 11 pertunjukan: THE BOYZ dan J.Y. Park mulai 24 Desember, Sung Si-kyung, NELL, dan Stray Kids 31 Desember–3 Januari, HANRORO 2–3 Januari, Fujii Kaze 9 Januari, NCT WISH 15–16 Januari, Kenshi Yonezu 14, 16, 17 Januari, SUPER JUNIOR-D&E 9–10 Januari, dan PLAVE 22–24 Januari."
+    ],
+    [
+     "Jam berapa kereta terakhir setelah konser di KSPO DOME?",
+     "00:38 pada hari kerja dan 23:49 pada Sabtu, Minggu, atau hari libur — jalur 5 arah Wangsimni, dari Exit 3 Stasiun Olympic Park (10 menit jalan kaki)."
+    ],
+    [
+     "Apakah jadwal akhir pekan berlaku pada Hari Natal dan Tahun Baru?",
+     "Ya. Tabel venue memperlakukan hari libur seperti akhir pekan, jadi pada 25 Desember dan 1 Januari kereta terakhirnya adalah kereta akhir pekan."
+    ],
+    [
+     "Bagaimana kembali dari Inspire Arena pada malam hari?",
+     "Shuttle gratis hanya ke Terminal 2 dan yang terakhir 23:30; kereta bandara terakhir ke Seoul dari T2 23:32. Taksi ke Seoul sekitar 70.000–90.000 won dan 60–80 menit."
+    ],
+    [
+     "Jam berapa kereta terakhir dari Gocheok Sky Dome?",
+     "Hari kerja 23:07–00:27 dan akhir pekan 23:10–00:19, dari Exit 2 Stasiun Guil (jalur 1), jalan kaki 3 menit. Kereta ekspres tidak berhenti di Guil, dan berjalan 15 menit ke Gaebong sering lebih cepat dari antre."
+    ]
+   ],
+   "sources": [
+    [
+     "KSPO DOME · kalender Olympic Park",
+     "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoList?mid=a20301010100"
+    ],
+    [
+     "Daftar konser KOPIS · Gocheok Sky Dome",
+     "https://nuggets.kr/venues/%EA%B3%A0%EC%B2%99%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%8F%94"
+    ],
+    [
+     "Inspire Arena — pertunjukan (HANRORO, Kenshi Yonezu)",
+     "https://www.inspireresorts.com/ko/entertainment/performance"
+    ],
+    [
+     "Daftar KOPIS · Jamsil Students' Gymnasium",
+     "https://nuggets.kr/venues/%EC%9E%A0%EC%8B%A4%ED%95%99%EC%83%9D%EC%B2%B4%EC%9C%A1%EA%B4%80%20(%EB%B3%B8%EA%B4%80)"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>Jawaban singkat: 11 pertunjukan, 29 malam, lima venue</h2>\n<p>Dari <strong>24 Desember 2026 sampai 24 Januari 2027</strong> kalender K-pop mencatat <strong>11 pertunjukan dalam 29 malam</strong> di lima venue kawasan Seoul: KSPO DOME (8 malam), Gocheok Sky Dome (8), Inspire Arena (7), Olympic Hall (3), dan Jamsil Students' Gymnasium (3).</p>\n<p>Yang menentukan malam adalah kereta terakhir: KSPO DOME berakhir pukul <strong>00:38</strong> pada hari kerja tetapi <strong>23:49</strong> pada Sabtu, Minggu, atau <strong>hari libur</strong> — termasuk Hari Natal (25 Desember) dan Tahun Baru (1 Januari).</p>\n<p>Inspire Arena berakhir lebih awal: shuttle gratis ke Terminal 2 terakhir pukul 23:30 dan kereta bandara terakhir ke Seoul dari T2 pukul 23:32.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='calendar'>Kalender, venue demi venue</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Pertunjukan mendatang dalam kalender panggung K-pop K-TripKit, 24 Des 2026 – 24 Jan 2027 (dicek 14 Des 2026; waktu KST)</caption>\n<thead><tr><th scope='col'>Artis</th><th scope='col'>Pertunjukan</th><th scope='col'>Venue</th><th scope='col'>Tanggal dan jam</th></tr></thead>\n<tbody>\n<tr><td>THE BOYZ</td><td>ZENERATION III</td><td>KSPO DOME</td><td>24 Des 19:30 · 25 Des 18:00 · 26 Des 17:00 · 27 Des 16:00</td></tr>\n<tr><td>J.Y. Park</td><td>WET</td><td>Olympic Hall</td><td>24 Des 20:00 · 25 Des 17:00 · 26 Des 18:00</td></tr>\n<tr><td>Sung Si-kyung</td><td>Konser akhir tahun</td><td>KSPO DOME</td><td>31 Des 21:00 · 1 Jan 19:00 · 2 Jan 18:00 · 3 Jan 18:00</td></tr>\n<tr><td>NELL</td><td>Goodbye, Hello in NELL'S ROOM</td><td>Jamsil Students' Gymnasium</td><td>31 Des 19:30 · 1 Jan 18:00 · 2 Jan 18:00</td></tr>\n<tr><td>Stray Kids</td><td>RUN IT SEOUL SPECIAL</td><td>Gocheok Sky Dome</td><td>1 Jan 18:00 · 2 Jan 17:00</td></tr>\n<tr><td>HANRORO</td><td>Question Mark</td><td>Inspire Arena</td><td>2 Jan 18:00 · 3 Jan 17:00</td></tr>\n<tr><td>Fujii Kaze</td><td>Prema World Tour</td><td>Gocheok Sky Dome</td><td>9 Jan (jam belum ada)</td></tr>\n<tr><td>SUPER JUNIOR-D&amp;E</td><td>D&amp;ESTIVAL: The 15/15</td><td>Inspire Arena</td><td>9 Jan · 10 Jan (jam belum ada)</td></tr>\n<tr><td>Kenshi Yonezu</td><td>GHOST World Tour</td><td>Inspire Arena</td><td>14 Jan 19:30 · 16 Jan 19:00 · 17 Jan 19:00</td></tr>\n<tr><td>NCT WISH</td><td>INTO THE WISH</td><td>Gocheok Sky Dome</td><td>15 Jan 18:00 · 16 Jan 17:00</td></tr>\n<tr><td>PLAVE</td><td>KEEP IT MANIC · Encore</td><td>Gocheok Sky Dome</td><td>22–24 Jan (jam belum ada)</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Tanggal dan jam dari kalender masing-masing venue (KSPO DOME/Olympic Park, KOPIS, Inspire Arena), dicek 14 Des 2026. \"Jam belum ada\" berarti venue sudah mengumumkan tanggal tetapi belum jam mulai. Konfirmasi ke venue sebelum memesan.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='venue-nights'>Malam pertunjukan per venue</h2>\n{{FIGURE}}\n<p>KSPO DOME dan Gocheok Sky Dome membagi kalender sama rata, 8 malam masing-masing; Inspire Arena menyusul dengan 7. Jamsil Students' Gymnasium adalah gedung terpisah dari Jamsil Indoor Stadium, yang tutup sejak 21 September 2026 — tak satu pun dari 29 malam ini di sana.</p>\n<p>Dua harga yang tercantum keduanya di Inspire Arena: HANRORO (2–3 Januari) <strong>132.000–143.000 won</strong> dan Kenshi Yonezu (14, 16, 17 Januari) <strong>143.000–172.000 won</strong>, keduanya dijual melalui NOL.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last-trains'>Kereta terakhir setelah pertunjukan</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Kereta terakhir dan rute per venue (dicek 8 Des 2026)</caption>\n<thead><tr><th scope='col'>Venue</th><th scope='col'>Stasiun dan jalan kaki</th><th scope='col'>Terakhir hari kerja</th><th scope='col'>Terakhir Sab/Min/libur</th><th scope='col'>Myeongdong / Hongdae / Gangnam</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME</td><td>Stn Olympic Park (jalur 5 &amp; 9), Exit 3 · 10 mnt</td><td>00:38</td><td>23:49</td><td>50 / 50 / 40 mnt (2 / 1 / 1 transit)</td></tr>\n<tr><td>Gocheok Sky Dome</td><td>Stn Guil (jalur 1), Exit 2 · 3 mnt</td><td>23:07–00:27</td><td>23:10–00:19</td><td>45 / 35 / 45 mnt (1 transit)</td></tr>\n<tr><td>Inspire Arena</td><td>AREX Cargo Terminal → shuttle gratis · 0 mnt</td><td>shuttle 23:30</td><td>shuttle 23:30</td><td>90 / 55 / 90 mnt (1 transit)</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Nilai jadwal dari tabel venue K-TripKit, dicek 8 Des 2026. Nilai akhir pekan berlaku Sabtu, Minggu, dan hari libur. Kereta terakhir akhir pekan KSPO DOME sekitar 49 menit lebih awal dari hari kerja; shuttle Inspire hanya ke Terminal 2, tempat AREX terakhir ke Seoul pukul 23:32.</p>\n<p>Di Gocheok kereta ekspres tidak berhenti di Guil, jadi cek kereta yang berhenti; berjalan 15 menit ke Gaebong sering lebih cepat daripada antre di pangkalan taksi. Di KSPO DOME jalannya 10 menit ke Exit 3 Stasiun Olympic Park jalur 5.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='holidays'>Dua tanggal yang sering terlewat: 25 Desember dan 1 Januari</h2>\n<p>Keduanya jatuh pada hari Jumat, tetapi tabel venue memperlakukan hari libur seperti akhir pekan. Pada malam itu kereta terakhir KSPO DOME <strong>23:49</strong> bukan 00:38, dan Gocheok <strong>23:10–00:19</strong> bukan 23:07–00:27 — sekitar 49 menit lebih awal di KSPO.</p>\n<p>Pertunjukan 31 Desember memakai jadwal hari kerja: Sung Si-kyung mulai pukul 21:00 di KSPO DOME dengan kereta 00:38 sesudahnya, dan NELL pukul 19:30 di Jamsil Students' Gymnasium. Kalau pertunjukan melewati kereta terakhir, pilihannya taksi: dari Inspire Arena ke Seoul 70.000–90.000 won dan 60–80 menit.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='tickets'>Tiket dan jam yang perlu dicek lagi</h2>\n<p>Empat tanggal masih bertuliskan \"jam belum ada\": Fujii Kaze 9 Januari, SUPER JUNIOR-D&amp;E 9–10 Januari, dan PLAVE 22–24 Januari. Cek lagi halaman venue sebelum menyusun malam berdasarkan kereta terakhir.</p>\n<p>Untuk pertunjukan lain kalender hanya mencantumkan tanggal dan jam; harga diterbitkan per pertunjukan di halaman tiket. Pertunjukan musim dingin berlangsung di dalam ruangan, dan antre di peron setelah arena penuh juga bagian dari jadwal.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>Empat cek sebelum malam konser musim dingin</h2>\n<ol>\n<li>Konfirmasi tanggal dan jam mulai di kalender venue sendiri — daftar di sini adalah per 14 Desember 2026.</li>\n<li>Cek apakah malam itu hari kerja atau hari libur: 25 Desember dan 1 Januari memakai jadwal akhir pekan.</li>\n<li>Hitung mundur dari kereta terakhir venue: KSPO DOME 00:38 hari kerja / 23:49 akhir pekan, Gocheok 23:07–00:27 / 23:10–00:19, Inspire shuttle 23:30 ke T2 dan kereta 23:32.</li>\n<li>Pesan sebelum berangkat: penjualan global lewat venue atau halaman tiket, dan malam akhir tahun habis lebih dulu.</li>\n</ol>\n</section>"
+  },
+  "ja": {
+   "short": "11公演・29夜、12月24日〜1月24日",
+   "kicker": "K-TripKitブログ · K-POP・公演",
+   "h1": "ソウル年末K-POPカレンダー：12月24日から1月24日まで11公演・29夜",
+   "title": "ソウル年末K-POPカレンダー：11公演・29夜、会場別まとめ",
+   "headline": "年末年始の公演、29夜・5会場",
+   "lead": "12月24日から1月24日までのK-POPカレンダーには、ソウル圏の5会場で11公演・29夜が並びます。KSPO DOME 8夜、高尺スカイドーム8、インスパイア・アリーナ7、オリンピックホール3、蚕室学生体育館3です。夜の終わりを決めるのは終電で、クリスマス（12月25日）と元日（1月1日）は週末の時刻表が適用されます。",
+   "description": "ソウル年末K-POPカレンダー12/24〜1/24：11公演・29夜。KSPO 8、高尺8、インスパイア7、オリンピックホール3、蚕室学生3。終電はKSPO平日00:38・週末23:49、高尺23:07–00:27・23:10–00:19。2026年12月14日確認。",
+   "summary": [
+    "12月24日から1月24日まで、カレンダーには11公演・29夜があります。KSPO DOME 8夜、高尺スカイドーム8、インスパイア・アリーナ7、オリンピックホール3、蚕室学生体育館3です。",
+    "クリスマスと元日は平日ですが週末の時刻表になります。KSPO DOMEの終電は00:38ではなく23:49、高尺は23:07–00:27ではなく23:10–00:19です。",
+    "インスパイア・アリーナは23:30のT2行きシャトルと23:32のソウル行き空港鉄道で終わります。高尺では急行が九一駅を通過するので、15分歩いて開峰駅へ向かうほうが列より早いことが多いです。"
+   ],
+   "keywords": [
+    "ソウル K-POP 公演 12月",
+    "ソウル 公演 1月 2027",
+    "KSPO DOME 終電",
+    "高尺スカイドーム 終電",
+    "インスパイア・アリーナ シャトル"
+   ],
+   "cover_alt": "ソウルの公演の夜を描いた温かい冬の水彩画：明かりのついたドーム会場、ダウンを着たファンの列、最後の地下鉄、街に降る雪",
+   "figure_alt": "12月24日〜1月24日の会場別公演夜数グラフ：KSPO DOME 8、高尺スカイドーム8、インスパイア・アリーナ7、オリンピックホール3、蚕室学生体育館3",
+   "figure_caption": "2026年12月24日〜2027年1月24日の会場別公演夜数（合計29夜）。サイトのK-POP公演カレンダー基準、2026年12月14日確認。",
+   "figure": {
+    "unit": "夜",
+    "bars": [
+     {
+      "label": "KSPO DOME",
+      "text": "8",
+      "value": 8,
+      "note": "5・9号線"
+     },
+     {
+      "label": "高尺",
+      "text": "8",
+      "value": 8,
+      "note": "1号線"
+     },
+     {
+      "label": "インスパイア",
+      "text": "7",
+      "value": 7,
+      "note": "空港鉄道シャトル",
+      "tone": "accent"
+     },
+     {
+      "label": "オリンピックホール",
+      "text": "3",
+      "value": 3,
+      "note": "オリンピック公園"
+     },
+     {
+      "label": "蚕室学生",
+      "text": "3",
+      "value": 3,
+      "note": "蚕室"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "年末年始にソウルで開かれるK-POP公演は？",
+     "11公演・29夜です。12月24日からTHE BOYZとJ.Y. Park、12月31日〜1月3日にソン・シギョン、NELL、Stray Kids、1月2〜3日にHANRORO、1月9日に藤井風、1月15〜16日にNCT WISH、1月14・16・17日に米津玄師、1月9〜10日にSUPER JUNIOR-D&E、1月22〜24日にPLAVEが公演します。"
+    ],
+    [
+     "KSPO DOMEの公演後の終電は何時ですか？",
+     "平日00:38、土曜・日曜・祝日は23:49です。5号線の往十里方面で、オリンピック公園駅3番出口から徒歩10分です。"
+    ],
+    [
+     "クリスマスと元日も週末の時刻表ですか？",
+     "はい。会場の表は祝日を週末と同じに扱うため、12月25日と1月1日は週末の終電が適用されます。"
+    ],
+    [
+     "インスパイア・アリーナから夜にソウルへ戻るには？",
+     "無料シャトルはT2行きのみで終発は23:30。T2発のソウル方面空港鉄道の終電は23:32です。ソウルまでのタクシーは約70,000〜90,000ウォン、60〜80分です。"
+    ],
+    [
+     "高尺スカイドームの終電は何時ですか？",
+     "平日23:07–00:27、週末23:10–00:19で、1号線九一駅2番出口から徒歩3分です。急行は九一駅を通過し、15分歩いて開峰駅へ行くほうが列より早いことが多いです。"
+    ]
+   ],
+   "sources": [
+    [
+     "KSPO DOME・オリンピック公園 日程",
+     "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoList?mid=a20301010100"
+    ],
+    [
+     "KOPIS 公演リスト・高尺スカイドーム",
+     "https://nuggets.kr/venues/%EA%B3%A0%EC%B2%99%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%8F%94"
+    ],
+    [
+     "インスパイア・アリーナ — 公演（HANRORO、米津玄師）",
+     "https://www.inspireresorts.com/ko/entertainment/performance"
+    ],
+    [
+     "KOPIS リスト・蚕室学生体育館",
+     "https://nuggets.kr/venues/%EC%9E%A0%EC%8B%A4%ED%95%99%EC%83%9D%EC%B2%B4%EC%9C%A1%EA%B4%80%20(%EB%B3%B8%EA%B4%80)"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論：11公演、29夜、5会場</h2>\n<p><strong>2026年12月24日から2027年1月24日</strong>まで、K-POPカレンダーにはソウル圏の5会場で<strong>11公演・29夜</strong>が並びます。KSPO DOME 8夜、高尺スカイドーム8、インスパイア・アリーナ7、オリンピックホール3、蚕室学生体育館3です。</p>\n<p>夜を決めるのは終電です。KSPO DOMEは平日<strong>00:38</strong>ですが、土日・<strong>祝日</strong>は<strong>23:49</strong>で、クリスマス（12月25日）と元日（1月1日）がここに入ります。</p>\n<p>インスパイア・アリーナはもっと早く終わります。T2行き無料シャトルの終発が23:30、T2発のソウル方面空港鉄道の終電が23:32です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='calendar'>会場別カレンダー</h2>\n<div class='table-wrap'><table class='data'>\n<caption>K-TripKit K-POP公演カレンダー、2026年12月24日〜2027年1月24日（2026年12月14日確認、時刻はKST）</caption>\n<thead><tr><th scope='col'>アーティスト</th><th scope='col'>公演</th><th scope='col'>会場</th><th scope='col'>日時</th></tr></thead>\n<tbody>\n<tr><td>THE BOYZ</td><td>ZENERATION III</td><td>KSPO DOME</td><td>12/24 19:30・12/25 18:00・12/26 17:00・12/27 16:00</td></tr>\n<tr><td>J.Y. Park</td><td>WET</td><td>オリンピックホール</td><td>12/24 20:00・12/25 17:00・12/26 18:00</td></tr>\n<tr><td>ソン・シギョン</td><td>年末コンサート</td><td>KSPO DOME</td><td>12/31 21:00・1/1 19:00・1/2 18:00・1/3 18:00</td></tr>\n<tr><td>NELL</td><td>Goodbye, Hello in NELL'S ROOM</td><td>蚕室学生体育館</td><td>12/31 19:30・1/1 18:00・1/2 18:00</td></tr>\n<tr><td>Stray Kids</td><td>RUN IT SEOUL SPECIAL</td><td>高尺スカイドーム</td><td>1/1 18:00・1/2 17:00</td></tr>\n<tr><td>HANRORO</td><td>Question Mark</td><td>インスパイア・アリーナ</td><td>1/2 18:00・1/3 17:00</td></tr>\n<tr><td>藤井風</td><td>Prema World Tour</td><td>高尺スカイドーム</td><td>1/9（時刻未定）</td></tr>\n<tr><td>SUPER JUNIOR-D&amp;E</td><td>D&amp;ESTIVAL: The 15/15</td><td>インスパイア・アリーナ</td><td>1/9・1/10（時刻未定）</td></tr>\n<tr><td>米津玄師</td><td>GHOST World Tour</td><td>インスパイア・アリーナ</td><td>1/14 19:30・1/16 19:00・1/17 19:00</td></tr>\n<tr><td>NCT WISH</td><td>INTO THE WISH</td><td>高尺スカイドーム</td><td>1/15 18:00・1/16 17:00</td></tr>\n<tr><td>PLAVE</td><td>KEEP IT MANIC · Encore</td><td>高尺スカイドーム</td><td>1/22〜1/24（時刻未定）</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>日時は各会場の日程（KSPO DOME・オリンピック公園、KOPIS、インスパイア・アリーナ）基準、2026年12月14日確認。「時刻未定」は会場が日付だけを公開し開始時刻をまだ出していないものを指します。予約前に会場で確認してください。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='venue-nights'>会場別の公演夜数</h2>\n{{FIGURE}}\n<p>KSPO DOMEと高尺スカイドームが8夜ずつでカレンダーを分け合い、インスパイア・アリーナが7夜で続きます。蚕室学生体育館は2026年9月21日から休館している蚕室室内体育館とは別の建物で、この29夜にその会場の公演はありません。</p>\n<p>料金が公開されている2公演はいずれもインスパイア・アリーナです。HANRORO（1月2〜3日）<strong>132,000〜143,000ウォン</strong>、米津玄師（1月14・16・17日）<strong>143,000〜172,000ウォン</strong>で、どちらもNOLで販売しています。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last-trains'>公演後の終電</h2>\n<div class='table-wrap'><table class='data'>\n<caption>会場別の終電とルート（2026年12月8日確認）</caption>\n<thead><tr><th scope='col'>会場</th><th scope='col'>駅と徒歩</th><th scope='col'>平日終電</th><th scope='col'>土日・祝日終電</th><th scope='col'>明洞 / 弘大 / 江南</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME</td><td>オリンピック公園駅（5・9号線）3番出口・10分</td><td>00:38</td><td>23:49</td><td>50 / 50 / 40分（乗換2 / 1 / 1）</td></tr>\n<tr><td>高尺スカイドーム</td><td>九一駅（1号線）2番出口・3分</td><td>23:07–00:27</td><td>23:10–00:19</td><td>45 / 35 / 45分（乗換1）</td></tr>\n<tr><td>インスパイア・アリーナ</td><td>空港鉄道 空港貨物庁舎駅→無料シャトル・徒歩0分</td><td>23:30シャトル</td><td>23:30シャトル</td><td>90 / 55 / 90分（乗換1）</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>時刻表の値はK-TripKitの会場表基準、2026年12月8日確認。土曜・日曜・祝日は週末の値が適用されます。KSPO DOMEの週末終電は平日より約49分早く、インスパイアのシャトルはT2行きのみで、T2のソウル方面空港鉄道の終電は23:32です。</p>\n<p>高尺では急行が九一駅を通過するので各駅停車を確認してください。15分歩いて開峰駅へ出るほうがタクシー乗り場の列より早いことが多いです。KSPO DOMEは5号線オリンピック公園駅3番出口まで徒歩10分です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='holidays'>つまずきやすい2日：12月25日と1月1日</h2>\n<p>どちらも金曜日ですが、会場の時刻表は祝日を週末として扱います。その夜、KSPO DOMEの終電は00:38ではなく<strong>23:49</strong>、高尺は23:07–00:27ではなく<strong>23:10–00:19</strong>です。KSPO基準で約49分早くなります。</p>\n<p>12月31日の公演は平日の時刻表です。KSPO DOMEのソン・シギョンは21:00開始で終電00:38が続き、蚕室学生体育館のNELLは19:30開始です。終電を過ぎたらタクシーが代替です。インスパイア・アリーナからソウルまで70,000〜90,000ウォン、60〜80分です。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='tickets'>予約と確認したい時刻</h2>\n<p>開始時刻がまだ「未定」の日が4つあります。藤井風1月9日、SUPER JUNIOR-D&amp;E 1月9〜10日、PLAVE 1月22〜24日です。終電を基準に夜の予定を組む前に、会場ページをもう一度確認してください。</p>\n<p>ほかの公演はカレンダーに日付と時刻だけがあります。料金は各公演の予約ページで公開されているもので、この記事には載せていません。冬の公演は屋内で、満員のドーム公演後のホームの待ち時間も時刻表のうちです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>冬の公演の夜、4つの確認</h2>\n<ol>\n<li>会場自身の日程で日付と開始時刻を確認しましょう。この記事の一覧は2026年12月14日時点です。</li>\n<li>その夜が平日か祝日かを見ましょう。12月25日と1月1日は週末の時刻表です。</li>\n<li>会場の終電から逆算しましょう。KSPO DOME平日00:38・週末23:49、高尺23:07–00:27・23:10–00:19、インスパイア23:30のT2シャトルと23:32の列車です。</li>\n<li>出発前に予約しましょう。海外販売は会場や予約ページで進み、年末の夜が最初に売り切れます。</li>\n</ol>\n</section>"
+  },
+  "zh-tw": {
+   "short": "11 場演出、29 夜，12/24–1/24",
+   "kicker": "K-TripKit 部落格 · K-POP 與演出",
+   "h1": "首爾年末 K-POP 行事曆：12 月 24 日到 1 月 24 日，11 場演出、29 夜",
+   "title": "首爾年末 K-POP 行事曆：11 場演出、29 夜，各場館整理",
+   "headline": "年末與新年演出：五個場館、29 夜",
+   "lead": "12 月 24 日到 1 月 24 日的 K-POP 行事曆，在首爾圈五個場館共有 11 場演出、29 夜：KSPO DOME 8 夜、高尺天空巨蛋 8、Inspire Arena 7、奧林匹克廳 3、蠶室學生體育館 3。決定夜晚結束的是末班車，而聖誕節（12 月 25 日）與元旦（1 月 1 日）適用週末時刻表。",
+   "description": "首爾年末 K-POP 行事曆 12/24–1/24：11 場演出、29 夜。KSPO 8、高尺 8、Inspire 7、奧林匹克廳 3、蠶室學生 3。末班車 KSPO 平日 00:38・週末 23:49，高尺 23:07–00:27・23:10–00:19。2026-12-14 確認。",
+   "summary": [
+    "12 月 24 日到 1 月 24 日的行事曆共有 11 場演出、29 夜：KSPO DOME 8 夜、高尺天空巨蛋 8、Inspire Arena 7、奧林匹克廳 3、蠶室學生體育館 3。",
+    "聖誕節與元旦雖然是平日，卻使用週末時刻表：KSPO DOME 末班車是 23:49 而非 00:38，高尺是 23:10–00:19 而非 23:07–00:27。",
+    "Inspire Arena 以 23:30 開往第二航廈的接駁車與 23:32 開往首爾的機場鐵路收尾；高尺的急行列車不停九一站，走 15 分鐘到開峰站往往比排隊快。"
+   ],
+   "keywords": [
+    "首爾 K-POP 演唱會 12 月",
+    "首爾演唱會 1 月 2027",
+    "KSPO DOME 末班車",
+    "高尺天空巨蛋 末班車",
+    "Inspire Arena 接駁車"
+   ],
+   "cover_alt": "描繪首爾演出之夜的溫暖冬季水彩：亮著燈的巨蛋場館、穿著羽絨衣排隊的歌迷、最後一班地鐵，以及落在城市上的雪",
+   "figure_alt": "12 月 24 日至 1 月 24 日各場館演出夜數長條圖：KSPO DOME 8、高尺天空巨蛋 8、Inspire Arena 7、奧林匹克廳 3、蠶室學生體育館 3",
+   "figure_caption": "2026 年 12 月 24 日至 2027 年 1 月 24 日各場館演出夜數（合計 29 夜）。依本站 K-POP 演出行事曆，2026-12-14 確認。",
+   "figure": {
+    "unit": "夜",
+    "bars": [
+     {
+      "label": "KSPO DOME",
+      "text": "8",
+      "value": 8,
+      "note": "5・9 號線"
+     },
+     {
+      "label": "高尺",
+      "text": "8",
+      "value": 8,
+      "note": "1 號線"
+     },
+     {
+      "label": "Inspire Arena",
+      "text": "7",
+      "value": 7,
+      "note": "機場鐵路接駁",
+      "tone": "accent"
+     },
+     {
+      "label": "奧林匹克廳",
+      "text": "3",
+      "value": 3,
+      "note": "奧林匹克公園"
+     },
+     {
+      "label": "蠶室學生",
+      "text": "3",
+      "value": 3,
+      "note": "蠶室"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "年末年初首爾有哪些 K-POP 演出？",
+     "共 11 場演出、29 夜：12 月 24 日起 THE BOYZ 與 J.Y. Park，12 月 31 日至 1 月 3 日成始璄、NELL、Stray Kids，1 月 2–3 日 HANRORO，1 月 9 日藤井風，1 月 15–16 日 NCT WISH，1 月 14、16、17 日米津玄師，1 月 9–10 日 SUPER JUNIOR-D&E，1 月 22–24 日 PLAVE。"
+    ],
+    [
+     "KSPO DOME 演出後的末班車是幾點？",
+     "平日 00:38，週六、週日與國定假日為 23:49，5 號線往往十里方向，從奧林匹克公園站 3 號出口步行 10 分鐘。"
+    ],
+    [
+     "聖誕節與元旦也適用週末時刻表嗎？",
+     "是。場館時刻表把假日視同週末，因此 12 月 25 日與 1 月 1 日適用週末末班車。"
+    ],
+    [
+     "從 Inspire Arena 晚上怎麼回首爾？",
+     "免費接駁車只開往第二航廈，末班 23:30；第二航廈往首爾的機場鐵路末班車是 23:32。計程車回首爾約 70,000–90,000 韓元、60–80 分鐘。"
+    ],
+    [
+     "高尺天空巨蛋的末班車是幾點？",
+     "平日 23:07–00:27、週末 23:10–00:19，從 1 號線九一站 2 號出口步行 3 分鐘。急行列車不停九一站，走 15 分鐘到開峰站往往比排隊快。"
+    ]
+   ],
+   "sources": [
+    [
+     "KSPO DOME・奧林匹克公園 行事曆",
+     "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoList?mid=a20301010100"
+    ],
+    [
+     "KOPIS 演出列表・高尺天空巨蛋",
+     "https://nuggets.kr/venues/%EA%B3%A0%EC%B2%99%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%8F%94"
+    ],
+    [
+     "Inspire Arena — 演出（HANRORO、米津玄師）",
+     "https://www.inspireresorts.com/ko/entertainment/performance"
+    ],
+    [
+     "KOPIS 列表・蠶室學生體育館",
+     "https://nuggets.kr/venues/%EC%9E%A0%EC%8B%A4%ED%95%99%EC%83%9D%EC%B2%B4%EC%9C%A1%EA%B4%80%20(%EB%B3%B8%EA%B4%80)"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論：11 場演出、29 夜、五個場館</h2>\n<p><strong>2026 年 12 月 24 日到 2027 年 1 月 24 日</strong>，K-POP 行事曆在首爾圈五個場館共有<strong>11 場演出、29 夜</strong>：KSPO DOME 8 夜、高尺天空巨蛋 8、Inspire Arena 7、奧林匹克廳 3、蠶室學生體育館 3。</p>\n<p>決定夜晚的是末班車：KSPO DOME 平日到 <strong>00:38</strong>，但週六、週日或<strong>國定假日</strong>是 <strong>23:49</strong>，聖誕節（12 月 25 日）與元旦（1 月 1 日）都算在內。</p>\n<p>Inspire Arena 結束得更早：開往第二航廈的免費接駁車末班是 23:30，第二航廈往首爾的機場鐵路末班車是 23:32。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='calendar'>各場館行事曆</h2>\n<div class='table-wrap'><table class='data'>\n<caption>K-TripKit K-POP 演出行事曆，2026 年 12 月 24 日–2027 年 1 月 24 日（2026-12-14 確認，時間為 KST）</caption>\n<thead><tr><th scope='col'>藝人</th><th scope='col'>演出</th><th scope='col'>場館</th><th scope='col'>日期與時間</th></tr></thead>\n<tbody>\n<tr><td>THE BOYZ</td><td>ZENERATION III</td><td>KSPO DOME</td><td>12/24 19:30・12/25 18:00・12/26 17:00・12/27 16:00</td></tr>\n<tr><td>J.Y. Park</td><td>WET</td><td>奧林匹克廳</td><td>12/24 20:00・12/25 17:00・12/26 18:00</td></tr>\n<tr><td>成始璄</td><td>年末演唱會</td><td>KSPO DOME</td><td>12/31 21:00・1/1 19:00・1/2 18:00・1/3 18:00</td></tr>\n<tr><td>NELL</td><td>Goodbye, Hello in NELL'S ROOM</td><td>蠶室學生體育館</td><td>12/31 19:30・1/1 18:00・1/2 18:00</td></tr>\n<tr><td>Stray Kids</td><td>RUN IT SEOUL SPECIAL</td><td>高尺天空巨蛋</td><td>1/1 18:00・1/2 17:00</td></tr>\n<tr><td>HANRORO</td><td>Question Mark</td><td>Inspire Arena</td><td>1/2 18:00・1/3 17:00</td></tr>\n<tr><td>藤井風</td><td>Prema World Tour</td><td>高尺天空巨蛋</td><td>1/9（時間未定）</td></tr>\n<tr><td>SUPER JUNIOR-D&amp;E</td><td>D&amp;ESTIVAL: The 15/15</td><td>Inspire Arena</td><td>1/9・1/10（時間未定）</td></tr>\n<tr><td>米津玄師</td><td>GHOST World Tour</td><td>Inspire Arena</td><td>1/14 19:30・1/16 19:00・1/17 19:00</td></tr>\n<tr><td>NCT WISH</td><td>INTO THE WISH</td><td>高尺天空巨蛋</td><td>1/15 18:00・1/16 17:00</td></tr>\n<tr><td>PLAVE</td><td>KEEP IT MANIC · Encore</td><td>高尺天空巨蛋</td><td>1/22–1/24（時間未定）</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>日期與時間依各場館自身行事曆（KSPO DOME・奧林匹克公園、KOPIS、Inspire Arena），2026-12-14 確認。「時間未定」表示場館已公布日期但尚未公布開演時間。訂票前請向場館確認。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='venue-nights'>各場館演出夜數</h2>\n{{FIGURE}}\n<p>KSPO DOME 與高尺天空巨蛋各 8 夜平分行事曆，Inspire Arena 以 7 夜隨後。蠶室學生體育館與自 2026 年 9 月 21 日起休館的蠶室室內體育館是不同建築，這 29 夜沒有在那裡的演出。</p>\n<p>公布票價的兩場都在 Inspire Arena：HANRORO（1 月 2–3 日）<strong>132,000–143,000 韓元</strong>、米津玄師（1 月 14、16、17 日）<strong>143,000–172,000 韓元</strong>，都在 NOL 販售。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last-trains'>演出後的末班車</h2>\n<div class='table-wrap'><table class='data'>\n<caption>各場館末班車與路線（2026-12-08 確認）</caption>\n<thead><tr><th scope='col'>場館</th><th scope='col'>車站與步行</th><th scope='col'>平日末班</th><th scope='col'>週六日・假日末班</th><th scope='col'>明洞 / 弘大 / 江南</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME</td><td>奧林匹克公園站（5・9 號線）3 號出口・10 分</td><td>00:38</td><td>23:49</td><td>50 / 50 / 40 分（轉乘 2 / 1 / 1）</td></tr>\n<tr><td>高尺天空巨蛋</td><td>九一站（1 號線）2 號出口・3 分</td><td>23:07–00:27</td><td>23:10–00:19</td><td>45 / 35 / 45 分（轉乘 1）</td></tr>\n<tr><td>Inspire Arena</td><td>機場鐵路 機場貨物廳舍站→免費接駁・步行 0 分</td><td>23:30 接駁</td><td>23:30 接駁</td><td>90 / 55 / 90 分（轉乘 1）</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>時刻表數值依 K-TripKit 場館表，2026-12-08 確認。週六、週日與假日適用週末數值。KSPO DOME 週末末班車比平日早約 49 分鐘；Inspire 接駁車只到第二航廈，第二航廈往首爾的機場鐵路末班車是 23:32。</p>\n<p>高尺的急行列車不停九一站，請確認各站停車班次；走 15 分鐘到開峰站往往比計程車排隊快。KSPO DOME 走到 5 號線奧林匹克公園站 3 號出口約 10 分鐘。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='holidays'>最容易忽略的兩天：12 月 25 日與 1 月 1 日</h2>\n<p>兩天都是星期五，但場館時刻表把假日當成週末。那兩晚 KSPO DOME 末班車是 <strong>23:49</strong> 而非 00:38，高尺是 <strong>23:10–00:19</strong> 而非 23:07–00:27，KSPO 約早 49 分鐘。</p>\n<p>12 月 31 日的演出使用平日時刻表：KSPO DOME 成始璄 21:00 開演，之後還有 00:38 的末班車；蠶室學生體育館 NELL 是 19:30 開演。若演出超過末班車，替代方案是計程車：從 Inspire Arena 到首爾 70,000–90,000 韓元、60–80 分鐘。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='tickets'>訂票與要再確認的時間</h2>\n<p>還有四個日期顯示「時間未定」：1 月 9 日藤井風、1 月 9–10 日 SUPER JUNIOR-D&amp;E、1 月 22–24 日 PLAVE。以末班車安排晚上的行程前，請再確認場館頁面。</p>\n<p>其餘演出在行事曆上只有日期與時間，票價由各演出的訂票頁公布，本文不載。冬季演出都在室內，滿場巨蛋散場後月台上的隊伍也是時刻表的一部分。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>冬季演出夜的四個確認</h2>\n<ol>\n<li>在場館本身的行程表確認日期與開演時間——本文列表為 2026 年 12 月 14 日基準。</li>\n<li>確認那晚是平日還是假日：12 月 25 日與 1 月 1 日適用週末時刻表。</li>\n<li>從場館末班車往回算：KSPO DOME 平日 00:38・週末 23:49，高尺 23:07–00:27・23:10–00:19，Inspire 23:30 接駁到 T2 與 23:32 的列車。</li>\n<li>出發前先訂票：海外販售在場館或訂票頁進行，年末的夜晚最先售完。</li>\n</ol>\n</section>"
+  },
+  "zh-cn": {
+   "short": "11 场演出、29 夜，12/24–1/24",
+   "kicker": "K-TripKit 博客 · K-POP 与演出",
+   "h1": "首尔年末 K-POP 日历：12 月 24 日到 1 月 24 日，11 场演出、29 夜",
+   "title": "首尔年末 K-POP 日历：11 场演出、29 夜，各场馆整理",
+   "headline": "年末与新年演出：五个场馆、29 夜",
+   "lead": "12 月 24 日到 1 月 24 日的 K-POP 日历，在首尔圈五个场馆共有 11 场演出、29 夜：KSPO DOME 8 夜、高尺天空巨蛋 8、Inspire Arena 7、奥林匹克厅 3、蚕室学生体育馆 3。决定夜晚结束的是末班车，而圣诞节（12 月 25 日）与元旦（1 月 1 日）适用周末时刻表。",
+   "description": "首尔年末 K-POP 日历 12/24–1/24：11 场演出、29 夜。KSPO 8、高尺 8、Inspire 7、奥林匹克厅 3、蚕室学生 3。末班车 KSPO 平日 00:38・周末 23:49，高尺 23:07–00:27・23:10–00:19。2026-12-14 确认。",
+   "summary": [
+    "12 月 24 日到 1 月 24 日的日历共有 11 场演出、29 夜：KSPO DOME 8 夜、高尺天空巨蛋 8、Inspire Arena 7、奥林匹克厅 3、蚕室学生体育馆 3。",
+    "圣诞节与元旦虽然是平日，却使用周末时刻表：KSPO DOME 末班车是 23:49 而不是 00:38，高尺是 23:10–00:19 而不是 23:07–00:27。",
+    "Inspire Arena 以 23:30 开往第二航站楼的接驳车与 23:32 开往首尔的机场铁路收尾；高尺的急行列车不停九一站，走 15 分钟到开峰站往往比排队更快。"
+   ],
+   "keywords": [
+    "首尔 K-POP 演唱会 12 月",
+    "首尔演唱会 1 月 2027",
+    "KSPO DOME 末班车",
+    "高尺天空巨蛋 末班车",
+    "Inspire Arena 接驳车"
+   ],
+   "cover_alt": "描绘首尔演出之夜的温暖冬季水彩：亮着灯的巨蛋场馆、穿着羽绒服排队的歌迷、最后一班地铁，以及落在城市上的雪",
+   "figure_alt": "12 月 24 日至 1 月 24 日各场馆演出夜数柱状图：KSPO DOME 8、高尺天空巨蛋 8、Inspire Arena 7、奥林匹克厅 3、蚕室学生体育馆 3",
+   "figure_caption": "2026 年 12 月 24 日至 2027 年 1 月 24 日各场馆演出夜数（合计 29 夜）。依本站 K-POP 演出日历，2026-12-14 确认。",
+   "figure": {
+    "unit": "夜",
+    "bars": [
+     {
+      "label": "KSPO DOME",
+      "text": "8",
+      "value": 8,
+      "note": "5・9 号线"
+     },
+     {
+      "label": "高尺",
+      "text": "8",
+      "value": 8,
+      "note": "1 号线"
+     },
+     {
+      "label": "Inspire Arena",
+      "text": "7",
+      "value": 7,
+      "note": "机场铁路接驳",
+      "tone": "accent"
+     },
+     {
+      "label": "奥林匹克厅",
+      "text": "3",
+      "value": 3,
+      "note": "奥林匹克公园"
+     },
+     {
+      "label": "蚕室学生",
+      "text": "3",
+      "value": 3,
+      "note": "蚕室"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "年末年初首尔有哪些 K-POP 演出？",
+     "共 11 场演出、29 夜：12 月 24 日起 THE BOYZ 与 J.Y. Park，12 月 31 日至 1 月 3 日成始璄、NELL、Stray Kids，1 月 2–3 日 HANRORO，1 月 9 日藤井风，1 月 15–16 日 NCT WISH，1 月 14、16、17 日米津玄师，1 月 9–10 日 SUPER JUNIOR-D&E，1 月 22–24 日 PLAVE。"
+    ],
+    [
+     "KSPO DOME 演出后的末班车是几点？",
+     "平日 00:38，周六、周日与法定节假日为 23:49，5 号线往往十里方向，从奥林匹克公园站 3 号出口步行 10 分钟。"
+    ],
+    [
+     "圣诞节与元旦也适用周末时刻表吗？",
+     "是。场馆时刻表把节假日视同周末，因此 12 月 25 日与 1 月 1 日适用周末末班车。"
+    ],
+    [
+     "从 Inspire Arena 晚上怎么回首尔？",
+     "免费接驳车只开往第二航站楼，末班 23:30；第二航站楼往首尔的机场铁路末班车是 23:32。出租车回首尔约 70,000–90,000 韩元、60–80 分钟。"
+    ],
+    [
+     "高尺天空巨蛋的末班车是几点？",
+     "平日 23:07–00:27、周末 23:10–00:19，从 1 号线九一站 2 号出口步行 3 分钟。急行列车不停九一站，走 15 分钟到开峰站往往比排队更快。"
+    ]
+   ],
+   "sources": [
+    [
+     "KSPO DOME・奥林匹克公园 日历",
+     "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoList?mid=a20301010100"
+    ],
+    [
+     "KOPIS 演出列表・高尺天空巨蛋",
+     "https://nuggets.kr/venues/%EA%B3%A0%EC%B2%99%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%8F%94"
+    ],
+    [
+     "Inspire Arena — 演出（HANRORO、米津玄师）",
+     "https://www.inspireresorts.com/ko/entertainment/performance"
+    ],
+    [
+     "KOPIS 列表・蚕室学生体育馆",
+     "https://nuggets.kr/venues/%EC%9E%A0%EC%8B%A4%ED%95%99%EC%83%9D%EC%B2%B4%EC%9C%A1%EA%B4%80%20(%EB%B3%B8%EA%B4%80)"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>结论：11 场演出、29 夜、五个场馆</h2>\n<p><strong>2026 年 12 月 24 日到 2027 年 1 月 24 日</strong>，K-POP 日历在首尔圈五个场馆共有<strong>11 场演出、29 夜</strong>：KSPO DOME 8 夜、高尺天空巨蛋 8、Inspire Arena 7、奥林匹克厅 3、蚕室学生体育馆 3。</p>\n<p>决定夜晚的是末班车：KSPO DOME 平日到 <strong>00:38</strong>，但周六、周日或<strong>法定节假日</strong>是 <strong>23:49</strong>，圣诞节（12 月 25 日）与元旦（1 月 1 日）都算在内。</p>\n<p>Inspire Arena 结束得更早：开往第二航站楼的免费接驳车末班是 23:30，第二航站楼往首尔的机场铁路末班车是 23:32。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='calendar'>各场馆日历</h2>\n<div class='table-wrap'><table class='data'>\n<caption>K-TripKit K-POP 演出日历，2026 年 12 月 24 日–2027 年 1 月 24 日（2026-12-14 确认，时间为 KST）</caption>\n<thead><tr><th scope='col'>艺人</th><th scope='col'>演出</th><th scope='col'>场馆</th><th scope='col'>日期与时间</th></tr></thead>\n<tbody>\n<tr><td>THE BOYZ</td><td>ZENERATION III</td><td>KSPO DOME</td><td>12/24 19:30・12/25 18:00・12/26 17:00・12/27 16:00</td></tr>\n<tr><td>J.Y. Park</td><td>WET</td><td>奥林匹克厅</td><td>12/24 20:00・12/25 17:00・12/26 18:00</td></tr>\n<tr><td>成始璄</td><td>年末演唱会</td><td>KSPO DOME</td><td>12/31 21:00・1/1 19:00・1/2 18:00・1/3 18:00</td></tr>\n<tr><td>NELL</td><td>Goodbye, Hello in NELL'S ROOM</td><td>蚕室学生体育馆</td><td>12/31 19:30・1/1 18:00・1/2 18:00</td></tr>\n<tr><td>Stray Kids</td><td>RUN IT SEOUL SPECIAL</td><td>高尺天空巨蛋</td><td>1/1 18:00・1/2 17:00</td></tr>\n<tr><td>HANRORO</td><td>Question Mark</td><td>Inspire Arena</td><td>1/2 18:00・1/3 17:00</td></tr>\n<tr><td>藤井风</td><td>Prema World Tour</td><td>高尺天空巨蛋</td><td>1/9（时间未定）</td></tr>\n<tr><td>SUPER JUNIOR-D&amp;E</td><td>D&amp;ESTIVAL: The 15/15</td><td>Inspire Arena</td><td>1/9・1/10（时间未定）</td></tr>\n<tr><td>米津玄师</td><td>GHOST World Tour</td><td>Inspire Arena</td><td>1/14 19:30・1/16 19:00・1/17 19:00</td></tr>\n<tr><td>NCT WISH</td><td>INTO THE WISH</td><td>高尺天空巨蛋</td><td>1/15 18:00・1/16 17:00</td></tr>\n<tr><td>PLAVE</td><td>KEEP IT MANIC · Encore</td><td>高尺天空巨蛋</td><td>1/22–1/24（时间未定）</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>日期与时间依各场馆自身日历（KSPO DOME・奥林匹克公园、KOPIS、Inspire Arena），2026-12-14 确认。「时间未定」表示场馆已公布日期但尚未公布开演时间。订票前请向场馆确认。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='venue-nights'>各场馆演出夜数</h2>\n{{FIGURE}}\n<p>KSPO DOME 与高尺天空巨蛋各 8 夜平分日历，Inspire Arena 以 7 夜随后。蚕室学生体育馆与自 2026 年 9 月 21 日起闭馆的蚕室室内体育馆是不同建筑，这 29 夜没有在那里的演出。</p>\n<p>公布票价的两场都在 Inspire Arena：HANRORO（1 月 2–3 日）<strong>132,000–143,000 韩元</strong>、米津玄师（1 月 14、16、17 日）<strong>143,000–172,000 韩元</strong>，都在 NOL 销售。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last-trains'>演出后的末班车</h2>\n<div class='table-wrap'><table class='data'>\n<caption>各场馆末班车与路线（2026-12-08 确认）</caption>\n<thead><tr><th scope='col'>场馆</th><th scope='col'>车站与步行</th><th scope='col'>平日末班</th><th scope='col'>周六日・节假日末班</th><th scope='col'>明洞 / 弘大 / 江南</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME</td><td>奥林匹克公园站（5・9 号线）3 号出口・10 分</td><td>00:38</td><td>23:49</td><td>50 / 50 / 40 分（换乘 2 / 1 / 1）</td></tr>\n<tr><td>高尺天空巨蛋</td><td>九一站（1 号线）2 号出口・3 分</td><td>23:07–00:27</td><td>23:10–00:19</td><td>45 / 35 / 45 分（换乘 1）</td></tr>\n<tr><td>Inspire Arena</td><td>机场铁路 机场货物厅舍站→免费接驳・步行 0 分</td><td>23:30 接驳</td><td>23:30 接驳</td><td>90 / 55 / 90 分（换乘 1）</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>时刻表数值依 K-TripKit 场馆表，2026-12-08 确认。周六、周日与节假日适用周末数值。KSPO DOME 周末末班车比平日早约 49 分钟；Inspire 接驳车只到第二航站楼，第二航站楼往首尔的机场铁路末班车是 23:32。</p>\n<p>高尺的急行列车不停九一站，请确认各站停靠班次；走 15 分钟到开峰站往往比出租车排队更快。KSPO DOME 走到 5 号线奥林匹克公园站 3 号出口约 10 分钟。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='holidays'>最容易忽略的两天：12 月 25 日与 1 月 1 日</h2>\n<p>两天都是星期五，但场馆时刻表把节假日当成周末。那两晚 KSPO DOME 末班车是 <strong>23:49</strong> 而不是 00:38，高尺是 <strong>23:10–00:19</strong> 而不是 23:07–00:27，KSPO 约早 49 分钟。</p>\n<p>12 月 31 日的演出使用平日时刻表：KSPO DOME 成始璄 21:00 开演，之后还有 00:38 的末班车；蚕室学生体育馆 NELL 是 19:30 开演。若演出超过末班车，替代方案是出租车：从 Inspire Arena 到首尔 70,000–90,000 韩元、60–80 分钟。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='tickets'>订票与要再确认的时间</h2>\n<p>还有四个日期显示「时间未定」：1 月 9 日藤井风、1 月 9–10 日 SUPER JUNIOR-D&amp;E、1 月 22–24 日 PLAVE。以末班车安排晚上的行程前，请再确认场馆页面。</p>\n<p>其余演出在日历上只有日期与时间，票价由各演出的订票页公布，本文不载。冬季演出都在室内，满场巨蛋散场后月台上的队伍也是时刻表的一部分。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>冬季演出夜的四个确认</h2>\n<ol>\n<li>在场馆本身的行程表确认日期与开演时间——本文列表为 2026 年 12 月 14 日基准。</li>\n<li>确认那晚是平日还是节假日：12 月 25 日与 1 月 1 日适用周末时刻表。</li>\n<li>从场馆末班车往回算：KSPO DOME 平日 00:38・周末 23:49，高尺 23:07–00:27・23:10–00:19，Inspire 23:30 接驳到 T2 与 23:32 的列车。</li>\n<li>出发前先订票：海外销售在场馆或订票页进行，年末的夜晚最先售完。</li>\n</ol>\n</section>"
+  },
+  "ko": {
+   "short": "11개 공연, 29일 밤, 12월 24일~1월 24일",
+   "kicker": "K-TripKit 블로그 · K-POP·공연",
+   "h1": "서울 연말 K-POP 캘린더: 12월 24일부터 1월 24일까지 11개 공연, 29일 밤",
+   "title": "서울 연말 K-POP 캘린더: 11개 공연, 29일 밤, 공연장별 정리",
+   "headline": "연말·연초 공연 29일 밤, 다섯 공연장",
+   "lead": "12월 24일부터 1월 24일까지 K-POP 캘린더에는 서울권 다섯 공연장에서 11개 공연, 29일 밤이 잡혀 있습니다. KSPO DOME 8일 밤, 고척스카이돔 8, 인스파이어 아레나 7, 올림픽홀 3, 잠실학생체육관 3입니다. 밤의 끝은 막차가 정하고, 성탄절(12월 25일)과 새해 첫날(1월 1일)에는 주말 시간표가 적용됩니다.",
+   "description": "서울 연말 K-POP 캘린더 12/24~1/24: 11개 공연, 29일 밤 — KSPO 8, 고척 8, 인스파이어 7, 올림픽홀 3, 잠실학생 3. 막차 KSPO 평일 00:38·주말 23:49, 고척 23:07–00:27·23:10–00:19. 2026-12-14 확인.",
+   "summary": [
+    "12월 24일부터 1월 24일까지 캘린더에는 11개 공연, 29일 밤이 잡혀 있습니다. KSPO DOME 8일 밤, 고척스카이돔 8, 인스파이어 아레나 7, 올림픽홀 3, 잠실학생체육관 3입니다.",
+    "성탄절과 새해 첫날은 평일이지만 주말 시간표를 씁니다. KSPO DOME 막차는 00:38이 아니라 23:49, 고척은 23:07–00:27이 아니라 23:10–00:19입니다.",
+    "인스파이어 아레나는 23:30 T2행 셔틀과 23:32 서울행 공항철도로 끝납니다. 고척에서는 급행이 구일역을 건너뛰므로 15분 걸어 개봉역으로 가는 편이 줄보다 빠를 때가 많습니다."
+   ],
+   "keywords": [
+    "서울 K-POP 공연 12월",
+    "서울 공연 1월 2027",
+    "KSPO DOME 막차",
+    "고척스카이돔 막차",
+    "인스파이어 아레나 셔틀"
+   ],
+   "cover_alt": "서울의 공연 밤을 그린 따뜻한 겨울 수채화: 불 켜진 돔 경기장, 패딩을 입은 팬들의 줄, 마지막 지하철과 도시 위로 내리는 눈",
+   "figure_alt": "12월 24일~1월 24일 공연장별 공연 밤 막대 차트: KSPO DOME 8, 고척스카이돔 8, 인스파이어 아레나 7, 올림픽홀 3, 잠실학생체육관 3",
+   "figure_caption": "2026년 12월 24일~2027년 1월 24일 공연장별 공연 밤 수(합 29일 밤). 사이트 K-POP 공연 일정 기준, 2026-12-14 확인.",
+   "figure": {
+    "unit": "nights",
+    "bars": [
+     {
+      "label": "KSPO DOME",
+      "text": "8",
+      "value": 8,
+      "note": "5·9호선"
+     },
+     {
+      "label": "고척",
+      "text": "8",
+      "value": 8,
+      "note": "1호선"
+     },
+     {
+      "label": "인스파이어",
+      "text": "7",
+      "value": 7,
+      "note": "공항철도 셔틀",
+      "tone": "accent"
+     },
+     {
+      "label": "올림픽홀",
+      "text": "3",
+      "value": 3,
+      "note": "올림픽공원"
+     },
+     {
+      "label": "잠실학생",
+      "text": "3",
+      "value": 3,
+      "note": "잠실"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "연말·연초에 서울에서 열리는 K-POP 공연은?",
+     "11개 공연 29일 밤입니다. 12월 24일부터 THE BOYZ와 박진영, 12월 31일~1월 3일 성시경·NELL·스트레이 키즈, 1월 2~3일 한로로, 1월 9일 후지이 카제, 1월 15~16일 NCT WISH, 1월 14·16·17일 요네즈 켄시, 1월 9~10일 슈퍼주니어-D&E, 1월 22~24일 PLAVE입니다."
+    ],
+    [
+     "KSPO DOME 공연 끝난 뒤 막차는 몇 시인가요?",
+     "평일 00:38, 토요일·일요일·공휴일 23:49입니다. 5호선 왕십리 방향이며 올림픽공원역 3번 출구에서 도보 10분입니다."
+    ],
+    [
+     "성탄절과 새해 첫날에도 주말 시간표인가요?",
+     "네. 공연장 표는 공휴일을 주말과 같이 봅니다. 12월 25일과 1월 1일에는 주말 막차가 적용됩니다."
+    ],
+    [
+     "인스파이어 아레나에서 밤에 서울로 어떻게 돌아가나요?",
+     "무료 셔틀은 T2행만 다니고 막차가 23:30입니다. T2에서 서울 방향 공항철도 막차는 23:32입니다. 서울까지 택시는 약 70,000~90,000원, 60~80분입니다."
+    ],
+    [
+     "고척스카이돔 막차는 몇 시인가요?",
+     "평일 23:07–00:27, 주말 23:10–00:19이고, 1호선 구일역 2번 출구에서 도보 3분입니다. 급행은 구일역을 건너뛰며, 15분 걸어 개봉역으로 가는 편이 줄보다 빠를 때가 많습니다."
+    ]
+   ],
+   "sources": [
+    [
+     "KSPO DOME · 올림픽공원 일정",
+     "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoList?mid=a20301010100"
+    ],
+    [
+     "KOPIS 공연 목록 · 고척스카이돔",
+     "https://nuggets.kr/venues/%EA%B3%A0%EC%B2%99%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%8F%94"
+    ],
+    [
+     "인스파이어 아레나 — 공연(한로로, 요네즈 켄시)",
+     "https://www.inspireresorts.com/ko/entertainment/performance"
+    ],
+    [
+     "KOPIS 목록 · 잠실학생체육관",
+     "https://nuggets.kr/venues/%EC%9E%A0%EC%8B%A4%ED%95%99%EC%83%9D%EC%B2%B4%EC%9C%A1%EA%B4%80%20(%EB%B3%B8%EA%B4%80)"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>결론: 11개 공연, 29일 밤, 다섯 공연장</h2>\n<p><strong>2026년 12월 24일부터 2027년 1월 24일</strong>까지 K-POP 캘린더에는 서울권 다섯 공연장에서 <strong>11개 공연, 29일 밤</strong>이 잡혀 있습니다. KSPO DOME 8일 밤, 고척스카이돔 8, 인스파이어 아레나 7, 올림픽홀 3, 잠실학생체육관 3입니다.</p>\n<p>밤을 결정하는 것은 막차입니다. KSPO DOME은 평일 <strong>00:38</strong>이지만 토·일·<strong>공휴일</strong>은 <strong>23:49</strong>이고, 성탄절(12월 25일)과 새해 첫날(1월 1일)이 여기에 들어갑니다.</p>\n<p>인스파이어 아레나는 더 이릅니다. T2행 무료 셔틀 막차가 23:30이고, T2에서 서울 방향 공항철도 막차가 23:32입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='calendar'>공연장별 캘린더</h2>\n<div class='table-wrap'><table class='data'>\n<caption>K-TripKit K-POP 공연 일정, 2026년 12월 24일~2027년 1월 24일(2026-12-14 확인, 시각 KST)</caption>\n<thead><tr><th scope='col'>아티스트</th><th scope='col'>공연</th><th scope='col'>공연장</th><th scope='col'>날짜와 시각</th></tr></thead>\n<tbody>\n<tr><td>THE BOYZ</td><td>ZENERATION III</td><td>KSPO DOME</td><td>12/24 19:30 · 12/25 18:00 · 12/26 17:00 · 12/27 16:00</td></tr>\n<tr><td>박진영 (J.Y. Park)</td><td>WET</td><td>올림픽홀</td><td>12/24 20:00 · 12/25 17:00 · 12/26 18:00</td></tr>\n<tr><td>성시경</td><td>연말 콘서트</td><td>KSPO DOME</td><td>12/31 21:00 · 1/1 19:00 · 1/2 18:00 · 1/3 18:00</td></tr>\n<tr><td>NELL</td><td>Goodbye, Hello in NELL'S ROOM</td><td>잠실학생체육관</td><td>12/31 19:30 · 1/1 18:00 · 1/2 18:00</td></tr>\n<tr><td>스트레이 키즈</td><td>RUN IT SEOUL SPECIAL</td><td>고척스카이돔</td><td>1/1 18:00 · 1/2 17:00</td></tr>\n<tr><td>한로로</td><td>Question Mark</td><td>인스파이어 아레나</td><td>1/2 18:00 · 1/3 17:00</td></tr>\n<tr><td>후지이 카제</td><td>Prema World Tour</td><td>고척스카이돔</td><td>1/9 (시각 미정)</td></tr>\n<tr><td>슈퍼주니어-D&amp;E</td><td>D&amp;ESTIVAL: The 15/15</td><td>인스파이어 아레나</td><td>1/9 · 1/10 (시각 미정)</td></tr>\n<tr><td>요네즈 켄시</td><td>GHOST World Tour</td><td>인스파이어 아레나</td><td>1/14 19:30 · 1/16 19:00 · 1/17 19:00</td></tr>\n<tr><td>NCT WISH</td><td>INTO THE WISH</td><td>고척스카이돔</td><td>1/15 18:00 · 1/16 17:00</td></tr>\n<tr><td>PLAVE</td><td>KEEP IT MANIC · Encore</td><td>고척스카이돔</td><td>1/22~1/24 (시각 미정)</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>날짜와 시각은 공연장 자체 일정(KSPO DOME·올림픽공원, KOPIS, 인스파이어 아레나) 기준, 2026-12-14 확인. \"시각 미정\"은 공연장이 날짜만 공개하고 시작 시각을 아직 내지 않은 경우입니다. 예매 전 공연장에서 확인하세요.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='venue-nights'>공연장별 공연 밤</h2>\n{{FIGURE}}\n<p>KSPO DOME과 고척스카이돔이 8일 밤씩으로 캘린더를 나눠 갖고, 인스파이어 아레나가 7일 밤으로 뒤를 잇습니다. 잠실학생체육관은 2026년 9월 21일부터 휴관한 잠실실내체육관과 다른 건물이며, 이 29일 밤 중 그곳의 공연은 없습니다.</p>\n<p>가격이 공개된 두 공연은 모두 인스파이어 아레나입니다. 한로로(1월 2~3일) <strong>132,000~143,000원</strong>, 요네즈 켄시(1월 14·16·17일) <strong>143,000~172,000원</strong>이고 둘 다 NOL에서 판매합니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last-trains'>공연 끝난 뒤 막차</h2>\n<div class='table-wrap'><table class='data'>\n<caption>공연장별 막차와 경로(2026-12-08 확인)</caption>\n<thead><tr><th scope='col'>공연장</th><th scope='col'>역과 도보</th><th scope='col'>평일 막차</th><th scope='col'>토·일·공휴일 막차</th><th scope='col'>명동 / 홍대 / 강남</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME</td><td>올림픽공원역(5·9호선) 3번 출구 · 10분</td><td>00:38</td><td>23:49</td><td>50 / 50 / 40분 (환승 2 / 1 / 1)</td></tr>\n<tr><td>고척스카이돔</td><td>구일역(1호선) 2번 출구 · 3분</td><td>23:07–00:27</td><td>23:10–00:19</td><td>45 / 35 / 45분 (환승 1)</td></tr>\n<tr><td>인스파이어 아레나</td><td>공항철도 공항화물청사역 → 무료 셔틀 · 도보 0분</td><td>23:30 셔틀</td><td>23:30 셔틀</td><td>90 / 55 / 90분 (환승 1)</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>시각표 수치는 K-TripKit 공연장 표 기준, 2026-12-08 확인. 토요일·일요일·공휴일에는 주말 값이 적용됩니다. KSPO DOME 주말 막차는 평일보다 약 49분 이르고, 인스파이어 셔틀은 T2행만 다니며 T2 서울 방향 공항철도 막차는 23:32입니다.</p>\n<p>고척에서는 급행이 구일역을 건너뛰므로 완행을 확인하세요. 15분 걸어 개봉역으로 가는 편이 택시 승강장 줄보다 빠를 때가 많습니다. KSPO DOME에서는 5호선 올림픽공원역 3번 출구까지 도보 10분입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='holidays'>사람들이 걸리는 두 날: 12월 25일과 1월 1일</h2>\n<p>둘 다 금요일이지만 공연장 시간표는 공휴일을 주말로 봅니다. 그날 밤 KSPO DOME 막차는 00:38이 아니라 <strong>23:49</strong>, 고척은 23:07–00:27이 아니라 <strong>23:10–00:19</strong>입니다. KSPO 기준 약 49분 이릅니다.</p>\n<p>12월 31일 공연은 평일 시간표입니다. KSPO DOME 성시경은 21:00 시작에 막차 00:38이 뒤따르고, 잠실학생체육관 NELL은 19:30 시작입니다. 공연이 막차를 넘기면 택시가 대안입니다. 인스파이어 아레나에서 서울까지 70,000~90,000원, 60~80분입니다.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='tickets'>예매와 확인할 시각</h2>\n<p>시작 시각이 아직 \"미정\"인 날짜가 넷 있습니다. 후지이 카제 1월 9일, 슈퍼주니어-D&amp;E 1월 9~10일, PLAVE 1월 22~24일입니다. 막차를 기준으로 저녁 일정을 짜기 전에 공연장 페이지를 다시 확인하세요.</p>\n<p>나머지 공연은 캘린더에 날짜와 시각만 있습니다. 가격은 예매 페이지에서 공연별로 공개하며 이 글에는 싣지 않았습니다. 겨울 공연은 실내이고, 매진된 돔공연 뒤 승강장 대기 시간도 시간표의 일부입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>겨울 공연 밤, 네 가지 확인</h2>\n<ol>\n<li>공연장 자체 일정에서 날짜와 시작 시각을 확인하세요. 이 글의 목록은 2026년 12월 14일 기준입니다.</li>\n<li>그날이 평일인지 공휴일인지 보세요. 12월 25일과 1월 1일은 주말 시간표입니다.</li>\n<li>공연장 막차에서 거꾸로 세세요. KSPO DOME 평일 00:38·주말 23:49, 고척 23:07–00:27·23:10–00:19, 인스파이어 23:30 T2 셔틀과 23:32 열차입니다.</li>\n<li>출발 전에 예매하세요. 해외 판매는 공연장이나 예매 페이지에서 진행되고, 연말 밤이 가장 먼저 매진됩니다.</li>\n</ol>\n</section>"
+  }
+ }
+}
