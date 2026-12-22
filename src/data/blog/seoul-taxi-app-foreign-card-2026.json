@@ -489,6 +489,200 @@
     ]
    ],
    "body": "<section class='section prose'>\n<h2 id='short-answer'>결론</h2>\n<p>서울에서 길에서 택시를 잡으면 계정도, 앱도, 등록 카드도 필요 없습니다. 미터기는 <strong>기본 1.6km까지 4,800원</strong>, 이후 <strong>131m당 100원</strong>, 차가 느릴 때는 <strong>30초당 100원</strong>을 받습니다.</p>\n<p>그 미터기는 앱이 썼을 그 미터기입니다. 시계에 따라 달라지는 것은 숫자입니다. <strong>5km</strong> 승차가 낮에는 <strong>7,400원</strong>, 23:00–02:00에는 심야 40%가 적용돼 <strong>10,340원</strong>입니다.</p>\n<p>앱 실패를 새벽 문제가 아니라 작은 문제로 만드는 것은 두 가지입니다. 적어 둔 <strong>한글 주소</strong>, 그리고 카드를 거절하는 단말기를 위한 <strong>현금 2~3만 원</strong>.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='meter'>미터기가 하는 일</h2>\n<p>요금은 공표돼 있고, 눈앞의 화면에서 직접 확인할 수 있을 만큼 단순합니다.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>서울 택시의 거리·시간대별 요금, 거리분만 계산(서울시, 2026년 12월 11일 확인)</caption>\n<thead><tr><th scope='col'>승차</th><th scope='col' class='num'>15:00</th><th scope='col' class='num'>22:30</th><th scope='col' class='num'>23:30</th></tr></thead>\n<tbody>\n<tr><td>3km</td><td class='num'>5,900원</td><td class='num'>7,120원</td><td class='num'>8,240원</td></tr>\n<tr><td>5km</td><td class='num'>7,400원</td><td class='num'>8,920원</td><td class='num'>10,340원</td></tr>\n<tr><td>8km</td><td class='num'>9,700원</td><td class='num'>11,680원</td><td class='num'>13,560원</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>공표 요금표로 거리만 계산한 추정치입니다. 시속 15.72km 미만에서는 30초당 100원이 더해지므로 정체가 유일하게 이 숫자를 크게 흔드는 변수입니다.</p>\n<p>심야 할증은 마지막에 붙는 것이 아니라 미터기의 기본요금과 거리요금이 심야용으로 바뀝니다. 그래서 23:30의 5km는 '낮 요금 + 40%'가 아니라 다른 요금입니다. 서울 밖으로 나가면 20%가 더해지고, 심야와 겹치면 최대 60%입니다.</p>\n<p>심야 요금은 별도의 반올림된 요금표입니다. <strong>1.6km까지 ₩6,700</strong>, <strong>131m당 ₩140</strong>입니다. 5km면 6,700 + 26 × 140 = <strong>₩10,340</strong>입니다. 낮 요금의 40%를 곱하면(7,400 × 1.4 = ₩10,360) ₩20이 더 나오지만, 미터기는 요금표를 바꾸는 것이지 낮 요금을 곱하지 않습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>23:00이라는 선</h2>\n<p>심야 요금은 22:00–04:00이지만 하나의 요율이 아닙니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>서울 택시 시간대별 요율(서울시, 2026년 12월 11일 확인)</caption>\n<thead><tr><th scope='col'>시간</th><th scope='col' class='num'>기본 1.6km</th><th scope='col' class='num'>131m당</th><th scope='col'>할증</th></tr></thead>\n<tbody>\n<tr><td>04:00–22:00</td><td class='num'>4,800원</td><td class='num'>100원</td><td>없음</td></tr>\n<tr><td>22:00–23:00, 02:00–04:00</td><td class='num'>5,800원</td><td class='num'>120원</td><td>20%</td></tr>\n<tr><td>23:00–02:00</td><td class='num'>6,700원</td><td class='num'>140원</td><td>40%</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>모범·대형 택시는 다른 표를 씁니다. 3km까지 7,000원, 심야 8,400원입니다. 시계외는 20%가 더해지고 심야와 겹치면 최대 60%입니다.</p>\n<p>실제로 문제가 되는 구간은 23:00–02:00이고, 공연이나 늦은 저녁이 끝나는 시간과 정확히 겹칩니다. 40분 먼저 나오는 것이 같은 5km에서 8,920원과 10,340원을 가릅니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='compare'>그 시간의 지하철과 비교</h2>\n<p>지하철은 <strong>1,550원</strong>, 버스는 <strong>1,500원</strong>입니다. 자정의 5km 택시는 지하철 여섯 번 반과 맞먹습니다. 그 비교가 성립하는 것은 열차가 다니는 동안뿐입니다.</p>\n<p>서울 막차는 노선과 요일에 따라 대략 23:30에서 00:50 사이에 도심을 떠나고, 그 뒤에는 택시가 사치가 아니라 유일한 수단입니다. 지하철에 기대는 계획이라면 먼저 내 노선과 요일의 막차를 확인하세요. 23:20의 판단과 23:40의 판단 사이가 곧 요금입니다.</p>\n<p>둘 이상이면 계산이 금방 뒤집힙니다. 10,340원을 둘로 나누면 1인 5,170원으로 지하철 요금에 가까워지고, 문에서 문까지의 시간이 이깁니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='address'>주소 카드가 앱보다 하는 일</h2>\n<p>기사는 한글 주소와 눈에 띄는 건물로 길을 찾습니다. 영어 시설 이름만 보여 주면 고개를 끄덕이고 다른 건물에 닿기 쉽습니다. 서울에는 이름이 바뀌거나 옮겨 간 공연장이 적지 않습니다.</p>\n<p>이 사이트 택시 도구는 지원하는 장소의 한글 도로명 주소를 출력하고, 기사가 자기 내비게이션에 입력할 수 있는 형식입니다. 데이터가 없다면 한글 주소를 캡처한 화면도 종이만큼 쓸모가 있습니다.</p>\n<p>발음이 문제라면 <strong>1330</strong> 관광 통역이 24시간 무료입니다. 휴대전화를 기사에게 건네고 목적지와 결제 방법을 통역사가 말하게 하세요. 멈춰 버린 택시를 다시 움직이는 가장 싼 방법입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='pay'>결제, 그리고 카드가 막힐 때</h2>\n<p>콘솔의 단말기는 한국 카드를 확실히 읽고 T-money도 됩니다. 불확실한 것은 해외 카드이고, 몇 번을 다시 긁어도 거절 이유는 알 수 없습니다.</p>\n<p>그래서 카드를 먼저 내고 현금을 준비합니다. 현금 결제는 흔한 일이고 미터기가 곧 가격입니다. 기사가 찍어 주는 영수증에는 차 번호가 있어, 물건을 두고 내렸을 때 유일한 단서가 됩니다. 매번 받으세요.</p>\n<p>공항이나 큰 호텔에서는 정액을 제안받을 수 있지만 받을 의무는 없습니다. 미터기가 원칙이고, 위 표와 대조할 수 있는 숫자입니다.</p>\n{{CTA}}\n</section>"
+  },
+  "es": {
+   "short": "Taxímetro: 7.400 → 10.340",
+   "kicker": "Blog de K-TripKit · Aeropuerto y transporte",
+   "h1": "Cuando la app de taxi no acepta tu tarjeta: lo que hace el taxímetro de Seúl en su lugar",
+   "lead": "Un taxi cogido en la calle funciona sin cuenta, sin app y sin tarjeta guardada, y el taxímetro es el mismo que habría cobrado la app. Esto es lo que ese taxímetro hace con un viaje de 5 km a las 15:00 y a las 23:30 — ₩7.400 frente a ₩10.340 — más la tarjeta de direcciones y el efectivo que deberías guardar para el final.",
+   "title": "Taxi en Seúl cuando falla la app: lee el taxímetro, no la app",
+   "headline": "Taxi en Seúl sin la app: el taxímetro, las bandas nocturnas y la tarjeta con la dirección",
+   "description": "Tarifas de taxi en Seúl según el taxímetro: ₩4.800 por los primeros 1,6 km, ₩100 cada 131 m, ₩100 cada 30 s, y banda nocturna del 40% de 23:00 a 02:00. 5 km: ₩7.400 de día, ₩10.340 a medianoche. Comprobado el 11 dic 2026.",
+   "summary": [
+    "Un taxi de Seúl cogido en la calle no necesita cuenta, app ni tarjeta guardada, y cobra el taxímetro publicado: ₩4.800 por los primeros 1,6 km, ₩100 cada 131 m, ₩100 cada 30 segundos.",
+    "El mismo viaje de 5 km cuesta ₩7.400 por la tarde, ₩8.920 entre las 22:00 y las 23:00, y ₩10.340 entre las 23:00 y las 02:00, cuando se aplica la banda nocturna del 40%.",
+    "Lleva la dirección en coreano en papel y algo de efectivo: una tarjeta extranjera que falla en un taxi es un problema que se resuelve en la puerta, no a la 01:00 con el taxímetro corriendo."
+   ],
+   "keywords": [
+    "kakao taxi tarjeta extranjera",
+    "tarifa taxi seul noche",
+    "taxi seul sin app",
+    "taxi corea efectivo",
+    "taximetro seul"
+   ],
+   "cover_alt": "Vista nocturna desde el asiento trasero de un taxi de Seúl, un taxímetro iluminado en el salpicadero y las luces húmedas de la calle a través del parabrisas",
+   "figure_alt": "Gráfico de barras de un taxi de 5 km en Seúl según la franja horaria: 7.400 wones de día, 8.920 wones 22:00–23:00, 10.340 wones 23:00–02:00",
+   "figure_caption": "Estimación del taxímetro solo por distancia para un taxi de 5 km en Seúl según la franja horaria, calculada con la tabla de tarifas publicada, comprobada el 11 dic 2026.",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "15:00",
+      "text": "₩7.400",
+      "value": 7400,
+      "note": "taxímetro de día"
+     },
+     {
+      "label": "22:30",
+      "text": "₩8.920",
+      "value": 8920,
+      "note": "banda del 20%"
+     },
+     {
+      "label": "23:30",
+      "text": "₩10.340",
+      "value": 10340,
+      "note": "banda del 40%",
+      "tone": "accent"
+     },
+     {
+      "label": "01:00",
+      "text": "₩10.340",
+      "value": 10340,
+      "note": "misma banda del 40%",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "¿Los taxis de Seúl aceptan tarjetas de crédito extranjeras?",
+     "La mayoría de los coches tienen un lector en la consola y las tarjetas coreanas funcionan siempre. Con una tarjeta extranjera la cosa es menos segura — algunos terminales las rechazan y el conductor no sabe decirte por qué. Lleva ₩20.000–30.000 en efectivo como alternativa y el viaje nunca se convierte en una negociación."
+    ],
+    [
+     "¿Cómo se calcula la tarifa?",
+     "El taxímetro cobra ₩4.800 por los primeros 1,6 km, luego ₩100 cada 131 m, más ₩100 cada 30 segundos cuando el coche va por debajo de 15,72 km/h. Redondea el importe final al múltiplo de ₩10 más cercano. Las tarifas nocturnas sustituyen a estos números en vez de añadirse al final."
+    ],
+    [
+     "¿Sale más barato esperar hasta después de las 02:00?",
+     "Un poco. La banda del 40% va de 23:00 a 02:00 y baja al 20% de 02:00 a 04:00, así que el mismo viaje de 5 km cae de ₩10.340 a ₩8.920. Antes de las 22:00 no hay recargo alguno."
+    ],
+    [
+     "¿Qué le muestro al conductor si no puedo decir la dirección?",
+     "La dirección en coreano o el nombre de la estación en coreano, escrito o en pantalla. La herramienta de taxi del sitio imprime la dirección de vía con nombre en coreano para los sitios que cubre; solo el nombre en inglés del recinto a menudo consigue un asentimiento y el destino equivocado."
+    ],
+    [
+     "¿Hay que dejar propina?",
+     "No. El taxímetro es el precio, el redondeo es a ₩10 y no se espera propina. Pide el recibo — lleva el número de coche, que es lo que necesitas si te dejas algo."
+    ]
+   ],
+   "sources": [
+    [
+     "Gobierno Metropolitano de Seúl — sistema de tarifas de taxi y recargo nocturno",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ],
+    [
+     "Gobierno Metropolitano de Seúl — 서울 택시요금 (tabla de tarifas, actualizada 2026)",
+     "https://news.seoul.go.kr/traffic/archives/1659"
+    ],
+    [
+     "Seoul Metro — tarifas y billetes de un solo viaje",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "VisitKorea — línea de ayuda 1330 Korea Travel Hotline",
+     "https://english.visitkorea.or.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>La respuesta rápida</h2>\n<p>Coge un taxi en la calle en Seúl y no necesitas cuenta, ni app, ni tarjeta guardada. El taxímetro cobra <strong>₩4.800 por los primeros 1,6 km</strong>, luego <strong>₩100 cada 131 m</strong>, y <strong>₩100 cada 30 segundos</strong> cuando el tráfico va lento.</p>\n<p>Ese taxímetro es el mismo que habría usado la app. Lo que cambia con el reloj: un <strong>viaje de 5 km</strong> cuesta <strong>₩7.400</strong> por la tarde y <strong>₩10.340</strong> entre las 23:00 y las 02:00, cuando la banda nocturna es del 40%.</p>\n<p>Dos cosas hacen de una app caída un problema pequeño en vez de uno de medianoche: la dirección en coreano escrita, y <strong>₩20.000–30.000</strong> en efectivo para el terminal que rechaza tu tarjeta.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='meter'>Qué está haciendo el taxímetro</h2>\n<p>La tarifa es pública y bastante sencilla para comprobarla en la pantalla que tienes delante.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>Taxímetro de Seúl por distancia y franja horaria, solo el componente de distancia (Gobierno Metropolitano de Seúl, comprobado el 11 dic 2026)</caption>\n<thead><tr><th scope='col'>Viaje</th><th scope='col' class='num'>15:00</th><th scope='col' class='num'>22:30</th><th scope='col' class='num'>23:30</th></tr></thead>\n<tbody>\n<tr><td>3 km</td><td class='num'>₩5.900</td><td class='num'>₩7.120</td><td class='num'>₩8.240</td></tr>\n<tr><td>5 km</td><td class='num'>₩7.400</td><td class='num'>₩8.920</td><td class='num'>₩10.340</td></tr>\n<tr><td>8 km</td><td class='num'>₩9.700</td><td class='num'>₩11.680</td><td class='num'>₩13.560</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Estimaciones calculadas con la tabla de tarifas publicada solo por distancia. El tiempo de espera añade ₩100 cada 30 segundos por debajo de 15,72 km/h, así que un atasco es lo único que puede mover mucho estas cifras.</p>\n<p>El recargo nocturno no se añade al final del viaje: el taxímetro cambia a tarifa base y tarifa por distancia nocturnas, y por eso un viaje de 5 km a las 23:30 es una tarifa distinta y no la tarifa de día más el 40%. Los trayectos que salen de Seúl añaden otro 20%, y los dos juntos tienen un tope del 60%.</p>\n<p>Las tarifas nocturnas son su propia tabla redondeada: <strong>₩6.700</strong> por los primeros 1,6 km y <strong>₩140 cada 131 m</strong>. En 5 km eso es 6.700 + 26 × 140 = <strong>₩10.340</strong>; tomar el 40% de la tarifa de día (7.400 × 1,4 = ₩10.360) da una cifra ₩20 más alta, porque el taxímetro cambia de tarifa en vez de multiplicar la tarifa de día.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>La línea de las 23:00</h2>\n<p>Las bandas nocturnas van de las 22:00 a las 04:00, pero no son una sola tarifa.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Tarifas de taxi en Seúl por banda (Gobierno Metropolitano de Seúl, comprobado el 11 dic 2026)</caption>\n<thead><tr><th scope='col'>Horas</th><th scope='col' class='num'>Primeros 1,6 km</th><th scope='col' class='num'>Por 131 m</th><th scope='col'>Recargo</th></tr></thead>\n<tbody>\n<tr><td>04:00–22:00</td><td class='num'>₩4.800</td><td class='num'>₩100</td><td>ninguno</td></tr>\n<tr><td>22:00–23:00, 02:00–04:00</td><td class='num'>₩5.800</td><td class='num'>₩120</td><td>20%</td></tr>\n<tr><td>23:00–02:00</td><td class='num'>₩6.700</td><td class='num'>₩140</td><td>40%</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Los taxis de lujo y las berlinas grandes usan otra tabla: ₩7.000 por los primeros 3 km, y ₩8.400 de noche. Los viajes fuera de la ciudad añaden un 20%, con un tope del 60% junto con la tarifa nocturna.</p>\n<p>La banda que importa es la de 23:00–02:00, que es justo cuando termina un concierto o una cena tardía. Salir 40 minutos antes puede ser la diferencia entre ₩8.920 y ₩10.340 en los mismos 5 km.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='compare'>Taxi contra el metro a esa hora</h2>\n<p>El metro cuesta <strong>₩1.550</strong> por viaje y el autobús <strong>₩1.500</strong>, así que un taxi de 5 km a medianoche cuesta más o menos lo de seis viajes y medio en metro. Esa comparación solo es correcta mientras los trenes funcionan.</p>\n<p>Los últimos trenes de Seúl salen del centro aproximadamente entre las 23:30 y las 00:50 según la línea y el día, y después el taxi no es un lujo, es la única opción. Si tu plan depende del metro, mira primero el último tren de tu línea y tu día — la diferencia entre decidir a las 23:20 y a las 23:40 es toda la tarifa.</p>\n<p>Para dos o más personas la aritmética se invierte rápido: ₩10.340 dividido entre dos son ₩5.170 cada uno, lo bastante cerca de una tarifa de metro como para que gane el tiempo de puerta a puerta.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='address'>La tarjeta con la dirección hace más que la app</h2>\n<p>Los conductores navegan por dirección coreana y punto de referencia. Solo el nombre en inglés del recinto consigue un asentimiento y, a veces, el edificio equivocado — Seúl tiene varios recintos renombrados y reubicados.</p>\n<p>La herramienta de taxi del sitio imprime la dirección de vía con nombre en coreano para los lugares que cubre, que es el formato que el conductor puede teclear en su propia navegación. Si no tienes datos, una captura de pantalla de la dirección en coreano sirve igual que el papel.</p>\n<p>Cuando el problema es la pronunciación, la línea de ayuda de viajes <strong>1330</strong> interpreta gratis, 24 horas al día: pasa el teléfono al conductor y deja que el intérprete diga el destino y la pregunta sobre el pago. Es la solución más barata para un taxi que se ha quedado parado.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='pay'>Pagar, y qué hacer cuando falla la tarjeta</h2>\n<p>El lector de la consola acepta tarjetas coreanas con fiabilidad y también tarjetas de transporte T-money. La tarjeta extranjera es la parte incierta, y por más que lo intentes no vas a descubrir por qué un terminal la rechaza.</p>\n<p>Así que: ofrece primero la tarjeta, y ten el efectivo listo. Pagar en efectivo es normal, el taxímetro es el precio, y el recibo que imprime el conductor lleva el número de coche — el único dato que hace que un teléfono perdido vuelva. Tómalo siempre.</p>\n<p>En el aeropuerto y en los hoteles grandes el conductor puede ofrecer una tarifa fija. No tienes que aceptarla; el taxímetro es la norma, y es la cifra que puedes contrastar con la tabla de arriba.</p>\n{{CTA}}\n</section>\n"
+  },
+  "id": {
+   "short": "Argo: 7.400 → 10.340",
+   "kicker": "Blog K-TripKit · Bandara & transportasi",
+   "h1": "Saat aplikasi taksi tidak menerima kartu Anda: apa yang dilakukan argo Seoul sebagai gantinya",
+   "lead": "Taksi yang dihentikan di jalan berfungsi tanpa akun, tanpa aplikasi, dan tanpa kartu tersimpan, dan argonya sama dengan yang akan ditagihkan aplikasi. Ini yang dilakukan argo itu pada perjalanan 5 km pukul 15:00 dan pukul 23:30 — ₩7.400 versus ₩10.340 — plus kartu alamat dan tunai yang sebaiknya Anda simpan untuk akhir.",
+   "title": "Taksi Seoul saat aplikasi gagal: baca argo, bukan aplikasinya",
+   "headline": "Taksi Seoul tanpa aplikasi: argo, pita malam, dan kartu alamat",
+   "description": "Tarif taksi Seoul dari argo: ₩4.800 untuk 1,6 km pertama, ₩100 tiap 131 m, ₩100 tiap 30 detik, dan pita malam 40% dari 23:00 sampai 02:00. 5 km: ₩7.400 siang, ₩10.340 tengah malam. Dicek 11 Des 2026.",
+   "summary": [
+    "Taksi Seoul yang dihentikan di jalan tidak butuh akun, aplikasi, atau kartu tersimpan, dan menagih argo resmi: ₩4.800 untuk 1,6 km pertama, ₩100 tiap 131 m, ₩100 tiap 30 detik.",
+    "Perjalanan 5 km yang sama berbiaya ₩7.400 sore hari, ₩8.920 antara pukul 22:00 dan 23:00, dan ₩10.340 antara pukul 23:00 dan 02:00, saat pita malam 40% berlaku.",
+    "Bawa alamat dalam bahasa Korea di kertas dan sedikit tunai: kartu asing yang gagal di taksi adalah masalah yang diselesaikan di pintu, bukan pukul 01:00 dengan argo tetap berjalan."
+   ],
+   "keywords": [
+    "kakao taxi kartu asing",
+    "tarif taksi seoul malam",
+    "taksi seoul tanpa aplikasi",
+    "taksi korea tunai",
+    "argo taksi seoul"
+   ],
+   "cover_alt": "Pemandangan malam dari jok belakang taksi Seoul, argo menyala di dasbor dan lampu jalan yang basah terlihat lewat kaca depan",
+   "figure_alt": "Grafik batang perjalanan taksi 5 km di Seoul menurut pita waktu: 7.400 won siang, 8.920 won 22:00–23:00, 10.340 won 23:00–02:00",
+   "figure_caption": "Perkiraan argo hanya berdasarkan jarak untuk taksi 5 km di Seoul menurut pita waktu, dihitung dari tabel tarif resmi, dicek 11 Des 2026.",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "15:00",
+      "text": "₩7.400",
+      "value": 7400,
+      "note": "argo siang"
+     },
+     {
+      "label": "22:30",
+      "text": "₩8.920",
+      "value": 8920,
+      "note": "pita 20%"
+     },
+     {
+      "label": "23:30",
+      "text": "₩10.340",
+      "value": 10340,
+      "note": "pita 40%",
+      "tone": "accent"
+     },
+     {
+      "label": "01:00",
+      "text": "₩10.340",
+      "value": 10340,
+      "note": "pita 40% yang sama",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "Apakah taksi Seoul menerima kartu kredit asing?",
+     "Sebagian besar mobil punya pembaca kartu di konsol dan kartu Korea selalu berhasil. Kartu asing kurang pasti — sebagian terminal menolaknya, dan pengemudi tidak bisa menjelaskan kenapa. Bawa ₩20.000–30.000 tunai sebagai cadangan dan perjalanan tidak pernah jadi negosiasi."
+    ],
+    [
+     "Bagaimana tarifnya dihitung?",
+     "Argo menagih ₩4.800 untuk 1,6 km pertama, lalu ₩100 tiap 131 m, plus ₩100 tiap 30 detik saat mobil di bawah 15,72 km/jam. Jumlah akhirnya dibulatkan ke kelipatan ₩10 terdekat. Tarif malam menggantikan angka ini, bukan ditambahkan di akhir."
+    ],
+    [
+     "Apakah lebih murah menunggu sampai setelah pukul 02:00?",
+     "Sedikit. Pita 40% berlaku 23:00–02:00 dan turun ke 20% dari 02:00 sampai 04:00, jadi taksi 5 km yang sama turun dari ₩10.340 ke ₩8.920. Sebelum pukul 22:00 tidak ada tambahan sama sekali."
+    ],
+    [
+     "Apa yang saya tunjukkan ke pengemudi kalau tidak bisa menyebut alamatnya?",
+     "Alamat dalam bahasa Korea atau nama stasiun dalam bahasa Korea, tertulis atau di layar. Alat taksi situs ini mencetak alamat jalan bernama Korea untuk tempat-tempat yang dicakupnya; nama venue dalam bahasa Inggris saja sering hanya dibalas anggukan dan tujuan yang salah."
+    ],
+    [
+     "Apakah perlu memberi tip?",
+     "Tidak. Argo adalah harganya, pembulatan ke ₩10, dan tip tidak diharapkan. Minta struknya — di situ ada nomor mobil, yang Anda perlukan kalau meninggalkan barang."
+    ]
+   ],
+   "sources": [
+    [
+     "Pemerintah Metropolitan Seoul — sistem tarif taksi dan tambahan malam",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ],
+    [
+     "Pemerintah Metropolitan Seoul — 서울 택시요금 (tabel tarif, diperbarui 2026)",
+     "https://news.seoul.go.kr/traffic/archives/1659"
+    ],
+    [
+     "Seoul Metro — tarif dan tiket sekali jalan",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "VisitKorea — 1330 Korea Travel Hotline",
+     "https://english.visitkorea.or.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>Jawaban singkat</h2>\n<p>Hentikan taksi Seoul di jalan dan Anda tidak butuh akun, aplikasi, maupun kartu tersimpan. Argo menagih <strong>₩4.800 untuk 1,6 km pertama</strong>, lalu <strong>₩100 tiap 131 m</strong>, dan <strong>₩100 tiap 30 detik</strong> saat lalu lintas lambat.</p>\n<p>Argo itu sama dengan yang akan dipakai aplikasi. Yang berubah mengikuti jam: <strong>perjalanan 5 km</strong> berbiaya <strong>₩7.400</strong> sore hari dan <strong>₩10.340</strong> antara pukul 23:00 dan 02:00, saat pita malamnya 40%.</p>\n<p>Dua hal membuat aplikasi yang gagal jadi masalah kecil alih-alih masalah tengah malam: alamat dalam bahasa Korea yang tertulis, dan <strong>₩20.000–30.000</strong> tunai untuk terminal yang menolak kartu Anda.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='meter'>Apa yang dilakukan argo</h2>\n<p>Tarifnya dipublikasikan, dan cukup sederhana untuk dicek di layar yang ada di depan Anda.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>Argo taksi Seoul menurut jarak dan pita waktu, komponen jarak saja (Pemerintah Metropolitan Seoul, dicek 11 Des 2026)</caption>\n<thead><tr><th scope='col'>Perjalanan</th><th scope='col' class='num'>15:00</th><th scope='col' class='num'>22:30</th><th scope='col' class='num'>23:30</th></tr></thead>\n<tbody>\n<tr><td>3 km</td><td class='num'>₩5.900</td><td class='num'>₩7.120</td><td class='num'>₩8.240</td></tr>\n<tr><td>5 km</td><td class='num'>₩7.400</td><td class='num'>₩8.920</td><td class='num'>₩10.340</td></tr>\n<tr><td>8 km</td><td class='num'>₩9.700</td><td class='num'>₩11.680</td><td class='num'>₩13.560</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Perkiraan yang dihitung dari tabel tarif resmi untuk jarak saja. Waktu menunggu menambah ₩100 tiap 30 detik di bawah 15,72 km/jam, jadi macet adalah satu-satunya hal yang bisa banyak menggeser angka ini.</p>\n<p>Tambahan malam tidak ditambahkan di akhir perjalanan: argo beralih ke tarif dasar dan tarif jarak malam, karena itu perjalanan 5 km pukul 23:30 adalah tarif berbeda, bukan tarif siang plus 40%. Perjalanan yang keluar dari Seoul menambah 20% lagi, dan keduanya jika digabung dibatasi 60%.</p>\n<p>Tarif malam punya tabel bulatnya sendiri: <strong>₩6.700</strong> untuk 1,6 km pertama dan <strong>₩140 tiap 131 m</strong>. Untuk 5 km itu 6.700 + 26 × 140 = <strong>₩10.340</strong>; mengambil 40% dari tarif siang (7.400 × 1,4 = ₩10.360) memberi angka ₩20 lebih tinggi, karena argo beralih tarif, bukan mengalikan tarif siang.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>Garis pukul 23:00</h2>\n<p>Pita malam berjalan dari pukul 22:00 sampai 04:00, tapi bukan satu tarif.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Tarif taksi Seoul per pita (Pemerintah Metropolitan Seoul, dicek 11 Des 2026)</caption>\n<thead><tr><th scope='col'>Jam</th><th scope='col' class='num'>1,6 km pertama</th><th scope='col' class='num'>Per 131 m</th><th scope='col'>Tambahan</th></tr></thead>\n<tbody>\n<tr><td>04:00–22:00</td><td class='num'>₩4.800</td><td class='num'>₩100</td><td>tidak ada</td></tr>\n<tr><td>22:00–23:00, 02:00–04:00</td><td class='num'>₩5.800</td><td class='num'>₩120</td><td>20%</td></tr>\n<tr><td>23:00–02:00</td><td class='num'>₩6.700</td><td class='num'>₩140</td><td>40%</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Taksi deluxe dan sedan besar memakai tabel lain: ₩7.000 untuk 3 km pertama, dan ₩8.400 malam hari. Perjalanan ke luar kota menambah 20%, dibatasi 60% jika digabung dengan tarif malam.</p>\n<p>Pita yang penting adalah 23:00–02:00, tepat saat konser atau makan malam larut selesai. Berangkat 40 menit lebih awal bisa jadi selisih antara ₩8.920 dan ₩10.340 untuk 5 km yang sama.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='compare'>Taksi versus subway pada jam itu</h2>\n<p>Subway <strong>₩1.550</strong> sekali jalan dan bus <strong>₩1.500</strong>, jadi taksi 5 km tengah malam sekitar setara enam setengah kali naik subway. Perbandingan itu hanya benar selama kereta masih berjalan.</p>\n<p>Kereta terakhir Seoul meninggalkan pusat kota antara sekitar pukul 23:30 dan 00:50 tergantung jalur dan harinya, dan setelah itu taksi bukan kemewahan, melainkan satu-satunya pilihan. Kalau rencana Anda bergantung pada subway, cek dulu kereta terakhir jalur dan hari Anda — selisih antara memutuskan pukul 23:20 dan pukul 23:40 adalah seluruh tarifnya.</p>\n<p>Untuk dua orang atau lebih hitungannya cepat berbalik: ₩10.340 dibagi dua adalah ₩5.170 per orang, cukup dekat dengan tarif subway sehingga waktu pintu-ke-pintu yang menang.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='address'>Kartu alamat lebih berguna daripada aplikasi</h2>\n<p>Pengemudi menavigasi lewat alamat dan patokan Korea. Nama venue dalam bahasa Inggris hanya dapat anggukan dan, kadang-kadang, gedung yang salah — Seoul punya beberapa venue yang berganti nama dan pindah lokasi.</p>\n<p>Alat taksi situs ini mencetak alamat jalan bernama Korea untuk tempat-tempat yang dicakupnya, yaitu format yang bisa diketik pengemudi ke navigasinya sendiri. Kalau Anda tidak punya data, tangkapan layar alamat Korea sama bergunanya dengan kertas.</p>\n<p>Kalau masalahnya pelafalan, saluran bantuan perjalanan <strong>1330</strong> menerjemahkan gratis, 24 jam sehari: serahkan ponsel ke pengemudi dan biarkan penerjemah menyebutkan tujuannya dan pertanyaan soal pembayaran. Itu cara termurah untuk taksi yang berhenti bergerak.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='pay'>Membayar, dan apa yang dilakukan saat kartu gagal</h2>\n<p>Pembaca di konsol menerima kartu Korea dengan andal dan juga kartu transportasi T-money. Kartu asing adalah bagian yang tidak pasti, dan mencoba berulang kali tidak akan mengajarkan kenapa terminal menolaknya.</p>\n<p>Jadi: tawarkan kartu dulu, dan siapkan tunai. Membayar tunai itu normal, argo adalah harganya, dan struk yang dicetak pengemudi memuat nomor mobil — satu-satunya detail yang membawa ponsel hilang kembali. Ambil struknya selalu.</p>\n<p>Di bandara dan hotel besar pengemudi mungkin menawarkan tarif tetap. Anda tidak wajib menerimanya; argo adalah aturannya, dan itulah angka yang bisa Anda cocokkan dengan tabel di atas.</p>\n{{CTA}}\n</section>\n"
   }
  }
 }

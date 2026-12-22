@@ -1312,6 +1312,28 @@ for _slug, _nums in _BACKFILL.items():
         for _n in _nums:
             check(_n in _L[_code]["body"], f"backfill {_slug} [{_code}]: {_n} missing")
 
+# --- 2026-12-22 es/id backfill batch 2 (6 posts) -----------------------------
+_BACKFILL2 = {
+    "myeongdong-vs-hongdae-where-to-stay-2026": ("1.550", "55 min", "4.750"),
+    "korea-daily-budget-cafe-convenience-taxi-2026": ("1.550", "6.500", "26.300"),
+    "seoul-evening-route-hongdae-mangwon-hangang-2026": ("195", "4.650", "1.550"),
+    "seoul-taxi-app-foreign-card-2026": ("4.800", "10.340", "131"),
+    "korea-cash-vs-card-2026": ("29.590", "4.750", "10.340"),
+    "gocheok-dome-baseball-concert-day-2026": ("16.000", "25.000", "23:07"),
+}
+for _slug, _nums in _BACKFILL2.items():
+    _L = POSTS[_slug]["langs"]
+    check("es" in _L and "id" in _L, f"backfill2 {_slug}: es/id missing")
+    check(len({tuple(u for _, u in e["sources"]) for e in _L.values()}) == 1,
+          f"backfill2 {_slug}: es/id sources differ")
+    check(POSTS[_slug]["updated"] == "2026-12-22", f"backfill2 {_slug}: updated date missing")
+    for _code in ("es", "id"):
+        for _n in _nums:
+            check(_n in _L[_code]["body"], f"backfill2 {_slug} [{_code}]: {_n} missing")
+check("/es/tools/diet-card/" in POSTS["korea-daily-budget-cafe-convenience-taxi-2026"]["langs"]["es"]["body"]
+      and "/id/tools/taxi-card/" in POSTS["korea-daily-budget-cafe-convenience-taxi-2026"]["langs"]["id"]["body"],
+      "backfill2 daily budget: localised tool links missing")
+
 # the hub must feature exactly one post
 check(sum(1 for p in POSTS.values() if p.get("featured")) == 1,
       "blog: more than one featured post")

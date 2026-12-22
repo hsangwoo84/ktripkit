@@ -2,7 +2,7 @@
  "slug": "korea-cash-vs-card-2026",
  "category": "money",
  "publish": "2026-12-12",
- "updated": "2026-12-12",
+ "updated": "2026-12-22",
  "order": 82,
  "cta": [
   "live-korea",
@@ -518,6 +518,210 @@
     ]
    ],
    "body": "<section class='section prose'>\n<h2 id='short-answer'>결론</h2>\n<p>한국은 카드 사회입니다. 해외 비자·마스터카드가 가게, 카페, 식당, 백화점, 대부분의 택시와 지하철에서 되고, 단말기는 보통 말없이 건네집니다.</p>\n<p>현금이 필요한 곳은 좁습니다. 시장 노점, 단말기가 꺼졌거나 카드를 거절하는 택시, 지폐만 받는 충전기, 그리고 그냥 현금을 좋아하는 작은 가게. 이 장면들의 값을 더하면 <strong>29,590원</strong>입니다. 그래서 <strong>3만 원</strong>이 하한이고 <strong>5만 원</strong>이면 더 생각하지 않아도 되는 금액입니다.</p>\n<p>실수는 여행 전체에 돈이 모자라는 것이 아닙니다. 밤 아홉 시 시장 노점이 거슬러 줄 수 없는 5만 원짜리 한 장만 들고 있는 것입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='five'>다섯 장면에 값을 매기면</h2>\n<p>아래는 현금으로 낼 수 있는 항목을 사이트 데이터와 같은 가격으로 늘어놓은 것입니다.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>현금이 필요한 장면과 금액(공표 요금·매장 가격, 2026년 12월 12일 확인)</caption>\n<thead><tr><th scope='col'>장면</th><th scope='col' class='num'>현금</th><th scope='col'>카드가 막히는 이유</th></tr></thead>\n<tbody>\n<tr><td>공항철도 T1 한 번</td><td class='num'>4,750원</td><td>발권기·개찰구가 카드를 거절</td></tr>\n<tr><td>교통카드 구입</td><td class='num'>3,000원</td><td>지폐만 받는 창구·기기</td></tr>\n<tr><td>카페 커피 한 잔</td><td class='num'>5,000원</td><td>작은 가게, 오프라인 단말기</td></tr>\n<tr><td>편의점 한 끼</td><td class='num'>6,500원</td><td>주문 기기가 한국 휴대폰 번호를 요구</td></tr>\n<tr><td>23:30의 5km 택시</td><td class='num'>10,340원</td><td>기사 단말기가 카드를 거절</td></tr>\n<tr><td><strong>합계</strong></td><td class='num'><strong>29,590원</strong></td><td></td></tr>\n</tbody></table></div>\n<p class='tbl-note'>택시 금액은 23:00–02:00 심야 40%가 붙는 시간대의 5km 미터기입니다. 낮에는 같은 거리가 7,400원이라 daytime만 움직인다면 더 적게 챙겨도 됩니다.</p>\n<p>합계는 하루 예산이 아니라 최악의 경우로 읽으세요. 다섯 가지가 같은 날 겹치지는 않습니다. 다만 하나라도 이상한 시간에 걸리면 말이 통하지 않는 언어로 이길 수 없는 협상이 되고, 지폐 3만 원이면 그것으로 끝납니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='where'>카드가 되는 곳, 안 되는 곳</h2>\n<div class='table-wrap'><table class='data'>\n<caption>장소별 카드 사용(여행자 경험과 사업자 안내, 2026년 12월 12일 확인)</caption>\n<thead><tr><th scope='col'>장소</th><th scope='col'>해외 카드</th><th scope='col'>메모</th></tr></thead>\n<tbody>\n<tr><td>편의점(CU·GS25·세븐일레븐)</td><td>가능</td><td>가장 믿을 만한 단말기</td></tr>\n<tr><td>카페·식당·빵집</td><td>대개 가능</td><td>작은 자영업 가게는 현금이나 국내 카드만 받기도</td></tr>\n<tr><td>백화점·쇼핑몰·올리브영</td><td>가능</td><td>환급 창구도 여기에</td></tr>\n<tr><td>전통시장(광장·망원)</td><td>자주 안 됨</td><td>현금만 받는 노점이 많고 송금은 할 수 없음</td></tr>\n<tr><td>택시</td><td>대개 가능</td><td>단말기가 꺼졌거나 해외 카드를 거절할 수 있음</td></tr>\n<tr><td>지하철·버스·공항철도</td><td>교통카드로 가능</td><td>1회권 발권기는 지폐·동전</td></tr>\n<tr><td>무인 주문기</td><td>경우에 따라</td><td>한국 휴대폰 번호를 요구하는 기기가 있음</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>거절은 나라의 규칙이 아니라 단말기와 주인의 문제입니다. 한 노점에서 막힌 카드가 다음 노점에서는 됩니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='recharge'>교통카드 충전</h2>\n<p>반복해서 충전하는 것은 교통카드라서 현금이 쓸모 있는 곳이 여기입니다. 역 발권기는 지폐를 받고, 편의점 계산대는 카드도 현금도 되며, 역 창구가 닫힌 시간에도 열려 있습니다.</p>\n<p>충전은 <strong>1,000원</strong>부터 <strong>1,000원</strong> 단위로 한 번에 <strong>90,000원</strong>까지, 카드 잔액 상한은 <strong>500,000원</strong>입니다. 지하철 한 번이 <strong>1,550원</strong>, 버스 한 번이 <strong>1,500원</strong>이라 1만 원이면 여섯 번 정도입니다. 하루 종일 다니기에는 충분하고 그 이상은 아닙니다.</p>\n<p>너무 넣지 마세요. 잔액 환불은 앱이나 역 창구에서 수수료를 내야 하고, 여행 끝에 4만 원이 남은 카드는 되찾는 데 품이 드는 돈입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='atm'>현금을 두 번 내지 않고 찾는 법</h2>\n<p>공항 입국장 ATM은 해외 카드를 받고, 확인 전에 수수료와 환율을 화면에 보여 줍니다. 그 화면을 읽으세요. 비용은 환율에 숨어 있습니다.</p>\n<p>아끼는 습관 두 가지. 소액을 네 번 나눠 찾기보다 한 번에 크게 찾으세요. 수수료는 건당입니다. 그리고 기기가 자국 통화로 청구할지 물으면 거절하고 은행이 환산하게 두세요. 기기 환율이 더 불리합니다.</p>\n<p>창구 환전은 소액이면 괜찮고 큰돈이면 손해입니다. 달러나 엔으로 도착했다면 첫날 필요한 만큼만 바꾸고 그 뒤에는 ATM을 쓰세요.</p>\n{{CTA}}\n</section>"
+  },
+  "es": {
+   "short": "₩29.590 por el día en que falla la tarjeta",
+   "kicker": "Blog de K-TripKit · Dinero y devoluciones",
+   "h1": "¿Hace falta efectivo en Corea? ₩29.590 por el día en que tu tarjeta deja de funcionar",
+   "lead": "Corea funciona con tarjeta, y una Visa o Mastercard extranjera sirve en casi todas partes. Las excepciones son estrechas y mal cronometradas: un puesto de mercado, un taxi de medianoche, una máquina de recarga. Suma esos cinco momentos y salen ₩29.590 — el efectivo que los convierte en un problema pequeño.",
+   "title": "Efectivo en Corea: cuánto llevar y dónde todavía falla la tarjeta",
+   "headline": "Cuánto efectivo necesita de verdad Corea, a partir de cinco momentos reales",
+   "description": "La tarjeta sirve casi en todo en Corea, pero un puesto de mercado, un taxi de medianoche o una máquina de recarga pueden pedir efectivo. Cinco partidas suman ₩29.590: ₩30.000 mínimo, ₩50.000 cómodo. Comprobado el 12 dic 2026.",
+   "summary": [
+    "Corea es un país de tarjeta: hay terminales por todas partes, y una Visa o Mastercard extranjera funciona en la mayoría de tiendas, cafeterías, restaurantes, taxis y en el metro.",
+    "El día en que falla la tarjeta cuesta ₩29.590 en efectivo — un viaje en tren del aeropuerto, una tarjeta de transporte, una comida, un café y un taxi de 5 km a medianoche — así que lleva ₩30.000 como mínimo y ₩50.000 para dejar de pensarlo.",
+    "Recarga la tarjeta de transporte con efectivo en una máquina o en el mostrador de una tienda de conveniencia, guarda billetes pequeños para mercados y taxis, y nunca des por hecho que el terminal del taxi aceptará tu tarjeta."
+   ],
+   "keywords": [
+    "hace falta efectivo en corea",
+    "pago con tarjeta corea tarjeta extranjera",
+    "cuanto efectivo llevar corea",
+    "cajero corea tarjeta extranjera",
+    "recargar t-money efectivo"
+   ],
+   "cover_alt": "Un cálido callejón de mercado al atardecer en Seúl: billetes de papel cambian de manos en un puesto iluminado por farolillos con un pequeño terminal de tarjeta junto a la caja",
+   "figure_alt": "Gráfico de barras de los cinco gastos en efectivo que suman 29.590 wones: 4.750 tren del aeropuerto, 3.000 tarjeta de transporte, 5.000 café, 6.500 comida, 10.340 por un taxi de 5 km a medianoche",
+   "figure_caption": "Los cinco momentos en efectivo que una tarjeta no cubre, con precios de tarifas publicadas y precios de estantería, comprobados el 12 dic 2026.",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "Tren del aeropuerto, T1",
+      "text": "₩4.750",
+      "value": 4750,
+      "note": "un viaje"
+     },
+     {
+      "label": "Tarjeta de transporte",
+      "text": "₩3.000",
+      "value": 3000,
+      "note": "la tarjeta en sí"
+     },
+     {
+      "label": "Café",
+      "text": "₩5.000",
+      "value": 5000,
+      "note": "una cafetería"
+     },
+     {
+      "label": "Comida de conveniencia",
+      "text": "₩6.500",
+      "value": 6500,
+      "note": "almuerzo o cena"
+     },
+     {
+      "label": "Taxi 5 km a las 23:30",
+      "text": "₩10.340",
+      "value": 10340,
+      "note": "banda nocturna del 40%",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "¿Necesito efectivo en Corea?",
+     "No para la mayor parte de un viaje — las tarjetas sirven en tiendas, cafeterías, restaurantes, centros comerciales, taxis y en el metro. Lleva unos ₩30.000 desde el aeropuerto para los casos en que un terminal está apagado, un puesto solo acepta efectivo, o una máquina de recarga solo toma billetes."
+    ],
+    [
+     "¿Cuánto efectivo debo llevar para una semana?",
+     "₩50.000 basta para la mayoría si pagas con tarjeta el resto: cubre un taxi, una comida de mercado, un café y una recarga con margen. Lleva más si piensas comprar en mercados tradicionales, donde los puestos suelen preferir billetes."
+    ],
+    [
+     "¿Puedo usar una tarjeta extranjera en un taxi coreano?",
+     "Normalmente sí, pero es el sitio más común donde te la rechazan. Ofrece primero la tarjeta y guarda efectivo suficiente para el viaje — un trayecto de 5 km a medianoche son ₩10.340, así que ₩20.000 cubren uno más largo."
+    ],
+    [
+     "¿Dónde consigo efectivo en el aeropuerto?",
+     "Los cajeros de las salas de llegadas aceptan tarjetas extranjeras y muestran la comisión del operador y el tipo de cambio en pantalla antes de que confirmes. Los mostradores de cambio están al lado. Un cajero que solo acepte tarjeta es raro; si uno te rechaza, prueba la siguiente máquina en vez de la misma dos veces."
+    ],
+    [
+     "¿Se deja propina en Corea?",
+     "No. El precio del menú, del taxímetro o de la pantalla es el precio, IVA incluido, y no se espera propina en restaurantes, taxis ni cafeterías. Los cargos por servicio aparecen solo en algunos hoteles y restaurantes de gama alta, y están impresos en la cuenta."
+    ]
+   ],
+   "sources": [
+    [
+     "VisitKorea — información práctica de viaje",
+     "https://english.visitkorea.or.kr/"
+    ],
+    [
+     "Banco de Corea — información sobre moneda y pagos",
+     "https://www.bok.or.kr/eng/"
+    ],
+    [
+     "T-money — información de la tarjeta de transporte",
+     "https://www.tmoney.co.kr/"
+    ],
+    [
+     "Gobierno Metropolitano de Seúl — tarifas de transporte",
+     "https://www.seoul.go.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>La respuesta rápida</h2>\n<p>Corea es un país de tarjeta. Una Visa o Mastercard extranjera funciona en tiendas, cafeterías, restaurantes, grandes almacenes, la mayoría de los taxis y en el metro, y el terminal normalmente te lo pasan sin una palabra.</p>\n<p>Lo que todavía pide efectivo es estrecho: un puesto de mercado, un taxi cuyo terminal está apagado o rechaza la tarjeta, una máquina de recarga que toma billetes, y las tiendas pequeñas que simplemente lo prefieren. Pon precio a esos momentos y la respuesta es <strong>₩29.590</strong> — así que <strong>₩30.000</strong> es el mínimo y <strong>₩50.000</strong> es la versión en la que dejas de pensarlo.</p>\n<p>El error no es llevar muy poco para todo un viaje. Es llevar un solo billete de ₩50.000 que ningún puesto de mercado puede cambiar a las nueve de la noche.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='five'>Los cinco momentos, con precio</h2>\n<p>Cada partida de abajo es una cosa que podrías tener que pagar en efectivo, al precio que usan los propios datos del sitio.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>Momentos solo en efectivo y sus precios, de tarifas publicadas y precios de estantería, comprobados el 12 dic 2026</caption>\n<thead><tr><th scope='col'>Momento</th><th scope='col' class='num'>Efectivo</th><th scope='col'>Por qué falla la tarjeta</th></tr></thead>\n<tbody>\n<tr><td>Tren del aeropuerto desde T1, un viaje</td><td class='num'>₩4.750</td><td>la máquina o el torniquete rechazan la tarjeta</td></tr>\n<tr><td>Compra de la tarjeta de transporte</td><td class='num'>₩3.000</td><td>se vende en un mostrador o quiosco que pide billetes</td></tr>\n<tr><td>Un café de cafetería</td><td class='num'>₩5.000</td><td>tienda pequeña, terminal sin conexión</td></tr>\n<tr><td>Una comida en tienda de conveniencia</td><td class='num'>₩6.500</td><td>el quiosco pide un número de teléfono coreano</td></tr>\n<tr><td>Un taxi de 5 km a las 23:30</td><td class='num'>₩10.340</td><td>el terminal del conductor rechaza la tarjeta</td></tr>\n<tr><td><strong>Total</strong></td><td class='num'><strong>₩29.590</strong></td><td></td></tr>\n</tbody></table></div>\n<p class='tbl-note'>La cifra del taxi es el taxímetro para 5 km en la banda 23:00–02:00, cuando se aplica la tarifa nocturna del 40%. Por la tarde el mismo viaje son ₩7.400, por eso el efectivo diurno puede ser menor.</p>\n<p>Lee el total como un peor caso, no como un presupuesto diario: no harás los cinco en un día. Pero cualquiera de ellos a la hora equivocada se convierte en una negociación que no puedes ganar en un idioma que no hablas, y ₩30.000 en billetes la termina.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='where'>Dónde funciona la tarjeta, y dónde no</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Aceptación de tarjeta por lugar, de informes de viajeros y avisos de operadores, comprobado el 12 dic 2026</caption>\n<thead><tr><th scope='col'>Lugar</th><th scope='col'>Tarjeta extranjera</th><th scope='col'>Nota</th></tr></thead>\n<tbody>\n<tr><td>Tiendas de conveniencia (CU, GS25, 7-Eleven)</td><td>Sí</td><td>el terminal más fiable que encontrarás</td></tr>\n<tr><td>Cafeterías, restaurantes, panaderías</td><td>Normalmente</td><td>las tiendas pequeñas de dueño particular pueden ser solo efectivo o tarjeta local</td></tr>\n<tr><td>Grandes almacenes, centros comerciales, Olive Young</td><td>Sí</td><td>aquí también están los mostradores de devolución de impuestos</td></tr>\n<tr><td>Mercados tradicionales (Gwangjang, Mangwon)</td><td>A menudo no</td><td>muchos puestos son solo efectivo; algunos aceptan transferencia, que tú no puedes enviar</td></tr>\n<tr><td>Taxi</td><td>Normalmente</td><td>el terminal puede estar apagado o rechazar una tarjeta extranjera</td></tr>\n<tr><td>Metro, autobús, tren del aeropuerto</td><td>Sí, con tarjeta de transporte</td><td>las máquinas de billete sencillo toman billetes y monedas</td></tr>\n<tr><td>Quioscos de pedido sin personal</td><td>A veces</td><td>algunos piden un número de teléfono coreano para seguir</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Un rechazo no es una norma del país, es un terminal y un dueño. La misma tarjeta que falla en un puesto funciona en el siguiente.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='recharge'>Recargar la tarjeta de transporte</h2>\n<p>La tarjeta de transporte es lo único que recargarás una y otra vez, así que es donde el efectivo se gana su sitio. Las máquinas de estación toman billetes; los mostradores de tienda de conveniencia toman tarjeta o efectivo y están abiertos cuando la oficina de la estación no lo está.</p>\n<p>Las recargas van desde <strong>₩1.000</strong> en pasos de <strong>₩1.000</strong> hasta <strong>₩90.000</strong> por vez, y la tarjeta puede guardar hasta <strong>₩500.000</strong>. Un viaje en metro cuesta <strong>₩1.550</strong> y uno en autobús <strong>₩1.500</strong>, así que ₩10.000 son unos seis viajes — suficiente para un día de saltos y nada más.</p>\n<p>No cargues de más. El saldo solo se devuelve por la app o en una oficina de estación, con comisión, y una tarjeta con ₩40.000 al final del viaje es dinero que tendrás que trabajar para recuperar.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='atm'>Sacar efectivo sin pagar dos veces</h2>\n<p>Las salas de llegadas del aeropuerto tienen cajeros que aceptan tarjetas extranjeras, y todos muestran la comisión del operador y el tipo de cambio en pantalla antes de confirmar — lee esa pantalla, porque el tipo de cambio es donde se esconde el coste.</p>\n<p>Dos hábitos ahorran dinero. Saca una vez, en un importe mayor, en vez de cuatro veces en importes pequeños, porque la comisión es por extracción. Y cuando una máquina te ofrezca cobrarte en tu moneda de origen, recházalo y deja que tu banco haga la conversión; el cambio de la máquina es el peor de los dos.</p>\n<p>Cambiar billetes en un mostrador está bien para una cantidad pequeña y peor para una grande. Si llegas con dólares o yenes, cambia solo lo que necesites para el primer día y usa un cajero después.</p>\n{{CTA}}\n</section>\n"
+  },
+  "id": {
+   "short": "₩29.590 untuk hari kartu gagal",
+   "kicker": "Blog K-TripKit · Uang & pengembalian pajak",
+   "h1": "Apakah perlu tunai di Korea? ₩29.590 untuk hari kartu Anda berhenti bekerja",
+   "lead": "Korea berjalan dengan kartu, dan Visa atau Mastercard asing berfungsi di sebagian besar tempat. Pengecualiannya sempit dan waktunya sial: lapak pasar, taksi tengah malam, mesin isi ulang. Jumlahkan kelima momen itu dan hasilnya ₩29.590 — uang tunai yang membuat semuanya jadi masalah kecil.",
+   "title": "Tunai di Korea: berapa yang perlu dibawa dan di mana kartu masih gagal",
+   "headline": "Seberapa banyak tunai yang benar-benar dibutuhkan Korea, dari lima momen nyata",
+   "description": "Kartu berfungsi hampir di mana saja di Korea, tapi lapak pasar, taksi tengah malam, atau mesin isi ulang bisa minta tunai. Lima item berjumlah ₩29.590: ₩30.000 batas bawah, ₩50.000 cadangan. Dicek 12 Des 2026.",
+   "summary": [
+    "Korea adalah negara kartu: mesin EDC ada di mana-mana, dan Visa atau Mastercard asing berfungsi di sebagian besar toko, kafe, restoran, taksi, dan di subway.",
+    "Hari saat kartu gagal berbiaya ₩29.590 tunai — satu perjalanan kereta bandara, satu kartu transportasi, satu makanan, satu kopi, dan taksi 5 km tengah malam — jadi bawa ₩30.000 sebagai batas bawah dan ₩50.000 agar tak perlu memikirkannya.",
+    "Isi ulang kartu transportasi dengan tunai di mesin atau kasir minimarket, simpan uang kecil untuk pasar dan taksi, dan jangan pernah menganggap terminal taksi menerima kartu Anda."
+   ],
+   "keywords": [
+    "apakah perlu tunai di korea",
+    "bayar pakai kartu korea kartu asing",
+    "berapa tunai dibawa ke korea",
+    "atm korea kartu asing",
+    "isi ulang t-money tunai"
+   ],
+   "cover_alt": "Gang pasar yang hangat di Seoul saat senja: uang kertas berpindah tangan di lapak berlampu lentera dengan mesin kartu kecil di samping kasir",
+   "figure_alt": "Grafik batang lima pengeluaran tunai yang berjumlah 29.590 won: 4.750 kereta bandara, 3.000 kartu transportasi, 5.000 kopi, 6.500 makan, 10.340 untuk taksi 5 km tengah malam",
+   "figure_caption": "Lima momen tunai yang tak bisa ditutup kartu, dengan tarif resmi dan harga rak, dicek 12 Des 2026.",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "Kereta bandara, T1",
+      "text": "₩4.750",
+      "value": 4750,
+      "note": "sekali jalan"
+     },
+     {
+      "label": "Kartu transportasi",
+      "text": "₩3.000",
+      "value": 3000,
+      "note": "kartunya sendiri"
+     },
+     {
+      "label": "Kopi",
+      "text": "₩5.000",
+      "value": 5000,
+      "note": "satu kafe"
+     },
+     {
+      "label": "Makan minimarket",
+      "text": "₩6.500",
+      "value": 6500,
+      "note": "siang atau malam"
+     },
+     {
+      "label": "Taksi 5 km pukul 23:30",
+      "text": "₩10.340",
+      "value": 10340,
+      "note": "pita malam 40%",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "Apakah saya perlu tunai di Korea?",
+     "Tidak untuk sebagian besar perjalanan — kartu berfungsi di toko, kafe, restoran, mal, taksi, dan subway. Bawa sekitar ₩30.000 dari bandara untuk kasus terminal mati, lapak yang hanya menerima tunai, atau mesin isi ulang yang hanya menerima uang kertas."
+    ],
+    [
+     "Berapa tunai yang harus dibawa untuk seminggu?",
+     "₩50.000 cukup untuk sebagian besar orang kalau sisanya dibayar dengan kartu: itu menutup satu taksi, satu makan di pasar, satu kopi, dan satu isi ulang dengan sisa. Bawa lebih kalau Anda berencana belanja di pasar tradisional, di mana lapak sering lebih suka uang kertas."
+    ],
+    [
+     "Bisakah pakai kartu asing di taksi Korea?",
+     "Biasanya bisa, tapi ini tempat paling umum ditolak. Tawarkan kartu dulu dan simpan tunai cukup untuk perjalanan — 5 km tengah malam ₩10.340, jadi ₩20.000 cukup untuk yang lebih panjang."
+    ],
+    [
+     "Di mana saya bisa mendapat tunai di bandara?",
+     "ATM di ruang kedatangan menerima kartu asing dan menampilkan biaya operator serta kurs di layar sebelum Anda konfirmasi. Loket penukaran uang ada di sebelahnya. ATM yang hanya menerima kartu jarang; kalau satu menolak, coba mesin berikutnya daripada mesin yang sama dua kali."
+    ],
+    [
+     "Apakah memberi tip di Korea?",
+     "Tidak. Harga di menu, argo, atau layar adalah harganya, sudah termasuk PPN, dan tip tidak diharapkan di restoran, taksi, maupun kafe. Service charge hanya muncul di sebagian hotel dan restoran mewah, dan tercetak di struk."
+    ]
+   ],
+   "sources": [
+    [
+     "VisitKorea — informasi perjalanan praktis",
+     "https://english.visitkorea.or.kr/"
+    ],
+    [
+     "Bank of Korea — informasi mata uang dan pembayaran",
+     "https://www.bok.or.kr/eng/"
+    ],
+    [
+     "T-money — informasi kartu transportasi",
+     "https://www.tmoney.co.kr/"
+    ],
+    [
+     "Pemerintah Metropolitan Seoul — tarif transportasi",
+     "https://www.seoul.go.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>Jawaban singkat</h2>\n<p>Korea adalah negara kartu. Visa atau Mastercard asing berfungsi di toko, kafe, restoran, department store, sebagian besar taksi, dan di subway, dan mesinnya biasanya diserahkan kepada Anda tanpa sepatah kata.</p>\n<p>Yang masih minta tunai sempit: lapak pasar, taksi yang mesinnya mati atau menolak kartu, mesin isi ulang yang hanya menerima uang kertas, dan toko kecil yang memang lebih suka tunai. Beri harga pada momen-momen itu dan jawabannya <strong>₩29.590</strong> — jadi <strong>₩30.000</strong> batas bawahnya dan <strong>₩50.000</strong> versi yang membuat Anda berhenti memikirkannya.</p>\n<p>Kesalahannya bukan membawa terlalu sedikit untuk seluruh perjalanan. Kesalahannya adalah membawa satu lembar ₩50.000 yang tak bisa dipecah lapak pasar mana pun pada pukul sembilan malam.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='five'>Lima momen, diberi harga</h2>\n<p>Tiap item di bawah adalah satu hal yang mungkin harus Anda bayar tunai, dengan harga yang dipakai data situs ini sendiri.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>Momen hanya-tunai dan harganya, dari tarif resmi dan harga rak, dicek 12 Des 2026</caption>\n<thead><tr><th scope='col'>Momen</th><th scope='col' class='num'>Tunai</th><th scope='col'>Kenapa kartu gagal</th></tr></thead>\n<tbody>\n<tr><td>Kereta bandara dari T1, sekali jalan</td><td class='num'>₩4.750</td><td>mesin atau gerbang menolak kartu</td></tr>\n<tr><td>Pembelian kartu transportasi</td><td class='num'>₩3.000</td><td>dijual di kasir atau kios yang minta uang kertas</td></tr>\n<tr><td>Satu kopi kafe</td><td class='num'>₩5.000</td><td>toko kecil, mesin offline</td></tr>\n<tr><td>Satu makan di minimarket</td><td class='num'>₩6.500</td><td>kios meminta nomor telepon Korea</td></tr>\n<tr><td>Taksi 5 km pukul 23:30</td><td class='num'>₩10.340</td><td>mesin pengemudi menolak kartu</td></tr>\n<tr><td><strong>Total</strong></td><td class='num'><strong>₩29.590</strong></td><td></td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Angka taksinya adalah argo untuk 5 km di pita 23:00–02:00, saat tarif malam 40% berlaku. Sore hari perjalanan yang sama ₩7.400, karena itu cadangan siang bisa lebih kecil.</p>\n<p>Baca totalnya sebagai kasus terburuk, bukan anggaran harian: Anda tidak akan kena kelimanya dalam sehari. Tapi satu saja di jam yang salah berubah jadi negosiasi yang tak bisa Anda menangkan dalam bahasa yang tak Anda kuasai, dan ₩30.000 dalam uang kertas mengakhirinya.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='where'>Di mana kartu berfungsi, dan di mana tidak</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Penerimaan kartu per tempat, dari laporan pelancong dan pemberitahuan operator, dicek 12 Des 2026</caption>\n<thead><tr><th scope='col'>Tempat</th><th scope='col'>Kartu asing</th><th scope='col'>Catatan</th></tr></thead>\n<tbody>\n<tr><td>Minimarket (CU, GS25, 7-Eleven)</td><td>Ya</td><td>mesin paling andal yang akan Anda temui</td></tr>\n<tr><td>Kafe, restoran, toko roti</td><td>Biasanya</td><td>toko kecil milik perorangan bisa hanya tunai atau kartu lokal</td></tr>\n<tr><td>Department store, mal, Olive Young</td><td>Ya</td><td>loket pengembalian pajak juga ada di sini</td></tr>\n<tr><td>Pasar tradisional (Gwangjang, Mangwon)</td><td>Sering tidak</td><td>banyak lapak hanya tunai; sebagian menerima transfer, yang tak bisa Anda kirim</td></tr>\n<tr><td>Taksi</td><td>Biasanya</td><td>mesinnya bisa mati atau menolak kartu asing</td></tr>\n<tr><td>Subway, bus, kereta bandara</td><td>Ya, lewat kartu transportasi</td><td>mesin tiket sekali jalan menerima uang kertas dan koin</td></tr>\n<tr><td>Kios pemesanan tanpa petugas</td><td>Kadang</td><td>sebagian meminta nomor telepon Korea untuk lanjut</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Penolakan bukan aturan negara, melainkan satu mesin dan satu pemilik. Kartu yang sama yang gagal di satu lapak berfungsi di lapak sebelahnya.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='recharge'>Mengisi ulang kartu transportasi</h2>\n<p>Kartu transportasi adalah satu-satunya hal yang akan Anda isi ulang berulang kali, jadi di situlah tunai berguna. Mesin stasiun menerima uang kertas; kasir minimarket menerima kartu atau tunai dan buka saat kantor stasiun tutup.</p>\n<p>Isi ulang mulai <strong>₩1.000</strong> dengan kelipatan <strong>₩1.000</strong> sampai <strong>₩90.000</strong> sekali isi, dan kartunya bisa menyimpan hingga <strong>₩500.000</strong>. Sekali naik subway <strong>₩1.550</strong> dan bus <strong>₩1.500</strong>, jadi ₩10.000 sekitar enam perjalanan — cukup untuk sehari melompat-lompat dan tidak lebih.</p>\n<p>Jangan isi berlebihan. Saldonya hanya bisa dikembalikan lewat aplikasi atau kantor stasiun, dengan biaya, dan kartu dengan sisa ₩40.000 di akhir perjalanan adalah uang yang harus Anda usahakan untuk mengambilnya kembali.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='atm'>Mendapat tunai tanpa membayar dua kali</h2>\n<p>Ruang kedatangan bandara punya ATM yang menerima kartu asing, dan semuanya menampilkan biaya operator serta kurs di layar sebelum Anda konfirmasi — baca layar itu, karena kursnya tempat biaya bersembunyi.</p>\n<p>Dua kebiasaan menghemat uang. Tarik sekali dalam jumlah lebih besar, bukan empat kali dalam jumlah kecil, karena biayanya per penarikan. Dan saat mesin menawarkan menagih Anda dalam mata uang asal, tolak dan biarkan bank Anda mengonversi; kurs mesin adalah yang lebih buruk dari keduanya.</p>\n<p>Menukar uang kertas di loket wajar untuk jumlah kecil dan lebih buruk untuk jumlah besar. Kalau Anda tiba dengan dolar atau yen, tukar hanya yang perlu untuk hari pertama dan pakai ATM setelahnya.</p>\n{{CTA}}\n</section>\n"
   }
  }
 }
