@@ -617,6 +617,39 @@
    "angle": "Incheon Airport taxi by district: Hongdae 55,000–65,000, Seoul Station / Myeongdong 65,000–75,000, Gangnam 75,000–90,000, Jamsil 80,000–95,000 incl. tolls; per head ×4 13,750–23,750; bus 68,000 and train 19,000 for four; night bands 20/40/20.",
    "published": "2026-12-22",
    "note": "written off-queue on 22 Dec 2026 from data.AIRPORT_AREAS and TAXI_CITIES seoul night bands"
+  },
+  {
+   "slug": "seoul-palaces-winter-hours-fees-2026",
+   "category": "course",
+   "priority": 60,
+   "intent": "Palace hours & fees",
+   "query": "seoul palaces winter hours gyeongbokgung",
+   "tool": "live-korea",
+   "angle": "Four palaces in winter: Gyeongbokgung closed Tue, the other three Mon; Gyeongbokgung 09:00-17:00 (last entry 16:00), Changdeokgung 09:00-17:30 (16:30), Changgyeonggung and Deoksugung 09:00-21:00 (20:00); adult 3,000/1,000 won, group 2,400/800, Secret Garden +5,000 (100 per tour, 50 online + 50 on-site); integrated ticket 6,000 won / 6 months, Secret Garden excluded.",
+   "published": "2026-12-22",
+   "note": "S10 draft received 22 Dec 2026 for the 23 Dec advance batch (downloads/s10-ktripkit-blog-2026-12-23.md); fact-checked against Royal Palaces and Tombs Center viewing-hours/fee pages and the 20 May 2024 ticket notice; corrected the draft's integrated ticket from 10,000 won / 3 months to 6,000 won / 6 months; also corrected the 11 Dec palace-route post"
+  },
+  {
+   "slug": "seoul-concert-venues-capacity-station-2026",
+   "category": "kpop",
+   "priority": 61,
+   "intent": "Venue comparison",
+   "query": "seoul concert venues capacity kspo vs gocheok",
+   "tool": "concert-venues",
+   "angle": "Five Seoul concert venues by capacity (World Cup 66,000, Gocheok 17,000, KSPO DOME and Inspire 15,000, Jamsil Indoor Stadium 11,000 closed 21 Sep 2026), nearest station/exit/walk, weekday vs weekend last trains, KSPO vs Gocheok head-to-head, and routes from Myeongdong/Hongdae/Gangnam.",
+   "published": "2026-12-22",
+   "note": "written off-queue on 22 Dec 2026 (advance batch for 23 Dec) from data.VENUES and data_kpop VENUE_STATUS; answers GSC queries kspo vs gocheok, stadiums in seoul for concerts, kspo dome nearest station, seoul world cup stadium concert capacity; CTA concert-venues + ticketing-clock"
+  },
+  {
+   "slug": "seoul-to-incheon-airport-night-bus-2026",
+   "category": "transit",
+   "priority": 62,
+   "intent": "Airport departure",
+   "query": "seoul to incheon airport night bus",
+   "tool": "airport-transfer",
+   "angle": "Seoul to Incheon Airport before the first train 05:20: N6002 from Cheongnyangni 22:20-03:20, N6000 from Gangnam Express Bus Terminal 23:20-03:30, N6701 from DDP 23:00-02:55, N6703 from Gwangnaru 22:20-03:15; 17,000/18,000 won; T1 and T2 arrival times; 70-90 min to T1; taxi fallback.",
+   "published": "2026-12-22",
+   "note": "written off-queue on 22 Dec 2026 (advance batch for 23 Dec) from Incheon Airport's Seoul night bus timetables (T1 page /ap_ko/979, T2 page /ap_ko/982, checked 22 Dec 2026); outbound twin of the 8 Dec late-night arrival post"
   }
  ]
 }

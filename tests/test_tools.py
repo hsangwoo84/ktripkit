@@ -461,7 +461,8 @@ check(sum(s[4] for s in COURSE["stops"]) == 250, "palace post: stop minutes no l
 check(f"{sum(s[4] for s in COURSE['stops']) // 60} hours {sum(s[4] for s in COURSE['stops']) % 60} minutes" in PALACE,
       "palace post: total hours/minutes drifted")
 check(f"{data.SUBWAY_FARE:,}" in PALACE, "palace post: subway fare drifted")
-check("3,000" in PALACE and "10,000" in PALACE, "palace post: admission prices drifted")
+check("3,000" in PALACE and "6,000" in PALACE, "palace post: admission prices drifted")
+check("₩10,000" not in PALACE, "palace post: old combination-ticket price still present")
 
 # World Cup Stadium: capacity, walk, last trains and routes come from VENUES.
 CUP = POSTS["seoul-world-cup-stadium-concert-2026"]["langs"]["en"]["body"]
