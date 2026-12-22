@@ -2,7 +2,7 @@
   "slug": "olive-young-tax-refund-instant-vs-airport-2026",
   "category": "money",
   "publish": "2026-12-08",
-  "updated": "2026-12-08",
+  "updated": "2026-12-22",
   "order": 30,
   "cta": [
     "tax-refund"
@@ -517,6 +517,210 @@
         ]
       ],
       "body": "<section class='section prose'>\n<h2 id='short-answer'>결론</h2>\n<p>매장에서 받으세요. <strong>영수증당 100만 원 미만</strong>, <strong>여행당 500만 원</strong>까지는 계산대 즉시환급이 공항과 같은 표의 같은 금액을, 결제에서 바로 빼 줍니다. 두 줄 모두 필요 없습니다.</p>\n<p>공항이 필요해지는 것은 경계입니다. <strong>영수증 한 장 100만 원 이상</strong>, 여행 합계 500만 원 초과, 또는 즉시환급을 하지 않는 매장. 게다가 <strong>환급액 75,000원</strong>부터는 체크인 전 세관 확인이 더해집니다.</p>\n<p><strong>15,000원</strong> 미만 영수증은 어디서도 환급이 없습니다. 작은 기념품은 세금 포함 가격 그대로입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rates'>표가 실제로 돌려주는 금액</h2>\n<p>한국 환급표는 일정 비율이 아니라 구간제입니다. 금액이 커지면 환급률도 오르지만 골이 있습니다. 30만 원 영수증은 10만 원보다 환급률이 낮습니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>영수증당 환급액 (2026년 공표표)</caption>\n<thead><tr><th scope='col' class='num'>구매 금액</th><th scope='col' class='num'>환급액</th><th scope='col' class='num'>실효 환급률</th><th scope='col'>매장 즉시</th><th scope='col'>공항</th></tr></thead>\n<tbody>\n<tr><td class='num'>15,000원</td><td class='num'>1,000원</td><td class='num'>6.7%</td><td>가능</td><td>가능</td></tr>\n<tr><td class='num'>20,000원</td><td class='num'>1,000원</td><td class='num'>5.0%</td><td>가능</td><td>가능</td></tr>\n<tr><td class='num'>50,000원</td><td class='num'>3,000원</td><td class='num'>6.0%</td><td>가능</td><td>가능</td></tr>\n<tr><td class='num'>100,000원</td><td class='num'>7,000원</td><td class='num'>7.0%</td><td>가능</td><td>가능</td></tr>\n<tr><td class='num'>300,000원</td><td class='num'>19,000원</td><td class='num'>6.3%</td><td>가능</td><td>가능</td></tr>\n<tr><td class='num'>500,000원</td><td class='num'>35,000원</td><td class='num'>7.0%</td><td>가능</td><td>가능(세관 확인)</td></tr>\n<tr><td class='num'>1,000,000원</td><td class='num'>75,000원</td><td class='num'>7.5%</td><td><b>불가(한도 초과)</b></td><td>가능(세관 확인)</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>실효 환급률＝환급액÷구매 금액. 운영사마다 자체 표가 있어 같은 금액에서도 몇천 원 차이가 날 수 있습니다.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='instant'>매장 즉시환급</h2>\n<p>올리브영과 관광객이 많이 가는 화장품·패션 매장에서는 여권을 내면 환급액이 계산서에서 빠지고 실결제액만 냅니다. 공항에서 할 일이 없습니다.</p>\n<ul>\n<li><strong>최저·한도:</strong> 영수증당 15,000원부터, 영수증당 100만 원 미만, 여행당 합계 500만 원.</li>\n<li><strong>되는 곳:</strong> 명동·강남·홍대·인천공항 T1의 관광 매장은 거의 다 됩니다. 동네 매장은 공항용 서류만 발급될 수 있습니다.</li>\n<li><strong>빠지는 것:</strong> 매장에 따라 위생용품·쇼핑백·건과일이 제외되어 환급 대상 금액이 장바구니보다 작아집니다.</li>\n<li><strong>쿠폰 먼저:</strong> 매장 쿠폰은 환급 계산 전에 적용되므로 실제로 낸 금액에 대해 환급이 계산됩니다.</li>\n</ul>\n<p>앱에서 찾을 표기는 <strong>택스리펀드 (즉시환급)</strong>입니다. 공항용인 택스리펀드와 다릅니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='airport'>공항 경로</h2>\n<p>공항 환급은 매장에서 정산하지 못한 영수증이나 즉시 한도를 넘은 구매를 위한 것입니다. 순서가 정해져 있고, 여기서 많이 틀립니다.</p>\n<ol>\n<li><strong>체크인 전 세관.</strong> 영수증 환급액이 75,000원 이상일 때. 물품과 영수증을 보여 주고 환급 서류에 도장을 받습니다.</li>\n<li><strong>그다음 체크인과 보안검색.</strong></li>\n<li><strong>보안검색 뒤 환급 카운터</strong>에서 운영사에 따라 원화 현금 또는 카드로 받습니다.</li>\n</ol>\n<p>세관이 보기 전에 물건을 뜯으면 도장이 거절될 수 있습니다. 창구가 끝날 때까지 쇼핑백에 그대로 두세요.</p>\n<p>중간 경로도 있습니다. <strong>시내 환급 카운터</strong>는 영수증당 600만 원까지 처리하고 공항에 가기 전에 신청할 수 있습니다. 즉시환급이 없는 매장에서 큰 구매를 했을 때의 정답입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='breakeven'>진짜 손익분기</h2>\n<p>“얼마 이상 사야 공항이 이득인가”를 많이 묻습니다. 정직하게 말하면 공항이 더 주는 일은 없고, 피할 수 없게 되는 순간만 있습니다. 판단은 환급률이 아니라 한도로 합니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>구매 금액별 경로</caption>\n<thead><tr><th scope='col'>상황</th><th scope='col'>경로</th><th scope='col'>이유</th></tr></thead>\n<tbody>\n<tr><td>영수증당 15,000원 미만</td><td>없음</td><td>환급 제도가 없음</td></tr>\n<tr><td>15,000~30,000원</td><td>매장 즉시(되는 매장이면)</td><td>돌려받는 1,000원보다 공항 줄이 비쌈</td></tr>\n<tr><td>30,000~999,999원</td><td>매장 즉시</td><td>같은 금액, 줄도 세관도 없음</td></tr>\n<tr><td>영수증 한 장 100만 원 이상</td><td>시내 카운터 또는 공항</td><td>즉시 한도. 환급액이 세관이 필요한 75,000원에 도달</td></tr>\n<tr><td>여행 합계 500만 원 초과</td><td>공항</td><td>여행당 즉시 한도</td></tr>\n</tbody></table></div>\n<p>한도 안에서도 공항이 합리적인 경우는 하나뿐입니다. 공항용 서류만 발급하는 매장에서 산 경우. 그때는 다른 방법이 없는 환급과 줄을 맞바꾸는 것입니다.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='math'>줄이 가져가는 것</h2>\n<p>2만 원 영수증의 환급은 1,000원입니다. 공항 환급에 마지막 아침 30분을 쓴다면(세관과 보안검색 뒤 창구를 더하면 보수적인 숫자입니다) 여행 한 시간을 2,000원에 판 셈입니다. 이것이 진짜 비교이고, 소액을 공항으로 들고 가는 게 손해인 이유입니다.</p>\n<p>예외는 큰 구매로 어차피 신청하는 환급입니다. 그 30분은 75,000원을 사는 시간이 되어 그날 가장 싼 일이 됩니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>계산대와 공항에서</h2>\n<ul>\n<li><strong>여권은 매번.</strong> 없으면 매장에서도 공항에서도 환급이 없습니다.</li>\n<li><strong>영수증에 환급액이 찍혔는지 확인.</strong> ‘면세’라는 글자만으로는 부족합니다.</li>\n<li><strong>영수증과 환급 서류를 사진으로 남기고</strong> 짐을 싸세요.</li>\n<li><strong>물건은 꺼낼 수 있게.</strong> 세관 도장 전까지 기내 수하물 쪽에 두세요.</li>\n<li><strong>환급액 75,000원이 넘으면 장거리편은 3시간 전 도착.</strong></li>\n</ul>\n</section>"
+    },
+    "es": {
+      "short": "Reembolso inmediato vs. aeropuerto",
+      "kicker": "Blog de K-TripKit · Dinero y devoluciones",
+      "h1": "Reembolso inmediato de Olive Young frente al del aeropuerto: cuál te paga más en 2026",
+      "lead": "Las dos vías usan la misma tabla estatal de reembolso, así que el porcentaje no es la diferencia. Los topes son: menos de ₩1.000.000 por recibo y ₩5.000.000 por viaje para el reembolso inmediato, y sello de aduana en el aeropuerto cuando el reembolso llega a ₩75.000. Aquí está la tabla que lo decide, con la tasa efectiva en cada importe.",
+      "title": "Reembolso inmediato vs. aeropuerto en Corea 2026: tasas y topes reales",
+      "headline": "Reembolso inmediato o aeropuerto en Corea: cuál paga más",
+      "description": "La tabla coreana devuelve del 5,0 al 7,5%. El reembolso inmediato en Olive Young vale bajo ₩1.000.000 por recibo y ₩5.000.000 por viaje; el aeropuerto pide sello de aduana desde ₩75.000. La tasa efectiva por importe.",
+      "summary": [
+        "El importe del reembolso sale de la misma tabla se reclame donde se reclame: ₩3.000 en una compra de ₩50.000 (6,0%), ₩7.000 en ₩100.000 (7,0%), ₩75.000 en ₩1.000.000 (7,5%). El recibo mínimo es ₩15.000.",
+        "El reembolso inmediato en la tienda gana en casi todo lo que queda bajo los topes: menos de ₩1.000.000 por recibo y ₩5.000.000 por viaje pagas el precio neto en caja y te saltas las dos colas del aeropuerto.",
+        "Con ₩1.000.000 o más en un recibo, el inmediato se acaba — justo cuando el reembolso llega a ₩75.000, el umbral que te manda al mostrador de aduana antes del check-in."
+      ],
+      "keywords": [
+        "reembolso olive young",
+        "devolucion impuestos corea 2026",
+        "reembolso inmediato o aeropuerto",
+        "minimo devolucion iva corea",
+        "reembolso aduana 75000"
+      ],
+      "cover_alt": "Una compradora con pasaporte y un recibo largo en el mostrador de una tienda de cosmética luminosa en Seúl, con bolsas de compra a su lado",
+      "figure_alt": "Gráfico de barras del reembolso según el importe: ₩3.000 en ₩50.000, ₩7.000 en ₩100.000, ₩19.000 en ₩300.000, ₩35.000 en ₩500.000 y ₩75.000 en ₩1.000.000",
+      "figure_caption": "Reembolso por recibo según la tabla publicada. La tasa sube del 5,0% al 7,5%, pero no en línea recta: ₩300.000 paga un porcentaje menor que ₩100.000.",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "Compra ₩50.000",
+            "text": "₩3.000",
+            "value": 3000,
+            "note": "6,0% devuelto"
+          },
+          {
+            "label": "Compra ₩100.000",
+            "text": "₩7.000",
+            "value": 7000,
+            "note": "7,0% devuelto"
+          },
+          {
+            "label": "Compra ₩300.000",
+            "text": "₩19.000",
+            "value": 19000,
+            "note": "6,3% devuelto"
+          },
+          {
+            "label": "Compra ₩500.000",
+            "text": "₩35.000",
+            "value": 35000,
+            "note": "7,0% devuelto"
+          },
+          {
+            "label": "Compra ₩1.000.000",
+            "text": "₩75.000",
+            "value": 75000,
+            "note": "7,5% · solo aeropuerto",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 7,
+      "faq": [
+        [
+          "¿El reembolso es mayor si lo reclamo en el aeropuerto?",
+          "No. El importe sale de la misma tabla publicada, así que un recibo de ₩100.000 paga ₩7.000 de las dos formas. Lo que cambia es el tope, dónde haces cola y si recibes efectivo en mano o un cargo menor en la tarjeta."
+        ],
+        [
+          "¿Necesito el pasaporte para el reembolso inmediato en Olive Young?",
+          "Sí. El reembolso es solo para visitantes extranjeros y el recibo se emite a nombre de tu pasaporte. Ese mismo pasaporte hay que mostrarlo en el aeropuerto si lo reclamas allí."
+        ],
+        [
+          "¿Puedo obtener un reembolso inmediato en una compra de más de ₩1.000.000?",
+          "No. El reembolso inmediato es para recibos de menos de ₩1.000.000 y hasta ₩5.000.000 por viaje en todas las tiendas. Divide la compra en dos recibos solo si la tienda está de acuerdo — la mayoría no parte una misma compra."
+        ],
+        [
+          "¿Por qué mi reembolso salió por debajo del 7%?",
+          "La tabla sube por tramos, así que la tasa depende de dónde caiga tu recibo. Algunos productos también quedan excluidos en ciertas sucursales (productos de higiene, bolsas, fruta deshidratada), y los cupones de la tienda se aplican antes de calcular el reembolso."
+        ],
+        [
+          "¿Cuánto tengo que gastar para tener reembolso?",
+          "₩15.000 por recibo. Por debajo no hay reembolso por ninguna vía, así que una compra de ₩12.000 simplemente paga impuestos."
+        ]
+      ],
+      "sources": [
+        [
+          "Servicio de Aduanas de Corea — guía de reembolso de impuestos para turistas (mínimo, límites)",
+          "https://www.customs.go.kr/"
+        ],
+        [
+          "Global Tax Free — tabla de reembolso publicada",
+          "https://www.global-taxfree.com/"
+        ],
+        [
+          "Servicio Nacional de Impuestos — devolución del IVA a turistas extranjeros",
+          "https://www.nts.go.kr/"
+        ],
+        [
+          "Olive Young — aviso de reembolso de impuestos para clientes extranjeros",
+          "https://www.oliveyoung.co.kr/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>La respuesta rápida</h2>\n<p>Reclámalo en la tienda. Por debajo de <strong>₩1.000.000 por recibo</strong> y <strong>₩5.000.000 por viaje</strong>, el reembolso inmediato en el mostrador paga el mismo importe de la tabla que el aeropuerto, te lo descuenta de la cuenta y te ahorra dos colas.</p>\n<p>La vía del aeropuerto solo hace falta en los bordes: un recibo de <strong>₩1.000.000 o más</strong>, un total de viaje por encima de ₩5.000.000, o una tienda que no ofrece reembolso inmediato. Y a partir de <strong>₩75.000 de reembolso</strong>, el aeropuerto añade una inspección de aduana antes del check-in.</p>\n<p>Por debajo de <strong>₩15.000</strong> por recibo no hay reembolso en ningún sitio, así que los recuerdos pequeños simplemente pagan impuestos.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rates'>Lo que la tabla paga de verdad</h2>\n<p>Corea publica una tabla de reembolso escalonada, no un porcentaje fijo. La tasa sube con la compra, pero con bajones: un recibo de ₩300.000 paga menos en porcentaje que uno de ₩100.000.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Reembolso por recibo, tabla publicada (2026)</caption>\n<thead><tr><th scope='col' class='num'>Compra</th><th scope='col' class='num'>Reembolso</th><th scope='col' class='num'>Tasa efectiva</th><th scope='col'>Inmediato en tienda</th><th scope='col'>Aeropuerto</th></tr></thead>\n<tbody>\n<tr><td class='num'>₩15.000</td><td class='num'>₩1.000</td><td class='num'>6,7%</td><td>Sí</td><td>Sí</td></tr>\n<tr><td class='num'>₩20.000</td><td class='num'>₩1.000</td><td class='num'>5,0%</td><td>Sí</td><td>Sí</td></tr>\n<tr><td class='num'>₩50.000</td><td class='num'>₩3.000</td><td class='num'>6,0%</td><td>Sí</td><td>Sí</td></tr>\n<tr><td class='num'>₩100.000</td><td class='num'>₩7.000</td><td class='num'>7,0%</td><td>Sí</td><td>Sí</td></tr>\n<tr><td class='num'>₩300.000</td><td class='num'>₩19.000</td><td class='num'>6,3%</td><td>Sí</td><td>Sí</td></tr>\n<tr><td class='num'>₩500.000</td><td class='num'>₩35.000</td><td class='num'>7,0%</td><td>Sí</td><td>Sí, sello de aduana</td></tr>\n<tr><td class='num'>₩1.000.000</td><td class='num'>₩75.000</td><td class='num'>7,5%</td><td><b>No — supera el tope</b></td><td>Sí, sello de aduana</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Tasa efectiva = reembolso ÷ compra. Otros operadores publican sus propias tablas y pueden diferir en unos miles de wones para la misma compra.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='instant'>El reembolso inmediato en el mostrador</h2>\n<p>En Olive Young y en la mayoría de tiendas de cosmética y moda orientadas a turistas, entregas el pasaporte y el reembolso se descuenta de la cuenta — pagas el importe neto y la tienda se liquida después con el operador de reembolsos. No hay ningún paso en el aeropuerto.</p>\n<ul>\n<li><strong>Mínimo y topes:</strong> desde ₩15.000 por recibo, menos de ₩1.000.000 por recibo, ₩5.000.000 en total por viaje.</li>\n<li><strong>Dónde existe:</strong> las sucursales turísticas de Myeongdong, Gangnam, Hongdae y el aeropuerto de Incheon T1 casi siempre lo tienen; una sucursal de barrio puede que solo emita el bono del aeropuerto.</li>\n<li><strong>Qué queda excluido:</strong> algunas sucursales excluyen productos de higiene, bolsas y fruta deshidratada, así que el total reembolsable puede ser menor que la compra.</li>\n<li><strong>Primero los cupones:</strong> los cupones de la tienda se aplican antes de calcular el reembolso, así que una compra con descuento recibe el reembolso sobre lo que realmente pagaste.</li>\n</ul>\n<p>Lo que hay que buscar en la app: <strong>택스리펀드 (즉시환급)</strong> — reembolso de impuestos, inmediato — y no solo 택스리펀드.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='airport'>La vía del aeropuerto</h2>\n<p>El reembolso en el aeropuerto es para los recibos que la tienda no pudo liquidar, o para una compra por encima del tope del inmediato. El orden importa, y es la parte que la gente hace mal:</p>\n<ol>\n<li><strong>Aduana antes del check-in</strong> si el reembolso del recibo es de ₩75.000 o más. Muestra los productos y el recibo; el sello va en el documento de reembolso.</li>\n<li><strong>Luego factura y pasa el control de seguridad.</strong></li>\n<li><strong>Mostrador de reembolso después de seguridad</strong> — efectivo en wones o a la tarjeta, según el operador.</li>\n</ol>\n<p>Si abres los productos antes de que los vea la aduana, el sello puede rechazarse. Deja los productos en la bolsa de compra hasta que el mostrador termine con ellos.</p>\n<p>También hay una vía intermedia: un <strong>mostrador de reembolso en el centro de la ciudad</strong>, que atiende recibos de hasta ₩6.000.000 y te permite reclamar antes de llegar al aeropuerto. Es la respuesta correcta para una compra grande en una tienda sin reembolso inmediato.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='breakeven'>El punto de equilibrio que importa</h2>\n<p>La gente pregunta «cuánto tengo que gastar para que valga la pena el aeropuerto». La respuesta honesta es que el aeropuerto nunca paga más — solo se vuelve inevitable. La tabla de decisión va de topes, no de tasas.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Qué vía usar, según la compra</caption>\n<thead><tr><th scope='col'>Situación</th><th scope='col'>Vía</th><th scope='col'>Por qué</th></tr></thead>\n<tbody>\n<tr><td>Menos de ₩15.000 por recibo</td><td>Ninguna</td><td>No existe reembolso</td></tr>\n<tr><td>₩15.000–₩30.000</td><td>Inmediato, si la tienda lo ofrece</td><td>₩1.000 de vuelta; una cola en el aeropuerto vale más que eso</td></tr>\n<tr><td>₩30.000–₩999.999</td><td>Inmediato</td><td>Mismo importe, sin cola, sin paso por aduana</td></tr>\n<tr><td>₩1.000.000 o más en un recibo</td><td>Mostrador en la ciudad o aeropuerto</td><td>Tope del inmediato; el reembolso toca el umbral de aduana de ₩75.000</td></tr>\n<tr><td>Más de ₩5.000.000 en el viaje</td><td>Aeropuerto</td><td>Tope del inmediato por viaje</td></tr>\n</tbody></table></div>\n<p>El único caso en que el aeropuerto aún tiene sentido por debajo de los topes: una tienda que solo emite el bono del aeropuerto. Entonces cambias una cola por un reembolso que no puedes conseguir de otra forma.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='math'>Lo que te cuesta la cola</h2>\n<p>Un recibo de ₩20.000 paga ₩1.000. Si el reembolso en el aeropuerto te quita 30 minutos de tu última mañana — una cifra conservadora en cuanto sumas el mostrador de aduana y el de después de seguridad — has vendido una hora de tu viaje por ₩2.000. Esa es la comparación real, y por eso la vía del aeropuerto para compras pequeñas es una pérdida aunque las cuentas en papel parezcan positivas.</p>\n<p>La excepción es un reembolso que vas a reclamar de todas formas, en una compra grande: entonces esos 30 minutos compran ₩75.000, y la cola es lo más barato que harás en el día.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>En el mostrador y en el aeropuerto</h2>\n<ul>\n<li><strong>Pasaporte, siempre.</strong> Sin pasaporte no hay reembolso, ni en la tienda ni en el aeropuerto.</li>\n<li><strong>Comprueba que el recibo diga el importe del reembolso,</strong> no solo «tax free».</li>\n<li><strong>Fotografía el recibo y el documento de reembolso</strong> antes de meter la compra en la maleta.</li>\n<li><strong>Deja los productos accesibles</strong> hasta que la aduana haya sellado; ponlos en la bolsa de cabina, no en la facturada.</li>\n<li><strong>Llega tres horas antes de un vuelo intercontinental</strong> si tienes un reembolso de más de ₩75.000 por procesar.</li>\n</ul>\n</section>"
+    },
+    "id": {
+      "short": "Refund instan vs bandara",
+      "kicker": "Blog K-TripKit · Uang & pengembalian pajak",
+      "h1": "Refund pajak instan Olive Young vs bandara: mana yang benar-benar membayar lebih banyak di 2026",
+      "lead": "Kedua jalur memakai tabel refund pemerintah yang sama, jadi persentasenya bukan pembedanya. Batasnya: di bawah ₩1.000.000 per struk dan ₩5.000.000 per perjalanan untuk refund instan, dan cap aduan di bandara begitu refund mencapai ₩75.000. Ini tabel yang menentukan, lengkap dengan tarif efektif di tiap nominal belanja.",
+      "title": "Refund pajak instan vs bandara di Korea 2026: tarif asli dan batasnya",
+      "headline": "Refund pajak instan vs bandara di Korea: mana yang membayar lebih",
+      "description": "Tabel refund Korea mengembalikan 5,0–7,5%. Refund instan di Olive Young berlaku di bawah ₩1.000.000 per struk dan ₩5.000.000 per perjalanan; bandara minta cap aduan mulai ₩75.000. Tarif efektif di tiap nominal.",
+      "summary": [
+        "Nominal refund dari tabel yang sama, mau diklaim di mana pun: ₩3.000 untuk belanja ₩50.000 (6,0%), ₩7.000 untuk ₩100.000 (7,0%), ₩75.000 untuk ₩1.000.000 (7,5%). Struk minimum ₩15.000.",
+        "Refund instan di toko menang untuk hampir semua yang di bawah batas: di bawah ₩1.000.000 per struk dan ₩5.000.000 per perjalanan Anda bayar harga bersih di kasir dan melewati dua antrean bandara.",
+        "Pada ₩1.000.000 atau lebih dalam satu struk, refund instan berhenti — tepat saat refund menyentuh ₩75.000, ambang yang mengirim Anda ke loket aduan sebelum check-in."
+      ],
+      "keywords": [
+        "refund olive young",
+        "refund pajak korea 2026",
+        "refund instan vs bandara",
+        "minimum refund ppn korea",
+        "refund aduan 75000"
+      ],
+      "cover_alt": "Seorang pembeli memegang paspor dan struk panjang di kasir toko kosmetik yang terang di Seoul, dengan kantong belanja di sebelahnya",
+      "figure_alt": "Grafik batang nominal refund menurut belanja: ₩3.000 untuk ₩50.000, ₩7.000 untuk ₩100.000, ₩19.000 untuk ₩300.000, ₩35.000 untuk ₩500.000, dan ₩75.000 untuk ₩1.000.000",
+      "figure_caption": "Refund per struk dari tabel yang terbit. Tarifnya naik dari 5,0% ke 7,5%, tapi tidak garis lurus — ₩300.000 membayar tarif lebih rendah dari ₩100.000.",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "Belanja ₩50.000",
+            "text": "₩3.000",
+            "value": 3000,
+            "note": "kembali 6,0%"
+          },
+          {
+            "label": "Belanja ₩100.000",
+            "text": "₩7.000",
+            "value": 7000,
+            "note": "kembali 7,0%"
+          },
+          {
+            "label": "Belanja ₩300.000",
+            "text": "₩19.000",
+            "value": 19000,
+            "note": "kembali 6,3%"
+          },
+          {
+            "label": "Belanja ₩500.000",
+            "text": "₩35.000",
+            "value": 35000,
+            "note": "kembali 7,0%"
+          },
+          {
+            "label": "Belanja ₩1.000.000",
+            "text": "₩75.000",
+            "value": 75000,
+            "note": "7,5% · hanya bandara",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 7,
+      "faq": [
+        [
+          "Apakah refund lebih besar kalau diklaim di bandara?",
+          "Tidak. Nominalnya dari tabel refund yang sama, jadi struk ₩100.000 membayar ₩7.000 di kedua jalur. Yang berubah adalah batasnya, di mana Anda mengantre, dan apakah Anda terima tunai atau potongan di kartu."
+        ],
+        [
+          "Apakah perlu paspor untuk refund instan di Olive Young?",
+          "Ya. Refund hanya untuk pengunjung asing dan struknya diterbitkan atas nama paspor Anda. Paspor yang sama harus ditunjukkan di bandara kalau Anda mengklaim di sana."
+        ],
+        [
+          "Bisakah dapat refund instan untuk belanja di atas ₩1.000.000?",
+          "Tidak. Refund instan untuk struk di bawah ₩1.000.000 dan maksimal ₩5.000.000 per perjalanan di semua toko. Pecah belanja jadi dua struk hanya kalau tokonya setuju — sebagian besar tidak mau memecah satu pembelian."
+        ],
+        [
+          "Kenapa refund saya keluar di bawah 7%?",
+          "Tabelnya naik bertingkat, jadi tarifnya tergantung struk Anda jatuh di mana. Beberapa barang juga dikecualikan di cabang tertentu (produk kebersihan, kantong belanja, buah kering), dan kupon toko diterapkan sebelum refund dihitung."
+        ],
+        [
+          "Berapa minimal belanja supaya dapat refund?",
+          "₩15.000 per struk. Di bawah itu tidak ada refund lewat jalur mana pun, jadi belanja ₩12.000 memang sekadar kena pajak."
+        ]
+      ],
+      "sources": [
+        [
+          "Bea Cukai Korea — panduan refund pajak turis (minimum, batas)",
+          "https://www.customs.go.kr/"
+        ],
+        [
+          "Global Tax Free — tabel refund yang terbit",
+          "https://www.global-taxfree.com/"
+        ],
+        [
+          "Direktorat Pajak Nasional — pengembalian PPN untuk turis asing",
+          "https://www.nts.go.kr/"
+        ],
+        [
+          "Olive Young — pemberitahuan refund pajak untuk pelanggan asing",
+          "https://www.oliveyoung.co.kr/"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>Jawaban singkat</h2>\n<p>Klaim di toko. Di bawah <strong>₩1.000.000 per struk</strong> dan <strong>₩5.000.000 per perjalanan</strong>, refund instan di kasir membayar nominal tabel yang sama dengan bandara, memotongnya langsung dari tagihan, dan melewati dua antrean.</p>\n<p>Jalur bandara hanya perlu di ujungnya: satu struk <strong>₩1.000.000 atau lebih</strong>, total perjalanan di atas ₩5.000.000, atau toko yang sama sekali tidak menawarkan refund instan. Dan mulai <strong>refund ₩75.000</strong>, bandara menambah pemeriksaan aduan sebelum check-in.</p>\n<p>Di bawah <strong>₩15.000</strong> per struk tidak ada refund di mana pun, jadi suvenir kecil memang sekadar kena pajak.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='rates'>Apa yang benar-benar dibayar tabelnya</h2>\n<p>Korea menerbitkan tabel refund bertingkat, bukan persentase rata. Tarifnya naik mengikuti belanja, tapi ada turunnya: struk ₩300.000 membayar lebih rendah dalam persentase daripada ₩100.000.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Refund per struk, tabel yang terbit (2026)</caption>\n<thead><tr><th scope='col' class='num'>Belanja</th><th scope='col' class='num'>Refund</th><th scope='col' class='num'>Tarif efektif</th><th scope='col'>Instan di toko</th><th scope='col'>Bandara</th></tr></thead>\n<tbody>\n<tr><td class='num'>₩15.000</td><td class='num'>₩1.000</td><td class='num'>6,7%</td><td>Ya</td><td>Ya</td></tr>\n<tr><td class='num'>₩20.000</td><td class='num'>₩1.000</td><td class='num'>5,0%</td><td>Ya</td><td>Ya</td></tr>\n<tr><td class='num'>₩50.000</td><td class='num'>₩3.000</td><td class='num'>6,0%</td><td>Ya</td><td>Ya</td></tr>\n<tr><td class='num'>₩100.000</td><td class='num'>₩7.000</td><td class='num'>7,0%</td><td>Ya</td><td>Ya</td></tr>\n<tr><td class='num'>₩300.000</td><td class='num'>₩19.000</td><td class='num'>6,3%</td><td>Ya</td><td>Ya</td></tr>\n<tr><td class='num'>₩500.000</td><td class='num'>₩35.000</td><td class='num'>7,0%</td><td>Ya</td><td>Ya, cap aduan</td></tr>\n<tr><td class='num'>₩1.000.000</td><td class='num'>₩75.000</td><td class='num'>7,5%</td><td><b>Tidak — lewat batas</b></td><td>Ya, cap aduan</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Tarif efektif = refund ÷ belanja. Operator lain menerbitkan tabelnya sendiri dan bisa berbeda beberapa ribu won untuk belanja yang sama.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='instant'>Refund instan di kasir</h2>\n<p>Di Olive Young dan sebagian besar toko kosmetik dan fesyen yang menyasar turis, Anda menyerahkan paspor dan refund dipotong dari tagihan — Anda bayar jumlah bersih, lalu toko menyelesaikan pembayaran dengan operator refund belakangan. Tidak ada tahap di bandara sama sekali.</p>\n<ul>\n<li><strong>Minimum dan batas:</strong> mulai ₩15.000 per struk, di bawah ₩1.000.000 per struk, ₩5.000.000 total per perjalanan.</li>\n<li><strong>Di mana ada:</strong> cabang turis di Myeongdong, Gangnam, Hongdae, dan Bandara Incheon T1 hampir selalu punya; cabang di lingkungan bisa jadi hanya bisa menerbitkan voucher bandara.</li>\n<li><strong>Yang dikecualikan:</strong> beberapa cabang mengecualikan produk kebersihan, kantong belanja, dan buah kering, jadi total yang bisa di-refund bisa lebih kecil dari belanja.</li>\n<li><strong>Kupon dulu:</strong> kupon toko diterapkan sebelum refund dihitung, jadi belanja yang didiskon menerima refund atas jumlah yang benar-benar Anda bayar.</li>\n</ul>\n<p>Yang dicari di aplikasi: <strong>택스리펀드 (즉시환급)</strong> — refund pajak, instan — bukan sekadar 택스리펀드.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='airport'>Jalur bandara</h2>\n<p>Refund bandara untuk struk yang tidak bisa diselesaikan toko, atau untuk belanja di atas batas refund instan. Urutannya penting, dan inilah bagian yang sering keliru:</p>\n<ol>\n<li><strong>Aduan sebelum check-in</strong> kalau refund di struk ₩75.000 atau lebih. Tunjukkan barangnya dan struknya; cap diberikan di dokumen refund.</li>\n<li><strong>Lalu check-in dan lewati pemeriksaan keamanan.</strong></li>\n<li><strong>Loket refund setelah keamanan</strong> — tunai dalam won atau ke kartu, tergantung operatornya.</li>\n</ol>\n<p>Kalau Anda membuka produknya sebelum dilihat aduan, capnya bisa ditolak. Simpan barangnya di kantong belanja sampai loket selesai memeriksanya.</p>\n<p>Ada juga jalur tengah: <strong>loket refund di pusat kota</strong>, yang melayani struk hingga ₩6.000.000 dan memungkinkan klaim sebelum tiba di bandara. Ini jawaban yang tepat untuk satu pembelian besar di toko tanpa refund instan.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='breakeven'>Titik impas yang sebenarnya penting</h2>\n<p>Orang bertanya \"berapa banyak harus belanja supaya bandara layak\". Jawaban jujurnya: bandara tidak pernah membayar lebih — dia hanya jadi tak terhindarkan. Tabel keputusannya soal batas, bukan tarif.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Jalur mana yang dipakai, menurut belanja</caption>\n<thead><tr><th scope='col'>Situasi</th><th scope='col'>Jalur</th><th scope='col'>Alasan</th></tr></thead>\n<tbody>\n<tr><td>Di bawah ₩15.000 per struk</td><td>Tidak ada</td><td>Refund tidak ada</td></tr>\n<tr><td>₩15.000–₩30.000</td><td>Instan, kalau tokonya menyediakan</td><td>₩1.000 kembali; antrean bandara lebih mahal dari itu</td></tr>\n<tr><td>₩30.000–₩999.999</td><td>Instan</td><td>Nominal sama, tanpa antre, tanpa tahap aduan</td></tr>\n<tr><td>₩1.000.000 atau lebih dalam satu struk</td><td>Loket pusat kota atau bandara</td><td>Batas refund instan; refund menyentuh ambang aduan ₩75.000</td></tr>\n<tr><td>Lebih dari ₩5.000.000 dalam perjalanan</td><td>Bandara</td><td>Batas refund instan per perjalanan</td></tr>\n</tbody></table></div>\n<p>Satu-satunya kasus bandara masih masuk akal di bawah batas: toko yang hanya menerbitkan voucher bandara. Maka Anda menukar antrean dengan refund yang tidak bisa didapat lewat cara lain.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='math'>Berapa harga antreannya</h2>\n<p>Struk ₩20.000 membayar ₩1.000. Kalau refund bandara memakan 30 menit dari pagi terakhir Anda — angka yang konservatif begitu ditambah loket aduan dan loket setelah keamanan — berarti Anda menjual satu jam perjalanan untuk ₩2.000. Itu perbandingan sebenarnya, dan karena itu jalur bandara untuk belanja kecil merugi meski hitungan di kertas terlihat positif.</p>\n<p>Pengecualiannya adalah refund yang memang akan Anda klaim, pada pembelian besar: saat itu 30 menit membeli ₩75.000, dan antrean adalah hal termurah yang Anda lakukan hari itu.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>Di kasir dan di bandara</h2>\n<ul>\n<li><strong>Paspor, setiap kali.</strong> Tanpa paspor tidak ada refund — baik di toko maupun di bandara.</li>\n<li><strong>Cek struk mencantumkan nominal refund,</strong> bukan cuma \"tax free\".</li>\n<li><strong>Foto struk dan dokumen refund</strong> sebelum menjejalkan belanjaan ke koper.</li>\n<li><strong>Biarkan barangnya mudah dijangkau</strong> sampai aduan mencap; simpan di kabin, bukan bagasi terdaftar.</li>\n<li><strong>Datang tiga jam sebelum penerbangan antarbenua</strong> kalau ada refund di atas ₩75.000 yang harus diproses.</li>\n</ul>\n</section>"
     }
   }
 }

@@ -2,7 +2,7 @@
  "slug": "seoul-airport-bus-6015-vs-arex-2026",
  "category": "transit",
  "publish": "2026-12-12",
- "updated": "2026-12-12",
+ "updated": "2026-12-22",
  "order": 80,
  "cta": [
   "airport-transfer",
@@ -484,6 +484,198 @@
     ]
    ],
    "body": "<section class='section prose'>\n<h2 id='short-answer'>결론</h2>\n<p>리무진 버스 <strong>6015</strong>는 1인 <strong>17,000원</strong>, 명동까지 약 <strong>80분</strong>입니다. 각역정차 공항철도는 T1에서 <strong>4,750원</strong>, 약 <strong>70분</strong>입니다.</p>\n<p>버스가 <strong>12,250원 더 비싸고</strong>(요금의 3.6배) 명동까지는 10분 더 걸립니다. 그 돈이 사는 것은 좌석, 호텔 가까운 정류장, 그리고 캐리어를 들고 계단을 오르지 않아도 되는 편함입니다.</p>\n<p>네 사람이면 버스값이 <strong>68,000원</strong>으로, 명동까지 택시(차 한 대 <strong>65,000~75,000원</strong>)보다 비쌉니다. 여기서부터 버스는 쉬운 답이 아닙니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>각각 얼마인가</h2>\n<p>택시만 차 한 대 기준이고 나머지는 1인 요금입니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>인천공항 공표 요금(2026년 12월 12일 확인)</caption>\n<thead><tr><th scope='col'>수단</th><th scope='col' class='num'>한 사람</th><th scope='col' class='num'>네 사람</th></tr></thead>\n<tbody>\n<tr><td>6015 리무진(명동)</td><td class='num'>17,000원</td><td class='num'>68,000원</td></tr>\n<tr><td>공항철도 각역정차(T1)</td><td class='num'>4,750원</td><td class='num'>19,000원</td></tr>\n<tr><td>공항철도 각역정차(T2)</td><td class='num'>5,350원</td><td class='num'>21,400원</td></tr>\n<tr><td>공항철도 직통열차</td><td class='num'>13,000원</td><td class='num'>52,000원</td></tr>\n<tr><td>택시(명동)</td><td class='num'>65,000~75,000원</td><td class='num'>같은 차</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>리무진 어린이 요금은 12,000원입니다. 각역정차는 공항철도 거리 요금이라 버스의 4분의 1 수준입니다.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='minutes'>시간은 실제로 얼마나 다른가</h2>\n<p>버스의 평판이 나빠지는 지점은 시간입니다. 터미널에서 호텔 로비까지로 비교합니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>인천공항에서 문 앞까지 걸리는 시간(K-TripKit 환승 도구 추정, 2026년 12월 12일 확인)</caption>\n<thead><tr><th scope='col'>목적지</th><th scope='col' class='num'>철도</th><th scope='col'>버스</th><th scope='col' class='num'>버스 소요</th></tr></thead>\n<tbody>\n<tr><td>명동</td><td class='num'>70분</td><td>6015</td><td class='num'>80분</td></tr>\n<tr><td>홍대</td><td class='num'>55분</td><td>6002</td><td class='num'>65분</td></tr>\n<tr><td>강남</td><td class='num'>85분</td><td>6103</td><td class='num'>85분</td></tr>\n<tr><td>잠실</td><td class='num'>95분</td><td>6006</td><td class='num'>95분</td></tr>\n<tr><td>서울역</td><td class='num'>59분</td><td>직통 버스 없음</td><td class='num'>—</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>대기·도보·시내 환승을 포함한 추정치입니다. 공항고속도로 정체는 저녁 시간대 버스에 20~30분을 더할 수 있습니다.</p>\n<p>강남과 잠실이 흥미로운 줄입니다. 버스가 철도와 똑같이 빠른데 요금은 3.6배입니다. 이 노선에서 12,250원은 짐값이고, 낼지 말지는 본인이 정할 일입니다. 서울역으로는 직통 버스가 없어 철도가 유일한 직행 수단입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='luggage'>진짜 결정은 짐</h2>\n<p>리무진은 1인 2개까지 무료입니다. 28인치 미만, 20kg 미만, 세 변의 합 158cm 이하로 일반석 위탁 수하물과 비슷합니다. 도착일에 버스가 편하게 느껴지는 이유가 여기 있습니다.</p>\n<p>공항철도에서는 짐을 직접 듭니다. 각역정차의 첫 서울 정차역이 서울역이고, 공항철도 승강장에서 4호선·1호선까지는 큰 캐리어가 있으면 멀게 느껴집니다. 홍대는 환승이 짧아 조금 낫습니다.</p>\n<p>타는 곳은 T1 1층 <strong>5B-2</strong>에서 선착순, T2는 교통센터 지하 1층 <strong>28번</strong>에서 표를 먼저 사고 탑니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='times'>첫차와 막차</h2>\n<div class='table-wrap'><table class='data'>\n<caption>인천공항에서 서울 방면 출발(운수사 시각표, 2026년 12월 12일 확인)</caption>\n<thead><tr><th scope='col'>편</th><th scope='col' class='num'>첫차</th><th scope='col' class='num'>막차</th></tr></thead>\n<tbody>\n<tr><td>6015 버스(T1)</td><td class='num'>05:39</td><td class='num'>23:19</td></tr>\n<tr><td>6015 버스(T2)</td><td class='num'>05:19</td><td class='num'>22:59</td></tr>\n<tr><td>공항철도 각역정차(T1)</td><td class='num'>—</td><td class='num'>23:38</td></tr>\n<tr><td>공항철도 각역정차(T2)</td><td class='num'>—</td><td class='num'>23:32</td></tr>\n<tr><td>공항철도 직통열차</td><td class='num'>—</td><td class='num'>22:48</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>편한 직통열차는 각역정차 막차보다 19분 먼저, T1 버스 막차보다 50분 먼저 끝납니다. 시각은 계절에 따라 바뀌니 당일 운수사에 확인하세요.</p>\n<p>늦게 도착하면 답이 정해집니다. 22:59가 지나면 T2의 6015는 떠났고, 각역정차는 23:32(T2)·23:38(T1)까지 남아 있습니다. 자정이 지나면 아무것도 다니지 않고 택시 미터기가 그 역할을 대신합니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='pay'>결제와, 걱정하지 않아도 되는 것</h2>\n<p>T1의 6015는 현금·교통카드·종이 승차권이 모두 되므로 해외 카드가 필수는 아닙니다. T2는 매표소나 발권기에서 표를 먼저 삽니다. 현금 <strong>17,000원</strong>을 챙기면 결제로 막힐 일이 없습니다.</p>\n<p>두 수단 모두 팁이 없고 T1 버스는 예약도 필요 없습니다. 큰 짐이 세 개 이상이거나 22:59 이후에 도착한다면 정직한 답은 택시입니다. 환승 도구가 착륙 전에 서울 다섯 권역까지의 요금을 계산해 줍니다.</p>\n{{CTA}}\n</section>"
+  },
+  "es": {
+   "short": "Bus 17.000 vs tren 4.750",
+   "kicker": "Blog de K-TripKit · Aeropuerto y transporte",
+   "h1": "Autobús del aeropuerto 6015 o tren del aeropuerto: ₩17.000 frente a ₩4.750",
+   "lead": "El limusina para en la esquina de tu hotel; el tren para bajo la Estación de Seúl. Para una persona la diferencia es ₩12.250 y diez minutos. Para cuatro personas la factura del autobús es ₩68.000 — más que un taxi que te deja en la puerta.",
+   "title": "Autobús 6015 vs. tren del aeropuerto: cuál elegir, con números",
+   "headline": "6015 o el tren del aeropuerto: tarifas, minutos y el equilibrio para cuatro",
+   "description": "El autobús 6015 cuesta ₩17.000 por persona y 80 minutos a Myeongdong; el tren ordinario del aeropuerto, ₩4.750 y 70 minutos. Cuándo gana el autobús y cuándo cuatro personas deben compartir un taxi. Comprobado el 12 dic 2026.",
+   "summary": [
+    "El limusina 6015 cuesta ₩17.000 por persona y unos 80 minutos a Myeongdong; el tren ordinario del aeropuerto cuesta ₩4.750 desde la T1 y unos 70 minutos.",
+    "Gangnam y Jamsil empatan en tiempo (85 y 95 minutos por trayecto) mientras el autobús sigue costando 3,6 veces el tren, así que los ₩12.250 extra compran espacio para maletas, no velocidad.",
+    "A partir de cuatro personas la factura del autobús es ₩68.000 — más que un taxi a Myeongdong (₩65.000–75.000 por todo el coche) —, así que compartan un taxi o tomen el tren exprés."
+   ],
+   "keywords": [
+    "autobus 6015 myeongdong",
+    "tarifa limusina aeropuerto incheon",
+    "arex o autobus aeropuerto",
+    "aeropuerto incheon a myeongdong",
+    "equipaje autobus aeropuerto"
+   ],
+   "cover_alt": "Atardecer en el aeropuerto de Incheon: un autobús limusina blanco espera en el bordillo con la puerta abierta y el tren del aeropuerto pasa detrás con luz cálida de atardecer",
+   "figure_alt": "Gráfico de barras de lo que pagan cuatro personas para llegar a Myeongdong desde el aeropuerto de Incheon: 19.000 wones en el tren ordinario, 52.000 en el exprés, 65.000 a 75.000 en taxi, 68.000 en el autobús limusina",
+   "figure_caption": "Coste para cuatro personas hasta Myeongdong desde la T1 del aeropuerto de Incheon, según las tarifas publicadas, comprobado el 12 dic 2026.",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "Tren, ordinario",
+      "text": "₩19.000",
+      "value": 19000,
+      "note": "4 × ₩4.750"
+     },
+     {
+      "label": "Tren, exprés",
+      "text": "₩52.000",
+      "value": 52000,
+      "note": "4 × ₩13.000"
+     },
+     {
+      "label": "Taxi (un coche)",
+      "text": "₩65.000+",
+      "value": 65000,
+      "note": "65.000–75.000",
+      "tone": "accent"
+     },
+     {
+      "label": "Bus 6015",
+      "text": "₩68.000",
+      "value": 68000,
+      "note": "4 × ₩17.000"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "¿Es mejor el autobús 6015 o el tren del aeropuerto con maleta?",
+     "El autobús, si sois una o dos personas y vuestro hotel está en su ruta: la maleta va debajo, tienes asiento y no hace falta transbordo. El tren es mejor si vas a la Estación de Seúl, Hongdae o cualquier punto de la línea del aeropuerto, o si sois cuatro personas pagando ₩68.000 por el autobús."
+    ],
+    [
+     "¿Hasta qué hora pasa el 6015 desde el aeropuerto de Incheon?",
+     "El último 6015 sale de la Terminal 1 a las 23:19 y de la Terminal 2 a las 22:59. El tren ordinario del aeropuerto funciona más tarde — 23:38 desde T1 y 23:32 desde T2 — y el tren exprés termina antes, a las 22:48."
+    ],
+    [
+     "¿Puedo pagar el autobús del aeropuerto con una tarjeta extranjera?",
+     "En la Terminal 1 el conductor acepta efectivo, tarjeta de transporte o billete de papel, así que no hace falta tarjeta extranjera. En la Terminal 2 compras el billete en el mostrador o el quiosco antes de subir. Llevar ₩17.000 en efectivo elimina la pregunta del todo."
+    ],
+    [
+     "¿Cuánto equipaje incluye el limusina?",
+     "Dos piezas por pasajero, cada una de menos de 28 pulgadas y 20 kg, con los tres lados sumando 158 cm o menos — el mismo límite de la mayoría de los billetes de clase turista. Las maletas extra o de gran tamaño pueden rechazarse."
+    ],
+    [
+     "¿Dónde se sube en cada terminal?",
+     "Terminal 1: primera planta, andén 5B-2, fuera de la sala de llegadas, por orden de llegada. Terminal 2: sótano 1 del centro de transporte, andén 28, primero el billete."
+    ]
+   ],
+   "sources": [
+    [
+     "Aeropuerto Internacional de Incheon — rutas de autobús y andenes de embarque",
+     "https://www.airport.kr/"
+    ],
+    [
+     "Airport Railroad — tarifas del tren ordinario",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ],
+    [
+     "Airport Railroad — tren exprés",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Seoul Metro — tarifas",
+     "https://www.seoulmetro.co.kr/en/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>La respuesta rápida</h2>\n<p>El autobús limusina <strong>6015</strong> cuesta <strong>₩17.000</strong> por persona y tarda unos <strong>80 minutos</strong> a Myeongdong. El tren ordinario del aeropuerto cuesta <strong>₩4.750</strong> desde la Terminal 1 y unos <strong>70 minutos</strong>.</p>\n<p>Así que el autobús cuesta <strong>₩12.250 más</strong> — 3,6 veces la tarifa — y tarda diez minutos más a Myeongdong. Lo que compra ese dinero es un asiento, una parada cerca del hotel y ninguna escalera con maleta.</p>\n<p>Para cuatro personas la factura del autobús es <strong>₩68.000</strong>, más que un taxi a Myeongdong (<strong>₩65.000–75.000</strong> por el coche). Ahí es donde el autobús deja de ser la respuesta fácil.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>Lo que cuesta cada opción</h2>\n<p>Las tarifas son por persona, salvo el taxi, que es por coche.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Tarifas publicadas desde el aeropuerto de Incheon, comprobado el 12 dic 2026</caption>\n<thead><tr><th scope='col'>Opción</th><th scope='col' class='num'>Una persona</th><th scope='col' class='num'>Cuatro personas</th></tr></thead>\n<tbody>\n<tr><td>Limusina 6015 a Myeongdong</td><td class='num'>₩17.000</td><td class='num'>₩68.000</td></tr>\n<tr><td>Tren del aeropuerto, ordinario, desde T1</td><td class='num'>₩4.750</td><td class='num'>₩19.000</td></tr>\n<tr><td>Tren del aeropuerto, ordinario, desde T2</td><td class='num'>₩5.350</td><td class='num'>₩21.400</td></tr>\n<tr><td>Tren del aeropuerto, exprés</td><td class='num'>₩13.000</td><td class='num'>₩52.000</td></tr>\n<tr><td>Taxi a Myeongdong</td><td class='num'>₩65.000–75.000</td><td class='num'>el mismo coche</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Los niños pagan ₩12.000 en el limusina. El tren ordinario cobra la tarifa por distancia de la línea del aeropuerto, por eso es un cuarto del autobús y no un precio parecido.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='minutes'>Cómo son de verdad los minutos</h2>\n<p>El tiempo es donde el autobús pierde su fama. Compara puerta a puerta, de la terminal al vestíbulo del hotel.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Minutos puerta a puerta desde el aeropuerto de Incheon, estimaciones de la herramienta de traslado de K-TripKit, comprobado el 12 dic 2026</caption>\n<thead><tr><th scope='col'>A dónde vas</th><th scope='col' class='num'>Tren</th><th scope='col'>Autobús</th><th scope='col' class='num'>Minutos en bus</th></tr></thead>\n<tbody>\n<tr><td>Myeongdong</td><td class='num'>70 min</td><td>6015</td><td class='num'>80 min</td></tr>\n<tr><td>Hongdae</td><td class='num'>55 min</td><td>6002</td><td class='num'>65 min</td></tr>\n<tr><td>Gangnam</td><td class='num'>85 min</td><td>6103</td><td class='num'>85 min</td></tr>\n<tr><td>Jamsil</td><td class='num'>95 min</td><td>6006</td><td class='num'>95 min</td></tr>\n<tr><td>Estación de Seúl</td><td class='num'>59 min</td><td>sin bus directo</td><td class='num'>—</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Estimaciones para todo el trayecto, incluidas esperas, caminata y el transbordo dentro de Seúl. El tráfico en la autopista del aeropuerto puede añadir 20–30 minutos a cualquier autobús en la hora punta de la tarde.</p>\n<p>Gangnam y Jamsil son las filas interesantes: el autobús es exactamente tan rápido como el tren y sigue costando 3,6 veces más. En esas rutas los ₩12.250 son una tarifa de equipaje, y debes decidir si quieres pagarla. A la Estación de Seúl no hay autobús en absoluto — el tren es la única opción directa.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='luggage'>El equipaje es el argumento real</h2>\n<p>Cada pasajero del limusina puede llevar dos piezas gratis: menos de 28 pulgadas, menos de 20 kg, tres lados sumando 158 cm. Es el límite de la mayoría de los billetes de clase turista, por eso el autobús se siente más fácil el día de llegada.</p>\n<p>En el tren del aeropuerto manejas la maleta tú mismo. La primera parada en Seúl del tren ordinario es la Estación de Seúl, y el camino del andén de la línea del aeropuerto a la línea 4 o la línea 1 es largo con una maleta grande; Hongdae es más fácil porque el transbordo es más corto.</p>\n<p>Andenes de embarque: Terminal 1, primera planta, <strong>5B-2</strong>, por orden de llegada. Terminal 2, sótano 1 del centro de transporte, andén <strong>28</strong>, compra primero el billete en el mostrador o el quiosco.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='times'>Primeras y últimas salidas</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Salidas desde el aeropuerto de Incheon hacia Seúl, horario del operador comprobado el 12 dic 2026</caption>\n<thead><tr><th scope='col'>Servicio</th><th scope='col' class='num'>Primera</th><th scope='col' class='num'>Última</th></tr></thead>\n<tbody>\n<tr><td>Bus 6015 desde T1</td><td class='num'>05:39</td><td class='num'>23:19</td></tr>\n<tr><td>Bus 6015 desde T2</td><td class='num'>05:19</td><td class='num'>22:59</td></tr>\n<tr><td>Tren del aeropuerto, ordinario, desde T1</td><td class='num'>—</td><td class='num'>23:38</td></tr>\n<tr><td>Tren del aeropuerto, ordinario, desde T2</td><td class='num'>—</td><td class='num'>23:32</td></tr>\n<tr><td>Tren del aeropuerto, exprés</td><td class='num'>—</td><td class='num'>22:48</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>El tren exprés, que es el cómodo, termina 19 minutos antes del último tren ordinario y 50 minutos antes del último autobús desde T1. Los horarios cambian con la temporada, así que consulta al operador el mismo día.</p>\n<p>Un aterrizaje tarde lo decide por ti. Después de las 22:59 el 6015 ya salió de la Terminal 2; el tren ordinario aún circula hasta las 23:32 desde T2 y las 23:38 desde T1. Pasada la medianoche no hay nada, y manda el taxímetro.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='pay'>Pagar, y de qué no preocuparse</h2>\n<p>En el 6015 de la Terminal 1 el conductor acepta efectivo, tarjeta de transporte o billete de papel, así que nunca hace falta una tarjeta de crédito extranjera. En la Terminal 2 compras el billete en el mostrador o el quiosco y luego subes. Lleva <strong>₩17.000</strong> en efectivo y la pregunta del pago desaparece.</p>\n<p>No hay propinas en ninguno de los dos servicios ni hace falta reserva para el autobús en T1. Si viajas con más de dos maletas grandes, o aterrizas después de las 22:59, la respuesta honesta es un taxi: la herramienta de traslado del aeropuerto te da el precio hasta cinco zonas de Seúl antes de aterrizar.</p>\n{{CTA}}\n</section>"
+  },
+  "id": {
+   "short": "Bus 17.000 vs kereta 4.750",
+   "kicker": "Blog K-TripKit · Bandara & transportasi",
+   "h1": "Bus bandara 6015 atau kereta bandara: ₩17.000 lawan ₩4.750",
+   "lead": "Limusin berhenti di sudut hotel Anda; kereta berhenti di bawah Stasiun Seoul. Untuk satu orang selisihnya ₩12.250 dan sepuluh menit. Untuk empat orang tagihan busnya ₩68.000 — lebih mahal dari taksi yang mengantar sampai pintu.",
+   "title": "Bus bandara 6015 vs kereta bandara: pilih mana, dengan angka",
+   "headline": "6015 atau kereta bandara: tarif, menit, dan titik impas empat orang",
+   "description": "Bus bandara 6015 ₩17.000 per orang dan 80 menit ke Myeongdong; kereta biasa ₩4.750 dan 70 menit. Kapan bus menang, dan kapan empat orang sebaiknya patungan taksi. Dicek 12 Des 2026.",
+   "summary": [
+    "Limusin 6015 berharga ₩17.000 per orang dan sekitar 80 menit ke Myeongdong; kereta bandara biasa ₩4.750 dari T1 dan sekitar 70 menit.",
+    "Gangnam dan Jamsil seri dalam waktu (85 dan 95 menit sekali jalan) padahal bus tetap 3,6 kali lipat kereta, jadi tambahan ₩12.250 itu membeli ruang bagasi, bukan kecepatan.",
+    "Mulai empat orang, tagihan busnya ₩68.000 — lebih mahal dari taksi ke Myeongdong (₩65.000–75.000 per mobil) — jadi patungan taksi atau naik kereta ekspres."
+   ],
+   "keywords": [
+    "bus bandara 6015 myeongdong",
+    "tarif limusin bandara incheon",
+    "arex vs bus bandara",
+    "bandara incheon ke myeongdong",
+    "bagasi bus bandara"
+   ],
+   "cover_alt": "Senja di Bandara Incheon: bus limusin putih menunggu di tepi jalan dengan pintu terbuka, kereta bandara melintas di belakang dalam cahaya senja yang hangat",
+   "figure_alt": "Grafik batang biaya empat orang ke Myeongdong dari Bandara Incheon: 19.000 won dengan kereta biasa, 52.000 dengan kereta ekspres, 65.000 sampai 75.000 dengan taksi, 68.000 dengan bus limusin",
+   "figure_caption": "Biaya empat orang ke Myeongdong dari Terminal 1 Bandara Incheon, menurut tarif yang terbit, dicek 12 Des 2026.",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "Kereta, biasa",
+      "text": "₩19.000",
+      "value": 19000,
+      "note": "4 × ₩4.750"
+     },
+     {
+      "label": "Kereta, ekspres",
+      "text": "₩52.000",
+      "value": 52000,
+      "note": "4 × ₩13.000"
+     },
+     {
+      "label": "Taksi (satu mobil)",
+      "text": "₩65.000+",
+      "value": 65000,
+      "note": "65.000–75.000",
+      "tone": "accent"
+     },
+     {
+      "label": "Bus 6015",
+      "text": "₩68.000",
+      "value": 68000,
+      "note": "4 × ₩17.000"
+     }
+    ]
+   },
+   "read_minutes": 6,
+   "faq": [
+    [
+     "Lebih baik bus 6015 atau kereta bandara kalau bawa koper?",
+     "Bus, kalau Anda satu atau dua orang dan hotel Anda ada di rutenya: koper masuk ke bawah, Anda dapat kursi, dan tidak perlu transfer. Kereta lebih baik kalau Anda menuju Stasiun Seoul, Hongdae, atau titik mana pun di jalur bandara, atau kalau Anda empat orang yang membayar ₩68.000 untuk bus."
+    ],
+    [
+     "Sampai jam berapa bus 6015 beroperasi dari Bandara Incheon?",
+     "6015 terakhir berangkat dari Terminal 1 pukul 23:19 dan Terminal 2 pukul 22:59. Kereta bandara biasa berjalan lebih malam — 23:38 dari T1 dan 23:32 dari T2 — sedangkan kereta ekspres berhenti lebih awal, pukul 22:48."
+    ],
+    [
+     "Bisakah membayar bus bandara dengan kartu asing?",
+     "Di Terminal 1 sopir menerima tunai, kartu transportasi, atau tiket kertas, jadi kartu asing tidak wajib. Di Terminal 2 Anda membeli tiket di loket atau mesin sebelum naik. Menyiapkan ₩17.000 tunai menghilangkan pertanyaan itu sepenuhnya."
+    ],
+    [
+     "Berapa bagasi yang termasuk di limusin?",
+     "Dua koli per penumpang, masing-masing di bawah 28 inci dan 20 kg, dengan jumlah tiga sisinya 158 cm atau kurang — sama dengan batas sebagian besar tiket ekonomi. Koper ekstra atau kebesaran bisa ditolak."
+    ],
+    [
+     "Di mana naiknya di tiap terminal?",
+     "Terminal 1: lantai satu, peron 5B-2, di luar ruang kedatangan, siapa cepat dia dapat. Terminal 2: basement 1 pusat transportasi, peron 28, beli tiket dulu."
+    ]
+   ],
+   "sources": [
+    [
+     "Bandara Internasional Incheon — rute bus bandara dan peron naik",
+     "https://www.airport.kr/"
+    ],
+    [
+     "Airport Railroad — tarif kereta biasa",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ],
+    [
+     "Airport Railroad — kereta ekspres",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Seoul Metro — tarif",
+     "https://www.seoulmetro.co.kr/en/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>Jawaban singkat</h2>\n<p>Bus limusin <strong>6015</strong> berharga <strong>₩17.000</strong> per orang dan memakan waktu sekitar <strong>80 menit</strong> ke Myeongdong. Kereta bandara biasa <strong>₩4.750</strong> dari Terminal 1 dan sekitar <strong>70 menit</strong>.</p>\n<p>Jadi busnya <strong>₩12.250 lebih mahal</strong> — 3,6 kali tarif kereta — dan sepuluh menit lebih lama ke Myeongdong. Yang dibeli uang itu adalah kursi, perhentian dekat hotel, dan bebas tangga dengan koper.</p>\n<p>Untuk empat orang tagihan busnya <strong>₩68.000</strong>, lebih mahal dari taksi ke Myeongdong (<strong>₩65.000–75.000</strong> per mobil). Di titik itulah bus berhenti jadi jawaban yang mudah.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>Biaya tiap pilihan</h2>\n<p>Tarifnya per orang, kecuali taksi yang per mobil.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Tarif yang terbit dari Bandara Incheon, dicek 12 Des 2026</caption>\n<thead><tr><th scope='col'>Pilihan</th><th scope='col' class='num'>Satu orang</th><th scope='col' class='num'>Empat orang</th></tr></thead>\n<tbody>\n<tr><td>Limusin 6015 ke Myeongdong</td><td class='num'>₩17.000</td><td class='num'>₩68.000</td></tr>\n<tr><td>Kereta bandara, biasa, dari T1</td><td class='num'>₩4.750</td><td class='num'>₩19.000</td></tr>\n<tr><td>Kereta bandara, biasa, dari T2</td><td class='num'>₩5.350</td><td class='num'>₩21.400</td></tr>\n<tr><td>Kereta bandara, ekspres</td><td class='num'>₩13.000</td><td class='num'>₩52.000</td></tr>\n<tr><td>Taksi ke Myeongdong</td><td class='num'>₩65.000–75.000</td><td class='num'>mobil yang sama</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Anak-anak naik limusin dengan ₩12.000. Kereta biasa mengenakan tarif jarak jalur bandara, karena itu harganya seperempat bus dan bukan harga yang mirip.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='minutes'>Menitnya sebenarnya seperti apa</h2>\n<p>Waktu adalah titik di mana bus kehilangan reputasinya. Bandingkan dari pintu ke pintu, terminal ke lobi hotel.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Menit pintu ke pintu dari Bandara Incheon, estimasi alat transfer K-TripKit, dicek 12 Des 2026</caption>\n<thead><tr><th scope='col'>Tujuan</th><th scope='col' class='num'>Kereta</th><th scope='col'>Bus</th><th scope='col' class='num'>Waktu bus</th></tr></thead>\n<tbody>\n<tr><td>Myeongdong</td><td class='num'>70 menit</td><td>6015</td><td class='num'>80 menit</td></tr>\n<tr><td>Hongdae</td><td class='num'>55 menit</td><td>6002</td><td class='num'>65 menit</td></tr>\n<tr><td>Gangnam</td><td class='num'>85 menit</td><td>6103</td><td class='num'>85 menit</td></tr>\n<tr><td>Jamsil</td><td class='num'>95 menit</td><td>6006</td><td class='num'>95 menit</td></tr>\n<tr><td>Stasiun Seoul</td><td class='num'>59 menit</td><td>tanpa bus langsung</td><td class='num'>—</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Estimasi untuk seluruh perjalanan termasuk menunggu, jalan kaki, dan transfer di dalam Seoul. Kemacetan di jalan tol bandara bisa menambah 20–30 menit pada bus mana pun di jam sibuk sore.</p>\n<p>Gangnam dan Jamsil adalah baris yang menarik: busnya persis secepat kereta dan tetap 3,6 kali lebih mahal. Di rute itu ₩12.250 adalah biaya bagasi, dan Anda perlu memutuskan mau membayarnya atau tidak. Ke Stasiun Seoul tidak ada bus sama sekali — kereta satu-satunya pilihan langsung.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='luggage'>Bagasi adalah argumen sebenarnya</h2>\n<p>Tiap penumpang limusin boleh membawa dua koli gratis: di bawah 28 inci, di bawah 20 kg, jumlah tiga sisinya 158 cm. Itu batas sebagian besar tiket ekonomi, karena itu bus terasa lebih mudah di hari kedatangan.</p>\n<p>Di kereta bandara Anda menangani kopernya sendiri. Perhentian pertama kereta biasa di Seoul adalah Stasiun Seoul, dan jalan dari peron jalur bandara ke Jalur 4 atau Jalur 1 panjang kalau membawa koper besar; Hongdae lebih mudah karena transfernya lebih pendek.</p>\n<p>Peron naik: Terminal 1, lantai satu, <strong>5B-2</strong>, siapa cepat dia dapat. Terminal 2, basement 1 pusat transportasi, peron <strong>28</strong>, beli tiket di loket atau mesin lebih dulu.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='times'>Keberangkatan pertama dan terakhir</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Keberangkatan dari Bandara Incheon menuju Seoul, jadwal operator dicek 12 Des 2026</caption>\n<thead><tr><th scope='col'>Layanan</th><th scope='col' class='num'>Pertama</th><th scope='col' class='num'>Terakhir</th></tr></thead>\n<tbody>\n<tr><td>Bus 6015 dari T1</td><td class='num'>05:39</td><td class='num'>23:19</td></tr>\n<tr><td>Bus 6015 dari T2</td><td class='num'>05:19</td><td class='num'>22:59</td></tr>\n<tr><td>Kereta bandara, biasa, dari T1</td><td class='num'>—</td><td class='num'>23:38</td></tr>\n<tr><td>Kereta bandara, biasa, dari T2</td><td class='num'>—</td><td class='num'>23:32</td></tr>\n<tr><td>Kereta bandara, ekspres</td><td class='num'>—</td><td class='num'>22:48</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Kereta ekspres, yang paling nyaman, selesai 19 menit sebelum kereta biasa terakhir dan 50 menit sebelum bus terakhir dari T1. Jadwal berubah mengikuti musim, jadi cek operator di hari H.</p>\n<p>Pendaratan larut yang memutuskan untuk Anda. Setelah 22:59 bus 6015 sudah meninggalkan Terminal 2; kereta biasa masih berjalan sampai 23:32 dari T2 dan 23:38 dari T1. Lewat tengah malam tidak ada yang jalan, dan argometer yang bicara.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='pay'>Membayar, dan apa yang tak perlu dikhawatirkan</h2>\n<p>Di 6015 di Terminal 1 sopir menerima tunai, kartu transportasi, atau tiket kertas, jadi kartu kredit asing tidak pernah wajib. Di Terminal 2 Anda membeli tiket di loket atau mesin lalu naik. Simpan <strong>₩17.000</strong> tunai dan pertanyaan soal pembayaran hilang.</p>\n<p>Tidak ada tip di kedua layanan dan tidak perlu reservasi untuk bus di T1. Kalau Anda membawa lebih dari dua koper besar, atau mendarat setelah 22:59, jawaban jujurnya adalah taksi: alat transfer bandara menghitung tarif ke lima kawasan Seoul sebelum Anda mendarat.</p>\n{{CTA}}\n</section>"
   }
  }
 }

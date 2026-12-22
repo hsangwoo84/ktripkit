@@ -1293,6 +1293,25 @@ check(len({tuple(u for _, u in e["sources"]) for e in _VG.values()}) == 1,
 check(POSTS["korea-vegan-restaurant-card-phrases-2026"]["updated"] == "2026-12-22",
       "vegan post: updated date missing")
 
+# --- 2026-12-22 es/id backfill batch (6 posts) -------------------------------
+_BACKFILL = {
+    "korea-t-money-card-where-to-buy-2026": ("3.000", "1.550", "500"),
+    "olive-young-tax-refund-instant-vs-airport-2026": ("75.000", "1.000.000", "15.000"),
+    "seoul-airport-bus-6015-vs-arex-2026": ("17.000", "4.750", "23:19"),
+    "korea-allergy-card-restaurant-2026": ("19", "11", "1330"),
+    "kspo-dome-gocheok-last-train-after-concert-2026": ("00:38", "23:49", "23:07"),
+    "inspire-arena-incheon-concert-transfer-2026": ("23:30", "23:32", "70.000"),
+}
+for _slug, _nums in _BACKFILL.items():
+    _L = POSTS[_slug]["langs"]
+    check("es" in _L and "id" in _L, f"backfill {_slug}: es/id missing")
+    check(len({tuple(u for _, u in e["sources"]) for e in _L.values()}) == 1,
+          f"backfill {_slug}: es/id sources differ")
+    check(POSTS[_slug]["updated"] == "2026-12-22", f"backfill {_slug}: updated date missing")
+    for _code in ("es", "id"):
+        for _n in _nums:
+            check(_n in _L[_code]["body"], f"backfill {_slug} [{_code}]: {_n} missing")
+
 # the hub must feature exactly one post
 check(sum(1 for p in POSTS.values() if p.get("featured")) == 1,
       "blog: more than one featured post")
