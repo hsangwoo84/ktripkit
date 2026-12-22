@@ -1235,6 +1235,63 @@ check("22:00" in _SAVE_L["es"]["lead"] and "22:00" in _SAVE_L["id"]["lead"],
 check("22시" in _SAVE_L["ko"]["lead"] and "22時" in _SAVE_L["ja"]["lead"],
       "savings post: ko/ja lead lacks the 22:00 band")
 
+# --- 2026-12-23 advance batch (published 2026-12-22) -----------------------
+_PL = POSTS["seoul-palaces-winter-hours-fees-2026"]["langs"]
+check(set(_PL) == _SEVEN, "palaces post: 7 languages missing")
+_PLT = _PL["en"]["body"]
+for _v in ("16:00", "17:00", "17:30", "16:30", "20:00", "21:00", "3,000", "2,400",
+           "1,000", "800", "5,000", "2,500", "10:30", "11:30", "14:30",
+           "13:30", "12:30", "10:00", "15:30", "18:00", "18:30", "6,000",
+           "6 months", "20 May 2024", "Jongmyo", "100 visitors", "50 online"):
+    check(_v in _PLT, f"palaces post: {_v} missing")
+check("₩10,000 to ₩6,000" in _PLT, "palaces post: integrated ticket correction missing")
+check("₩10,000 for adults" not in _PLT and "valid for 3 months" not in _PLT,
+      "palaces post: old integrated-ticket figure still present")
+check(len({tuple(u for _, u in e["sources"]) for e in _PL.values()}) == 1
+      and len(_PL["en"]["sources"]) == 5, "palaces post: source URLs differ or count drifted")
+for _v in ("{{FIGURE}}", "{{CTA}}"):
+    check(all(_v in e["body"] for e in _PL.values()), f"palaces post: {_v} token missing")
+
+_VN = POSTS["seoul-concert-venues-capacity-station-2026"]["langs"]
+check(set(_VN) == _SEVEN, "venues post: 7 languages missing")
+_VNT = _VN["en"]["body"]
+for _v in ("66,000", "17,000", "15,000", "11,000", "Exit 3", "Exit 2", "Exit 1", "Exit 7",
+           "10 min", "3 min", "8 min", "21 September 2026", "Olympic Park", "Guil"):
+    check(_v in _VNT, f"venues post: {_v} missing")
+for _vid, _ven in V.items():
+    check(_ven["capacity"] in _VNT, f"venues post: {_vid} capacity drifted")
+    check(_ven["last_wd"] in _VNT and _ven["last_we"] in _VNT,
+          f"venues post: {_vid} last trains drifted")
+check(set(POSTS["seoul-concert-venues-capacity-station-2026"]["cta"]) & {"concert-venues", "ticketing-clock"},
+      "venues post: kpop-hub CTA missing")
+check(len({tuple(u for _, u in e["sources"]) for e in _VN.values()}) == 1
+      and len(_VN["en"]["sources"]) == 5, "venues post: source URLs differ or count drifted")
+for _v in ("{{FIGURE}}", "{{CTA}}"):
+    check(all(_v in e["body"] for e in _VN.values()), f"venues post: {_v} token missing")
+
+_NB = POSTS["seoul-to-incheon-airport-night-bus-2026"]["langs"]
+check(set(_NB) == _SEVEN, "night bus post: 7 languages missing")
+_NBT = _NB["en"]["body"]
+for _v in ("05:20", "06:20", "59", "N6002", "N6000", "N6701", "N6703",
+           "17,000", "18,000", "10,000", "12,000", "22:20", "03:20", "23:20", "03:30",
+           "23:00", "02:55", "03:15", "04:15", "04:35", "04:40", "04:50", "04:57",
+           "04:45", "05:00", "05:07", "10,340", "7,400", "13,000", "43 minutes"):
+    check(_v in _NBT, f"night bus post: {_v} missing")
+check(len({tuple(u for _, u in e["sources"]) for e in _NB.values()}) == 1
+      and len(_NB["en"]["sources"]) == 5, "night bus post: source URLs differ or count drifted")
+for _v in ("{{FIGURE}}", "{{CTA}}"):
+    check(all(_v in e["body"] for e in _NB.values()), f"night bus post: {_v} token missing")
+
+_VG = POSTS["korea-vegan-restaurant-card-phrases-2026"]["langs"]
+check("es" in _VG and "id" in _VG, "vegan post: es/id backfill missing")
+check("12" in _VG["es"]["body"] and "1330" in _VG["es"]["body"]
+      and "1330" in _VG["id"]["body"] and "1345" in _VG["id"]["body"],
+      "vegan post: es/id figures missing")
+check(len({tuple(u for _, u in e["sources"]) for e in _VG.values()}) == 1,
+      "vegan post: es/id sources differ")
+check(POSTS["korea-vegan-restaurant-card-phrases-2026"]["updated"] == "2026-12-22",
+      "vegan post: updated date missing")
+
 # the hub must feature exactly one post
 check(sum(1 for p in POSTS.values() if p.get("featured")) == 1,
       "blog: more than one featured post")

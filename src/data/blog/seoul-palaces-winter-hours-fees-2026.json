@@ -1,0 +1,755 @@
+{
+ "slug": "seoul-palaces-winter-hours-fees-2026",
+ "category": "course",
+ "publish": "2026-12-22",
+ "updated": "2026-12-22",
+ "order": 108,
+ "cta": [
+  "live-korea",
+  "transit-card"
+ ],
+ "langs": {
+  "en": {
+   "short": "Winter hours, ₩1,000–₩3,000 fees, Monday vs Tuesday closures",
+   "kicker": "K-TripKit Blog · Routes & areas",
+   "h1": "Seoul's four grand palaces in winter: 16:00 last entry, Monday vs Tuesday closures, and ₩1,000–₩3,000 fees",
+   "title": "Gyeongbokgung and Seoul's palaces in winter: 16:00 last entry, fees, closures",
+   "headline": "Seoul's palaces in winter: Monday or Tuesday, a 16:00 gate, ₩1,000–₩3,000",
+   "lead": "Seoul's four main palaces split their closing days: Gyeongbokgung closes on Tuesdays while Changdeokgung, Changgyeonggung and Deoksugung close on Mondays. In winter Gyeongbokgung's last entry is 16:00 and Changdeokgung's 16:30, but the other two stay open until 21:00 — which decides your afternoon.",
+   "description": "Winter hours, last entry, closed days and adult fees for Seoul's four palaces — Gyeongbokgung, Changdeokgung, Changgyeonggung and Deoksugung — checked 22 Dec 2026.",
+   "summary": [
+    "Gyeongbokgung closes on Tuesdays; Changdeokgung, Changgyeonggung and Deoksugung close on Mondays (if a closed day falls on a public holiday, the palace opens and closes the next non-holiday weekday).",
+    "In winter, Gyeongbokgung shuts at 17:00 (last entry 16:00, Nov–Feb) and Changdeokgung at 17:30 (last entry 16:30, Nov–Jan), while Deoksugung and Changgyeonggung stay open until 21:00 year-round (last entry 20:00).",
+    "Adult admission is ₩3,000 at Gyeongbokgung and Changdeokgung and ₩1,000 at Changgyeonggung and Deoksugung. Changdeokgung's Secret Garden adds ₩5,000 (adult) and caps each session at 100 visitors."
+   ],
+   "keywords": [
+    "seoul palaces winter hours",
+    "gyeongbokgung palace hours",
+    "changdeokgung secret garden tickets",
+    "seoul palace entrance fee",
+    "deoksugung night opening"
+   ],
+   "cover_alt": "A warm winter watercolor of Seoul's Gyeongbokgung Palace at dusk: snow on the tiled roofs, a mountain behind the walls and warm lantern light at the gate",
+   "figure_alt": "Bar chart of adult palace admission fees in Seoul: Secret Garden add-on 5,000 won, Gyeongbokgung and Changdeokgung 3,000 won, Changgyeonggung and Deoksugung 1,000 won",
+   "figure_caption": "Adult admission fees at Seoul's four palaces and the Changdeokgung Secret Garden add-on (won), Royal Palaces and Tombs Center fee table checked 22 Dec 2026. The group rate (10+) is 20% lower; the Secret Garden has no group rate.",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "Secret Garden",
+      "text": "+5,000",
+      "value": 5000,
+      "note": "add-on · 100/session",
+      "tone": "accent"
+     },
+     {
+      "label": "Gyeongbokgung",
+      "text": "3,000",
+      "value": 3000,
+      "note": "adult"
+     },
+     {
+      "label": "Changdeokgung",
+      "text": "3,000",
+      "value": 3000,
+      "note": "main palace"
+     },
+     {
+      "label": "Changgyeonggung",
+      "text": "1,000",
+      "value": 1000,
+      "note": "adult"
+     },
+     {
+      "label": "Deoksugung",
+      "text": "1,000",
+      "value": 1000,
+      "note": "adult"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Which Seoul palaces are open on Monday?",
+     "Gyeongbokgung is open on Mondays. Changdeokgung, Changgyeonggung and Deoksugung are closed on Mondays (unless Monday is a public holiday, in which case they open that day and close on the next non-holiday weekday)."
+    ],
+    [
+     "Can I visit Gyeongbokgung after 16:00 in December?",
+     "No. From November to February, last admission at Gyeongbokgung is 16:00 and closing is 17:00. Head to Deoksugung or Changgyeonggung instead — both admit until 20:00 and close at 21:00."
+    ],
+    [
+     "Does the Changdeokgung Secret Garden ticket include main palace entry?",
+     "No. You must buy the main palace ticket (₩3,000) in addition to the Secret Garden ticket (₩5,000 adult, ₩2,500 youth aged 7–18)."
+    ],
+    [
+     "How much is the group discount?",
+     "For 10 or more paying visitors, general admission drops from ₩3,000 to ₩2,400 (Gyeongbokgung, Changdeokgung) and from ₩1,000 to ₩800 (Changgyeonggung, Deoksugung). There is no group discount for the Secret Garden."
+    ],
+    [
+     "How much is the integrated palace ticket?",
+     "₩6,000, valid for 6 months from purchase, for one entry each to Gyeongbokgung, Changdeokgung (main palace), Changgyeonggung, Deoksugung and Jongmyo. The Secret Garden is not included and needs its own timed ticket. The price was cut from ₩10,000 to ₩6,000 on 20 May 2024, when the validity went from 3 to 6 months."
+    ]
+   ],
+   "sources": [
+    [
+     "Royal Palaces and Tombs Center — Viewing hours and closed days",
+     "https://royal.khs.go.kr/ENG/contents/R702000000.do"
+    ],
+    [
+     "Royal Palaces and Tombs Center — Admission fees",
+     "https://royal.khs.go.kr/ENG/contents/R703000000.do"
+    ],
+    [
+     "Royal Palaces and Tombs Center — notice: integrated ticket change (20 May 2024)",
+     "https://royal.khs.go.kr/ROYAL/contents/R403000000.do?id=20240520142012686304&schM=view"
+    ],
+    [
+     "VISITKOREA — Gyeongbokgung Palace",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=87740"
+    ],
+    [
+     "VISITKOREA — Changdeokgung Palace Complex",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=94399"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer: Tuesday for Gyeongbokgung, Monday for the other three</h2>\n<p><strong>Gyeongbokgung</strong> closes every <strong>Tuesday</strong>; <strong>Changdeokgung, Changgyeonggung and Deoksugung</strong> close every <strong>Monday</strong>. If a closing day falls on a public holiday or substitute holiday, the palace opens on that day and closes on the next non-holiday weekday instead.</p>\n<p>In winter the gates shut early: Gyeongbokgung at <strong>17:00</strong> (last entry 16:00, November–February) and Changdeokgung at <strong>17:30</strong> (last entry 16:30, November–January). Deoksugung and Changgyeonggung stay open until <strong>21:00</strong> all year (last entry 20:00), so they are the only palaces left after 16:00 in December.</p>\n<p>Adult admission is <strong>₩3,000</strong> at Gyeongbokgung and Changdeokgung, and <strong>₩1,000</strong> at Changgyeonggung and Deoksugung. Changdeokgung's Secret Garden adds a separate <strong>₩5,000</strong> ticket and caps each tour at <strong>100 visitors</strong>.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>Winter hours, closed days and admission fees</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Seoul's four palaces in winter — closed day, hours, last entry and adult fee, checked 22 Dec 2026</caption>\n<thead><tr><th scope='col'>Palace</th><th scope='col'>Closed day</th><th scope='col'>Winter hours</th><th scope='col'>Last entry</th><th scope='col'>Adult fee (10+ group)</th></tr></thead>\n<tbody>\n<tr><td>Gyeongbokgung</td><td>Tuesday</td><td>09:00–17:00 (Nov–Feb)</td><td>16:00</td><td>₩3,000 (₩2,400)</td></tr>\n<tr><td>Changdeokgung (main)</td><td>Monday</td><td>09:00–17:30 (Nov–Jan)</td><td>16:30</td><td>₩3,000 (₩2,400)</td></tr>\n<tr><td>Changdeokgung Secret Garden</td><td>Monday</td><td>Guided entry by slot</td><td>Slot time</td><td>+₩5,000 (no group rate)</td></tr>\n<tr><td>Changgyeonggung</td><td>Monday</td><td>09:00–21:00 (all year)</td><td>20:00</td><td>₩1,000 (₩800)</td></tr>\n<tr><td>Deoksugung</td><td>Monday</td><td>09:00–21:00 (all year)</td><td>20:00</td><td>₩1,000 (₩800)</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Royal Palaces and Tombs Center viewing-hours and fee tables, checked 22 Dec 2026. Hours extend in spring and autumn (Gyeongbokgung Mar–May and Sep–Oct 09:00–18:00, last entry 17:00; Changdeokgung Feb–May and Sep–Oct 09:00–18:00, last entry 17:00) and in summer (Jun–Aug, both 09:00–18:30, last entry 17:30). Exit guidance starts 30 minutes before closing.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='monday-tuesday'>Why Monday and Tuesday matter when planning your route</h2>\n<p>The most common mistake on a short Seoul trip is scheduling Gyeongbokgung on a Tuesday, or pairing Changdeokgung with Deoksugung on a Monday. Splitting them across days solves it:</p>\n<ul>\n<li><strong>Monday</strong>: visit <strong>Gyeongbokgung</strong> — it is open when the other three palaces are closed.</li>\n<li><strong>Tuesday</strong>: visit <strong>Changdeokgung</strong>, <strong>Changgyeonggung</strong> or <strong>Deoksugung</strong>.</li>\n<li><strong>After 16:00</strong>: in December and January both Gyeongbokgung and Changdeokgung have passed last entry, so pivot to <strong>Changgyeonggung</strong> or <strong>Deoksugung</strong> (last entry 20:00, close 21:00).</li>\n</ul>\n<p>Changdeokgung sits a 10-minute walk east of Gyeongbokgung along the palace wall; Changgyeonggung is next to Changdeokgung and shares the same Monday closure.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='secret-garden'>Changdeokgung Secret Garden: winter schedule and cap</h2>\n<p>The Secret Garden (Huwon) needs both a main palace ticket (₩3,000) and a separate Secret Garden ticket (<strong>₩5,000</strong> for visitors aged 19–64 and 65 and older; <strong>₩2,500</strong> for ages 7–18). Entry is strictly capped at <strong>100 visitors per tour</strong> — <strong>50 online bookings + 50 on-site tickets</strong> — and each language has its own slots:</p>\n<ul>\n<li><strong>English (Dec–Feb)</strong>: 10:30, 11:30, 14:30 (Mar–Nov adds 15:30).</li>\n<li><strong>Japanese (year-round)</strong>: 13:30 on Wed, Fri and Sun.</li>\n<li><strong>Chinese (year-round)</strong>: 12:30 on Tue, Thu and Sat.</li>\n<li><strong>Korean (Nov–Feb)</strong>: 10:00, 11:00, 12:00, 13:00, 14:00, 15:00 (Mar–Oct adds 16:00).</li>\n</ul>\n<p>Foreign-language tours are reserved for foreign visitors: Koreans cannot enter during those slots, except up to two people accompanying a foreign visitor. Order the online ticket first — the remaining 50 are sold at the gate on the day from 09:00 and go fast on weekends.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>Night viewing notes for winter</h2>\n<ul>\n<li><strong>Changgyeonggung</strong>: from November to February, visitors move from the daytime zone to the night zone (Honghwamun, Myeongjeongjeon, Tongmyeongjeon, Chundangji pond and the Grand Greenhouse area) at <strong>17:30</strong>. To protect the plants, the <strong>Grand Greenhouse interior closes from 18:00</strong> from December to February (it stays open during November).</li>\n<li><strong>Deoksugung</strong>: the grounds stay open until <strong>21:00</strong> all year, but the exhibition halls close earlier — <strong>Seokjojeon</strong> 09:30–17:30 (last guided tour 16:30, online reservation required), <strong>Dondeokjeon</strong> 09:00–17:30 (last entry 17:00) and <strong>Jungmyeongjeon</strong> 09:30–17:30 (last entry 17:00).</li>\n<li>At every palace, exit guidance starts <strong>30 minutes before closing</strong>, so the last 30 minutes are for walking out, not for a new hall.</li>\n</ul>\n</section>\n\n<section class='section prose'>\n<h2 id='free-ticket'>Who gets in free — and the integrated ticket</h2>\n<ul>\n<li><strong>Foreign visitors</strong>: free general admission for ages <strong>18 and under</strong> and <strong>65 and older</strong> (bring a passport or ID). Adult pricing applies to ages 19–64.</li>\n<li><strong>Korean nationals</strong>: free general admission for ages <strong>24 and under</strong> and <strong>65 and older</strong> (adult pricing applies to ages 25–64).</li>\n<li><strong>Hanbok wearers</strong>: free general admission at the palaces — the Secret Garden cap and its separate ticket still apply.</li>\n<li><strong>Culture Day</strong>: free general admission every Wednesday, except Gyeongbokgung and the Changdeokgung Secret Garden.</li>\n<li><strong>Integrated palace ticket</strong>: <strong>₩6,000</strong>, valid for <strong>6 months</strong> from purchase, for one entry each to the four palaces and Jongmyo Shrine. The Secret Garden is <em>not</em> included and needs its own timed ticket. The ticket dropped from ₩10,000 to ₩6,000 and from 3 months to 6 months on 20 May 2024, when the Secret Garden was removed from its scope.</li>\n</ul>\n<p>Do the arithmetic before buying: at ₩3,000 and ₩1,000 a palace, the four palaces plus Jongmyo add up to ₩9,000 individually, so the ₩6,000 ticket saves ₩3,000 — but only if you will visit at least three of the paid sites.</p>\n{{CTA}}\n</section>"
+  },
+  "es": {
+   "short": "Horario de invierno, cierre lunes o martes y entradas de 1.000–3.000 ₩",
+   "kicker": "Blog de K-TripKit · Rutas y barrios",
+   "h1": "Los cuatro grandes palacios de Seúl en invierno: última entrada a las 16:00, cierres lunes vs martes y entradas de 1.000–3.000 wones",
+   "title": "Gyeongbokgung y los palacios de Seúl en invierno: última entrada 16:00 y tarifas",
+   "headline": "Palacios de Seúl en invierno: lunes o martes, puerta a las 16:00, 1.000–3.000 ₩",
+   "lead": "Los cuatro grandes palacios de Seúl dividen sus días de cierre: Gyeongbokgung cierra los martes y Changdeokgung, Changgyeonggung y Deoksugung cierran los lunes. En invierno la última entrada de Gyeongbokgung es a las 16:00 y la de Changdeokgung a las 16:30, pero los otros dos abren hasta las 21:00, lo que decide tu tarde.",
+   "description": "Horarios de invierno, última entrada, días de cierre y tarifas de adulto de Gyeongbokgung, Changdeokgung, Changgyeonggung y Deoksugung, verificados el 22 dic 2026.",
+   "summary": [
+    "Gyeongbokgung cierra los martes; Changdeokgung, Changgyeonggung y Deoksugung cierran los lunes (si el día de cierre coincide con festivo nacional, abren ese día y cierran el siguiente día laborable).",
+    "En invierno, Gyeongbokgung cierra a las 17:00 (última entrada 16:00, nov–feb) y Changdeokgung a las 17:30 (última entrada 16:30, nov–ene); Deoksugung y Changgyeonggung abren hasta las 21:00 todo el año (última entrada 20:00).",
+    "La entrada general de adulto cuesta 3.000 wones en Gyeongbokgung y Changdeokgung, y 1.000 wones en Changgyeonggung y Deoksugung. El Jardín Secreto de Changdeokgung suma 5.000 wones y limita cada pase a 100 personas."
+   ],
+   "keywords": [
+    "palacios seul invierno",
+    "gyeongbokgung horario",
+    "jardín secreto changdeokgung entrada",
+    "tarifas palacios seul",
+    "deoksugung apertura nocturna"
+   ],
+   "cover_alt": "Ilustración acuarela invernal del palacio Gyeongbokgung de Seúl al atardecer: nieve sobre los tejados, una montaña detrás de las murallas y luz cálida de farol en la puerta",
+   "figure_alt": "Gráfico de barras de las entradas de adulto a los palacios de Seúl: complemento del Jardín Secreto 5.000 wones, Gyeongbokgung y Changdeokgung 3.000, Changgyeonggung y Deoksugung 1.000",
+   "figure_caption": "Tarifas de adulto de los cuatro palacios y del complemento del Jardín Secreto (wones), tabla del Centro de Palacios y Tumbas Reales revisada el 22 dic 2026. La tarifa de grupo (10+) es un 20 % menor; el Jardín Secreto no tiene tarifa de grupo.",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "Jardín Secreto",
+      "text": "+5.000",
+      "value": 5000,
+      "note": "complemento · 100/pase",
+      "tone": "accent"
+     },
+     {
+      "label": "Gyeongbokgung",
+      "text": "3.000",
+      "value": 3000,
+      "note": "adulto"
+     },
+     {
+      "label": "Changdeokgung",
+      "text": "3.000",
+      "value": 3000,
+      "note": "palacio principal"
+     },
+     {
+      "label": "Changgyeonggung",
+      "text": "1.000",
+      "value": 1000,
+      "note": "adulto"
+     },
+     {
+      "label": "Deoksugung",
+      "text": "1.000",
+      "value": 1000,
+      "note": "adulto"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "¿Qué palacio abre los lunes en Seúl?",
+     "Gyeongbokgung abre los lunes. Changdeokgung, Changgyeonggung y Deoksugung cierran los lunes (salvo si coincide con festivo nacional: entonces abren ese día y cierran el siguiente día no festivo)."
+    ],
+    [
+     "¿Puedo entrar a Gyeongbokgung después de las 16:00 en diciembre?",
+     "No. De noviembre a febrero la última entrada es a las 16:00 y el cierre a las 17:00. Alternativa: Deoksugung o Changgyeonggung (última entrada 20:00, cierre 21:00)."
+    ],
+    [
+     "¿La entrada del Jardín Secreto incluye el palacio principal?",
+     "No. Debes comprar la entrada del palacio (3.000 wones) y además la del Jardín Secreto (5.000 wones adulto, 2.500 wones de 7 a 18 años)."
+    ],
+    [
+     "¿Hay descuento para grupos?",
+     "A partir de 10 personas de pago, la entrada baja de 3.000 a 2.400 wones (Gyeongbokgung y Changdeokgung) y de 1.000 a 800 wones (Changgyeonggung y Deoksugung). El Jardín Secreto no tiene tarifa de grupo."
+    ],
+    [
+     "¿Cuánto cuesta el pase integrado de palacios?",
+     "6.000 wones, válido 6 meses desde la compra, para una visita a cada uno de los cuatro palacios y al santuario Jongmyo. El Jardín Secreto no está incluido y requiere su propio turno. El 20 de mayo de 2024 bajó de 10.000 a 6.000 wones y pasó de 3 a 6 meses al quedar fuera el Jardín Secreto."
+    ]
+   ],
+   "sources": [
+    [
+     "Centro de Palacios y Tumbas Reales — horario y días de cierre",
+     "https://royal.khs.go.kr/ENG/contents/R702000000.do"
+    ],
+    [
+     "Centro de Palacios y Tumbas Reales — tarifas",
+     "https://royal.khs.go.kr/ENG/contents/R703000000.do"
+    ],
+    [
+     "Centro de Palacios y Tumbas Reales — aviso: cambio del pase integrado (20 mayo 2024)",
+     "https://royal.khs.go.kr/ROYAL/contents/R403000000.do?id=20240520142012686304&schM=view"
+    ],
+    [
+     "VISITKOREA — Gyeongbokgung",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=87740"
+    ],
+    [
+     "VISITKOREA — Complejo del palacio Changdeokgung",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=94399"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>La respuesta rápida: martes para Gyeongbokgung, lunes para los otros tres</h2>\n<p><strong>Gyeongbokgung</strong> cierra todos los <strong>martes</strong>; <strong>Changdeokgung, Changgyeonggung y Deoksugung</strong> cierran todos los <strong>lunes</strong>. Si el día de cierre coincide con un festivo o su día sustitutorio, el palacio abre ese día y cierra el siguiente día no festivo.</p>\n<p>En invierno las puertas cierran pronto: Gyeongbokgung a las <strong>17:00</strong> (última entrada 16:00, noviembre–febrero) y Changdeokgung a las <strong>17:30</strong> (última entrada 16:30, noviembre–enero). Deoksugung y Changgyeonggung abren hasta las <strong>21:00</strong> todo el año (última entrada 20:00), así que son los únicos palacios que quedan después de las 16:00 en diciembre.</p>\n<p>La entrada de adulto cuesta <strong>3.000 wones</strong> en Gyeongbokgung y Changdeokgung, y <strong>1.000 wones</strong> en Changgyeonggung y Deoksugung. El Jardín Secreto de Changdeokgung suma una entrada aparte de <strong>5.000 wones</strong> y limita cada pase a <strong>100 personas</strong>.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>Horarios de invierno, días de cierre y tarifas</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Los cuatro palacios de Seúl en invierno — cierre, horario, última entrada y tarifa de adulto, revisado el 22 dic 2026</caption>\n<thead><tr><th scope='col'>Palacio</th><th scope='col'>Día de cierre</th><th scope='col'>Horario de invierno</th><th scope='col'>Última entrada</th><th scope='col'>Adulto (grupo 10+)</th></tr></thead>\n<tbody>\n<tr><td>Gyeongbokgung</td><td>Martes</td><td>09:00–17:00 (nov–feb)</td><td>16:00</td><td>3.000 ₩ (2.400 ₩)</td></tr>\n<tr><td>Changdeokgung (principal)</td><td>Lunes</td><td>09:00–17:30 (nov–ene)</td><td>16:30</td><td>3.000 ₩ (2.400 ₩)</td></tr>\n<tr><td>Jardín Secreto (Changdeokgung)</td><td>Lunes</td><td>Acceso guiado por turno</td><td>Hora del turno</td><td>+5.000 ₩ (sin dto. grupo)</td></tr>\n<tr><td>Changgyeonggung</td><td>Lunes</td><td>09:00–21:00 (todo el año)</td><td>20:00</td><td>1.000 ₩ (800 ₩)</td></tr>\n<tr><td>Deoksugung</td><td>Lunes</td><td>09:00–21:00 (todo el año)</td><td>20:00</td><td>1.000 ₩ (800 ₩)</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Tablas de horarios y tarifas del Centro de Palacios y Tumbas Reales, revisadas el 22 dic 2026. En primavera y otoño el horario se amplía (Gyeongbokgung mar–may y sep–oct 09:00–18:00, última entrada 17:00; Changdeokgung feb–may y sep–oct 09:00–18:00, última entrada 17:00) y en verano (jun–ago, ambos 09:00–18:30, última entrada 17:30). Los avisos de salida empiezan 30 minutos antes del cierre.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='monday-tuesday'>Por qué importa distinguir lunes y martes</h2>\n<p>El error más frecuente en un viaje corto a Seúl es programar Gyeongbokgung un martes o juntar Changdeokgung y Deoksugung un lunes. Con una regla simple lo evitas:</p>\n<ul>\n<li><strong>Lunes</strong>: visita <strong>Gyeongbokgung</strong> — abre cuando los otros tres cierran.</li>\n<li><strong>Martes</strong>: visita <strong>Changdeokgung</strong>, <strong>Changgyeonggung</strong> o <strong>Deoksugung</strong>.</li>\n<li><strong>Después de las 16:00</strong>: en diciembre y enero la entrada a Gyeongbokgung ya cerró y la de Changdeokgung está por cerrar; cambia a <strong>Changgyeonggung</strong> o <strong>Deoksugung</strong> (última entrada 20:00, cierre 21:00).</li>\n</ul>\n<p>Changdeokgung está a 10 minutos a pie al este de Gyeongbokgung, junto a la muralla del palacio; Changgyeonggung es el vecino de Changdeokgung y comparte su cierre de los lunes.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='secret-garden'>Jardín Secreto de Changdeokgung: horarios de invierno y aforo</h2>\n<p>Para entrar al Jardín Secreto (Huwon) necesitas la entrada del palacio principal (3.000 wones) más la entrada específica (<strong>5.000 wones</strong> de 19 a 64 años y 65 o más; <strong>2.500 wones</strong> de 7 a 18 años). El aforo es de <strong>100 visitantes por pase</strong> — <strong>50 reserva en línea + 50 en taquilla</strong> — y cada idioma tiene sus propios turnos:</p>\n<ul>\n<li><strong>Inglés (dic–feb)</strong>: 10:30, 11:30, 14:30 (mar–nov añade 15:30).</li>\n<li><strong>Japonés (todo el año)</strong>: 13:30, miércoles, viernes y domingo.</li>\n<li><strong>Chino (todo el año)</strong>: 12:30, martes, jueves y sábado.</li>\n<li><strong>Coreano (nov–feb)</strong>: 10:00, 11:00, 12:00, 13:00, 14:00, 15:00 (mar–oct añade 16:00).</li>\n</ul>\n<p>Los turnos en idioma extranjero son para visitantes extranjeros: los coreanos no pueden entrar en esos pases salvo hasta dos acompañantes de un extranjero. Compra primero la reserva en línea — las 50 restantes se venden en taquilla el mismo día desde las 09:00 y vuelan los fines de semana.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>Notas para la visita nocturna en invierno</h2>\n<ul>\n<li><strong>Changgyeonggung</strong>: de noviembre a febrero, a las <strong>17:30</strong> los visitantes pasan de la zona diurna a la zona nocturna (Honghwamun, Myeongjeongjeon, Tongmyeongjeon, estanque Chundangji y el área del Gran Invernadero). Para proteger las plantas, el <strong>interior del Gran Invernadero cierra desde las 18:00</strong> entre diciembre y febrero (en noviembre sigue abierto).</li>\n<li><strong>Deoksugung</strong>: los jardines abren hasta las <strong>21:00</strong> todo el año, pero los pabellones interiores cierran antes: <strong>Seokjojeon</strong> 09:30–17:30 (última visita guiada 16:30, reserva previa obligatoria), <strong>Dondeokjeon</strong> 09:00–17:30 (última entrada 17:00) y <strong>Jungmyeongjeon</strong> 09:30–17:30 (última entrada 17:00).</li>\n<li>En todos los palacios los avisos de salida empiezan <strong>30 minutos antes del cierre</strong>: ese último tramo es para caminar hacia la puerta, no para entrar a una sala nueva.</li>\n</ul>\n</section>\n\n<section class='section prose'>\n<h2 id='free-ticket'>Entrada gratuita y pase integrado</h2>\n<ul>\n<li><strong>Visitantes extranjeros</strong>: entrada general gratuita para <strong>18 años o menos</strong> y <strong>65 años o más</strong> (con pasaporte o identificación). Tarifa de adulto de 19 a 64 años.</li>\n<li><strong>Ciudadanos coreanos</strong>: entrada gratuita hasta <strong>24 años</strong> y desde <strong>65 años</strong> (tarifa de adulto de 25 a 64).</li>\n<li><strong>Con hanbok</strong>: entrada general gratuita a los palacios; el aforo y la entrada aparte del Jardín Secreto siguen aplicándose.</li>\n<li><strong>Día de la Cultura</strong>: entrada general gratuita todos los miércoles, salvo Gyeongbokgung y el Jardín Secreto de Changdeokgung.</li>\n<li><strong>Pase integrado de palacios</strong>: <strong>6.000 wones</strong>, válido <strong>6 meses</strong> desde la compra, para una visita a cada uno de los cuatro palacios y al santuario Jongmyo. El Jardín Secreto <em>no</em> está incluido y necesita su propio turno. El 20 de mayo de 2024 bajó de 10.000 a 6.000 wones y pasó de 3 a 6 meses al quedar excluido el Jardín Secreto.</li>\n</ul>\n<p>Haz la cuenta antes de comprarlo: a 3.000 y 1.000 wones por palacio, los cuatro palacios más Jongmyo suman 9.000 wones por separado, así que el pase de 6.000 ahorra 3.000 — pero solo si vas a visitar al menos tres de los sitios de pago.</p>\n{{CTA}}\n</section>"
+  },
+  "id": {
+   "short": "Jam musim dingin, tutup Senin atau Selasa, tiket 1.000–3.000 won",
+   "kicker": "Blog K-TripKit · Rute & kawasan",
+   "h1": "Empat istana besar Seoul saat musim dingin: batas masuk 16:00, tutup Senin vs Selasa, dan tiket 1.000–3.000 won",
+   "title": "Gyeongbokgung dan istana Seoul di musim dingin: masuk terakhir 16:00 & tiket",
+   "headline": "Istana Seoul di musim dingin: Senin atau Selasa, gerbang 16:00, 1.000–3.000 ₩",
+   "lead": "Empat istana utama Seoul membagi hari tutupnya: Gyeongbokgung tutup setiap Selasa, sedangkan Changdeokgung, Changgyeonggung, dan Deoksugung tutup setiap Senin. Di musim dingin batas masuk Gyeongbokgung pukul 16:00 dan Changdeokgung 16:30, tetapi dua istana lainnya buka sampai 21:00 — itulah yang menentukan rencana sore Anda.",
+   "description": "Jam musim dingin, batas masuk terakhir, hari tutup, dan harga tiket dewasa Gyeongbokgung, Changdeokgung, Changgyeonggung, dan Deoksugung — dicek 22 Des 2026.",
+   "summary": [
+    "Gyeongbokgung tutup setiap Selasa; Changdeokgung, Changgyeonggung, dan Deoksugung tutup setiap Senin (jika hari tutup jatuh pada hari libur nasional, istana buka dan tutup di hari kerja berikutnya).",
+    "Di musim dingin, Gyeongbokgung tutup pukul 17:00 (masuk terakhir 16:00, Nov–Feb) dan Changdeokgung pukul 17:30 (masuk terakhir 16:30, Nov–Jan); Deoksugung dan Changgyeonggung buka sampai 21:00 sepanjang tahun (masuk terakhir 20:00).",
+    "Tiket dewasa 3.000 won untuk Gyeongbokgung dan Changdeokgung, serta 1.000 won untuk Changgyeonggung dan Deoksugung. Taman Rahasia (Huwon) Changdeokgung menambah 5.000 won dengan kuota 100 orang per sesi."
+   ],
+   "keywords": [
+    "istana seoul musim dingin",
+    "gyeongbokgung jam buka",
+    "taman rahasia changdeokgung tiket",
+    "tiket istana seoul",
+    "deoksugung malam"
+   ],
+   "cover_alt": "Ilustrasi cat air musim dingin Istana Gyeongbokgung Seoul saat senja: salju di atap genteng, gunung di balik tembok, dan cahaya lentera hangat di gerbang",
+   "figure_alt": "Grafik batang tiket dewasa istana di Seoul: tambahan Taman Rahasia 5.000 won, Gyeongbokgung dan Changdeokgung 3.000, Changgyeonggung dan Deoksugung 1.000",
+   "figure_caption": "Harga tiket dewasa empat istana Seoul dan tambahan Taman Rahasia Changdeokgung (won), tabel Royal Palaces and Tombs Center dicek 22 Des 2026. Tarif grup (10+) 20% lebih murah; Taman Rahasia tidak punya tarif grup.",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "Taman Rahasia",
+      "text": "+5.000",
+      "value": 5000,
+      "note": "tambahan · 100/sesi",
+      "tone": "accent"
+     },
+     {
+      "label": "Gyeongbokgung",
+      "text": "3.000",
+      "value": 3000,
+      "note": "dewasa"
+     },
+     {
+      "label": "Changdeokgung",
+      "text": "3.000",
+      "value": 3000,
+      "note": "istana utama"
+     },
+     {
+      "label": "Changgyeonggung",
+      "text": "1.000",
+      "value": 1000,
+      "note": "dewasa"
+     },
+     {
+      "label": "Deoksugung",
+      "text": "1.000",
+      "value": 1000,
+      "note": "dewasa"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Istana mana di Seoul yang buka hari Senin?",
+     "Gyeongbokgung buka hari Senin. Changdeokgung, Changgyeonggung, dan Deoksugung tutup hari Senin (kecuali bertepatan dengan libur nasional: istana buka hari itu dan tutup di hari kerja berikutnya)."
+    ],
+    [
+     "Bisakah masuk Gyeongbokgung setelah pukul 16:00 di bulan Desember?",
+     "Tidak. Dari November sampai Februari, masuk terakhir Gyeongbokgung pukul 16:00 dan tutup pukul 17:00. Pilih Deoksugung atau Changgyeonggung (masuk terakhir 20:00, tutup 21:00)."
+    ],
+    [
+     "Apakah tiket Taman Rahasia sudah termasuk istana utama?",
+     "Belum. Anda wajib membeli tiket istana utama (3.000 won) ditambah tiket Taman Rahasia (5.000 won dewasa, 2.500 won untuk usia 7–18)."
+    ],
+    [
+     "Apakah ada diskon grup?",
+     "Untuk 10 orang berbayar atau lebih, tiket turun dari 3.000 menjadi 2.400 won (Gyeongbokgung dan Changdeokgung) serta dari 1.000 menjadi 800 won (Changgyeonggung dan Deoksugung). Tidak ada diskon grup untuk Taman Rahasia."
+    ],
+    [
+     "Berapa harga tiket terpadu istana?",
+     "6.000 won, berlaku 6 bulan sejak pembelian, untuk satu kali masuk ke empat istana dan Kuil Jongmyo. Taman Rahasia tidak termasuk dan perlu sesi sendiri. Pada 20 Mei 2024 harganya turun dari 10.000 menjadi 6.000 won dan masa berlakunya dari 3 menjadi 6 bulan saat Taman Rahasia dikeluarkan."
+    ]
+   ],
+   "sources": [
+    [
+     "Royal Palaces and Tombs Center — jam buka dan hari tutup",
+     "https://royal.khs.go.kr/ENG/contents/R702000000.do"
+    ],
+    [
+     "Royal Palaces and Tombs Center — harga tiket",
+     "https://royal.khs.go.kr/ENG/contents/R703000000.do"
+    ],
+    [
+     "Royal Palaces and Tombs Center — pengumuman: perubahan tiket terpadu (20 Mei 2024)",
+     "https://royal.khs.go.kr/ROYAL/contents/R403000000.do?id=20240520142012686304&schM=view"
+    ],
+    [
+     "VISITKOREA — Gyeongbokgung",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=87740"
+    ],
+    [
+     "VISITKOREA — Kompleks Istana Changdeokgung",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=94399"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>Jawaban singkat: Selasa untuk Gyeongbokgung, Senin untuk tiga lainnya</h2>\n<p><strong>Gyeongbokgung</strong> tutup setiap <strong>Selasa</strong>; <strong>Changdeokgung, Changgyeonggung, dan Deoksugung</strong> tutup setiap <strong>Senin</strong>. Jika hari tutup bertepatan dengan hari libur atau libur pengganti, istana buka pada hari itu dan tutup pada hari kerja bukan libur berikutnya.</p>\n<p>Di musim dingin gerbangnya tutup lebih awal: Gyeongbokgung pukul <strong>17:00</strong> (masuk terakhir 16:00, November–Februari) dan Changdeokgung pukul <strong>17:30</strong> (masuk terakhir 16:30, November–Januari). Deoksugung dan Changgyeonggung buka sampai <strong>21:00</strong> sepanjang tahun (masuk terakhir 20:00), jadi keduanya satu-satunya istana yang tersisa setelah pukul 16:00 di bulan Desember.</p>\n<p>Tiket dewasa <strong>3.000 won</strong> di Gyeongbokgung dan Changdeokgung, serta <strong>1.000 won</strong> di Changgyeonggung dan Deoksugung. Taman Rahasia Changdeokgung menambah tiket terpisah <strong>5.000 won</strong> dengan kuota <strong>100 pengunjung</strong> per sesi.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>Jam buka musim dingin, hari tutup, dan harga tiket</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Empat istana Seoul di musim dingin — hari tutup, jam buka, masuk terakhir, dan tiket dewasa, dicek 22 Des 2026</caption>\n<thead><tr><th scope='col'>Istana</th><th scope='col'>Hari tutup</th><th scope='col'>Jam musim dingin</th><th scope='col'>Masuk terakhir</th><th scope='col'>Tiket dewasa (grup 10+)</th></tr></thead>\n<tbody>\n<tr><td>Gyeongbokgung</td><td>Selasa</td><td>09:00–17:00 (Nov–Feb)</td><td>16:00</td><td>3.000 ₩ (2.400 ₩)</td></tr>\n<tr><td>Changdeokgung (utama)</td><td>Senin</td><td>09:00–17:30 (Nov–Jan)</td><td>16:30</td><td>3.000 ₩ (2.400 ₩)</td></tr>\n<tr><td>Taman Rahasia Changdeokgung</td><td>Senin</td><td>Tur terjadwal</td><td>Sesuai jam sesi</td><td>+5.000 ₩ (tanpa diskon grup)</td></tr>\n<tr><td>Changgyeonggung</td><td>Senin</td><td>09:00–21:00 (sepanjang tahun)</td><td>20:00</td><td>1.000 ₩ (800 ₩)</td></tr>\n<tr><td>Deoksugung</td><td>Senin</td><td>09:00–21:00 (sepanjang tahun)</td><td>20:00</td><td>1.000 ₩ (800 ₩)</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Tabel jam buka dan tiket Royal Palaces and Tombs Center, dicek 22 Des 2026. Jam diperpanjang di musim semi dan gugur (Gyeongbokgung Mar–Mei dan Sep–Okt 09:00–18:00, masuk terakhir 17:00; Changdeokgung Feb–Mei dan Sep–Okt 09:00–18:00, masuk terakhir 17:00) dan musim panas (Jun–Agu, keduanya 09:00–18:30, masuk terakhir 17:30). Pengumuman keluar dimulai 30 menit sebelum tutup.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='monday-tuesday'>Kenapa pembagian Senin dan Selasa penting</h2>\n<p>Kesalahan paling sering saat liburan singkat di Seoul adalah menjadwalkan Gyeongbokgung di hari Selasa atau menggabungkan Changdeokgung dan Deoksugung di hari Senin. Cukup ingat aturan ini:</p>\n<ul>\n<li><strong>Senin</strong>: kunjungi <strong>Gyeongbokgung</strong> — buka saat tiga istana lain tutup.</li>\n<li><strong>Selasa</strong>: kunjungi <strong>Changdeokgung</strong>, <strong>Changgyeonggung</strong>, atau <strong>Deoksugung</strong>.</li>\n<li><strong>Lewat pukul 16:00</strong>: saat Desember–Januari, batas masuk Gyeongbokgung sudah tutup dan Changdeokgung segera menutup gerbang; alihkan ke <strong>Changgyeonggung</strong> atau <strong>Deoksugung</strong> (masuk terakhir 20:00, tutup 21:00).</li>\n</ul>\n<p>Changdeokgung berjarak 10 menit jalan kaki di sebelah timur Gyeongbokgung, menyusuri tembok istana; Changgyeonggung bersebelahan dengan Changdeokgung dan ikut tutup hari Senin.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='secret-garden'>Taman Rahasia Changdeokgung: jadwal musim dingin & kuota</h2>\n<p>Masuk ke Taman Rahasia (Huwon) memerlukan tiket istana utama (3.000 won) ditambah tiket terpisah (<strong>5.000 won</strong> dewasa 19–64 & 65+; <strong>2.500 won</strong> usia 7–18). Kuota dibatasi <strong>100 pengunjung per sesi</strong> — <strong>50 reservasi online + 50 tiket di tempat</strong> — dan tiap bahasa punya sesinya sendiri:</p>\n<ul>\n<li><strong>Bahasa Inggris (Des–Feb)</strong>: 10:30, 11:30, 14:30 (Mar–Nov ditambah 15:30).</li>\n<li><strong>Bahasa Jepang (sepanjang tahun)</strong>: 13:30, Rabu, Jumat, Minggu.</li>\n<li><strong>Bahasa Mandarin (sepanjang tahun)</strong>: 12:30, Selasa, Kamis, Sabtu.</li>\n<li><strong>Bahasa Korea (Nov–Feb)</strong>: 10:00, 11:00, 12:00, 13:00, 14:00, 15:00 (Mar–Okt ditambah 16:00).</li>\n</ul>\n<p>Sesi bahasa asing dikhususkan untuk wisatawan asing: warga Korea tidak bisa masuk pada sesi itu kecuali maksimal dua orang pendamping wisatawan asing. Pesan tiket online lebih dulu — 50 sisanya dijual di loket pada hari yang sama mulai pukul 09:00 dan cepat habis di akhir pekan.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>Catatan kunjungan malam musim dingin</h2>\n<ul>\n<li><strong>Changgyeonggung</strong>: pada November–Februari, pukul <strong>17:30</strong> pengunjung berpindah dari zona siang ke zona malam (Honghwamun, Myeongjeongjeon, Tongmyeongjeon, kolam Chundangji, dan area Rumah Kaca Besar). Demi melindungi tanaman, <strong>bagian dalam Rumah Kaca Besar ditutup mulai pukul 18:00</strong> pada Desember–Februari (bulan November masih buka).</li>\n<li><strong>Deoksugung</strong>: Area luar buka sampai <strong>21:00</strong> sepanjang tahun, tetapi aula pameran tutup lebih awal: <strong>Seokjojeon</strong> 09:30–17:30 (tur terakhir 16:30, wajib reservasi online), <strong>Dondeokjeon</strong> 09:00–17:30 (masuk terakhir 17:00), dan <strong>Jungmyeongjeon</strong> 09:30–17:30 (masuk terakhir 17:00).</li>\n<li>Di semua istana, pengumuman keluar dimulai <strong>30 menit sebelum tutup</strong>: 30 menit terakhir untuk berjalan keluar, bukan untuk masuk ruangan baru.</li>\n</ul>\n</section>\n\n<section class='section prose'>\n<h2 id='free-ticket'>Tiket gratis & tiket terpadu</h2>\n<ul>\n<li><strong>Wisatawan asing</strong>: gratis tiket reguler untuk usia <strong>18 tahun ke bawah</strong> dan <strong>65 tahun ke atas</strong> (tunjukkan paspor/ID). Tarif dewasa berlaku untuk usia 19–64 tahun.</li>\n<li><strong>Warga Korea</strong>: gratis hingga usia <strong>24 tahun</strong> dan <strong>65 tahun ke atas</strong> (tarif dewasa 25–64 tahun).</li>\n<li><strong>Memakai hanbok</strong>: gratis tiket reguler istana; kuota dan tiket terpisah Taman Rahasia tetap berlaku.</li>\n<li><strong>Culture Day</strong>: gratis tiket reguler setiap hari Rabu, kecuali Gyeongbokgung dan Taman Rahasia Changdeokgung.</li>\n<li><strong>Tiket terpadu istana</strong>: <strong>6.000 won</strong>, berlaku <strong>6 bulan</strong> sejak pembelian, untuk 1 kali masuk ke empat istana dan Kuil Jongmyo. Taman Rahasia <em>tidak</em> termasuk dan perlu sesi sendiri. Pada 20 Mei 2024 harganya turun dari 10.000 menjadi 6.000 won dan masa berlaku dari 3 menjadi 6 bulan setelah Taman Rahasia dikeluarkan.</li>\n</ul>\n<p>Hitung dulu sebelum membeli: dengan 3.000 dan 1.000 won per istana, empat istana plus Jongmyo berjumlah 9.000 won jika dibeli terpisah, jadi tiket 6.000 won menghemat 3.000 won — tetapi hanya jika Anda akan mengunjungi setidaknya tiga lokasi berbayar.</p>\n{{CTA}}\n</section>"
+  },
+  "ja": {
+   "short": "冬期営業時間・1,000〜3,000ウォン・月・火の休宮日",
+   "kicker": "K-TripKitブログ · コース・街歩き",
+   "h1": "ソウル4大古宮の冬期営業時間まとめ：最終入場16:00、月・火の休宮日、1,000〜3,000ウォンの料金表",
+   "title": "景福宮などソウル4大古宮の冬期時間：最終入場16:00・休宮日・料金",
+   "headline": "ソウルの古宮は冬：月か火か、門は16:00、1,000〜3,000ウォン",
+   "lead": "ソウルの四大古宮は休宮日が分かれています。景福宮は火曜休宮、昌徳宮・昌慶宮・徳寿宮は月曜休宮です。冬期の最終入場は景福宮が16:00、昌徳宮が16:30で、残り二宮は通年21:00まで開いており、午後の行程を決めるのはこの差です。",
+   "description": "景福宮・昌徳宮・昌慶宮・徳寿宮の冬期営業時間、最終入場、休宮日、大人料金を宮陵遺跡本部の公式データで確認（2026年12月22日）。",
+   "summary": [
+    "景福宮は火曜日休宮、昌徳宮・昌慶宮・徳寿宮は月曜日休宮（祝日に重なる場合は開館し、翌平日が振替休宮）。",
+    "冬期は景福宮が17:00閉館（最終入場16:00・11〜2月）、昌徳宮が17:30閉館（最終入場16:30・11〜1月）。徳寿宮と昌慶宮は通年21:00まで（最終入場20:00）。",
+    "大人料金は景福宮・昌徳宮が3,000ウォン、昌慶宮・徳寿宮が1,000ウォン。昌徳宮の後苑は別途5,000ウォン（各回100名限定）。"
+   ],
+   "keywords": [
+    "ソウル古宮 冬期",
+    "景福宮 営業時間",
+    "昌徳宮 後苑 チケット",
+    "古宮 料金",
+    "徳寿宮 夜間"
+   ],
+   "cover_alt": "夕暮れの景福宮を描いた温かい冬の水彩画：瓦屋根に積もった雪、塀の向こうの山、門の灯り",
+   "figure_alt": "ソウル古宮の大人入場料の棒グラフ：後苑追加5,000ウォン、景福宮・昌徳宮3,000ウォン、昌慶宮・徳寿宮1,000ウォン",
+   "figure_caption": "ソウル4大古宮と昌徳宮後苑追加料金の大人料金（ウォン）。宮陵遺跡本部の料金表、2026年12月22日確認。10名以上の団体は20%引き、後苑に団体割引はありません。",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "後苑",
+      "text": "+5,000",
+      "value": 5000,
+      "note": "追加・各回100名",
+      "tone": "accent"
+     },
+     {
+      "label": "景福宮",
+      "text": "3,000",
+      "value": 3000,
+      "note": "大人"
+     },
+     {
+      "label": "昌徳宮",
+      "text": "3,000",
+      "value": 3000,
+      "note": "殿閣"
+     },
+     {
+      "label": "昌慶宮",
+      "text": "1,000",
+      "value": 1000,
+      "note": "大人"
+     },
+     {
+      "label": "徳寿宮",
+      "text": "1,000",
+      "value": 1000,
+      "note": "大人"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "月曜日に開いている古宮はどれですか？",
+     "景福宮が開館しています。昌徳宮・昌慶宮・徳寿宮は月曜日休宮です（祝日の場合、その日は開館し翌非祝日の平日が休宮になります）。"
+    ],
+    [
+     "12月の16:00過ぎに景福宮へ入れますか？",
+     "入れません。11〜2月の最終入場は16:00、閉館は17:00です。16:00以降は徳寿宮か昌慶宮（最終入場20:00・閉館21:00）をおすすめします。"
+    ],
+    [
+     "昌徳宮の後苑チケットだけで入場できますか？",
+     "いいえ。殿閣観覧券（3,000ウォン）と後苑観覧券（大人5,000ウォン、満7〜18歳2,500ウォン）の両方が必要です。"
+    ],
+    [
+     "団体割引はありますか？",
+     "有料10名以上で景福宮・昌徳宮は2,400ウォン、昌慶宮・徳寿宮は800ウォンになります。後苑には団体割引がありません。"
+    ],
+    [
+     "古宮統合観覧券はいくらですか？",
+     "6,000ウォンで、購入日から6か月間有効、4大古宮と宗廟に各1回入場できます。後苑は含まれず別途の時間指定券が必要です。2024年5月20日に後苑が対象から外れた際、10,000ウォン・3か月から6,000ウォン・6か月に変わりました。"
+    ]
+   ],
+   "sources": [
+    [
+     "宮陵遺跡本部 — 観覧時間・休宮日",
+     "https://royal.khs.go.kr/ENG/contents/R702000000.do"
+    ],
+    [
+     "宮陵遺跡本部 — 観覧料金",
+     "https://royal.khs.go.kr/ENG/contents/R703000000.do"
+    ],
+    [
+     "宮陵遺跡本部 — お知らせ：古宮統合観覧券の改善（2024年5月20日）",
+     "https://royal.khs.go.kr/ROYAL/contents/R403000000.do?id=20240520142012686304&schM=view"
+    ],
+    [
+     "VISITKOREA — 景福宮",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=87740"
+    ],
+    [
+     "VISITKOREA — 昌徳宮と後苑",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=94399"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論：火曜は景福宮、月曜は残り三宮</h2>\n<p><strong>景福宮</strong>は毎週<strong>火曜日</strong>、<strong>昌徳宮・昌慶宮・徳寿宮</strong>は毎週<strong>月曜日</strong>が休宮日です。休宮日が祝日・代替休日に重なる場合はその日は開館し、次の非休日の平日が休宮日になります。</p>\n<p>冬期は門が早く閉まります。景福宮は<strong>17:00</strong>（最終入場16:00、11〜2月）、昌徳宮は<strong>17:30</strong>（最終入場16:30、11〜1月）です。徳寿宮と昌慶宮は通年<strong>21:00</strong>まで（最終入場20:00）開いているので、12月の16:00以降に残るのはこの二宮だけです。</p>\n<p>大人料金は景福宮・昌徳宮が<strong>3,000ウォン</strong>、昌慶宮・徳寿宮が<strong>1,000ウォン</strong>。昌徳宮の後苑は別途<strong>5,000ウォン</strong>の観覧券が必要で、各回<strong>100名</strong>限定です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>冬期営業時間・休宮日・料金表</h2>\n<div class='table-wrap'><table class='data'>\n<caption>ソウル4大古宮の冬期 — 休宮日・営業時間・最終入場・大人料金（2026年12月22日確認）</caption>\n<thead><tr><th scope='col'>古宮</th><th scope='col'>休宮日</th><th scope='col'>冬期営業時間</th><th scope='col'>最終入場</th><th scope='col'>大人料金（10名以上団体）</th></tr></thead>\n<tbody>\n<tr><td>景福宮</td><td>火曜</td><td>09:00〜17:00（11〜2月）</td><td>16:00</td><td>3,000₩（2,400₩）</td></tr>\n<tr><td>昌徳宮（殿閣）</td><td>月曜</td><td>09:00〜17:30（11〜1月）</td><td>16:30</td><td>3,000₩（2,400₩）</td></tr>\n<tr><td>昌徳宮（後苑）</td><td>月曜</td><td>時間指定ガイド制</td><td>指定時刻</td><td>+5,000₩（団体割引なし）</td></tr>\n<tr><td>昌慶宮</td><td>月曜</td><td>09:00〜21:00（通年）</td><td>20:00</td><td>1,000₩（800₩）</td></tr>\n<tr><td>徳寿宮</td><td>月曜</td><td>09:00〜21:00（通年）</td><td>20:00</td><td>1,000₩（800₩）</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>宮陵遺跡本部の観覧時間・料金表、2026年12月22日確認。春・秋は延長され（景福宮3〜5月・9〜10月は09:00〜18:00・最終入場17:00、昌徳宮2〜5月・9〜10月は09:00〜18:00・最終入場17:00）、夏（6〜8月）はいずれも09:00〜18:30（最終入場17:30）です。閉館30分前から退場案内が始まります。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='monday-tuesday'>月曜日と火曜日を間違えないコツ</h2>\n<p>ソウル短期旅行で最も多い失敗は「火曜日に景福宮へ行く」「月曜日に昌徳宮と徳寿宮を回る」ことです。曜日で分けるだけで防げます。</p>\n<ul>\n<li><strong>月曜日</strong>：<strong>景福宮</strong>（他の3宮が休宮の日に開館）。</li>\n<li><strong>火曜日</strong>：<strong>昌徳宮・昌慶宮・徳寿宮</strong>。</li>\n<li><strong>16:00以降</strong>：12〜1月は景福宮の入場が終わり昌徳宮もまもなく閉まるため、<strong>昌慶宮</strong>または<strong>徳寿宮</strong>（最終入場20:00・閉館21:00）へ切り替えます。</li>\n</ul>\n<p>昌徳宮は景福宮の塀沿いを東へ徒歩約10分、昌慶宮は昌徳宮の隣で月曜休宮も同じです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='secret-garden'>昌徳宮・後苑（秘苑）：冬期の案内時刻と定員</h2>\n<p>後苑の見学には殿閣観覧券（3,000ウォン）に加えて後苑観覧券（<strong>5,000ウォン</strong>＝満19〜64歳・65歳以上、<strong>2,500ウォン</strong>＝満7〜18歳）が必要です。定員は各回<strong>100名</strong>（<strong>オンライン予約50名＋当日券50名</strong>）で、言語ごとに回が分かれています。</p>\n<ul>\n<li><strong>英語ガイド（12〜2月）</strong>：10:30、11:30、14:30（3〜11月は15:30追加）</li>\n<li><strong>日本語ガイド（通年）</strong>：13:30（水・金・日曜催行）</li>\n<li><strong>中国語ガイド（通年）</strong>：12:30（火・木・土曜催行）</li>\n<li><strong>韓国語ガイド（11〜2月）</strong>：10:00、11:00、12:00、13:00、14:00、15:00（3〜10月は16:00追加）</li>\n</ul>\n<p>外国語の回は外国人観光客向けで、韓国人は外国人同伴の場合に最大2名までしか入れません。オンライン予約を先に押さえてください。残り50名分は当日09:00から現地で販売され、週末はすぐ売り切れます。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>冬の夜間観覧の注意点</h2>\n<ul>\n<li><strong>昌慶宮</strong>：11〜2月は<strong>17:30</strong>に昼間区域から夜間開放区域（弘化門・明政殿・通明殿・春塘池・大温室周辺）へ移動します。植物保護のため、<strong>大温室内部は12〜2月の18:00以降は非公開</strong>です（11月は開放入り）。</li>\n<li><strong>徳寿宮</strong>：敷地内は通年<strong>21:00</strong>まで観覧できますが、展示館は早めに終了します（<strong>石造殿</strong>09:30〜17:30・最終解説16:30／要事前予約、<strong>惇徳殿</strong>09:00〜17:30・最終入場17:00、<strong>重明殿</strong>09:30〜17:30・最終入場17:00）。</li>\n<li>どの古宮も閉館<strong>30分前</strong>から退場案内が始まります。最後の30分は新しい展示館に入る時間ではなく、門へ向かう時間です。</li>\n</ul>\n</section>\n\n<section class='section prose'>\n<h2 id='free-ticket'>無料対象と統合観覧券</h2>\n<ul>\n<li><strong>外国人観光客</strong>：<strong>満18歳以下・満65歳以上</strong>は一般観覧無料（パスポート等提示）。大人料金は満19〜64歳。</li>\n<li><strong>韓国人</strong>：満24歳以下・満65歳以上無料（大人料金は満25〜64歳）。</li>\n<li><strong>韓服着用者</strong>：一般観覧無料（後苑の定員・別途発券ルールは適用）。</li>\n<li><strong>文化がある日</strong>：毎週水曜の一般観覧無料（景福宮と昌徳宮後苑は除く）。</li>\n<li><strong>古宮統合観覧券</strong>：大人<strong>6,000ウォン</strong>、購入日から<strong>6か月</strong>有効、4大古宮と宗廟に各1回入場可。後苑は<em>含まれず</em>、別途の時間指定券が必要です。2024年5月20日に後苑が対象から外れ、10,000ウォン・3か月から6,000ウォン・6か月に変わりました。</li>\n</ul>\n<p>買う前に計算を：景福宮3,000＋昌徳宮3,000＋昌慶宮1,000＋徳寿宮1,000＋宗廟1,000で個別は9,000ウォン、統合観覧券6,000ウォンなら3,000ウォン得になります。ただし有料の場所を3か所以上回る場合に限ります。</p>\n{{CTA}}\n</section>"
+  },
+  "zh-tw": {
+   "short": "冬季開放時間、1,000–3,000韓元票價、週一週二公休對照",
+   "kicker": "K-TripKit 部落格 · 路線與街區",
+   "h1": "首爾四大古宮冬季開放時間總整理：16:00最後入場、週一週二公休對照與1,000–3,000韓元票價表",
+   "title": "景福宮與首爾四大古宮冬季時間：16:00最後入場、公休日與票價",
+   "headline": "冬季的首爾古宮：週一或週二、16:00的門、1,000–3,000韓元",
+   "lead": "首爾四大古宮的公休日不同：景福宮週二公休，昌德宮、昌慶宮與德壽宮週一公休。冬季景福宮最後入場為16:00、昌德宮為16:30，另兩座全年開放到21:00，這決定了你下午的行程。",
+   "description": "依韓國宮陵遺跡本部官方資料整理景福宮、昌德宮、昌慶宮與德壽宮的冬季開放時間、最後入場、公休日與成人票價，2026-12-22 確認。",
+   "summary": [
+    "景福宮固定週二公休；昌德宮、昌慶宮、德壽宮固定週一公休（遇國定假日則照常開放，改於隔一個非假日公休）。",
+    "冬季景福宮17:00閉宮（最後入場16:00，11–2月）、昌德宮17:30閉宮（最後入場16:30，11–1月）；德壽宮與昌慶宮全年開放至21:00（最後入場20:00）。",
+    "成人票價：景福宮、昌德宮 3,000 韓元，昌慶宮、德壽宮 1,000 韓元。昌德宮後苑另加 5,000 韓元（每場限額 100 人）。"
+   ],
+   "keywords": [
+    "首爾古宮 冬季",
+    "景福宮 開放時間",
+    "昌德宮 後苑 門票",
+    "首爾古宮 票價",
+    "德壽宮 夜間開放"
+   ],
+   "cover_alt": "黃昏時分的景福宮暖色冬季水彩畫：瓦頂上的雪、圍牆後的山，以及門邊溫暖的燈光",
+   "figure_alt": "首爾古宮成人票價長條圖：後苑加價5,000韓元、景福宮與昌德宮3,000韓元、昌慶宮與德壽宮1,000韓元",
+   "figure_caption": "首爾四大古宮與昌德宮後苑加價的成人票價（韓元），依宮陵遺跡本部票價表，2026-12-22 確認。10人以上團體為8折，後苑無團體價。",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "後苑",
+      "text": "+5,000",
+      "value": 5000,
+      "note": "加價 · 每場100人",
+      "tone": "accent"
+     },
+     {
+      "label": "景福宮",
+      "text": "3,000",
+      "value": 3000,
+      "note": "成人"
+     },
+     {
+      "label": "昌德宮",
+      "text": "3,000",
+      "value": 3000,
+      "note": "殿閣"
+     },
+     {
+      "label": "昌慶宮",
+      "text": "1,000",
+      "value": 1000,
+      "note": "成人"
+     },
+     {
+      "label": "德壽宮",
+      "text": "1,000",
+      "value": 1000,
+      "note": "成人"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "首爾哪一座古宮週一有開？",
+     "景福宮週一照常開放。昌德宮、昌慶宮與德壽宮週一公休（遇國定假日則當天開放，改於下一個非假日公休）。"
+    ],
+    [
+     "12月下午4點過後還能進景福宮嗎？",
+     "不行。11–2月景福宮最後入場為 16:00、閉宮時間為 17:00，請改去德壽宮或昌慶宮（最後入場 20:00、開放至 21:00）。"
+    ],
+    [
+     "只買昌德宮後苑門票可以進去嗎？",
+     "不行，必須同時購買殿閣門票（3,000 韓元）與後苑門票（成人 5,000 韓元，7–18歲 2,500 韓元）。"
+    ],
+    [
+     "有團體優惠嗎？",
+     "10人以上付費團體，景福宮與昌德宮降至 2,400 韓元，昌慶宮與德壽宮降至 800 韓元；後苑無團體折扣。"
+    ],
+    [
+     "古宮統合觀覽券多少錢？",
+     "6,000 韓元，購買日起 6 個月內有效，可參觀四大古宮與宗廟各一次。後苑不包含在內，需另購分時段門票。2024年5月20日後苑被排除後，從10,000韓元／3個月改為6,000韓元／6個月。"
+    ]
+   ],
+   "sources": [
+    [
+     "宮陵遺跡本部 — 參觀時間與公休日",
+     "https://royal.khs.go.kr/ENG/contents/R702000000.do"
+    ],
+    [
+     "宮陵遺跡本部 — 參觀票價",
+     "https://royal.khs.go.kr/ENG/contents/R703000000.do"
+    ],
+    [
+     "宮陵遺跡本部 — 公告：古宮統合觀覽券改善（2024年5月20日）",
+     "https://royal.khs.go.kr/ROYAL/contents/R403000000.do?id=20240520142012686304&schM=view"
+    ],
+    [
+     "VISITKOREA — 景福宮",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=87740"
+    ],
+    [
+     "VISITKOREA — 昌德宮與後苑",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=94399"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論：週二去景福宮，週一去另外三宮</h2>\n<p><strong>景福宮</strong>固定<strong>週二</strong>公休；<strong>昌德宮、昌慶宮與德壽宮</strong>固定<strong>週一</strong>公休。公休日遇國定假日或補假時，當天照常開放，改於下一個非假日的平日公休。</p>\n<p>冬季的門關得早：景福宮<strong>17:00</strong>（最後入場16:00，11–2月）、昌德宮<strong>17:30</strong>（最後入場16:30，11–1月）。德壽宮與昌慶宮全年開放到<strong>21:00</strong>（最後入場20:00），所以12月16:00之後只剩這兩座宮可去。</p>\n<p>成人票價：景福宮與昌德宮<strong>3,000 韓元</strong>，昌慶宮與德壽宮<strong>1,000 韓元</strong>。昌德宮後苑另需<strong>5,000 韓元</strong>門票，每場限<strong>100 人</strong>。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>冬季開放時間、公休日與票價表</h2>\n<div class='table-wrap'><table class='data'>\n<caption>首爾四大古宮冬季 — 公休日、開放時間、最後入場與成人票價，2026-12-22 確認</caption>\n<thead><tr><th scope='col'>古宮</th><th scope='col'>公休日</th><th scope='col'>冬季開放時間</th><th scope='col'>最後入場</th><th scope='col'>成人票（10人以上團體）</th></tr></thead>\n<tbody>\n<tr><td>景福宮</td><td>週二</td><td>09:00–17:00（11–2月）</td><td>16:00</td><td>3,000 ₩（2,400 ₩）</td></tr>\n<tr><td>昌德宮（殿閣）</td><td>週一</td><td>09:00–17:30（11–1月）</td><td>16:30</td><td>3,000 ₩（2,400 ₩）</td></tr>\n<tr><td>昌德宮（後苑）</td><td>週一</td><td>分時段導覽入場</td><td>依場次時間</td><td>+5,000 ₩（無團體價）</td></tr>\n<tr><td>昌慶宮</td><td>週一</td><td>09:00–21:00（全年）</td><td>20:00</td><td>1,000 ₩（800 ₩）</td></tr>\n<tr><td>德壽宮</td><td>週一</td><td>09:00–21:00（全年）</td><td>20:00</td><td>1,000 ₩（800 ₩）</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>宮陵遺跡本部參觀時間與票價表，2026-12-22 確認。春秋季節延長（景福宮3–5月、9–10月 09:00–18:00、最後入場17:00；昌德宮2–5月、9–10月 09:00–18:00、最後入場17:00），夏季（6–8月）兩者皆為09:00–18:30（最後入場17:30）。閉宮前30分鐘開始引導離場。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='monday-tuesday'>為什麼週一與週二最容易排錯？</h2>\n<p>短期旅遊最常見的失誤是週二跑景福宮，或週一排昌德宮與德壽宮。照這條規則分開就不會撲空：</p>\n<ul>\n<li><strong>週一</strong>：排<strong>景福宮</strong>（其他三宮公休）。</li>\n<li><strong>週二</strong>：排<strong>昌德宮、昌慶宮或德壽宮</strong>。</li>\n<li><strong>16:00 以後</strong>：12–1月景福宮已截止入場，昌德宮也即將關門，建議改去<strong>昌慶宮</strong>或<strong>德壽宮</strong>（最後入場 20:00、開放至 21:00）。</li>\n</ul>\n<p>昌德宮就在景福宮宮牆東側，步行約10分鐘；昌慶宮緊鄰昌德宮，同樣週一公休。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='secret-garden'>昌德宮後苑（秘苑）：冬季場次與名額</h2>\n<p>參觀後苑須同時持有殿閣門票（3,000 韓元）與後苑門票（<strong>5,000 韓元</strong>，19–64歲及65歲以上；<strong>2,500 韓元</strong>，7–18歲）。每場限額 <strong>100 人</strong>（<strong>網路預約 50 名＋現場售票 50 名</strong>），各語言有各自場次：</p>\n<ul>\n<li><strong>英文導覽（12–2月）</strong>：10:30、11:30、14:30（3–11月加開15:30）</li>\n<li><strong>日文導覽（全年）</strong>：13:30（週三、五、日）</li>\n<li><strong>中文導覽（全年）</strong>：12:30（週二、四、六）</li>\n<li><strong>韓文導覽（11–2月）</strong>：10:00、11:00、12:00、13:00、14:00、15:00（3–10月加開16:00）</li>\n</ul>\n<p>外語導覽時段保留給外國旅客：韓國人於該時段不得入場，僅限陪同外國旅客最多2人。請先搶網路預約，其餘50名於當日09:00起現場販售，週末很快售完。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>冬季夜間參觀提醒</h2>\n<ul>\n<li><strong>昌慶宮</strong>：11–2月於 <strong>17:30</strong> 開始引導移至夜間開放區（弘化門、明政殿、通明殿、春塘池與大溫室周邊）。為保護植物，<strong>大溫室內部於12–2月的18:00起不開放</strong>（11月仍開放）。</li>\n<li><strong>德壽宮</strong>：園區全年開放至 <strong>21:00</strong>，但室內展館較早結束：<strong>石造殿</strong>（09:30–17:30，最後導覽16:30，須事前預約）、<strong>惇德殿</strong>（09:00–17:30，最後入場17:00）、<strong>重明殿</strong>（09:30–17:30，最後入場17:00）。</li>\n<li>所有古宮於閉宮<strong>30分鐘前</strong>開始引導離場，最後30分鐘是走向大門的時間，不是進新展館的時間。</li>\n</ul>\n</section>\n\n<section class='section prose'>\n<h2 id='free-ticket'>免費對象與統合觀覽券</h2>\n<ul>\n<li><strong>外國旅客</strong>：<strong>18歲以下</strong>與<strong>65歲以上</strong>一般參觀免費（須出示護照或證件），成人票價適用 19–64歲。</li>\n<li><strong>韓國國民</strong>：24歲以下與65歲以上免費（成人票價適用 25–64歲）。</li>\n<li><strong>韓服體驗者</strong>：一般參觀免費（後苑仍須依場次名額與另行購票規定）。</li>\n<li><strong>文化之日</strong>：每週三一般參觀免費（景福宮與昌德宮後苑除外）。</li>\n<li><strong>古宮統合觀覽券</strong>：<strong>6,000 韓元</strong>，購買日起 <strong>6個月內</strong>有效，可參觀四大古宮與宗廟各一次。後苑<em>不包含</em>在內，需另購分時段門票。2024年5月20日後苑被排除後，由10,000韓元、3個月改為6,000韓元、6個月。</li>\n</ul>\n<p>買之前先算一下：景福宮3,000＋昌德宮3,000＋昌慶宮1,000＋德壽宮1,000＋宗廟1,000，分開買共9,000韓元，統合觀覽券6,000韓元可省3,000韓元——但前提是至少要付費參觀三處。</p>\n{{CTA}}\n</section>"
+  },
+  "zh-cn": {
+   "short": "冬季开放时间、1,000–3,000韩元票价、周一周二闭馆对照",
+   "kicker": "K-TripKit 博客 · 路线与街区",
+   "h1": "首尔四大古宫冬季开放时间汇总：16:00停止入场、周一周二闭馆对照与1,000–3,000韩元票价表",
+   "title": "景福宫与首尔四大古宫冬季时间：16:00停止入场、闭馆日与票价",
+   "headline": "冬季的首尔古宫：周一或周二、16:00的门、1,000–3,000韩元",
+   "lead": "首尔四大古宫的闭馆日不同：景福宫周二闭馆，昌德宫、昌庆宫与德寿宫周一闭馆。冬季景福宫最晚入场16:00、昌德宫16:30，另两座全年开放至21:00，这决定了你下午的行程。",
+   "description": "依韩国宫陵遗址本部官方资料整理景福宫、昌德宫、昌庆宫与德寿宫的冬季开放时间、最晚入场、闭馆日及成人票价，2026-12-22 确认。",
+   "summary": [
+    "景福宫固定周二闭馆；昌德宫、昌庆宫、德寿宫固定周一闭馆（如遇法定节假日则照常开放，顺延至下一个非假日闭馆）。",
+    "冬季景福宫17:00闭宫（16:00停止入场，11–2月）、昌德宫17:30闭宫（16:30停止入场，11–1月）；德寿宫与昌庆宫全年开放至21:00（20:00停止入场）。",
+    "成人票价：景福宫、昌德宫 3,000 韩元，昌庆宫、德寿宫 1,000 韩元。昌德宫后苑另收 5,000 韩元（每场限 100 人）。"
+   ],
+   "keywords": [
+    "首尔古宫 冬季",
+    "景福宫 开放时间",
+    "昌德宫 后苑 门票",
+    "首尔古宫 票价",
+    "德寿宫 夜间开放"
+   ],
+   "cover_alt": "黄昏时分景福宫的暖色冬季水彩画：瓦顶上的雪、围墙后的山，以及门边温暖的灯光",
+   "figure_alt": "首尔古宫成人票价柱状图：后苑加价5,000韩元、景福宫与昌德宫3,000韩元、昌庆宫与德寿宫1,000韩元",
+   "figure_caption": "首尔四大古宫与昌德宫后苑加价的成人票价（韩元），依宫陵遗址本部票价表，2026-12-22 确认。10人以上团体为8折，后苑无团体价。",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "后苑",
+      "text": "+5,000",
+      "value": 5000,
+      "note": "加价 · 每场100人",
+      "tone": "accent"
+     },
+     {
+      "label": "景福宫",
+      "text": "3,000",
+      "value": 3000,
+      "note": "成人"
+     },
+     {
+      "label": "昌德宫",
+      "text": "3,000",
+      "value": 3000,
+      "note": "殿阁"
+     },
+     {
+      "label": "昌庆宫",
+      "text": "1,000",
+      "value": 1000,
+      "note": "成人"
+     },
+     {
+      "label": "德寿宫",
+      "text": "1,000",
+      "value": 1000,
+      "note": "成人"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "首尔哪座古宫周一开放？",
+     "景福宫周一开放。昌德宫、昌庆宫、德寿宫周一闭馆（法定节假日当天开放，顺延至下一个非假日闭馆）。"
+    ],
+    [
+     "12月下午4点后还能进景福宫吗？",
+     "不能。11–2月景福宫 16:00 停止入场、17:00 闭宫。建议改去德寿宫或昌庆宫（20:00 停止入场、开放至 21:00）。"
+    ],
+    [
+     "只买昌德宫后苑门票可以入场吗？",
+     "不可以，必须同时购买殿阁门票（3,000 韩元）和后苑门票（成人 5,000 韩元，7–18岁 2,500 韩元）。"
+    ],
+    [
+     "有团体优惠吗？",
+     "10人以上付费团体，景福宫和昌德宫为 2,400 韩元，昌庆宫和德寿宫为 800 韩元；后苑无团体折扣。"
+    ],
+    [
+     "古宫通票多少钱？",
+     "6,000 韩元，购票之日起 6 个月内有效，四大古宫与宗庙各可入场一次。后苑不包含在内，需另购分时段门票。2024年5月20日后苑被排除后，由10,000韩元／3个月改为6,000韩元／6个月。"
+    ]
+   ],
+   "sources": [
+    [
+     "宫陵遗址本部 — 参观时间与闭馆日",
+     "https://royal.khs.go.kr/ENG/contents/R702000000.do"
+    ],
+    [
+     "宫陵遗址本部 — 参观票价",
+     "https://royal.khs.go.kr/ENG/contents/R703000000.do"
+    ],
+    [
+     "宫陵遗址本部 — 公告：古宫统合观览券改善（2024年5月20日）",
+     "https://royal.khs.go.kr/ROYAL/contents/R403000000.do?id=20240520142012686304&schM=view"
+    ],
+    [
+     "VISITKOREA — 景福宫",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=87740"
+    ],
+    [
+     "VISITKOREA — 昌德宫与后苑",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=94399"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>结论：周二去景福宫，周一去另外三宫</h2>\n<p><strong>景福宫</strong>固定<strong>周二</strong>闭馆；<strong>昌德宫、昌庆宫与德寿宫</strong>固定<strong>周一</strong>闭馆。闭馆日遇法定节假日或补假时，当天照常开放，改为下一个非假日的平日闭馆。</p>\n<p>冬季关门早：景福宫<strong>17:00</strong>（16:00停止入场，11–2月）、昌德宫<strong>17:30</strong>（16:30停止入场，11–1月）。德寿宫与昌庆宫全年开放至<strong>21:00</strong>（20:00停止入场），所以12月16:00之后只剩这两座宫可去。</p>\n<p>成人票价：景福宫与昌德宫<strong>3,000 韩元</strong>，昌庆宫与德寿宫<strong>1,000 韩元</strong>。昌德宫后苑另需<strong>5,000 韩元</strong>门票，每场限<strong>100 人</strong>。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>冬季开放时间、闭馆日与票价表</h2>\n<div class='table-wrap'><table class='data'>\n<caption>首尔四大古宫冬季 — 闭馆日、开放时间、最晚入场与成人票价，2026-12-22 确认</caption>\n<thead><tr><th scope='col'>古宫</th><th scope='col'>闭馆日</th><th scope='col'>冬季开放时间</th><th scope='col'>最晚入场</th><th scope='col'>成人票（10人以上团体）</th></tr></thead>\n<tbody>\n<tr><td>景福宫</td><td>周二</td><td>09:00–17:00（11–2月）</td><td>16:00</td><td>3,000 ₩（2,400 ₩）</td></tr>\n<tr><td>昌德宫（殿阁）</td><td>周一</td><td>09:00–17:30（11–1月）</td><td>16:30</td><td>3,000 ₩（2,400 ₩）</td></tr>\n<tr><td>昌德宫（后苑）</td><td>周一</td><td>分时段讲解入场</td><td>按场次时间</td><td>+5,000 ₩（无团体价）</td></tr>\n<tr><td>昌庆宫</td><td>周一</td><td>09:00–21:00（全年）</td><td>20:00</td><td>1,000 ₩（800 ₩）</td></tr>\n<tr><td>德寿宫</td><td>周一</td><td>09:00–21:00（全年）</td><td>20:00</td><td>1,000 ₩（800 ₩）</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>宫陵遗址本部参观时间与票价表，2026-12-22 确认。春秋季节延长（景福宫3–5月、9–10月 09:00–18:00、最晚入场17:00；昌德宫2–5月、9–10月 09:00–18:00、最晚入场17:00），夏季（6–8月）两者皆为09:00–18:30（最晚入场17:30）。闭宫前30分钟开始引导离场。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='monday-tuesday'>为什么周一和周二最容易排错？</h2>\n<p>短期旅行最常见的失误是周二去景福宫，或周一排昌德宫和德寿宫。按规则分开即可避免跑空：</p>\n<ul>\n<li><strong>周一</strong>：游览<strong>景福宫</strong>（其余三宫闭馆）。</li>\n<li><strong>周二</strong>：游览<strong>昌德宫、昌庆宫或德寿宫</strong>。</li>\n<li><strong>16:00 之后</strong>：12–1月景福宫已停止入场，昌德宫也即将关门，建议改去<strong>昌庆宫</strong>或<strong>德寿宫</strong>（20:00 停止入场、开放至 21:00）。</li>\n</ul>\n<p>昌德宫就在景福宫宫墙东侧，步行约10分钟；昌庆宫紧邻昌德宫，同样周一闭馆。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='secret-garden'>昌德宫后苑（秘苑）：冬季场次与名额</h2>\n<p>参观后苑需同时购买殿阁门票（3,000 韩元）和后苑门票（<strong>5,000 韩元</strong>，19–64岁及65岁以上；<strong>2,500 韩元</strong>，7–18岁）。每场限 <strong>100 人</strong>（<strong>网上预约 50 人＋现场购票 50 人</strong>），各语言有各自场次：</p>\n<ul>\n<li><strong>英文讲解（12–2月）</strong>：10:30、11:30、14:30（3–11月增设15:30）</li>\n<li><strong>日文讲解（全年）</strong>：13:30（周三、五、日）</li>\n<li><strong>中文讲解（全年）</strong>：12:30（周二、四、六）</li>\n<li><strong>韩文讲解（11–2月）</strong>：10:00、11:00、12:00、13:00、14:00、15:00（3–10月增设16:00）</li>\n</ul>\n<p>外语讲解时段保留给外国游客：韩国人在该时段不得入场，仅限陪同外国游客最多2人。请先抢网上预约，其余50名于当日09:00起现场发售，周末很快售完。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>冬季夜游提示</h2>\n<ul>\n<li><strong>昌庆宫</strong>：11–2月在 <strong>17:30</strong> 开始引导移至夜间开放区（弘化门、明政殿、通明殿、春塘池及大温室区域）。为保护植物，<strong>大温室内部在12–2月的18:00起关闭</strong>（11月仍开放）。</li>\n<li><strong>德寿宫</strong>：园区全年开放至 <strong>21:00</strong>，但室内展馆闭馆更早：<strong>石造殿</strong>（09:30–17:30，最后一场讲解16:30，需提前预约）、<strong>惇德殿</strong>（09:00–17:30，17:00停止入场）、<strong>重明殿</strong>（09:30–17:30，17:00停止入场）。</li>\n<li>所有古宫于闭宫<strong>30分钟前</strong>开始引导离场，最后30分钟是走向大门的时段，不是进新展馆的时段。</li>\n</ul>\n</section>\n\n<section class='section prose'>\n<h2 id='free-ticket'>免费对象与通票</h2>\n<ul>\n<li><strong>外国游客</strong>：<strong>18岁及以下</strong>和<strong>65岁及以上</strong>普通参观免费（需出示护照或证件）；成人票适用于 19–64岁。</li>\n<li><strong>韩国公民</strong>：24岁及以下和65岁及以上免费（成人票适用于 25–64岁）。</li>\n<li><strong>韩服体验者</strong>：普通参观免费（后苑仍需遵守场次名额与另行购票规则）。</li>\n<li><strong>文化之日</strong>：每周三普通参观免费（景福宫与昌德宫后苑除外）。</li>\n<li><strong>古宫通票（统合观览券）</strong>：<strong>6,000 韩元</strong>，购票之日起 <strong>6个月</strong>内有效，四大古宫与宗庙各可入场一次。后苑<em>不包含</em>在内，需另购分时段门票。2024年5月20日后苑被排除后，由10,000韩元、3个月改为6,000韩元、6个月。</li>\n</ul>\n<p>买之前先算一下：景福宫3,000＋昌德宫3,000＋昌庆宫1,000＋德寿宫1,000＋宗庙1,000，分开买共9,000韩元，通票6,000韩元可省3,000韩元——但前提是至少要付费参观三处。</p>\n{{CTA}}\n</section>"
+  },
+  "ko": {
+   "short": "동절기 관람시간, 1,000~3,000원, 월·화 휴궁일",
+   "kicker": "K-TripKit 블로그 · 코스·동네",
+   "h1": "서울 4대 고궁 동절기 관람시간·요금 총정리: 16:00 입장마감, 월·화 휴궁일, 1,000~3,000원 기준",
+   "title": "경복궁과 서울 4대 고궁 동절기: 16:00 입장마감·휴궁일·요금",
+   "headline": "겨울의 서울 고궁: 월인지 화인지, 16:00의 문, 1,000~3,000원",
+   "lead": "서울 4대 고궁은 휴궁일이 갈립니다. 경복궁은 화요일, 창덕궁·창경궁·덕수궁은 월요일이 정기휴일입니다. 동절기 입장마감은 경복궁 16:00, 창덕궁 16:30이고 나머지 두 궁은 연중 21:00까지 열려 있어, 오후 일정은 이 차이로 갈립니다.",
+   "description": "궁능유적본부 공식 자료로 확인한 경복궁·창덕궁·창경궁·덕수궁의 동절기 관람시간, 입장마감, 정기휴일, 대인 요금과 창덕궁 후원 회차 정보(2026-12-22 확인).",
+   "summary": [
+    "경복궁은 매주 화요일, 창덕궁·창경궁·덕수궁은 매주 월요일 정기휴일입니다(공휴일·대체공휴일과 겹치면 개방하고 다음 비공휴일에 휴궁).",
+    "동절기에는 경복궁이 17:00 종료(입장마감 16:00, 11~2월), 창덕궁이 17:30 종료(입장마감 16:30, 11~1월)이며 덕수궁·창경궁은 연중 21:00까지(입장마감 20:00) 상시 야간개방합니다.",
+    "대인 요금은 경복궁·창덕궁 3,000원, 창경궁·덕수궁 1,000원입니다. 창덕궁 후원은 별도 5,000원(회당 100명 제한)입니다."
+   ],
+   "keywords": [
+    "서울 고궁 동절기 관람시간",
+    "경복궁 입장마감",
+    "창덕궁 후원 예매",
+    "궁궐 통합관람권",
+    "덕수궁 야간개장"
+   ],
+   "cover_alt": "해 질 무렵 경복궁의 따뜻한 겨울 수채화: 기와지붕 위의 눈, 담장 너머의 산, 대문에 비친 따스한 불빛",
+   "figure_alt": "서울 고궁 대인 관람요금 막대 차트: 후원 추가 5,000원, 경복궁·창덕궁 3,000원, 창경궁·덕수궁 1,000원",
+   "figure_caption": "서울 4대 고궁과 창덕궁 후원 추가 요금의 대인 관람요금(원). 궁능유적본부 요금표, 2026-12-22 확인. 10인 이상 단체는 20% 할인이며 후원은 단체할인이 없습니다.",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "후원",
+      "text": "+5,000",
+      "value": 5000,
+      "note": "별도 · 회당 100명",
+      "tone": "accent"
+     },
+     {
+      "label": "경복궁",
+      "text": "3,000",
+      "value": 3000,
+      "note": "대인"
+     },
+     {
+      "label": "창덕궁",
+      "text": "3,000",
+      "value": 3000,
+      "note": "전각"
+     },
+     {
+      "label": "창경궁",
+      "text": "1,000",
+      "value": 1000,
+      "note": "대인"
+     },
+     {
+      "label": "덕수궁",
+      "text": "1,000",
+      "value": 1000,
+      "note": "대인"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "월요일에 갈 수 있는 서울 고궁은 어디인가요?",
+     "경복궁이 열려 있습니다. 창덕궁·창경궁·덕수궁은 매주 월요일이 정기휴일입니다(공휴일이면 그날은 열고 다음 비공휴일 평일에 휴궁)."
+    ],
+    [
+     "12월 오후 4시 넘어서 경복궁 입장 가능한가요?",
+     "불가능합니다. 11~2월 경복궁은 16:00 입장마감, 17:00 종료입니다. 오후 늦게는 덕수궁·창경궁(20:00 마감, 21:00 종료)을 이용하세요."
+    ],
+    [
+     "창덕궁 후원권만 사면 입장할 수 있나요?",
+     "아니요. 후원 관람 시 전각관람권(3,000원)과 후원관람권(대인 5,000원, 만 7~18세 2,500원)을 모두 구매해야 합니다."
+    ],
+    [
+     "단체 할인은 몇 명부터 적용되나요?",
+     "유료 10인 이상부터 경복궁·창덕궁 2,400원, 창경궁·덕수궁 800원입니다. 창덕궁 후원은 단체할인이 없습니다."
+    ],
+    [
+     "궁궐 통합관람권은 얼마인가요?",
+     "6,000원이고 구매일부터 6개월간 4대궁과 종묘를 각 1회 관람할 수 있습니다. 후원은 포함되지 않아 따로 시간 지정권을 사야 합니다. 2024년 5월 20일 후원이 대상에서 빠지면서 10,000원·3개월에서 6,000원·6개월로 바뀌었습니다."
+    ]
+   ],
+   "sources": [
+    [
+     "궁능유적본부 — 관람시간·정기휴일",
+     "https://royal.khs.go.kr/ENG/contents/R702000000.do"
+    ],
+    [
+     "궁능유적본부 — 관람요금",
+     "https://royal.khs.go.kr/ENG/contents/R703000000.do"
+    ],
+    [
+     "궁능유적본부 — 공지: 궁궐 통합관람권 개선 운영 안내(2024-05-20)",
+     "https://royal.khs.go.kr/ROYAL/contents/R403000000.do?id=20240520142012686304&schM=view"
+    ],
+    [
+     "VISITKOREA — 경복궁",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=87740"
+    ],
+    [
+     "VISITKOREA — 창덕궁과 후원",
+     "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=94399"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>3줄 결론: 화요일은 경복궁, 월요일은 나머지 세 궁</h2>\n<p><strong>경복궁</strong>은 매주 <strong>화요일</strong>, <strong>창덕궁·창경궁·덕수궁</strong>은 매주 <strong>월요일</strong>이 정기휴일입니다. 휴일이 공휴일이나 대체공휴일과 겹치면 그날은 개방하고, 다음 비공휴일 평일에 휴궁합니다.</p>\n<p>동절기에는 문이 일찍 닫힙니다. 경복궁 <strong>17:00</strong>(입장마감 16:00, 11~2월), 창덕궁 <strong>17:30</strong>(입장마감 16:30, 11~1월)입니다. 덕수궁과 창경궁은 연중 <strong>21:00</strong>까지(입장마감 20:00) 열려 있어, 12월 16:00 이후에 남는 것은 이 두 궁뿐입니다.</p>\n<p>대인 요금은 경복궁·창덕궁 <strong>3,000원</strong>, 창경궁·덕수궁 <strong>1,000원</strong>입니다. 창덕궁 후원은 별도 <strong>5,000원</strong> 관람권이 필요하고 회당 <strong>100명</strong>으로 제한됩니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>4대 고궁 동절기 관람시간·휴궁일·요금표</h2>\n<div class='table-wrap'><table class='data'>\n<caption>서울 4대 고궁 동절기 — 정기휴일·관람시간·입장마감·대인 요금, 2026-12-22 확인</caption>\n<thead><tr><th scope='col'>고궁</th><th scope='col'>정기휴일</th><th scope='col'>동절기 관람시간</th><th scope='col'>입장마감</th><th scope='col'>대인 요금 (10인 이상 단체)</th></tr></thead>\n<tbody>\n<tr><td>경복궁</td><td>화요일</td><td>09:00~17:00 (11~2월)</td><td>16:00</td><td>3,000원 (2,400원)</td></tr>\n<tr><td>창덕궁 (전각)</td><td>월요일</td><td>09:00~17:30 (11~1월)</td><td>16:30</td><td>3,000원 (2,400원)</td></tr>\n<tr><td>창덕궁 (후원)</td><td>월요일</td><td>언어권별 지정 회차</td><td>회차 시각</td><td>+5,000원 (단체할인 없음)</td></tr>\n<tr><td>창경궁</td><td>월요일</td><td>09:00~21:00 (1~12월)</td><td>20:00</td><td>1,000원 (800원)</td></tr>\n<tr><td>덕수궁</td><td>월요일</td><td>09:00~21:00 (1~12월)</td><td>20:00</td><td>1,000원 (800원)</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>궁능유적본부 관람시간·요금표, 2026-12-22 확인. 봄·가을에는 시간이 늘어납니다(경복궁 3~5월·9~10월 09:00~18:00·입장마감 17:00, 창덕궁 2~5월·9~10월 09:00~18:00·입장마감 17:00). 여름(6~8월)은 둘 다 09:00~18:30(입장마감 17:30)입니다. 안전 관리를 위해 퇴장 30분 전부터 퇴장 안내 방송을 합니다.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='monday-tuesday'>월요일·화요일 동선 분리 팁</h2>\n<p>서울 일정에서 가장 자주 생기는 실수가 화요일에 경복궁을 넣거나, 월요일에 창덕궁·덕수궁을 묶는 것입니다.</p>\n<ul>\n<li><strong>월요일</strong>: <strong>경복궁</strong> 방문(다른 3대궁 휴궁).</li>\n<li><strong>화요일</strong>: <strong>창덕궁·창경궁·덕수궁</strong> 방문.</li>\n<li><strong>오후 4시 이후</strong>: 12~1월은 경복궁 입장이 마감되고 창덕궁도 곧 닫히므로, 입장마감 <strong>20:00</strong>인 <strong>창경궁·덕수궁</strong>으로 돌리면 여유롭습니다.</li>\n</ul>\n<p>창덕궁은 경복궁 담장을 따라 동쪽으로 도보 약 10분, 창경궁은 창덕궁 바로 옆이고 월요일 휴궁도 같습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='secret-garden'>창덕궁 후원(비원) 동절기 회차·정원</h2>\n<p>후원 관람은 전각관람권(3,000원)과 별도로 후원관람권(<strong>대인 만 19~64세·65세 이상 5,000원</strong>, <strong>소인 만 7~18세 2,500원</strong>)이 필요합니다. 회당 정원은 <strong>100명</strong>(<strong>인터넷 예매 50명 + 현장 발매 50명</strong>)이고 언어권별로 회차가 나뉩니다.</p>\n<ul>\n<li><strong>한국어 (11~2월)</strong>: 10:00, 11:00, 12:00, 13:00, 14:00, 15:00 (3~10월은 16:00 추가)</li>\n<li><strong>영어 (12~2월)</strong>: 10:30, 11:30, 14:30 (3~11월은 15:30 추가)</li>\n<li><strong>일본어 (1~12월)</strong>: 13:30 (수·금·일)</li>\n<li><strong>중국어 (1~12월)</strong>: 12:30 (화·목·토)</li>\n</ul>\n<p>외국어 회차는 외국인 관람 시간으로, 내국인은 외국인 동반 시 최대 2명까지만 입장할 수 있습니다. 인터넷 예매를 먼저 잡으세요. 나머지 50명분은 당일 09:00부터 현장에서 팔리고 주말에는 빨리 소진됩니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>겨울 야간관람 시 주의할 점</h2>\n<ul>\n<li><strong>창경궁</strong>: 11~2월에는 <strong>17:30</strong>에 주간 개방구역에서 야간 개방구역(홍화문·명정전·통명전·춘당지·대온실 권역)으로 이동해야 합니다. 식물 보호를 위해 <strong>대온실 내부는 12~2월 18:00부터 비개방</strong>입니다(11월은 개방).</li>\n<li><strong>덕수궁</strong>: 궁내는 연중 <strong>21:00</strong>까지 열리지만 실내 전시관은 일찍 마감합니다 — <strong>석조전</strong> 09:30~17:30·마지막 해설 16:30·사전예약제, <strong>돈덕전</strong> 09:00~17:30·입장마감 17:00, <strong>중명전</strong> 09:30~17:30·입장마감 17:00.</li>\n<li>모든 궁에서 퇴장 안내는 폐장 <strong>30분 전</strong>부터 시작됩니다. 마지막 30분은 새 전시관에 들어가는 시간이 아니라 대문으로 나오는 시간입니다.</li>\n</ul>\n</section>\n\n<section class='section prose'>\n<h2 id='free-ticket'>무료 관람 대상과 통합관람권</h2>\n<ul>\n<li><strong>외국인</strong>: 만 <strong>18세 이하</strong> 및 만 <strong>65세 이상</strong> 일반 관람 무료(여권·신분증 제시). 대인은 만 19~64세.</li>\n<li><strong>내국인</strong>: 만 24세 이하 및 만 65세 이상 무료(신분증 지참), 대인은 만 25~64세.</li>\n<li><strong>한복 착용자</strong>: 일반 관람 무료(후원 정원·별도 발권 규정은 유지).</li>\n<li><strong>문화가 있는 날</strong>: 매주 수요일 일반 관람 무료(경복궁과 창덕궁 후원은 제외).</li>\n<li><strong>궁궐 통합관람권</strong>: <strong>6,000원</strong>, 구매일로부터 <strong>6개월간</strong> 4대궁과 종묘를 각 1회 관람할 수 있습니다. 후원은 <em>포함되지 않아</em> 별도의 시간 지정권이 필요합니다. 2024년 5월 20일 후원이 대상에서 빠지면서 10,000원·3개월에서 6,000원·6개월로 바뀌었습니다.</li>\n</ul>\n<p>사기 전에 계산해 보세요. 경복궁 3,000 + 창덕궁 3,000 + 창경궁 1,000 + 덕수궁 1,000 + 종묘 1,000으로 따로 사면 9,000원이라 통합관람권 6,000원이 3,000원 쌉니다. 다만 유료 관람지를 세 곳 이상 갈 때만 이득입니다.</p>\n{{CTA}}\n</section>"
+  }
+ }
+}

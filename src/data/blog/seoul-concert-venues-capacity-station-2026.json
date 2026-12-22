@@ -1,0 +1,755 @@
+{
+ "slug": "seoul-concert-venues-capacity-station-2026",
+ "category": "kpop",
+ "publish": "2026-12-22",
+ "updated": "2026-12-22",
+ "order": 109,
+ "cta": [
+  "concert-venues",
+  "ticketing-clock"
+ ],
+ "langs": {
+  "en": {
+   "short": "Seoul venues: 66,000 to 11,000 seats, station, last train",
+   "kicker": "K-TripKit Blog · K-pop & shows",
+   "h1": "Seoul concert venues compared: capacity, nearest station and last train for five halls",
+   "title": "Seoul concert venues: KSPO DOME vs Gocheok, capacity and nearest station",
+   "headline": "Which Seoul concert hall is yours? Five venues by size and station",
+   "lead": "Seoul's concert winter runs on four open venues and one closed one. World Cup Stadium is the largest at about 66,000, Gocheok Sky Dome about 17,000, KSPO DOME and Inspire Arena about 15,000 each, and Jamsil Indoor Stadium about 11,000 — shut since 21 September 2026. Here is each hall's nearest station, walk and last train.",
+   "description": "Seoul concert venues by capacity and nearest station: KSPO DOME 15,000 at Olympic Park Exit 3, Gocheok 17,000 at Guil Exit 2, World Cup Stadium 66,000 — with last trains. Checked 22 Dec 2026.",
+   "summary": [
+    "Seoul World Cup Stadium is the largest concert venue at about 66,000, followed by Gocheok Sky Dome (≈17,000), KSPO DOME and Inspire Arena (≈15,000 each); Jamsil Indoor Stadium (≈11,000) has been closed since 21 September 2026.",
+    "The nearest station is Exit 2 at Guil (Line 1) for Gocheok, 3 minutes on foot — the shortest walk — while KSPO DOME is Olympic Park (Line 5 and 9), Exit 3, 10 minutes, and World Cup Stadium is Line 6, Exit 1, 10 minutes.",
+    "Last trains are about 49 minutes earlier at weekends and holidays at KSPO DOME (00:38 weekday, 23:49 weekend) and roughly an hour earlier at World Cup Stadium and Jamsil; Inspire Arena's last shuttle to Terminal 2 is 23:30."
+   ],
+   "keywords": [
+    "seoul concert venues capacity",
+    "kspo dome nearest station",
+    "kspo vs gocheok",
+    "stadiums in seoul for concerts",
+    "seoul world cup stadium concert capacity"
+   ],
+   "cover_alt": "A warm winter night watercolor of a Seoul concert night: a glowing domed arena against the city skyline and a crowd with light sticks walking toward the subway",
+   "figure_alt": "Bar chart of concert capacity at Seoul venues: World Cup Stadium 66,000, Gocheok Sky Dome 17,000, KSPO DOME 15,000, Inspire Arena 15,000, Jamsil Indoor Stadium 11,000",
+   "figure_caption": "Concert capacity per venue from the K-TripKit venue table (checked 8 Dec 2026): World Cup Stadium ≈66,000, Gocheok ≈17,000, KSPO DOME ≈15,000, Inspire Arena ≈15,000, Jamsil Indoor Stadium ≈11,000 (closed since 21 Sep 2026).",
+   "figure": {
+    "unit": "seats",
+    "bars": [
+     {
+      "label": "World Cup",
+      "text": "66,000",
+      "value": 66000,
+      "note": "Line 6 · Exit 1",
+      "tone": "accent"
+     },
+     {
+      "label": "Gocheok",
+      "text": "17,000",
+      "value": 17000,
+      "note": "Line 1 · Exit 2"
+     },
+     {
+      "label": "KSPO DOME",
+      "text": "15,000",
+      "value": 15000,
+      "note": "Line 5·9 · Exit 3"
+     },
+     {
+      "label": "Inspire",
+      "text": "15,000",
+      "value": 15000,
+      "note": "AREX + shuttle"
+     },
+     {
+      "label": "Jamsil",
+      "text": "11,000",
+      "value": 11000,
+      "note": "closed 21 Sep 2026"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Which Seoul concert venue is the largest?",
+     "Seoul World Cup Stadium, at about 66,000. Behind it are Gocheok Sky Dome (≈17,000), KSPO DOME and Inspire Arena (≈15,000 each) and Jamsil Indoor Stadium (≈11,000), which has been closed since 21 September 2026."
+    ],
+    [
+     "What is the nearest station to KSPO DOME?",
+     "Olympic Park Station on Line 5 and Line 9, Exit 3 — about a 10-minute walk. The last train is 00:38 on weekdays and 23:49 on Saturday, Sunday or a public holiday."
+    ],
+    [
+     "KSPO DOME or Gocheok Sky Dome — which is bigger, and which is quicker to leave?",
+     "Gocheok is bigger (≈17,000 vs ≈15,000) and its Guil Station Exit 2 is a 3-minute walk, against 10 minutes from Olympic Park Exit 3. But Gocheok's last train depends on direction (23:07–00:27 on weekdays) and express trains skip Guil, while KSPO DOME has two subway lines and a later weekday last train (00:38)."
+    ],
+    [
+     "Are any Seoul concert venues closed right now?",
+     "Yes: Jamsil Indoor Stadium (≈11,000) has been closed since 21 September 2026. Jamsil Students' Gymnasium is a separate building and is open — check the show listing for which one your ticket names."
+    ],
+    [
+     "How much earlier is the last train at weekends?",
+     "KSPO DOME's last train is 49 minutes earlier (00:38 on a weekday, 23:49 on Saturday, Sunday and holidays), and the World Cup Stadium and Jamsil trains go about an hour earlier at weekends too."
+    ]
+   ],
+   "sources": [
+    [
+     "Seoul Facilities Corporation — Seoul World Cup Stadium access and location",
+     "https://sisul.or.kr/open_content/worldcup/"
+    ],
+    [
+     "Seoul Facilities Corporation — Jamsil Indoor Stadium notice",
+     "https://stadium.seoul.go.kr/reserve/jamsil/inside-stadium"
+    ],
+    [
+     "Seoul Metro — fares, timetables and last trains",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "KSPO DOME · Olympic Park calendar",
+     "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoList?mid=a20301010100"
+    ],
+    [
+     "Seoul Metropolitan Government — taxi fares and night surcharge",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer: the stadium by its size, then its station</h2>\n<p>Seoul's concert winter runs on <strong>four open venues</strong> plus one that has been shut since September: <strong>Seoul World Cup Stadium</strong> is the largest at about <strong>66,000</strong>, <strong>Gocheok Sky Dome</strong> holds about <strong>17,000</strong>, <strong>KSPO DOME</strong> and <strong>Inspire Arena</strong> about <strong>15,000</strong> each, and <strong>Jamsil Indoor Stadium</strong> about <strong>11,000</strong> — closed since <strong>21 September 2026</strong>.</p>\n<p>If the show is at KSPO DOME, the nearest station is <strong>Olympic Park (Line 5 and 9), Exit 3</strong>, a <strong>10-minute walk</strong>. Gocheok has the shortest walk in the city: <strong>Guil (Line 1), Exit 2, 3 minutes</strong>. The World Cup Stadium is <strong>Line 6, Exit 1, 10 minutes</strong>.</p>\n<p>The last train decides the rest: KSPO DOME ends at <strong>00:38</strong> on a weekday but <strong>23:49</strong> on Saturday, Sunday or a holiday. World Cup Stadium runs <strong>00:45 / 00:49</strong> and <strong>23:49 / 23:57</strong>; Jamsil <strong>00:50 / 00:54</strong> and <strong>23:50 / 23:54</strong>; Gocheok <strong>23:07–00:27</strong> and <strong>23:10–00:19</strong>; Inspire's last shuttle to Terminal 2 leaves at <strong>23:30</strong>.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>Five venues in one table</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Seoul concert venues — capacity, nearest station, walk and last train (venue table checked 8 Dec 2026)</caption>\n<thead><tr><th scope='col'>Venue</th><th scope='col' class='num'>Capacity</th><th scope='col'>Nearest station · exit · walk</th><th scope='col' class='num'>Weekday last</th><th scope='col' class='num'>Sat/Sun/holiday last</th></tr></thead>\n<tbody>\n<tr><td>Seoul World Cup Stadium</td><td class='num'>≈66,000</td><td>World Cup Stadium Stn (Line 6), Exit 1 · 10 min</td><td class='num'>00:45 / 00:49</td><td class='num'>23:49 / 23:57</td></tr>\n<tr><td>Gocheok Sky Dome</td><td class='num'>≈17,000</td><td>Guil Stn (Line 1), Exit 2 · 3 min</td><td class='num'>23:07–00:27</td><td class='num'>23:10–00:19</td></tr>\n<tr><td>KSPO DOME</td><td class='num'>≈15,000</td><td>Olympic Park Stn (Line 5 &amp; 9), Exit 3 · 10 min</td><td class='num'>00:38</td><td class='num'>23:49</td></tr>\n<tr><td>Inspire Arena</td><td class='num'>≈15,000</td><td>AREX Cargo Terminal Stn → free shuttle (show days) · 0 min</td><td class='num'>23:30 shuttle</td><td class='num'>23:30 shuttle</td></tr>\n<tr><td>Jamsil Indoor Stadium <em>(closed 21 Sep 2026)</em></td><td class='num'>≈11,000</td><td>Jamsil Stn (Line 2 &amp; 8), Exit 7 · 8 min</td><td class='num'>00:50 / 00:54</td><td class='num'>23:50 / 23:54</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Capacity, station, exit, walk and last-train values from the K-TripKit venue table (checked 8 Dec 2026). Weekend values apply on Saturday, Sunday and public holidays. Gocheok's range depends on the direction of travel; Inspire's 23:30 shuttle runs to Terminal 2 only, where the last Seoul-bound airport train leaves at 23:32.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='kspo-vs-gocheok'>KSPO DOME vs Gocheok Sky Dome</h2>\n<p>These are the two halls most K-pop tours use, and the comparison is closer than the numbers suggest: Gocheok is about 2,000 seats bigger, KSPO DOME sits on two subway lines.</p>\n<div class='table-wrap'><table class='data'>\n<caption>KSPO DOME and Gocheok Sky Dome side by side (venue table checked 8 Dec 2026)</caption>\n<thead><tr><th scope='col'>Item</th><th scope='col'>KSPO DOME</th><th scope='col'>Gocheok Sky Dome</th></tr></thead>\n<tbody>\n<tr><td>Capacity</td><td>≈15,000</td><td>≈17,000</td></tr>\n<tr><td>Station · exit · walk</td><td>Olympic Park Stn (Line 5 &amp; 9), Exit 3 · 10 min</td><td>Guil Stn (Line 1), Exit 2 · 3 min</td></tr>\n<tr><td>Weekday last train</td><td>00:38</td><td>23:07–00:27</td></tr>\n<tr><td>Sat/Sun/holiday last train</td><td>23:49</td><td>23:10–00:19</td></tr>\n<tr><td>From Myeongdong / Hongdae / Gangnam</td><td>50 / 50 / 40 min (2 / 1 / 1 transfers)</td><td>45 / 35 / 45 min (1 transfer)</td></tr>\n<tr><td>Lockers</td><td>Olympic Park and Mongchontoseong stations; limited at the arena</td><td>Guil, Gaebong and Guro stations; the dome's own are unreliable</td></tr>\n<tr><td>After the show</td><td>Walk to Olympic Park station or Bangi-dong — the taxi rank is chaotic after a sold-out show</td><td>Walk 15 min to Gaebong rather than queue at the jammed Guil rank</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Routes are the venue table's fastest times and transfer counts from each base. Gocheok's last trains vary by direction and express trains skip Guil Station; KSPO DOME's last train is Line 5 toward Wangsimni and is 49 minutes earlier at weekends.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='station'>If the station decides: which exit, how many minutes</h2>\n<p>Gocheok is the quickest venue to walk from a train: <strong>3 minutes</strong> from Guil Station, Exit 2. Jamsil Indoor Stadium (when open) is 8 minutes from Jamsil Station, Exit 7, and both KSPO DOME and the World Cup Stadium are 10 minutes from their exits — Olympic Park Exit 3 and World Cup Stadium Exit 1.</p>\n<p>Inspire Arena is the exception: the last leg is a <strong>free shuttle</strong> from AREX Cargo Terminal Station on show days, so the walk is 0 minutes but the train is the airport railroad, not a Seoul subway line. At the World Cup Stadium it is <strong>Line 6 only</strong>, with no alternative line nearby at night; at KSPO DOME two lines meet at one station (Line 5 and Line 9).</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last-trains'>If the last train decides: weekday against weekend</h2>\n<p>Seoul's weekend last trains leave 45–60 minutes earlier than weekday ones, and <strong>Saturday, Sunday and public holidays</strong> all use the weekend timetable. At KSPO DOME the gap is <strong>49 minutes</strong> (00:38 against 23:49); at the World Cup Stadium the last train moves from 00:45–00:49 to 23:49–23:57, and at Jamsil from 00:50–00:54 to 23:50–23:54.</p>\n<p>Gocheok is different because its two directions have different last trains: a range of <strong>23:07–00:27</strong> on weekdays and <strong>23:10–00:19</strong> on weekends. Check the direction you are travelling, not just the number. At Inspire, the clock that matters is the <strong>23:30 shuttle</strong>, which reaches Terminal 2 with two minutes to spare for the <strong>23:32</strong> Seoul-bound airport train.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='routes'>From Myeongdong, Hongdae and Gangnam</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Estimated travel time and transfers to each venue from three hotel areas (venue table, checked 8 Dec 2026)</caption>\n<thead><tr><th scope='col'>Venue</th><th scope='col'>Myeongdong</th><th scope='col'>Hongdae</th><th scope='col'>Gangnam</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME</td><td>50 min · 2 transfers</td><td>50 min · 1 transfer</td><td>40 min · 1 transfer</td></tr>\n<tr><td>Gocheok Sky Dome</td><td>45 min · 1 transfer</td><td>35 min · 1 transfer</td><td>45 min · 1 transfer</td></tr>\n<tr><td>Inspire Arena</td><td>90 min · 1 transfer</td><td>55 min · 1 transfer</td><td>90 min · 1 transfer</td></tr>\n<tr><td>Jamsil Indoor Stadium (closed)</td><td>40 min · 1 transfer</td><td>50 min · no transfer</td><td>15 min · no transfer</td></tr>\n<tr><td>World Cup Stadium</td><td>30 min · 1 transfer</td><td>25 min · 1 transfer</td><td>50 min · 1 transfer</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Times are the venue table's estimates and include the walk from the station to the venue. The taxi fallback, for when you miss the last train: World Cup Stadium to Hongdae is about ₩10,000 and 15 minutes, and Inspire Arena to Seoul is roughly ₩70,000–90,000 and 60–80 minutes.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='closed'>The one that's closed: Jamsil Indoor Stadium</h2>\n<p><strong>Jamsil Indoor Stadium</strong> has been closed since <strong>21 September 2026</strong> (Seoul Facilities Corporation notice). Do not confuse it with the <strong>Jamsil Students' Gymnasium</strong>, a separate building that is open and holds its own concert calendar — the autumn and winter listings include shows there.</p>\n<p>Before you book a hotel around a venue, read the ticket's hall name twice: a \"Jamsil\" show can mean the students' gymnasium (open) at Songpa-gu's Sports Complex, not the closed indoor stadium that the older guides still describe.</p>\n</section>"
+  },
+  "es": {
+   "short": "Estadios de Seúl: de 66.000 a 11.000 plazas, estación y último tren",
+   "kicker": "Blog de K-TripKit · K-pop y espectáculos",
+   "h1": "Los recintos de conciertos de Seúl comparados: aforo, estación más cercana y último tren de cinco salas",
+   "title": "Recintos de conciertos de Seúl: KSPO DOME vs Gocheok, aforo y estación",
+   "headline": "¿En qué sala de Seúl es tu concierto? Cinco recintos por tamaño y estación",
+   "lead": "El invierno de conciertos en Seúl se reparte entre cuatro recintos abiertos y uno cerrado. World Cup Stadium es el mayor con unos 66.000, Gocheok Sky Dome unos 17.000, KSPO DOME e Inspire Arena unos 15.000 cada uno, y Jamsil Indoor Stadium unos 11.000, cerrado desde el 21 de septiembre de 2026. Aquí va cada sala con su estación, caminata y último tren.",
+   "description": "Recintos de conciertos de Seúl por aforo y estación: KSPO DOME 15.000 en Olympic Park salida 3, Gocheok 17.000 en Guil salida 2, World Cup Stadium 66.000, con últimos trenes. Revisado 22 dic 2026.",
+   "summary": [
+    "Seoul World Cup Stadium es el mayor recinto de conciertos con unos 66.000, seguido de Gocheok Sky Dome (≈17.000) y de KSPO DOME e Inspire Arena (≈15.000 cada uno); Jamsil Indoor Stadium (≈11.000) está cerrado desde el 21 de septiembre de 2026.",
+    "La estación más cercana es Guil (Línea 1), salida 2, a 3 minutos a pie de Gocheok —la caminata más corta—, mientras que KSPO DOME es Olympic Park (Líneas 5 y 9), salida 3, 10 minutos, y World Cup Stadium es Línea 6, salida 1, 10 minutos.",
+    "Los últimos trenes salen unos 49 minutos antes los fines de semana y festivos en KSPO DOME (00:38 entre semana, 23:49 fin de semana) y cerca de una hora antes en World Cup Stadium y Jamsil; el último shuttle de Inspire Arena a la Terminal 2 es a las 23:30."
+   ],
+   "keywords": [
+    "recintos conciertos seul aforo",
+    "kspo dome estación más cercana",
+    "kspo vs gocheok",
+    "estadios para conciertos en seul",
+    "world cup stadium aforo concierto"
+   ],
+   "cover_alt": "Acuarela nocturna invernal de una noche de concierto en Seúl: un estadio con cúpula iluminada sobre la ciudad y una multitud con luces caminando hacia el metro",
+   "figure_alt": "Gráfico de barras del aforo de conciertos en Seúl: World Cup Stadium 66.000, Gocheok Sky Dome 17.000, KSPO DOME 15.000, Inspire Arena 15.000, Jamsil Indoor Stadium 11.000",
+   "figure_caption": "Aforo de conciertos por recinto según la tabla de recintos de K-TripKit (revisado el 8 dic 2026): World Cup Stadium ≈66.000, Gocheok ≈17.000, KSPO DOME ≈15.000, Inspire Arena ≈15.000, Jamsil Indoor Stadium ≈11.000 (cerrado desde el 21 sep 2026).",
+   "figure": {
+    "unit": "plazas",
+    "bars": [
+     {
+      "label": "World Cup",
+      "text": "66.000",
+      "value": 66000,
+      "note": "Línea 6 · salida 1",
+      "tone": "accent"
+     },
+     {
+      "label": "Gocheok",
+      "text": "17.000",
+      "value": 17000,
+      "note": "Línea 1 · salida 2"
+     },
+     {
+      "label": "KSPO DOME",
+      "text": "15.000",
+      "value": 15000,
+      "note": "Líneas 5·9 · salida 3"
+     },
+     {
+      "label": "Inspire",
+      "text": "15.000",
+      "value": 15000,
+      "note": "AREX + shuttle"
+     },
+     {
+      "label": "Jamsil",
+      "text": "11.000",
+      "value": 11000,
+      "note": "cerrado 21 sep 2026"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "¿Cuál es el recinto de conciertos más grande de Seúl?",
+     "Seoul World Cup Stadium, con unos 66.000. Le siguen Gocheok Sky Dome (≈17.000), KSPO DOME e Inspire Arena (≈15.000 cada uno) y Jamsil Indoor Stadium (≈11.000), cerrado desde el 21 de septiembre de 2026."
+    ],
+    [
+     "¿Cuál es la estación más cercana a KSPO DOME?",
+     "Olympic Park, en las Líneas 5 y 9, salida 3, a unos 10 minutos a pie. El último tren es a las 00:38 entre semana y a las 23:49 sábados, domingos y festivos."
+    ],
+    [
+     "¿KSPO DOME o Gocheok Sky Dome: cuál es mayor y cuál se sale antes?",
+     "Gocheok es mayor (≈17.000 frente a ≈15.000) y la salida 2 de Guil está a 3 minutos a pie frente a los 10 minutos de Olympic Park salida 3. Pero el último tren de Gocheok depende del sentido (23:07–00:27 entre semana) y los expresos no paran en Guil, mientras KSPO DOME tiene dos líneas y un último tren más tardío entre semana (00:38)."
+    ],
+    [
+     "¿Hay algún recinto de conciertos cerrado ahora en Seúl?",
+     "Sí: Jamsil Indoor Stadium (≈11.000) está cerrado desde el 21 de septiembre de 2026. Jamsil Students' Gymnasium es un edificio distinto y sigue abierto: mira la sala que indica tu entrada."
+    ],
+    [
+     "¿Cuánto antes sale el último tren los fines de semana?",
+     "En KSPO DOME el último tren sale 49 minutos antes (00:38 entre semana, 23:49 sábados, domingos y festivos), y en World Cup Stadium y Jamsil también sale cerca de una hora antes."
+    ]
+   ],
+   "sources": [
+    [
+     "Corporación de Instalaciones de Seúl — acceso y ubicación del Seoul World Cup Stadium",
+     "https://sisul.or.kr/open_content/worldcup/"
+    ],
+    [
+     "Corporación de Instalaciones de Seúl — aviso del Jamsil Indoor Stadium",
+     "https://stadium.seoul.go.kr/reserve/jamsil/inside-stadium"
+    ],
+    [
+     "Seoul Metro — tarifas, horarios y últimos trenes",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "KSPO DOME · calendario de Olympic Park",
+     "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoList?mid=a20301010100"
+    ],
+    [
+     "Gobierno Metropolitano de Seúl — tarifas de taxi y recargo nocturno",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>La respuesta rápida: el estadio por su tamaño y después por su estación</h2>\n<p>El invierno de conciertos de Seúl se reparte entre <strong>cuatro recintos abiertos</strong> y uno cerrado desde septiembre: <strong>Seoul World Cup Stadium</strong> es el mayor con unos <strong>66.000</strong>, <strong>Gocheok Sky Dome</strong> admite unos <strong>17.000</strong>, <strong>KSPO DOME</strong> e <strong>Inspire Arena</strong> unos <strong>15.000</strong> cada uno, y <strong>Jamsil Indoor Stadium</strong> unos <strong>11.000</strong> — cerrado desde el <strong>21 de septiembre de 2026</strong>.</p>\n<p>Si el concierto es en KSPO DOME, la estación más cercana es <strong>Olympic Park (Líneas 5 y 9), salida 3</strong>, a <strong>10 minutos a pie</strong>. Gocheok tiene la caminata más corta de la ciudad: <strong>Guil (Línea 1), salida 2, 3 minutos</strong>. World Cup Stadium es <strong>Línea 6, salida 1, 10 minutos</strong>.</p>\n<p>El último tren decide el resto: KSPO DOME cierra a las <strong>00:38</strong> entre semana pero a las <strong>23:49</strong> sábados, domingos y festivos. World Cup Stadium va a <strong>00:45 / 00:49</strong> y <strong>23:49 / 23:57</strong>; Jamsil a <strong>00:50 / 00:54</strong> y <strong>23:50 / 23:54</strong>; Gocheok a <strong>23:07–00:27</strong> y <strong>23:10–00:19</strong>; el último shuttle de Inspire a la Terminal 2 sale a las <strong>23:30</strong>.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>Cinco recintos en una tabla</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Recintos de conciertos de Seúl — aforo, estación más cercana, caminata y último tren (tabla de recintos revisada el 8 dic 2026)</caption>\n<thead><tr><th scope='col'>Recinto</th><th scope='col' class='num'>Aforo</th><th scope='col'>Estación · salida · caminata</th><th scope='col' class='num'>Último tren entre semana</th><th scope='col' class='num'>Último tren sáb/dom/festivo</th></tr></thead>\n<tbody>\n<tr><td>Seoul World Cup Stadium</td><td class='num'>≈66.000</td><td>World Cup Stadium (Línea 6), salida 1 · 10 min</td><td class='num'>00:45 / 00:49</td><td class='num'>23:49 / 23:57</td></tr>\n<tr><td>Gocheok Sky Dome</td><td class='num'>≈17.000</td><td>Guil (Línea 1), salida 2 · 3 min</td><td class='num'>23:07–00:27</td><td class='num'>23:10–00:19</td></tr>\n<tr><td>KSPO DOME</td><td class='num'>≈15.000</td><td>Olympic Park (Líneas 5 y 9), salida 3 · 10 min</td><td class='num'>00:38</td><td class='num'>23:49</td></tr>\n<tr><td>Inspire Arena</td><td class='num'>≈15.000</td><td>AREX Cargo Terminal → shuttle gratuito (días de concierto) · 0 min</td><td class='num'>shuttle 23:30</td><td class='num'>shuttle 23:30</td></tr>\n<tr><td>Jamsil Indoor Stadium <em>(cerrado 21 sep 2026)</em></td><td class='num'>≈11.000</td><td>Jamsil (Líneas 2 y 8), salida 7 · 8 min</td><td class='num'>00:50 / 00:54</td><td class='num'>23:50 / 23:54</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Aforo, estación, salida, caminata y últimos trenes de la tabla de recintos de K-TripKit (revisada el 8 dic 2026). Los valores de fin de semana se aplican sábados, domingos y festivos. El rango de Gocheok depende del sentido de marcha; el shuttle de Inspire de las 23:30 va solo a la Terminal 2, donde el último tren del aeropuerto hacia Seúl sale a las 23:32.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='kspo-vs-gocheok'>KSPO DOME vs Gocheok Sky Dome</h2>\n<p>Son las dos salas que usan casi todas las giras de K-pop, y la comparación es más pareja de lo que dicen los números: Gocheok tiene unos 2.000 asientos más, KSPO DOME está en dos líneas de metro.</p>\n<div class='table-wrap'><table class='data'>\n<caption>KSPO DOME y Gocheok Sky Dome cara a cara (tabla de recintos revisada el 8 dic 2026)</caption>\n<thead><tr><th scope='col'>Dato</th><th scope='col'>KSPO DOME</th><th scope='col'>Gocheok Sky Dome</th></tr></thead>\n<tbody>\n<tr><td>Aforo</td><td>≈15.000</td><td>≈17.000</td></tr>\n<tr><td>Estación · salida · caminata</td><td>Olympic Park (Líneas 5 y 9), salida 3 · 10 min</td><td>Guil (Línea 1), salida 2 · 3 min</td></tr>\n<tr><td>Último tren entre semana</td><td>00:38</td><td>23:07–00:27</td></tr>\n<tr><td>Último tren sáb/dom/festivo</td><td>23:49</td><td>23:10–00:19</td></tr>\n<tr><td>Desde Myeongdong / Hongdae / Gangnam</td><td>50 / 50 / 40 min (2 / 1 / 1 transbordos)</td><td>45 / 35 / 45 min (1 transbordo)</td></tr>\n<tr><td>Taquillas</td><td>Estaciones Olympic Park y Mongchontoseong; pocas en el recinto</td><td>Estaciones Guil, Gaebong y Guro; las del domo no son fiables</td></tr>\n<tr><td>Después del concierto</td><td>Caminar a Olympic Park o Bangi-dong: la parada de taxis es un caos tras un lleno</td><td>Caminar 15 min a Gaebong mejor que la cola de Guil</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Las rutas son los tiempos más rápidos y transbordos de la tabla de recintos desde cada base. Los últimos trenes de Gocheok varían según el sentido y los expresos no paran en Guil; el último tren de KSPO DOME es de Línea 5 hacia Wangsimni y sale 49 minutos antes los fines de semana.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='station'>Si decide la estación: qué salida y cuántos minutos</h2>\n<p>Gocheok es el recinto al que se llega andando antes: <strong>3 minutos</strong> desde Guil, salida 2. Jamsil Indoor Stadium (cuando abría) está a 8 minutos de Jamsil, salida 7, y tanto KSPO DOME como World Cup Stadium están a 10 minutos de sus salidas: Olympic Park salida 3 y World Cup Stadium salida 1.</p>\n<p>Inspire Arena es la excepción: el último tramo es un <strong>shuttle gratuito</strong> desde la estación AREX Cargo Terminal en días de concierto, así que la caminata es de 0 minutos, pero el tren es el ferrocarril del aeropuerto, no una línea del metro de Seúl. En World Cup Stadium solo hay <strong>Línea 6</strong>, sin alternativa cerca de noche; en KSPO DOME se cruzan dos líneas en una estación (5 y 9).</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last-trains'>Si decide el último tren: entre semana contra fin de semana</h2>\n<p>Los últimos trenes de fin de semana de Seúl salen 45–60 minutos antes que los de entre semana, y <strong>sábados, domingos y festivos</strong> usan el horario de fin de semana. En KSPO DOME la diferencia es de <strong>49 minutos</strong> (00:38 frente a 23:49); en World Cup Stadium pasa de 00:45–00:49 a 23:49–23:57, y en Jamsil de 00:50–00:54 a 23:50–23:54.</p>\n<p>Gocheok es distinto porque sus dos sentidos tienen últimos trenes distintos: un rango de <strong>23:07–00:27</strong> entre semana y <strong>23:10–00:19</strong> en fin de semana. Mira el sentido en el que viajas, no solo la cifra. En Inspire lo que manda es el <strong>shuttle de las 23:30</strong>, que llega a la Terminal 2 con dos minutos para el tren del aeropuerto a Seúl de las <strong>23:32</strong>.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='routes'>Desde Myeongdong, Hongdae y Gangnam</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Tiempo estimado y transbordos hasta cada recinto desde tres zonas de hotel (tabla de recintos, revisada el 8 dic 2026)</caption>\n<thead><tr><th scope='col'>Recinto</th><th scope='col'>Myeongdong</th><th scope='col'>Hongdae</th><th scope='col'>Gangnam</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME</td><td>50 min · 2 transbordos</td><td>50 min · 1 transbordo</td><td>40 min · 1 transbordo</td></tr>\n<tr><td>Gocheok Sky Dome</td><td>45 min · 1 transbordo</td><td>35 min · 1 transbordo</td><td>45 min · 1 transbordo</td></tr>\n<tr><td>Inspire Arena</td><td>90 min · 1 transbordo</td><td>55 min · 1 transbordo</td><td>90 min · 1 transbordo</td></tr>\n<tr><td>Jamsil Indoor Stadium (cerrado)</td><td>40 min · 1 transbordo</td><td>50 min · sin transbordo</td><td>15 min · sin transbordo</td></tr>\n<tr><td>World Cup Stadium</td><td>30 min · 1 transbordo</td><td>25 min · 1 transbordo</td><td>50 min · 1 transbordo</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Los tiempos son estimaciones de la tabla de recintos e incluyen la caminata de la estación al recinto. El plan B en taxi si pierdes el último tren: World Cup Stadium a Hongdae cuesta unos 10.000 wones y 15 minutos, e Inspire Arena a Seúl, unos 70.000–90.000 wones y 60–80 minutos.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='closed'>El que está cerrado: Jamsil Indoor Stadium</h2>\n<p><strong>Jamsil Indoor Stadium</strong> está cerrado desde el <strong>21 de septiembre de 2026</strong> (aviso de la Corporación de Instalaciones de Seúl). No lo confundas con el <strong>Jamsil Students' Gymnasium</strong>, un edificio distinto que sigue abierto y tiene su propio calendario de conciertos: la cartelera de otoño e invierno incluye funciones allí.</p>\n<p>Antes de reservar el hotel según el recinto, lee dos veces el nombre de la sala en la entrada: un concierto \"Jamsil\" puede ser el gimnasio de estudiantes (abierto) en el complejo deportivo de Songpa-gu y no el estadio cubierto cerrado que aún describen las guías antiguas.</p>\n</section>"
+  },
+  "id": {
+   "short": "Arena konser Seoul: 66.000–11.000 kursi, stasiun terdekat, kereta terakhir",
+   "kicker": "Blog K-TripKit · K-pop & pertunjukan",
+   "h1": "Perbandingan arena konser Seoul: kapasitas, stasiun terdekat, dan kereta terakhir lima gedung",
+   "title": "Arena konser Seoul: KSPO DOME vs Gocheok, kapasitas & stasiun terdekat",
+   "headline": "Gedung mana yang jadi tempat konser Anda? Lima arena menurut ukuran & stasiun",
+   "lead": "Musim konser musim dingin Seoul berjalan di empat arena terbuka dan satu yang tutup. World Cup Stadium terbesar sekitar 66.000, Gocheok Sky Dome sekitar 17.000, KSPO DOME dan Inspire Arena masing-masing sekitar 15.000, dan Jamsil Indoor Stadium sekitar 11.000 — tutup sejak 21 September 2026. Ini stasiun, jalan kaki, dan kereta terakhir tiap gedung.",
+   "description": "Arena konser Seoul berdasarkan kapasitas dan stasiun terdekat: KSPO DOME 15.000 di Olympic Park Exit 3, Gocheok 17.000 di Guil Exit 2, World Cup Stadium 66.000, plus kereta terakhir. Dicek 22 Des 2026.",
+   "summary": [
+    "Seoul World Cup Stadium adalah arena konser terbesar dengan sekitar 66.000, disusul Gocheok Sky Dome (≈17.000), KSPO DOME dan Inspire Arena (masing-masing ≈15.000); Jamsil Indoor Stadium (≈11.000) tutup sejak 21 September 2026.",
+    "Stasiun terdekat adalah Guil (Jalur 1) Exit 2 untuk Gocheok, 3 menit jalan kaki — terpendek — sedangkan KSPO DOME di Olympic Park (Jalur 5 dan 9), Exit 3, 10 menit, dan World Cup Stadium Jalur 6, Exit 1, 10 menit.",
+    "Kereta terakhir sekitar 49 menit lebih awal pada akhir pekan dan libur di KSPO DOME (00:38 hari kerja, 23:49 akhir pekan) dan sekitar satu jam lebih awal di World Cup Stadium dan Jamsil; shuttle terakhir Inspire Arena ke Terminal 2 pukul 23:30."
+   ],
+   "keywords": [
+    "kapasitas arena konser seoul",
+    "kspo dome stasiun terdekat",
+    "kspo vs gocheok",
+    "stadion konser di seoul",
+    "kapasitas konser world cup stadium"
+   ],
+   "cover_alt": "Ilustrasi cat air malam musim dingin Seoul saat malam konser: arena berkubah bercahaya di atas kota dan kerumunan dengan light stick berjalan menuju kereta bawah tanah",
+   "figure_alt": "Grafik batang kapasitas konser arena Seoul: World Cup Stadium 66.000, Gocheok Sky Dome 17.000, KSPO DOME 15.000, Inspire Arena 15.000, Jamsil Indoor Stadium 11.000",
+   "figure_caption": "Kapasitas konser tiap arena dari tabel arena K-TripKit (dicek 8 Des 2026): World Cup Stadium ≈66.000, Gocheok ≈17.000, KSPO DOME ≈15.000, Inspire Arena ≈15.000, Jamsil Indoor Stadium ≈11.000 (tutup sejak 21 Sep 2026).",
+   "figure": {
+    "unit": "kursi",
+    "bars": [
+     {
+      "label": "World Cup",
+      "text": "66.000",
+      "value": 66000,
+      "note": "Jalur 6 · Exit 1",
+      "tone": "accent"
+     },
+     {
+      "label": "Gocheok",
+      "text": "17.000",
+      "value": 17000,
+      "note": "Jalur 1 · Exit 2"
+     },
+     {
+      "label": "KSPO DOME",
+      "text": "15.000",
+      "value": 15000,
+      "note": "Jalur 5·9 · Exit 3"
+     },
+     {
+      "label": "Inspire",
+      "text": "15.000",
+      "value": 15000,
+      "note": "AREX + shuttle"
+     },
+     {
+      "label": "Jamsil",
+      "text": "11.000",
+      "value": 11000,
+      "note": "tutup 21 Sep 2026"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Arena konser mana yang terbesar di Seoul?",
+     "Seoul World Cup Stadium, sekitar 66.000. Berikutnya Gocheok Sky Dome (≈17.000), KSPO DOME dan Inspire Arena (masing-masing ≈15.000), serta Jamsil Indoor Stadium (≈11.000) yang tutup sejak 21 September 2026."
+    ],
+    [
+     "Apa stasiun terdekat ke KSPO DOME?",
+     "Stasiun Olympic Park di Jalur 5 dan 9, Exit 3, sekitar 10 menit jalan kaki. Kereta terakhir pukul 00:38 hari kerja dan 23:49 Sabtu, Minggu, atau hari libur."
+    ],
+    [
+     "KSPO DOME atau Gocheok Sky Dome — mana lebih besar dan mana lebih cepat keluar?",
+     "Gocheok lebih besar (≈17.000 vs ≈15.000) dan Exit 2 Stasiun Guil hanya 3 menit jalan kaki, dibanding 10 menit dari Olympic Park Exit 3. Tapi kereta terakhir Gocheok tergantung arah (23:07–00:27 hari kerja) dan kereta ekspres tidak berhenti di Guil, sedangkan KSPO DOME dilayani dua jalur dengan kereta terakhir hari kerja lebih malam (00:38)."
+    ],
+    [
+     "Apakah ada arena konser Seoul yang sedang tutup?",
+     "Ya: Jamsil Indoor Stadium (≈11.000) tutup sejak 21 September 2026. Jamsil Students' Gymnasium adalah bangunan terpisah dan tetap buka — cek nama gedung di tiket Anda."
+    ],
+    [
+     "Seberapa lebih awal kereta terakhir di akhir pekan?",
+     "Kereta terakhir KSPO DOME 49 menit lebih awal (00:38 hari kerja, 23:49 Sabtu, Minggu, dan libur), dan kereta World Cup Stadium serta Jamsil juga sekitar satu jam lebih awal di akhir pekan."
+    ]
+   ],
+   "sources": [
+    [
+     "Seoul Facilities Corporation — akses dan lokasi Seoul World Cup Stadium",
+     "https://sisul.or.kr/open_content/worldcup/"
+    ],
+    [
+     "Seoul Facilities Corporation — pengumuman Jamsil Indoor Stadium",
+     "https://stadium.seoul.go.kr/reserve/jamsil/inside-stadium"
+    ],
+    [
+     "Seoul Metro — tarif, jadwal, dan kereta terakhir",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "KSPO DOME · kalender Olympic Park",
+     "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoList?mid=a20301010100"
+    ],
+    [
+     "Pemerintah Metropolitan Seoul — tarif taksi dan tambahan malam",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>Jawaban singkat: stadion menurut ukuran, lalu stasiunnya</h2>\n<p>Musim konser musim dingin Seoul berjalan di <strong>empat arena terbuka</strong> plus satu yang tutup sejak September: <strong>Seoul World Cup Stadium</strong> terbesar sekitar <strong>66.000</strong>, <strong>Gocheok Sky Dome</strong> sekitar <strong>17.000</strong>, <strong>KSPO DOME</strong> dan <strong>Inspire Arena</strong> masing-masing sekitar <strong>15.000</strong>, dan <strong>Jamsil Indoor Stadium</strong> sekitar <strong>11.000</strong> — tutup sejak <strong>21 September 2026</strong>.</p>\n<p>Jika konser di KSPO DOME, stasiun terdekat adalah <strong>Olympic Park (Jalur 5 dan 9), Exit 3</strong>, <strong>10 menit jalan kaki</strong>. Gocheok punya jalan kaki terpendek di kota: <strong>Guil (Jalur 1), Exit 2, 3 menit</strong>. World Cup Stadium <strong>Jalur 6, Exit 1, 10 menit</strong>.</p>\n<p>Kereta terakhir menentukan sisanya: KSPO DOME pukul <strong>00:38</strong> hari kerja tetapi <strong>23:49</strong> Sabtu, Minggu, atau hari libur. World Cup Stadium <strong>00:45 / 00:49</strong> dan <strong>23:49 / 23:57</strong>; Jamsil <strong>00:50 / 00:54</strong> dan <strong>23:50 / 23:54</strong>; Gocheok <strong>23:07–00:27</strong> dan <strong>23:10–00:19</strong>; shuttle terakhir Inspire ke Terminal 2 berangkat pukul <strong>23:30</strong>.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>Lima arena dalam satu tabel</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Arena konser Seoul — kapasitas, stasiun terdekat, jalan kaki, dan kereta terakhir (tabel arena dicek 8 Des 2026)</caption>\n<thead><tr><th scope='col'>Arena</th><th scope='col' class='num'>Kapasitas</th><th scope='col'>Stasiun · exit · jalan</th><th scope='col' class='num'>Terakhir hari kerja</th><th scope='col' class='num'>Terakhir Sab/Min/libur</th></tr></thead>\n<tbody>\n<tr><td>Seoul World Cup Stadium</td><td class='num'>≈66.000</td><td>Stn World Cup Stadium (Jalur 6), Exit 1 · 10 mnt</td><td class='num'>00:45 / 00:49</td><td class='num'>23:49 / 23:57</td></tr>\n<tr><td>Gocheok Sky Dome</td><td class='num'>≈17.000</td><td>Stn Guil (Jalur 1), Exit 2 · 3 mnt</td><td class='num'>23:07–00:27</td><td class='num'>23:10–00:19</td></tr>\n<tr><td>KSPO DOME</td><td class='num'>≈15.000</td><td>Stn Olympic Park (Jalur 5 &amp; 9), Exit 3 · 10 mnt</td><td class='num'>00:38</td><td class='num'>23:49</td></tr>\n<tr><td>Inspire Arena</td><td class='num'>≈15.000</td><td>Stn AREX Cargo Terminal → shuttle gratis (hari konser) · 0 mnt</td><td class='num'>shuttle 23:30</td><td class='num'>shuttle 23:30</td></tr>\n<tr><td>Jamsil Indoor Stadium <em>(tutup 21 Sep 2026)</em></td><td class='num'>≈11.000</td><td>Stn Jamsil (Jalur 2 &amp; 8), Exit 7 · 8 mnt</td><td class='num'>00:50 / 00:54</td><td class='num'>23:50 / 23:54</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Kapasitas, stasiun, exit, waktu jalan kaki, dan kereta terakhir dari tabel arena K-TripKit (dicek 8 Des 2026). Nilai akhir pekan berlaku Sabtu, Minggu, dan hari libur. Rentang Gocheok tergantung arah perjalanan; shuttle Inspire 23:30 hanya ke Terminal 2, tempat kereta bandara terakhir ke Seoul berangkat 23:32.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='kspo-vs-gocheok'>KSPO DOME vs Gocheok Sky Dome</h2>\n<p>Ini dua gedung yang paling sering dipakai tur K-pop, dan perbandingannya lebih dekat dari kesan angkanya: Gocheok lebih besar sekitar 2.000 kursi, KSPO DOME berada di dua jalur kereta bawah tanah.</p>\n<div class='table-wrap'><table class='data'>\n<caption>KSPO DOME dan Gocheok Sky Dome bersanding (tabel arena dicek 8 Des 2026)</caption>\n<thead><tr><th scope='col'>Butir</th><th scope='col'>KSPO DOME</th><th scope='col'>Gocheok Sky Dome</th></tr></thead>\n<tbody>\n<tr><td>Kapasitas</td><td>≈15.000</td><td>≈17.000</td></tr>\n<tr><td>Stasiun · exit · jalan</td><td>Stn Olympic Park (Jalur 5 &amp; 9), Exit 3 · 10 mnt</td><td>Stn Guil (Jalur 1), Exit 2 · 3 mnt</td></tr>\n<tr><td>Kereta terakhir hari kerja</td><td>00:38</td><td>23:07–00:27</td></tr>\n<tr><td>Kereta terakhir Sab/Min/libur</td><td>23:49</td><td>23:10–00:19</td></tr>\n<tr><td>Dari Myeongdong / Hongdae / Gangnam</td><td>50 / 50 / 40 mnt (2 / 1 / 1 transit)</td><td>45 / 35 / 45 mnt (1 transit)</td></tr>\n<tr><td>Loker</td><td>Stn Olympic Park dan Mongchontoseong; terbatas di arena</td><td>Stn Guil, Gaebong, dan Guro; loker dome sendiri tidak bisa diandalkan</td></tr>\n<tr><td>Setelah konser</td><td>Jalan ke Stn Olympic Park atau Bangi-dong — antrean taksi kacau setelah konser penuh</td><td>Jalan 15 mnt ke Gaebong lebih cepat daripada antre di Guil</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Rute adalah waktu tercepat dan jumlah transit dari tabel arena untuk tiap titik awal. Kereta terakhir Gocheok berbeda menurut arah dan kereta ekspres tidak berhenti di Stn Guil; kereta terakhir KSPO DOME adalah Jalur 5 ke Wangsimni dan 49 menit lebih awal di akhir pekan.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='station'>Bila stasiun yang menentukan: exit mana, berapa menit</h2>\n<p>Gocheok paling cepat dicapai dengan berjalan: <strong>3 menit</strong> dari Stn Guil Exit 2. Jamsil Indoor Stadium (saat masih buka) 8 menit dari Stn Jamsil Exit 7, sedangkan KSPO DOME dan World Cup Stadium masing-masing 10 menit dari exit-nya: Olympic Park Exit 3 dan World Cup Stadium Exit 1.</p>\n<p>Inspire Arena pengecualian: bagian terakhir adalah <strong>shuttle gratis</strong> dari Stasiun AREX Cargo Terminal pada hari konser, jadi jalan kakinya 0 menit tetapi keretanya adalah kereta bandara, bukan jalur subway Seoul. Di World Cup Stadium hanya ada <strong>Jalur 6</strong>, tanpa jalur alternatif di dekatnya pada malam hari; di KSPO DOME dua jalur bertemu di satu stasiun (Jalur 5 dan 9).</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last-trains'>Bila kereta terakhir yang menentukan: hari kerja vs akhir pekan</h2>\n<p>Kereta terakhir akhir pekan di Seoul berangkat 45–60 menit lebih awal daripada hari kerja, dan <strong>Sabtu, Minggu, serta hari libur</strong> memakai jadwal akhir pekan. Di KSPO DOME selisihnya <strong>49 menit</strong> (00:38 vs 23:49); di World Cup Stadium bergeser dari 00:45–00:49 ke 23:49–23:57, dan di Jamsil dari 00:50–00:54 ke 23:50–23:54.</p>\n<p>Gocheok berbeda karena dua arahnya punya kereta terakhir berbeda: rentang <strong>23:07–00:27</strong> hari kerja dan <strong>23:10–00:19</strong> akhir pekan. Lihat arah perjalanan Anda, bukan hanya angkanya. Di Inspire yang menentukan adalah <strong>shuttle 23:30</strong>, tiba di Terminal 2 dengan dua menit tersisa untuk kereta bandara ke Seoul pukul <strong>23:32</strong>.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='routes'>Dari Myeongdong, Hongdae, dan Gangnam</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Perkiraan waktu tempuh dan transit ke tiap arena dari tiga area hotel (tabel arena dicek 8 Des 2026)</caption>\n<thead><tr><th scope='col'>Arena</th><th scope='col'>Myeongdong</th><th scope='col'>Hongdae</th><th scope='col'>Gangnam</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME</td><td>50 mnt · 2 transit</td><td>50 mnt · 1 transit</td><td>40 mnt · 1 transit</td></tr>\n<tr><td>Gocheok Sky Dome</td><td>45 mnt · 1 transit</td><td>35 mnt · 1 transit</td><td>45 mnt · 1 transit</td></tr>\n<tr><td>Inspire Arena</td><td>90 mnt · 1 transit</td><td>55 mnt · 1 transit</td><td>90 mnt · 1 transit</td></tr>\n<tr><td>Jamsil Indoor Stadium (tutup)</td><td>40 mnt · 1 transit</td><td>50 mnt · tanpa transit</td><td>15 mnt · tanpa transit</td></tr>\n<tr><td>World Cup Stadium</td><td>30 mnt · 1 transit</td><td>25 mnt · 1 transit</td><td>50 mnt · 1 transit</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Waktu adalah perkiraan tabel arena dan sudah termasuk jalan kaki dari stasiun ke arena. Cadangan taksi bila ketinggalan kereta terakhir: World Cup Stadium ke Hongdae sekitar ₩10.000 dan 15 menit, Inspire Arena ke Seoul sekitar ₩70.000–90.000 dan 60–80 menit.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='closed'>Yang tutup: Jamsil Indoor Stadium</h2>\n<p><strong>Jamsil Indoor Stadium</strong> tutup sejak <strong>21 September 2026</strong> (pengumuman Seoul Facilities Corporation). Jangan tertukar dengan <strong>Jamsil Students' Gymnasium</strong>, bangunan terpisah yang tetap buka dan punya kalender konser sendiri — daftar musim gugur dan dingin memuat acara di sana.</p>\n<p>Sebelum memesan hotel mengikuti arena, baca lagi nama gedung di tiket: konser \"Jamsil\" bisa berarti gedung mahasiswa (buka) di Kompleks Olahraga Songpa-gu, bukan stadion tertutup yang tutup itu seperti yang masih ditulis panduan lama.</p>\n</section>"
+  },
+  "ja": {
+   "short": "ソウルの公演会場：6.6万〜1.1万席、最寄り駅、終電",
+   "kicker": "K-TripKitブログ · K-POP・公演",
+   "h1": "ソウルの公演会場5つを比べる：収容人数・最寄り駅・終電",
+   "title": "ソウルの公演会場：KSPO DOME vs 高尺、収容人数と最寄り駅",
+   "headline": "あなたの公演会場はどれ？5つの会場を規模と駅で比較",
+   "lead": "ソウルの冬の公演は、開いている4会場と閉館した1会場で回ります。ソウルワールドカップ競技場が約66,000人で最大、高尺スカイドーム約17,000人、KSPO DOMEとインスパイア・アリーナ各約15,000人、蚕室室内体育館は約11,000人で2026年9月21日から閉館中です。会場ごとの最寄り駅、徒歩時間、終電をまとめます。",
+   "description": "ソウルの公演会場を収容人数と最寄り駅で比較。KSPO DOME 15,000人はオリンピック公園3番出口、高尺 17,000人はクイル2番出口、ワールドカップ競技場 66,000人、終電付き（2026年12月22日確認）。",
+   "summary": [
+    "最大の公演会場はソウルワールドカップ競技場で約66,000人、次いで高尺スカイドーム（≈17,000人）、KSPO DOMEとインスパイア・アリーナ（各≈15,000人）。蚕室室内体育館（≈11,000人）は2026年9月21日から閉館中です。",
+    "最寄り駅は高尺がクイル駅（1号線）2番出口から徒歩3分で最も近く、KSPO DOMEはオリンピック公園駅（5・9号線）3番出口から徒歩10分、ワールドカップ競技場は6号線1番出口から徒歩10分です。",
+    "終電は週末・祝日にKSPO DOMEで約49分早まり（平日00:38、週末23:49）、ワールドカップ競技場と蚕室も約1時間早まります。インスパイア・アリーナの第2ターミナル行き最終シャトルは23:30です。"
+   ],
+   "keywords": [
+    "ソウル 公演会場 収容人数",
+    "KSPO DOME 最寄り駅",
+    "KSPO DOME 高尺 比較",
+    "ソウル コンサート スタジアム",
+    "ワールドカップ競技場 コンサート 収容"
+   ],
+   "cover_alt": "ソウルの冬の公演の夜を描いた温かい水彩画：街の上に光るドーム型アリーナと、ペンライトを持って地下鉄へ歩く人々",
+   "figure_alt": "ソウルの公演会場の収容人数の棒グラフ：ワールドカップ競技場66,000、高尺スカイドーム17,000、KSPO DOME 15,000、インスパイア・アリーナ15,000、蚕室室内体育館11,000",
+   "figure_caption": "K-TripKit会場表（2026年12月8日確認）の会場別収容人数：ワールドカップ競技場≈66,000、高尺≈17,000、KSPO DOME≈15,000、インスパイア・アリーナ≈15,000、蚕室室内体育館≈11,000（2026年9月21日から閉館）。",
+   "figure": {
+    "unit": "席",
+    "bars": [
+     {
+      "label": "W杯競技場",
+      "text": "66,000",
+      "value": 66000,
+      "note": "6号線・1番出口",
+      "tone": "accent"
+     },
+     {
+      "label": "高尺",
+      "text": "17,000",
+      "value": 17000,
+      "note": "1号線・2番出口"
+     },
+     {
+      "label": "KSPO DOME",
+      "text": "15,000",
+      "value": 15000,
+      "note": "5・9号線・3番出口"
+     },
+     {
+      "label": "インスパイア",
+      "text": "15,000",
+      "value": 15000,
+      "note": "AREX＋シャトル"
+     },
+     {
+      "label": "蚕室",
+      "text": "11,000",
+      "value": 11000,
+      "note": "2026-09-21閉館"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "ソウルで一番大きい公演会場は？",
+     "ソウルワールドカップ競技場で約66,000人です。次に高尺スカイドーム（≈17,000人）、KSPO DOMEとインスパイア・アリーナ（各≈15,000人）、蚕室室内体育館（≈11,000人、2026年9月21日から閉館）が続きます。"
+    ],
+    [
+     "KSPO DOMEの最寄り駅は？",
+     "5号線・9号線のオリンピック公園駅3番出口で、徒歩約10分です。終電は平日00:38、土日・祝日は23:49です。"
+    ],
+    [
+     "KSPO DOMEと高尺スカイドーム、大きいのはどちら？帰りやすいのは？",
+     "高尺が大きく（≈17,000人対≈15,000人）、クイル駅2番出口から徒歩3分でオリンピック公園3番出口の10分より近いです。ただし高尺の終電は方向で変わり（平日23:07–00:27）、急行はクイル駅を通過します。KSPO DOMEは2路線が乗り入れ、平日の終電も00:38と遅めです。"
+    ],
+    [
+     "今閉館しているソウルの公演会場はありますか？",
+     "はい。蚕室室内体育館（≈11,000人）が2026年9月21日から閉館中です。蚕室学生体育館は別の建物で営業しているので、チケットの会場名を確認してください。"
+    ],
+    [
+     "週末は終電がどのくらい早まりますか？",
+     "KSPO DOMEは49分早まり（平日00:38、土日・祝日23:49）、ワールドカップ競技場と蚕室も週末は約1時間早まります。"
+    ]
+   ],
+   "sources": [
+    [
+     "ソウル施設公団 — ソウルワールドカップ競技場のアクセス・所在地",
+     "https://sisul.or.kr/open_content/worldcup/"
+    ],
+    [
+     "ソウル施設公団 — 蚕室室内体育館の休館案内",
+     "https://stadium.seoul.go.kr/reserve/jamsil/inside-stadium"
+    ],
+    [
+     "ソウル交通公社 — 運賃・時刻表・終電",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "KSPO DOME · オリンピック公園カレンダー",
+     "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoList?mid=a20301010100"
+    ],
+    [
+     "ソウル特別市 — タクシー運賃・深夜割増",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論：まず規模、次に駅で会場を選ぶ</h2>\n<p>ソウルの冬の公演は<strong>開いている4会場</strong>と、9月から閉館した1会場で回ります。<strong>ソウルワールドカップ競技場</strong>が約<strong>66,000人</strong>で最大、<strong>高尺スカイドーム</strong>が約<strong>17,000人</strong>、<strong>KSPO DOME</strong>と<strong>インスパイア・アリーナ</strong>が各約<strong>15,000人</strong>、<strong>蚕室室内体育館</strong>が約<strong>11,000人</strong>で<strong>2026年9月21日</strong>から閉館中です。</p>\n<p>KSPO DOMEなら最寄り駅は<strong>オリンピック公園駅（5・9号線）3番出口</strong>、<strong>徒歩10分</strong>。高尺はソウルで最も近く、<strong>クイル駅（1号線）2番出口から3分</strong>です。ワールドカップ競技場は<strong>6号線1番出口から10分</strong>。</p>\n<p>残りは終電で決まります。KSPO DOMEは平日<strong>00:38</strong>、土日・祝日は<strong>23:49</strong>。ワールドカップ競技場は<strong>00:45 / 00:49</strong>と<strong>23:49 / 23:57</strong>、蚕室は<strong>00:50 / 00:54</strong>と<strong>23:50 / 23:54</strong>、高尺は<strong>23:07–00:27</strong>と<strong>23:10–00:19</strong>、インスパイアの第2ターミナル行き最終シャトルは<strong>23:30</strong>です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>5会場を1つの表に</h2>\n<div class='table-wrap'><table class='data'>\n<caption>ソウルの公演会場 — 収容人数・最寄り駅・徒歩・終電（会場表は2026年12月8日確認）</caption>\n<thead><tr><th scope='col'>会場</th><th scope='col' class='num'>収容人数</th><th scope='col'>最寄り駅・出口・徒歩</th><th scope='col' class='num'>平日終電</th><th scope='col' class='num'>土日・祝日終電</th></tr></thead>\n<tbody>\n<tr><td>ソウルワールドカップ競技場</td><td class='num'>≈66,000</td><td>ワールドカップ競技場駅（6号線）1番出口・10分</td><td class='num'>00:45 / 00:49</td><td class='num'>23:49 / 23:57</td></tr>\n<tr><td>高尺スカイドーム</td><td class='num'>≈17,000</td><td>クイル駅（1号線）2番出口・3分</td><td class='num'>23:07–00:27</td><td class='num'>23:10–00:19</td></tr>\n<tr><td>KSPO DOME</td><td class='num'>≈15,000</td><td>オリンピック公園駅（5・9号線）3番出口・10分</td><td class='num'>00:38</td><td class='num'>23:49</td></tr>\n<tr><td>インスパイア・アリーナ</td><td class='num'>≈15,000</td><td>AREX貨物ターミナル駅→無料シャトル（公演日）・0分</td><td class='num'>シャトル23:30</td><td class='num'>シャトル23:30</td></tr>\n<tr><td>蚕室室内体育館 <em>（2026-09-21閉館）</em></td><td class='num'>≈11,000</td><td>蚕室駅（2・8号線）7番出口・8分</td><td class='num'>00:50 / 00:54</td><td class='num'>23:50 / 23:54</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>収容人数・駅・出口・徒歩・終電はK-TripKit会場表（2026年12月8日確認）の値です。週末の値は土曜・日曜・祝日に適用されます。高尺の範囲は進行方向で変わります。インスパイアの23:30シャトルは第2ターミナル行きのみで、ソウル行き空港鉄道の最終は23:32です。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='kspo-vs-gocheok'>KSPO DOME vs 高尺スカイドーム</h2>\n<p>K-POPツアーが最もよく使う2会場で、数字の印象より接戦です。高尺が約2,000席大きく、KSPO DOMEは地下鉄2路線が乗り入れています。</p>\n<div class='table-wrap'><table class='data'>\n<caption>KSPO DOMEと高尺スカイドームの比較（会場表は2026年12月8日確認）</caption>\n<thead><tr><th scope='col'>項目</th><th scope='col'>KSPO DOME</th><th scope='col'>高尺スカイドーム</th></tr></thead>\n<tbody>\n<tr><td>収容人数</td><td>≈15,000</td><td>≈17,000</td></tr>\n<tr><td>駅・出口・徒歩</td><td>オリンピック公園駅（5・9号線）3番出口・10分</td><td>クイル駅（1号線）2番出口・3分</td></tr>\n<tr><td>平日終電</td><td>00:38</td><td>23:07–00:27</td></tr>\n<tr><td>土日・祝日終電</td><td>23:49</td><td>23:10–00:19</td></tr>\n<tr><td>明洞 / 弘大 / 江南から</td><td>50 / 50 / 40分（乗換2 / 1 / 1回）</td><td>45 / 35 / 45分（乗換1回）</td></tr>\n<tr><td>ロッカー</td><td>オリンピック公園駅・モンチョントソン駅。会場内は少ない</td><td>クイル・ケボン・クロ駅。ドーム内のロッカーは当てにならない</td></tr>\n<tr><td>公演後</td><td>オリンピック公園駅かバンイ洞まで歩く。満員公演後のタクシー乗り場は混雑</td><td>クイルの行列よりケボン駅まで徒歩15分が速いことがある</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>ルートは各起点からの会場表の最短時間と乗換回数です。高尺の終電は方向で異なり、急行はクイル駅を通過します。KSPO DOMEの終電は5号線の往十里方面で、週末は49分早くなります。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='station'>駅で決めるなら：どの出口、徒歩何分</h2>\n<p>駅から一番早く着くのは高尺で、<strong>クイル駅2番出口から3分</strong>です。蚕室室内体育館（開館時）は蚕室駅7番出口から8分、KSPO DOMEとワールドカップ競技場はそれぞれの出口から10分（オリンピック公園3番出口、ワールドカップ競技場1番出口）です。</p>\n<p>インスパイア・アリーナだけは例外で、最後の一区間は公演日の<strong>無料シャトル</strong>（AREX貨物ターミナル駅発）です。徒歩0分ですが、乗るのはソウル地下鉄ではなく空港鉄道です。ワールドカップ競技場は<strong>6号線のみ</strong>で夜の代替路線が近くになく、KSPO DOMEは1駅に2路線（5・9号線）が乗り入れています。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last-trains'>終電で決めるなら：平日と週末</h2>\n<p>ソウルの週末終電は平日より45〜60分早く、<strong>土曜・日曜・祝日</strong>はすべて週末ダイヤです。KSPO DOMEの差は<strong>49分</strong>（00:38対23:49）、ワールドカップ競技場は00:45–00:49から23:49–23:57へ、蚕室は00:50–00:54から23:50–23:54へ移ります。</p>\n<p>高尺は上り下りで終電が違うため、平日<strong>23:07–00:27</strong>、週末<strong>23:10–00:19</strong>という幅で示されます。数字だけでなく進行方向を確認してください。インスパイアで効くのは<strong>23:30のシャトル</strong>で、第2ターミナルに着くと<strong>23:32</strong>のソウル行き空港鉄道に2分で間に合います。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='routes'>明洞・弘大・江南から</h2>\n<div class='table-wrap'><table class='data'>\n<caption>3つの宿泊エリアから各会場への所要時間と乗換回数（会場表、2026年12月8日確認）</caption>\n<thead><tr><th scope='col'>会場</th><th scope='col'>明洞</th><th scope='col'>弘大</th><th scope='col'>江南</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME</td><td>50分・乗換2回</td><td>50分・乗換1回</td><td>40分・乗換1回</td></tr>\n<tr><td>高尺スカイドーム</td><td>45分・乗換1回</td><td>35分・乗換1回</td><td>45分・乗換1回</td></tr>\n<tr><td>インスパイア・アリーナ</td><td>90分・乗換1回</td><td>55分・乗換1回</td><td>90分・乗換1回</td></tr>\n<tr><td>蚕室室内体育館（閉館）</td><td>40分・乗換1回</td><td>50分・乗換なし</td><td>15分・乗換なし</td></tr>\n<tr><td>ワールドカップ競技場</td><td>30分・乗換1回</td><td>25分・乗換1回</td><td>50分・乗換1回</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>時間は会場表の目安で、駅から会場までの徒歩を含みます。終電を逃したときのタクシー：ワールドカップ競技場から弘大は約10,000ウォン・15分、インスパイア・アリーナからソウルは約70,000〜90,000ウォン・60〜80分です。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='closed'>閉館している会場：蚕室室内体育館</h2>\n<p><strong>蚕室室内体育館</strong>は<strong>2026年9月21日</strong>から閉館しています（ソウル施設公団の案内）。<strong>蚕室学生体育館</strong>は別の建物で営業中、独自の公演カレンダーがあります。秋・冬の一覧にも蚕室学生体育館での公演が載っています。</p>\n<p>会場に合わせてホテルを取る前に、チケットの会場名をもう一度確認してください。「蚕室」の公演は、古い案内が書く閉館した室内体育館ではなく、松坡区スポーツ複合団地内の開いている学生体育館のことがあります。</p>\n</section>"
+  },
+  "zh-tw": {
+   "short": "首爾演唱會場館：6.6萬到1.1萬人、最近車站、末班車",
+   "kicker": "K-TripKit 部落格 · K-POP·演出",
+   "h1": "首爾五座演唱會場館比較：容量、最近車站與末班車",
+   "title": "首爾演唱會場館：KSPO DOME 對高尺，容量與最近車站",
+   "headline": "你的演唱會在哪個場館？五座場館的規模與車站比較",
+   "lead": "首爾的冬季演出由四座開放場館與一座已休館的場館組成。首爾世界盃競技場最大，約66,000人；高尺天空巨蛋約17,000人；KSPO DOME與Inspire Arena各約15,000人；蠶室室內體育館約11,000人，自2026年9月21日起休館。本文整理每座場館的最近車站、步行時間與末班車。",
+   "description": "首爾演唱會場館依容量與最近車站比較：KSPO DOME 15,000人（奧林匹克公園3號出口）、高尺17,000人（九一2號出口）、世界盃競技場66,000人，附末班車。2026-12-22確認。",
+   "summary": [
+    "首爾世界盃競技場是最大的演唱會場館，約66,000人；其次為高尺天空巨蛋（≈17,000人）、KSPO DOME與Inspire Arena（各≈15,000人）；蠶室室內體育館（≈11,000人）自2026年9月21日起休館。",
+    "最近車站以高尺的九一站（1號線）2號出口最近，步行3分鐘；KSPO DOME是奧林匹克公園站（5、9號線）3號出口步行10分鐘，世界盃競技場是6號線1號出口步行10分鐘。",
+    "末班車在週末與國定假日提早約49分鐘（KSPO DOME平日00:38、週末23:49），世界盃競技場與蠶室也提早約一小時；Inspire Arena往第2航廈的末班接駁車是23:30。"
+   ],
+   "keywords": [
+    "首爾演唱會場館 容量",
+    "KSPO DOME 最近車站",
+    "KSPO DOME 高尺 比較",
+    "首爾 演唱會 體育場",
+    "世界盃競技場 演唱會 容量"
+   ],
+   "cover_alt": "首爾冬夜演唱會的暖色水彩畫：城市上方發光的圓頂場館，以及拿著手燈走向地鐵的人群",
+   "figure_alt": "首爾演唱會場館容量長條圖：世界盃競技場66,000、高尺天空巨蛋17,000、KSPO DOME 15,000、Inspire Arena 15,000、蠶室室內體育館11,000",
+   "figure_caption": "K-TripKit 場館表的各場館演唱會容量（2026-12-08 確認）：世界盃競技場≈66,000、高尺≈17,000、KSPO DOME≈15,000、Inspire Arena≈15,000、蠶室室內體育館≈11,000（2026-09-21 起休館）。",
+   "figure": {
+    "unit": "席",
+    "bars": [
+     {
+      "label": "世界盃競技場",
+      "text": "66,000",
+      "value": 66000,
+      "note": "6號線 · 1號出口",
+      "tone": "accent"
+     },
+     {
+      "label": "高尺",
+      "text": "17,000",
+      "value": 17000,
+      "note": "1號線 · 2號出口"
+     },
+     {
+      "label": "KSPO DOME",
+      "text": "15,000",
+      "value": 15000,
+      "note": "5·9號線 · 3號出口"
+     },
+     {
+      "label": "Inspire",
+      "text": "15,000",
+      "value": 15000,
+      "note": "AREX＋接駁車"
+     },
+     {
+      "label": "蠶室",
+      "text": "11,000",
+      "value": 11000,
+      "note": "2026-09-21休館"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "首爾最大的演唱會場館是哪一座？",
+     "首爾世界盃競技場，約66,000人。其次是高尺天空巨蛋（≈17,000人）、KSPO DOME與Inspire Arena（各≈15,000人），以及自2026年9月21日起休館的蠶室室內體育館（≈11,000人）。"
+    ],
+    [
+     "KSPO DOME 的最近車站是？",
+     "5號線與9號線的奧林匹克公園站，3號出口，步行約10分鐘。末班車平日00:38，週六、週日及國定假日23:49。"
+    ],
+    [
+     "KSPO DOME 與高尺天空巨蛋，哪個大、哪個好離開？",
+     "高尺較大（≈17,000人對≈15,000人），九一站2號出口步行3分鐘，比奧林匹克公園3號出口的10分鐘近。但高尺的末班車依方向不同（平日23:07–00:27），且急行列車不停九一站；KSPO DOME有兩條地鐵線，平日末班車也較晚（00:38）。"
+    ],
+    [
+     "現在有休館的首爾演唱會場館嗎？",
+     "有：蠶室室內體育館（≈11,000人）自2026年9月21日起休館。蠶室學生體育館是另一棟建築，仍在營運，請確認門票上的場館名稱。"
+    ],
+    [
+     "週末末班車提早多少？",
+     "KSPO DOME 提早49分鐘（平日00:38、週六日及國定假日23:49），世界盃競技場與蠶室在週末也提早約一小時。"
+    ]
+   ],
+   "sources": [
+    [
+     "首爾設施公團 — 首爾世界盃競技場交通與位置",
+     "https://sisul.or.kr/open_content/worldcup/"
+    ],
+    [
+     "首爾設施公團 — 蠶室室內體育館休館公告",
+     "https://stadium.seoul.go.kr/reserve/jamsil/inside-stadium"
+    ],
+    [
+     "首爾交通公社 — 票價、時刻表與末班車",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "KSPO DOME · 奧林匹克公園行事曆",
+     "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoList?mid=a20301010100"
+    ],
+    [
+     "首爾特別市 — 計程車費與夜間加成",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論：先看規模，再看車站</h2>\n<p>首爾的冬季演出由<strong>四座開放場館</strong>與一座九月起休館的場館組成：<strong>首爾世界盃競技場</strong>最大，約<strong>66,000</strong>人；<strong>高尺天空巨蛋</strong>約<strong>17,000</strong>人；<strong>KSPO DOME</strong>與<strong>Inspire Arena</strong>各約<strong>15,000</strong>人；<strong>蠶室室內體育館</strong>約<strong>11,000</strong>人，自<strong>2026年9月21日</strong>起休館。</p>\n<p>若演出在KSPO DOME，最近車站是<strong>奧林匹克公園站（5、9號線）3號出口</strong>，<strong>步行10分鐘</strong>。高尺是首爾步行最短的場館：<strong>九一站（1號線）2號出口，3分鐘</strong>。世界盃競技場是<strong>6號線1號出口，10分鐘</strong>。</p>\n<p>其餘由末班車決定：KSPO DOME平日<strong>00:38</strong>、週六日及國定假日<strong>23:49</strong>。世界盃競技場<strong>00:45 / 00:49</strong>與<strong>23:49 / 23:57</strong>；蠶室<strong>00:50 / 00:54</strong>與<strong>23:50 / 23:54</strong>；高尺<strong>23:07–00:27</strong>與<strong>23:10–00:19</strong>；Inspire往第2航廈的末班接駁車為<strong>23:30</strong>。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>五座場館一表看懂</h2>\n<div class='table-wrap'><table class='data'>\n<caption>首爾演唱會場館 — 容量、最近車站、步行與末班車（場館表 2026-12-08 確認）</caption>\n<thead><tr><th scope='col'>場館</th><th scope='col' class='num'>容量</th><th scope='col'>最近車站 · 出口 · 步行</th><th scope='col' class='num'>平日末班</th><th scope='col' class='num'>週六日/假日末班</th></tr></thead>\n<tbody>\n<tr><td>首爾世界盃競技場</td><td class='num'>≈66,000</td><td>世界盃競技場站（6號線）1號出口 · 10分</td><td class='num'>00:45 / 00:49</td><td class='num'>23:49 / 23:57</td></tr>\n<tr><td>高尺天空巨蛋</td><td class='num'>≈17,000</td><td>九一站（1號線）2號出口 · 3分</td><td class='num'>23:07–00:27</td><td class='num'>23:10–00:19</td></tr>\n<tr><td>KSPO DOME</td><td class='num'>≈15,000</td><td>奧林匹克公園站（5、9號線）3號出口 · 10分</td><td class='num'>00:38</td><td class='num'>23:49</td></tr>\n<tr><td>Inspire Arena</td><td class='num'>≈15,000</td><td>AREX貨運航廈站 → 免費接駁車（演出日） · 0分</td><td class='num'>接駁車23:30</td><td class='num'>接駁車23:30</td></tr>\n<tr><td>蠶室室內體育館 <em>（2026-09-21休館）</em></td><td class='num'>≈11,000</td><td>蠶室站（2、8號線）7號出口 · 8分</td><td class='num'>00:50 / 00:54</td><td class='num'>23:50 / 23:54</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>容量、車站、出口、步行與末班車來自 K-TripKit 場館表（2026-12-08 確認）。週末數值適用於週六、週日與國定假日。高尺的範圍依行進方向不同；Inspire的23:30接駁車只到第2航廈，往首爾的機場鐵路末班為23:32。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='kspo-vs-gocheok'>KSPO DOME 對高尺天空巨蛋</h2>\n<p>這是K-POP巡演最常用的兩座場館，比較起來比數字印象更接近：高尺多約2,000席，KSPO DOME有兩條地鐵線。</p>\n<div class='table-wrap'><table class='data'>\n<caption>KSPO DOME 與高尺天空巨蛋對照（場館表 2026-12-08 確認）</caption>\n<thead><tr><th scope='col'>項目</th><th scope='col'>KSPO DOME</th><th scope='col'>高尺天空巨蛋</th></tr></thead>\n<tbody>\n<tr><td>容量</td><td>≈15,000</td><td>≈17,000</td></tr>\n<tr><td>車站 · 出口 · 步行</td><td>奧林匹克公園站（5、9號線）3號出口 · 10分</td><td>九一站（1號線）2號出口 · 3分</td></tr>\n<tr><td>平日末班車</td><td>00:38</td><td>23:07–00:27</td></tr>\n<tr><td>週六日/假日末班車</td><td>23:49</td><td>23:10–00:19</td></tr>\n<tr><td>從明洞 / 弘大 / 江南</td><td>50 / 50 / 40分（轉乘2 / 1 / 1次）</td><td>45 / 35 / 45分（轉乘1次）</td></tr>\n<tr><td>置物櫃</td><td>奧林匹克公園站與夢村土城站；場館內有限</td><td>九一、開峰、九老站；巨蛋自己的置物櫃不可靠</td></tr>\n<tr><td>演出後</td><td>走到奧林匹克公園站或芳荑洞——滿場後計程車站很亂</td><td>與其在九一站排隊，不如步行15分鐘到開峰站</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>路線為場館表自各起點的最快時間與轉乘次數。高尺末班車依方向不同，急行列車不停九一站；KSPO DOME末班車為5號線往往十里方向，週末提早49分鐘。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='station'>若由車站決定：哪個出口、幾分鐘</h2>\n<p>最從車站步行到的場館是高尺：<strong>九一站2號出口3分鐘</strong>。蠶室室內體育館（開放時）為蠶室站7號出口8分鐘；KSPO DOME與世界盃競技場各從出口步行10分鐘（奧林匹克公園3號出口、世界盃競技場1號出口）。</p>\n<p>Inspire Arena是例外：最後一段是演出日的<strong>免費接駁車</strong>（AREX貨運航廈站出發），步行0分鐘，但搭的是機場鐵路而非首爾地鐵。世界盃競技場只有<strong>6號線</strong>，夜間附近沒有替代路線；KSPO DOME則是一個車站交會兩條線（5、9號線）。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last-trains'>若由末班車決定：平日對週末</h2>\n<p>首爾週末末班車比平日早45–60分鐘，<strong>週六、週日與國定假日</strong>全用週末時刻表。KSPO DOME相差<strong>49分鐘</strong>（00:38對23:49）；世界盃競技場由00:45–00:49提前到23:49–23:57，蠶室由00:50–00:54提前到23:50–23:54。</p>\n<p>高尺因為兩個方向末班車不同，以範圍呈現：平日<strong>23:07–00:27</strong>、週末<strong>23:10–00:19</strong>。看你的行進方向，不只看數字。Inspire要盯的是<strong>23:30接駁車</strong>，抵達第2航廈時離<strong>23:32</strong>往首爾的機場鐵路還有兩分鐘。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='routes'>從明洞、弘大、江南出發</h2>\n<div class='table-wrap'><table class='data'>\n<caption>從三個住宿區到各場館的預估時間與轉乘（場館表 2026-12-08 確認）</caption>\n<thead><tr><th scope='col'>場館</th><th scope='col'>明洞</th><th scope='col'>弘大</th><th scope='col'>江南</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME</td><td>50分 · 轉乘2次</td><td>50分 · 轉乘1次</td><td>40分 · 轉乘1次</td></tr>\n<tr><td>高尺天空巨蛋</td><td>45分 · 轉乘1次</td><td>35分 · 轉乘1次</td><td>45分 · 轉乘1次</td></tr>\n<tr><td>Inspire Arena</td><td>90分 · 轉乘1次</td><td>55分 · 轉乘1次</td><td>90分 · 轉乘1次</td></tr>\n<tr><td>蠶室室內體育館（休館）</td><td>40分 · 轉乘1次</td><td>50分 · 不轉乘</td><td>15分 · 不轉乘</td></tr>\n<tr><td>世界盃競技場</td><td>30分 · 轉乘1次</td><td>25分 · 轉乘1次</td><td>50分 · 轉乘1次</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>時間為場館表的估算，包含車站到場館的步行。錯過末班車的計程車備案：世界盃競技場到弘大約 ₩10,000、15分鐘；Inspire Arena到首爾約 ₩70,000–90,000、60–80分鐘。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='closed'>休館的那一座：蠶室室內體育館</h2>\n<p><strong>蠶室室內體育館</strong>自<strong>2026年9月21日</strong>起休館（首爾設施公團公告）。請不要與<strong>蠶室學生體育館</strong>混淆，那是另一棟仍在營運、有自己演出行事曆的建築，秋冬名單也有在那裡舉行的演出。</p>\n<p>照場館訂飯店前，請再把門票上的場館名稱讀一次：「蠶室」的演出可能是松坡區運動複合園區內營業中的學生體育館，而不是舊指南仍在描述的已休館室內體育館。</p>\n</section>"
+  },
+  "zh-cn": {
+   "short": "首尔演唱会场馆：6.6万到1.1万人、最近车站、末班车",
+   "kicker": "K-TripKit 博客 · K-POP·演出",
+   "h1": "首尔五座演唱会场馆比较：容量、最近车站与末班车",
+   "title": "首尔演唱会场馆：KSPO DOME 对高尺，容量与最近车站",
+   "headline": "你的演唱会在哪个场馆？五座场馆的规模与车站比较",
+   "lead": "首尔的冬季演出由四座开放场馆与一座已闭馆的场馆组成。首尔世界杯竞技场最大，约66,000人；高尺天空巨蛋约17,000人；KSPO DOME与Inspire Arena各约15,000人；蚕室室内体育馆约11,000人，自2026年9月21日起闭馆。本文整理每座场馆的最近车站、步行时间与末班车。",
+   "description": "首尔演唱会场馆按容量与最近车站比较：KSPO DOME 15,000人（奥林匹克公园3号出口）、高尺17,000人（九一2号出口）、世界杯竞技场66,000人，附末班车。2026-12-22确认。",
+   "summary": [
+    "首尔世界杯竞技场是最大的演唱会场馆，约66,000人；其次为高尺天空巨蛋（≈17,000人）、KSPO DOME与Inspire Arena（各≈15,000人）；蚕室室内体育馆（≈11,000人）自2026年9月21日起闭馆。",
+    "最近车站以高尺的九一站（1号线）2号出口最近，步行3分钟；KSPO DOME是奥林匹克公园站（5、9号线）3号出口步行10分钟，世界杯竞技场是6号线1号出口步行10分钟。",
+    "末班车在周末与法定节假日提前约49分钟（KSPO DOME平日00:38、周末23:49），世界杯竞技场与蚕室也提前约一小时；Inspire Arena往第2航站楼的末班接驳车是23:30。"
+   ],
+   "keywords": [
+    "首尔演唱会场馆 容量",
+    "KSPO DOME 最近车站",
+    "KSPO DOME 高尺 比较",
+    "首尔 演唱会 体育场",
+    "世界杯竞技场 演唱会 容量"
+   ],
+   "cover_alt": "首尔冬夜演唱会的暖色水彩画：城市上方发光的圆顶场馆，以及拿着应援棒走向地铁的人群",
+   "figure_alt": "首尔演唱会场馆容量柱状图：世界杯竞技场66,000、高尺天空巨蛋17,000、KSPO DOME 15,000、Inspire Arena 15,000、蚕室室内体育馆11,000",
+   "figure_caption": "K-TripKit 场馆表的各场馆演唱会容量（2026-12-08 确认）：世界杯竞技场≈66,000、高尺≈17,000、KSPO DOME≈15,000、Inspire Arena≈15,000、蚕室室内体育馆≈11,000（2026-09-21 起闭馆）。",
+   "figure": {
+    "unit": "席",
+    "bars": [
+     {
+      "label": "世界杯竞技场",
+      "text": "66,000",
+      "value": 66000,
+      "note": "6号线 · 1号出口",
+      "tone": "accent"
+     },
+     {
+      "label": "高尺",
+      "text": "17,000",
+      "value": 17000,
+      "note": "1号线 · 2号出口"
+     },
+     {
+      "label": "KSPO DOME",
+      "text": "15,000",
+      "value": 15000,
+      "note": "5·9号线 · 3号出口"
+     },
+     {
+      "label": "Inspire",
+      "text": "15,000",
+      "value": 15000,
+      "note": "AREX＋接驳车"
+     },
+     {
+      "label": "蚕室",
+      "text": "11,000",
+      "value": 11000,
+      "note": "2026-09-21闭馆"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "首尔最大的演唱会场馆是哪一座？",
+     "首尔世界杯竞技场，约66,000人。其次是高尺天空巨蛋（≈17,000人）、KSPO DOME与Inspire Arena（各≈15,000人），以及自2026年9月21日起闭馆的蚕室室内体育馆（≈11,000人）。"
+    ],
+    [
+     "KSPO DOME 的最近车站是？",
+     "5号线与9号线的奥林匹克公园站，3号出口，步行约10分钟。末班车平日00:38，周六、周日及法定节假日23:49。"
+    ],
+    [
+     "KSPO DOME 与高尺天空巨蛋，哪个大、哪个好离开？",
+     "高尺较大（≈17,000人对≈15,000人），九一站2号出口步行3分钟，比奥林匹克公园3号出口的10分钟近。但高尺的末班车依方向不同（平日23:07–00:27），且急行列车不停九一站；KSPO DOME有两条地铁线，平日末班车也较晚（00:38）。"
+    ],
+    [
+     "现在有闭馆的首尔演唱会场馆吗？",
+     "有：蚕室室内体育馆（≈11,000人）自2026年9月21日起闭馆。蚕室学生体育馆是另一栋建筑，仍在运营，请确认门票上的场馆名称。"
+    ],
+    [
+     "周末末班车提前多少？",
+     "KSPO DOME 提前49分钟（平日00:38、周六日及法定节假日23:49），世界杯竞技场与蚕室在周末也提前约一小时。"
+    ]
+   ],
+   "sources": [
+    [
+     "首尔设施公团 — 首尔世界杯竞技场交通与位置",
+     "https://sisul.or.kr/open_content/worldcup/"
+    ],
+    [
+     "首尔设施公团 — 蚕室室内体育馆闭馆公告",
+     "https://stadium.seoul.go.kr/reserve/jamsil/inside-stadium"
+    ],
+    [
+     "首尔交通公社 — 票价、时刻表与末班车",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "KSPO DOME · 奥林匹克公园日程",
+     "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoList?mid=a20301010100"
+    ],
+    [
+     "首尔特别市 — 出租车费与夜间加成",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>结论：先看规模，再看车站</h2>\n<p>首尔的冬季演出由<strong>四座开放场馆</strong>与一座九月起闭馆的场馆组成：<strong>首尔世界杯竞技场</strong>最大，约<strong>66,000</strong>人；<strong>高尺天空巨蛋</strong>约<strong>17,000</strong>人；<strong>KSPO DOME</strong>与<strong>Inspire Arena</strong>各约<strong>15,000</strong>人；<strong>蚕室室内体育馆</strong>约<strong>11,000</strong>人，自<strong>2026年9月21日</strong>起闭馆。</p>\n<p>若演出在KSPO DOME，最近车站是<strong>奥林匹克公园站（5、9号线）3号出口</strong>，<strong>步行10分钟</strong>。高尺是首尔步行最短的场馆：<strong>九一站（1号线）2号出口，3分钟</strong>。世界杯竞技场是<strong>6号线1号出口，10分钟</strong>。</p>\n<p>其余由末班车决定：KSPO DOME平日<strong>00:38</strong>、周六日及法定节假日<strong>23:49</strong>。世界杯竞技场<strong>00:45 / 00:49</strong>与<strong>23:49 / 23:57</strong>；蚕室<strong>00:50 / 00:54</strong>与<strong>23:50 / 23:54</strong>；高尺<strong>23:07–00:27</strong>与<strong>23:10–00:19</strong>；Inspire往第2航站楼的末班接驳车为<strong>23:30</strong>。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>五座场馆一表看懂</h2>\n<div class='table-wrap'><table class='data'>\n<caption>首尔演唱会场馆 — 容量、最近车站、步行与末班车（场馆表 2026-12-08 确认）</caption>\n<thead><tr><th scope='col'>场馆</th><th scope='col' class='num'>容量</th><th scope='col'>最近车站 · 出口 · 步行</th><th scope='col' class='num'>平日末班</th><th scope='col' class='num'>周六日/假日末班</th></tr></thead>\n<tbody>\n<tr><td>首尔世界杯竞技场</td><td class='num'>≈66,000</td><td>世界杯竞技场站（6号线）1号出口 · 10分</td><td class='num'>00:45 / 00:49</td><td class='num'>23:49 / 23:57</td></tr>\n<tr><td>高尺天空巨蛋</td><td class='num'>≈17,000</td><td>九一站（1号线）2号出口 · 3分</td><td class='num'>23:07–00:27</td><td class='num'>23:10–00:19</td></tr>\n<tr><td>KSPO DOME</td><td class='num'>≈15,000</td><td>奥林匹克公园站（5、9号线）3号出口 · 10分</td><td class='num'>00:38</td><td class='num'>23:49</td></tr>\n<tr><td>Inspire Arena</td><td class='num'>≈15,000</td><td>AREX货运航站楼站 → 免费接驳车（演出日） · 0分</td><td class='num'>接驳车23:30</td><td class='num'>接驳车23:30</td></tr>\n<tr><td>蚕室室内体育馆 <em>（2026-09-21闭馆）</em></td><td class='num'>≈11,000</td><td>蚕室站（2、8号线）7号出口 · 8分</td><td class='num'>00:50 / 00:54</td><td class='num'>23:50 / 23:54</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>容量、车站、出口、步行与末班车来自 K-TripKit 场馆表（2026-12-08 确认）。周末数值适用于周六、周日与法定节假日。高尺的范围依行进方向不同；Inspire的23:30接驳车只到第2航站楼，往首尔的机场铁路末班为23:32。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='kspo-vs-gocheok'>KSPO DOME 对高尺天空巨蛋</h2>\n<p>这是K-POP巡演最常用的两座场馆，比较起来比数字印象更接近：高尺多约2,000席，KSPO DOME有两条地铁线。</p>\n<div class='table-wrap'><table class='data'>\n<caption>KSPO DOME 与高尺天空巨蛋对照（场馆表 2026-12-08 确认）</caption>\n<thead><tr><th scope='col'>项目</th><th scope='col'>KSPO DOME</th><th scope='col'>高尺天空巨蛋</th></tr></thead>\n<tbody>\n<tr><td>容量</td><td>≈15,000</td><td>≈17,000</td></tr>\n<tr><td>车站 · 出口 · 步行</td><td>奥林匹克公园站（5、9号线）3号出口 · 10分</td><td>九一站（1号线）2号出口 · 3分</td></tr>\n<tr><td>平日末班车</td><td>00:38</td><td>23:07–00:27</td></tr>\n<tr><td>周六日/假日末班车</td><td>23:49</td><td>23:10–00:19</td></tr>\n<tr><td>从明洞 / 弘大 / 江南</td><td>50 / 50 / 40分（换乘2 / 1 / 1次）</td><td>45 / 35 / 45分（换乘1次）</td></tr>\n<tr><td>储物柜</td><td>奥林匹克公园站与梦村土城站；场馆内有限</td><td>九一、开峰、九老站；巨蛋自己的储物柜不可靠</td></tr>\n<tr><td>演出后</td><td>走到奥林匹克公园站或芳荑洞——满场后出租车点很乱</td><td>与其在九一站排队，不如步行15分钟到开峰站</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>路线为场馆表自各起点的最快时间与换乘次数。高尺末班车依方向不同，急行列车不停九一站；KSPO DOME末班车为5号线往往十里方向，周末提前49分钟。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='station'>若由车站决定：哪个出口、几分钟</h2>\n<p>最从车站步行到的场馆是高尺：<strong>九一站2号出口3分钟</strong>。蚕室室内体育馆（开放时）为蚕室站7号出口8分钟；KSPO DOME与世界杯竞技场各从出口步行10分钟（奥林匹克公园3号出口、世界杯竞技场1号出口）。</p>\n<p>Inspire Arena是例外：最后一段是演出日的<strong>免费接驳车</strong>（AREX货运航站楼站出发），步行0分钟，但乘的是机场铁路而非首尔地铁。世界杯竞技场只有<strong>6号线</strong>，夜间附近没有替代路线；KSPO DOME则是一个车站交会两条线（5、9号线）。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last-trains'>若由末班车决定：平日对周末</h2>\n<p>首尔周末末班车比平日早45–60分钟，<strong>周六、周日与法定节假日</strong>全用周末时刻表。KSPO DOME相差<strong>49分钟</strong>（00:38对23:49）；世界杯竞技场由00:45–00:49提前到23:49–23:57，蚕室由00:50–00:54提前到23:50–23:54。</p>\n<p>高尺因为两个方向末班车不同，以范围呈现：平日<strong>23:07–00:27</strong>、周末<strong>23:10–00:19</strong>。看你的行进方向，不只看数字。Inspire要盯的是<strong>23:30接驳车</strong>，抵达第2航站楼时离<strong>23:32</strong>往首尔的机场铁路还有两分钟。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='routes'>从明洞、弘大、江南出发</h2>\n<div class='table-wrap'><table class='data'>\n<caption>从三个住宿区到各场馆的预估时间与换乘（场馆表 2026-12-08 确认）</caption>\n<thead><tr><th scope='col'>场馆</th><th scope='col'>明洞</th><th scope='col'>弘大</th><th scope='col'>江南</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME</td><td>50分 · 换乘2次</td><td>50分 · 换乘1次</td><td>40分 · 换乘1次</td></tr>\n<tr><td>高尺天空巨蛋</td><td>45分 · 换乘1次</td><td>35分 · 换乘1次</td><td>45分 · 换乘1次</td></tr>\n<tr><td>Inspire Arena</td><td>90分 · 换乘1次</td><td>55分 · 换乘1次</td><td>90分 · 换乘1次</td></tr>\n<tr><td>蚕室室内体育馆（闭馆）</td><td>40分 · 换乘1次</td><td>50分 · 不换乘</td><td>15分 · 不换乘</td></tr>\n<tr><td>世界杯竞技场</td><td>30分 · 换乘1次</td><td>25分 · 换乘1次</td><td>50分 · 换乘1次</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>时间为场馆表的估算，包含车站到场馆的步行。错过末班车的出租车备选：世界杯竞技场到弘大约 ₩10,000、15分钟；Inspire Arena到首尔约 ₩70,000–90,000、60–80分钟。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='closed'>闭馆的那一座：蚕室室内体育馆</h2>\n<p><strong>蚕室室内体育馆</strong>自<strong>2026年9月21日</strong>起闭馆（首尔设施公团公告）。请不要与<strong>蚕室学生体育馆</strong>混淆，那是另一栋仍在运营、有自己的演出日程的建筑，秋冬名单也有在那里举行的演出。</p>\n<p>按场馆订酒店前，请再把门票上的场馆名称读一遍：“蚕室”的演出可能是松坡区运动复合园区内运营中的学生体育馆，而不是旧指南仍在描述的已闭馆室内体育馆。</p>\n</section>"
+  },
+  "ko": {
+   "short": "서울 공연장: 6.6만~1.1만석, 최근접역, 막차",
+   "kicker": "K-TripKit 블로그 · K-POP·공연",
+   "h1": "서울 공연장 5곳 비교: 수용 인원·가까운 역·막차까지",
+   "title": "서울 공연장: KSPO DOME vs 고척, 수용 인원과 가장 가까운 역",
+   "headline": "내 공연장은 어디? 다섯 곳을 규모와 역으로 비교",
+   "lead": "서울의 겨울 공연 시즌은 열린 네 곳과 9월부터 닫힌 한 곳으로 돌아갑니다. 서울월드컵경기장이 약 66,000석으로 가장 크고, 고척스카이돔 약 17,000석, KSPO DOME과 인스파이어 아레나가 각각 약 15,000석, 잠실실내체육관은 약 11,000석으로 2026년 9월 21일부터 휴관 중입니다. 공연장별 최근접 역과 도보 시간, 막차를 정리했습니다.",
+   "description": "서울 공연장을 수용 인원과 최근접 역으로 비교. KSPO DOME 15,000명·올림픽공원역 3번 출구, 고척 17,000명·구일역 2번 출구, 월드컵경기장 66,000명, 막차 포함(2026-12-22 확인).",
+   "summary": [
+    "가장 큰 공연장은 서울월드컵경기장으로 약 66,000석, 그다음이 고척스카이돔(≈17,000석), KSPO DOME과 인스파이어 아레나(각 ≈15,000석)입니다. 잠실실내체육관(≈11,000석)은 2026년 9월 21일부터 휴관 중입니다.",
+    "최근접 역은 고척이 구일역(1호선) 2번 출구에서 도보 3분으로 가장 가깝고, KSPO DOME은 올림픽공원역(5·9호선) 3번 출구 도보 10분, 월드컵경기장은 6호선 1번 출구 도보 10분입니다.",
+    "막차는 주말·공휴일에 KSPO DOME이 약 49분 빨라지고(평일 00:38, 주말 23:49), 월드컵경기장과 잠실도 약 1시간 빨라집니다. 인스파이어 아레나의 제2터미널행 마지막 셔틀은 23:30입니다."
+   ],
+   "keywords": [
+    "서울 공연장 수용인원",
+    "KSPO DOME 가까운 역",
+    "KSPO DOME 고척 비교",
+    "서울 콘서트 경기장",
+    "월드컵경기장 콘서트 수용인원"
+   ],
+   "cover_alt": "서울 겨울 공연의 밤을 그린 따뜻한 수채화: 도시 위로 빛나는 돔 경기장과 응원봉을 들고 지하철로 걸어가는 사람들",
+   "figure_alt": "서울 공연장 수용 인원 막대 차트: 월드컵경기장 66,000, 고척스카이돔 17,000, KSPO DOME 15,000, 인스파이어 아레나 15,000, 잠실실내체육관 11,000",
+   "figure_caption": "K-TripKit 공연장 표(2026-12-08 확인)의 공연장별 수용 인원: 월드컵경기장 ≈66,000, 고척 ≈17,000, KSPO DOME ≈15,000, 인스파이어 아레나 ≈15,000, 잠실실내체육관 ≈11,000(2026-09-21 휴관).",
+   "figure": {
+    "unit": "석",
+    "bars": [
+     {
+      "label": "월드컵경기장",
+      "text": "66,000",
+      "value": 66000,
+      "note": "6호선 · 1번 출구",
+      "tone": "accent"
+     },
+     {
+      "label": "고척",
+      "text": "17,000",
+      "value": 17000,
+      "note": "1호선 · 2번 출구"
+     },
+     {
+      "label": "KSPO DOME",
+      "text": "15,000",
+      "value": 15000,
+      "note": "5·9호선 · 3번 출구"
+     },
+     {
+      "label": "인스파이어",
+      "text": "15,000",
+      "value": 15000,
+      "note": "AREX＋셔틀"
+     },
+     {
+      "label": "잠실",
+      "text": "11,000",
+      "value": 11000,
+      "note": "2026-09-21 휴관"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "서울에서 가장 큰 공연장은 어디인가요?",
+     "서울월드컵경기장으로 약 66,000석입니다. 그다음이 고척스카이돔(≈17,000석), KSPO DOME과 인스파이어 아레나(각 ≈15,000석), 2026년 9월 21일부터 휴관 중인 잠실실내체육관(≈11,000석)입니다."
+    ],
+    [
+     "KSPO DOME의 가장 가까운 역은 어디인가요?",
+     "5호선·9호선 올림픽공원역 3번 출구로, 도보 약 10분입니다. 막차는 평일 00:38, 토요일·일요일·공휴일 23:49입니다."
+    ],
+    [
+     "KSPO DOME과 고척스카이돔 중 어디가 크고, 어디서 나가기 쉬운가요?",
+     "고척이 크고(≈17,000석 대 ≈15,000석), 구일역 2번 출구에서 도보 3분이라 올림픽공원역 3번 출구의 10분보다 가깝습니다. 다만 고척 막차는 방향마다 다르고(평일 23:07–00:27), 급행은 구일역을 지나칩니다. KSPO DOME은 두 노선이 지나고 평일 막차도 00:38로 더 늦습니다."
+    ],
+    [
+     "지금 휴관 중인 서울 공연장이 있나요?",
+     "네, 잠실실내체육관(≈11,000석)이 2026년 9월 21일부터 휴관 중입니다. 잠실학생체육관은 다른 건물로 정상 운영 중이니 티켓의 공연장 이름을 확인하세요."
+    ],
+    [
+     "주말에 막차가 얼마나 빨라지나요?",
+     "KSPO DOME은 49분 빨라지고(평일 00:38, 토·일·공휴일 23:49), 월드컵경기장과 잠실도 주말에는 약 1시간 빨라집니다."
+    ]
+   ],
+   "sources": [
+    [
+     "서울시설공단 — 서울월드컵경기장 교통·위치 안내",
+     "https://sisul.or.kr/open_content/worldcup/"
+    ],
+    [
+     "서울시설공단 — 잠실실내체육관 휴관 안내",
+     "https://stadium.seoul.go.kr/reserve/jamsil/inside-stadium"
+    ],
+    [
+     "서울교통공사 — 운임·시간표·막차",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "KSPO DOME · 올림픽공원 일정",
+     "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoList?mid=a20301010100"
+    ],
+    [
+     "서울특별시 — 택시 요금·심야 할증",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>결론: 규모로 고르고, 다음은 역</h2>\n<p>서울의 겨울 공연 시즌은 <strong>열린 4개 공연장</strong>과 9월부터 닫힌 한 곳으로 돌아갑니다. <strong>서울월드컵경기장</strong>이 약 <strong>66,000석</strong>으로 가장 크고, <strong>고척스카이돔</strong>이 약 <strong>17,000석</strong>, <strong>KSPO DOME</strong>과 <strong>인스파이어 아레나</strong>가 각각 약 <strong>15,000석</strong>, <strong>잠실실내체육관</strong>이 약 <strong>11,000석</strong>으로 <strong>2026년 9월 21일</strong>부터 휴관 중입니다.</p>\n<p>KSPO DOME이라면 가장 가까운 역은 <strong>올림픽공원역(5·9호선) 3번 출구</strong>이고 <strong>도보 10분</strong>입니다. 고척은 서울에서 도보가 가장 짧습니다. <strong>구일역(1호선) 2번 출구에서 3분</strong>입니다. 월드컵경기장은 <strong>6호선 1번 출구에서 10분</strong>입니다.</p>\n<p>나머지는 막차가 정합니다. KSPO DOME은 평일 <strong>00:38</strong>, 토요일·일요일·공휴일은 <strong>23:49</strong>입니다. 월드컵경기장은 <strong>00:45 / 00:49</strong>와 <strong>23:49 / 23:57</strong>, 잠실은 <strong>00:50 / 00:54</strong>와 <strong>23:50 / 23:54</strong>, 고척은 <strong>23:07–00:27</strong>와 <strong>23:10–00:19</strong>, 인스파이어의 제2터미널행 마지막 셔틀은 <strong>23:30</strong>입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>다섯 곳을 한 표에</h2>\n<div class='table-wrap'><table class='data'>\n<caption>서울 공연장 — 수용 인원·최근접 역·도보·막차(공연장 표 2026-12-08 확인)</caption>\n<thead><tr><th scope='col'>공연장</th><th scope='col' class='num'>수용 인원</th><th scope='col'>최근접 역 · 출구 · 도보</th><th scope='col' class='num'>평일 막차</th><th scope='col' class='num'>토·일·공휴일 막차</th></tr></thead>\n<tbody>\n<tr><td>서울월드컵경기장</td><td class='num'>≈66,000</td><td>월드컵경기장역(6호선) 1번 출구 · 10분</td><td class='num'>00:45 / 00:49</td><td class='num'>23:49 / 23:57</td></tr>\n<tr><td>고척스카이돔</td><td class='num'>≈17,000</td><td>구일역(1호선) 2번 출구 · 3분</td><td class='num'>23:07–00:27</td><td class='num'>23:10–00:19</td></tr>\n<tr><td>KSPO DOME</td><td class='num'>≈15,000</td><td>올림픽공원역(5·9호선) 3번 출구 · 10분</td><td class='num'>00:38</td><td class='num'>23:49</td></tr>\n<tr><td>인스파이어 아레나</td><td class='num'>≈15,000</td><td>AREX 화물터미널역 → 무료 셔틀(공연일) · 0분</td><td class='num'>셔틀 23:30</td><td class='num'>셔틀 23:30</td></tr>\n<tr><td>잠실실내체육관 <em>(2026-09-21 휴관)</em></td><td class='num'>≈11,000</td><td>잠실역(2·8호선) 7번 출구 · 8분</td><td class='num'>00:50 / 00:54</td><td class='num'>23:50 / 23:54</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>수용 인원·역·출구·도보·막차는 K-TripKit 공연장 표(2026-12-08 확인) 값입니다. 주말 값은 토요일·일요일·공휴일에 적용됩니다. 고척의 범위는 진행 방향에 따라 달라지고, 인스파이어의 23:30 셔틀은 제2터미널행만 있어 서울행 공항철도 막차는 23:32입니다.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='kspo-vs-gocheok'>KSPO DOME vs 고척스카이돔</h2>\n<p>K-POP 투어가 가장 많이 쓰는 두 곳이고, 숫자 인상보다 접전입니다. 고척이 약 2,000석 크고, KSPO DOME은 지하철 두 노선이 지납니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>KSPO DOME과 고척스카이돔 비교(공연장 표 2026-12-08 확인)</caption>\n<thead><tr><th scope='col'>항목</th><th scope='col'>KSPO DOME</th><th scope='col'>고척스카이돔</th></tr></thead>\n<tbody>\n<tr><td>수용 인원</td><td>≈15,000</td><td>≈17,000</td></tr>\n<tr><td>역 · 출구 · 도보</td><td>올림픽공원역(5·9호선) 3번 출구 · 10분</td><td>구일역(1호선) 2번 출구 · 3분</td></tr>\n<tr><td>평일 막차</td><td>00:38</td><td>23:07–00:27</td></tr>\n<tr><td>토·일·공휴일 막차</td><td>23:49</td><td>23:10–00:19</td></tr>\n<tr><td>명동 / 홍대 / 강남에서</td><td>50 / 50 / 40분(환승 2 / 1 / 1회)</td><td>45 / 35 / 45분(환승 1회)</td></tr>\n<tr><td>물품보관함</td><td>올림픽공원역·몽촌토성역. 경기장 내는 적음</td><td>구일·개봉·구로역. 돔 자체 보관함은 믿기 어려움</td></tr>\n<tr><td>공연 후</td><td>올림픽공원역이나 방이동까지 걸어가기 — 매진 공연 후 택시 승강장은 혼잡</td><td>구일역 줄보다 개봉역까지 도보 15분이 빠를 때가 있음</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>경로는 각 출발지에서 공연장 표가 제시한 최단 시간과 환승 횟수입니다. 고척 막차는 방향에 따라 다르고 급행열차는 구일역을 통과합니다. KSPO DOME 막차는 5호선 왕십리 방향이며 주말에는 49분 빨라집니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='station'>역이 기준이라면: 어느 출구, 몇 분</h2>\n<p>역에서 가장 빨리 닿는 곳은 고척으로, <strong>구일역 2번 출구에서 3분</strong>입니다. 잠실실내체육관(개관 시)은 잠실역 7번 출구에서 8분, KSPO DOME과 월드컵경기장은 각각 10분(올림픽공원 3번 출구, 월드컵경기장 1번 출구)입니다.</p>\n<p>인스파이어 아레나만 예외로, 마지막 구간은 공연일 <strong>무료 셔틀</strong>(AREX 화물터미널역 출발)입니다. 도보는 0분이지만 타는 것은 서울 지하철이 아니라 공항철도입니다. 월드컵경기장은 <strong>6호선뿐</strong>이라 밤에 가까운 대체 노선이 없고, KSPO DOME은 한 역에 두 노선(5·9호선)이 지납니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last-trains'>막차가 기준이라면: 평일 대 주말</h2>\n<p>서울의 주말 막차는 평일보다 45~60분 빠르고, <strong>토요일·일요일·공휴일</strong>은 모두 주말 시간표를 씁니다. KSPO DOME의 차이는 <strong>49분</strong>(00:38 대 23:49), 월드컵경기장은 00:45–00:49에서 23:49–23:57로, 잠실은 00:50–00:54에서 23:50–23:54로 당겨집니다.</p>\n<p>고척은 상·하행 막차가 달라 평일 <strong>23:07–00:27</strong>, 주말 <strong>23:10–00:19</strong> 범위로 나옵니다. 숫자만 보지 말고 가는 방향을 확인하세요. 인스파이어에서 기준은 <strong>23:30 셔틀</strong>이고, 제2터미널에 닿으면 <strong>23:32</strong> 서울행 공항철도에 2분 만에 오릅니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='routes'>명동·홍대·강남에서</h2>\n<div class='table-wrap'><table class='data'>\n<caption>숙소 3개 권역에서 각 공연장까지 예상 시간과 환승(공연장 표, 2026-12-08 확인)</caption>\n<thead><tr><th scope='col'>공연장</th><th scope='col'>명동</th><th scope='col'>홍대</th><th scope='col'>강남</th></tr></thead>\n<tbody>\n<tr><td>KSPO DOME</td><td>50분 · 환승 2회</td><td>50분 · 환승 1회</td><td>40분 · 환승 1회</td></tr>\n<tr><td>고척스카이돔</td><td>45분 · 환승 1회</td><td>35분 · 환승 1회</td><td>45분 · 환승 1회</td></tr>\n<tr><td>인스파이어 아레나</td><td>90분 · 환승 1회</td><td>55분 · 환승 1회</td><td>90분 · 환승 1회</td></tr>\n<tr><td>잠실실내체육관(휴관)</td><td>40분 · 환승 1회</td><td>50분 · 환승 없음</td><td>15분 · 환승 없음</td></tr>\n<tr><td>월드컵경기장</td><td>30분 · 환승 1회</td><td>25분 · 환승 1회</td><td>50분 · 환승 1회</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>시간은 공연장 표의 추정치이며 역에서 공연장까지 도보를 포함합니다. 막차를 놓쳤을 때 택시 대안: 월드컵경기장→홍대 약 ₩10,000·15분, 인스파이어 아레나→서울 약 ₩70,000~90,000·60~80분입니다.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='closed'>닫힌 곳: 잠실실내체육관</h2>\n<p><strong>잠실실내체육관</strong>은 <strong>2026년 9월 21일</strong>부터 휴관 중입니다(서울시설공단 안내). <strong>잠실학생체육관</strong>과 혼동하지 마세요. 다른 건물이며 정상 운영 중이고 자체 공연 일정이 있습니다. 가을·겨울 목록에도 잠실학생체육관 공연이 들어 있습니다.</p>\n<p>공연장을 기준으로 숙소를 잡기 전에 티켓의 공연장 이름을 두 번 읽으세요. '잠실' 공연은 오래된 안내가 적는 휴관한 실내체육관이 아니라, 송파구 스포츠 복합단지 안의 운영 중인 학생체육관일 수 있습니다.</p>\n</section>"
+  }
+ }
+}

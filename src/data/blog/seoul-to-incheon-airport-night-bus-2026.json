@@ -1,0 +1,755 @@
+{
+ "slug": "seoul-to-incheon-airport-night-bus-2026",
+ "category": "transit",
+ "publish": "2026-12-22",
+ "updated": "2026-12-22",
+ "order": 110,
+ "cta": [
+  "airport-transfer",
+  "taxi-card"
+ ],
+ "langs": {
+  "en": {
+   "short": "Night buses from Seoul to Incheon: four routes, ₩17,000–18,000",
+   "kicker": "K-TripKit Blog · Airport & transit",
+   "h1": "Seoul to Incheon Airport before the first train: the four night buses, stop by stop",
+   "title": "Seoul to Incheon Airport before 05:20: four night buses from ₩17,000",
+   "headline": "No train yet? Four night buses still leave Seoul for Incheon Airport",
+   "lead": "The first airport train leaves Seoul Station at 05:20 and reaches Terminal 1 around 06:20 — too late for an early-morning flight. Four night buses leave Seoul through the night for ₩17,000–18,000: N6002 from Cheongnyangni, N6000 from Gangnam Express Bus Terminal, N6701 from DDP and N6703 from Gwangnaru.",
+   "description": "Seoul to Incheon Airport before the first train: N6002 N6000 N6701 N6703 night bus times, Seoul stops, ₩17,000–18,000 fares and Terminal 1 and 2 arrivals. Checked 22 Dec 2026.",
+   "summary": [
+    "The first airport train leaves Seoul Station at 05:20 and reaches Terminal 1 about 06:20; before that, four night buses run from Seoul to T1 and T2 for ₩17,000 (N6000, N6002) or ₩18,000 (N6701, N6703).",
+    "From Cheongnyangni, N6002 runs 22:20–03:20 (last reaches T1 04:50, T2 05:07); N6000 from Gangnam Express Bus Terminal 23:20–03:30; N6701 from DDP 23:00–02:55; N6703 from Gwangnaru 22:20–03:15.",
+    "The bus takes 70–90 minutes to T1 and 15–20 minutes more to T2; the airport lists ticket purchase at counters and machines (N6701 and N6703 also on the T-money GO app)."
+   ],
+   "keywords": [
+    "seoul to incheon airport night bus",
+    "n6002 seoul departure time",
+    "incheon airport early morning bus",
+    "seoul night bus to airport",
+    "first train incheon airport 0520"
+   ],
+   "cover_alt": "A warm winter night watercolor of an airport-bound night bus crossing a bridge out of Seoul, lit windows, the city skyline and river behind, and a traveller with a suitcase at the stop",
+   "figure_alt": "Bar chart of minutes from Seoul to Terminal 1: N6000 70 min, N6701 80 min, N6002 90 min, N6703 90 min, first airport train 59 min",
+   "figure_caption": "Minutes from the Seoul departure to Terminal 1 on each night bus and on the first all-stop airport train (Seoul Station 05:20 → T1 about 06:20). Night bus times from Incheon Airport's Seoul night bus timetable, checked 22 Dec 2026.",
+   "figure": {
+    "unit": "min",
+    "bars": [
+     {
+      "label": "N6000",
+      "text": "70",
+      "value": 70,
+      "note": "23:20 → 00:30"
+     },
+     {
+      "label": "N6701",
+      "text": "80",
+      "value": 80,
+      "note": "23:00 → 00:20"
+     },
+     {
+      "label": "N6002",
+      "text": "90",
+      "value": 90,
+      "note": "22:20 → 23:50"
+     },
+     {
+      "label": "N6703",
+      "text": "90",
+      "value": 90,
+      "note": "22:20 → 23:50"
+     },
+     {
+      "label": "First train",
+      "text": "59",
+      "value": 59,
+      "note": "05:20 → 06:20",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Can I get to Incheon Airport before the first train?",
+     "Yes. Four Seoul night buses (N6002, N6000, N6701, N6703) leave Seoul between 22:20 and 03:30 and reach Terminal 1 between 04:15 and 04:50 and Terminal 2 between 04:35 and 05:07."
+    ],
+    [
+     "What is the last night bus from Seoul to Incheon Airport?",
+     "From Cheongnyangni the N6002 leaves at 03:20 (T1 04:50, T2 05:07); from Gangnam Express Bus Terminal the N6000 leaves at 03:30 (T1 04:40, T2 04:57); from Gwangnaru the N6703 leaves at 03:15 (T1 04:45, T2 05:00); from DDP the N6701 leaves at 02:55 (T1 04:15, T2 04:35)."
+    ],
+    [
+     "How much is the night bus to Incheon Airport?",
+     "N6000 and N6002 cost ₩17,000 for adults and ₩10,000 for children; N6701 and N6703 cost ₩18,000 and ₩12,000. The N6000 stop at Songjeong Station is ₩10,000 (child ₩6,000)."
+    ],
+    [
+     "Does the night bus stop at both Terminal 1 and Terminal 2?",
+     "Yes. All four stop at Terminal 1 first and Terminals 2 15–20 minutes later, so stay on board if your airline uses T2."
+    ],
+    [
+     "Where does the N6002 leave in Seoul?",
+     "From Cheongnyangni, then Heunginjimun (Dongdaemun), the Four Seasons Hotel at Gwanghwamun and Hongdae, before Terminal 1 and Terminal 2. The airport lists Cheongnyangni–T2 as 110 minutes."
+    ]
+   ],
+   "sources": [
+    [
+     "Incheon International Airport — Seoul night buses (Terminal 1)",
+     "https://iasc.airport.kr/ap_ko/979/subview.do"
+    ],
+    [
+     "Incheon International Airport — Seoul night buses (Terminal 2)",
+     "https://iasc.airport.kr/ap_ko/982/subview.do"
+    ],
+    [
+     "Airport Railroad (AREX) — Seoul Station timetable (airport-bound)",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "Airport Railroad (AREX) — all-stop train fares",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ],
+    [
+     "Seoul Metropolitan Government — taxi fares and night surcharge",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer: the train starts at 05:20, the buses run all night</h2>\n<p>The first all-stop airport train leaves <strong>Seoul Station at 05:20</strong> and reaches Terminal 1 in 59 minutes, about <strong>06:20</strong>. Any flight that needs you at the airport earlier than that is a bus or a taxi.</p>\n<p>Four <strong>Seoul night buses</strong> run in the airport direction: <strong>N6002</strong> from Cheongnyangni, <strong>N6000</strong> from Gangnam Express Bus Terminal, <strong>N6701</strong> from Dongdaemun Design Plaza (DDP) and <strong>N6703</strong> from Gwangnaru Station. Fares are <strong>₩17,000</strong> (N6000, N6002) or <strong>₩18,000</strong> (N6701, N6703), and every route calls at Terminal 1 first, then Terminal 2.</p>\n<p>The last departures from Seoul are <strong>03:20</strong> (N6002), <strong>03:30</strong> (N6000), <strong>03:15</strong> (N6703) and <strong>02:55</strong> (N6701), arriving at Terminal 1 between <strong>04:15 and 04:50</strong>. That is the window that catches dawn flights.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='timetable'>The four routes at a glance</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Seoul → Incheon Airport night buses — departure point, fare, first and last departure (checked 22 Dec 2026)</caption>\n<thead><tr><th scope='col'>Route</th><th scope='col'>Leaves from (Seoul)</th><th scope='col' class='num'>Adult fare</th><th scope='col' class='num'>First from Seoul</th><th scope='col' class='num'>Last from Seoul</th><th scope='col' class='num'>Last arrives T1 / T2</th></tr></thead>\n<tbody>\n<tr><td>N6002</td><td>Cheongnyangni</td><td class='num'>₩17,000</td><td class='num'>22:20</td><td class='num'>03:20</td><td class='num'>04:50 / 05:07</td></tr>\n<tr><td>N6000</td><td>Gangnam Express Bus Terminal</td><td class='num'>₩17,000</td><td class='num'>23:20</td><td class='num'>03:30</td><td class='num'>04:40 / 04:57</td></tr>\n<tr><td>N6701</td><td>DDP (Dongdaemun Design Plaza)</td><td class='num'>₩18,000</td><td class='num'>23:00</td><td class='num'>02:55</td><td class='num'>04:15 / 04:35</td></tr>\n<tr><td>N6703</td><td>Gwangnaru Station (Geukdong Apt)</td><td class='num'>₩18,000</td><td class='num'>22:20</td><td class='num'>03:15</td><td class='num'>04:45 / 05:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>From Incheon Airport's Seoul night bus timetable (Terminal 1 and Terminal 2 pages), checked 22 Dec 2026. Child fares: ₩10,000 on N6000/N6002, ₩12,000 on N6701/N6703. Departures are from the Seoul start point; the bus takes 70–90 minutes to Terminal 1 and 15–20 minutes more to Terminal 2.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='timetable-all'>All departures, route by route</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Every Seoul → Incheon Airport night bus departure: Seoul departure, Terminal 1 arrival, Terminal 2 arrival (checked 22 Dec 2026)</caption>\n<thead><tr><th scope='col'>Route</th><th scope='col' class='num'>From Seoul</th><th scope='col' class='num'>At Terminal 1</th><th scope='col' class='num'>At Terminal 2</th></tr></thead>\n<tbody>\n<tr><td>N6002 · Cheongnyangni</td><td class='num'>22:20</td><td class='num'>23:50</td><td class='num'>00:07</td></tr>\n<tr><td></td><td class='num'>23:10</td><td class='num'>00:40</td><td class='num'>00:57</td></tr>\n<tr><td></td><td class='num'>01:40</td><td class='num'>03:10</td><td class='num'>03:27</td></tr>\n<tr><td></td><td class='num'>02:10</td><td class='num'>03:40</td><td class='num'>03:57</td></tr>\n<tr><td></td><td class='num'>02:40</td><td class='num'>04:10</td><td class='num'>04:27</td></tr>\n<tr><td></td><td class='num'>03:20</td><td class='num'>04:50</td><td class='num'>05:07</td></tr>\n<tr><td>N6000 · Gangnam Express Bus Terminal</td><td class='num'>23:20</td><td class='num'>00:30</td><td class='num'>00:47</td></tr>\n<tr><td></td><td class='num'>00:00</td><td class='num'>01:10</td><td class='num'>01:27</td></tr>\n<tr><td></td><td class='num'>01:40</td><td class='num'>02:50</td><td class='num'>03:07</td></tr>\n<tr><td></td><td class='num'>02:20</td><td class='num'>03:30</td><td class='num'>03:47</td></tr>\n<tr><td></td><td class='num'>03:00</td><td class='num'>04:10</td><td class='num'>04:27</td></tr>\n<tr><td></td><td class='num'>03:30</td><td class='num'>04:40</td><td class='num'>04:57</td></tr>\n<tr><td>N6701 · DDP</td><td class='num'>23:00</td><td class='num'>00:20</td><td class='num'>00:40</td></tr>\n<tr><td></td><td class='num'>01:05</td><td class='num'>02:25</td><td class='num'>02:45</td></tr>\n<tr><td></td><td class='num'>01:55</td><td class='num'>03:15</td><td class='num'>03:35</td></tr>\n<tr><td></td><td class='num'>02:55</td><td class='num'>04:15</td><td class='num'>04:35</td></tr>\n<tr><td>N6703 · Gwangnaru</td><td class='num'>22:20</td><td class='num'>23:50</td><td class='num'>00:05</td></tr>\n<tr><td></td><td class='num'>23:00</td><td class='num'>00:30</td><td class='num'>00:45</td></tr>\n<tr><td></td><td class='num'>01:10</td><td class='num'>02:40</td><td class='num'>02:55</td></tr>\n<tr><td></td><td class='num'>01:50</td><td class='num'>03:20</td><td class='num'>03:35</td></tr>\n<tr><td></td><td class='num'>02:35</td><td class='num'>04:05</td><td class='num'>04:20</td></tr>\n<tr><td></td><td class='num'>03:15</td><td class='num'>04:45</td><td class='num'>05:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Incheon International Airport, Seoul night bus timetable (T1 and T2 pages), checked 22 Dec 2026. Times are departure and arrival times at the stop listed — be there 10 minutes early. N6701 has four departures, the other three routes six each.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='routes'>How the four routes split Seoul</h2>\n<p>Each bus serves a different quarter of the city, and the airport's route list gives cumulative drive times from Terminal 2 — subtract 20 minutes for Terminal 1.</p>\n<ul>\n<li><strong>N6002 (₩17,000)</strong>: Cheongnyangni → Heunginjimun (Dongdaemun) → Four Seasons Hotel (Gwanghwamun) → Hongdae → T1 → T2. Drive time from T2: Hongdae 65 min, Four Seasons Hotel 80, Heunginjimun 95, Cheongnyangni 110.</li>\n<li><strong>N6000 (₩17,000)</strong>: Gangnam Express Bus Terminal → Yeomchang → Songjeong → T1 → T2. From T2: Songjeong Station 60 min, Yeomchang 70, Gangnam Express Bus Terminal 90. The Songjeong stop is ₩10,000 (child ₩6,000).</li>\n<li><strong>N6701 (₩18,000)</strong>: DDP → Euljiro 1-ga → Seoul Station → Mapo → T1 → T2. From T2: Mapo 70 min, Seoul Station 80, Euljiro 1-ga 85, DDP 90.</li>\n<li><strong>N6703 (₩18,000)</strong>: Gwangnaru Station (Geukdong Apt) → Gangbyeon (Techno Mart) → Jamsil Lotte World → COEX → Seorae Village → T1 → T2. From T2: Seorae Village 70 min, COEX 85, Jamsil Lotte World 90, Gangbyeon 100, Gwangnaru 105.</li>\n</ul>\n<p>Pick the route by where you sleep: Myeongdong and Seoul Station sit on the N6701 (via Euljiro 1-ga and Seoul Station); Hongdae, Gwanghwamun and Dongdaemun on the N6002; Jamsil and COEX on the N6703; Gangnam on the N6000.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='flights'>Working backwards from a flight</h2>\n<p>Count backwards from the airline's check-in deadline, not from the departure time. The 05:20 train reaches Terminal 1 around <strong>06:20</strong> and Terminal 2 about seven minutes later; the express train (₩13,000, 43 minutes) starts later than that first all-stop train.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Which option gets you to the terminal by when (night bus times checked 22 Dec 2026)</caption>\n<thead><tr><th scope='col'>Be at the terminal by</th><th scope='col'>Option from Seoul</th><th scope='col' class='num'>Leaves Seoul</th><th scope='col' class='num'>At T1</th></tr></thead>\n<tbody>\n<tr><td>04:30</td><td>N6703 from Gwangnaru (no later bus reaches T1 by 04:30)</td><td class='num'>03:15</td><td class='num'>04:45 → no</td></tr>\n<tr><td>05:00</td><td>N6703 from Gwangnaru or N6002 from Cheongnyangni</td><td class='num'>03:15 / 03:20</td><td class='num'>04:45 / 04:50</td></tr>\n<tr><td>05:30</td><td>N6000 from Gangnam Express Bus Terminal</td><td class='num'>03:30</td><td class='num'>04:40</td></tr>\n<tr><td>06:30</td><td>First all-stop train from Seoul Station</td><td class='num'>05:20</td><td class='num'>~06:20</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>The N6701's last departure (DDP 02:55) reaches T1 at 04:15 — the earliest arrival of the four. For an 08:30 departure, being at T1 by 05:30 leaves three hours: the 03:30 or 03:20 bus does it, the 05:20 train does not.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='tickets'>Fares, tickets and boarding</h2>\n<p>Fares are fixed: <strong>₩17,000</strong> on N6000 and N6002 (child ₩10,000) and <strong>₩18,000</strong> on N6701 and N6703 (child ₩12,000). The airport's fare table lists ticket purchase at counters and ticket machines, and for N6701 and N6703 also in the <strong>T-money GO app</strong>.</p>\n<p>All four routes stop at <strong>Terminal 1 first</strong>, then <strong>Terminal 2</strong> 15–20 minutes later — check which terminal your airline uses before you get off. The airport operator's phone numbers: Airport Limousine <strong>02-2664-9898</strong> (N6000, N6002) and Korea Airport Limousine <strong>02-2667-0386</strong> (N6701, N6703).</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>If you miss the last bus: the taxi and the night meter</h2>\n<p>After the last bus, the alternative is a taxi. In Seoul the meter starts at <strong>₩4,800</strong> for the first 1.6 km, then ₩100 every 131 m, with a night surcharge of <strong>20% from 22:00 to 23:00, 40% from 23:00 to 02:00 and 20% again from 02:00 to 04:00</strong>. A 5 km ride at 23:30 comes to <strong>₩10,340</strong>; the same ride in daytime is ₩7,400.</p>\n<p>To the airport the meter is not what you pay — airport taxi estimates run from ₩55,000–65,000 from Hongdae to ₩80,000–95,000 from Jamsil (Seoul Station and Myeongdong ₩65,000–75,000, Gangnam ₩75,000–90,000), with tolls included and 50–80 minutes on the road. Four people splitting a ₩65,000–75,000 cab pay about ₩16,250–18,750 each — about the same as the night bus.</p>\n{{CTA}}\n</section>"
+  },
+  "es": {
+   "short": "Autobuses nocturnos Seúl→Incheon: cuatro rutas, 17.000–18.000 ₩",
+   "kicker": "Blog de K-TripKit · Aeropuerto y transporte",
+   "h1": "De Seúl a Incheon antes del primer tren: los cuatro autobuses nocturnos, parada por parada",
+   "title": "De Seúl a Incheon antes de las 05:20: cuatro autobuses nocturnos desde 17.000 ₩",
+   "headline": "¿Aún no hay tren? Cuatro autobuses nocturnos siguen saliendo de Seúl a Incheon",
+   "lead": "El primer tren del aeropuerto sale de la estación de Seúl a las 05:20 y llega a la Terminal 1 hacia las 06:20, demasiado tarde para un vuelo de madrugada. Cuatro autobuses nocturnos salen de Seúl durante la noche por 17.000–18.000 wones: N6002 desde Cheongnyangni, N6000 desde la Terminal de Autobuses de Gangnam, N6701 desde DDP y N6703 desde Gwangnaru.",
+   "description": "De Seúl al aeropuerto de Incheon antes del primer tren: horarios de los autobuses nocturnos N6002 N6000 N6701 N6703, paradas en Seúl, tarifas de 17.000–18.000 ₩ y llegadas a T1 y T2. Revisado 22 dic 2026.",
+   "summary": [
+    "El primer tren del aeropuerto sale de la estación de Seúl a las 05:20 y llega a la Terminal 1 sobre las 06:20; antes de eso hay cuatro autobuses nocturnos de Seúl a T1 y T2 por 17.000 ₩ (N6000, N6002) u 18.000 ₩ (N6701, N6703).",
+    "Desde Cheongnyangni, el N6002 sale 22:20–03:20 (el último llega a T1 04:50 y T2 05:07); el N6000 desde la terminal de Gangnam 23:20–03:30; el N6701 desde DDP 23:00–02:55; el N6703 desde Gwangnaru 22:20–03:15.",
+    "El autobús tarda 70–90 minutos a T1 y 15–20 minutos más a T2; el aeropuerto indica compra de billetes en taquillas y máquinas (N6701 y N6703 también en la app T-money GO)."
+   ],
+   "keywords": [
+    "autobus nocturno seul incheon",
+    "n6002 horario salida seul",
+    "autobus madrugada incheon aeropuerto",
+    "primer tren incheon 0520",
+    "bus nocturno seul aeropuerto"
+   ],
+   "cover_alt": "Acuarela nocturna invernal de un autobús nocturno cruzando un puente a la salida de Seúl hacia el aeropuerto: ventanas iluminadas, la ciudad y el río detrás, y un viajero con maleta en la parada",
+   "figure_alt": "Gráfico de barras de minutos de Seúl a la Terminal 1: N6000 70 min, N6701 80 min, N6002 90 min, N6703 90 min, primer tren 59 min",
+   "figure_caption": "Minutos desde la salida en Seúl hasta la Terminal 1 en cada autobús nocturno y en el primer tren ordinario (estación de Seúl 05:20 → T1 sobre 06:20). Horarios de los autobuses nocturnos de Incheon Airport, revisados el 22 dic 2026.",
+   "figure": {
+    "unit": "min",
+    "bars": [
+     {
+      "label": "N6000",
+      "text": "70",
+      "value": 70,
+      "note": "23:20 → 00:30"
+     },
+     {
+      "label": "N6701",
+      "text": "80",
+      "value": 80,
+      "note": "23:00 → 00:20"
+     },
+     {
+      "label": "N6002",
+      "text": "90",
+      "value": 90,
+      "note": "22:20 → 23:50"
+     },
+     {
+      "label": "N6703",
+      "text": "90",
+      "value": 90,
+      "note": "22:20 → 23:50"
+     },
+     {
+      "label": "Primer tren",
+      "text": "59",
+      "value": 59,
+      "note": "05:20 → 06:20",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "¿Se puede llegar a Incheon Airport antes del primer tren?",
+     "Sí. Cuatro autobuses nocturnos de Seúl (N6002, N6000, N6701, N6703) salen entre 22:20 y 03:30 y llegan a la Terminal 1 entre 04:15 y 04:50 y a la Terminal 2 entre 04:35 y 05:07."
+    ],
+    [
+     "¿Cuál es el último autobús nocturno de Seúl a Incheon Airport?",
+     "Desde Cheongnyangni, el N6002 sale a las 03:20 (T1 04:50, T2 05:07); desde la Terminal de Autobuses de Gangnam, el N6000 a las 03:30 (T1 04:40, T2 04:57); desde Gwangnaru, el N6703 a las 03:15 (T1 04:45, T2 05:00); desde DDP, el N6701 a las 02:55 (T1 04:15, T2 04:35)."
+    ],
+    [
+     "¿Cuánto cuesta el autobús nocturno a Incheon Airport?",
+     "N6000 y N6002 cuestan 17.000 wones para adultos y 10.000 para niños; N6701 y N6703, 18.000 y 12.000. La parada del N6000 en la estación de Songjeong es de 10.000 wones (niño 6.000)."
+    ],
+    [
+     "¿El autobús nocturno para en la Terminal 1 y en la Terminal 2?",
+     "Sí. Los cuatro paran primero en la Terminal 1 y en la Terminal 2, 15–20 minutos después; si tu aerolínea usa T2, quédate a bordo."
+    ],
+    [
+     "¿Desde dónde sale el N6002 en Seúl?",
+     "Desde Cheongnyangni, luego Heunginjimun (Dongdaemun), el Four Seasons Hotel en Gwanghwamun y Hongdae, antes de la Terminal 1 y la Terminal 2. El aeropuerto indica Cheongnyangni–T2 en 110 minutos."
+    ]
+   ],
+   "sources": [
+    [
+     "Aeropuerto Internacional de Incheon — autobuses nocturnos de Seúl (Terminal 1)",
+     "https://iasc.airport.kr/ap_ko/979/subview.do"
+    ],
+    [
+     "Aeropuerto Internacional de Incheon — autobuses nocturnos de Seúl (Terminal 2)",
+     "https://iasc.airport.kr/ap_ko/982/subview.do"
+    ],
+    [
+     "Airport Railroad (AREX) — horario de la estación de Seúl (dirección aeropuerto)",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "Airport Railroad (AREX) — tarifas del tren ordinario",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ],
+    [
+     "Gobierno Metropolitano de Seúl — tarifas de taxi y recargo nocturno",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>La respuesta rápida: el tren empieza a las 05:20, los autobuses siguen toda la noche</h2>\n<p>El primer tren ordinario del aeropuerto sale de la <strong>estación de Seúl a las 05:20</strong> y llega a la Terminal 1 en 59 minutos, sobre las <strong>06:20</strong>. Cualquier vuelo que te pida estar antes en el aeropuerto es autobús o taxi.</p>\n<p>Cuatro <strong>autobuses nocturnos de Seúl</strong> van en dirección al aeropuerto: <strong>N6002</strong> desde Cheongnyangni, <strong>N6000</strong> desde la Terminal de Autobuses de Gangnam, <strong>N6701</strong> desde el Dongdaemun Design Plaza (DDP) y <strong>N6703</strong> desde la estación de Gwangnaru. Tarifas: <strong>17.000 wones</strong> (N6000, N6002) o <strong>18.000 wones</strong> (N6701, N6703), y todas las rutas paran primero en la Terminal 1 y luego en la Terminal 2.</p>\n<p>Las últimas salidas de Seúl son a las <strong>03:20</strong> (N6002), <strong>03:30</strong> (N6000), <strong>03:15</strong> (N6703) y <strong>02:55</strong> (N6701), con llegada a la Terminal 1 entre las <strong>04:15 y las 04:50</strong>. Esa es la ventana para los vuelos de madrugada.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='timetable'>Las cuatro rutas de un vistazo</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Autobuses nocturnos Seúl → Incheon Airport — punto de salida, tarifa, primera y última salida (revisado el 22 dic 2026)</caption>\n<thead><tr><th scope='col'>Ruta</th><th scope='col'>Sale de (Seúl)</th><th scope='col' class='num'>Tarifa adulto</th><th scope='col' class='num'>Primera desde Seúl</th><th scope='col' class='num'>Última desde Seúl</th><th scope='col' class='num'>Última llega T1 / T2</th></tr></thead>\n<tbody>\n<tr><td>N6002</td><td>Cheongnyangni</td><td class='num'>17.000 ₩</td><td class='num'>22:20</td><td class='num'>03:20</td><td class='num'>04:50 / 05:07</td></tr>\n<tr><td>N6000</td><td>Terminal de Autobuses de Gangnam</td><td class='num'>17.000 ₩</td><td class='num'>23:20</td><td class='num'>03:30</td><td class='num'>04:40 / 04:57</td></tr>\n<tr><td>N6701</td><td>DDP (Dongdaemun Design Plaza)</td><td class='num'>18.000 ₩</td><td class='num'>23:00</td><td class='num'>02:55</td><td class='num'>04:15 / 04:35</td></tr>\n<tr><td>N6703</td><td>Estación de Gwangnaru (Geukdong Apt)</td><td class='num'>18.000 ₩</td><td class='num'>22:20</td><td class='num'>03:15</td><td class='num'>04:45 / 05:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Horario de autobuses nocturnos de Seúl de Incheon Airport (páginas de Terminal 1 y Terminal 2), revisado el 22 dic 2026. Niños: 10.000 ₩ en N6000/N6002 y 12.000 ₩ en N6701/N6703. Las salidas son desde el punto inicial en Seúl; el autobús tarda 70–90 minutos a la Terminal 1 y 15–20 minutos más a la Terminal 2.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='timetable-all'>Todas las salidas, ruta por ruta</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Cada salida de autobús nocturno Seúl → Incheon Airport: salida de Seúl, llegada a Terminal 1, llegada a Terminal 2 (revisado el 22 dic 2026)</caption>\n<thead><tr><th scope='col'>Ruta</th><th scope='col' class='num'>Desde Seúl</th><th scope='col' class='num'>En Terminal 1</th><th scope='col' class='num'>En Terminal 2</th></tr></thead>\n<tbody>\n<tr><td>N6002 · Cheongnyangni</td><td class='num'>22:20</td><td class='num'>23:50</td><td class='num'>00:07</td></tr>\n<tr><td></td><td class='num'>23:10</td><td class='num'>00:40</td><td class='num'>00:57</td></tr>\n<tr><td></td><td class='num'>01:40</td><td class='num'>03:10</td><td class='num'>03:27</td></tr>\n<tr><td></td><td class='num'>02:10</td><td class='num'>03:40</td><td class='num'>03:57</td></tr>\n<tr><td></td><td class='num'>02:40</td><td class='num'>04:10</td><td class='num'>04:27</td></tr>\n<tr><td></td><td class='num'>03:20</td><td class='num'>04:50</td><td class='num'>05:07</td></tr>\n<tr><td>N6000 · Terminal de Autobuses de Gangnam</td><td class='num'>23:20</td><td class='num'>00:30</td><td class='num'>00:47</td></tr>\n<tr><td></td><td class='num'>00:00</td><td class='num'>01:10</td><td class='num'>01:27</td></tr>\n<tr><td></td><td class='num'>01:40</td><td class='num'>02:50</td><td class='num'>03:07</td></tr>\n<tr><td></td><td class='num'>02:20</td><td class='num'>03:30</td><td class='num'>03:47</td></tr>\n<tr><td></td><td class='num'>03:00</td><td class='num'>04:10</td><td class='num'>04:27</td></tr>\n<tr><td></td><td class='num'>03:30</td><td class='num'>04:40</td><td class='num'>04:57</td></tr>\n<tr><td>N6701 · DDP</td><td class='num'>23:00</td><td class='num'>00:20</td><td class='num'>00:40</td></tr>\n<tr><td></td><td class='num'>01:05</td><td class='num'>02:25</td><td class='num'>02:45</td></tr>\n<tr><td></td><td class='num'>01:55</td><td class='num'>03:15</td><td class='num'>03:35</td></tr>\n<tr><td></td><td class='num'>02:55</td><td class='num'>04:15</td><td class='num'>04:35</td></tr>\n<tr><td>N6703 · Gwangnaru</td><td class='num'>22:20</td><td class='num'>23:50</td><td class='num'>00:05</td></tr>\n<tr><td></td><td class='num'>23:00</td><td class='num'>00:30</td><td class='num'>00:45</td></tr>\n<tr><td></td><td class='num'>01:10</td><td class='num'>02:40</td><td class='num'>02:55</td></tr>\n<tr><td></td><td class='num'>01:50</td><td class='num'>03:20</td><td class='num'>03:35</td></tr>\n<tr><td></td><td class='num'>02:35</td><td class='num'>04:05</td><td class='num'>04:20</td></tr>\n<tr><td></td><td class='num'>03:15</td><td class='num'>04:45</td><td class='num'>05:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Aeropuerto Internacional de Incheon, horario de autobuses nocturnos de Seúl (páginas T1 y T2), revisado el 22 dic 2026. Son horas de salida y llegada a la parada indicada: llega 10 minutos antes. N6701 tiene cuatro salidas; las otras tres rutas, seis cada una.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='routes'>Cómo se reparten Seúl las cuatro rutas</h2>\n<p>Cada autobús cubre un cuadrante distinto de la ciudad. La lista de rutas del aeropuerto da tiempos acumulados desde la Terminal 2: resta 20 minutos para la Terminal 1.</p>\n<ul>\n<li><strong>N6002 (17.000 ₩)</strong>: Cheongnyangni → Heunginjimun (Dongdaemun) → Four Seasons Hotel (Gwanghwamun) → Hongdae → T1 → T2. Desde T2: Hongdae 65 min, Four Seasons Hotel 80, Heunginjimun 95, Cheongnyangni 110.</li>\n<li><strong>N6000 (17.000 ₩)</strong>: Terminal de Autobuses de Gangnam → Yeomchang → Songjeong → T1 → T2. Desde T2: estación de Songjeong 60 min, Yeomchang 70, Terminal de Autobuses de Gangnam 90. La parada de Songjeong cuesta 10.000 ₩ (niño 6.000).</li>\n<li><strong>N6701 (18.000 ₩)</strong>: DDP → Euljiro 1-ga → estación de Seúl → Mapo → T1 → T2. Desde T2: Mapo 70 min, estación de Seúl 80, Euljiro 1-ga 85, DDP 90.</li>\n<li><strong>N6703 (18.000 ₩)</strong>: estación de Gwangnaru (Geukdong Apt) → Gangbyeon (Techno Mart) → Jamsil Lotte World → COEX → Seorae Village → T1 → T2. Desde T2: Seorae Village 70 min, COEX 85, Jamsil Lotte World 90, Gangbyeon 100, Gwangnaru 105.</li>\n</ul>\n<p>Elige la ruta según dónde duermas: Myeongdong y la estación de Seúl están en el N6701 (por Euljiro 1-ga y estación de Seúl); Hongdae, Gwanghwamun y Dongdaemun en el N6002; Jamsil y COEX en el N6703; Gangnam en el N6000.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='flights'>Contando hacia atrás desde el vuelo</h2>\n<p>Cuenta hacia atrás desde el límite de facturación de la aerolínea, no desde la hora de salida. El tren de las 05:20 llega a la Terminal 1 sobre las <strong>06:20</strong> y a la Terminal 2 unos siete minutos después; el tren exprés (13.000 ₩, 43 minutos) empieza más tarde que ese primer tren ordinario.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Qué opción te deja en la terminal y hasta cuándo (horarios de autobús revisados el 22 dic 2026)</caption>\n<thead><tr><th scope='col'>En la terminal antes de</th><th scope='col'>Opción desde Seúl</th><th scope='col' class='num'>Sale de Seúl</th><th scope='col' class='num'>En T1</th></tr></thead>\n<tbody>\n<tr><td>04:30</td><td>N6703 desde Gwangnaru (ningún autobús posterior llega a T1 antes de las 04:30)</td><td class='num'>03:15</td><td class='num'>04:45 → no</td></tr>\n<tr><td>05:00</td><td>N6703 desde Gwangnaru o N6002 desde Cheongnyangni</td><td class='num'>03:15 / 03:20</td><td class='num'>04:45 / 04:50</td></tr>\n<tr><td>05:30</td><td>N6000 desde la Terminal de Autobuses de Gangnam</td><td class='num'>03:30</td><td class='num'>04:40</td></tr>\n<tr><td>06:30</td><td>Primer tren ordinario desde la estación de Seúl</td><td class='num'>05:20</td><td class='num'>~06:20</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>La última salida del N6701 (DDP 02:55) llega a T1 a las 04:15, la más temprana de las cuatro. Para un vuelo de las 08:30, estar en T1 a las 05:30 deja tres horas: el autobús de las 03:30 o 03:20 lo consigue, el tren de las 05:20 no.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='tickets'>Tarifas, billetes y embarque</h2>\n<p>Las tarifas son fijas: <strong>17.000 wones</strong> en N6000 y N6002 (niño 10.000) y <strong>18.000 wones</strong> en N6701 y N6703 (niño 12.000). La tabla del aeropuerto indica compra de billetes en taquillas y máquinas, y para N6701 y N6703 también en la app <strong>T-money GO</strong>.</p>\n<p>Las cuatro rutas paran primero en la <strong>Terminal 1</strong> y luego en la <strong>Terminal 2</strong>, 15–20 minutos después: comprueba qué terminal usa tu aerolínea antes de bajar. Teléfonos del operador: Airport Limousine <strong>02-2664-9898</strong> (N6000, N6002) y Korea Airport Limousine <strong>02-2667-0386</strong> (N6701, N6703).</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>Si pierdes el último autobús: el taxi y el taxímetro nocturno</h2>\n<p>Tras el último autobús queda el taxi. En Seúl el taxímetro arranca en <strong>4.800 wones</strong> por 1,6 km y luego 100 wones cada 131 m, con recargo nocturno del <strong>20% de 22:00 a 23:00, 40% de 23:00 a 02:00 y 20% otra vez de 02:00 a 04:00</strong>. Un trayecto de 5 km a las 23:30 cuesta <strong>10.340 wones</strong>; de día, 7.400.</p>\n<p>Hasta el aeropuerto no se paga el taxímetro: las estimaciones van de 55.000–65.000 wones desde Hongdae a 80.000–95.000 desde Jamsil (estación de Seúl y Myeongdong 65.000–75.000, Gangnam 75.000–90.000), con peajes incluidos y 50–80 minutos. Cuatro personas que comparten un taxi de 65.000–75.000 pagan unos 16.250–18.750 wones cada una: casi lo mismo que el autobús nocturno.</p>\n{{CTA}}\n</section>"
+  },
+  "id": {
+   "short": "Bus malam Seoul→Incheon: empat rute, 17.000–18.000 won",
+   "kicker": "Blog K-TripKit · Bandara & transportasi",
+   "h1": "Dari Seoul ke Bandara Incheon sebelum kereta pertama: empat bus malam, perhentian demi perhentian",
+   "title": "Seoul ke Bandara Incheon sebelum 05:20: empat bus malam mulai 17.000 won",
+   "headline": "Belum ada kereta? Empat bus malam tetap berangkat dari Seoul ke Incheon",
+   "lead": "Kereta bandara pertama berangkat dari Stasiun Seoul pukul 05:20 dan tiba di Terminal 1 sekitar 06:20 — terlalu lambat untuk penerbangan pagi buta. Empat bus malam berangkat dari Seoul sepanjang malam dengan harga 17.000–18.000 won: N6002 dari Cheongnyangni, N6000 dari Terminal Bus Gangnam, N6701 dari DDP, dan N6703 dari Gwangnaru.",
+   "description": "Seoul ke Bandara Incheon sebelum kereta pertama: jadwal bus malam N6002 N6000 N6701 N6703, perhentian Seoul, tarif 17.000–18.000 won, dan kedatangan T1/T2. Dicek 22 Des 2026.",
+   "summary": [
+    "Kereta bandara pertama berangkat dari Stasiun Seoul pukul 05:20 dan tiba di Terminal 1 sekitar 06:20; sebelum itu ada empat bus malam dari Seoul ke T1 dan T2 seharga 17.000 won (N6000, N6002) atau 18.000 won (N6701, N6703).",
+    "Dari Cheongnyangni, N6002 berangkat 22:20–03:20 (terakhir tiba T1 04:50, T2 05:07); N6000 dari Terminal Bus Gangnam 23:20–03:30; N6701 dari DDP 23:00–02:55; N6703 dari Gwangnaru 22:20–03:15.",
+    "Bus membutuhkan 70–90 menit ke T1 dan 15–20 menit lagi ke T2; bandara mencantumkan pembelian tiket di loket dan mesin (N6701 dan N6703 juga lewat aplikasi T-money GO)."
+   ],
+   "keywords": [
+    "bus malam seoul incheon",
+    "n6002 jadwal dari seoul",
+    "bus subuh ke bandara incheon",
+    "kereta pertama incheon 0520",
+    "bus malam seoul bandara"
+   ],
+   "cover_alt": "Ilustrasi cat air malam musim dingin bus malam menuju bandara melintasi jembatan keluar Seoul: jendela bercahaya, siluet kota dan sungai di belakang, serta wisatawan dengan koper di halte",
+   "figure_alt": "Grafik batang menit dari Seoul ke Terminal 1: N6000 70 menit, N6701 80 menit, N6002 90 menit, N6703 90 menit, kereta pertama 59 menit",
+   "figure_caption": "Menit dari keberangkatan di Seoul sampai Terminal 1 pada tiap bus malam dan kereta bandara pertama (Stasiun Seoul 05:20 → T1 sekitar 06:20). Waktu bus malam dari jadwal Seoul night bus Incheon Airport, dicek 22 Des 2026.",
+   "figure": {
+    "unit": "mnt",
+    "bars": [
+     {
+      "label": "N6000",
+      "text": "70",
+      "value": 70,
+      "note": "23:20 → 00:30"
+     },
+     {
+      "label": "N6701",
+      "text": "80",
+      "value": 80,
+      "note": "23:00 → 00:20"
+     },
+     {
+      "label": "N6002",
+      "text": "90",
+      "value": 90,
+      "note": "22:20 → 23:50"
+     },
+     {
+      "label": "N6703",
+      "text": "90",
+      "value": 90,
+      "note": "22:20 → 23:50"
+     },
+     {
+      "label": "Kereta pertama",
+      "text": "59",
+      "value": 59,
+      "note": "05:20 → 06:20",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Bisakah sampai ke Bandara Incheon sebelum kereta pertama?",
+     "Bisa. Empat bus malam Seoul (N6002, N6000, N6701, N6703) berangkat antara 22:20 dan 03:30 dan tiba di Terminal 1 antara 04:15 dan 04:50 serta Terminal 2 antara 04:35 dan 05:07."
+    ],
+    [
+     "Apa bus malam terakhir dari Seoul ke Bandara Incheon?",
+     "Dari Cheongnyangni N6002 pukul 03:20 (T1 04:50, T2 05:07); dari Terminal Bus Gangnam N6000 pukul 03:30 (T1 04:40, T2 04:57); dari Gwangnaru N6703 pukul 03:15 (T1 04:45, T2 05:00); dari DDP N6701 pukul 02:55 (T1 04:15, T2 04:35)."
+    ],
+    [
+     "Berapa harga bus malam ke Bandara Incheon?",
+     "N6000 dan N6002 17.000 won dewasa, 10.000 won anak; N6701 dan N6703 18.000 won dan 12.000 won. Halte N6000 di Stasiun Songjeong 10.000 won (anak 6.000)."
+    ],
+    [
+     "Apakah bus malam berhenti di Terminal 1 dan Terminal 2?",
+     "Ya. Keempatnya berhenti di Terminal 1 lebih dulu, lalu Terminal 2 15–20 menit kemudian — tetap di bus bila maskapai Anda memakai T2."
+    ],
+    [
+     "Dari mana N6002 berangkat di Seoul?",
+     "Dari Cheongnyangni, lalu Heunginjimun (Dongdaemun), Four Seasons Hotel di Gwanghwamun, dan Hongdae, sebelum Terminal 1 dan Terminal 2. Bandara mencantumkan Cheongnyangni–T2 selama 110 menit."
+    ]
+   ],
+   "sources": [
+    [
+     "Bandara Internasional Incheon — bus malam Seoul (Terminal 1)",
+     "https://iasc.airport.kr/ap_ko/979/subview.do"
+    ],
+    [
+     "Bandara Internasional Incheon — bus malam Seoul (Terminal 2)",
+     "https://iasc.airport.kr/ap_ko/982/subview.do"
+    ],
+    [
+     "Airport Railroad (AREX) — jadwal Stasiun Seoul (ke arah bandara)",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "Airport Railroad (AREX) — tarif kereta biasa",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ],
+    [
+     "Pemerintah Metropolitan Seoul — tarif taksi dan tambahan malam",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>Jawaban singkat: kereta mulai pukul 05:20, bus berjalan sepanjang malam</h2>\n<p>Kereta bandara biasa pertama berangkat dari <strong>Stasiun Seoul pukul 05:20</strong> dan tiba di Terminal 1 dalam 59 menit, sekitar <strong>06:20</strong>. Penerbangan yang meminta Anda tiba lebih awal dari itu berarti bus atau taksi.</p>\n<p>Ada empat <strong>bus malam Seoul</strong> menuju bandara: <strong>N6002</strong> dari Cheongnyangni, <strong>N6000</strong> dari Terminal Bus Gangnam, <strong>N6701</strong> dari Dongdaemun Design Plaza (DDP), dan <strong>N6703</strong> dari Stasiun Gwangnaru. Tarifnya <strong>17.000 won</strong> (N6000, N6002) atau <strong>18.000 won</strong> (N6701, N6703), dan semua rute berhenti di Terminal 1 lebih dulu lalu Terminal 2.</p>\n<p>Keberangkatan terakhir dari Seoul adalah <strong>03:20</strong> (N6002), <strong>03:30</strong> (N6000), <strong>03:15</strong> (N6703), dan <strong>02:55</strong> (N6701), tiba di Terminal 1 antara <strong>04:15 dan 04:50</strong>. Itulah jendela untuk penerbangan subuh.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='timetable'>Empat rute sekilas</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Bus malam Seoul → Bandara Incheon — titik keberangkatan, tarif, keberangkatan pertama dan terakhir (dicek 22 Des 2026)</caption>\n<thead><tr><th scope='col'>Rute</th><th scope='col'>Berangkat dari (Seoul)</th><th scope='col' class='num'>Tarif dewasa</th><th scope='col' class='num'>Pertama dari Seoul</th><th scope='col' class='num'>Terakhir dari Seoul</th><th scope='col' class='num'>Terakhir tiba T1 / T2</th></tr></thead>\n<tbody>\n<tr><td>N6002</td><td>Cheongnyangni</td><td class='num'>17.000 ₩</td><td class='num'>22:20</td><td class='num'>03:20</td><td class='num'>04:50 / 05:07</td></tr>\n<tr><td>N6000</td><td>Terminal Bus Gangnam</td><td class='num'>17.000 ₩</td><td class='num'>23:20</td><td class='num'>03:30</td><td class='num'>04:40 / 04:57</td></tr>\n<tr><td>N6701</td><td>DDP (Dongdaemun Design Plaza)</td><td class='num'>18.000 ₩</td><td class='num'>23:00</td><td class='num'>02:55</td><td class='num'>04:15 / 04:35</td></tr>\n<tr><td>N6703</td><td>Stasiun Gwangnaru (Geukdong Apt)</td><td class='num'>18.000 ₩</td><td class='num'>22:20</td><td class='num'>03:15</td><td class='num'>04:45 / 05:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Dari jadwal Seoul night bus Bandara Incheon (halaman Terminal 1 dan Terminal 2), dicek 22 Des 2026. Tiket anak: 10.000 ₩ di N6000/N6002, 12.000 ₩ di N6701/N6703. Waktu keberangkatan dari titik awal di Seoul; bus membutuhkan 70–90 menit ke Terminal 1 dan 15–20 menit lagi ke Terminal 2.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='timetable-all'>Semua keberangkatan, rute demi rute</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Setiap keberangkatan bus malam Seoul → Bandara Incheon: berangkat Seoul, tiba Terminal 1, tiba Terminal 2 (dicek 22 Des 2026)</caption>\n<thead><tr><th scope='col'>Rute</th><th scope='col' class='num'>Dari Seoul</th><th scope='col' class='num'>Di Terminal 1</th><th scope='col' class='num'>Di Terminal 2</th></tr></thead>\n<tbody>\n<tr><td>N6002 · Cheongnyangni</td><td class='num'>22:20</td><td class='num'>23:50</td><td class='num'>00:07</td></tr>\n<tr><td></td><td class='num'>23:10</td><td class='num'>00:40</td><td class='num'>00:57</td></tr>\n<tr><td></td><td class='num'>01:40</td><td class='num'>03:10</td><td class='num'>03:27</td></tr>\n<tr><td></td><td class='num'>02:10</td><td class='num'>03:40</td><td class='num'>03:57</td></tr>\n<tr><td></td><td class='num'>02:40</td><td class='num'>04:10</td><td class='num'>04:27</td></tr>\n<tr><td></td><td class='num'>03:20</td><td class='num'>04:50</td><td class='num'>05:07</td></tr>\n<tr><td>N6000 · Terminal Bus Gangnam</td><td class='num'>23:20</td><td class='num'>00:30</td><td class='num'>00:47</td></tr>\n<tr><td></td><td class='num'>00:00</td><td class='num'>01:10</td><td class='num'>01:27</td></tr>\n<tr><td></td><td class='num'>01:40</td><td class='num'>02:50</td><td class='num'>03:07</td></tr>\n<tr><td></td><td class='num'>02:20</td><td class='num'>03:30</td><td class='num'>03:47</td></tr>\n<tr><td></td><td class='num'>03:00</td><td class='num'>04:10</td><td class='num'>04:27</td></tr>\n<tr><td></td><td class='num'>03:30</td><td class='num'>04:40</td><td class='num'>04:57</td></tr>\n<tr><td>N6701 · DDP</td><td class='num'>23:00</td><td class='num'>00:20</td><td class='num'>00:40</td></tr>\n<tr><td></td><td class='num'>01:05</td><td class='num'>02:25</td><td class='num'>02:45</td></tr>\n<tr><td></td><td class='num'>01:55</td><td class='num'>03:15</td><td class='num'>03:35</td></tr>\n<tr><td></td><td class='num'>02:55</td><td class='num'>04:15</td><td class='num'>04:35</td></tr>\n<tr><td>N6703 · Gwangnaru</td><td class='num'>22:20</td><td class='num'>23:50</td><td class='num'>00:05</td></tr>\n<tr><td></td><td class='num'>23:00</td><td class='num'>00:30</td><td class='num'>00:45</td></tr>\n<tr><td></td><td class='num'>01:10</td><td class='num'>02:40</td><td class='num'>02:55</td></tr>\n<tr><td></td><td class='num'>01:50</td><td class='num'>03:20</td><td class='num'>03:35</td></tr>\n<tr><td></td><td class='num'>02:35</td><td class='num'>04:05</td><td class='num'>04:20</td></tr>\n<tr><td></td><td class='num'>03:15</td><td class='num'>04:45</td><td class='num'>05:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Bandara Internasional Incheon, jadwal Seoul night bus (halaman T1 dan T2), dicek 22 Des 2026. Waktu adalah keberangkatan dan kedatangan di halte yang tercantum — datang 10 menit lebih awal. N6701 punya empat keberangkatan; tiga rute lain enam masing-masing.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='routes'>Bagaimana empat rute membagi Seoul</h2>\n<p>Tiap bus melayani bagian kota yang berbeda. Daftar rute bandara memberi waktu tempuh kumulatif dari Terminal 2 — kurangi 20 menit untuk Terminal 1.</p>\n<ul>\n<li><strong>N6002 (17.000 ₩)</strong>: Cheongnyangni → Heunginjimun (Dongdaemun) → Four Seasons Hotel (Gwanghwamun) → Hongdae → T1 → T2. Dari T2: Hongdae 65 mnt, Four Seasons Hotel 80, Heunginjimun 95, Cheongnyangni 110.</li>\n<li><strong>N6000 (17.000 ₩)</strong>: Terminal Bus Gangnam → Yeomchang → Songjeong → T1 → T2. Dari T2: Stasiun Songjeong 60 mnt, Yeomchang 70, Terminal Bus Gangnam 90. Halte Songjeong 10.000 ₩ (anak 6.000).</li>\n<li><strong>N6701 (18.000 ₩)</strong>: DDP → Euljiro 1-ga → Stasiun Seoul → Mapo → T1 → T2. Dari T2: Mapo 70 mnt, Stasiun Seoul 80, Euljiro 1-ga 85, DDP 90.</li>\n<li><strong>N6703 (18.000 ₩)</strong>: Stasiun Gwangnaru (Geukdong Apt) → Gangbyeon (Techno Mart) → Jamsil Lotte World → COEX → Seorae Village → T1 → T2. Dari T2: Seorae Village 70 mnt, COEX 85, Jamsil Lotte World 90, Gangbyeon 100, Gwangnaru 105.</li>\n</ul>\n<p>Pilih rute sesuai penginapan: Myeongdong dan Stasiun Seoul ada di N6701 (lewat Euljiro 1-ga dan Stasiun Seoul); Hongdae, Gwanghwamun, dan Dongdaemun di N6002; Jamsil dan COEX di N6703; Gangnam di N6000.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='flights'>Menghitung mundur dari jadwal penerbangan</h2>\n<p>Hitung mundur dari batas check-in maskapai, bukan dari jam berangkat. Kereta 05:20 tiba di Terminal 1 sekitar <strong>06:20</strong> dan Terminal 2 sekitar tujuh menit kemudian; kereta ekspres (13.000 ₩, 43 menit) berangkat lebih siang dari kereta biasa pertama itu.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Pilihan mana yang membawa Anda ke terminal sebelum pukul berapa (waktu bus malam dicek 22 Des 2026)</caption>\n<thead><tr><th scope='col'>Tiba di terminal sebelum</th><th scope='col'>Pilihan dari Seoul</th><th scope='col' class='num'>Berangkat Seoul</th><th scope='col' class='num'>Di T1</th></tr></thead>\n<tbody>\n<tr><td>04:30</td><td>N6703 dari Gwangnaru (tidak ada bus lebih lambat yang tiba di T1 sebelum 04:30)</td><td class='num'>03:15</td><td class='num'>04:45 → tidak</td></tr>\n<tr><td>05:00</td><td>N6703 dari Gwangnaru atau N6002 dari Cheongnyangni</td><td class='num'>03:15 / 03:20</td><td class='num'>04:45 / 04:50</td></tr>\n<tr><td>05:30</td><td>N6000 dari Terminal Bus Gangnam</td><td class='num'>03:30</td><td class='num'>04:40</td></tr>\n<tr><td>06:30</td><td>Kereta biasa pertama dari Stasiun Seoul</td><td class='num'>05:20</td><td class='num'>~06:20</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Keberangkatan terakhir N6701 (DDP 02:55) tiba di T1 pukul 04:15 — paling awal dari keempatnya. Untuk penerbangan 08:30, tiba di T1 pukul 05:30 menyisakan tiga jam: bus 03:30 atau 03:20 bisa, kereta 05:20 tidak.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='tickets'>Tarif, tiket, dan naik bus</h2>\n<p>Tarif tetap: <strong>17.000 won</strong> di N6000 dan N6002 (anak 10.000) serta <strong>18.000 won</strong> di N6701 dan N6703 (anak 12.000). Tabel tarif bandara mencantumkan pembelian tiket di loket dan mesin tiket, dan untuk N6701 serta N6703 juga di aplikasi <strong>T-money GO</strong>.</p>\n<p>Keempat rute berhenti di <strong>Terminal 1 lebih dulu</strong>, lalu <strong>Terminal 2</strong> 15–20 menit kemudian — cek terminal maskapai Anda sebelum turun. Nomor telepon operator: Airport Limousine <strong>02-2664-9898</strong> (N6000, N6002) dan Korea Airport Limousine <strong>02-2667-0386</strong> (N6701, N6703).</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>Bila ketinggalan bus terakhir: taksi dan meter malam</h2>\n<p>Setelah bus terakhir, pilihannya taksi. Di Seoul meter mulai <strong>4.800 won</strong> untuk 1,6 km pertama, lalu 100 won tiap 131 m, dengan tambahan malam <strong>20% pukul 22:00–23:00, 40% pukul 23:00–02:00, dan 20% lagi pukul 02:00–04:00</strong>. Perjalanan 5 km pukul 23:30 menjadi <strong>10.340 won</strong>; siang hari 7.400 won.</p>\n<p>Ke bandara yang dibayar bukan meter: perkiraan taksi bandara dari 55.000–65.000 won (Hongdae) hingga 80.000–95.000 won (Jamsil); Stasiun Seoul dan Myeongdong 65.000–75.000, Gangnam 75.000–90.000, termasuk tol dan 50–80 menit. Berempat berbagi taksi 65.000–75.000 berarti sekitar 16.250–18.750 won per orang — hampir sama dengan bus malam.</p>\n{{CTA}}\n</section>"
+  },
+  "ja": {
+   "short": "ソウル→仁川空港の深夜バス：4路線、17,000〜18,000ウォン",
+   "kicker": "K-TripKitブログ · 空港・交通",
+   "h1": "始発電車より前に仁川空港へ：ソウル発深夜バス4路線、停留所ごと",
+   "title": "ソウル→仁川空港 05:20前：深夜バス4路線、17,000ウォンから",
+   "headline": "電車はまだない？ソウルから仁川空港へ深夜バス4路線が走ります",
+   "lead": "空港鉄道の始発はソウル駅05:20発で、第1ターミナルには約06:20着。早朝便には間に合いません。それより前は深夜バス4路線が17,000〜18,000ウォンでソウルから走ります。N6002（清凉里）、N6000（高速ターミナル）、N6701（DDP）、N6703（広渡）です。",
+   "description": "始発前のソウル→仁川空港：深夜バスN6002 N6000 N6701 N6703の時刻、ソウル側停留所、17,000〜18,000ウォンの運賃、T1・T2到着（2026年12月22日確認）。",
+   "summary": [
+    "空港鉄道の始発はソウル駅05:20発で第1ターミナルに約06:20着。それより前は深夜バス4路線がソウルからT1・T2へ17,000ウォン（N6000・N6002）または18,000ウォン（N6701・N6703）で走ります。",
+    "清凉里発のN6002は22:20〜03:20（最終はT1 04:50・T2 05:07着）、高速ターミナル発のN6000は23:20〜03:30、DDP発のN6701は23:00〜02:55、広渡発のN6703は22:20〜03:15です。",
+    "所要時間はT1まで70〜90分、T2まではさらに15〜20分。空港の案内では切符は窓口・券売機で買え、N6701とN6703はT-money GOアプリにも対応しています。"
+   ],
+   "keywords": [
+    "ソウル 仁川空港 深夜バス",
+    "N6002 清凉里 時刻",
+    "仁川空港 早朝 バス",
+    "仁川空港 始発 0520",
+    "深夜バス ソウル 空港"
+   ],
+   "cover_alt": "ソウルを出て橋を渡る空港行きの深夜バスを描いた温かい冬の夜景水彩画：灯りのついた窓、後ろに街と川、停留所にスーツケースの旅行者",
+   "figure_alt": "ソウルから第1ターミナルまでの所要時間の棒グラフ：N6000 70分、N6701 80分、N6002 90分、N6703 90分、始発電車59分",
+   "figure_caption": "各深夜バスと始発の空港鉄道でソウル発から第1ターミナルまでの分数（ソウル駅05:20発→T1約06:20着）。深夜バスの時刻は仁川空港のソウル深夜バス時刻表、2026年12月22日確認。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "N6000",
+      "text": "70",
+      "value": 70,
+      "note": "23:20 → 00:30"
+     },
+     {
+      "label": "N6701",
+      "text": "80",
+      "value": 80,
+      "note": "23:00 → 00:20"
+     },
+     {
+      "label": "N6002",
+      "text": "90",
+      "value": 90,
+      "note": "22:20 → 23:50"
+     },
+     {
+      "label": "N6703",
+      "text": "90",
+      "value": 90,
+      "note": "22:20 → 23:50"
+     },
+     {
+      "label": "始発電車",
+      "text": "59",
+      "value": 59,
+      "note": "05:20 → 06:20",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "始発電車より前に仁川空港へ行けますか？",
+     "はい。ソウルの深夜バス4路線（N6002、N6000、N6701、N6703）が22:20〜03:30に出発し、第1ターミナルに04:15〜04:50、第2ターミナルに04:35〜05:07に着きます。"
+    ],
+    [
+     "ソウルから仁川空港への最終深夜バスは？",
+     "清凉里からN6002が03:20（T1 04:50・T2 05:07）、高速ターミナルからN6000が03:30（T1 04:40・T2 04:57）、広渡からN6703が03:15（T1 04:45・T2 05:00）、DDPからN6701が02:55（T1 04:15・T2 04:35）です。"
+    ],
+    [
+     "仁川空港までの深夜バスの料金は？",
+     "N6000とN6002は大人17,000ウォン・子ども10,000ウォン、N6701とN6703は18,000ウォン・12,000ウォンです。N6000の松亭駅停留所は10,000ウォン（子ども6,000）です。"
+    ],
+    [
+     "深夜バスは第1ターミナルと第2ターミナルの両方に止まりますか？",
+     "はい。4路線とも先に第1ターミナル、15〜20分後に第2ターミナルに止まります。航空会社がT2なら降りずに乗っていてください。"
+    ],
+    [
+     "N6002はソウルのどこから出ますか？",
+     "清凉里から出発し、興仁之門（東大門）、光化門のフォーシーズンズホテル、弘大を経て第1・第2ターミナルへ向かいます。空港の案内では清凉里〜T2が110分です。"
+    ]
+   ],
+   "sources": [
+    [
+     "仁川国際空港 — ソウル深夜バス（第1旅客ターミナル）",
+     "https://iasc.airport.kr/ap_ko/979/subview.do"
+    ],
+    [
+     "仁川国際空港 — ソウル深夜バス（第2旅客ターミナル）",
+     "https://iasc.airport.kr/ap_ko/982/subview.do"
+    ],
+    [
+     "空港鉄道（AREX） — ソウル駅時刻表（空港方面）",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "空港鉄道（AREX） — 一般列車の運賃",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ],
+    [
+     "ソウル特別市 — タクシー運賃・深夜割増",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論：電車は05:20から、バスは夜通し走る</h2>\n<p>空港鉄道の一般列車の始発は<strong>ソウル駅を05:20</strong>に出て、第1ターミナルに59分後の<strong>約06:20</strong>に着きます。それより早く空港に着く必要がある便なら、バスかタクシーです。</p>\n<p>空港行きの<strong>ソウル深夜バス</strong>は4路線あります。<strong>N6002</strong>（清凉里）、<strong>N6000</strong>（高速バスターミナル）、<strong>N6701</strong>（東大門デザインプラザ・DDP）、<strong>N6703</strong>（広渡駅）です。運賃は<strong>17,000ウォン</strong>（N6000・N6002）または<strong>18,000ウォン</strong>（N6701・N6703）で、どの路線も先に第1ターミナル、次に第2ターミナルに止まります。</p>\n<p>ソウル発の最終は<strong>03:20</strong>（N6002）、<strong>03:30</strong>（N6000）、<strong>03:15</strong>（N6703）、<strong>02:55</strong>（N6701）で、第1ターミナルには<strong>04:15〜04:50</strong>に着きます。早朝便を拾えるのはこの時間帯です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='timetable'>4路線を一覧で</h2>\n<div class='table-wrap'><table class='data'>\n<caption>ソウル→仁川空港の深夜バス — 出発地、運賃、初発・終発（2026年12月22日確認）</caption>\n<thead><tr><th scope='col'>路線</th><th scope='col'>ソウル側の出発地</th><th scope='col' class='num'>大人運賃</th><th scope='col' class='num'>初発</th><th scope='col' class='num'>終発</th><th scope='col' class='num'>最終のT1 / T2着</th></tr></thead>\n<tbody>\n<tr><td>N6002</td><td>清凉里</td><td class='num'>17,000 ₩</td><td class='num'>22:20</td><td class='num'>03:20</td><td class='num'>04:50 / 05:07</td></tr>\n<tr><td>N6000</td><td>高速バスターミナル</td><td class='num'>17,000 ₩</td><td class='num'>23:20</td><td class='num'>03:30</td><td class='num'>04:40 / 04:57</td></tr>\n<tr><td>N6701</td><td>DDP（東大門デザインプラザ）</td><td class='num'>18,000 ₩</td><td class='num'>23:00</td><td class='num'>02:55</td><td class='num'>04:15 / 04:35</td></tr>\n<tr><td>N6703</td><td>広渡駅（極東アパート）</td><td class='num'>18,000 ₩</td><td class='num'>22:20</td><td class='num'>03:15</td><td class='num'>04:45 / 05:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>仁川国際空港のソウル深夜バス時刻表（第1・第2ターミナルページ）、2026年12月22日確認。子ども運賃はN6000・N6002が10,000ウォン、N6701・N6703が12,000ウォン。時刻はソウル側起点の発時刻で、第1ターミナルまで70〜90分、第2ターミナルまでさらに15〜20分かかります。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='timetable-all'>全便、路線ごとに</h2>\n<div class='table-wrap'><table class='data'>\n<caption>ソウル→仁川空港の深夜バス全便：ソウル発、第1ターミナル着、第2ターミナル着（2026年12月22日確認）</caption>\n<thead><tr><th scope='col'>路線</th><th scope='col' class='num'>ソウル発</th><th scope='col' class='num'>第1ターミナル</th><th scope='col' class='num'>第2ターミナル</th></tr></thead>\n<tbody>\n<tr><td>N6002・清凉里</td><td class='num'>22:20</td><td class='num'>23:50</td><td class='num'>00:07</td></tr>\n<tr><td></td><td class='num'>23:10</td><td class='num'>00:40</td><td class='num'>00:57</td></tr>\n<tr><td></td><td class='num'>01:40</td><td class='num'>03:10</td><td class='num'>03:27</td></tr>\n<tr><td></td><td class='num'>02:10</td><td class='num'>03:40</td><td class='num'>03:57</td></tr>\n<tr><td></td><td class='num'>02:40</td><td class='num'>04:10</td><td class='num'>04:27</td></tr>\n<tr><td></td><td class='num'>03:20</td><td class='num'>04:50</td><td class='num'>05:07</td></tr>\n<tr><td>N6000・高速バスターミナル</td><td class='num'>23:20</td><td class='num'>00:30</td><td class='num'>00:47</td></tr>\n<tr><td></td><td class='num'>00:00</td><td class='num'>01:10</td><td class='num'>01:27</td></tr>\n<tr><td></td><td class='num'>01:40</td><td class='num'>02:50</td><td class='num'>03:07</td></tr>\n<tr><td></td><td class='num'>02:20</td><td class='num'>03:30</td><td class='num'>03:47</td></tr>\n<tr><td></td><td class='num'>03:00</td><td class='num'>04:10</td><td class='num'>04:27</td></tr>\n<tr><td></td><td class='num'>03:30</td><td class='num'>04:40</td><td class='num'>04:57</td></tr>\n<tr><td>N6701・DDP</td><td class='num'>23:00</td><td class='num'>00:20</td><td class='num'>00:40</td></tr>\n<tr><td></td><td class='num'>01:05</td><td class='num'>02:25</td><td class='num'>02:45</td></tr>\n<tr><td></td><td class='num'>01:55</td><td class='num'>03:15</td><td class='num'>03:35</td></tr>\n<tr><td></td><td class='num'>02:55</td><td class='num'>04:15</td><td class='num'>04:35</td></tr>\n<tr><td>N6703・広渡</td><td class='num'>22:20</td><td class='num'>23:50</td><td class='num'>00:05</td></tr>\n<tr><td></td><td class='num'>23:00</td><td class='num'>00:30</td><td class='num'>00:45</td></tr>\n<tr><td></td><td class='num'>01:10</td><td class='num'>02:40</td><td class='num'>02:55</td></tr>\n<tr><td></td><td class='num'>01:50</td><td class='num'>03:20</td><td class='num'>03:35</td></tr>\n<tr><td></td><td class='num'>02:35</td><td class='num'>04:05</td><td class='num'>04:20</td></tr>\n<tr><td></td><td class='num'>03:15</td><td class='num'>04:45</td><td class='num'>05:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>仁川国際空港「ソウル深夜バス」時刻表（T1・T2ページ）、2026年12月22日確認。記載の停留所の発着時刻です。10分前に着いてください。N6701は4便、他3路線は各6便です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='routes'>4路線のソウル側の分担</h2>\n<p>各バスは街の別の方面を担当します。空港の路線案内は第2ターミナルからの累積所要時間なので、第1ターミナルでは20分引いてください。</p>\n<ul>\n<li><strong>N6002（17,000ウォン）</strong>：清凉里 → 興仁之門（東大門） → フォーシーズンズホテル（光化門） → 弘大 → T1 → T2。T2から：弘大65分、フォーシーズンズホテル80分、興仁之門95分、清凉里110分。</li>\n<li><strong>N6000（17,000ウォン）</strong>：高速バスターミナル → 塩倉 → 松亭 → T1 → T2。T2から：松亭駅60分、塩倉70分、高速バスターミナル90分。松亭停留所は10,000ウォン（子ども6,000）。</li>\n<li><strong>N6701（18,000ウォン）</strong>：DDP → 乙支路入口 → ソウル駅 → 麻浦 → T1 → T2。T2から：麻浦70分、ソウル駅80分、乙支路入口85分、DDP 90分。</li>\n<li><strong>N6703（18,000ウォン）</strong>：広渡駅（極東アパート） → 江辺（テクノマート前） → 蚕室ロッテワールド → COEX → 瑞来村 → T1 → T2。T2から：瑞来村70分、COEX 85分、蚕室ロッテワールド90分、江辺100分、広渡105分。</li>\n</ul>\n<p>宿の場所で路線を選びます。明洞とソウル駅はN6701（乙支路入口・ソウル駅経由）、弘大・光化門・東大門はN6002、蚕室・COEXはN6703、江南はN6000です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='flights'>フライトから逆算する</h2>\n<p>出発時刻ではなく、航空会社のチェックイン締切から逆算します。05:20の電車は第1ターミナルに<strong>約06:20</strong>、第2ターミナルにその約7分後に着きます。直通列車（13,000ウォン・43分）はその始発一般列車より後からの運転です。</p>\n<div class='table-wrap'><table class='data'>\n<caption>何時までにターミナルに着きたいかで選ぶ（深夜バスの時刻は2026年12月22日確認）</caption>\n<thead><tr><th scope='col'>ターミナル着の期限</th><th scope='col'>ソウルからの選択肢</th><th scope='col' class='num'>ソウル発</th><th scope='col' class='num'>T1着</th></tr></thead>\n<tbody>\n<tr><td>04:30</td><td>広渡発N6703（これより後の便ではT1に04:30までに着けない）</td><td class='num'>03:15</td><td class='num'>04:45 → 不可</td></tr>\n<tr><td>05:00</td><td>広渡発N6703または清凉里発N6002</td><td class='num'>03:15 / 03:20</td><td class='num'>04:45 / 04:50</td></tr>\n<tr><td>05:30</td><td>高速バスターミナル発N6000</td><td class='num'>03:30</td><td class='num'>04:40</td></tr>\n<tr><td>06:30</td><td>ソウル駅発の始発一般列車</td><td class='num'>05:20</td><td class='num'>~06:20</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>N6701の最終（DDP 02:55）はT1に04:15着で、4路線で最も早い到着です。08:30発の便なら、T1に05:30に着けば3時間あります。03:30か03:20のバスは間に合い、05:20の電車は間に合いません。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='tickets'>運賃・切符・乗り方</h2>\n<p>運賃は定額で、<strong>N6000・N6002が17,000ウォン</strong>（子ども10,000）、<strong>N6701・N6703が18,000ウォン</strong>（子ども12,000）です。空港の運賃表では、切符は窓口と券売機で買え、N6701・N6703は<strong>T-money GOアプリ</strong>にも対応しています。</p>\n<p>4路線とも<strong>先に第1ターミナル</strong>、15〜20分後に<strong>第2ターミナル</strong>に止まります。降りる前に航空会社のターミナルを確認してください。運行会社の電話：空港リムジン <strong>02-2664-9898</strong>（N6000・N6002）、韓国空港リムジン <strong>02-2667-0386</strong>（N6701・N6703）。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>最終バスを逃したら：タクシーと深夜メーター</h2>\n<p>最終バスの後はタクシーです。ソウルのメーターは<strong>4,800ウォン</strong>（最初の1.6km）、その後131mごとに100ウォン、深夜割増は<strong>22:00〜23:00が20%、23:00〜02:00が40%、02:00〜04:00が再び20%</strong>です。5kmを23:30に乗ると<strong>10,340ウォン</strong>、昼間は7,400ウォンです。</p>\n<p>空港まではメーターではなく、空港タクシーの目安額で、弘大55,000〜65,000ウォンから蚕室80,000〜95,000ウォン（ソウル駅・明洞65,000〜75,000、江南75,000〜90,000）、通行料込みで50〜80分です。4人で65,000〜75,000ウォンのタクシーを分けると1人16,250〜18,750ウォンで、深夜バスとほぼ同じです。</p>\n{{CTA}}\n</section>"
+  },
+  "zh-tw": {
+   "short": "首爾→仁川機場深夜巴士：4條路線、17,000–18,000韓元",
+   "kicker": "K-TripKit 部落格 · 機場與交通",
+   "h1": "首班車之前從首爾去仁川機場：四條深夜巴士，逐站整理",
+   "title": "首爾→仁川機場 05:20 前：四條深夜巴士，17,000韓元起",
+   "headline": "還沒有電車？四條深夜巴士仍從首爾開往仁川機場",
+   "lead": "機場鐵路首班車從首爾站05:20出發、約06:20抵達第1航廈，對清晨航班來說太晚。在那之前有四條深夜巴士從首爾開出，票價17,000–18,000韓元：N6002（清涼里）、N6000（高速巴士客運站）、N6701（DDP）、N6703（廣渡）。",
+   "description": "首班車之前的首爾→仁川機場：深夜巴士N6002 N6000 N6701 N6703時刻、首爾停靠站、17,000–18,000韓元票價與T1、T2抵達時間，2026-12-22確認。",
+   "summary": [
+    "機場鐵路首班車從首爾站05:20出發，約06:20到第1航廈；在那之前有四條深夜巴士從首爾開往T1與T2，票價17,000韓元（N6000、N6002）或18,000韓元（N6701、N6703）。",
+    "清涼里發的N6002為22:20–03:20（末班T1 04:50、T2 05:07抵達）；高速巴士客運站發的N6000為23:20–03:30；DDP發的N6701為23:00–02:55；廣渡發的N6703為22:20–03:15。",
+    "到T1需70–90分鐘，再到T2多15–20分鐘；機場說明可在售票口與售票機購票（N6701、N6703也可用T-money GO應用程式）。"
+   ],
+   "keywords": [
+    "首爾 仁川機場 深夜巴士",
+    "N6002 清涼里 時刻",
+    "仁川機場 清晨 巴士",
+    "仁川機場 首班車 0520",
+    "深夜巴士 首爾 機場"
+   ],
+   "cover_alt": "一輛深夜巴士駛出首爾、過橋前往機場的暖色冬夜水彩畫：亮著的車窗，後方城市的燈與河，站牌旁拖著行李的旅客",
+   "figure_alt": "首爾到第1航廈所需分鐘長條圖：N6000 70分、N6701 80分、N6002 90分、N6703 90分、首班電車59分",
+   "figure_caption": "各深夜巴士與首班機場普通列車從首爾出發到第1航廈的分鐘數（首爾站05:20 → T1約06:20）。深夜巴士時刻來自仁川機場深夜巴士時刻表，2026-12-22 確認。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "N6000",
+      "text": "70",
+      "value": 70,
+      "note": "23:20 → 00:30"
+     },
+     {
+      "label": "N6701",
+      "text": "80",
+      "value": 80,
+      "note": "23:00 → 00:20"
+     },
+     {
+      "label": "N6002",
+      "text": "90",
+      "value": 90,
+      "note": "22:20 → 23:50"
+     },
+     {
+      "label": "N6703",
+      "text": "90",
+      "value": 90,
+      "note": "22:20 → 23:50"
+     },
+     {
+      "label": "首班電車",
+      "text": "59",
+      "value": 59,
+      "note": "05:20 → 06:20",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "首班車之前能到仁川機場嗎？",
+     "可以。四條首爾深夜巴士（N6002、N6000、N6701、N6703）在22:20到03:30之間出發，第1航廈04:15–04:50、第2航廈04:35–05:07抵達。"
+    ],
+    [
+     "從首爾到仁川機場的最後一班深夜巴士是？",
+     "清涼里N6002為03:20（T1 04:50、T2 05:07）；高速巴士客運站N6000為03:30（T1 04:40、T2 04:57）；廣渡N6703為03:15（T1 04:45、T2 05:00）；DDP N6701為02:55（T1 04:15、T2 04:35）。"
+    ],
+    [
+     "到仁川機場的深夜巴士多少錢？",
+     "N6000與N6002成人17,000韓元、兒童10,000韓元；N6701與N6703成人18,000韓元、兒童12,000韓元。N6000的松亭站停靠站為10,000韓元（兒童6,000）。"
+    ],
+    [
+     "深夜巴士會停第1航廈和第2航廈嗎？",
+     "會。四條路線都先停第1航廈，15–20分鐘後停第2航廈，如果你的航空公司使用T2就不要下車。"
+    ],
+    [
+     "N6002在首爾從哪裡出發？",
+     "從清涼里出發，經興仁之門（東大門）、光化門四季酒店、弘大，再到第1與第2航廈。機場說明清涼里到T2為110分鐘。"
+    ]
+   ],
+   "sources": [
+    [
+     "仁川國際機場 — 首爾深夜巴士（第1航廈）",
+     "https://iasc.airport.kr/ap_ko/979/subview.do"
+    ],
+    [
+     "仁川國際機場 — 首爾深夜巴士（第2航廈）",
+     "https://iasc.airport.kr/ap_ko/982/subview.do"
+    ],
+    [
+     "機場鐵道（AREX） — 首爾站時刻表（往機場方向）",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "機場鐵道（AREX） — 普通列車票價",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ],
+    [
+     "首爾特別市 — 計程車費與夜間加成",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論：電車05:20才開始，巴士整夜都在跑</h2>\n<p>機場鐵路普通列車首班車<strong>05:20從首爾站</strong>出發，59分鐘後約<strong>06:20</strong>抵達第1航廈。如果需要比這更早到機場，就是巴士或計程車。</p>\n<p>往機場方向的<strong>首爾深夜巴士</strong>有四條：<strong>N6002</strong>（清涼里）、<strong>N6000</strong>（高速巴士客運站）、<strong>N6701</strong>（東大門設計廣場DDP）、<strong>N6703</strong>（廣渡站）。票價為<strong>17,000韓元</strong>（N6000、N6002）或<strong>18,000韓元</strong>（N6701、N6703），每條路線都先停第1航廈、再停第2航廈。</p>\n<p>從首爾出發的末班車是<strong>03:20</strong>（N6002）、<strong>03:30</strong>（N6000）、<strong>03:15</strong>（N6703）、<strong>02:55</strong>（N6701），在第1航廈<strong>04:15–04:50</strong>抵達。清晨航班靠的就是這個時段。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='timetable'>四條路線一覽</h2>\n<div class='table-wrap'><table class='data'>\n<caption>首爾→仁川機場深夜巴士 — 出發地、票價、首班與末班（2026-12-22 確認）</caption>\n<thead><tr><th scope='col'>路線</th><th scope='col'>首爾出發地</th><th scope='col' class='num'>成人票價</th><th scope='col' class='num'>首爾首班</th><th scope='col' class='num'>首爾末班</th><th scope='col' class='num'>末班抵T1 / T2</th></tr></thead>\n<tbody>\n<tr><td>N6002</td><td>清涼里</td><td class='num'>17,000 ₩</td><td class='num'>22:20</td><td class='num'>03:20</td><td class='num'>04:50 / 05:07</td></tr>\n<tr><td>N6000</td><td>高速巴士客運站</td><td class='num'>17,000 ₩</td><td class='num'>23:20</td><td class='num'>03:30</td><td class='num'>04:40 / 04:57</td></tr>\n<tr><td>N6701</td><td>DDP（東大門設計廣場）</td><td class='num'>18,000 ₩</td><td class='num'>23:00</td><td class='num'>02:55</td><td class='num'>04:15 / 04:35</td></tr>\n<tr><td>N6703</td><td>廣渡站（極東公寓）</td><td class='num'>18,000 ₩</td><td class='num'>22:20</td><td class='num'>03:15</td><td class='num'>04:45 / 05:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>仁川國際機場「首爾深夜巴士」時刻表（第1、第2航廈頁面），2026-12-22 確認。兒童票價：N6000、N6002為10,000韓元，N6701、N6703為12,000韓元。時刻為首爾起點發車時間；到第1航廈需70–90分鐘，到第2航廈再多15–20分鐘。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='timetable-all'>全部班次，逐條路線</h2>\n<div class='table-wrap'><table class='data'>\n<caption>每班首爾→仁川機場深夜巴士：首爾發車、第1航廈抵達、第2航廈抵達（2026-12-22 確認）</caption>\n<thead><tr><th scope='col'>路線</th><th scope='col' class='num'>首爾發車</th><th scope='col' class='num'>第1航廈</th><th scope='col' class='num'>第2航廈</th></tr></thead>\n<tbody>\n<tr><td>N6002 · 清涼里</td><td class='num'>22:20</td><td class='num'>23:50</td><td class='num'>00:07</td></tr>\n<tr><td></td><td class='num'>23:10</td><td class='num'>00:40</td><td class='num'>00:57</td></tr>\n<tr><td></td><td class='num'>01:40</td><td class='num'>03:10</td><td class='num'>03:27</td></tr>\n<tr><td></td><td class='num'>02:10</td><td class='num'>03:40</td><td class='num'>03:57</td></tr>\n<tr><td></td><td class='num'>02:40</td><td class='num'>04:10</td><td class='num'>04:27</td></tr>\n<tr><td></td><td class='num'>03:20</td><td class='num'>04:50</td><td class='num'>05:07</td></tr>\n<tr><td>N6000 · 高速巴士客運站</td><td class='num'>23:20</td><td class='num'>00:30</td><td class='num'>00:47</td></tr>\n<tr><td></td><td class='num'>00:00</td><td class='num'>01:10</td><td class='num'>01:27</td></tr>\n<tr><td></td><td class='num'>01:40</td><td class='num'>02:50</td><td class='num'>03:07</td></tr>\n<tr><td></td><td class='num'>02:20</td><td class='num'>03:30</td><td class='num'>03:47</td></tr>\n<tr><td></td><td class='num'>03:00</td><td class='num'>04:10</td><td class='num'>04:27</td></tr>\n<tr><td></td><td class='num'>03:30</td><td class='num'>04:40</td><td class='num'>04:57</td></tr>\n<tr><td>N6701 · DDP</td><td class='num'>23:00</td><td class='num'>00:20</td><td class='num'>00:40</td></tr>\n<tr><td></td><td class='num'>01:05</td><td class='num'>02:25</td><td class='num'>02:45</td></tr>\n<tr><td></td><td class='num'>01:55</td><td class='num'>03:15</td><td class='num'>03:35</td></tr>\n<tr><td></td><td class='num'>02:55</td><td class='num'>04:15</td><td class='num'>04:35</td></tr>\n<tr><td>N6703 · 廣渡</td><td class='num'>22:20</td><td class='num'>23:50</td><td class='num'>00:05</td></tr>\n<tr><td></td><td class='num'>23:00</td><td class='num'>00:30</td><td class='num'>00:45</td></tr>\n<tr><td></td><td class='num'>01:10</td><td class='num'>02:40</td><td class='num'>02:55</td></tr>\n<tr><td></td><td class='num'>01:50</td><td class='num'>03:20</td><td class='num'>03:35</td></tr>\n<tr><td></td><td class='num'>02:35</td><td class='num'>04:05</td><td class='num'>04:20</td></tr>\n<tr><td></td><td class='num'>03:15</td><td class='num'>04:45</td><td class='num'>05:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>仁川國際機場「首爾深夜巴士」時刻表（T1、T2頁面），2026-12-22 確認。時間為所標停靠站的發車與抵達時間，請提前10分鐘到站。N6701有四班，其他三條路線各六班。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='routes'>四條路線如何分擔首爾</h2>\n<p>每條巴士負責城市不同的一側。機場的路線說明給的是從第2航廈起算的累計行車時間，到第1航廈要減20分鐘。</p>\n<ul>\n<li><strong>N6002（17,000韓元）</strong>：清涼里 → 興仁之門（東大門） → 光化門四季酒店 → 弘大 → T1 → T2。從T2起：弘大65分、四季酒店80分、興仁之門95分、清涼里110分。</li>\n<li><strong>N6000（17,000韓元）</strong>：高速巴士客運站 → 鹽倉 → 松亭 → T1 → T2。從T2起：松亭站60分、鹽倉70分、高速巴士客運站90分。松亭停靠站為10,000韓元（兒童6,000）。</li>\n<li><strong>N6701（18,000韓元）</strong>：DDP → 乙支路入口 → 首爾站 → 麻浦 → T1 → T2。從T2起：麻浦70分、首爾站80分、乙支路入口85分、DDP 90分。</li>\n<li><strong>N6703（18,000韓元）</strong>：廣渡站（極東公寓） → 江邊（Techno Mart前） → 蠶室樂天世界 → COEX → 瑞來村 → T1 → T2。從T2起：瑞來村70分、COEX 85分、蠶室樂天世界90分、江邊100分、廣渡105分。</li>\n</ul>\n<p>依住宿地選路線：明洞與首爾站在N6701（經乙支路入口、首爾站）；弘大、光化門、東大門在N6002；蠶室與COEX在N6703；江南在N6000。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='flights'>從航班時間倒推</h2>\n<p>從航空公司的報到截止時間倒推，而不是從起飛時間。05:20的電車約<strong>06:20</strong>到第1航廈，第2航廈再晚約七分鐘；直達列車（13,000韓元、43分鐘）比那班首班普通車更晚才開始。</p>\n<div class='table-wrap'><table class='data'>\n<caption>要在幾點前到航廈，該選哪一班（深夜巴士時刻 2026-12-22 確認）</caption>\n<thead><tr><th scope='col'>要在航廈前抵達</th><th scope='col'>首爾出發選項</th><th scope='col' class='num'>首爾發車</th><th scope='col' class='num'>T1抵達</th></tr></thead>\n<tbody>\n<tr><td>04:30</td><td>廣渡N6703（沒有更晚的班次能在04:30前到T1）</td><td class='num'>03:15</td><td class='num'>04:45 → 不行</td></tr>\n<tr><td>05:00</td><td>廣渡N6703或清涼里N6002</td><td class='num'>03:15 / 03:20</td><td class='num'>04:45 / 04:50</td></tr>\n<tr><td>05:30</td><td>高速巴士客運站N6000</td><td class='num'>03:30</td><td class='num'>04:40</td></tr>\n<tr><td>06:30</td><td>首爾站首班普通列車</td><td class='num'>05:20</td><td class='num'>~06:20</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>N6701末班（DDP 02:55）於04:15抵達T1，是四條路線中最早的抵達。若是08:30起飛，05:30到達T1就留有三小時：03:30或03:20的巴士做得到，05:20的電車做不到。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='tickets'>票價、購票與乘車</h2>\n<p>票價固定：<strong>N6000、N6002為17,000韓元</strong>（兒童10,000），<strong>N6701、N6703為18,000韓元</strong>（兒童12,000）。機場的票價表列出可在售票口與售票機購票，N6701與N6703也可使用<strong>T-money GO應用程式</strong>。</p>\n<p>四條路線都<strong>先停第1航廈</strong>，15–20分鐘後停<strong>第2航廈</strong>——下車前確認你的航空公司使用哪個航廈。營運公司電話：Airport Limousine <strong>02-2664-9898</strong>（N6000、N6002）、Korea Airport Limousine <strong>02-2667-0386</strong>（N6701、N6703）。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>錯過末班巴士：計程車與夜間計費</h2>\n<p>末班巴士之後只能搭計程車。首爾計程車起跳<strong>4,800韓元</strong>（1.6公里），之後每131公尺加100韓元；夜間加成是<strong>22:00–23:00為20%、23:00–02:00為40%、02:00–04:00再回到20%</strong>。5公里在23:30是<strong>10,340韓元</strong>，白天為7,400韓元。</p>\n<p>到機場不是照表計費，而是機場計程車的估價：弘大55,000–65,000韓元到蠶室80,000–95,000韓元（首爾站、明洞65,000–75,000；江南75,000–90,000），含通行費、約50–80分鐘。四人分攤65,000–75,000韓元的車資，每人約16,250–18,750韓元，和深夜巴士差不多。</p>\n{{CTA}}\n</section>"
+  },
+  "zh-cn": {
+   "short": "首尔→仁川机场深夜巴士：4条路线、17,000–18,000韩元",
+   "kicker": "K-TripKit 博客 · 机场与交通",
+   "h1": "首班车之前从首尔去仁川机场：四条深夜巴士，逐站整理",
+   "title": "首尔→仁川机场 05:20 前：四条深夜巴士，17,000韩元起",
+   "headline": "还没有电车？四条深夜巴士仍从首尔开往仁川机场",
+   "lead": "机场铁路首班车从首尔站05:20出发、约06:20到达第1航站楼，对清晨航班来说太晚。在那之前有四条深夜巴士从首尔开出，票价17,000–18,000韩元：N6002（清凉里）、N6000（高速巴士客运站）、N6701（DDP）、N6703（广渡）。",
+   "description": "首班车之前的首尔→仁川机场：深夜巴士N6002 N6000 N6701 N6703时刻、首尔停靠站、17,000–18,000韩元票价与T1、T2到达时间，2026-12-22确认。",
+   "summary": [
+    "机场铁路首班车从首尔站05:20出发，约06:20到第1航站楼；在那之前有四条深夜巴士从首尔开往T1与T2，票价17,000韩元（N6000、N6002）或18,000韩元（N6701、N6703）。",
+    "清凉里发的N6002为22:20–03:20（末班T1 04:50、T2 05:07到达）；高速巴士客运站发的N6000为23:20–03:30；DDP发的N6701为23:00–02:55；广渡发的N6703为22:20–03:15。",
+    "到T1需70–90分钟，再到T2多15–20分钟；机场说明可在售票口与售票机购票（N6701、N6703也可用T-money GO应用）。"
+   ],
+   "keywords": [
+    "首尔 仁川机场 深夜巴士",
+    "N6002 清凉里 时刻",
+    "仁川机场 清晨 巴士",
+    "仁川机场 首班车 0520",
+    "深夜巴士 首尔 机场"
+   ],
+   "cover_alt": "一辆深夜巴士驶出首尔、过桥前往机场的暖色冬夜水彩画：亮着的车窗，后方城市的灯与河，站牌旁拖着行李的旅客",
+   "figure_alt": "首尔到第1航站楼所需分钟柱状图：N6000 70分、N6701 80分、N6002 90分、N6703 90分、首班电车59分",
+   "figure_caption": "各深夜巴士与首班机场普通列车从首尔出发到第1航站楼的分钟数（首尔站05:20 → T1约06:20）。深夜巴士时刻来自仁川机场深夜巴士时刻表，2026-12-22 确认。",
+   "figure": {
+    "unit": "分",
+    "bars": [
+     {
+      "label": "N6000",
+      "text": "70",
+      "value": 70,
+      "note": "23:20 → 00:30"
+     },
+     {
+      "label": "N6701",
+      "text": "80",
+      "value": 80,
+      "note": "23:00 → 00:20"
+     },
+     {
+      "label": "N6002",
+      "text": "90",
+      "value": 90,
+      "note": "22:20 → 23:50"
+     },
+     {
+      "label": "N6703",
+      "text": "90",
+      "value": 90,
+      "note": "22:20 → 23:50"
+     },
+     {
+      "label": "首班电车",
+      "text": "59",
+      "value": 59,
+      "note": "05:20 → 06:20",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "首班车之前能到仁川机场吗？",
+     "可以。四条首尔深夜巴士（N6002、N6000、N6701、N6703）在22:20到03:30之间出发，第1航站楼04:15–04:50、第2航站楼04:35–05:07到达。"
+    ],
+    [
+     "从首尔到仁川机场的最后一班深夜巴士是？",
+     "清凉里N6002为03:20（T1 04:50、T2 05:07）；高速巴士客运站N6000为03:30（T1 04:40、T2 04:57）；广渡N6703为03:15（T1 04:45、T2 05:00）；DDP N6701为02:55（T1 04:15、T2 04:35）。"
+    ],
+    [
+     "到仁川机场的深夜巴士多少钱？",
+     "N6000与N6002成人17,000韩元、儿童10,000韩元；N6701与N6703成人18,000韩元、儿童12,000韩元。N6000的松亭站停靠站为10,000韩元（儿童6,000）。"
+    ],
+    [
+     "深夜巴士会停第1航站楼和第2航站楼吗？",
+     "会。四条路线都先停第1航站楼，15–20分钟后停第2航站楼，如果你的航空公司使用T2就不要下车。"
+    ],
+    [
+     "N6002在首尔从哪里出发？",
+     "从清凉里出发，经兴仁之门（东大门）、光化门四季酒店、弘大，再到第1与第2航站楼。机场说明清凉里到T2为110分钟。"
+    ]
+   ],
+   "sources": [
+    [
+     "仁川国际机场 — 首尔深夜巴士（第1航站楼）",
+     "https://iasc.airport.kr/ap_ko/979/subview.do"
+    ],
+    [
+     "仁川国际机场 — 首尔深夜巴士（第2航站楼）",
+     "https://iasc.airport.kr/ap_ko/982/subview.do"
+    ],
+    [
+     "机场铁道（AREX） — 首尔站时刻表（往机场方向）",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "机场铁道（AREX） — 普通列车票价",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ],
+    [
+     "首尔特别市 — 出租车费与夜间加成",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>结论：电车05:20才开始，巴士整夜都在跑</h2>\n<p>机场铁路普通列车首班车<strong>05:20从首尔站</strong>出发，59分钟后约<strong>06:20</strong>到达第1航站楼。如果需要比这更早到机场，就是巴士或出租车。</p>\n<p>往机场方向的<strong>首尔深夜巴士</strong>有四条：<strong>N6002</strong>（清凉里）、<strong>N6000</strong>（高速巴士客运站）、<strong>N6701</strong>（东大门设计广场DDP）、<strong>N6703</strong>（广渡站）。票价为<strong>17,000韩元</strong>（N6000、N6002）或<strong>18,000韩元</strong>（N6701、N6703），每条路线都先停第1航站楼、再停第2航站楼。</p>\n<p>从首尔出发的末班车是<strong>03:20</strong>（N6002）、<strong>03:30</strong>（N6000）、<strong>03:15</strong>（N6703）、<strong>02:55</strong>（N6701），在第1航站楼<strong>04:15–04:50</strong>到达。清晨航班靠的就是这个时段。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='timetable'>四条路线一览</h2>\n<div class='table-wrap'><table class='data'>\n<caption>首尔→仁川机场深夜巴士 — 出发地、票价、首班与末班（2026-12-22 确认）</caption>\n<thead><tr><th scope='col'>路线</th><th scope='col'>首尔出发地</th><th scope='col' class='num'>成人票价</th><th scope='col' class='num'>首尔首班</th><th scope='col' class='num'>首尔末班</th><th scope='col' class='num'>末班抵T1 / T2</th></tr></thead>\n<tbody>\n<tr><td>N6002</td><td>清凉里</td><td class='num'>17,000 ₩</td><td class='num'>22:20</td><td class='num'>03:20</td><td class='num'>04:50 / 05:07</td></tr>\n<tr><td>N6000</td><td>高速巴士客运站</td><td class='num'>17,000 ₩</td><td class='num'>23:20</td><td class='num'>03:30</td><td class='num'>04:40 / 04:57</td></tr>\n<tr><td>N6701</td><td>DDP（东大门设计广场）</td><td class='num'>18,000 ₩</td><td class='num'>23:00</td><td class='num'>02:55</td><td class='num'>04:15 / 04:35</td></tr>\n<tr><td>N6703</td><td>广渡站（极东公寓）</td><td class='num'>18,000 ₩</td><td class='num'>22:20</td><td class='num'>03:15</td><td class='num'>04:45 / 05:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>仁川国际机场“首尔深夜巴士”时刻表（第1、第2航站楼页面），2026-12-22 确认。儿童票价：N6000、N6002为10,000韩元，N6701、N6703为12,000韩元。时刻为首尔起点发车时间；到第1航站楼需70–90分钟，到第2航站楼再多15–20分钟。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='timetable-all'>全部班次，逐条路线</h2>\n<div class='table-wrap'><table class='data'>\n<caption>每班首尔→仁川机场深夜巴士：首尔发车、第1航站楼到达、第2航站楼到达（2026-12-22 确认）</caption>\n<thead><tr><th scope='col'>路线</th><th scope='col' class='num'>首尔发车</th><th scope='col' class='num'>第1航站楼</th><th scope='col' class='num'>第2航站楼</th></tr></thead>\n<tbody>\n<tr><td>N6002 · 清凉里</td><td class='num'>22:20</td><td class='num'>23:50</td><td class='num'>00:07</td></tr>\n<tr><td></td><td class='num'>23:10</td><td class='num'>00:40</td><td class='num'>00:57</td></tr>\n<tr><td></td><td class='num'>01:40</td><td class='num'>03:10</td><td class='num'>03:27</td></tr>\n<tr><td></td><td class='num'>02:10</td><td class='num'>03:40</td><td class='num'>03:57</td></tr>\n<tr><td></td><td class='num'>02:40</td><td class='num'>04:10</td><td class='num'>04:27</td></tr>\n<tr><td></td><td class='num'>03:20</td><td class='num'>04:50</td><td class='num'>05:07</td></tr>\n<tr><td>N6000 · 高速巴士客运站</td><td class='num'>23:20</td><td class='num'>00:30</td><td class='num'>00:47</td></tr>\n<tr><td></td><td class='num'>00:00</td><td class='num'>01:10</td><td class='num'>01:27</td></tr>\n<tr><td></td><td class='num'>01:40</td><td class='num'>02:50</td><td class='num'>03:07</td></tr>\n<tr><td></td><td class='num'>02:20</td><td class='num'>03:30</td><td class='num'>03:47</td></tr>\n<tr><td></td><td class='num'>03:00</td><td class='num'>04:10</td><td class='num'>04:27</td></tr>\n<tr><td></td><td class='num'>03:30</td><td class='num'>04:40</td><td class='num'>04:57</td></tr>\n<tr><td>N6701 · DDP</td><td class='num'>23:00</td><td class='num'>00:20</td><td class='num'>00:40</td></tr>\n<tr><td></td><td class='num'>01:05</td><td class='num'>02:25</td><td class='num'>02:45</td></tr>\n<tr><td></td><td class='num'>01:55</td><td class='num'>03:15</td><td class='num'>03:35</td></tr>\n<tr><td></td><td class='num'>02:55</td><td class='num'>04:15</td><td class='num'>04:35</td></tr>\n<tr><td>N6703 · 广渡</td><td class='num'>22:20</td><td class='num'>23:50</td><td class='num'>00:05</td></tr>\n<tr><td></td><td class='num'>23:00</td><td class='num'>00:30</td><td class='num'>00:45</td></tr>\n<tr><td></td><td class='num'>01:10</td><td class='num'>02:40</td><td class='num'>02:55</td></tr>\n<tr><td></td><td class='num'>01:50</td><td class='num'>03:20</td><td class='num'>03:35</td></tr>\n<tr><td></td><td class='num'>02:35</td><td class='num'>04:05</td><td class='num'>04:20</td></tr>\n<tr><td></td><td class='num'>03:15</td><td class='num'>04:45</td><td class='num'>05:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>仁川国际机场“首尔深夜巴士”时刻表（T1、T2页面），2026-12-22 确认。时间为所标停靠站的发车与到达时间，请提前10分钟到站。N6701有四班，其他三条路线各六班。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='routes'>四条路线如何分担首尔</h2>\n<p>每条巴士负责城市不同的一侧。机场的路线说明给的是从第2航站楼起算的累计行车时间，到第1航站楼要减20分钟。</p>\n<ul>\n<li><strong>N6002（17,000韩元）</strong>：清凉里 → 兴仁之门（东大门） → 光化门四季酒店 → 弘大 → T1 → T2。从T2起：弘大65分、四季酒店80分、兴仁之门95分、清凉里110分。</li>\n<li><strong>N6000（17,000韩元）</strong>：高速巴士客运站 → 盐仓 → 松亭 → T1 → T2。从T2起：松亭站60分、盐仓70分、高速巴士客运站90分。松亭停靠站为10,000韩元（儿童6,000）。</li>\n<li><strong>N6701（18,000韩元）</strong>：DDP → 乙支路入口 → 首尔站 → 麻浦 → T1 → T2。从T2起：麻浦70分、首尔站80分、乙支路入口85分、DDP 90分。</li>\n<li><strong>N6703（18,000韩元）</strong>：广渡站（极东公寓） → 江边（Techno Mart前） → 蚕室乐天世界 → COEX → 瑞来村 → T1 → T2。从T2起：瑞来村70分、COEX 85分、蚕室乐天世界90分、江边100分、广渡105分。</li>\n</ul>\n<p>依住宿地选路线：明洞与首尔站在N6701（经乙支路入口、首尔站）；弘大、光化门、东大门在N6002；蚕室与COEX在N6703；江南在N6000。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='flights'>从航班时间倒推</h2>\n<p>从航空公司的值机截止时间倒推，而不是从起飞时间。05:20的电车约<strong>06:20</strong>到第1航站楼，第2航站楼再晚约七分钟；直达列车（13,000韩元、43分钟）比那班首班普通车更晚才开始。</p>\n<div class='table-wrap'><table class='data'>\n<caption>要在几点前到航站楼，该选哪一班（深夜巴士时刻 2026-12-22 确认）</caption>\n<thead><tr><th scope='col'>要在航站楼前到达</th><th scope='col'>首尔出发选项</th><th scope='col' class='num'>首尔发车</th><th scope='col' class='num'>T1到达</th></tr></thead>\n<tbody>\n<tr><td>04:30</td><td>广渡N6703（没有更晚的班次能在04:30前到T1）</td><td class='num'>03:15</td><td class='num'>04:45 → 不行</td></tr>\n<tr><td>05:00</td><td>广渡N6703或清凉里N6002</td><td class='num'>03:15 / 03:20</td><td class='num'>04:45 / 04:50</td></tr>\n<tr><td>05:30</td><td>高速巴士客运站N6000</td><td class='num'>03:30</td><td class='num'>04:40</td></tr>\n<tr><td>06:30</td><td>首尔站首班普通列车</td><td class='num'>05:20</td><td class='num'>~06:20</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>N6701末班（DDP 02:55）于04:15到达T1，是四条路线中最早的到达。若是08:30起飞，05:30到达T1就留有三小时：03:30或03:20的巴士做得到，05:20的电车做不到。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='tickets'>票价、购票与乘车</h2>\n<p>票价固定：<strong>N6000、N6002为17,000韩元</strong>（儿童10,000），<strong>N6701、N6703为18,000韩元</strong>（儿童12,000）。机场的票价表列出可在售票口与售票机购票，N6701与N6703也可使用<strong>T-money GO应用</strong>。</p>\n<p>四条路线都<strong>先停第1航站楼</strong>，15–20分钟后停<strong>第2航站楼</strong>——下车前确认你的航空公司使用哪个航站楼。运营公司电话：Airport Limousine <strong>02-2664-9898</strong>（N6000、N6002）、Korea Airport Limousine <strong>02-2667-0386</strong>（N6701、N6703）。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>错过末班巴士：出租车与夜间计费</h2>\n<p>末班巴士之后只能搭出租车。首尔出租车起步价<strong>4,800韩元</strong>（1.6公里），之后每131米加100韩元；夜间加成是<strong>22:00–23:00为20%、23:00–02:00为40%、02:00–04:00再回到20%</strong>。5公里在23:30是<strong>10,340韩元</strong>，白天为7,400韩元。</p>\n<p>到机场不是照表计费，而是机场出租车的估价：弘大55,000–65,000韩元到蚕室80,000–95,000韩元（首尔站、明洞65,000–75,000；江南75,000–90,000），含通行费、约50–80分钟。四人分摊65,000–75,000韩元的车费，每人约16,250–18,750韩元，和深夜巴士差不多。</p>\n{{CTA}}\n</section>"
+  },
+  "ko": {
+   "short": "서울→인천공항 심야버스: 4개 노선, 17,000~18,000원",
+   "kicker": "K-TripKit 블로그 · 공항·교통",
+   "h1": "첫 열차 전에 인천공항으로: 서울 출발 심야버스 4개 노선, 정류장별 정리",
+   "title": "서울→인천공항 05:20 전: 심야버스 4개 노선, 17,000원부터",
+   "headline": "아직 열차가 없다면? 서울에서 인천공항으로 가는 심야버스 4개 노선",
+   "lead": "공항철도 첫 열차는 서울역 05:20 출발, 제1터미널에는 약 06:20 도착이라 새벽 비행기에는 늦습니다. 그 전에는 심야버스 4개 노선이 17,000~18,000원으로 서울을 떠납니다. N6002(청량리), N6000(고속터미널), N6701(DDP), N6703(광나루)입니다.",
+   "description": "첫 열차 전 서울→인천공항: 심야버스 N6002 N6000 N6701 N6703 시간표, 서울 정류장, 17,000~18,000원 운임, T1·T2 도착 시각(2026-12-22 확인).",
+   "summary": [
+    "공항철도 첫 열차는 서울역 05:20 출발으로 제1터미널에 약 06:20 도착합니다. 그 전에는 심야버스 4개 노선이 서울에서 T1·T2로 17,000원(N6000·N6002) 또는 18,000원(N6701·N6703)에 다닙니다.",
+    "청량리발 N6002는 22:20~03:20(막차 T1 04:50·T2 05:07 도착), 고속터미널발 N6000은 23:20~03:30, DDP발 N6701은 23:00~02:55, 광나루발 N6703은 22:20~03:15입니다.",
+    "T1까지 70~90분, T2까지는 15~20분이 더 걸립니다. 공항 안내상 승차권은 매표소·무인발권기에서 살 수 있고 N6701·N6703은 T-money GO 앱도 됩니다."
+   ],
+   "keywords": [
+    "서울 인천공항 심야버스",
+    "N6002 청량리 시간표",
+    "인천공항 새벽 버스",
+    "인천공항 첫차 0520",
+    "심야버스 서울 공항"
+   ],
+   "cover_alt": "서울을 빠져나와 다리를 건너는 공항행 심야버스를 그린 따뜻한 겨울 밤 수채화: 불 켜진 창, 뒤로 보이는 도시와 강, 정류장에 선 여행자와 캐리어",
+   "figure_alt": "서울에서 제1터미널까지 걸리는 시간 막대 차트: N6000 70분, N6701 80분, N6002 90분, N6703 90분, 첫 열차 59분",
+   "figure_caption": "심야버스별·첫 일반열차의 서울 출발부터 제1터미널까지 걸리는 분(서울역 05:20 → T1 약 06:20). 심야버스 시각은 인천공항 서울 심야버스 시간표, 2026-12-22 확인.",
+   "figure": {
+    "unit": "분",
+    "bars": [
+     {
+      "label": "N6000",
+      "text": "70",
+      "value": 70,
+      "note": "23:20 → 00:30"
+     },
+     {
+      "label": "N6701",
+      "text": "80",
+      "value": 80,
+      "note": "23:00 → 00:20"
+     },
+     {
+      "label": "N6002",
+      "text": "90",
+      "value": 90,
+      "note": "22:20 → 23:50"
+     },
+     {
+      "label": "N6703",
+      "text": "90",
+      "value": 90,
+      "note": "22:20 → 23:50"
+     },
+     {
+      "label": "첫 열차",
+      "text": "59",
+      "value": 59,
+      "note": "05:20 → 06:20",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "첫 열차 전에 인천공항에 갈 수 있나요?",
+     "네. 서울 심야버스 4개 노선(N6002·N6000·N6701·N6703)이 22:20~03:30에 출발해 제1터미널에 04:15~04:50, 제2터미널에 04:35~05:07 도착합니다."
+    ],
+    [
+     "서울에서 인천공항으로 가는 마지막 심야버스는?",
+     "청량리 N6002가 03:20(T1 04:50·T2 05:07), 고속터미널 N6000이 03:30(T1 04:40·T2 04:57), 광나루 N6703이 03:15(T1 04:45·T2 05:00), DDP N6701이 02:55(T1 04:15·T2 04:35)입니다."
+    ],
+    [
+     "인천공항 가는 심야버스 요금은?",
+     "N6000·N6002는 성인 17,000원·어린이 10,000원, N6701·N6703은 18,000원·12,000원입니다. N6000의 송정역 정류장은 10,000원(어린이 6,000원)입니다."
+    ],
+    [
+     "심야버스는 제1터미널과 제2터미널 모두 정차하나요?",
+     "네. 네 노선 모두 제1터미널을 먼저, 15~20분 뒤 제2터미널에 정차합니다. 항공사가 T2면 내리지 말고 계속 타세요."
+    ],
+    [
+     "N6002는 서울 어디에서 출발하나요?",
+     "청량리에서 출발해 흥인지문(동대문), 광화문 포시즌호텔, 홍대를 거쳐 제1·제2터미널로 갑니다. 공항 안내상 청량리~T2 소요는 110분입니다."
+    ]
+   ],
+   "sources": [
+    [
+     "인천국제공항 — 서울 심야버스(제1 여객터미널)",
+     "https://iasc.airport.kr/ap_ko/979/subview.do"
+    ],
+    [
+     "인천국제공항 — 서울 심야버스(제2 여객터미널)",
+     "https://iasc.airport.kr/ap_ko/982/subview.do"
+    ],
+    [
+     "공항철도(AREX) — 서울역 시간표(공항 방면)",
+     "https://www.airportrailroad.com/train/normal/info/010/0"
+    ],
+    [
+     "공항철도(AREX) — 일반열차 운임",
+     "https://www.airportrailroad.com/train/normal/fare"
+    ],
+    [
+     "서울특별시 — 택시 요금·심야 할증",
+     "https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>결론: 열차는 05:20부터, 버스는 밤새 다닙니다</h2>\n<p>공항철도 일반열차 첫차는 <strong>서울역 05:20</strong> 출발로 59분 뒤 제1터미널에 <strong>약 06:20</strong> 도착합니다. 그보다 일찍 공항에 가야 하는 항공편이라면 버스나 택시입니다.</p>\n<p>공항 방면 <strong>서울 심야버스</strong>는 4개 노선입니다. <strong>N6002</strong>(청량리), <strong>N6000</strong>(고속버스터미널), <strong>N6701</strong>(동대문디자인플라자·DDP), <strong>N6703</strong>(광나루역)입니다. 운임은 <strong>17,000원</strong>(N6000·N6002) 또는 <strong>18,000원</strong>(N6701·N6703)이고, 모든 노선이 제1터미널을 먼저 거쳐 제2터미널에 섭니다.</p>\n<p>서울 출발 막차는 <strong>03:20</strong>(N6002), <strong>03:30</strong>(N6000), <strong>03:15</strong>(N6703), <strong>02:55</strong>(N6701)이고 제1터미널에는 <strong>04:15~04:50</strong>에 닿습니다. 새벽 항공편을 잡는 시간대가 바로 여기입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='timetable'>4개 노선 한눈에</h2>\n<div class='table-wrap'><table class='data'>\n<caption>서울→인천공항 심야버스 — 출발지·운임·첫차·막차(2026-12-22 확인)</caption>\n<thead><tr><th scope='col'>노선</th><th scope='col'>서울 출발지</th><th scope='col' class='num'>성인 운임</th><th scope='col' class='num'>서울 첫차</th><th scope='col' class='num'>서울 막차</th><th scope='col' class='num'>막차 T1 / T2 도착</th></tr></thead>\n<tbody>\n<tr><td>N6002</td><td>청량리</td><td class='num'>17,000 ₩</td><td class='num'>22:20</td><td class='num'>03:20</td><td class='num'>04:50 / 05:07</td></tr>\n<tr><td>N6000</td><td>고속버스터미널</td><td class='num'>17,000 ₩</td><td class='num'>23:20</td><td class='num'>03:30</td><td class='num'>04:40 / 04:57</td></tr>\n<tr><td>N6701</td><td>DDP(동대문디자인플라자)</td><td class='num'>18,000 ₩</td><td class='num'>23:00</td><td class='num'>02:55</td><td class='num'>04:15 / 04:35</td></tr>\n<tr><td>N6703</td><td>광나루역(극동아파트)</td><td class='num'>18,000 ₩</td><td class='num'>22:20</td><td class='num'>03:15</td><td class='num'>04:45 / 05:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>인천국제공항 서울 심야버스 시간표(제1·제2 여객터미널 페이지), 2026-12-22 확인. 어린이 운임은 N6000·N6002 10,000원, N6701·N6703 12,000원입니다. 시각은 서울 출발지 기준 출발 시각이며, 제1터미널까지 70~90분, 제2터미널까지 15~20분이 더 걸립니다.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='timetable-all'>전체 시간표, 노선별</h2>\n<div class='table-wrap'><table class='data'>\n<caption>서울→인천공항 심야버스 전체 편성: 서울 출발, 제1터미널 도착, 제2터미널 도착(2026-12-22 확인)</caption>\n<thead><tr><th scope='col'>노선</th><th scope='col' class='num'>서울 출발</th><th scope='col' class='num'>제1터미널</th><th scope='col' class='num'>제2터미널</th></tr></thead>\n<tbody>\n<tr><td>N6002 · 청량리</td><td class='num'>22:20</td><td class='num'>23:50</td><td class='num'>00:07</td></tr>\n<tr><td></td><td class='num'>23:10</td><td class='num'>00:40</td><td class='num'>00:57</td></tr>\n<tr><td></td><td class='num'>01:40</td><td class='num'>03:10</td><td class='num'>03:27</td></tr>\n<tr><td></td><td class='num'>02:10</td><td class='num'>03:40</td><td class='num'>03:57</td></tr>\n<tr><td></td><td class='num'>02:40</td><td class='num'>04:10</td><td class='num'>04:27</td></tr>\n<tr><td></td><td class='num'>03:20</td><td class='num'>04:50</td><td class='num'>05:07</td></tr>\n<tr><td>N6000 · 고속버스터미널</td><td class='num'>23:20</td><td class='num'>00:30</td><td class='num'>00:47</td></tr>\n<tr><td></td><td class='num'>00:00</td><td class='num'>01:10</td><td class='num'>01:27</td></tr>\n<tr><td></td><td class='num'>01:40</td><td class='num'>02:50</td><td class='num'>03:07</td></tr>\n<tr><td></td><td class='num'>02:20</td><td class='num'>03:30</td><td class='num'>03:47</td></tr>\n<tr><td></td><td class='num'>03:00</td><td class='num'>04:10</td><td class='num'>04:27</td></tr>\n<tr><td></td><td class='num'>03:30</td><td class='num'>04:40</td><td class='num'>04:57</td></tr>\n<tr><td>N6701 · DDP</td><td class='num'>23:00</td><td class='num'>00:20</td><td class='num'>00:40</td></tr>\n<tr><td></td><td class='num'>01:05</td><td class='num'>02:25</td><td class='num'>02:45</td></tr>\n<tr><td></td><td class='num'>01:55</td><td class='num'>03:15</td><td class='num'>03:35</td></tr>\n<tr><td></td><td class='num'>02:55</td><td class='num'>04:15</td><td class='num'>04:35</td></tr>\n<tr><td>N6703 · 광나루</td><td class='num'>22:20</td><td class='num'>23:50</td><td class='num'>00:05</td></tr>\n<tr><td></td><td class='num'>23:00</td><td class='num'>00:30</td><td class='num'>00:45</td></tr>\n<tr><td></td><td class='num'>01:10</td><td class='num'>02:40</td><td class='num'>02:55</td></tr>\n<tr><td></td><td class='num'>01:50</td><td class='num'>03:20</td><td class='num'>03:35</td></tr>\n<tr><td></td><td class='num'>02:35</td><td class='num'>04:05</td><td class='num'>04:20</td></tr>\n<tr><td></td><td class='num'>03:15</td><td class='num'>04:45</td><td class='num'>05:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>인천국제공항 '서울 심야버스' 시간표(T1·T2 페이지), 2026-12-22 확인. 표시된 정류장의 출발·도착 시각이니 10분 전에 나가세요. N6701은 4회, 나머지 세 노선은 각 6회 운행합니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='routes'>4개 노선이 서울을 나누는 방식</h2>\n<p>각 버스는 도시의 다른 쪽을 맡습니다. 공항 노선 안내의 누적 소요 시간은 제2터미널 기준이므로 제1터미널은 20분을 빼면 됩니다.</p>\n<ul>\n<li><strong>N6002(17,000원)</strong>: 청량리 → 흥인지문(동대문) → 포시즌호텔(광화문) → 홍대 → T1 → T2. T2 기준: 홍대 65분, 포시즌호텔 80분, 흥인지문 95분, 청량리 110분.</li>\n<li><strong>N6000(17,000원)</strong>: 고속버스터미널 → 염창 → 송정 → T1 → T2. T2 기준: 송정역 60분, 염창 70분, 고속버스터미널 90분. 송정 정류장은 10,000원(어린이 6,000원).</li>\n<li><strong>N6701(18,000원)</strong>: DDP → 을지로입구 → 서울역 → 마포 → T1 → T2. T2 기준: 마포 70분, 서울역 80분, 을지로입구 85분, DDP 90분.</li>\n<li><strong>N6703(18,000원)</strong>: 광나루역(극동아파트) → 강변역(테크노마트 앞) → 잠실롯데월드 → 코엑스 → 서래마을 → T1 → T2. T2 기준: 서래마을 70분, 코엑스 85분, 잠실롯데월드 90분, 강변역 100분, 광나루 105분.</li>\n</ul>\n<p>숙소 위치로 노선을 고르세요. 명동·서울역은 N6701(을지로입구·서울역 경유), 홍대·광화문·동대문은 N6002, 잠실·코엑스는 N6703, 강남은 N6000입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='flights'>항공편에서 거꾸로 계산하기</h2>\n<p>출발 시각이 아니라 항공사 체크인 마감에서 거꾸로 셉니다. 05:20 열차는 제1터미널에 <strong>약 06:20</strong>, 제2터미널에는 약 7분 뒤에 닿습니다. 직통열차(13,000원·43분)는 그 첫 일반열차보다 늦게 운행을 시작합니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>몇 시까지 터미널에 닿아야 하는지에 따른 선택(심야버스 시각 2026-12-22 확인)</caption>\n<thead><tr><th scope='col'>터미널 도착 기한</th><th scope='col'>서울 출발 선택지</th><th scope='col' class='num'>서울 출발</th><th scope='col' class='num'>T1 도착</th></tr></thead>\n<tbody>\n<tr><td>04:30</td><td>광나루 N6703(이보다 늦은 편은 T1에 04:30까지 못 닿음)</td><td class='num'>03:15</td><td class='num'>04:45 → 불가</td></tr>\n<tr><td>05:00</td><td>광나루 N6703 또는 청량리 N6002</td><td class='num'>03:15 / 03:20</td><td class='num'>04:45 / 04:50</td></tr>\n<tr><td>05:30</td><td>고속버스터미널 N6000</td><td class='num'>03:30</td><td class='num'>04:40</td></tr>\n<tr><td>06:30</td><td>서울역 첫 일반열차</td><td class='num'>05:20</td><td class='num'>~06:20</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>N6701 막차(DDP 02:55)는 T1에 04:15 도착으로 네 노선 중 가장 이릅니다. 08:30 출발 편이라면 T1에 05:30 도착이면 3시간이 남습니다. 03:30·03:20 버스는 되고 05:20 열차는 안 됩니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='tickets'>운임·승차권·탑승</h2>\n<p>운임은 정액입니다. <strong>N6000·N6002 17,000원</strong>(어린이 10,000원), <strong>N6701·N6703 18,000원</strong>(어린이 12,000원)입니다. 공항 운임표에는 승차권을 매표소와 무인발권기에서 사며, N6701·N6703은 <strong>T-money GO 앱</strong>도 된다고 적혀 있습니다.</p>\n<p>네 노선 모두 <strong>제1터미널을 먼저</strong>, 15~20분 뒤 <strong>제2터미널</strong>에 섭니다. 항공사가 어느 터미널인지 확인하고 내리세요. 운송사 전화: 공항리무진 <strong>02-2664-9898</strong>(N6000·N6002), 한국공항리무진 <strong>02-2667-0386</strong>(N6701·N6703).</p>\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>막차를 놓쳤다면: 택시와 심야 미터기</h2>\n<p>막차 버스 다음은 택시입니다. 서울 미터기는 <strong>4,800원</strong>(1.6km)에 시작해 131m마다 100원씩 오르고, 심야 할증은 <strong>22:00~23:00 20%, 23:00~02:00 40%, 02:00~04:00 다시 20%</strong>입니다. 5km를 23:30에 타면 <strong>10,340원</strong>, 낮에는 7,400원입니다.</p>\n<p>공항까지는 미터기가 아니라 공항 택시 추정 범위로, 홍대 55,000~65,000원부터 잠실 80,000~95,000원(서울역·명동 65,000~75,000원, 강남 75,000~90,000원)이고 통행료 포함 50~80분입니다. 네 명이 65,000~75,000원 택시를 나누면 1인 16,250~18,750원으로 심야버스와 비슷합니다.</p>\n{{CTA}}\n</section>"
+  }
+ }
+}
