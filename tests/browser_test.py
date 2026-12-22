@@ -446,7 +446,19 @@ def main() -> int:
              "/es/blog/korea-cash-vs-card-2026/",
              "/id/blog/korea-cash-vs-card-2026/",
              "/es/blog/gocheok-dome-baseball-concert-day-2026/",
-             "/id/blog/gocheok-dome-baseball-concert-day-2026/"]
+             "/id/blog/gocheok-dome-baseball-concert-day-2026/",
+             "/es/blog/busan-jeju-incheon-taxi-fare-2026/",
+             "/id/blog/busan-jeju-incheon-taxi-fare-2026/",
+             "/es/blog/incheon-airport-to-seoul-station-2026/",
+             "/id/blog/incheon-airport-to-seoul-station-2026/",
+             "/es/blog/seoul-cafe-study-spots-seongsu-2026/",
+             "/id/blog/seoul-cafe-study-spots-seongsu-2026/",
+             "/es/blog/seoul-palace-village-walking-route-2026/",
+             "/id/blog/seoul-palace-village-walking-route-2026/",
+             "/es/blog/seoul-rainy-day-indoor-route-2026/",
+             "/id/blog/seoul-rainy-day-indoor-route-2026/",
+             "/es/blog/seoul-world-cup-stadium-concert-2026/",
+             "/id/blog/seoul-world-cup-stadium-concert-2026/"]
     with sync_playwright() as p:
         browser = p.chromium.launch(args=["--no-sandbox"])
         # A full 217-page pass twice over (1280 and 390) outlives one shell call,

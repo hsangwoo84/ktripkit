@@ -3,7 +3,7 @@
  "category": "transit",
  "aff": ["blueline", "xthesky"],
  "publish": "2026-12-13",
- "updated": "2026-12-13",
+ "updated": "2026-12-22",
  "order": 86,
  "cta": [
   "taxi-card",
@@ -489,6 +489,198 @@
     ]
    ],
    "body": "<section class='section prose'>\n<h2 id='short-answer'>먼저 결론</h2>\n<p>서울 밖이라고 낮 미터가 크게 싸지지는 않습니다. <strong>10km</strong>에 서울 <strong>11,200</strong>, 인천 <strong>11,000</strong>, 부산 <strong>10,900</strong>, 제주 <strong>10,600</strong>원입니다.</p>\n<p>차이가 벌어지는 곳은 출발입니다. 부산과 제주는 기본요금에 <strong>2km</strong>가 들어 있고(4,800·4,300), 서울과 인천은 1.6km라서 3km는 서울 5,900, 제주 5,100원이 됩니다.</p>\n<p>정말로 갈리는 것은 밤입니다. 서울·인천은 23:00–02:00에 <strong>40%</strong>, 부산의 최고 구간은 00:00–02:00의 <strong>30%</strong>, 제주는 <strong>20%</strong>를 넘지 않습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='meters'>네 미터를 나란히</h2>\n<p>각 도시가 공표한 중형 미터는 네 부분으로 되어 있습니다. 기본요금에 포함된 거리, 거리 요금 단위, 서행할 때의 시간 요금, 그리고 심야 할증 구간입니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>중형 택시 미터(공표값, 2026년 12월 13일 확인)</caption>\n<thead><tr><th scope='col'>도시</th><th scope='col' class='num'>기본요금(포함 거리)</th><th scope='col' class='num'>거리 요금</th><th scope='col' class='num'>시간 요금</th><th scope='col'>심야 할증</th></tr></thead>\n<tbody>\n<tr><td>서울</td><td class='num'>4,800원(1.6km)</td><td class='num'>100원 / 131m</td><td class='num'>100원 / 30초</td><td>+20% 22–23, +40% 23–02, +20% 02–04</td></tr>\n<tr><td>인천</td><td class='num'>4,800원(1.6km)</td><td class='num'>100원 / 135m</td><td class='num'>100원 / 33초</td><td>+20% 22–23, +40% 23–02, +20% 02–04</td></tr>\n<tr><td>부산</td><td class='num'>4,800원(2.0km)</td><td class='num'>100원 / 132m</td><td class='num'>100원 / 33초</td><td>+20% 23–00, +30% 00–02, +20% 02–04</td></tr>\n<tr><td>제주</td><td class='num'>4,300원(2.0km)</td><td class='num'>100원 / 126m</td><td class='num'>100원 / 31초</td><td>+20% 23–04</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>시간 요금은 대략 시속 15km 이하에서 움직입니다. 정체되면 거리는 그대로인데 요금이 올라갑니다. 구간은 반개 구간이라 23:00–02:00은 23:00부터 02:00 전까지입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='distance'>같은 거리를 도시별로</h2>\n<p>거리만 계산하고 대기 시간과 심야 할증은 뺀 숫자입니다.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>공표 미터로 계산한 낮 거리 요금(2026년 12월 13일 확인)</caption>\n<thead><tr><th scope='col'>도시</th><th scope='col' class='num'>3km</th><th scope='col' class='num'>5km</th><th scope='col' class='num'>10km</th></tr></thead>\n<tbody>\n<tr><td>서울</td><td class='num'>5,900원</td><td class='num'>7,400원</td><td class='num'>11,200원</td></tr>\n<tr><td>인천</td><td class='num'>5,800원</td><td class='num'>7,300원</td><td class='num'>11,000원</td></tr>\n<tr><td>부산</td><td class='num'>5,600원</td><td class='num'>7,100원</td><td class='num'>10,900원</td></tr>\n<tr><td>제주</td><td class='num'>5,100원</td><td class='num'>6,700원</td><td class='num'>10,600원</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>공표된 기본요금과 거리 요금으로 계산했습니다. 포함 거리를 넘긴 부분을 단위마다 100원으로 더하고 가장 가까운 단위로 반올림했습니다. 대기 시간은 빠져 있고, 실제 도심 주행은 표보다 높게 나옵니다.</p>\n<p>표는 가격표가 아니라 모양으로 읽으세요. 차이가 가장 큰 줄은 3km로 서울과 제주가 <strong>800원</strong> 벌어집니다. 기본요금과 그에 딸린 2km가 전부를 결정하는 구간입니다. 10km에서는 <strong>600원</strong>으로 좁혀집니다. 거리 요금 단위가 도시마다 거의 같기 때문입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>자정이 더하는 것</h2>\n<p>택시를 탈지 말지를 결정하는 부분입니다. 10km에 각 도시의 심야 비율을 기본요금과 거리 요금에 적용했습니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>심야 할증이 적용되는 시간의 10km(공표 비율로 계산, 2026년 12월 13일 확인)</caption>\n<thead><tr><th scope='col'>도시</th><th scope='col' class='num'>23:30</th><th scope='col' class='num'>01:00</th><th scope='col'>적용 구간</th></tr></thead>\n<tbody>\n<tr><td>서울</td><td class='num'>약 15,700원</td><td class='num'>약 15,700원</td><td>23:00–02:00 +40%</td></tr>\n<tr><td>인천</td><td class='num'>약 15,400원</td><td class='num'>약 15,400원</td><td>23:00–02:00 +40%</td></tr>\n<tr><td>부산</td><td class='num'>약 13,100원</td><td class='num'>약 14,200원</td><td>자정까지 +20%, 이후 +30%</td></tr>\n<tr><td>제주</td><td class='num'>약 12,700원</td><td class='num'>약 12,700원</td><td>23:00–04:00 +20%</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>계산값입니다. 공표된 심야 비율을 낮 금액에 곱해 100원 단위로 반올림했습니다. 실제 미터는 요금에 할증을 더하므로 대기 시간만큼 수백 원 차이가 날 수 있습니다.</p>\n<p>자정에 집으로 가는 10km는 부산이 서울보다 약 <strong>2,600원</strong>, 제주가 약 <strong>3,000원</strong> 쌉니다. 네 도시의 차이는 그 정도입니다. 극적인 절약은 아니지만, 막차가 끊긴 뒤 택시가 잘못된 선택이 아니게 되는 차이입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='paying'>결제, 그리고 목적지 전달</h2>\n<p>카드 결제는 흔하고 미터에서 영수증이 나옵니다. 그래도 현금은 챙기세요. <strong>3만~5만 원</strong>이면 어느 도시에서든 밤의 짧은 이동은 해결됩니다.</p>\n<p>진짜 위험은 목적지입니다. 로마자 호텔 이름을 읽은 기사는 짐작으로 달립니다. 사이트의 택시 카드는 한국어 주소와 두 문자 표기, 같은 장소를 여는 Naver 지도 링크를 보여줍니다.</p>\n{{CTA}}\n</section>\n"
+  },
+  "es": {
+   "short": "Taxímetros de Busan, Jeju e Incheon",
+   "kicker": "Blog de K-TripKit · Aeropuerto y transporte",
+   "h1": "Los mismos 10 km cuestan 10.600–11.200 wones fuera de Seúl",
+   "lead": "El taxímetro de Seúl incluye 1,6 km por 4.800 y suma un 40% entre las 23:00 y las 02:00. En Busan y Jeju la tarifa base incluye dos kilómetros, y la subida nocturna de Busan no pasa del 30%. En un viaje de 10 km la diferencia de día es de 600 wones; pasada la medianoche, de 2.900.",
+   "title": "Taxi fuera de Seúl: Busan, Jeju e Incheon en los mismos 10 km",
+   "headline": "Cuatro taxímetros, un viaje de 10 km: de 10.600 a 11.200 de día",
+   "description": "Un taxi de 10 km de día cuesta 11.200 en Seúl, 11.000 en Incheon, 10.900 en Busan y 10.600 en Jeju. Quién incluye 2 km en la base, quién aplica 40% de noche y qué añade un viaje a medianoche. Comprobado el 13 dic 2026.",
+   "summary": [
+    "Un viaje de 10 km de día cuesta 11.200 en Seúl, 11.000 en Incheon, 10.900 en Busan y 10.600 en Jeju: la diferencia la marcan la tarifa base y el tramo de distancia, no la fama de cada ciudad.",
+    "Busan y Jeju incluyen 2 km en la tarifa base (4.800 y 4.300); Seúl e Incheon incluyen 1,6 km, así que un trayecto de 3 km cuesta 5.900 en Seúl y 5.100 en Jeju.",
+    "La noche es donde se separan: Seúl e Incheon suman 40% de 23:00 a 02:00, Busan suma 30% solo de medianoche a 02:00, y Jeju se queda en 20% de 23:00 a 04:00."
+   ],
+   "keywords": [
+    "tarifa taxi busan",
+    "tarifa taxi jeju",
+    "recargo nocturno taxi corea",
+    "taximetro incheon",
+    "comparar taxi seul busan jeju"
+   ],
+   "cover_alt": "Tres taxis esperan en una carretera costera mojada al atardecer en una ciudad portuaria coreana, farolas cálidas reflejadas en el asfalto, un viajero con maleta y colinas al otro lado del agua",
+   "figure_alt": "Gráfico de barras de la tarifa diurna de 10 km por ciudad: Seúl 11.200, Incheon 11.000, Busan 10.900, Jeju 10.600 wones",
+   "figure_caption": "Un viaje de 10 km con el taxímetro mediano publicado, sin retrasos de tráfico, comprobado el 13 dic 2026.",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "Seúl",
+      "text": "₩11.200",
+      "value": 11200,
+      "note": "base 1,6 km"
+     },
+     {
+      "label": "Incheon",
+      "text": "₩11.000",
+      "value": 11000,
+      "note": "base 1,6 km"
+     },
+     {
+      "label": "Busan",
+      "text": "₩10.900",
+      "value": 10900,
+      "note": "base 2 km"
+     },
+     {
+      "label": "Jeju",
+      "text": "₩10.600",
+      "value": 10600,
+      "note": "base 2 km",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "¿Es más barato un taxi en Busan que en Seúl?",
+     "Un poco, y sobre todo por la tarifa base: Busan incluye 2 km por 4.800 donde Seúl incluye 1,6 km por los mismos 4.800. En 10 km la diferencia es de 300 wones de día, pero a medianoche se abre más: la banda máxima de Busan es del 30%, la de Seúl del 40%."
+    ],
+    [
+     "¿Qué horario cuenta como noche?",
+     "Seúl e Incheon: 20% de 22:00 a 23:00, 40% de 23:00 a 02:00 y después 20% hasta las 04:00. Busan: 20% de 23:00 a medianoche, 30% de medianoche a 02:00 y 20% hasta las 04:00. Jeju: una sola banda del 20% de 23:00 a 04:00."
+    ],
+    [
+     "¿Por qué la tarifa diurna de Jeju es la más baja de las cuatro?",
+     "Jeju parte de 4.300 por los primeros 2 km y cobra 100 wones cada 126 m a partir de ahí. La base es más baja y el tramo es algo más largo que los 131 m de Seúl."
+    ],
+    [
+     "¿Puedo pagar con tarjeta?",
+     "La mayoría de los taxis aceptan tarjeta y el taxímetro imprime recibo, pero lleva 30.000–50.000 wones en efectivo para el que no. La dirección en coreano de la tarjeta de taxi es lo que evita una conversación sobre cómo se deletrea."
+    ],
+    [
+     "¿Estas cifras son lo que marcará el taxímetro?",
+     "Son la tarifa publicada por distancia sin tiempo de espera. El tráfico suma: el taxímetro cobra 100 wones cada 30 segundos en Seúl y cada 33 segundos en Busan e Incheon cuando el coche avanza despacio."
+    ]
+   ],
+   "sources": [
+    [
+     "Gobierno Metropolitano de Seúl — información de tarifas de taxi (sftc.seoul.go.kr)",
+     "https://sftc.seoul.go.kr/"
+    ],
+    [
+     "Ciudad Metropolitana de Incheon — aviso de tarifas de taxi",
+     "https://www.incheon.go.kr/"
+    ],
+    [
+     "Asociación de Taxis de Busan — aviso de tarifas",
+     "https://www.bstaxi.co.kr/"
+    ],
+    [
+     "Provincia Autónoma Especial de Jeju — aviso de tarifas de taxi y recargo nocturno",
+     "https://www.jeju.go.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>La respuesta rápida</h2>\n<p>Fuera de Seúl el taxímetro no es mucho más barato de día. Un trayecto de <strong>10 km</strong> cuesta <strong>11.200</strong> en Seúl, <strong>11.000</strong> en Incheon, <strong>10.900</strong> en Busan y <strong>10.600</strong> en Jeju.</p>\n<p>Lo que cambia más rápido es la salida: Busan y Jeju incluyen <strong>2 km</strong> en la tarifa base (4.800 y 4.300), mientras Seúl e Incheon dan 1,6 km, así que un salto corto de 3 km cuesta 5.900 en Seúl y 5.100 en Jeju.</p>\n<p>La noche es donde las ciudades se separan de verdad. Seúl e Incheon suman <strong>40%</strong> de 23:00 a 02:00; la banda máxima de Busan es del <strong>30%</strong> y solo desde medianoche; Jeju nunca pasa del <strong>20%</strong>.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='meters'>Cuatro taxímetros, uno al lado del otro</h2>\n<p>Cada ciudad publica un taxímetro para taxi mediano con cuatro partes: qué cubre la tarifa base, el tramo por distancia, el tramo por tiempo cuando el coche va lento, y las bandas nocturnas.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Taxímetros de taxi mediano, según lo publicado, comprobados el 13 dic 2026</caption>\n<thead><tr><th scope='col'>Ciudad</th><th scope='col' class='num'>Base (incl.)</th><th scope='col' class='num'>Tramo por distancia</th><th scope='col' class='num'>Tramo por tiempo</th><th scope='col'>Bandas nocturnas</th></tr></thead>\n<tbody>\n<tr><td>Seúl</td><td class='num'>₩4.800 (1,6 km)</td><td class='num'>₩100 / 131 m</td><td class='num'>₩100 / 30 s</td><td>+20% 22–23, +40% 23–02, +20% 02–04</td></tr>\n<tr><td>Incheon</td><td class='num'>₩4.800 (1,6 km)</td><td class='num'>₩100 / 135 m</td><td class='num'>₩100 / 33 s</td><td>+20% 22–23, +40% 23–02, +20% 02–04</td></tr>\n<tr><td>Busan</td><td class='num'>₩4.800 (2,0 km)</td><td class='num'>₩100 / 132 m</td><td class='num'>₩100 / 33 s</td><td>+20% 23–00, +30% 00–02, +20% 02–04</td></tr>\n<tr><td>Jeju</td><td class='num'>₩4.300 (2,0 km)</td><td class='num'>₩100 / 126 m</td><td class='num'>₩100 / 31 s</td><td>+20% 23–04</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>El tramo por tiempo se aplica por debajo de unos 15 km/h, así que un viaje en atasco puede crecer sin recorrer más distancia. Las bandas son semiabiertas: de 23:00 a 02:00 significa desde las 23:00 hasta las 02:00, sin incluir esta última.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='distance'>El mismo viaje en cada ciudad</h2>\n<p>Solo distancia, sin espera y sin banda nocturna.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>Tarifa diurna por distancia en los taxímetros publicados, comprobada el 13 dic 2026</caption>\n<thead><tr><th scope='col'>Ciudad</th><th scope='col' class='num'>3 km</th><th scope='col' class='num'>5 km</th><th scope='col' class='num'>10 km</th></tr></thead>\n<tbody>\n<tr><td>Seúl</td><td class='num'>₩5.900</td><td class='num'>₩7.400</td><td class='num'>₩11.200</td></tr>\n<tr><td>Incheon</td><td class='num'>₩5.800</td><td class='num'>₩7.300</td><td class='num'>₩11.000</td></tr>\n<tr><td>Busan</td><td class='num'>₩5.600</td><td class='num'>₩7.100</td><td class='num'>₩10.900</td></tr>\n<tr><td>Jeju</td><td class='num'>₩5.100</td><td class='num'>₩6.700</td><td class='num'>₩10.600</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Calculado a partir de la tarifa base y el tramo por distancia publicados: la base, luego 100 wones por cada tramo más allá de los kilómetros incluidos, redondeado al tramo más cercano. No incluye tiempo de espera; un viaje real con tráfico urbano queda por encima de estas cifras.</p>\n<p>Lee la tabla como una forma más que como una lista de precios. La fila de tres kilómetros es la brecha más ancha — <strong>800 wones</strong> entre Seúl y Jeju — porque ahí es donde la tarifa base y sus dos kilómetros gratis hacen todo el trabajo. A los 10 km la brecha se ha estrechado a <strong>600 wones</strong>, ya que el tramo por distancia es casi el mismo en todas partes.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>Qué añade la medianoche</h2>\n<p>Esta es la parte que decide el viaje. La tarifa de 10 km, con el porcentaje nocturno de cada ciudad aplicado a la base y al tramo por distancia.</p>\n<div class='table-wrap'><table class='data'>\n<caption>10 km con la banda nocturna vigente, estimación a partir de los porcentajes publicados, comprobada el 13 dic 2026</caption>\n<thead><tr><th scope='col'>Ciudad</th><th scope='col' class='num'>23:30</th><th scope='col' class='num'>01:00</th><th scope='col'>Banda vigente</th></tr></thead>\n<tbody>\n<tr><td>Seúl</td><td class='num'>≈ ₩15.700</td><td class='num'>≈ ₩15.700</td><td>+40% de 23:00 a 02:00</td></tr>\n<tr><td>Incheon</td><td class='num'>≈ ₩15.400</td><td class='num'>≈ ₩15.400</td><td>+40% de 23:00 a 02:00</td></tr>\n<tr><td>Busan</td><td class='num'>≈ ₩13.100</td><td class='num'>≈ ₩14.200</td><td>+20% hasta medianoche, después +30%</td></tr>\n<tr><td>Jeju</td><td class='num'>≈ ₩12.700</td><td class='num'>≈ ₩12.700</td><td>+20% de 23:00 a 04:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Estimaciones: el porcentaje nocturno publicado aplicado a la cifra diurna y redondeado a 100 wones. El taxímetro aplica el recargo a su tarifa, así que el número real puede variar unos cientos de wones con tiempo de espera.</p>\n<p>Un viaje a casa a medianoche en Busan cuesta unos <strong>2.600 wones</strong> menos que el mismo viaje en Seúl, y en Jeju unos <strong>3.000</strong>. Esa es toda la distancia entre las cuatro ciudades a esa hora: no un ahorro espectacular, pero sí bastante para que el taxi deje de ser la opción equivocada después del último autobús.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='paying'>Pagar y hacerse entender</h2>\n<p>El pago con tarjeta es normal y el taxímetro imprime recibo, pero el recurso de respaldo es el efectivo: <strong>30.000–50.000 wones</strong> cubren una noche de trayectos cortos en cualquiera de estas ciudades.</p>\n<p>El riesgo mayor es el destino. Un conductor coreano que lee un nombre de hotel romanizado está adivinando; la tarjeta de taxi de este sitio muestra la dirección en coreano, con el nombre en ambos alfabetos, y un enlace a Naver Map que abre el mismo lugar.</p>\n{{CTA}}\n</section>\n"
+  },
+  "id": {
+   "short": "Argo Busan, Jeju, Incheon",
+   "kicker": "Blog K-TripKit · Bandara & transportasi",
+   "h1": "10 km yang sama berbiaya 10.600–11.200 won di luar Seoul",
+   "lead": "Argo Seoul sudah termasuk 1,6 km untuk 4.800 dan menambah 40% antara 23:00 dan 02:00. Busan dan Jeju sudah termasuk dua kilometer di tarif dasar, dan kenaikan malam Busan mentok di 30%. Untuk perjalanan 10 km, selisih siangnya 600 won; lewat tengah malam 2.900.",
+   "title": "Taksi di luar Seoul: Busan, Jeju, dan Incheon untuk 10 km yang sama",
+   "headline": "Empat argo, satu perjalanan 10 km: 10.600 sampai 11.200 di siang hari",
+   "description": "Taksi 10 km siang hari 11.200 di Seoul, 11.000 di Incheon, 10.900 di Busan, 10.600 di Jeju. Siapa memasukkan 2 km di tarif dasar, siapa kena 40% malam, dan apa tambahan perjalanan tengah malam. Dicek 13 Des 2026.",
+   "summary": [
+    "Perjalanan 10 km siang hari 11.200 di Seoul, 11.000 di Incheon, 10.900 di Busan, dan 10.600 di Jeju — pembedanya tarif dasar dan langkah jarak, bukan nama besar kotanya.",
+    "Busan dan Jeju memasukkan 2 km di tarif dasar (4.800 dan 4.300); Seoul dan Incheon 1,6 km, jadi perjalanan 3 km 5.900 di Seoul dan 5.100 di Jeju.",
+    "Malam hari yang memisahkan: Seoul dan Incheon menambah 40% dari 23:00 ke 02:00, Busan hanya menambah 30% dari tengah malam ke 02:00, dan Jeju tetap 20% dari 23:00 ke 04:00."
+   ],
+   "keywords": [
+    "tarif taksi busan",
+    "tarif taksi jeju",
+    "tambahan malam taksi korea",
+    "argo taksi incheon",
+    "bandingkan tarif taksi seoul busan jeju"
+   ],
+   "cover_alt": "Tiga taksi menunggu di jalan pesisir basah saat senja di kota pelabuhan Korea, lampu jalan hangat memantul di aspal, pelancong dengan koper dan bukit di seberang air",
+   "figure_alt": "Grafik batang tarif siang 10 km per kota: Seoul 11.200, Incheon 11.000, Busan 10.900, Jeju 10.600 won",
+   "figure_caption": "Perjalanan 10 km dengan argo taksi sedang yang diterbitkan, tanpa tertahan lalu lintas, dicek 13 Des 2026.",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "Seoul",
+      "text": "₩11.200",
+      "value": 11200,
+      "note": "dasar 1,6 km"
+     },
+     {
+      "label": "Incheon",
+      "text": "₩11.000",
+      "value": 11000,
+      "note": "dasar 1,6 km"
+     },
+     {
+      "label": "Busan",
+      "text": "₩10.900",
+      "value": 10900,
+      "note": "dasar 2 km"
+     },
+     {
+      "label": "Jeju",
+      "text": "₩10.600",
+      "value": 10600,
+      "note": "dasar 2 km",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Apakah taksi di Busan lebih murah daripada di Seoul?",
+     "Sedikit, terutama karena tarif dasar: Busan memasukkan 2 km seharga 4.800 sedangkan Seoul 1,6 km seharga 4.800. Untuk 10 km selisihnya 300 won di siang hari, tapi tengah malam lebih lebar — pita tertinggi Busan 30%, Seoul 40%."
+    ],
+    [
+     "Jam berapa dihitung malam?",
+     "Seoul dan Incheon: 20% dari 22:00 ke 23:00, 40% dari 23:00 ke 02:00, lalu 20% sampai 04:00. Busan: 20% dari 23:00 ke tengah malam, 30% dari tengah malam ke 02:00, 20% sampai 04:00. Jeju: satu pita 20% dari 23:00 ke 04:00."
+    ],
+    [
+     "Kenapa tarif siang Jeju paling rendah dari keempatnya?",
+     "Jeju mulai dari 4.300 untuk 2 km pertama dan menagih 100 won tiap 126 m setelahnya. Tarif dasarnya lebih rendah dan langkahnya sedikit lebih panjang dari 131 m di Seoul."
+    ],
+    [
+     "Bisakah bayar dengan kartu?",
+     "Sebagian besar taksi menerima kartu dan argonya mencetak struk, tapi simpan 30.000–50.000 won tunai untuk yang tidak. Alamat Korea di kartu taksi adalah yang menghindarkan percakapan soal ejaan."
+    ],
+    [
+     "Apakah angka ini yang akan muncul di argo?",
+     "Ini tarif jarak resmi tanpa waktu tunggu. Lalu lintas menambah: argo menagih 100 won tiap 30 detik di Seoul dan tiap 33 detik di Busan dan Incheon saat mobil merayap."
+    ]
+   ],
+   "sources": [
+    [
+     "Pemerintah Metropolitan Seoul — informasi tarif taksi (sftc.seoul.go.kr)",
+     "https://sftc.seoul.go.kr/"
+    ],
+    [
+     "Kota Metropolitan Incheon — pemberitahuan tarif taksi",
+     "https://www.incheon.go.kr/"
+    ],
+    [
+     "Asosiasi Taksi Busan — pemberitahuan tarif",
+     "https://www.bstaxi.co.kr/"
+    ],
+    [
+     "Provinsi Otonom Khusus Jeju — pemberitahuan tarif taksi dan tambahan malam",
+     "https://www.jeju.go.kr/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>Jawaban singkat</h2>\n<p>Di luar Seoul argonya tidak jauh lebih murah di siang hari. Perjalanan <strong>10 km</strong> berbiaya <strong>11.200</strong> di Seoul, <strong>11.000</strong> di Incheon, <strong>10.900</strong> di Busan, dan <strong>10.600</strong> di Jeju.</p>\n<p>Yang berubah lebih cepat adalah awalnya: Busan dan Jeju memasukkan <strong>2 km</strong> di tarif dasar (4.800 dan 4.300), sedangkan Seoul dan Incheon memberi 1,6 km, jadi lompatan pendek 3 km berbiaya 5.900 di Seoul dan 5.100 di Jeju.</p>\n<p>Malam hari yang benar-benar memisahkan kota-kota ini. Seoul dan Incheon menambah <strong>40%</strong> dari 23:00 ke 02:00; pita tertinggi Busan <strong>30%</strong> dan hanya dari tengah malam; Jeju tak pernah lewat <strong>20%</strong>.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='meters'>Empat argo, berdampingan</h2>\n<p>Tiap kota menerbitkan argo taksi sedang dengan empat bagian: apa yang dicakup tarif dasar, langkah jarak, langkah waktu saat mobil pelan, dan pita malam.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Argo taksi sedang, sesuai terbitan, dicek 13 Des 2026</caption>\n<thead><tr><th scope='col'>Kota</th><th scope='col' class='num'>Dasar (incl.)</th><th scope='col' class='num'>Langkah jarak</th><th scope='col' class='num'>Langkah waktu</th><th scope='col'>Pita malam</th></tr></thead>\n<tbody>\n<tr><td>Seoul</td><td class='num'>₩4.800 (1,6 km)</td><td class='num'>₩100 / 131 m</td><td class='num'>₩100 / 30 s</td><td>+20% 22–23, +40% 23–02, +20% 02–04</td></tr>\n<tr><td>Incheon</td><td class='num'>₩4.800 (1,6 km)</td><td class='num'>₩100 / 135 m</td><td class='num'>₩100 / 33 s</td><td>+20% 22–23, +40% 23–02, +20% 02–04</td></tr>\n<tr><td>Busan</td><td class='num'>₩4.800 (2,0 km)</td><td class='num'>₩100 / 132 m</td><td class='num'>₩100 / 33 s</td><td>+20% 23–00, +30% 00–02, +20% 02–04</td></tr>\n<tr><td>Jeju</td><td class='num'>₩4.300 (2,0 km)</td><td class='num'>₩100 / 126 m</td><td class='num'>₩100 / 31 s</td><td>+20% 23–04</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Langkah waktu berlaku di bawah sekitar 15 km/jam, jadi perjalanan saat macet bisa membengkak tanpa menempuh jarak lebih. Pita bersifat setengah terbuka: 23:00 sampai 02:00 berarti dari 23:00 hingga sebelum 02:00.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='distance'>Perjalanan yang sama di tiap kota</h2>\n<p>Hanya jarak, tanpa waktu tunggu, tanpa pita malam.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>Tarif jarak siang hari pada argo terbitan, dicek 13 Des 2026</caption>\n<thead><tr><th scope='col'>Kota</th><th scope='col' class='num'>3 km</th><th scope='col' class='num'>5 km</th><th scope='col' class='num'>10 km</th></tr></thead>\n<tbody>\n<tr><td>Seoul</td><td class='num'>₩5.900</td><td class='num'>₩7.400</td><td class='num'>₩11.200</td></tr>\n<tr><td>Incheon</td><td class='num'>₩5.800</td><td class='num'>₩7.300</td><td class='num'>₩11.000</td></tr>\n<tr><td>Busan</td><td class='num'>₩5.600</td><td class='num'>₩7.100</td><td class='num'>₩10.900</td></tr>\n<tr><td>Jeju</td><td class='num'>₩5.100</td><td class='num'>₩6.700</td><td class='num'>₩10.600</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Dihitung dari tarif dasar dan langkah jarak yang diterbitkan: dasar, lalu 100 won untuk tiap langkah di luar kilometer yang termasuk, dibulatkan ke langkah terdekat. Tanpa waktu tunggu; perjalanan nyata dengan lalu lintas kota mendarat di atas angka ini.</p>\n<p>Baca tabelnya sebagai bentuk, bukan daftar harga. Baris tiga kilometer adalah celah terlebar — <strong>800 won</strong> antara Seoul dan Jeju — karena di situ tarif dasar dan dua kilometer gratisnya yang bekerja. Di 10 km celahnya menyempit jadi <strong>600 won</strong>, sebab langkah jaraknya hampir sama di semua kota.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='night'>Apa tambahan tengah malam</h2>\n<p>Inilah bagian yang menentukan perjalanan. Tarif 10 km, dengan persentase malam tiap kota dikenakan pada dasar dan langkah jaraknya.</p>\n<div class='table-wrap'><table class='data'>\n<caption>10 km dengan pita malam berlaku, perkiraan dari persentase terbitan, dicek 13 Des 2026</caption>\n<thead><tr><th scope='col'>Kota</th><th scope='col' class='num'>23:30</th><th scope='col' class='num'>01:00</th><th scope='col'>Pita berlaku</th></tr></thead>\n<tbody>\n<tr><td>Seoul</td><td class='num'>≈ ₩15.700</td><td class='num'>≈ ₩15.700</td><td>+40% dari 23:00 ke 02:00</td></tr>\n<tr><td>Incheon</td><td class='num'>≈ ₩15.400</td><td class='num'>≈ ₩15.400</td><td>+40% dari 23:00 ke 02:00</td></tr>\n<tr><td>Busan</td><td class='num'>≈ ₩13.100</td><td class='num'>≈ ₩14.200</td><td>+20% sampai tengah malam, lalu +30%</td></tr>\n<tr><td>Jeju</td><td class='num'>≈ ₩12.700</td><td class='num'>≈ ₩12.700</td><td>+20% dari 23:00 ke 04:00</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Perkiraan: persentase malam terbitan dikenakan pada angka siang hari lalu dibulatkan ke 100 won. Argo mengenakan tambahan pada tarifnya, jadi angka nyata bisa beda beberapa ratus won karena waktu tunggu.</p>\n<p>Perjalanan pulang tengah malam di Busan sekitar <strong>2.600 won</strong> lebih murah daripada perjalanan yang sama di Seoul, dan di Jeju sekitar <strong>3.000</strong>. Itulah seluruh jarak antara keempat kota pada jam itu: bukan penghematan dramatis, tapi cukup untuk membuat taksi berhenti jadi pilihan yang salah setelah bus terakhir.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='paying'>Membayar, dan dipahami</h2>\n<p>Pembayaran dengan kartu itu normal dan argonya mencetak struk, tapi cadangannya uang tunai: <strong>30.000–50.000 won</strong> menutup semalam perjalanan pendek di kota mana pun di antara ini.</p>\n<p>Risiko lebih besarnya adalah tujuan. Pengemudi Korea yang membaca nama hotel dalam huruf latin sedang menebak; kartu taksi di situs ini menampilkan alamat dalam huruf Korea, dengan nama dalam kedua aksara, dan tautan Naver Map yang membuka tempat yang sama.</p>\n{{CTA}}\n</section>\n"
   }
  }
 }

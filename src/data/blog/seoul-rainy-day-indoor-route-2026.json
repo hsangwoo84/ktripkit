@@ -3,7 +3,7 @@
  "category": "course",
  "aff": ["kps", "lotte", "sky"],
  "publish": "2026-12-12",
- "updated": "2026-12-12",
+ "updated": "2026-12-22",
  "order": 83,
  "cta": [
   "live-korea",
@@ -489,6 +489,198 @@
     ]
    ],
    "body": "<section class='section prose'>\n<h2 id='short-answer'>결론</h2>\n<p>서울 비 오는 날의 답은 미술관 줄이 아니라 지하철 한 노선과 건물 네 개입니다. <strong>명동</strong>(120분), DDP 주변 <strong>동대문</strong> 쇼핑몰(90분), <strong>성수</strong>(90분), <strong>코엑스</strong>(60분)로 <strong>360분</strong>이 차서 비 오는 하루가 다 갑니다.</p>\n<p>교통비는 한 번에 <strong>1,550원</strong>. 세 번과 집에 가는 한 번이면 <strong>6,200원</strong>이고, 편의점 점심과 커피를 더하면 하루 <strong>17,700원</strong>입니다.</p>\n<p>같은 코스가 서울 겨울의 다른 문제에도 답이 됩니다. AirKorea가 <strong>36㎍/㎥</strong>부터 '나쁨'으로 부르는 공기입니다. 비든 먼지든 지붕에서 지붕으로 옮겨 다니며 2호선에 머뭅니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>네 곳, 순서대로</h2>\n<p>순서보다 노선이 중요합니다. 4호선으로 시작하고 2호선이 나머지를 나르며, 어느 정류장도 명소가 아니라 건물입니다.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>실내 코스의 지점별 정보(사이트 쇼핑 코스, 2026년 12월 12일 확인)</caption>\n<thead><tr><th scope='col'>지점</th><th scope='col'>역·노선</th><th scope='col' class='num'>시간</th><th scope='col'>실내에 있는 것</th></tr></thead>\n<tbody>\n<tr><td>명동</td><td>명동·4호선</td><td class='num'>120분</td><td>화장품 매장과 지하 쇼핑 거리</td></tr>\n<tr><td>동대문</td><td>동대문역사문화공원·2·4·5호선</td><td class='num'>90분</td><td>DDP와 옆 쇼핑몰</td></tr>\n<tr><td>성수</td><td>성수·2호선</td><td class='num'>90분</td><td>공장을 고친 편집숍과 카페</td></tr>\n<tr><td>코엑스</td><td>삼성·2호선</td><td class='num'>60분</td><td>몰, 아쿠아리움, 전시장</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>분수는 사이트 코스의 지점별 체류 시간이고 이동 시간은 아닙니다. 네 곳을 더하면 360분, 6시간입니다.</p>\n<p>코스 안의 도보는 짧습니다. 명동에서 동대문은 4호선 두 정거장, 동대문에서 성수는 2호선 여섯 정거장, 성수에서 삼성은 다시 여섯 정거장입니다. 역마다 지상으로 올라와 건물로 들어가고 다시 내려갑니다. 비 오는 날 필요한 것이 그것입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>교통비와 식비</h2>\n<div class='table-wrap'><table class='data'>\n<caption>비 오는 날 코스의 비용(공표 요금·매장 가격, 2026년 12월 12일 확인)</caption>\n<thead><tr><th scope='col'>항목</th><th scope='col' class='num'>금액</th><th scope='col'>메모</th></tr></thead>\n<tbody>\n<tr><td>지하철 세 번</td><td class='num'>4,650원</td><td>3×1,550</td></tr>\n<tr><td>집에 가는 지하철</td><td class='num'>1,550원</td><td>한 번 더</td></tr>\n<tr><td>편의점 점심</td><td class='num'>6,500원</td><td>실내에서</td></tr>\n<tr><td>카페 커피 한 잔</td><td class='num'>5,000원</td><td>성수에서</td></tr>\n<tr><td><strong>하루 합계</strong></td><td class='num'><strong>17,700원</strong></td><td></td></tr>\n</tbody></table></div>\n<p class='tbl-note'>지점마다 개찰구를 나선다고 보고 계산했습니다. 30분 안에 개찰구 안에서 환승하면 한 번 요금으로 끝나서, 도시를 가로지르는 지하철이 1,550원이 되는 것입니다.</p>\n<p>둘이면 식비가 두 배가 되고 교통비는 사람 수대로입니다. 정류장 사이 택시는 미터기가 움직이기 전에 <strong>4,800원</strong>이라 네 곳 중 두 구간에 쓸 값은 아닙니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='air'>실내에 있어야 하는 또 하나의 이유</h2>\n<p>서울의 겨울은 도보 계획을 망치는 날을 두 가지 줍니다. 비와 공기입니다. AirKorea는 24시간 평균을 구간으로 공표합니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>AirKorea 미세먼지 구간(24시간 평균, 2026년 12월 12일 확인)</caption>\n<thead><tr><th scope='col'>등급</th><th scope='col' class='num'>PM2.5</th><th scope='col'>계획을 어떻게 바꾸나</th></tr></thead>\n<tbody>\n<tr><td>좋음</td><td class='num'>0–15㎍/㎥</td><td>궁과 공원을 걷는다</td></tr>\n<tr><td>보통</td><td class='num'>16–35㎍/㎥</td><td>둘 다 가능, 마스크는 챙긴다</td></tr>\n<tr><td>나쁨</td><td class='num'>36–75㎍/㎥</td><td>이 실내 코스로 바꾼다</td></tr>\n<tr><td>매우 나쁨</td><td class='num'>76㎍/㎥ 이상</td><td>실내만, 긴 도보는 피한다</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>일평균 구간입니다. 시간별 수치는 더 빨리 움직이고 일평균보다 나쁠 수 있습니다. 도시 전체가 아니라 내가 있는 자치구 수치를 보세요.</p>\n<p>공기가 나쁜 날에도 위 코스는 그대로 씁니다. 조정은 하나, 성수를 짧게 하는 것입니다. 가게와 가게 사이로 가장 오래 걸어야 하는 지점입니다. 사이트의 실시간 도구가 현재 수치와 날씨를 나란히 보여 주니 아침에 정하면 됩니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last'>마지막 한 시간은 코엑스</h2>\n<p>코엑스를 마지막에 두는 이유는 실용적입니다. 몰과 전시장, 삼성역이 한 단지라 마지막 한 시간은 우산이 전혀 필요 없습니다.</p>\n<p>전시장은 거의 매주 전시를 열어서 60분이 쇼핑보다 나은 시간이 됩니다. 12월 일정에는 <strong>12월 24–27일</strong> 서울일러스트레이션페어가 있었습니다. 일정은 운영사 사이트에 있으니 전날 밤에 보면 좋습니다.</p>\n<p>그곳에서 비가 그쳤다면 봉은사와 한강이 한 정거장이고, 2호선으로 명동을 거치지 않고 도시 어디로든 갈 수 있습니다.</p>\n{{CTA}}\n</section>"
+  },
+  "es": {
+   "short": "Ruta de lluvia: 6 horas, ₩6.200",
+   "kicker": "Blog de K-TripKit · Rutas y barrios",
+   "h1": "Un día de lluvia en Seúl: seis horas bajo techo por ₩6.200 en tarifas",
+   "lead": "Cuatro paradas interiores — las plantas de belleza de Myeongdong, los centros comerciales de Dongdaemun, las tiendas de concepto de Seongsu y COEX — llenan 360 minutos entre ellas, y cada salto es una tarifa de metro. La misma ruta sirve en un día de mal aire, que es la otra mitad del invierno de Seúl.",
+   "title": "Seúl cuando llueve: una ruta interior de seis horas por ₩6.200",
+   "headline": "El plan de lluvia: cuatro paradas interiores, 360 minutos, cuatro tarifas",
+   "description": "Cuatro paradas interiores en Myeongdong, Dongdaemun, Seongsu y COEX suman 360 minutos, tres viajes a ₩1.550 más el de casa. La línea de PM2.5 de AirKorea que convierte un día seco en lluvia. Comprobado el 12 dic 2026.",
+   "summary": [
+    "Cuatro paradas interiores — las tiendas de belleza de Myeongdong, los centros comerciales de Dongdaemun, las tiendas de concepto de Seongsu y COEX — llenan 360 minutos, y cada salto es una tarifa de metro de ₩1.550.",
+    "La ruta cuesta ₩6.200 en tarifas por el día, incluido el viaje a casa, y ₩17.700 con un almuerzo de tienda de conveniencia y un café.",
+    "También sirve en un día de mal aire: AirKorea clasifica como malo un promedio de 24 horas por encima de 35 ㎍/㎥, y es cuando un invierno de Seúl te mantiene bajo techo sin lluvia."
+   ],
+   "keywords": [
+    "itinerario seúl día de lluvia",
+    "qué hacer en seúl bajo techo",
+    "ruta myeongdong dongdaemun seongsu coex",
+    "seul pm2.5 mal aire",
+    "tarifa metro seúl"
+   ],
+   "cover_alt": "Lluvia sobre un alero hanok en una calle de Seúl al atardecer, paraguas y escaparates cálidos reflejados en el pavimento mojado",
+   "figure_alt": "Gráfico de barras de minutos en cada parada interior: Myeongdong 120, Dongdaemun 90, Seongsu 90, COEX 60 minutos",
+   "figure_caption": "Minutos por parada en la ruta interior, del curso de compras del sitio, comprobados el 12 dic 2026.",
+   "figure": {
+    "unit": "min",
+    "bars": [
+     {
+      "label": "Myeongdong",
+      "text": "120 min",
+      "value": 120,
+      "note": "tiendas de belleza"
+     },
+     {
+      "label": "Dongdaemun",
+      "text": "90 min",
+      "value": 90,
+      "note": "DDP y centros comerciales"
+     },
+     {
+      "label": "Seongsu",
+      "text": "90 min",
+      "value": 90,
+      "note": "tiendas de concepto"
+     },
+     {
+      "label": "COEX",
+      "text": "60 min",
+      "value": 60,
+      "note": "centro comercial y exposiciones",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "¿Qué hacer en Seúl cuando llueve?",
+     "Quédate en una línea y bajo techo: las tiendas de belleza de Myeongdong, los centros comerciales de Dongdaemun alrededor de DDP, las tiendas de concepto de Seongsu y COEX. Cuatro paradas, 360 minutos, ₩6.200 en tarifas de metro incluido el viaje a casa."
+    ],
+    [
+     "¿Cuánto cuesta la ruta?",
+     "₩4.650 por tres saltos a ₩1.550 cada uno, más ₩1.550 a casa — ₩6.200. Con un almuerzo de tienda de conveniencia a ₩6.500 y un café a ₩5.000 el día suma ₩17.700."
+    ],
+    [
+     "¿Por qué la misma ruta sirve para mal aire?",
+     "Las bandas de promedio diario de AirKorea ponen lo malo en 36 ㎍/㎥ o más (por encima de 35). Esos días el consejo en Seúl es el mismo que en un día húmedo: sáltate el palacio y el parque, y muévete entre edificios."
+    ],
+    [
+     "¿Qué parada debo hacer al final?",
+     "COEX: el centro comercial, las salas de exposición y la estación Samseong comparten un complejo, así que la última hora es seca aunque la lluvia arrecie. Además es la que cierra más tarde de las cuatro."
+    ],
+    [
+     "¿Necesito paraguas?",
+     "Sí, y uno pequeño: los paseos entre paradas son cortos pero las salidas del metro son anchas. Las tiendas de conveniencia los venden en la puerta, y cada estación tiene una salida cubierta, así que la ruta nunca te deja mucho rato a la intemperie."
+    ]
+   ],
+   "sources": [
+    [
+     "AirKorea — grados y lecturas de material particulado",
+     "https://www.airkorea.or.kr/"
+    ],
+    [
+     "Seoul Metro — tarifas e información de líneas",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "COEX — calendario de exposiciones e información de apertura",
+     "https://www.coex.co.kr/en/"
+    ],
+    [
+     "Visit Seoul — distritos comerciales",
+     "https://english.visitseoul.net/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>La respuesta rápida</h2>\n<p>Cuando llueve en Seúl la respuesta no es una cola de museo, sino una línea de metro y cuatro edificios. <strong>Myeongdong</strong> (120 minutos), los centros comerciales de <strong>Dongdaemun</strong> alrededor de DDP (90), <strong>Seongsu</strong> (90) y <strong>COEX</strong> (60) llenan <strong>360 minutos</strong>, que es un día entero de lluvia.</p>\n<p>Las tarifas son <strong>₩1.550</strong> por salto. Tres saltos y el viaje a casa hacen <strong>₩6.200</strong>, y un almuerzo de tienda de conveniencia con un café llevan el día a <strong>₩17.700</strong>.</p>\n<p>La misma ruta es la respuesta al otro problema del invierno de Seúl: aire que AirKorea llama malo, desde <strong>36 ㎍/㎥</strong> para arriba. Lluvia o polvo, te mueves entre techos y te quedas en la Línea 2.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>Las cuatro paradas, en orden</h2>\n<p>El orden importa menos que la línea: la Línea 4 lo empieza, la Línea 2 lleva el resto, y cada parada es un edificio más que una atracción.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>La ruta interior, parada por parada, del curso de compras del sitio, comprobado el 12 dic 2026</caption>\n<thead><tr><th scope='col'>Parada</th><th scope='col'>Estación · línea</th><th scope='col' class='num'>Tiempo</th><th scope='col'>Qué hay bajo techo</th></tr></thead>\n<tbody>\n<tr><td>Myeongdong</td><td>Myeongdong · Línea 4</td><td class='num'>120 min</td><td>tiendas de belleza y la galería comercial subterránea</td></tr>\n<tr><td>Dongdaemun</td><td>Dongdaemun History &amp; Culture Park · Líneas 2 · 4 · 5</td><td class='num'>90 min</td><td>DDP y los centros comerciales de al lado</td></tr>\n<tr><td>Seongsu</td><td>Seongsu · Línea 2</td><td class='num'>90 min</td><td>tiendas de concepto y cafés en talleres reconvertidos</td></tr>\n<tr><td>COEX</td><td>Samseong · Línea 2</td><td class='num'>60 min</td><td>centro comercial, acuario, salas de exposición</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Los minutos son las estimaciones de curso del propio sitio para cada parada, no el tiempo de viaje entre ellas. Las cuatro suman 360 minutos, o seis horas.</p>\n<p>Los paseos dentro de la ruta son pocos. De Myeongdong a Dongdaemun hay dos paradas en la Línea 4; de Dongdaemun a Seongsu, seis paradas en la Línea 2; de Seongsu a Samseong, seis más. Subes en cada parada, entras a un edificio y vuelves a bajar — que es lo que necesita un día húmedo.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>Lo que cuesta, en tarifas y comida</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Coste de la ruta de lluvia, con tarifas publicadas y precios de estantería, comprobado el 12 dic 2026</caption>\n<thead><tr><th scope='col'>Concepto</th><th scope='col' class='num'>Precio</th><th scope='col'>Nota</th></tr></thead>\n<tbody>\n<tr><td>Metro, tres saltos</td><td class='num'>₩4.650</td><td>3 × ₩1.550</td></tr>\n<tr><td>Metro a casa</td><td class='num'>₩1.550</td><td>un viaje más</td></tr>\n<tr><td>Almuerzo de tienda de conveniencia</td><td class='num'>₩6.500</td><td>comido bajo techo</td></tr>\n<tr><td>Un café de cafetería</td><td class='num'>₩5.000</td><td>la parada de Seongsu</td></tr>\n<tr><td><strong>Total del día</strong></td><td class='num'><strong>₩17.700</strong></td><td></td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Las tarifas suponen que sales de la zona de pago en cada parada, así que cada salto es una tarifa nueva. Un transbordo dentro de la zona de pago en 30 minutos sigue en una tarifa, por eso un viaje de solo metro por la ciudad puede costar ₩1.550.</p>\n<p>Dos personas duplican la comida y mantienen las tarifas iguales, porque la tarifa es por persona; un taxi entre dos paradas son <strong>₩4.800</strong> antes de que el taxímetro empiece a moverse, así que no vale la pena para dos saltos de cuatro paradas.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='air'>La otra razón para quedarse bajo techo</h2>\n<p>Un invierno de Seúl te da dos tipos de día que arruinan un plan a pie: lluvia y aire. AirKorea clasifica el promedio de 24 horas, y los grados se publican como bandas.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Grados de polvo fino de AirKorea, promedio de 24 horas, comprobado el 12 dic 2026</caption>\n<thead><tr><th scope='col'>Grado</th><th scope='col' class='num'>PM2.5</th><th scope='col'>Qué hacer con el plan</th></tr></thead>\n<tbody>\n<tr><td>Bueno</td><td class='num'>0–15 ㎍/㎥</td><td>camina por el palacio y el parque</td></tr>\n<tr><td>Moderado</td><td class='num'>16–35 ㎍/㎥</td><td>vale cualquiera de los dos planes; lleva la mascarilla</td></tr>\n<tr><td>Malo</td><td class='num'>36–75 ㎍/㎥</td><td>usa esta ruta interior</td></tr>\n<tr><td>Muy malo</td><td class='num'>76 ㎍/㎥ o más</td><td>solo bajo techo, y sáltate los paseos largos</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Bandas según lo publicado por AirKorea para el promedio diario; las lecturas por hora se mueven más rápido y pueden ser peores que la cifra diaria. Mira la lectura del distrito donde estás, no la de la ciudad entera.</p>\n<p>En un día malo la ruta de arriba sirve sin cambios, con un ajuste: acorta la parada de Seongsu, porque es la que más calle tiene entre tienda y tienda. La herramienta en vivo del sitio muestra la lectura actual y el tiempo uno junto al otro, que es suficiente para decidir en el desayuno.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last'>La última hora en COEX</h2>\n<p>COEX es la última parada correcta por una razón práctica: el centro comercial, las salas de exposición y la estación Samseong están en un mismo complejo, así que la última hora no necesita paraguas en absoluto.</p>\n<p>Sus salas de exposición además acogen una feria casi cada semana, lo que convierte sesenta minutos en algo mejor que ir de compras. El programa de diciembre incluía la Seoul Illustration Fair del <strong>24 al 27 de diciembre</strong>; el calendario está en el sitio del operador y vale la pena mirarlo la noche antes.</p>\n<p>Si para la lluvia mientras estás allí, estás a una parada de Bongeunsa y del río Han, y la Línea 2 te lleva a cualquier parte de la ciudad sin volver por Myeongdong.</p>\n{{CTA}}\n</section>\n"
+  },
+  "id": {
+   "short": "Rute hujan: 6 jam, ₩6.200",
+   "kicker": "Blog K-TripKit · Rute & kawasan",
+   "h1": "Hari hujan di Seoul: enam jam di dalam ruangan dengan tarif ₩6.200",
+   "lead": "Empat perhentian dalam ruangan — lantai kecantikan Myeongdong, mal Dongdaemun, concept store Seongsu, dan COEX — mengisi 360 menit, dan setiap lompatan satu tarif subway. Rute yang sama berjalan di hari udara buruk, separuh lain musim dingin Seoul.",
+   "title": "Seoul saat hujan: rute dalam ruangan enam jam seharga ₩6.200",
+   "headline": "Rencana hujan: empat perhentian dalam ruangan, 360 menit, empat tarif",
+   "description": "Empat perhentian dalam ruangan di Myeongdong, Dongdaemun, Seongsu, dan COEX memakan 360 menit, tiga perjalanan subway a ₩1.550 plus pulang. Garis PM2.5 AirKorea yang mengubah hari kering jadi hujan. Dicek 12 Des 2026.",
+   "summary": [
+    "Empat perhentian dalam ruangan — toko kecantikan Myeongdong, mal Dongdaemun, concept store Seongsu, dan COEX — mengisi 360 menit, dan setiap lompatan satu tarif subway ₩1.550.",
+    "Rute ini berbiaya ₩6.200 tarif untuk sehari termasuk perjalanan pulang, dan ₩17.700 dengan satu makan siang minimarket dan satu kopi.",
+    "Ini juga berjalan di hari udara buruk: AirKorea mengklasifikasikan rata-rata 24 jam di atas 35 ㎍/㎥ sebagai buruk, dan itulah saat musim dingin Seoul menahan Anda di dalam tanpa hujan."
+   ],
+   "keywords": [
+    "itinerary seoul hari hujan",
+    "kegiatan dalam ruangan di seoul",
+    "rute myeongdong dongdaemun seongsu coex",
+    "seoul pm2.5 udara buruk",
+    "tarif subway seoul"
+   ],
+   "cover_alt": "Hujan di atap hanok di atas jalan Seoul saat senja, payung dan jendela toko hangat memantul di trotoar basah",
+   "figure_alt": "Grafik batang menit di tiap perhentian dalam ruangan: Myeongdong 120, Dongdaemun 90, Seongsu 90, COEX 60 menit",
+   "figure_caption": "Menit per perhentian di rute dalam ruangan, dari kursus belanja situs, dicek 12 Des 2026.",
+   "figure": {
+    "unit": "min",
+    "bars": [
+     {
+      "label": "Myeongdong",
+      "text": "120 min",
+      "value": 120,
+      "note": "toko kecantikan"
+     },
+     {
+      "label": "Dongdaemun",
+      "text": "90 min",
+      "value": 90,
+      "note": "DDP dan mal"
+     },
+     {
+      "label": "Seongsu",
+      "text": "90 min",
+      "value": 90,
+      "note": "concept store"
+     },
+     {
+      "label": "COEX",
+      "text": "60 min",
+      "value": 60,
+      "note": "mal dan pameran",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Ada apa di Seoul saat hujan?",
+     "Tetap di satu jalur dan di dalam ruangan: toko kecantikan Myeongdong, mal Dongdaemun di sekitar DDP, concept store Seongsu, dan COEX. Empat perhentian, 360 menit, ₩6.200 tarif subway termasuk perjalanan pulang."
+    ],
+    [
+     "Berapa biaya rutenya?",
+     "₩4.650 untuk tiga lompatan a ₩1.550, plus ₩1.550 pulang — ₩6.200. Dengan satu makan siang minimarket ₩6.500 dan satu kopi ₩5.000, harinya total ₩17.700."
+    ],
+    [
+     "Kenapa rute yang sama berfungsi untuk udara buruk?",
+     "Pita rata-rata harian AirKorea menempatkan 'buruk' di 36 ㎍/㎥ ke atas (di atas 35). Di hari itu saran di Seoul sama dengan hari basah: lewati istana dan taman, dan berpindah antar gedung."
+    ],
+    [
+     "Perhentian mana yang harus terakhir?",
+     "COEX: mal, aula pameran, dan stasiun Samseong berbagi satu kompleks, jadi jam terakhir tetap kering meski hujan makin lebat. Ini juga yang paling larut tutupnya dari keempatnya."
+    ],
+    [
+     "Apakah perlu payung?",
+     "Perlu, dan yang kecil: jalan antar perhentian pendek tapi mulut subway lebar. Minimarket menjualnya di pintu, dan setiap stasiun punya exit beratap, jadi rute ini tak membiarkan Anda lama di luar."
+    ]
+   ],
+   "sources": [
+    [
+     "AirKorea — tingkat dan bacaan partikel halus",
+     "https://www.airkorea.or.kr/"
+    ],
+    [
+     "Seoul Metro — tarif dan informasi jalur",
+     "https://www.seoulmetro.co.kr/en/"
+    ],
+    [
+     "COEX — kalender pameran dan informasi buka",
+     "https://www.coex.co.kr/en/"
+    ],
+    [
+     "Visit Seoul — kawasan belanja",
+     "https://english.visitseoul.net/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>Jawaban singkat</h2>\n<p>Saat hujan di Seoul, jawabannya bukan antrean museum — tapi satu jalur subway dan empat gedung. <strong>Myeongdong</strong> (120 menit), mal <strong>Dongdaemun</strong> di sekitar DDP (90), <strong>Seongsu</strong> (90), dan <strong>COEX</strong> (60) mengisi <strong>360 menit</strong>, yang merupakan satu hari basah penuh.</p>\n<p>Tarifnya <strong>₩1.550</strong> per lompatan. Tiga lompatan dan perjalanan pulang jadi <strong>₩6.200</strong>, dan makan siang minimarket dengan kopi membawa harinya ke <strong>₩17.700</strong>.</p>\n<p>Rute yang sama adalah jawaban untuk masalah musim dingin Seoul yang lain: udara yang disebut AirKorea buruk, dari <strong>36 ㎍/㎥</strong> ke atas. Hujan atau debu, Anda berpindah antar atap dan tetap di Jalur 2.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='route'>Empat perhentian, dalam urutan</h2>\n<p>Urutannya kurang penting daripada jalurnya: Jalur 4 memulai, Jalur 2 membawa sisanya, dan tiap perhentian adalah gedung, bukan atraksi.</p>\n{{FIGURE}}\n<div class='table-wrap'><table class='data'>\n<caption>Rute dalam ruangan, perhentian demi perhentian, dari kursus belanja situs, dicek 12 Des 2026</caption>\n<thead><tr><th scope='col'>Perhentian</th><th scope='col'>Stasiun · jalur</th><th scope='col' class='num'>Waktu</th><th scope='col'>Yang ada di dalam</th></tr></thead>\n<tbody>\n<tr><td>Myeongdong</td><td>Myeongdong · Jalur 4</td><td class='num'>120 min</td><td>toko kecantikan dan lorong belanja bawah tanah</td></tr>\n<tr><td>Dongdaemun</td><td>Dongdaemun History &amp; Culture Park · Jalur 2 · 4 · 5</td><td class='num'>90 min</td><td>DDP dan mal di sebelahnya</td></tr>\n<tr><td>Seongsu</td><td>Seongsu · Jalur 2</td><td class='num'>90 min</td><td>concept store dan kafe di bengkel yang dialihfungsikan</td></tr>\n<tr><td>COEX</td><td>Samseong · Jalur 2</td><td class='num'>60 min</td><td>mal, akuarium, aula pameran</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Menitnya adalah perkiraan kursus situs ini untuk tiap perhentian, bukan waktu tempuh di antaranya. Keempatnya berjumlah 360 menit, atau enam jam.</p>\n<p>Jalan kaki di dalam rute ini sedikit. Myeongdong ke Dongdaemun dua perhentian di Jalur 4; Dongdaemun ke Seongsu enam perhentian di Jalur 2; Seongsu ke Samseong enam lagi. Anda naik di tiap perhentian, masuk gedung, lalu turun lagi — itulah yang dibutuhkan hari basah.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>Biayanya, dalam tarif dan makanan</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Biaya rute hujan, dari tarif terbitan dan harga rak, dicek 12 Des 2026</caption>\n<thead><tr><th scope='col'>Item</th><th scope='col' class='num'>Harga</th><th scope='col'>Catatan</th></tr></thead>\n<tbody>\n<tr><td>Subway, tiga lompatan</td><td class='num'>₩4.650</td><td>3 × ₩1.550</td></tr>\n<tr><td>Subway pulang</td><td class='num'>₩1.550</td><td>satu perjalanan lagi</td></tr>\n<tr><td>Makan siang minimarket</td><td class='num'>₩6.500</td><td>dimakan di dalam</td></tr>\n<tr><td>Satu kopi kafe</td><td class='num'>₩5.000</td><td>perhentian Seongsu</td></tr>\n<tr><td><strong>Total hari</strong></td><td class='num'><strong>₩17.700</strong></td><td></td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Tarif mengasumsikan Anda keluar dari area berbayar di tiap perhentian, jadi tiap lompatan tarif baru. Transfer di dalam area berbayar dalam 30 menit tetap satu tarif, itu sebabnya perjalanan subway murni melintasi kota bisa ₩1.550.</p>\n<p>Dua orang menggandakan makanannya dan mempertahankan tarifnya sama, karena tarif per orang; taksi antara dua perhentian <strong>₩4.800</strong> sebelum argonya bergerak, jadi tak layak untuk dua lompatan dari empat perhentian.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='air'>Alasan lain untuk tetap di dalam ruangan</h2>\n<p>Musim dingin Seoul memberi dua jenis hari yang merusak rencana jalan kaki: hujan dan udara. AirKorea menilai rata-rata 24 jam, dan tingkatnya diterbitkan sebagai pita.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Tingkat debu halus AirKorea, rata-rata 24 jam, dicek 12 Des 2026</caption>\n<thead><tr><th scope='col'>Tingkat</th><th scope='col' class='num'>PM2.5</th><th scope='col'>Apa yang dilakukan dengan rencana</th></tr></thead>\n<tbody>\n<tr><td>Baik</td><td class='num'>0–15 ㎍/㎥</td><td>jalan di istana dan taman</td></tr>\n<tr><td>Sedang</td><td class='num'>16–35 ㎍/㎥</td><td>kedua rencana bisa; bawa masker</td></tr>\n<tr><td>Buruk</td><td class='num'>36–75 ㎍/㎥</td><td>pakai rute dalam ruangan ini</td></tr>\n<tr><td>Sangat buruk</td><td class='num'>76 ㎍/㎥ ke atas</td><td>hanya di dalam, dan lewati jalan jauh</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Pita sesuai terbitan AirKorea untuk rata-rata harian; bacaan per jam bergerak lebih cepat dan bisa lebih buruk dari angka harian. Periksa bacaan distrik tempat Anda berada, bukan seluruh kota.</p>\n<p>Di hari buruk rute di atas berfungsi tanpa perubahan, dengan satu penyesuaian: pendekkan perhentian Seongsu, karena di situlah paling banyak jalan di antara toko. Alat langsung situs menampilkan bacaan saat ini dan cuaca berdampingan, cukup untuk memutuskan saat sarapan.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last'>Jam terakhir di COEX</h2>\n<p>COEX adalah perhentian terakhir yang tepat karena alasan praktis: mal, aula pameran, dan stasiun Samseong berada dalam satu kompleks, jadi jam terakhir tak butuh payung sama sekali.</p>\n<p>Aula pamerannya juga menggelar pameran hampir tiap minggu, yang mengubah enam puluh menit jadi sesuatu yang lebih baik daripada belanja. Program Desember mencakup Seoul Illustration Fair pada <strong>24–27 Desember</strong>; kalendernya ada di situs operator dan layak dilihat malam sebelumnya.</p>\n<p>Kalau hujan berhenti saat Anda di sana, Anda satu perhentian dari Bongeunsa dan Sungai Han, dan Jalur 2 membawa ke mana pun di kota tanpa lewat Myeongdong lagi.</p>\n{{CTA}}\n</section>\n"
   }
  }
 }

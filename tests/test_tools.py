@@ -3,6 +3,7 @@
 and content key parity across the seven languages."""
 from __future__ import annotations
 
+import json
 import math
 import sys
 from pathlib import Path
@@ -1333,6 +1334,39 @@ for _slug, _nums in _BACKFILL2.items():
 check("/es/tools/diet-card/" in POSTS["korea-daily-budget-cafe-convenience-taxi-2026"]["langs"]["es"]["body"]
       and "/id/tools/taxi-card/" in POSTS["korea-daily-budget-cafe-convenience-taxi-2026"]["langs"]["id"]["body"],
       "backfill2 daily budget: localised tool links missing")
+
+# --- 2026-12-22 es/id backfill batch 3 (final 6 posts → 55/55 × 7 languages) --
+_BACKFILL3 = {
+    "busan-jeju-incheon-taxi-fare-2026": ("11.200", "10.600", "15.700", "126 m"),
+    "incheon-airport-to-seoul-station-2026": ("4.750", "5.350", "13.000", "23:38"),
+    "seoul-cafe-study-spots-seongsu-2026": ("14.600", "3.100", "132 m", "304 m"),
+    "seoul-palace-village-walking-route-2026": ("3.000", "6.000", "16:00", "100.000"),
+    "seoul-rainy-day-indoor-route-2026": ("6.200", "17.700", "360", "4.650"),
+    "seoul-world-cup-stadium-concert-2026": ("66.000", "23:49", "00:45", "56"),
+}
+for _slug, _nums in _BACKFILL3.items():
+    _L = POSTS[_slug]["langs"]
+    check(set(_L) == _SEVEN, f"backfill3 {_slug}: seven languages missing")
+    check(len({tuple(u for _, u in e["sources"]) for e in _L.values()}) == 1,
+          f"backfill3 {_slug}: es/id sources differ")
+    check(POSTS[_slug]["updated"] == "2026-12-22", f"backfill3 {_slug}: updated date missing")
+    for _code in ("es", "id"):
+        for _n in _nums:
+            check(_n in _L[_code]["body"], f"backfill3 {_slug} [{_code}]: {_n} missing")
+        for _tok in ("{{FIGURE}}", "{{CTA}}"):
+            check(_tok in _L[_code]["body"], f"backfill3 {_slug} [{_code}]: {_tok} missing")
+        check(len(_L[_code]["summary"]) == 3 and len(_L[_code]["faq"]) >= 3,
+              f"backfill3 {_slug} [{_code}]: summary/faq drift")
+_PL3 = POSTS["seoul-palace-village-walking-route-2026"]["langs"]
+check("Jardín Secreto" in _PL3["es"]["body"] and "Secret Garden" in _PL3["id"]["body"]
+      and "10.000" not in json.dumps(_PL3["es"], ensure_ascii=False)
+      and "10.000" not in json.dumps(_PL3["id"], ensure_ascii=False),
+      "backfill3 palace: combination ticket correction (6,000 won, Secret Garden excluded) missing")
+check("tres meses" not in _PL3["es"]["faq"][4][1] and "tiga bulan" not in _PL3["id"]["faq"][4][1],
+      "backfill3 palace: old 3-month ticket still present")
+check(all(set(p["langs"]) == _SEVEN for p in POSTS.values()),
+      "blog: some post is still missing one of the seven languages")
+check(len(POSTS) == 55, "blog: post count drifted from 55")
 
 # the hub must feature exactly one post
 check(sum(1 for p in POSTS.values() if p.get("featured")) == 1,

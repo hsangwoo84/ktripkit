@@ -2,7 +2,7 @@
  "slug": "incheon-airport-to-seoul-station-2026",
  "category": "transit",
  "publish": "2026-12-14",
- "updated": "2026-12-14",
+ "updated": "2026-12-22",
  "order": 88,
  "cta": [
   "airport-transfer",
@@ -518,6 +518,210 @@
     ]
    ],
    "body": "<section class=\"section prose\">\n<h2 id=\"short-answer\">먼저 결론</h2>\n<p>같은 역으로 두 대, 그 사이에 <strong>8,250원</strong>이 있습니다. 일반열차는 1터미널 <strong>4,750원</strong>, 2터미널 <strong>5,350원</strong>이고 서울역까지 <strong>59분</strong>입니다. 직통열차는 <strong>13,000원</strong>에 1터미널 <strong>43분</strong>, 2터미널 <strong>51분</strong>입니다.</p>\n<p>도착지는 같습니다. 서울역, KTX 대합실 아래, 1호선과 4호선 위입니다. 그래서 판단은 '어디에 닿느냐'가 아니라 8,250원으로 무엇을 사느냐가 됩니다. 16분과, 다투지 않아도 되는 좌석입니다.</p>\n<p>네 명에 짐이 많아도 계산은 일반열차 쪽입니다. 네 장이 <strong>19,000원</strong>, 택시는 <strong>65,000~75,000원</strong>입니다. 택시가 사는 것은 문 앞까지와 60분이지, 싼 이동이 아닙니다.</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"two-trains\">두 열차를 나란히</h2>\n<p>선로와 역은 같지만 표도, 정차역도, 좌석도 다릅니다.</p>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>서울역까지 일반열차와 직통열차(2026년 12월 14일 확인)</caption>\n<thead><tr><th scope=\"col\"></th><th scope=\"col\">일반열차</th><th scope=\"col\">직통열차</th></tr></thead>\n<tbody>\n<tr><td>1터미널 요금</td><td class=\"num\">4,750원</td><td class=\"num\">13,000원</td></tr>\n<tr><td>2터미널 요금</td><td class=\"num\">5,350원</td><td class=\"num\">13,000원</td></tr>\n<tr><td>서울역까지</td><td class=\"num\">59분</td><td class=\"num\">43분(T1)·51분(T2)</td></tr>\n<tr><td>정차역</td><td>김포공항·DMC·홍대입구·공덕 등</td><td>없음</td></tr>\n<tr><td>좌석</td><td>자유석(지하철과 같음)</td><td>지정석</td></tr>\n<tr><td>표</td><td>교통카드 또는 개찰구 발매기</td><td>창구·온라인 별도 발권</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">요금과 소요시간은 운영기관 공표값이고, 직통 요금은 성인 기준입니다. 직통열차는 전용 표가 없으면 탈 수 없으므로 13,000원은 할증이 아니라 선택지 전체의 값입니다.</p>\n<p>홍대나 공덕에 묵는다면 일반열차가 더 쓸모 있습니다. 그 역에 서기 때문입니다. 직통을 타면 서울역에서 되돌아와야 합니다.</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"last-trains\">막차, 그리고 저녁을 가르는 50분</h2>\n<p>늦은 도착에서 가장 중요한 숫자입니다. 세 출발은 서로 가깝지 않습니다.</p>\n<div class=\"table-wrap\"><table class=\"data\">\n<caption>서울 방면 막차(2026년 12월 14일 확인)</caption>\n<thead><tr><th scope=\"col\">열차</th><th scope=\"col\">출발지</th><th scope=\"col\">출발</th></tr></thead>\n<tbody>\n<tr><td>일반열차</td><td>1터미널</td><td class=\"num\">23:38</td></tr>\n<tr><td>일반열차</td><td>2터미널</td><td class=\"num\">23:32</td></tr>\n<tr><td>직통열차</td><td>공항</td><td class=\"num\">22:48</td></tr>\n</tbody></table></div>\n<p class=\"tbl-note\">시각표는 계절과 공항 공사로 바뀝니다. 당일에는 운영기관 안내를 확인하세요. 여기 적힌 것은 출발 시각이지, 승강장에 닿아야 하는 마감이 아닙니다.</p>\n<p>실제로는 이렇습니다. 21:30에 착륙해 22:30에 입국을 마치면 직통은 이미 끊겼고 일반열차는 한 시간 더 있습니다. 23:30을 넘기면 택시(<strong>65,000~75,000원</strong>, 약 <strong>60분</strong>)나 심야버스입니다.</p>\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"seoul-station\">서울역이 주는 것</h2>\n<p>공항버스 대신 공항철도를 고르는 이유가 이 역에 있습니다. 정차역이 아니라 분기점입니다.</p>\n<ul>\n<li><strong>KTX</strong>: 부산·동대구·강릉 방면. 이 역을 고르는 가장 큰 이유입니다.</li>\n<li><strong>1호선</strong>과 <strong>4호선</strong>, 한강을 따라가는 경의·중앙선.</li>\n<li><strong>명동</strong>은 4호선 두 정거장, <strong>홍대</strong>는 공항 방향으로 한 정거장.</li>\n</ul>\n<p>10km 안 지하철은 <strong>1,550원</strong>이라 공항에서 명동까지 열차로 <strong>6,300원</strong>, 약 65분입니다. 공항에서 명동까지 택시는 <strong>65,000~75,000원</strong>에 65분입니다. 시간은 같고 자릿수가 다릅니다.</p>\n{{FIGURE}}\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"taxi\">그래도 택시가 답인 경우</h2>\n<p>세 가지입니다. 막차를 놓쳤거나, 짐이 끌 수 없을 만큼 많거나, 갈 주소가 역에서 멀 때입니다. 나머지 경우 미터기는 절약이 아니라 사치입니다.</p>\n<p>서울역 택시 승강장은 역 앞 광장에 있고 줄이 공항보다 빨리 빠집니다. 기본요금은 1.6km에 <strong>4,800원</strong>, 40% 심야 할증은 <strong>23:00~02:00</strong>입니다. 늦은 공항 도착이 딱 그 시간대입니다.</p>\n{{CTA}}\n</section>\n\n<section class=\"section prose\">\n<h2 id=\"checklist\">타기 전에 확인할 것</h2>\n<ol>\n<li>공항에서 교통카드를 사거나 충전하세요. 일반열차 개찰구는 카드만 받고 종이승차권은 없습니다.</li>\n<li>직통을 타려면 표부터 사세요. 창구는 입국장 아래 교통센터에 있습니다.</li>\n<li>막차는 착륙할 때가 아니라 항공권을 끊을 때 확인하세요.</li>\n<li>홍대·공덕 방면이면 일반열차로 서울역 환승을 아끼세요.</li>\n</ol>\n</section>"
+  },
+  "es": {
+   "short": "4.750 o 13.000 a Estación de Seúl",
+   "kicker": "Blog de K-TripKit · Aeropuerto y transporte",
+   "h1": "Incheon Airport a Estación de Seúl: 4.750 wones en 59 minutos, o 13.000 en 43",
+   "lead": "Dos trenes salen del mismo aeropuerto hacia la misma estación, y la diferencia entre ellos es de 8.250 wones y 16 minutos. Cuál tomar, cuándo sale el último y qué te espera al llegar.",
+   "title": "Incheon Airport a Estación de Seúl: 4.750 wones, 59 minutos",
+   "headline": "Dos trenes, una estación, 8.250 wones de diferencia",
+   "description": "El AREX con paradas cuesta 4.750 wones desde T1 y 59 minutos a Estación de Seúl; el exprés sin paradas, 13.000 wones y 43 minutos. Últimos trenes 23:38, 23:32 y 22:48, taxi 65.000–75.000. Comprobado el 14 dic 2026.",
+   "summary": [
+    "Hay dos trenes a Estación de Seúl: el de todas las paradas a 4.750 wones desde T1 (5.350 desde T2) en 59 minutos, y el exprés sin paradas a 13.000 wones en 43 minutos.",
+    "El último de todas las paradas sale de T1 a las 23:38 y de T2 a las 23:32, mientras el último exprés sale a las 22:48: un aterrizaje por la noche suele significar el tren más barato.",
+    "Estación de Seúl te deja en la Línea 1, la Línea 4 y el KTX a Busan; cualquier viaje de metro que siga dentro de 10 km cuesta otros 1.550 wones, y un taxi desde el aeropuerto cuesta 65.000–75.000 wones."
+   ],
+   "keywords": [
+    "incheon airport a estación de seúl",
+    "arex exprés vs con paradas",
+    "tarifa tren aeropuerto estación de seúl",
+    "último tren incheon seúl",
+    "precio taxi incheon aeropuerto seúl"
+   ],
+   "cover_alt": "Un andén de tren por la tarde bajo el aeropuerto de Incheon, un viajero con maleta mira un panel de salidas coreano iluminado con luz cálida, luces de la ciudad detrás del cristal",
+   "figure_alt": "Gráfico de barras del coste para llegar a Estación de Seúl: con paradas 4.750 desde T1, 5.350 desde T2, exprés 13.000, cuatro personas con paradas 19.000, taxi 65.000",
+   "figure_caption": "Coste hasta Estación de Seúl por medio, por persona salvo la fila de cuatro personas y el taxi; comprobado el 14 dic 2026.",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "Con paradas T1",
+      "text": "₩4.750",
+      "value": 4750,
+      "note": "59 min"
+     },
+     {
+      "label": "Con paradas T2",
+      "text": "₩5.350",
+      "value": 5350,
+      "note": "59 min"
+     },
+     {
+      "label": "Exprés",
+      "text": "₩13.000",
+      "value": 13000,
+      "note": "43 min"
+     },
+     {
+      "label": "4 personas, con paradas",
+      "text": "₩19.000",
+      "value": 19000,
+      "note": "4 billetes"
+     },
+     {
+      "label": "Taxi",
+      "text": "₩65.000+",
+      "value": 65000,
+      "note": "60 min",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "¿Cuánto cuesta el tren de Incheon Airport a Estación de Seúl?",
+     "4.750 wones desde la Terminal 1 y 5.350 wones desde la Terminal 2 en el tren con paradas, pagado con tarjeta de transporte. El exprés sin paradas cuesta 13.000 wones."
+    ],
+    [
+     "¿Cuánto tarda?",
+     "59 minutos a Estación de Seúl en el de paradas. El exprés tarda 43 minutos desde la Terminal 1 y 51 minutos desde la Terminal 2."
+    ],
+    [
+     "¿A qué hora sale el último tren?",
+     "El último de paradas hacia Seúl sale de la Terminal 1 a las 23:38 y de la Terminal 2 a las 23:32. El último exprés sale a las 22:48, así que después la elección es el de paradas o un taxi."
+    ],
+    [
+     "¿Merece la pena el exprés por 8.250 wones más?",
+     "Compra 16 minutos y un asiento garantizado. Merece la pena si tienes un check-in fijo o una conexión en Estación de Seúl; el de paradas es mejor compra para una llegada normal."
+    ],
+    [
+     "¿Puedo usar una tarjeta T-money en el exprés?",
+     "No. El exprés necesita su propio billete, comprado en taquilla o en línea. T-money funciona en el de paradas y en todos los trayectos de metro posteriores a Estación de Seúl."
+    ]
+   ],
+   "sources": [
+    [
+     "AREX — tren exprés: tiempo de viaje y tarifa",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Visit Seoul — de Incheon Airport al centro",
+     "https://korean.visitseoul.net/airport-to-seoul"
+    ],
+    [
+     "Seoul Metro — tarifas y normas de transbordo",
+     "https://www.seoulmetro.co.kr/"
+    ],
+    [
+     "Korail — trenes de Estación de Seúl",
+     "https://www.korail.com/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>La respuesta rápida</h2>\n<p>Una estación, dos trenes y una brecha de <strong>8.250 wones</strong> entre ellos. El tren con paradas cuesta <strong>4.750 wones</strong> desde la Terminal 1 y <strong>5.350 wones</strong> desde la Terminal 2, y tarda <strong>59 minutos</strong> a Estación de Seúl. El exprés sin paradas cuesta <strong>13.000 wones</strong> y tarda <strong>43 minutos</strong> desde la Terminal 1, <strong>51 minutos</strong> desde la Terminal 2.</p>\n<p>Los dos terminan en el mismo sitio: Estación de Seúl, bajo el vestíbulo del KTX, en la Línea 1 y la Línea 4. Así que la decisión no va de dónde llegas sino de qué te compran los 8.250 wones extra: 16 minutos y un asiento por el que no tener que pelear.</p>\n<p>Si sois cuatro personas con equipaje, las cuentas siguen del lado del de paradas: cuatro billetes son <strong>19.000 wones</strong> frente a <strong>65.000–75.000 wones</strong> de un taxi. El taxi compra una puerta y 60 minutos para ti, no un viaje más barato.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='two-trains'>Los dos trenes, uno al lado del otro</h2>\n<p>Comparten la vía y la estación pero casi nada más: ni el billete, ni las paradas, ni el asiento.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Con paradas y exprés a Estación de Seúl, comprobados el 14 dic 2026</caption>\n<thead><tr><th scope='col'></th><th scope='col'>Con paradas</th><th scope='col'>Exprés</th></tr></thead>\n<tbody>\n<tr><td>Tarifa desde Terminal 1</td><td class='num'>₩4.750</td><td class='num'>₩13.000</td></tr>\n<tr><td>Tarifa desde Terminal 2</td><td class='num'>₩5.350</td><td class='num'>₩13.000</td></tr>\n<tr><td>Viaje a Estación de Seúl</td><td class='num'>59 min</td><td class='num'>43 min (T1) · 51 min (T2)</td></tr>\n<tr><td>Paradas</td><td>Gimpo Airport, DMC, Hongdae, Gongdeok y más</td><td>ninguna</td></tr>\n<tr><td>Asiento</td><td>libre, como el metro</td><td>asiento asignado</td></tr>\n<tr><td>Billete</td><td>tarjeta de transporte o máquina en el acceso</td><td>billete aparte, taquilla o en línea</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Las tarifas y tiempos de viaje son los valores publicados por el operador; la tarifa del exprés es la de adulto. No se puede subir al exprés sin su propio billete, así que los 13.000 wones son el precio de toda la opción, no un recargo.</p>\n<p>El de paradas es también el tren más útil si te alojas en Hongdae o cerca de Gongdeok: para ahí, el exprés no, y si no tendrías que volver desde Estación de Seúl.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last-trains'>El último tren, y los 50 minutos que deciden tu noche</h2>\n<p>Esta es la cifra que más importa en un aterrizaje tardío, y las tres salidas no están cerca entre sí.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Últimas salidas hacia Seúl, comprobadas el 14 dic 2026</caption>\n<thead><tr><th scope='col'>Tren</th><th scope='col'>Desde</th><th scope='col'>Sale</th></tr></thead>\n<tbody>\n<tr><td>Con paradas</td><td>Terminal 1</td><td class='num'>23:38</td></tr>\n<tr><td>Con paradas</td><td>Terminal 2</td><td class='num'>23:32</td></tr>\n<tr><td>Exprés</td><td>Aeropuerto</td><td class='num'>22:48</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Los horarios cambian con la temporada y con obras en el aeropuerto: comprueba al operador el mismo día. Las horas son salidas, no el último momento para llegar al andén.</p>\n<p>La lectura práctica: aterriza a las 21:30, pasa inmigración a las 22:30, y el exprés ya se ha ido mientras el de paradas sigue saliendo otra hora. Aterriza después de las 23:30 y es un taxi (<strong>65.000–75.000 wones</strong>, unos <strong>60 minutos</strong>) o un autobús nocturno.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='seoul-station'>Qué te da Estación de Seúl</h2>\n<p>Estación de Seúl es la razón por la que el tren del aeropuerto merece la pena frente a un autobús incluso cuando el autobús es puerta a puerta. Es un nudo, no una parada.</p>\n<ul>\n<li><strong>KTX</strong> a Busan, Dongdaegu y Gangneung — la razón por la que muchos viajeros eligen esta estación.</li>\n<li><strong>Línea 1</strong> y <strong>Línea 4</strong>, además de la línea Gyeongui–Jungang a lo largo del Han.</li>\n<li><strong>Myeongdong</strong> está a dos paradas en la Línea 4; <strong>Hongdae</strong> está a una parada de vuelta hacia el aeropuerto.</li>\n</ul>\n<p>Cualquier viaje de metro que siga dentro de 10 km cuesta <strong>1.550 wones</strong>, así que del aeropuerto a Myeongdong en tren son <strong>6.300 wones</strong> en total y unos 65 minutos. Un taxi del aeropuerto a Myeongdong se cotiza en <strong>65.000–75.000 wones</strong> y 65 minutos: el mismo reloj, otro orden de magnitud.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>Cuándo el taxi es la respuesta correcta de todos modos</h2>\n<p>Tres casos: aterrizas después del último tren, llevas más de lo que puedes rodar, o la dirección a la que vas no está cerca de una estación. Si no, el taxímetro es un lujo, no un ahorro.</p>\n<p>En Estación de Seúl, la parada de taxis está en la explanada de la estación y la cola avanza más rápido que en el aeropuerto. Desde ahí el taxímetro arranca en <strong>4.800 wones</strong> por los primeros 1,6 km, y el recargo nocturno del 40% corre de <strong>23:00 a 02:00</strong> — la ventana en la que cae una llegada tardía al aeropuerto.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>Antes de subir</h2>\n<ol>\n<li>Compra o recarga una tarjeta de transporte en el aeropuerto: el acceso del de paradas la acepta, billete en papel no existe.</li>\n<li>Si quieres el exprés, compra el billete primero — la taquilla está en el centro de transporte, bajo la sala de llegadas.</li>\n<li>Ten en cuenta la última salida cuando reserves el vuelo, no cuando aterrices.</li>\n<li>Si vas a Hongdae o Gongdeok, toma el de paradas y ahórrate el transbordo en Estación de Seúl.</li>\n</ol>\n</section>\n"
+  },
+  "id": {
+   "short": "4.750 atau 13.000 ke Stasiun Seoul",
+   "kicker": "Blog K-TripKit · Bandara & transportasi",
+   "h1": "Incheon Airport ke Stasiun Seoul: 4.750 won dalam 59 menit, atau 13.000 dalam 43",
+   "lead": "Dua kereta berangkat dari bandara yang sama menuju stasiun yang sama, dan selisih di antara keduanya 8.250 won dan 16 menit. Mana yang diambil, kapan yang terakhir berangkat, dan apa yang menunggu saat Anda tiba.",
+   "title": "Incheon Airport ke Stasiun Seoul: 4.750 won, 59 menit",
+   "headline": "Dua kereta, satu stasiun, terpaut 8.250 won",
+   "description": "AREX berhenti semua 4.750 won dari T1 dan 59 menit ke Stasiun Seoul; ekspres tanpa henti 13.000 won dan 43 menit. Kereta terakhir 23:38, 23:32, 22:48, taksi 65.000–75.000. Dicek 14 Des 2026.",
+   "summary": [
+    "Ada dua kereta ke Stasiun Seoul: berhenti semua 4.750 won dari T1 (5.350 dari T2) dalam 59 menit, dan ekspres tanpa henti 13.000 won dalam 43 menit.",
+    "Kereta berhenti-semua terakhir berangkat dari T1 pukul 23:38 dan T2 pukul 23:32, sedangkan ekspres terakhir pukul 22:48 — pendaratan malam biasanya berarti kereta yang lebih murah.",
+    "Stasiun Seoul menempatkan Anda di Jalur 1, Jalur 4, dan KTX ke Busan; perjalanan subway lanjutan dalam 10 km menambah 1.550 won, dan taksi dari bandara 65.000–75.000 won."
+   ],
+   "keywords": [
+    "incheon airport ke stasiun seoul",
+    "arex ekspres vs berhenti semua",
+    "tarif kereta bandara stasiun seoul",
+    "kereta terakhir incheon seoul",
+    "harga taksi incheon airport ke seoul"
+   ],
+   "cover_alt": "Peron kereta sore hari di bawah Incheon Airport, pelancong dengan koper melihat papan keberangkatan kereta Korea berlampu hangat, lampu kota di balik kaca",
+   "figure_alt": "Grafik batang biaya ke Stasiun Seoul: berhenti semua 4.750 dari T1, 5.350 dari T2, ekspres 13.000, empat orang berhenti semua 19.000, taksi 65.000",
+   "figure_caption": "Biaya ke Stasiun Seoul per moda, per orang kecuali baris empat orang dan taksi; dicek 14 Des 2026.",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "Berhenti semua T1",
+      "text": "₩4.750",
+      "value": 4750,
+      "note": "59 min"
+     },
+     {
+      "label": "Berhenti semua T2",
+      "text": "₩5.350",
+      "value": 5350,
+      "note": "59 min"
+     },
+     {
+      "label": "Ekspres",
+      "text": "₩13.000",
+      "value": 13000,
+      "note": "43 min"
+     },
+     {
+      "label": "4 orang, berhenti semua",
+      "text": "₩19.000",
+      "value": 19000,
+      "note": "4 tiket"
+     },
+     {
+      "label": "Taksi",
+      "text": "₩65.000+",
+      "value": 65000,
+      "note": "60 min",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Berapa harga kereta dari Incheon Airport ke Stasiun Seoul?",
+     "4.750 won dari Terminal 1 dan 5.350 won dari Terminal 2 dengan kereta berhenti semua, dibayar pakai kartu transportasi. Ekspres tanpa henti 13.000 won."
+    ],
+    [
+     "Berapa lama perjalanannya?",
+     "59 menit ke Stasiun Seoul dengan berhenti semua. Ekspres 43 menit dari Terminal 1 dan 51 menit dari Terminal 2."
+    ],
+    [
+     "Jam berapa kereta terakhir?",
+     "Berhenti semua terakhir ke Seoul berangkat dari Terminal 1 pukul 23:38 dan Terminal 2 pukul 23:32. Ekspres terakhir pukul 22:48, jadi setelah itu pilihannya berhenti semua atau taksi."
+    ],
+    [
+     "Apakah ekspres layak 8.250 won lebih mahal?",
+     "Itu membeli 16 menit dan kursi yang pasti. Layak kalau Anda punya check-in tetap atau sambungan di Stasiun Seoul; berhenti semua lebih hemat untuk kedatangan biasa."
+    ],
+    [
+     "Bisakah pakai kartu T-money di ekspres?",
+     "Tidak. Ekspres butuh tiketnya sendiri, dibeli di loket atau online. T-money berfungsi di berhenti semua dan di setiap perjalanan subway setelah Stasiun Seoul."
+    ]
+   ],
+   "sources": [
+    [
+     "AREX — kereta ekspres: waktu tempuh dan tarif",
+     "https://www.airportrailroad.com/train/express/introduce"
+    ],
+    [
+     "Visit Seoul — Incheon Airport ke pusat kota",
+     "https://korean.visitseoul.net/airport-to-seoul"
+    ],
+    [
+     "Seoul Metro — tarif dan aturan transfer",
+     "https://www.seoulmetro.co.kr/"
+    ],
+    [
+     "Korail — kereta Stasiun Seoul",
+     "https://www.korail.com/"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>Jawaban singkat</h2>\n<p>Satu stasiun, dua kereta, dan selisih <strong>8.250 won</strong> di antaranya. Kereta berhenti semua berbiaya <strong>4.750 won</strong> dari Terminal 1 dan <strong>5.350 won</strong> dari Terminal 2, dan butuh <strong>59 menit</strong> ke Stasiun Seoul. Ekspres tanpa henti <strong>13.000 won</strong> dan <strong>43 menit</strong> dari Terminal 1, <strong>51 menit</strong> dari Terminal 2.</p>\n<p>Keduanya berakhir di tempat yang sama: Stasiun Seoul, di bawah aula KTX, di Jalur 1 dan Jalur 4. Jadi keputusannya bukan soal di mana Anda tiba, melainkan apa yang dibeli 8.250 won ekstra: 16 menit dan kursi yang tak perlu direbutkan.</p>\n<p>Kalau Anda empat orang dengan koper, hitungannya tetap di sisi berhenti semua: empat tiket <strong>19.000 won</strong> melawan <strong>65.000–75.000 won</strong> untuk taksi. Taksi membeli pintu dan 60 menit milik Anda sendiri, bukan tumpangan yang lebih murah.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='two-trains'>Dua kereta, berdampingan</h2>\n<p>Mereka berbagi jalur dan stasiun tapi hampir tak ada yang lain — bukan tiketnya, bukan perhentiannya, bukan kursinya.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Berhenti semua dan ekspres ke Stasiun Seoul, dicek 14 Des 2026</caption>\n<thead><tr><th scope='col'></th><th scope='col'>Berhenti semua</th><th scope='col'>Ekspres</th></tr></thead>\n<tbody>\n<tr><td>Tarif dari Terminal 1</td><td class='num'>₩4.750</td><td class='num'>₩13.000</td></tr>\n<tr><td>Tarif dari Terminal 2</td><td class='num'>₩5.350</td><td class='num'>₩13.000</td></tr>\n<tr><td>Waktu ke Stasiun Seoul</td><td class='num'>59 min</td><td class='num'>43 min (T1) · 51 min (T2)</td></tr>\n<tr><td>Perhentian</td><td>Gimpo Airport, DMC, Hongdae, Gongdeok, dan lainnya</td><td>tidak ada</td></tr>\n<tr><td>Kursi</td><td>bebas, seperti subway</td><td>kursi bernomor</td></tr>\n<tr><td>Tiket</td><td>kartu transportasi atau mesin di gerbang</td><td>tiket terpisah, loket atau online</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Tarif dan waktu tempuh adalah nilai terbitan operator; tarif ekspres adalah tarif dewasa. Naik ekspres tanpa tiketnya sendiri tidak bisa, jadi 13.000 won adalah harga seluruh pilihan itu, bukan tambahan.</p>\n<p>Berhenti semua juga kereta yang lebih berguna kalau Anda menginap di Hongdae atau dekat Gongdeok: kereta ini berhenti di sana, ekspres tidak, dan kalau tidak Anda harus balik dari Stasiun Seoul.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='last-trains'>Kereta terakhir, dan 50 menit yang menentukan malam Anda</h2>\n<p>Ini angka yang paling penting pada pendaratan larut, dan ketiga keberangkatan itu tidak berdekatan.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Keberangkatan terakhir ke Seoul, dicek 14 Des 2026</caption>\n<thead><tr><th scope='col'>Kereta</th><th scope='col'>Dari</th><th scope='col'>Berangkat</th></tr></thead>\n<tbody>\n<tr><td>Berhenti semua</td><td>Terminal 1</td><td class='num'>23:38</td></tr>\n<tr><td>Berhenti semua</td><td>Terminal 2</td><td class='num'>23:32</td></tr>\n<tr><td>Ekspres</td><td>Bandara</td><td class='num'>22:48</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Jadwal berubah mengikuti musim dan pekerjaan bandara — periksa operator pada hari itu. Waktu adalah keberangkatan, bukan momen terakhir untuk mencapai peron.</p>\n<p>Bacaan praktisnya: mendarat 21:30, lolos imigrasi 22:30, dan ekspres sudah pergi sementara berhenti semua masih jalan satu jam lagi. Mendarat setelah 23:30 dan pilihannya taksi (<strong>65.000–75.000 won</strong>, sekitar <strong>60 menit</strong>) atau bus malam.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='seoul-station'>Apa yang diberikan Stasiun Seoul</h2>\n<p>Stasiun Seoul adalah alasan kereta bandara layak diambil dibanding bus bahkan saat bus itu pintu-ke-pintu. Ini simpang, bukan perhentian.</p>\n<ul>\n<li><strong>KTX</strong> ke Busan, Dongdaegu, dan Gangneung — alasan banyak pelancong memilih stasiun ini.</li>\n<li><strong>Jalur 1</strong> dan <strong>Jalur 4</strong>, plus jalur Gyeongui–Jungang di tepi Han.</li>\n<li><strong>Myeongdong</strong> dua perhentian di Jalur 4; <strong>Hongdae</strong> satu perhentian kembali ke arah bandara.</li>\n</ul>\n<p>Perjalanan subway lanjutan dalam 10 km <strong>1.550 won</strong>, jadi bandara ke Myeongdong naik kereta <strong>6.300 won</strong> total dan sekitar 65 menit. Taksi dari bandara ke Myeongdong disebut <strong>65.000–75.000 won</strong> dan 65 menit — jam yang sama, beda orde besaran.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='taxi'>Kapan taksi tetap jawaban yang benar</h2>\n<p>Tiga kasus: Anda mendarat setelah kereta terakhir, Anda membawa lebih dari yang bisa ditarik, atau alamat yang dituju tidak dekat stasiun. Kalau tidak, argo itu kemewahan, bukan penghematan.</p>\n<p>Di Stasiun Seoul, pangkalan taksi ada di halaman depan stasiun dan antreannya bergerak lebih cepat daripada di bandara. Dari sana argo mulai <strong>4.800 won</strong> untuk 1,6 km pertama, dan tambahan malam 40% berlaku <strong>23:00–02:00</strong> — jendela yang kena pada kedatangan bandara larut.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>Sebelum naik</h2>\n<ol>\n<li>Beli atau isi ulang kartu transportasi di bandara: gerbang berhenti semua menerimanya, tiket kertas tidak ada.</li>\n<li>Kalau mau ekspres, beli tiketnya dulu — loketnya di pusat transportasi di bawah ruang kedatangan.</li>\n<li>Ingat keberangkatan terakhir saat memesan penerbangan, bukan saat mendarat.</li>\n<li>Kalau menuju Hongdae atau Gongdeok, ambil berhenti semua dan lewati transfer di Stasiun Seoul sama sekali.</li>\n</ol>\n</section>\n"
   }
  }
 }
