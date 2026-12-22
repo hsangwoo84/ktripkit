@@ -143,7 +143,10 @@ GUIDE_AFF = {
 # Haeundae Klook tickets (Blueline Park, X the Sky) the same way.
 COURSE_AFF = {
     "gyeongju-palace-day": ("gyeongju",),
-    "busan-food-2d": ("blueline", "xthesky", "spaland", "luge"),
+    # 2026-12-22: the K-Tour Pass (ends 31 Dec) and Christmas Village Busan
+    # (ends 25 Dec) are sold from Klook until the end of the month, so they
+    # lead the Busan strip; the four year-round Busan tickets follow.
+    "busan-food-2d": ("xmas", "ktour", "blueline", "xthesky", "spaland", "luge"),
 }
 
 # Booking blocks above the "How to use" section, and the one-line strip that
@@ -466,7 +469,8 @@ HEAD_EXTRA = head_extra_html()
 
 def layout(C: dict, lang: str, *, title: str, desc: str, body: str, suffix: str,
            page: str, script: str | None = None, jsonld_objs=None, og_type: str = "website",
-           og_image: str | None = None, body_attr: str = "", langs=None) -> str:
+           og_image: str | None = None, body_attr: str = "", langs=None,
+           updated: str | None = None) -> str:
     m = LANG_META[lang]
     nav = C["nav"]
     foot_tools = "".join(f'<a href="{path(lang, "/tools/" + s + "/")}">{e(C["tools"][s]["name"])}</a>' for s in TOOLS)
@@ -510,7 +514,7 @@ def layout(C: dict, lang: str, *, title: str, desc: str, body: str, suffix: str,
         pwa_sheet_title=e(pwa["sheet_title"]), pwa_confirm=e(pwa["confirm"]),
         pwa_title=e(pwa["title"]), pwa_body=e(pwa["body"]), pwa_later=e(pwa["later"]),
         pwa_json=json.dumps(pwa, ensure_ascii=False).replace("</", "<\\/"),
-        footer_note=e(C["common"]["footer_note"]), updated=e(C["common"]["updated"]),
+        footer_note=e(C["common"]["footer_note"]), updated=e(updated or C["common"]["updated"]),
         privacy=e(C["common"]["privacy"]), disclaimer=e(C["common"]["disclaimer"]),
         foot_tools=foot_tools, foot_guides=foot_guides, body=body, scripts=script_tag,
         bottom_nav=bottom_nav(C, lang, suffix, page, langs),
@@ -1156,7 +1160,7 @@ def kpop_hub_page(C: dict, lang: str) -> str:
       <thead><tr>{''.join(f'<th>{e(x)}</th>' for x in k['stage_cols'])}</tr></thead>
       <tbody>{rows}</tbody>
     </table></div>
-    {booking.shows(lang)}
+    {booking.shows(lang, k["checked_short"])}
     <p class="kp-alert"><b>{e(k['alert_title'])}</b> {e(k['jamsil_alert'])}</p>
     <ul class="kp-venues">{venue_notes}</ul>
   </section>
@@ -1210,7 +1214,7 @@ def kpop_hub_page(C: dict, lang: str) -> str:
            "mainEntity": [{"@type": "Question", "name": q,
                            "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in k["faq"]]}]
     return layout(C, lang, title=k["title"], desc=k["desc"], body=body, suffix="/kpop/",
-                  page="kpop", script="kpop-card.js", jsonld_objs=ld)
+                  page="kpop", script="kpop-card.js", jsonld_objs=ld, updated=k["checked_short"])
 
 
 def _kpop_date_kp(iso: str) -> str:

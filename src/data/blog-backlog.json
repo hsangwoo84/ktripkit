@@ -6,7 +6,7 @@
   "Rotate categories: never three posts in the same category in a row.",
   "Every schema field below is required: slug, category, priority, intent, query, tool, angle."
  ],
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "queue": [
   {
    "slug": "gimpo-airport-to-seoul-arrival-guide-2026",
@@ -584,6 +584,39 @@
    "angle": "11 shows over 29 nights, 24 Dec–24 Jan, by venue (KSPO DOME 8, Gocheok 8, Inspire 7, Olympic Hall 3, Jamsil Students' 3); holiday last trains (25 Dec, 1 Jan) use the weekend timetable; Inspire 23:30 shuttle to T2 and 23:32 train.",
    "published": "2026-12-21",
    "note": "written off-queue on 21 Dec 2026 from data_kpop.STAGES (checked 2026-12-14) and the VENUES last-train table"
+  },
+  {
+   "slug": "korea-duty-free-customs-allowance-2026",
+   "category": "money",
+   "priority": 57,
+   "intent": "Arrival customs",
+   "query": "korea duty free allowance 2026",
+   "tool": "tax-refund",
+   "angle": "US$800 general allowance, separate alcohol 2 L / US$400, 200 cigarettes, 100 ml perfume, US$10,000 cash reporting, 30% voluntary cut up to 200,000 won vs 40%/60% penalty; arrival duty-free T1 two shops, T2 one.",
+   "published": "2026-12-22",
+   "note": "S10 draft received 22 Dec 2026 (downloads/s10-ktripkit-blog-2026-12-22.md); numbers re-checked against the Korea Customs Service pages and 관세법 제96조②"
+  },
+  {
+   "slug": "korea-kpop-ticket-booking-nol-world-2026",
+   "category": "kpop",
+   "priority": 58,
+   "intent": "Ticketing mechanics",
+   "query": "kpop ticket booking from abroad nol world",
+   "tool": "ticketing-clock",
+   "angle": "NOL World (old Interpark Global): foreign cards only, ₩8,000 per-ticket fee, Verified Member check up to 24 h, one queue number per account, seat map 10 min, payment 7 min; buyer name = passport at the door.",
+   "published": "2026-12-22",
+   "note": "written off-queue on 22 Dec 2026 from the kpop hub ticket facts (NOL World FAQ read 14 Dec 2026) and data_kpop stage prices"
+  },
+  {
+   "slug": "incheon-airport-taxi-to-seoul-by-area-2026",
+   "category": "transit",
+   "priority": 59,
+   "intent": "Airport taxi",
+   "query": "incheon airport taxi fare to seoul",
+   "tool": "taxi-card",
+   "angle": "Incheon Airport taxi by district: Hongdae 55,000–65,000, Seoul Station / Myeongdong 65,000–75,000, Gangnam 75,000–90,000, Jamsil 80,000–95,000 incl. tolls; per head ×4 13,750–23,750; bus 68,000 and train 19,000 for four; night bands 20/40/20.",
+   "published": "2026-12-22",
+   "note": "written off-queue on 22 Dec 2026 from data.AIRPORT_AREAS and TAXI_CITIES seoul night bands"
   }
  ]
 }

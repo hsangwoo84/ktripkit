@@ -58,6 +58,12 @@ LINKS = {
     # pages the routine opened on 21 December.
     "spaland": _tp("k10a", "https://www.klook.com/en-US/activity/33180-spa-land-centum-city-ticket-busan/"),
     "luge": _tp("k10b", "https://www.klook.com/en-US/activity/95929-skyline-luge-ticket-busan/"),
+    # K11:a-b — the two Klook products from S6's 22 December 2026 routine
+    # (downloads/s6-affiliate-2026-12-22.md, track A): 234730 K-Tour Pass
+    # (ends 31 Dec 2026) and 258663 Christmas Village Busan (ends 25 Dec 2026).
+    # One sub_id per product; same en-US pages the routine opened that day.
+    "ktour": _tp("k11a", "https://www.klook.com/en-US/activity/234730-k-tour-pass/"),
+    "xmas": _tp("k11b", "https://www.klook.com/en-US/activity/258663-christmas-village-busan-ticket/"),
 }
 
 # Icon per card (inline SVG path, 24×24 stroke icons drawn in the house style).
@@ -95,6 +101,11 @@ ICONS = {
     # luge cart sliding down a slope (Skyline Luge)
     "luge": '<path d="M3 6.5l18 8.5"/><path d="M5.5 14h7.5a2.5 2.5 0 0 0 2.2-1.3l1-2"/><circle cx="8" cy="18.5" r="1.6"/>'
             '<circle cx="14.5" cy="18.5" r="1.6"/>',
+    # all-in-one pass: ticket with a star
+    "ktour": '<path d="M4 5.5h16a2 2 0 0 1 2 2v2.1a2 2 0 0 0 0 3.8v2.1a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2'
+             'v-2.1a2 2 0 0 0 0-3.8V7.5a2 2 0 0 1 2-2z"/><path d="M12 8.6l1.1 2.3 2.5.3-1.8 1.7.4 2.5-2.2-1.2-2.2 1.2.4-2.5-1.8-1.7 2.5-.3z"/>',
+    # christmas tree with a star
+    "xmas": '<path d="M12 3.5l4 5.5h-2.4l3.4 4.8h-2.6l3.4 4.7H6.2l3.4-4.7H7l3.4-4.8H8z"/><path d="M12 18.5v3"/><path d="M9.5 21.5h5"/>',
 }
 
 AFF = {
@@ -110,6 +121,7 @@ AFF = {
                       "Hours, cancellation terms and attraction availability can change."),
         "checked21": ("Prices checked on 21 December 2026 on Klook (USD, before date-specific taxes). "
                       "Hours, cancellation terms and attraction availability can change."),
+        "checked22": "Prices checked on 22 December 2026 on Klook (USD, before date-specific taxes). Hours, cancellation terms and attraction availability can change.",
         "items": {
             "esim": {"name": "Korea eSIM", "line": "Install before you fly — data the moment you land.",
                      "cta": "See eSIM plans"},
@@ -167,6 +179,16 @@ AFF = {
                               "Daily 10:00–18:00, last admission 30 min before closing (ticket sales close 45 min before). "
                               "Some tracks may close; check the official site on the day. Gijang, east Busan."),
                      "cta": "See dates & passes"},
+            "ktour": {"name": "K-Tour Pass (Busan)",
+                      "line": "US$11.25 for Busan 1 or Busan 2 · 1 of 35 Busan attractions free + AREX 50% coupon (up to KRW 6,000) + 40% off a train or bus to Busan (up to KRW 24,000), or KRW 24,000 off a Korail Pass + WOWPASS card + 5–40% at 50 partners · valid until 31 Dec 2026 · book in the Klook app or mobile web only.",
+                      "priced": True, "on": "22",
+                      "warn": ("Non-Korean passports only; same price all ages and infants count. Not bookable on desktop web. Free cancellation only before any benefit is redeemed or looked up — no refund after that. Show the live barcode (screenshots may be refused); the WOWPASS card is issued with a 0 won balance, top up first. Busan 1 and Busan 2 cost the same."),
+                      "cta": "See dates and book"},
+            "xmas": {"name": "Christmas Village Busan 2026",
+                     "line": "Weekday ticket US$5.19 (16:00–22:00) · Christmas Season ticket US$11.95 (24–25 Dec, 11:00–22:00) · event 26 Nov–25 Dec 2026 at Busan Cinema Center, Haeundae · free cancellation 24 h before · non-Korean passports only.",
+                     "priced": True, "on": "22",
+                     "warn": ("Ends 25 Dec 2026. Klook's Weekday option shows 23 Dec only; 24–25 Dec need the Christmas Season ticket. Show your booking name at the entrance — no ticket exchange or passport check. Under 36 months free with proof of age. Valid only on the chosen date; date or option changes may not be possible."),
+                     "cta": "See dates and book"},
         },
     },
     "es": {
@@ -182,6 +204,7 @@ AFF = {
                       "Los horarios, las condiciones de cancelación y las atracciones disponibles pueden cambiar."),
         "checked21": ("Precios comprobados el 21 de diciembre de 2026 en Klook (USD, antes de impuestos por fecha). "
                       "Los horarios, las condiciones de cancelación y las atracciones disponibles pueden cambiar."),
+        "checked22": "Precios comprobados el 22 de diciembre de 2026 en Klook (USD, antes de impuestos por fecha). Los horarios, las condiciones de cancelación y las atracciones disponibles pueden cambiar.",
         "items": {
             "esim": {"name": "eSIM Corea", "line": "Instálala antes de volar: internet desde que aterrizas.",
                      "cta": "Ver planes eSIM"},
@@ -241,6 +264,16 @@ AFF = {
                               "Todos los días 10:00–18:00, última entrada 30 min antes del cierre (la venta de boletos cierra 45 min antes). "
                               "Algunas pistas pueden cerrar; consulta la web oficial el mismo día. Gijang, este de Busan."),
                      "cta": "Ver fechas y pases"},
+            "ktour": {"name": "K-Tour Pass (Busan)",
+                      "line": "US$11,25 para Busan 1 o Busan 2 · 1 de 35 atracciones de Busan gratis + cupón AREX 50% (hasta KRW 6.000) + 40% en tren o autobús a Busan (hasta KRW 24.000), o KRW 24.000 en Korail Pass + tarjeta WOWPASS + 5–40% en 50 comercios · válido hasta el 31 de dic. de 2026 · reserva solo en la app de Klook o web móvil.",
+                      "priced": True, "on": "22",
+                      "warn": ("Solo pasaportes no coreanos; mismo precio para todas las edades y los bebés cuentan. No se puede reservar en web de escritorio. Cancelación gratis solo antes de canjear o consultar cualquier beneficio; después no hay reembolso. Muestra el código de barras en vivo (pueden rechazar capturas); la tarjeta WOWPASS se emite con saldo 0, cárgala antes. Busan 1 y Busan 2 cuestan lo mismo."),
+                      "cta": "Ver fechas y reservar"},
+            "xmas": {"name": "Christmas Village Busan 2026",
+                     "line": "Entrada de día de semana US$5,19 (16:00–22:00) · entrada de temporada navideña US$11,95 (24–25 dic, 11:00–22:00) · evento 26 nov–25 dic 2026 en Busan Cinema Center, Haeundae · cancelación gratis 24 h antes · solo pasaportes no coreanos.",
+                     "priced": True, "on": "22",
+                     "warn": ("Termina el 25 de dic. de 2026. La opción Weekday de Klook solo muestra el 23 de dic.; el 24–25 de dic. exige la Christmas Season. Muestra tu nombre de reserva en la entrada: sin canje de entrada ni control de pasaporte. Menores de 36 meses gratis con prueba de edad. Válida solo el día elegido; puede no ser posible cambiar fecha u opción."),
+                     "cta": "Ver fechas y reservar"},
         },
     },
     "id": {
@@ -256,6 +289,7 @@ AFF = {
                       "Jam buka, ketentuan pembatalan, dan atraksi yang tersedia bisa berubah."),
         "checked21": ("Harga dicek pada 21 Desember 2026 di Klook (USD, sebelum pajak per tanggal). "
                       "Jam buka, ketentuan pembatalan, dan atraksi yang tersedia bisa berubah."),
+        "checked22": "Harga dicek pada 22 Desember 2026 di Klook (USD, sebelum pajak per tanggal). Jam, ketentuan pembatalan, dan ketersediaan atraksi bisa berubah.",
         "items": {
             "esim": {"name": "eSIM Korea", "line": "Pasang sebelum terbang — internet langsung saat mendarat.",
                      "cta": "Lihat paket eSIM"},
@@ -315,6 +349,16 @@ AFF = {
                               "Setiap hari 10:00–18:00, entri terakhir 30 menit sebelum tutup (penjualan tiket tutup 45 menit sebelum). "
                               "Sebagian lintasan bisa ditutup; cek situs resmi pada hari kunjungan. Gijang, Busan timur."),
                      "cta": "Lihat tanggal & paket"},
+            "ktour": {"name": "K-Tour Pass (Busan)",
+                      "line": "US$11,25 untuk Busan 1 atau Busan 2 · 1 dari 35 atraksi Busan gratis + kupon AREX 50% (hingga KRW 6.000) + diskon 40% kereta atau bus ke Busan (hingga KRW 24.000), atau KRW 24.000 untuk Korail Pass + kartu WOWPASS + diskon 5–40% di 50 mitra · berlaku hingga 31 Des 2026 · pesan hanya lewat aplikasi Klook atau web mobile.",
+                      "priced": True, "on": "22",
+                      "warn": ("Hanya paspor non-Korea; harga sama untuk semua usia dan bayi dihitung. Tidak bisa dipesan lewat web desktop. Pembatalan gratis hanya sebelum manfaat apa pun ditukar atau dicek; setelahnya tidak ada refund. Tunjukkan barcode langsung (screenshot bisa ditolak); kartu WOWPASS terbit dengan saldo 0, top up dulu. Busan 1 dan Busan 2 harganya sama."),
+                      "cta": "Lihat tanggal & pesan"},
+            "xmas": {"name": "Christmas Village Busan 2026",
+                     "line": "Tiket hari kerja US$5,19 (16:00–22:00) · tiket musim Natal US$11,95 (24–25 Des, 11:00–22:00) · acara 26 Nov–25 Des 2026 di Busan Cinema Center, Haeundae · pembatalan gratis 24 jam sebelumnya · hanya paspor non-Korea.",
+                     "priced": True, "on": "22",
+                     "warn": ("Berakhir 25 Des 2026. Opsi Weekday Klook hanya menampilkan 23 Des; 24–25 Des perlu Christmas Season. Tunjukkan nama pemesan di pintu masuk — tanpa tukar tiket atau cek paspor. Anak di bawah 36 bulan gratis dengan bukti usia. Berlaku hanya pada tanggal yang dipilih; perubahan tanggal atau opsi mungkin tidak bisa."),
+                     "cta": "Lihat tanggal & pesan"},
         },
     },
     "ja": {
@@ -329,6 +373,7 @@ AFF = {
                       "営業時間・キャンセル条件・対象施設は変わることがあります。"),
         "checked21": ("価格は2026年12月21日に Klook で確認（USD・日付別税を除く表示価格）。"
                       "営業時間・キャンセル条件・対象施設は変わることがあります。"),
+        "checked22": "価格は2026年12月22日に Klook で確認（USD・日付別税を除く表示価格）。営業時間、キャンセル条件、施設の空き状況は変わることがあります。",
         "items": {
             "esim": {"name": "韓国 eSIM", "line": "出発前に設定、到着した瞬間から通信できます。",
                      "cta": "eSIM プランを見る"},
@@ -387,6 +432,16 @@ AFF = {
                               "毎日10:00〜18:00、最終入場は閉園30分前（チケット販売は45分前まで）。"
                               "一部コースは休止の場合あり、当日に公式サイトを確認。釜山・機張。"),
                      "cta": "日付と券種を見る"},
+            "ktour": {"name": "K-Tour Pass（釜山）",
+                      "line": "Busan 1・Busan 2 とも US$11.25・釜山の35施設から1つ無料＋AREX 50%クーポン（最大KRW 6,000）＋釜山行き列車・バス40%割引（最大KRW 24,000）、またはKorail Pass KRW 24,000割引＋WOWPASSカード＋50店舗で5〜40%割引・2026年12月31日まで有効・予約はKlookアプリまたはモバイルウェブのみ。",
+                      "priced": True, "on": "22",
+                      "warn": ("韓国パスポート以外のみ。全年齢同額で乳幼児も人数に含む。デスクトップウェブでは予約不可。無料キャンセルは特典の利用・引換・照会前のみで、その後は返金不可。ライブのバーコード提示が必要（スクリーンショットは拒否される場合あり）。WOWPASSカードは残高0で発行、先にチャージ。Busan 1とBusan 2は同額。"),
+                      "cta": "日付を見て予約"},
+            "xmas": {"name": "Christmas Village Busan 2026",
+                     "line": "平日券 US$5.19（16:00〜22:00）・クリスマスシーズン券 US$11.95（12月24〜25日、11:00〜22:00）・開催2026年11月26日〜12月25日、Busan Cinema Center（海雲台）・24時間前まで無料キャンセル・韓国パスポート以外のみ。",
+                     "priced": True, "on": "22",
+                     "warn": ("2026年12月25日終了。KlookのWeekdayは12月23日のみ表示、24〜25日はChristmas Season券が必要。入口で予約者名を提示（チケット交換・パスポート確認なし）。36か月未満は年齢証明で無料。選択した日付のみ有効で、日付・オプションの変更はできない場合あり。"),
+                     "cta": "日付を見て予約"},
         },
     },
     "zh-tw": {
@@ -400,6 +455,7 @@ AFF = {
                       "營業時間、取消條件與可用設施可能變動。"),
         "checked21": ("價格於 2026 年 12 月 21 日在 Klook 確認（USD，未含依日期加收的稅費）。"
                       "營業時間、取消條件與可用設施可能變動。"),
+        "checked22": "價格於 2026 年 12 月 22 日在 Klook 確認（USD，未含依日期加收的稅費）。營業時間、取消條件與景點供應可能變動。",
         "items": {
             "esim": {"name": "韓國 eSIM", "line": "出發前先安裝，落地即可上網。", "cta": "查看 eSIM 方案"},
             "arex": {"name": "AREX 機場快線", "line": "仁川機場到首爾站 43 分鐘，手機票券。", "cta": "預訂 AREX"},
@@ -456,6 +512,16 @@ AFF = {
                               "每日 10:00–18:00，最後入場為閉園前 30 分鐘（售票至閉園前 45 分鐘）。"
                               "部分賽道可能停用，當天請查官網。位於釜山機張。"),
                      "cta": "查看日期與票種"},
+            "ktour": {"name": "K-Tour Pass（釜山）",
+                      "line": "Busan 1 / Busan 2 同價 US$11.25・釜山 35 個景點擇 1 免費＋AREX 50% 優惠券（最高 KRW 6,000）＋往釜山火車或巴士 40% 折扣（最高 KRW 24,000），或 Korail Pass 折 KRW 24,000＋WOWPASS 卡＋50 家合作店家 5–40% 折扣・有效至 2026 年 12 月 31 日・僅限 Klook App 或手機網頁預訂。",
+                      "priced": True, "on": "22",
+                      "warn": ("僅限非韓國護照；全年齡同價，嬰幼兒計入人數。桌機網頁無法預訂。免費取消僅限任何福利使用、兌換或查詢前，之後不可退款。須出示即時條碼（截圖可能被拒）；WOWPASS 卡以 0 韓元餘額發行，請先儲值。Busan 1 與 Busan 2 價格相同。"),
+                      "cta": "查看日期並預訂"},
+            "xmas": {"name": "Christmas Village Busan 2026",
+                     "line": "平日票 US$5.19（16:00–22:00）・聖誕季票 US$11.95（12 月 24–25 日，11:00–22:00）・活動 2026 年 11 月 26 日–12 月 25 日，海雲台 Busan Cinema Center・24 小時前可免費取消・僅限非韓國護照。",
+                     "priced": True, "on": "22",
+                     "warn": ("2026 年 12 月 25 日結束。Klook 的 Weekday 只顯示 12 月 23 日；12 月 24–25 日需買 Christmas Season 票。入場時出示預訂者姓名（不需換票、不查護照）。36 個月以下憑年齡證明免費。票券僅限所選日期，日期或選項可能無法更改。"),
+                     "cta": "查看日期並預訂"},
         },
     },
     "zh-cn": {
@@ -469,6 +535,7 @@ AFF = {
                       "营业时间、取消条件与可用设施可能变动。"),
         "checked21": ("价格于 2026 年 12 月 21 日在 Klook 确认（USD，未含按日期加收的税费）。"
                       "营业时间、取消条件与可用设施可能变动。"),
+        "checked22": "价格于 2026 年 12 月 22 日在 Klook 确认（USD，未含按日期加收的税费）。营业时间、取消条件与景点供应可能变动。",
         "items": {
             "esim": {"name": "韩国 eSIM", "line": "出发前安装，落地即可上网。", "cta": "查看 eSIM 套餐"},
             "arex": {"name": "AREX 机场快线", "line": "仁川机场到首尔站 43 分钟，手机票券。", "cta": "预订 AREX"},
@@ -525,6 +592,16 @@ AFF = {
                               "每日 10:00–18:00，最后入场为闭园前 30 分钟（售票至闭园前 45 分钟）。"
                               "部分赛道可能停用，当天请查官网。位于釜山机张。"),
                      "cta": "查看日期与票种"},
+            "ktour": {"name": "K-Tour Pass（釜山）",
+                      "line": "Busan 1 / Busan 2 同价 US$11.25·釜山 35 个景点任选 1 个免费＋AREX 50% 优惠券（最高 KRW 6,000）＋前往釜山火车或巴士 40% 折扣（最高 KRW 24,000），或 Korail Pass 减 KRW 24,000＋WOWPASS 卡＋50 家合作商家 5–40% 折扣·有效至 2026 年 12 月 31 日·仅限 Klook App 或手机网页预订。",
+                      "priced": True, "on": "22",
+                      "warn": ("仅限非韩国护照；全年龄同价，婴幼儿计入人数。桌面网页无法预订。免费取消仅限任何福利使用、兑换或查询前，之后不可退款。须出示实时条形码（截图可能被拒）；WOWPASS 卡以 0 韩元余额发行，请先充值。Busan 1 与 Busan 2 价格相同。"),
+                      "cta": "查看日期并预订"},
+            "xmas": {"name": "Christmas Village Busan 2026",
+                     "line": "平日票 US$5.19（16:00–22:00）·圣诞季票 US$11.95（12 月 24–25 日，11:00–22:00）·活动 2026 年 11 月 26 日–12 月 25 日，海云台 Busan Cinema Center·24 小时前可免费取消·仅限非韩国护照。",
+                     "priced": True, "on": "22",
+                     "warn": ("2026 年 12 月 25 日结束。Klook 的 Weekday 只显示 12 月 23 日；12 月 24–25 日需买 Christmas Season 票。入场时出示预订者姓名（无需换票、不查护照）。36 个月以下凭年龄证明免费。票券仅限所选日期，日期或选项可能无法更改。"),
+                     "cta": "查看日期并预订"},
         },
     },
     "ko": {
@@ -539,6 +616,7 @@ AFF = {
                       "운영시간·취소 조건·운영 시설은 바뀔 수 있습니다."),
         "checked21": ("가격은 2026년 12월 21일 Klook에서 확인한 USD 표시가(날짜별 세금 제외)입니다. "
                       "운영시간·취소 조건·운영 시설은 바뀔 수 있습니다."),
+        "checked22": "가격은 2026년 12월 22일 Klook에서 확인한 USD 표시가(날짜별 세금 제외)입니다. 운영 시간, 취소 조건, 명소 운영 여부는 달라질 수 있습니다.",
         "items": {
             "esim": {"name": "한국 eSIM", "line": "출발 전에 설치하고 도착 즉시 데이터를 쓰세요.",
                      "cta": "eSIM 요금 보기"},
@@ -597,6 +675,16 @@ AFF = {
                               "매일 10:00~18:00, 마지막 입장은 마감 30분 전(티켓 판매는 마감 45분 전). "
                               "일부 트랙은 휴장할 수 있으니 당일 공식 홈페이지 확인. 부산 기장."),
                      "cta": "날짜·권종 보기"},
+            "ktour": {"name": "K-Tour Pass(부산)",
+                      "line": "Busan 1·Busan 2 모두 US$11.25 · 부산 명소 35곳 중 1곳 무료 + AREX 50% 쿠폰(최대 KRW 6,000) + 부산행 기차·버스 40% 할인(최대 KRW 24,000) 또는 Korail Pass KRW 24,000 할인 + WOWPASS 카드 + 50곳 5~40% 할인 · 2026-12-31까지 유효 · Klook 앱 또는 모바일 웹에서만 예약.",
+                      "priced": True, "on": "22",
+                      "warn": ("한국 여권 불가, 전 연령 동일가(유아 포함 인원). 데스크톱 웹 예약 불가. 무료 취소는 혜택 사용·교환·조회 전까지만, 이후 환불 불가. 라이브 바코드 제시 필요(스크린샷 거부될 수 있음). WOWPASS 카드는 잔액 0원 발급, 먼저 충전. Busan 1과 Busan 2는 같은 가격."),
+                      "cta": "날짜 보고 예약하기"},
+            "xmas": {"name": "Christmas Village Busan 2026",
+                     "line": "평일권 US$5.19(16:00~22:00) · 크리스마스 시즌권 US$11.95(12월 24~25일, 11:00~22:00) · 행사 2026-11-26~12-25, 해운대 Busan Cinema Center · 방문 24시간 전까지 무료 취소 · 한국 여권 불가.",
+                     "priced": True, "on": "22",
+                     "warn": ("2026-12-25 종료. Klook Weekday는 12월 23일만 표시, 24~25일은 Christmas Season권 필요. 입구에서 예약자 이름 제시(티켓 교환·여권 검사 없음). 36개월 미만은 나이 증빙 시 무료. 선택한 날짜에만 유효하며 날짜·옵션 변경은 안 될 수 있음."),
+                     "cta": "날짜 보고 예약하기"},
         },
     },
 }

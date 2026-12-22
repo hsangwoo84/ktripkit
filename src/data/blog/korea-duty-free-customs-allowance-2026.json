@@ -1,0 +1,643 @@
+{
+ "slug": "korea-duty-free-customs-allowance-2026",
+ "category": "money",
+ "publish": "2026-12-22",
+ "updated": "2026-12-21",
+ "order": 107,
+ "cta": [
+  "tax-refund",
+  "korean-numbers"
+ ],
+ "langs": {
+  "en": {
+   "short": "US$800 base, 2 L alcohol, 100 ml perfume, US$10,000 cash",
+   "kicker": "K-TripKit Blog · Money & refunds",
+   "h1": "Korea customs and duty-free limits: US$800, 2 L of alcohol, 100 ml of perfume, US$10,000 in cash",
+   "title": "Korea customs and duty-free limits: US$800, 2 L alcohol, US$10,000 cash",
+   "headline": "Entering Korea: US$800 duty-free, plus the cash line at US$10,000",
+   "lead": "Korea gives every traveller US$800 of general duty-free allowance plus separate limits for alcohol (up to 2 L and US$400), 200 cigarettes and 100 ml of perfume. Anything above those limits — or over US$10,000 in cash and cheques — must be declared on arrival.",
+   "description": "Korea Customs Service duty-free limits checked 21 Dec 2026: US$800 general allowance, 2 L / US$400 alcohol, 200 cigarettes, 100 ml perfume, US$10,000 cash reporting, 30% voluntary-declaration cut vs 40%/60% penalty.",
+   "summary": [
+    "General duty-free allowance is US$800 per person (combining overseas and Korean duty-free purchases), with separate allowances for alcohol (up to 2 L and US$400), 200 cigarettes (or 20 ml e-liquid under 1% nicotine) and 100 ml of perfume.",
+    "Travellers under 19 (by birth year) receive no duty-free allowance for alcohol or tobacco, and agricultural, livestock or fishery products are capped at 100,000 won total (5 kg per item, 40 kg total, subject to quarantine).",
+    "Voluntary declaration cuts customs duty by 30% (up to 200,000 won), whereas undeclared goods draw a 40% penalty (60% from the second offence in two years); cash or cheques over US$10,000 must always be declared."
+   ],
+   "keywords": [
+    "korea customs allowance",
+    "korea duty free limit",
+    "incheon customs declaration",
+    "korea cash limit 10000",
+    "korea arrival duty free"
+   ],
+   "cover_alt": "A clean winter watercolor of an airport arrival hall in Korea: a traveller walking past a green customs sign with a suitcase, a duty-free bag and a passport in hand",
+   "figure_alt": "Bar chart comparing Korea Customs duty adjustment rates: 30% duty reduction for voluntary declaration, 40% penalty for first non-declaration, 60% penalty for repeat non-declaration within 2 years",
+   "figure_caption": "Duty reduction vs non-declaration surcharge from Korea Customs Service, checked 21 Dec 2026. Voluntary declaration cut is capped at 200,000 won.",
+   "figure": {
+    "unit": "%",
+    "bars": [
+     {
+      "label": "Voluntary cut",
+      "text": "-30%",
+      "value": 30,
+      "note": "up to ₩200,000"
+     },
+     {
+      "label": "1st penalty",
+      "text": "+40%",
+      "value": 40,
+      "note": "undeclared goods",
+      "tone": "accent"
+     },
+     {
+      "label": "2nd+ in 2 yrs",
+      "text": "+60%",
+      "value": 60,
+      "note": "repeat offence"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "How much can I bring into Korea duty-free?",
+     "Up to US$800 in general goods per person, combining items bought abroad and at Korean duty-free shops (including arrival duty-free). Alcohol, tobacco and perfume have separate limits on top of the US$800."
+    ],
+    [
+     "What are the limits for alcohol, cigarettes and perfume?",
+     "Alcohol up to 2 L in total volume and US$400 in total value, 200 filter cigarettes (or 20 ml of e-liquid under 1% nicotine), and 100 ml of perfume. Travellers under 19 by birth year get no alcohol or tobacco allowance."
+    ],
+    [
+     "Do I have to declare cash when entering Korea?",
+     "Yes, if the combined total of foreign currency, Korean won and cheques exceeds US$10,000 (or equivalent). Amounts up to US$10,000 need no declaration."
+    ],
+    [
+     "What happens if I declare vs do not declare over-limit goods?",
+     "Voluntary declaration reduces the customs duty by 30% (up to 200,000 won). If undeclared goods are found at inspection, a 40% surcharge is added — rising to 60% if caught twice or more within two years."
+    ],
+    [
+     "Can I use the Incheon Airport arrival duty-free shop?",
+     "Yes: Terminal 1 has two arrival shops and Terminal 2 has one. Purchases count toward your US$800 (and separate alcohol/perfume) limit, with Korean-made products deducted from the allowance first."
+    ]
+   ],
+   "sources": [
+    [
+     "Korea Customs Service — Traveler baggage clearance (KR)",
+     "https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=829&mi=2837"
+    ],
+    [
+     "Korea Customs Service — Customs Clearance Guide for Passengers (EN)",
+     "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=2743&mi=8069"
+    ],
+    [
+     "Korea Customs Service — On-arrival Duty Free Shops (EN)",
+     "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=2744&mi=8070"
+    ],
+    [
+     "Korea Customs Service — Foreign exchange reporting rules (KR)",
+     "https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=5124&mi=10369"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer: US$800 plus three separate allowances</h2>\n<p>Every traveller entering Korea has a <strong>US$800 general duty-free allowance</strong>, measured by the combined taxable value of goods bought abroad and at Korean duty-free shops. On top of that US$800, Korea Customs grants separate allowances for <strong>alcohol</strong>, <strong>tobacco</strong> and <strong>perfume</strong>.</p>\n<p>If nothing you carry exceeds those limits — and your cash and cheques do not exceed <strong>US$10,000</strong> — you skip the paper or mobile form and walk through the green <strong>Nothing to Declare</strong> channel.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>The allowances in one table</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Korea traveller duty-free and reporting limits, checked 21 Dec 2026</caption>\n<thead><tr><th scope='col'>Category</th><th scope='col'>Duty-free limit</th><th scope='col'>Key condition</th></tr></thead>\n<tbody>\n<tr><td>General goods</td><td>US$800 or less</td><td>overseas + Korean duty-free combined</td></tr>\n<tr><td>Alcohol</td><td>2 L or less AND US$400 or less</td><td>separate from US$800; age 19+ only</td></tr>\n<tr><td>Tobacco</td><td>200 cigarettes / 20 ml e-liquid</td><td>nicotine &lt; 1% for e-liquid; age 19+ only</td></tr>\n<tr><td>Perfume</td><td>100 ml or less</td><td>separate from US$800</td></tr>\n<tr><td>Agri / livestock / fishery</td><td>100,000 won or less total</td><td>5 kg/item (pine nuts 1 kg), 40 kg total, quarantine</td></tr>\n<tr><td>Cash &amp; cheques</td><td>US$10,000 or less</td><td>over US$10,000 must be declared</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Figures from Korea Customs Service passenger clearance and foreign-exchange guides, checked 21 Dec 2026. Age 19 is counted by birth year.</p>\n<p>Keep two details in mind at the carousel. First, <strong>gifts received abroad count</strong> toward the US$800 total. Second, travellers <strong>under 19 by birth year</strong> have zero duty-free allowance for alcohol and tobacco.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='declare'>Declare voluntarily (-30%) vs caught undeclared (+40% / +60%)</h2>\n<p>When your purchases pass the allowance, only the amount above US$800 is taxed — provided you declare it. A <strong>voluntary declaration</strong> (via paper form or the Korea Customs mobile app) cuts the customs duty by <strong>30%</strong>, capped at <strong>200,000 won</strong>.</p>\n<p>Walking through the green channel with taxable goods costs more: if customs finds undeclared items, it adds a <strong>40% surcharge</strong> on top of the tax payable, rising to <strong>60%</strong> if you are caught twice or more within two years.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='cash'>The US$10,000 cash line (entry and exit)</h2>\n<p>Currency rules apply to <strong>both residents and visitors</strong>. Carrying up to <strong>US$10,000</strong> (or equivalent across foreign cash, Korean won and cheques) requires no declaration. Once the combined total exceeds <strong>US$10,000</strong>, you must declare it to customs and collect a foreign-exchange declaration certificate.</p>\n<p>Failing to declare carries a fine for amounts up to US$30,000, and up to 1 year in prison or a fine up to 100 million won above US$30,000. Keep your arrival certificate if you are a visitor leaving Korea with part of that declared cash.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='arrival-shop'>Incheon arrival duty-free: T1 and T2</h2>\n<p>Incheon Airport runs arrival duty-free shops — <strong>two in Terminal 1</strong> and <strong>one in Terminal 2</strong>. Purchases there count inside the same US$800 limit (plus separate alcohol and perfume), so a US$500 bag bought abroad plus US$290 of clothes at arrival fits under US$800, while adding another US$30 puts you over.</p>\n<p>If you buy Korean-made goods (including Korean traditional liquor or perfume) at an arrival shop, Korea Customs deducts the Korean-made items from your duty-free allowance first.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='restricted'>What needs quarantine or extra clearance</h2>\n<ul>\n<li><strong>Meat, fruit, vegetables and plants</strong> must be declared and pass quarantine even when under 100,000 won.</li>\n<li><strong>Counterfeit goods</strong>, firearms, narcotics and CITES-protected wildlife products are prohibited or strictly restricted regardless of value.</li>\n<li><strong>Commercial quantities</strong> do not qualify for personal duty-free allowances.</li>\n</ul>\n</section>"
+  },
+  "es": {
+   "short": "US$800 base, 2 L alcohol, 100 ml perfume, US$10.000 efectivo",
+   "kicker": "Blog de K-TripKit · Dinero y devoluciones",
+   "h1": "Aduana y franquicia en Corea: US$800, 2 L de alcohol, 100 ml de perfume y US$10.000 en efectivo",
+   "title": "Aduana y franquicia en Corea: US$800, 2 L alcohol, US$10.000 efectivo",
+   "headline": "Al entrar en Corea: US$800 libres de impuestos y el límite de US$10.000 en efectivo",
+   "lead": "Corea concede a cada viajero US$800 de franquicia general más topes aparte para alcohol (hasta 2 L y US$400), 200 cigarrillos y 100 ml de perfume. Si superas esos topes —o llevas más de US$10.000 en efectivo y cheques— debes declararlo al llegar.",
+   "description": "Límites de aduana de Corea (21 dic 2026): US$800 general, 2 L / US$400 alcohol, 200 cigarrillos, 100 ml perfume, efectivo > US$10.000 a declarar; -30% por declarar, +40%/60% si no.",
+   "summary": [
+    "La franquicia general es de US$800 por persona (sumando compras en el extranjero y en tiendas duty-free de Corea), más topes separados para alcohol (hasta 2 L y US$400), 200 cigarrillos (o 20 ml de líquido con menos de 1% de nicotina) y 100 ml de perfume.",
+    "Los menores de 19 años (por año de nacimiento) no tienen franquicia de alcohol ni tabaco, y los productos agrícolas, ganaderos o pesqueros tienen un tope total de 100.000 wones (5 kg por artículo, 40 kg en total, sujetos a cuarentena).",
+    "Declarar voluntariamente reduce el arancel un 30% (hasta 200.000 wones), mientras que no declarar conlleva un recargo del 40% (60% a partir de la segunda vez en dos años); el efectivo o cheques por encima de US$10.000 siempre se declaran."
+   ],
+   "keywords": [
+    "aduana corea",
+    "franquicia duty free corea",
+    "declaracion aduana incheon",
+    "limite efectivo corea 10000",
+    "duty free llegadas corea"
+   ],
+   "cover_alt": "Acuarela invernal limpia de la sala de llegadas de un aeropuerto en Corea: un viajero pasando junto al cartel verde de aduana con su maleta, bolsa duty-free y pasaporte en mano",
+   "figure_alt": "Gráfico de barras de ajustes arancelarios en Aduanas de Corea: 30% de rebaja por declaración voluntaria, 40% de recargo en primera omisión y 60% por reincidencia en dos años",
+   "figure_caption": "Rebaja frente a recargo por no declarar según el Servicio de Aduanas de Corea, comprobado el 21 dic 2026. El descuento voluntario tiene tope de 200.000 wones.",
+   "figure": {
+    "unit": "%",
+    "bars": [
+     {
+      "label": "Declaración vol.",
+      "text": "-30%",
+      "value": 30,
+      "note": "tope ₩200.000"
+     },
+     {
+      "label": "1.ª omisión",
+      "text": "+40%",
+      "value": 40,
+      "note": "sin declarar",
+      "tone": "accent"
+     },
+     {
+      "label": "2.ª+ en 2 años",
+      "text": "+60%",
+      "value": 60,
+      "note": "reincidencia"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "¿Cuánto puedo entrar en Corea libre de impuestos?",
+     "Hasta US$800 en artículos generales por persona, sumando compras hechas fuera y en tiendas duty-free de Corea (incluidas las de llegadas). Alcohol, tabaco y perfume tienen topes aparte."
+    ],
+    [
+     "¿Cuáles son los límites de alcohol, tabaco y perfume?",
+     "Alcohol hasta 2 L en total y US$400 de valor máximo, 200 cigarrillos con filtro (o 20 ml de líquido electrónico con menos de 1% de nicotina) y 100 ml de perfume. Menores de 19 años por año de nacimiento no tienen franquicia de alcohol ni tabaco."
+    ],
+    [
+     "¿Debo declarar dinero en efectivo al entrar a Corea?",
+     "Sí, cuando la suma de divisas, wones coreanos y cheques supere los US$10.000 (o equivalente). Hasta US$10.000 no hace falta declarar."
+    ],
+    [
+     "¿Qué diferencia hay entre declarar voluntariamente y no hacerlo?",
+     "La declaración voluntaria rebaja el arancel un 30% (hasta 200.000 wones). Si se detectan bienes no declarados, se añade un recargo del 40%, que sube al 60% con dos o más infracciones en dos años."
+    ],
+    [
+     "¿Puedo comprar en el duty-free de llegadas de Incheon?",
+     "Sí: la Terminal 1 tiene dos tiendas y la Terminal 2 una. Las compras cuentan dentro del tope de US$800 (y los topes aparte de alcohol y perfume), y los productos coreanos se descuentan primero de la franquicia."
+    ]
+   ],
+   "sources": [
+    [
+     "Servicio de Aduanas de Corea — Despacho de equipaje (KR)",
+     "https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=829&mi=2837"
+    ],
+    [
+     "Korea Customs Service — Guía aduanera para pasajeros (EN)",
+     "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=2743&mi=8069"
+    ],
+    [
+     "Korea Customs Service — Tiendas duty-free de llegadas (EN)",
+     "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=2744&mi=8070"
+    ],
+    [
+     "Servicio de Aduanas de Corea — Declaración de divisas (KR)",
+     "https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=5124&mi=10369"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>La respuesta rápida: US$800 más tres franquicias aparte</h2>\n<p>Todo viajero que entra en Corea cuenta con una <strong>franquicia general de US$800</strong>, calculada sobre el valor imponible total de lo comprado en el extranjero y en tiendas duty-free de Corea. Aparte de esos US$800, Aduanas concede límites propios para <strong>alcohol</strong>, <strong>tabaco</strong> y <strong>perfume</strong>.</p>\n<p>Si nada supera esos topes —y tu efectivo y cheques no pasan de <strong>US$10.000</strong>— omites el formulario y sales por el canal verde de <strong>Nada que declarar</strong>.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>Los límites en una tabla</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Franquicia aduanera y declaración en Corea, comprobado el 21 dic 2026</caption>\n<thead><tr><th scope='col'>Categoría</th><th scope='col'>Límite exento</th><th scope='col'>Condición clave</th></tr></thead>\n<tbody>\n<tr><td>Artículos generales</td><td>Hasta US$800</td><td>extranjero + duty-free de Corea sumados</td></tr>\n<tr><td>Alcohol</td><td>Hasta 2 L Y hasta US$400</td><td>aparte de US$800; solo mayores de 19</td></tr>\n<tr><td>Tabaco</td><td>200 cigarrillos / 20 ml líquido</td><td>nicotina &lt; 1% en líquido; mayores de 19</td></tr>\n<tr><td>Perfume</td><td>Hasta 100 ml</td><td>aparte de US$800</td></tr>\n<tr><td>Agrícola / ganadero / pesca</td><td>Hasta 100.000 wones en total</td><td>5 kg/artículo (piñón 1 kg), 40 kg total, cuarentena</td></tr>\n<tr><td>Efectivo y cheques</td><td>Hasta US$10.000</td><td>si supera US$10.000, declaración obligatoria</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Datos de las guías oficiales del Servicio de Aduanas de Corea, comprobados el 21 dic 2026. Los 19 años se calculan por año de nacimiento.</p>\n<p>Ten presentes dos detalles en la cinta de equipaje: los <strong>regalos recibidos en el extranjero cuentan</strong> dentro de los US$800, y los viajeros <strong>menores de 19 años</strong> no tienen franquicia de alcohol ni tabaco.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='declare'>Declarar voluntariamente (-30%) vs omisión (+40% / +60%)</h2>\n<p>Cuando superas la franquicia, solo tributas por el exceso sobre US$800 si lo declaras. La <strong>declaración voluntaria</strong> (en papel o en la app móvil de Aduanas) rebaja el arancel un <strong>30%</strong>, con un tope de <strong>200.000 wones</strong>.</p>\n<p>Si pasas por el canal verde con bienes gravables y te inspeccionan, se suma un <strong>recargo del 40%</strong> sobre el impuesto a pagar, que sube al <strong>60%</strong> a partir de la segunda infracción en dos años.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='cash'>El límite de US$10.000 en efectivo (entrada y salida)</h2>\n<p>La norma cambiaria rige tanto para <strong>residentes como para visitantes</strong>. Llevar hasta <strong>US$10.000</strong> (o equivalente entre divisas, wones y cheques) no requiere trámite. Si el total supera <strong>US$10.000</strong>, debes declararlo en aduana y recoger el certificado correspondiente.</p>\n<p>Omitir esta declaración acarrea multa administrativa hasta US$30.000, y hasta 1 año de prisión o multa de hasta 100 millones de wones por encima de US$30.000. Guarda el certificado si eres visitante y vas a salir del país con parte de ese efectivo.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='arrival-shop'>Duty-free de llegadas en Incheon: T1 y T2</h2>\n<p>El aeropuerto de Incheon tiene tiendas duty-free en llegadas: <strong>dos en la Terminal 1</strong> y <strong>una en la Terminal 2</strong>. Sus compras entran en el mismo tope de US$800 (más alcohol y perfume aparte), y si compras productos coreanos en llegadas, Aduanas los descuenta primero de la franquicia.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='restricted'>Qué requiere cuarentena o permiso especial</h2>\n<ul>\n<li><strong>Carnes, frutas, verduras y plantas</strong> deben declararse y pasar cuarentena incluso por debajo de 100.000 wones.</li>\n<li><strong>Falsificaciones</strong>, armas, estupefacientes y especies protegidas por CITES están prohibidos o restringidos sin importar su valor.</li>\n<li><strong>Cantidades comerciales</strong> quedan fuera de la franquicia personal del viajero.</li>\n</ul>\n</section>"
+  },
+  "id": {
+   "short": "US$800 dasar, 2 L alkohol, 100 ml parfum, US$10.000 tunai",
+   "kicker": "Blog K-TripKit · Uang & pengembalian pajak",
+   "h1": "Bea cukai & bebas bea Korea: US$800, 2 L alkohol, 100 ml parfum, dan US$10.000 uang tunai",
+   "title": "Bea cukai & bebas bea Korea: US$800, 2 L alkohol, US$10.000 tunai",
+   "headline": "Masuk Korea: batas bebas bea US$800, plus garis lapor tunai US$10.000",
+   "lead": "Setiap pelancong yang masuk ke Korea mendapat batas bebas bea umum US$800 ditambah jatah terpisah untuk alkohol (maksimal 2 L dan US$400), 200 batang rokok, dan 100 ml parfum. Barang di atas batas itu — atau uang tunai dan cek di atas US$10.000 — wajib dilaporkan saat tiba.",
+   "description": "Batas bebas bea Bea Cukai Korea dicek 21 Des 2026: umum US$800, alkohol 2 L / US$400, rokok 200 batang, parfum 100 ml, lapor tunai > US$10.000, potongan 30% lapor sukarela vs denda 40%/60%.",
+   "summary": [
+    "Batas bebas bea umum adalah US$800 per orang (gabungan belanja luar negeri dan duty-free Korea), dengan jatah terpisah untuk alkohol (maksimal 2 L dan US$400), 200 batang rokok (atau 20 ml cairan rokok elektrik nikotin di bawah 1%), dan 100 ml parfum.",
+    "Pelancong di bawah 19 tahun (berdasarkan tahun lahir) tidak mendapat bebas bea alkohol maupun rokok, dan produk pertanian/peternakan/perikanan dibatasi total 100.000 won (5 kg per item, total 40 kg, wajib karantina).",
+    "Melapor sukarela memotong bea masuk 30% (maksimal 200.000 won), sedangkan barang tak dilaporkan kena denda tambahan 40% (60% bila tertangkap dua kali atau lebih dalam dua tahun); uang tunai atau cek di atas US$10.000 wajib selalu dilaporkan."
+   ],
+   "keywords": [
+    "bea cukai korea",
+    "batas bebas bea korea",
+    "deklarasi bea cukai incheon",
+    "batas uang tunai korea 10000",
+    "duty free kedatangan korea"
+   ],
+   "cover_alt": "Ilustrasi cat air musim dingin ruang kedatangan bandara di Korea: seorang pelancong berjalan melewati papan hijau bea cukai membawa koper, tas duty-free, dan paspor",
+   "figure_alt": "Grafik batang penyesuaian bea masuk Bea Cukai Korea: potongan 30% untuk lapor sukarela, denda 40% pelanggaran pertama, denda 60% pelanggaran berulang dalam 2 tahun",
+   "figure_caption": "Potongan bea vs denda tambahan tidak melapor dari Korea Customs Service, dicek 21 Des 2026. Potongan sukarela dibatasi maksimal 200.000 won.",
+   "figure": {
+    "unit": "%",
+    "bars": [
+     {
+      "label": "Lapor sukarela",
+      "text": "-30%",
+      "value": 30,
+      "note": "maks ₩200.000"
+     },
+     {
+      "label": "Denda ke-1",
+      "text": "+40%",
+      "value": 40,
+      "note": "tak dilaporkan",
+      "tone": "accent"
+     },
+     {
+      "label": "Ke-2+ dlm 2 thn",
+      "text": "+60%",
+      "value": 60,
+      "note": "pelanggaran ulang"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Berapa batas barang bebas bea masuk ke Korea?",
+     "Hingga US$800 untuk barang umum per orang, gabungan belanja dari luar negeri dan toko duty-free di Korea (termasuk duty-free kedatangan). Alkohol, rokok, dan parfum punya jatah terpisah di luar US$800."
+    ],
+    [
+     "Berapa batas alkohol, rokok, dan parfum?",
+     "Alkohol total maksimal 2 L dan nilai maksimal US$400, 200 batang rokok filter (atau 20 ml cairan elektrik nikotin di bawah 1%), serta 100 ml parfum. Usia di bawah 19 tahun berdasarkan tahun lahir tidak mendapat bebas bea alkohol dan rokok."
+    ],
+    [
+     "Apakah uang tunai wajib dilaporkan saat masuk Korea?",
+     "Ya, jika gabungan mata uang asing, won Korea, dan cek melebihi US$10.000 (atau setara). Di bawah atau sama dengan US$10.000 tidak perlu melapor."
+    ],
+    [
+     "Apa bedanya melapor sukarela dengan ketahuan tidak melapor?",
+     "Lapor sukarela memotong bea masuk sebesar 30% (maksimal 200.000 won). Jika ketahuan membawa barang kena bea tanpa melapor, dikenakan denda tambahan 40% — naik menjadi 60% bila terulang dalam dua tahun."
+    ],
+    [
+     "Bisakah belanja di toko duty-free kedatangan Bandara Incheon?",
+     "Bisa: Terminal 1 punya dua toko dan Terminal 2 punya satu toko. Belanja di sana ikut dihitung ke dalam batas US$800 (serta jatah terpisah alkohol/parfum), dan produk buatan Korea dipotong lebih dulu dari jatah bebas bea."
+    ]
+   ],
+   "sources": [
+    [
+     "Korea Customs Service — Panduan bea cukai bagasi (KR)",
+     "https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=829&mi=2837"
+    ],
+    [
+     "Korea Customs Service — Panduan Bea Cukai Penumpang (EN)",
+     "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=2743&mi=8069"
+    ],
+    [
+     "Korea Customs Service — Toko Duty-Free Kedatangan (EN)",
+     "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=2744&mi=8070"
+    ],
+    [
+     "Korea Customs Service — Aturan pelaporan devisa (KR)",
+     "https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=5124&mi=10369"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>Jawaban singkat: US$800 ditambah tiga jatah terpisah</h2>\n<p>Setiap pelancong yang masuk ke Korea memperoleh <strong>batas bebas bea umum US$800</strong>, dihitung dari total nilai kena pajak barang yang dibeli di luar negeri dan di toko duty-free Korea. Di luar US$800 itu, Bea Cukai Korea memberi jatah terpisah untuk <strong>alkohol</strong>, <strong>rokok</strong>, dan <strong>parfum</strong>.</p>\n<p>Jika semua bawaan berada di bawah batas tersebut — dan uang tunai serta cek tidak melebihi <strong>US$10.000</strong> — Anda tidak perlu mengisi formulir dan bisa langsung lewat jalur hijau <strong>Nothing to Declare</strong>.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>Batas lengkap dalam satu tabel</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Batas bebas bea dan pelaporan masuk Korea, dicek 21 Des 2026</caption>\n<thead><tr><th scope='col'>Kategori</th><th scope='col'>Batas bebas bea</th><th scope='col'>Syarat utama</th></tr></thead>\n<tbody>\n<tr><td>Barang umum</td><td>Maksimal US$800</td><td>gabungan luar negeri + duty-free Korea</td></tr>\n<tr><td>Alkohol</td><td>Maks 2 L DAN maks US$400</td><td>terpisah dari US$800; khusus 19+ tahun</td></tr>\n<tr><td>Rokok</td><td>200 batang / 20 ml cairan</td><td>nikotin &lt; 1% untuk cairan; khusus 19+ tahun</td></tr>\n<tr><td>Parfum</td><td>Maksimal 100 ml</td><td>terpisah dari US$800</td></tr>\n<tr><td>Pertanian / ternak / ikan</td><td>Total maks 100.000 won</td><td>5 kg/item (kacang pinus 1 kg), total 40 kg, karantina</td></tr>\n<tr><td>Uang tunai &amp; cek</td><td>Maksimal US$10.000</td><td>di atas US$10.000 wajib lapor</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Angka dari panduan resmi Korea Customs Service, dicek 21 Des 2026. Batas usia 19 tahun dihitung berdasarkan tahun lahir.</p>\n<p>Perhatikan dua hal saat mengambil bagasi: <strong>hadiah yang diterima di luar negeri ikut dihitung</strong> dalam US$800, dan pelancong <strong>di bawah 19 tahun</strong> tidak mendapat bebas bea alkohol maupun rokok.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='declare'>Lapor sukarela (-30%) vs ketahuan (+40% / +60%)</h2>\n<p>Jika belanja melebihi batas, hanya selisih di atas US$800 yang dikenai pajak bila Anda melapor. <strong>Pelaporan sukarela</strong> (lewat formulir kertas atau aplikasi seluler Bea Cukai Korea) memotong bea masuk sebesar <strong>30%</strong>, maksimal <strong>200.000 won</strong>.</p>\n<p>Jika melewati jalur hijau lalu ditemukan barang melebihi batas, dikenakan <strong>denda tambahan 40%</strong> dari pajak terutang, dan naik menjadi <strong>60%</strong> bila tertangkap dua kali atau lebih dalam dua tahun.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='cash'>Garis batas US$10.000 uang tunai (masuk &amp; keluar)</h2>\n<p>Aturan devisa berlaku untuk <strong>penduduk maupun wisatawan</strong>. Membawa hingga <strong>US$10.000</strong> (gabungan mata uang asing, won Korea, dan cek) tidak perlu dilaporkan. Bila totalnya melewati <strong>US$10.000</strong>, wajib melapor ke bea cukai dan menyimpan surat bukti lapor devisa.</p>\n<p>Kelalaian melapor dikenai denda administratif hingga US$30.000, dan di atas US$30.000 terancam hingga 1 tahun penjara atau denda hingga 100 juta won. Simpan bukti lapor kedatangan jika Anda membawa keluar sebagian uang tersebut.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='arrival-shop'>Toko duty-free kedatangan Incheon: T1 dan T2</h2>\n<p>Bandara Incheon memiliki toko duty-free di aula kedatangan — <strong>dua di Terminal 1</strong> dan <strong>satu di Terminal 2</strong>. Belanja di sana ikut dihitung ke dalam batas US$800 (plus jatah terpisah alkohol dan parfum), dan produk buatan Korea yang dibeli di kedatangan dipotong lebih dulu dari batas bebas bea.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='restricted'>Barang yang butuh karantina atau izin khusus</h2>\n<ul>\n<li><strong>Daging, buah, sayur, dan tanaman</strong> wajib dilaporkan dan lolos karantina meski nilainya di bawah 100.000 won.</li>\n<li><strong>Barang palsu</strong>, senjata, narkotika, dan produk satwa/tumbuhan dilindungi CITES dilarang atau dibatasi ketat berapa pun nilainya.</li>\n<li><strong>Jumlah komersial</strong> tidak berhak atas fasilitas bebas bea pribadi pelancong.</li>\n</ul>\n</section>"
+  },
+  "ja": {
+   "short": "基本US$800・酒2L・香水100ml・現金US$10,000",
+   "kicker": "K-TripKit ブログ · お金・還付",
+   "h1": "韓国入国の免税範囲と税関申告：基本US$800・酒2L・香水100ml・現金US$10,000超",
+   "title": "韓国入国の免税範囲：US$800・酒2L・香水100ml・現金US$10,000",
+   "headline": "韓国入国時の免税枠はUS$800、現金申告の境界線はUS$10,000",
+   "lead": "韓国入国時の携帯品免税は基本US$800以下に加え、酒類（2L以下かつUS$400以下）・たばこ200本・香水100mlが別枠で認められます。上限を超える場合や現金・小切手がUS$10,000を超える場合は入国時に申告が必要です。",
+   "description": "韓国関税庁公式の入国免税範囲（2026年12月21日確認）：基本US$800、酒類2L/US$400、たばこ200本、香水100ml、現金US$10,000超申告、自主申告30%減免と未申告加算税40%・60%。",
+   "summary": [
+    "一般携帯品の免税上限は1人US$800（海外購入品＋韓国内・到着免税店の合算）。これとは別枠で酒類（合計2L以下かつUS$400以下）、紙巻たばこ200本（電子リキッド20ml・ニコチン1%未満）、香水100mlが免税です。",
+    "満19歳未満（生年基準）は酒類・たばこの免税対象外。農林畜水産物は1品目5kg（松の実1kg）・総量40kg以内かつ合計10万ウォン以内で検疫合格が必要です。",
+    "自主申告すれば関税の30%（上限20万ウォン）が減額され、無申告で摘発されると40%（2年以内2回以上は60%）の加算税が課されます。現金・小切手はUS$10,000超で申告必須です。"
+   ],
+   "keywords": [
+    "韓国 免税範囲",
+    "韓国 税関申告",
+    "仁川空港 到着免税店",
+    "韓国 現金 持ち込み 10000ドル",
+    "韓国 関税庁"
+   ],
+   "cover_alt": "韓国の空港到着ロビーを描いた澄んだ冬の水彩画：スーツケースと免税バッグ、パスポートを手に税関の緑の案内板の横を歩く旅行者",
+   "figure_alt": "韓国関税庁の税額調整比較棒グラフ：自主申告30%減免、初回無申告40%加算税、2年以内2回以上60%加算税",
+   "figure_caption": "自主申告の減免と無申告加算税の比較（韓国関税庁、2026年12月21日確認）。自主申告の減免上限は20万ウォン。",
+   "figure": {
+    "unit": "%",
+    "bars": [
+     {
+      "label": "自主申告",
+      "text": "-30%",
+      "value": 30,
+      "note": "上限20万ウォン"
+     },
+     {
+      "label": "初回無申告",
+      "text": "+40%",
+      "value": 40,
+      "note": "加算税",
+      "tone": "accent"
+     },
+     {
+      "label": "2年内2回+",
+      "text": "+60%",
+      "value": 60,
+      "note": "加算税"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "韓国入国時の免税上限はいくらですか？",
+     "一般物品は1人あたり課税価格合計US$800以下です（海外購入品と韓国内・到着免税店の合算）。酒類・たばこ・香水はUS$800とは別枠で免税されます。"
+    ],
+    [
+     "酒類・たばこ・香水の免税上限は？",
+     "酒類は合計2L以下かつ総額US$400以下、たばこはフィルター付き200本（電子たばこリキッド20ml・ニコチン1%未満）、香水は100ml以下です。生年基準で19歳未満は酒類・たばこ免税対象外です。"
+    ],
+    [
+     "韓国入国時に現金はいくらから申告が必要ですか？",
+     "外貨・韓国ウォン・小切手などの合算がUS$10,000相当額を超える場合は税関申告が必要です。US$10,000以下は申告不要です。"
+    ],
+    [
+     "自主申告と無申告の違いは？",
+     "超過分を自主申告すると関税が30%減免（上限20万ウォン）されます。無申告で摘発されると納付税額の40%、2年以内に2回以上の場合は60%の加算税が課されます。"
+    ],
+    [
+     "仁川空港の到着免税店でも買えますか？",
+     "はい。第1ターミナルに2店舗、第2ターミナルに1店舗あります。購入額はUS$800枠（および酒・香水の別枠）に合算され、韓国産品は免税枠から優先控除されます。"
+    ]
+   ],
+   "sources": [
+    [
+     "韓国関税庁 — 旅行者携帯品通関案内（KR）",
+     "https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=829&mi=2837"
+    ],
+    [
+     "Korea Customs Service — 旅行者通関ガイド（EN）",
+     "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=2743&mi=8069"
+    ],
+    [
+     "Korea Customs Service — 到着時免税店案内（EN）",
+     "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=2744&mi=8070"
+    ],
+    [
+     "韓国関税庁 — 出入国時外貨申告制度（KR）",
+     "https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=5124&mi=10369"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>結論：基本US$800＋別枠3品目、現金はUS$10,000超で申告</h2>\n<p>韓国へ入国する旅行者には、1人あたり<strong>基本免税枠US$800以下</strong>が認められています（海外購入品と韓国の市内・出国・到着免税店の合算）。これとは別枠で<strong>酒類</strong>・<strong>たばこ</strong>・<strong>香水</strong>にも免税枠があります。</p>\n<p>すべての上限以内で、かつ現金・小切手の合計が<strong>US$10,000以下</strong>であれば、申告書なしで緑色の<strong>申告なし（Nothing to Declare）</strong>通路を通過できます。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>入国免税・申告基準一覧表</h2>\n<div class='table-wrap'><table class='data'>\n<caption>韓国入国時の免税範囲と申告基準（2026年12月21日確認）</caption>\n<thead><tr><th scope='col'>区分</th><th scope='col'>免税・非申告上限</th><th scope='col'>主な条件</th></tr></thead>\n<tbody>\n<tr><td>一般物品</td><td>US$800以下</td><td>海外＋韓国内免税店の合算</td></tr>\n<tr><td>酒類</td><td>合計2L以下かつUS$400以下</td><td>US$800と別枠・満19歳以上</td></tr>\n<tr><td>たばこ</td><td>200本 / 液体20ml</td><td>リキッドはニコチン1%未満・満19歳以上</td></tr>\n<tr><td>香水</td><td>100ml以下</td><td>US$800と別枠</td></tr>\n<tr><td>農林畜水産物</td><td>海外取得合計10万ウォン以内</td><td>品目5kg（松の実1kg）・総量40kg以内・要検疫</td></tr>\n<tr><td>現金・小切手</td><td>US$10,000以下</td><td>US$10,000超は出入国とも申告必須</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>韓国関税庁の携帯品通関および外貨申告案内（2026年12月21日確認）。19歳基準は生年ベースです。</p>\n<p>海外でもらった<strong>贈り物もUS$800に合算</strong>されます。また、生年基準で<strong>19歳未満の旅行者</strong>は酒類・たばこの免税範囲がゼロになる点に注意してください。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='declare'>自主申告（30%減免）と未申告（40%・60%加算税）</h2>\n<p>免税枠を超えた場合、超過分のみが課税対象です。紙または関税庁モバイルアプリで<strong>自主申告</strong>すると、関税の<strong>30%が減額</strong>されます（上限<strong>20万ウォン</strong>）。</p>\n<p>申告せずに検査で見つかると、納付税額に<strong>40%の加算税</strong>が上乗せされ、2年以内に2回以上摘発された場合は<strong>60%</strong>に引き上げられます。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='cash'>現金・小切手US$10,000の境界線</h2>\n<p>外貨申告は居住者・外国人旅行者を問わず適用されます。外貨・韓国ウォン・小切手などの合計が<strong>US$10,000以下</strong>なら申告不要ですが、<strong>US$10,000を超える場合</strong>は税関へ申告し「外国換申告済証」を受け取る必要があります。</p>\n<p>無申告の場合、違反額3万ドル以下は過料、3万ドル超は1年以下の懲役または1億ウォン以下の罰金対象となります。旅行者は出国時に持ち出す場合のため、入国時の申告済証を保管しておきましょう。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='arrival-shop'>仁川空港の到着免税店（T1・T2）</h2>\n<p>仁川国際空港の到着フロアには<strong>第1ターミナルに2か所・第2ターミナルに1か所</strong>の到着免税店があります。ここでの購入額もUS$800枠（および酒・香水の別枠）に合算され、到着免税店で韓国産品を購入した場合は免税枠から優先的に控除されます。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='restricted'>検疫・制限対象品に注意</h2>\n<ul>\n<li><strong>肉類・果物・野菜・植物</strong>は10万ウォン以内でも申告と検疫合格が必要です。</li>\n<li><strong>偽ブランド品</strong>、銃器類、麻薬類、ワシントン条約（CITES）対象動植物製品は価格を問わず搬入禁止・制限されます。</li>\n<li><strong>商業目的の数量</strong>と判断された場合は旅行者免税が適用されません。</li>\n</ul>\n</section>"
+  },
+  "zh-tw": {
+   "short": "一般US$800・酒2L・香水100ml・現金US$10,000",
+   "kicker": "K-TripKit 部落格 · 付款・退稅",
+   "h1": "韓國入境免稅額與海關申報：US$800、酒類2L、香水100ml、現金US$10,000上限",
+   "title": "韓國入境免稅額：US$800、酒2L、香水100ml、現金US$10,000",
+   "headline": "入境韓國：一般物品免稅US$800，現金申報紅線US$10,000",
+   "lead": "每位入境韓國的旅客享有一般物品US$800免稅額，另加酒類（合計2L以下且US$400以下）、香菸200支與香水100ml的單獨免稅額。超過限額或攜帶現金支票超過US$10,000，入境時皆須主動申報。",
+   "description": "2026年12月21日查核韓國關稅廳規定：一般免稅US$800、酒類2L/US$400、香菸200支、香水100ml、現金超US$10,000須申報，主動申報減徵30% vs 未申報加徵40%/60%。",
+   "summary": [
+    "一般物品免稅上限為每人US$800（合併計算海外與韓國市區、出入境免稅店購買品）；酒類（合計2L以下且US$400以下）、濾嘴香菸200支（電子煙油20ml、尼古丁未滿1%）及香水100ml採單獨計算。",
+    "未滿19歲（依出生年份計算）不享有酒類與菸品免稅額；農林畜水產品限每項5公斤（松子1公斤）、總重40公斤內且海外取得總價10萬韓元內，須通過檢疫。",
+    "主動申報可減免30%關稅（上限20萬韓元），未申報遭查獲則加徵40%（兩年內兩次以上加徵60%）；現金與支票合計超過US$10,000須向海關申報。"
+   ],
+   "keywords": [
+    "韓國入境免稅",
+    "韓國海關申報",
+    "仁川機場入境免稅店",
+    "韓國現金限制 10000",
+    "韓國關稅廳"
+   ],
+   "cover_alt": "清新的冬日水彩畫描繪韓國機場入境大廳：旅客手提行李箱、免稅袋與護照經過綠色海關免申報標誌",
+   "figure_alt": "韓國關稅廳稅額調整長條圖：主動申報減徵30%、首次未申報加徵40%、兩年內累犯加徵60%",
+   "figure_caption": "韓國關稅廳主動申報減免與未申報加徵比較（2026年12月21日查核）。主動減免上限為20萬韓元。",
+   "figure": {
+    "unit": "%",
+    "bars": [
+     {
+      "label": "主動申報",
+      "text": "-30%",
+      "value": 30,
+      "note": "上限20萬韓元"
+     },
+     {
+      "label": "首次未報",
+      "text": "+40%",
+      "value": 40,
+      "note": "加徵稅額",
+      "tone": "accent"
+     },
+     {
+      "label": "2年內2次+",
+      "text": "+60%",
+      "value": 60,
+      "note": "加徵稅額"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "入境韓國的免稅額度是多少？",
+     "每人一般物品課稅價格合計US$800以下（合併海外與韓國免稅店購買品）。酒類、香菸與香水另有單獨免稅額，不佔用US$800。"
+    ],
+    [
+     "酒類、香菸與香水的免稅上限為何？",
+     "酒類合計2公升以下且總價US$400以下、濾嘴香菸200支（或尼古丁未滿1%電子煙油20ml）、香水100ml以下。依出生年份未滿19歲者無酒菸免稅額。"
+    ],
+    [
+     "帶多少現金入境韓國需要申報？",
+     "外幣、韓元與支票合計超過US$10,000等值時須向海關申報；US$10,000以下免申報。"
+    ],
+    [
+     "主動申報與未申報被查獲有何差別？",
+     "主動申報可減免30%關稅（上限20萬韓元）；未申報經查獲須加徵40%滯納加徵稅，兩年內達兩次以上加徵60%。"
+    ],
+    [
+     "仁川機場入境免稅店怎麼計算額度？",
+     "第一航廈設有2間、第二航廈設有1間入境免稅店。購買金額併入US$800（及酒類、香水單獨額度）計算，其中韓國製商品會優先自免稅額度中扣除。"
+    ]
+   ],
+   "sources": [
+    [
+     "韓國關稅廳 — 旅客攜帶物品通關指南（KR）",
+     "https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=829&mi=2837"
+    ],
+    [
+     "Korea Customs Service — 旅客通關英文指南（EN）",
+     "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=2743&mi=8069"
+    ],
+    [
+     "Korea Customs Service — 入境免稅店規定（EN）",
+     "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=2744&mi=8070"
+    ],
+    [
+     "韓國關稅廳 — 出入境外匯申報制度（KR）",
+     "https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=5124&mi=10369"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>重點速覽：基本US$800＋三項單獨免稅，現金逾US$10,000須申報</h2>\n<p>入境韓國的每位旅客均有<strong>US$800一般物品免稅額</strong>，合併計算海外購物與韓國市區、出境及入境免稅店的購買總價。此外，<strong>酒類</strong>、<strong>香菸</strong>與<strong>香水</strong>各自享有不佔用US$800的單獨額度。</p>\n<p>只要攜帶物品未超標，且現金與支票合計不超過<strong>US$10,000</strong>，即可免填申報單，直接走綠色<strong>無申報（Nothing to Declare）</strong>通道入境。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>入境免稅與申報門檻一覽表</h2>\n<div class='table-wrap'><table class='data'>\n<caption>韓國旅客免稅範圍與申報標準（2026年12月21日查核）</caption>\n<thead><tr><th scope='col'>類別</th><th scope='col'>免稅 / 免申報上限</th><th scope='col'>主要條件</th></tr></thead>\n<tbody>\n<tr><td>一般物品</td><td>US$800以下</td><td>海外＋韓國免稅店合併計算</td></tr>\n<tr><td>酒類</td><td>合計2L以下且US$400以下</td><td>獨立於US$800外；限滿19歲</td></tr>\n<tr><td>香菸</td><td>200支 / 煙油20ml</td><td>電子煙油尼古丁&lt;1%；限滿19歲</td></tr>\n<tr><td>香水</td><td>100ml以下</td><td>獨立於US$800外</td></tr>\n<tr><td>農林畜水產品</td><td>海外取得合計10萬韓元內</td><td>單項5kg（松子1kg）、總重40kg內，須檢疫</td></tr>\n<tr><td>現金與支票</td><td>US$10,000以下</td><td>超過US$10,000出入境皆須申報</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>資料來源為韓國關稅廳旅客通關及外匯申報官網（2026年12月21日查核）。19歲依出生年份計算。</p>\n<p>在行李轉盤旁請留意兩點：<strong>海外收到的禮物也會計入US$800</strong>，且依出生年份<strong>未滿19歲者</strong>不享有任何酒類與香菸免稅額。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='declare'>主動申報（減稅30%）vs 未申報遭查（加徵40% / 60%）</h2>\n<p>超過免稅額時，僅就超出US$800的部分課稅。透過紙本或關稅廳手機App<strong>主動誠實申報</strong>，可享關稅<strong>減徵30%</strong>優惠（上限<strong>20萬韓元</strong>）。</p>\n<p>若未申報直接走綠色通道並被查獲，將加徵應納稅額<strong>40%的罰款</strong>；若兩年內遭查獲兩次以上，加徵比例提高至<strong>60%</strong>。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='cash'>現金與支票US$10,000申報線（出入境皆適用）</h2>\n<p>外匯申報不分韓國居民或外籍旅客。攜帶外幣、韓元與支票合計在<strong>US$10,000以下</strong>無須申報；一旦超過<strong>US$10,000</strong>，必須向海關申報並領取外匯申報證明。</p>\n<p>未依規定申報者，違規金額3萬美元以下處以罰鍰；超過3萬美元者可處1年以下有期徒刑或1億韓元以下罰金。外籍旅客若離境時仍會帶出該筆款項，請妥善保存入境申報證明。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='arrival-shop'>仁川機場入境免稅店（T1、T2）</h2>\n<p>仁川機場入境大廳設有免稅店（<strong>第一航廈2間、第二航廈1間</strong>）。該處消費併入US$800（及酒類、香水單獨額度）計算；若於入境免稅店購買韓國國產商品（含韓國傳統酒或國產香水），韓國製品金額會優先自免稅額中扣除。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='restricted'>須檢疫或禁止攜帶的物品</h2>\n<ul>\n<li><strong>肉類、蔬果與植物</strong>即使總價在10萬韓元以內，也須申報並通過檢疫。</li>\n<li><strong>仿冒品</strong>、槍械、毒品及華盛頓公約（CITES）保育動植物製品不論價值皆禁止或嚴格管制。</li>\n<li><strong>商業用途數量</strong>不適用個人旅客免稅範圍。</li>\n</ul>\n</section>"
+  },
+  "zh-cn": {
+   "short": "一般US$800·酒2L·香水100ml·现金US$10,000",
+   "kicker": "K-TripKit 博客 · 付款·退税",
+   "h1": "韩国入境免税额度与海关申报：US$800、酒类2L、香水100ml、现金US$10,000",
+   "title": "韩国入境免税额度：US$800、酒2L、香水100ml、现金US$10,000",
+   "headline": "入境韩国：一般物品免税US$800，现金申报红线US$10,000",
+   "lead": "每位入境韩国的旅客享有一般物品US$800免税额度，另加酒类（合计2L以下且US$400以下）、香烟200支与香水100ml的单独免税额度。超出限额或携带现金支票超过US$10,000，入境时均须主动申报。",
+   "description": "2026年12月21日核查韩国关税厅规定：一般免税US$800、酒类2L/US$400、香烟200支、香水100ml、现金超US$10,000须申报，主动申报减征30% vs 未申报加征40%/60%。",
+   "summary": [
+    "一般物品免税上限为每人US$800（合并计算海外与韩国市区、出入境免税店购买品）；酒类（合计2L以下且US$400以下）、过滤嘴香烟200支（电子烟油20ml、尼古丁低于1%）及香水100ml单独计算。",
+    "未满19岁（按出生年份计算）不享有酒类与烟草免税额度；农林畜水产品限每项5公斤（松子1公斤）、总重40公斤内且海外取得总价10万韩元内，须通过检疫。",
+    "主动申报可减免30%关税（上限20万韩元），未申报被查获则加征40%（两年内两次及以上加征60%）；现金与支票合计超过US$10,000须向海关申报。"
+   ],
+   "keywords": [
+    "韩国入境免税",
+    "韩国海关申报",
+    "仁川机场入境免税店",
+    "韩国现金限制 10000",
+    "韩国关税厅"
+   ],
+   "cover_alt": "清新的冬日水彩画描绘韩国机场入境大厅：旅客手提行李箱、免税袋与护照经过绿色海关无申报标志",
+   "figure_alt": "韩国关税厅税额调整柱状图：主动申报减征30%、首次未申报加征40%、两年内累犯加征60%",
+   "figure_caption": "韩国关税厅主动申报减免与未申报加征对比（2026年12月21日核查）。主动减免上限为20万韩元。",
+   "figure": {
+    "unit": "%",
+    "bars": [
+     {
+      "label": "主动申报",
+      "text": "-30%",
+      "value": 30,
+      "note": "上限20万韩元"
+     },
+     {
+      "label": "首次未报",
+      "text": "+40%",
+      "value": 40,
+      "note": "加征税额",
+      "tone": "accent"
+     },
+     {
+      "label": "2年内2次+",
+      "text": "+60%",
+      "value": 60,
+      "note": "加征税额"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "入境韩国的免税额度是多少？",
+     "每人一般物品计税价格合计US$800以下（合并海外与韩国免税店购买品）。酒类、香烟与香水另有单独免税额度，不占用US$800。"
+    ],
+    [
+     "酒类、香烟与香水的免税上限是什么？",
+     "酒类合计2升以下且总价US$400以下、过滤嘴香烟200支（或尼古丁低于1%电子烟油20ml）、香水100ml以下。按出生年份未满19岁者无酒烟免税额度。"
+    ],
+    [
+     "带多少现金入境韩国需要申报？",
+     "外币、韩元与支票合计超过US$10,000等值时须向海关申报；US$10,000以下免申报。"
+    ],
+    [
+     "主动申报与未申报被查获有何区别？",
+     "主动申报可减免30%关税（上限20万韩元）；未申报经查获须加征40%滞纳附加税，两年内两次及以上加征60%。"
+    ],
+    [
+     "仁川机场入境免税店怎么算额度？",
+     "第一航站楼设有2家、第二航站楼设有1家入境免税店。购买金额计入US$800（及酒类、香水单独额度），其中韩国产商品会优先从免税额度中扣除。"
+    ]
+   ],
+   "sources": [
+    [
+     "韩国关税厅 — 旅客携带物品通关指南（KR）",
+     "https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=829&mi=2837"
+    ],
+    [
+     "Korea Customs Service — 旅客通关英文指南（EN）",
+     "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=2743&mi=8069"
+    ],
+    [
+     "Korea Customs Service — 入境免税店规定（EN）",
+     "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=2744&mi=8070"
+    ],
+    [
+     "韩国关税厅 — 出入境外汇申报制度（KR）",
+     "https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=5124&mi=10369"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>重点速览：基础US$800＋三项单独免税，现金超US$10,000须申报</h2>\n<p>入境韩国的每位旅客均享有<strong>US$800一般物品免税额度</strong>，合并计算海外购物及韩国市内、出境、入境免税店的购买总价。此外，<strong>酒类</strong>、<strong>香烟</strong>与<strong>香水</strong>各自享有不占用US$800的单独免税额度。</p>\n<p>只要携带物品未超限，且现金与支票合计不超过<strong>US$10,000</strong>，即可免填申报单，直接走绿色<strong>无申报（Nothing to Declare）</strong>通道入境。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>入境免税与申报标准一览表</h2>\n<div class='table-wrap'><table class='data'>\n<caption>韩国旅客免税范围与申报标准（2026年12月21日核查）</caption>\n<thead><tr><th scope='col'>类别</th><th scope='col'>免税 / 免申报上限</th><th scope='col'>主要条件</th></tr></thead>\n<tbody>\n<tr><td>一般物品</td><td>US$800以下</td><td>海外＋韩国免税店合并计算</td></tr>\n<tr><td>酒类</td><td>合计2L以下且US$400以下</td><td>独立于US$800外；限满19岁</td></tr>\n<tr><td>香烟</td><td>200支 / 烟油20ml</td><td>电子烟油尼古丁&lt;1%；限满19岁</td></tr>\n<tr><td>香水</td><td>100ml以下</td><td>独立于US$800外</td></tr>\n<tr><td>农林畜水产品</td><td>海外取得合计10万韩元内</td><td>单项5kg（松子1kg）、总重40kg内，须检疫</td></tr>\n<tr><td>现金与支票</td><td>US$10,000以下</td><td>超过US$10,000出入境均须申报</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>数据来源为韩国关税厅旅客通关及外汇申报官网（2026年12月21日核查）。19岁按出生年份计算。</p>\n<p>取行李时请留意两点：<strong>海外收到的礼物也会计入US$800</strong>，且按出生年份<strong>未满19岁者</strong>不享有任何酒类与香烟免税额度。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='declare'>主动申报（减税30%）vs 未申报被查（加征40% / 60%）</h2>\n<p>超出免税额度时，仅对超出US$800的部分征税。通过纸质表格或关税厅手机App<strong>主动诚实申报</strong>，可享关税<strong>减征30%</strong>优惠（上限<strong>20万韩元</strong>）。</p>\n<p>若未申报直接走绿色通道并被查获，将加征应纳税额<strong>40%的附加税</strong>；若两年内被查获两次及以上，加征比例提高至<strong>60%</strong>。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='cash'>现金与支票US$10,000申报线（出入境均适用）</h2>\n<p>外汇申报不分韩国居民或外籍旅客。携带外币、韩元与支票合计在<strong>US$10,000以下</strong>无需申报；一旦超过<strong>US$10,000</strong>，必须向海关申报并领取外汇申报证明。</p>\n<p>未按规定申报者，违规金额3万美元以下处以罚款；超过3万美元者可处1年以下有期徒刑或1亿韩元以下罚金。外籍旅客离境时若仍需带出该笔资金，请妥善保留入境申报证明。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='arrival-shop'>仁川机场入境免税店（T1、T2）</h2>\n<p>仁川机场入境大厅设有免税店（<strong>第一航站楼2家、第二航站楼1家</strong>）。该处消费计入US$800（及酒类、香水单独额度）；若在入境免税店购买韩国国产商品（含韩国传统酒或国产香水），韩国制品金额会优先从免税额度中扣除。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='restricted'>须检疫或禁止携带的物品</h2>\n<ul>\n<li><strong>肉类、蔬果与植物</strong>即使总价在10万韩元以内，也须申报并通过检疫。</li>\n<li><strong>仿冒品</strong>、枪支、毒品及华盛顿公约（CITES）受保护动植物制品不论价值均禁止或严格限制。</li>\n<li><strong>商业用途数量</strong>不适用个人旅客免税范围。</li>\n</ul>\n</section>"
+  },
+  "ko": {
+   "short": "기본 US$800 · 술 2L · 향수 100ml · 현금 US$10,000",
+   "kicker": "K-TripKit 블로그 · 결제·환급",
+   "h1": "한국 입국 면세 한도와 세관·외화 신고: US$800, 술 2L, 향수 100ml, 현금 US$10,000",
+   "title": "한국 입국 면세 한도: US$800·술 2L·향수 100ml·현금 US$10,000",
+   "headline": "한국 입국 시 기본 면세는 US$800, 현금 신고 기준은 US$10,000",
+   "lead": "한국에 입국하는 여행자는 1인당 기본 면세 범위 미화 800달러에 더해 술(합산 2L 이하·400달러 이하), 담배 200개비, 향수 100ml를 별도로 면세받습니다. 이를 넘기거나 현금·수표가 미화 1만 달러를 초과하면 입국 시 세관에 신고해야 합니다.",
+   "description": "관세청 기준(2026-12-21 확인) 한국 입국 면세 한도: 기본 US$800, 술 2L·US$400, 담배 200개비, 향수 100ml, 외화 US$10,000 초과 신고, 자진신고 30% 경감 vs 미신고 40%·60% 가산세.",
+   "summary": [
+    "일반 물품 기본 면세는 1인당 과세가격 합계 US$800 이하(해외 구매 + 국내 시내·출국장·입국장 면세점 합산)이며, 술(2L·US$400 이하), 필터담배 200개비(전자담배 니코틴용액 20ml·1% 미만), 향수 100ml는 별도 면세입니다.",
+    "만 19세 미만(출생년도 기준)은 주류·담배 면세 범위가 없으며, 농축수산물은 품목당 5kg(잣 1kg)·총량 40kg 이내·해외취득가격 총 10만 원 이내에서 검역 합격 시 면세됩니다.",
+    "자진신고하면 관세의 30%(20만 원 한도)를 경감받지만 미신고 적발 시 가산세 40%(2년 내 2회 이상 60%)가 붙고, 현금·수표가 US$10,000을 넘으면 입·출국 모두 신고해야 합니다."
+   ],
+   "keywords": [
+    "한국 입국 면세 한도",
+    "여행자 휴대품 세관 신고",
+    "인천공항 입국장 면세점",
+    "외화 신고 10000달러",
+    "관세청 면세 범위"
+   ],
+   "cover_alt": "한국 공항 입국장을 담은 담백한 겨울 수채화: 여행 가방과 면세품 쇼핑백, 여권을 든 여행자가 초록색 세관 안내판 옆을 지나가는 모습",
+   "figure_alt": "관세청 자진신고 감면 vs 미신고 가산세 비교 막대 그래프: 자진신고 관세 30% 경감, 1차 미신고 가산세 40%, 2년 내 2회 이상 60%",
+   "figure_caption": "자진신고 감면과 미신고 가산세 비교(관세청 기준, 2026-12-21 확인). 자진신고 경감 한도는 20만 원입니다.",
+   "figure": {
+    "unit": "%",
+    "bars": [
+     {
+      "label": "자진신고",
+      "text": "-30%",
+      "value": 30,
+      "note": "최대 20만 원"
+     },
+     {
+      "label": "1차 미신고",
+      "text": "+40%",
+      "value": 40,
+      "note": "가산세",
+      "tone": "accent"
+     },
+     {
+      "label": "2년 내 2회+",
+      "text": "+60%",
+      "value": 60,
+      "note": "가산세"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "한국 입국 시 면세 한도는 얼마인가요?",
+     "1인당 과세가격 합계 미화 800달러 이하입니다(해외 구매품과 국내 시내·출국장·입국장 면세점 구매품 합산). 술·담배·향수는 800달러와 별도로 면세됩니다."
+    ],
+    [
+     "술·담배·향수 별도 면세 기준은 무엇인가요?",
+     "술은 합산 용량 2L 이하이면서 총 US$400 이하, 필터담배 200개비(또는 니코틴 함량 1% 미만 액상 20ml), 향수 100ml 이하입니다. 출생년도 기준 만 19세 미만은 술·담배 면세가 없습니다."
+    ],
+    [
+     "현금은 얼마부터 세관에 신고해야 하나요?",
+     "외화·원화·수표 등을 모두 합쳐 미화 10,000달러 상당을 초과하면 입국과 출국 모두 세관에 신고해야 합니다. 10,000달러 이하는 신고 불필요합니다."
+    ],
+    [
+     "자진신고와 미신고 적발 시 세금 차이는 얼마나 되나요?",
+     "자진신고하면 관세의 30%(최대 20만 원)가 경감됩니다. 반면 미신고 적발 시 납부할 세액의 40%(2년 내 2회 이상이면 60%) 가산세가 부과됩니다."
+    ],
+    [
+     "인천공항 입국장 면세점에서 산 물건도 합산되나요?",
+     "네. 인천공항 제1터미널 2개소·제2터미널 1개소 입국장 면세점 구매품도 전체 800달러 한도(술·향수 별도)에 합산되며, 입국장 면세점 국산품은 면세 범위에서 우선 공제됩니다."
+    ]
+   ],
+   "sources": [
+    [
+     "관세청 — 여행자 휴대품 통관 안내",
+     "https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=829&mi=2837"
+    ],
+    [
+     "Korea Customs Service — 영문 여행자 통관 안내",
+     "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=2743&mi=8069"
+    ],
+    [
+     "Korea Customs Service — 입국장 면세점 안내",
+     "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=2744&mi=8070"
+    ],
+    [
+     "관세청 — 출입국시 외환신고제도",
+     "https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=5124&mi=10369"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>핵심 요약: 기본 US$800 + 별도 3종, 현금은 US$10,000 초과 시 신고</h2>\n<p>한국 입국 여행자는 1인당 <strong>기본 면세 범위 미화 800달러 이하</strong>를 적용받습니다(해외 구매품 + 국내 시내·출국장·입국장 면세점 합산). 여기에 <strong>주류</strong>·<strong>담배</strong>·<strong>향수</strong>는 800달러와 별도로 면세됩니다.</p>\n<p>면세 한도를 넘지 않고 현금·수표 합산이 <strong>미화 10,000달러 이하</strong>라면 신고서 없이 초록색 <strong>신고없음(Nothing to Declare)</strong> 통로로 바로 나가면 됩니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>면세·신고 기준 한눈에 보기</h2>\n<div class='table-wrap'><table class='data'>\n<caption>한국 입국 여행자 면세·신고 기준 (2026-12-21 확인)</caption>\n<thead><tr><th scope='col'>구분</th><th scope='col'>면세 / 비신고 한도</th><th scope='col'>주요 조건</th></tr></thead>\n<tbody>\n<tr><td>일반 물품</td><td>US$800 이하</td><td>해외 + 국내 면세점 구매품 합산</td></tr>\n<tr><td>주류</td><td>합산 2L 이하 AND US$400 이하</td><td>800달러와 별도 · 만 19세 이상</td></tr>\n<tr><td>담배</td><td>필터 200개비 / 액상 20ml</td><td>니코틴 1% 미만 액상 · 만 19세 이상</td></tr>\n<tr><td>향수</td><td>100ml 이하</td><td>800달러와 별도</td></tr>\n<tr><td>농림축수산물</td><td>해외취득 총 10만 원 이내</td><td>품목당 5kg(잣 1kg)·총 40kg 이내·검역 합격</td></tr>\n<tr><td>현금·수표</td><td>US$10,000 이하</td><td>10,000달러 초과 시 입·출국 모두 신고</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>관세청 여행자 휴대품 통관 및 외환신고 안내(2026-12-21 확인). 만 19세는 출생년도 기준입니다.</p>\n<p>해외에서 <strong>선물받은 물품도 800달러 한도에 포함</strong>됩니다. 또한 출생년도 기준 <strong>만 19세 미만</strong>은 주류·담배 면세 범위가 전혀 적용되지 않습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='declare'>자진신고(30% 경감) vs 미신고 적발(40%·60% 가산세)</h2>\n<p>면세 한도를 넘겼을 때는 초과분만 과세됩니다. 종이 신고서나 관세청 모바일 앱으로 <strong>자진신고</strong>하면 관세의 <strong>30%를 경감</strong>받습니다(<strong>20만 원 한도</strong>).</p>\n<p>반대로 신고 없이 검사에서 적발되면 납부 세액의 <strong>40% 가산세</strong>가 붙고, 2년 내 2회 이상 적발 시 <strong>60%</strong>로 올라갑니다.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='cash'>현금·수표 US$10,000 신고선 (입국·출국 모두)</h2>\n<p>외환신고는 내·외국인 모두 동일하게 적용됩니다. 외화·원화·수표를 모두 합쳐 <strong>미화 10,000달러 이하</strong>면 신고가 필요 없지만, <strong>10,000달러를 초과</strong>하면 세관에 신고하고 반드시 외국환신고필증을 받아야 합니다.</p>\n<p>미신고 시 3만 달러 이하는 과태료, 3만 달러 초과는 1년 이하 징역 또는 1억 원 이하 벌금 대상입니다. 비거주자 방문객이 남은 외화를 다시 가지고 출국할 때는 입국 시 받은 신고필증이 필요합니다.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='arrival-shop'>인천공항 입국장 면세점(T1·T2)</h2>\n<p>인천공항 입국장에는 <strong>제1터미널 2개소·제2터미널 1개소</strong>의 면세점이 있습니다. 이곳에서 산 물건도 전체 800달러 한도(술·향수 별도)에 합산되며, 입국장 면세점에서 국산 제품을 구매하면 국산 제품 금액이 면세 범위에서 우선 공제됩니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='restricted'>검역·반입 제한 품목 주의</h2>\n<ul>\n<li><strong>육류·과일·채소·식물류</strong>는 10만 원 이내라도 반드시 신고하고 검역을 받아야 합니다.</li>\n<li><strong>위조 상품</strong>, 총포류, 마약류, CITES 보호 동식물 제품은 가격과 무관하게 반입 금지 또는 제한됩니다.</li>\n<li><strong>상용 물품</strong>으로 판단되면 여행자 휴대품 면세 기준이 적용되지 않습니다.</li>\n</ul>\n</section>"
+  }
+ }
+}

@@ -1173,6 +1173,68 @@ check("23:30" in KCT and "23:32" in KCT and "70,000–90,000" in KCT,
 check("25 December" in KCT and "1 January" in KCT and "holiday" in KCT,
       "kpop calendar post: holiday rule missing")
 
+# --- 2026-12-22 batch -------------------------------------------------------
+_DF = POSTS["korea-duty-free-customs-allowance-2026"]["langs"]
+check(set(_DF) == _SEVEN, "duty-free post: 7 languages missing")
+_DFT = _DF["en"]["body"]
+for _v in ("US$800", "2 L", "US$400", "200 cigarettes", "20 ml", "100 ml", "US$10,000",
+           "30%", "200,000 won", "40%", "60%", "100,000 won", "5 kg", "40 kg",
+           "under 19", "nicotine &lt; 1%", "Terminal 1", "Terminal 2"):
+    check(_v in _DFT, f"duty-free post: {_v} missing")
+check(len({tuple(u for _, u in e["sources"]) for e in _DF.values()}) == 1
+      and len(_DF["en"]["sources"]) == 4, "duty-free post: source URLs differ or count drifted")
+for _v in ("{{FIGURE}}", "{{CTA}}"):
+    check(all(_v in e["body"] for e in _DF.values()), f"duty-free post: {_v} token missing")
+
+_PH2 = POSTS["korea-pharmacy-open-late-night-2026"]["langs"]
+check("es" in _PH2 and "id" in _PH2, "pharmacy post: es/id backfill missing")
+check("10.340" in _PH2["es"]["body"] and "10.340" in _PH2["id"]["body"],
+      "pharmacy post: es/id taxi figure missing")
+check(len({tuple(u for _, u in e["sources"]) for e in _PH2.values()}) == 1,
+      "pharmacy post: es/id sources differ")
+
+_KB = POSTS["korea-kpop-ticket-booking-nol-world-2026"]["langs"]
+check(set(_KB) == _SEVEN, "kpop booking post: 7 languages missing")
+_KBT = _KB["en"]["body"]
+for _v in ("world.nol.com", "Interpark Global", "₩8,000", "24 hours", "10 minutes",
+           "7 minutes", "Visa", "Mastercard", "AMEX", "JCB", "UnionPay", "20:00",
+           "19:55", "132,000", "143,000", "172,000", "4.7–6.1%"):
+    check(_v in _KBT, f"kpop booking post: {_v} missing")
+_KBJ = json.dumps(_KB["en"], ensure_ascii=False)
+check("Melon Ticket" in _KBJ and "YES24" in _KBJ, "kpop booking post: Korean-first sellers missing")
+check(round(8000 / 132000 * 100, 1) == 6.1 and round(8000 / 172000 * 100, 1) == 4.7,
+      "kpop booking post: fee percentage arithmetic drifted")
+
+_AT = POSTS["incheon-airport-taxi-to-seoul-by-area-2026"]["langs"]
+check(set(_AT) == _SEVEN, "airport taxi post: 7 languages missing")
+_ATT = _AT["en"]["body"]
+for _a in data.AIRPORT_AREAS:
+    _lo, _hi = _a["taxi"]
+    check(f"{_lo:,}–{_hi:,}" in _ATT, f"airport taxi post: {_a['id']} range missing")
+    check(f"₩{_lo // 4:,}–{_hi // 4:,}" in _ATT, f"airport taxi post: {_a['id']} per-head split missing")
+    check(f"{_a['taxi_min']}" in _ATT and f"{_a['arex_min']} min" in _ATT,
+          f"airport taxi post: {_a['id']} minutes missing")
+    if _a.get("bus"):
+        check(_a["bus"] in _ATT and f"{_a['bus_min']} min" in _ATT,
+              f"airport taxi post: {_a['id']} bus missing")
+for _v in (f"{data.AIRPORT_BUS_FARE:,}", f"{data.AREX_T1_SEOUL:,}", f"{data.AREX_T2_SEOUL:,}",
+           f"{data.AREX_EXPRESS:,}", f"{4 * data.AIRPORT_BUS_FARE:,}",
+           f"{4 * data.AREX_T1_SEOUL:,}", "10,340", "7,400", "22:00", "23:00", "02:00",
+           data.AREX_LAST["T1"], data.AREX_LAST["T2"], data.AREX_EXPRESS_LAST):
+    check(_v in _ATT, f"airport taxi post: {_v} missing")
+
+# taxi night-meter clarification (₩10,340 night table vs 7,400 × 1.4) and the
+# savings-post lead that now names both night bands.
+check("6,700" in TAXI and "140" in TAXI and "10,360" in TAXI,
+      "taxi post: night meter clarification missing")
+_SAVE_L = POSTS["korea-trip-savings-price-rules-2026"]["langs"]
+check("after 23:00" not in _SAVE_L["en"]["lead"] and "22:00" in _SAVE_L["en"]["lead"],
+      "savings post: en lead still says after 23:00 only")
+check("22:00" in _SAVE_L["es"]["lead"] and "22:00" in _SAVE_L["id"]["lead"],
+      "savings post: es/id lead lacks the 22:00 band")
+check("22시" in _SAVE_L["ko"]["lead"] and "22時" in _SAVE_L["ja"]["lead"],
+      "savings post: ko/ja lead lacks the 22:00 band")
+
 # the hub must feature exactly one post
 check(sum(1 for p in POSTS.values() if p.get("featured")) == 1,
       "blog: more than one featured post")

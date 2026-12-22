@@ -607,7 +607,7 @@ def stay(lang: str) -> str:
 
 
 # -------------------------------------------------------------------- shows
-def shows(lang: str) -> str:
+def shows(lang: str, checked: str | None = None) -> str:
     c = _c(lang)
     inner = (_table(c["shows_cols"], SHOWS_ROWS[lang]) +
              f'<p class="book-cta-row">'
@@ -618,7 +618,7 @@ def shows(lang: str) -> str:
              f'<p class="book-note">{e(c["shows_note"])}</p>' +
              _src(lang, [("NOL World", URL_NOL),
                          ("Klook — NANTA Myeongdong", "https://www.klook.com/en-US/activity/240-nanta-show-seoul/")]))
-    return _wrap("where-to-book", c["shows_h"], c["checked"], c["shows_sub"], inner, _disc(lang))
+    return _wrap("where-to-book", c["shows_h"], checked or c["checked"], c["shows_sub"], inner, _disc(lang))
 
 
 # --------------------------------------------------------------------- eSIM

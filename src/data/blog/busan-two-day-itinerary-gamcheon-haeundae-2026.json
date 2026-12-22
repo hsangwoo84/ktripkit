@@ -1,9 +1,14 @@
 {
  "slug": "busan-two-day-itinerary-gamcheon-haeundae-2026",
  "category": "course",
- "aff": ["spaland", "luge"],
+ "aff": [
+  "xmas",
+  "ktour",
+  "spaland",
+  "luge"
+ ],
  "publish": "2026-12-19",
- "updated": "2026-12-19",
+ "updated": "2026-12-22",
  "order": 99,
  "cta": [
   "taxi-card",
