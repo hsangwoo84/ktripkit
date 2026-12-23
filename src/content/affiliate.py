@@ -64,6 +64,12 @@ LINKS = {
     # One sub_id per product; same en-US pages the routine opened that day.
     "ktour": _tp("k11a", "https://www.klook.com/en-US/activity/234730-k-tour-pass/"),
     "xmas": _tp("k11b", "https://www.klook.com/en-US/activity/258663-christmas-village-busan-ticket/"),
+    # K12:a-b — the two Klook products from S6's 23 December 2026 routine
+    # (downloads/s6-affiliate-2026-12-23.md, track A): 75094 Busan Lotte World
+    # Ticket and 98838 CLUBD OASIS Spa & Water Park. One sub_id per product;
+    # same en-US pages the routine opened that day.
+    "lottebusan": _tp("k12a", "https://www.klook.com/en-US/activity/75094-lotte-world-busan/"),
+    "clubdoasis": _tp("k12b", "https://www.klook.com/en-US/activity/98838-clubd-oasis-spa-water-park-admission-busan/"),
 }
 
 # Icon per card (inline SVG path, 24×24 stroke icons drawn in the house style).
@@ -106,6 +112,10 @@ ICONS = {
              'v-2.1a2 2 0 0 0 0-3.8V7.5a2 2 0 0 1 2-2z"/><path d="M12 8.6l1.1 2.3 2.5.3-1.8 1.7.4 2.5-2.2-1.2-2.2 1.2.4-2.5-1.8-1.7 2.5-.3z"/>',
     # christmas tree with a star
     "xmas": '<path d="M12 3.5l4 5.5h-2.4l3.4 4.8h-2.6l3.4 4.7H6.2l3.4-4.7H7l3.4-4.8H8z"/><path d="M12 18.5v3"/><path d="M9.5 21.5h5"/>',
+    # theme park (ferris wheel) — Busan Lotte World
+    "lottebusan": '<circle cx="12" cy="10" r="6"/><path d="M12 4v12"/><path d="M6 10h12"/><path d="M8.4 19.5 9.7 16"/><path d="M15.6 19.5 14.3 16"/><path d="M7 21h10"/>',
+    # steamy bath (hot spring) — CLUBD OASIS
+    "clubdoasis": '<path d="M4 19.5h16"/><path d="M5.5 19.5v-3.5a6.5 6.5 0 0 1 13 0v3.5"/><path d="M8.5 12c0-1.6 1.2-1.9 1.2-3.4"/><path d="M12 11c0-1.6 1.2-1.9 1.2-3.4"/><path d="M15.5 12c0-1.6 1.2-1.9 1.2-3.4"/>',
 }
 
 AFF = {
@@ -122,6 +132,7 @@ AFF = {
         "checked21": ("Prices checked on 21 December 2026 on Klook (USD, before date-specific taxes). "
                       "Hours, cancellation terms and attraction availability can change."),
         "checked22": "Prices checked on 22 December 2026 on Klook (USD, before date-specific taxes). Hours, cancellation terms and attraction availability can change.",
+        "checked23": "Prices checked on 23 December 2026 on Klook (USD, before date-specific taxes). Hours, cancellation terms and attraction availability can change.",
         "items": {
             "esim": {"name": "Korea eSIM", "line": "Install before you fly — data the moment you land.",
                      "cta": "See eSIM plans"},
@@ -189,6 +200,20 @@ AFF = {
                      "priced": True, "on": "22",
                      "warn": ("Ends 25 Dec 2026. Klook's Weekday option shows 23 Dec only; 24–25 Dec need the Christmas Season ticket. Show your booking name at the entrance — no ticket exchange or passport check. Under 36 months free with proof of age. Valid only on the chosen date; date or option changes may not be possible."),
                      "cta": "See dates and book"},
+            "lottebusan": {"name": "Busan Lotte World Ticket",
+                           "line": "1-day pass US$25.35 (retail US$35.15) · foreign passports only · no cancellation or refund · CookieRun winter event until 1 Mar 2027 · Osiria Station, Gijang.",
+                           "priced": True, "on": "23",
+                           "warn": ("Foreign passport holders only — Korean passport holders are denied entry with no refund. Valid only on the chosen date; "
+                                    "23–31 Dec 2026 all show US$25.35 (no January dates yet). Mon–Fri 10:00–19:00, Sat–Sun 10:00–20:00; "
+                                    "rides stop below 5 °C, in rain over 5 mm/h or wind over 15 m/s. Children 0–2 free with passport, 3+ pay the adult rate."),
+                           "cta": "See dates and book"},
+            "clubdoasis": {"name": "CLUBD OASIS Busan",
+                           "line": "Combo (spa + water park) US$24.60 · Spa Ticket 6 h US$15.35 · Night Spa from 4 PM US$12.75 · free cancellation before your date · LCT Haeundae 3–6F.",
+                           "priced": True, "on": "23",
+                           "warn": ("Valid only on the selected date; changes allowed until the activity starts. Water park 10:00–18:00, Infinity Pool 12:00–17:00; "
+                                    "the outdoor Oasis Pool and Aqua Slide are closed in winter. A hat and aqua shoes are required (rental or purchase); "
+                                    "sunbeds and meals are paid separately; All-Use ticket holders must visit the 4F Rental Shop before 12:00."),
+                           "cta": "See dates and book"},
         },
     },
     "es": {
@@ -205,6 +230,7 @@ AFF = {
         "checked21": ("Precios comprobados el 21 de diciembre de 2026 en Klook (USD, antes de impuestos por fecha). "
                       "Los horarios, las condiciones de cancelación y las atracciones disponibles pueden cambiar."),
         "checked22": "Precios comprobados el 22 de diciembre de 2026 en Klook (USD, antes de impuestos por fecha). Los horarios, las condiciones de cancelación y las atracciones disponibles pueden cambiar.",
+        "checked23": "Precios comprobados el 23 de diciembre de 2026 en Klook (USD, antes de impuestos por fecha). Los horarios, las condiciones de cancelación y las atracciones disponibles pueden cambiar.",
         "items": {
             "esim": {"name": "eSIM Corea", "line": "Instálala antes de volar: internet desde que aterrizas.",
                      "cta": "Ver planes eSIM"},
@@ -274,6 +300,20 @@ AFF = {
                      "priced": True, "on": "22",
                      "warn": ("Termina el 25 de dic. de 2026. La opción Weekday de Klook solo muestra el 23 de dic.; el 24–25 de dic. exige la Christmas Season. Muestra tu nombre de reserva en la entrada: sin canje de entrada ni control de pasaporte. Menores de 36 meses gratis con prueba de edad. Válida solo el día elegido; puede no ser posible cambiar fecha u opción."),
                      "cta": "Ver fechas y reservar"},
+            "lottebusan": {"name": "Busan Lotte World — pase de 1 día",
+                           "line": "Pase de 1 día US$25,35 (lista US$35,15) · solo pasaporte extranjero · sin cancelación ni reembolso · evento de invierno CookieRun hasta el 1 de mar. de 2027 · estación Osiria, Gijang.",
+                           "priced": True, "on": "23",
+                           "warn": ("Solo pasaportes extranjeros: con pasaporte coreano se deniega la entrada sin reembolso. Válido solo el día elegido; "
+                                    "23–31 dic de 2026 a US$25,35 (aún sin fechas de enero). Lun–vie 10:00–19:00, sáb–dom 10:00–20:00; "
+                                    "las atracciones paran bajo 5 °C, con lluvia de más de 5 mm/h o viento de más de 15 m/s. De 0 a 2 años gratis con pasaporte; desde 3 años, tarifa de adulto."),
+                           "cta": "Ver fechas y reservar"},
+            "clubdoasis": {"name": "CLUBD OASIS Busan",
+                           "line": "Combo (spa + parque acuático) US$24,60 · Spa 6 h US$15,35 · Night Spa desde las 16:00 US$12,75 · cancelación gratis antes de la fecha · LCT de Haeundae, plantas 3–6.",
+                           "priced": True, "on": "23",
+                           "warn": ("Válido solo el día elegido; se permite cambiar hasta que empiece la actividad. Parque acuático 10:00–18:00, piscina infinita 12:00–17:00; "
+                                    "la piscina exterior Oasis y el tobogán acuático están cerrados en invierno. Gorro y escarpines obligatorios (alquiler o compra); "
+                                    "tumbonas y comidas se pagan aparte; la entrada All-Use exige pasar por el 4F Rental Shop antes de las 12:00."),
+                           "cta": "Ver fechas y reservar"},
         },
     },
     "id": {
@@ -290,6 +330,7 @@ AFF = {
         "checked21": ("Harga dicek pada 21 Desember 2026 di Klook (USD, sebelum pajak per tanggal). "
                       "Jam buka, ketentuan pembatalan, dan atraksi yang tersedia bisa berubah."),
         "checked22": "Harga dicek pada 22 Desember 2026 di Klook (USD, sebelum pajak per tanggal). Jam, ketentuan pembatalan, dan ketersediaan atraksi bisa berubah.",
+        "checked23": "Harga dicek pada 23 Desember 2026 di Klook (USD, sebelum pajak per tanggal). Jam, ketentuan pembatalan, dan ketersediaan atraksi bisa berubah.",
         "items": {
             "esim": {"name": "eSIM Korea", "line": "Pasang sebelum terbang — internet langsung saat mendarat.",
                      "cta": "Lihat paket eSIM"},
@@ -359,6 +400,20 @@ AFF = {
                      "priced": True, "on": "22",
                      "warn": ("Berakhir 25 Des 2026. Opsi Weekday Klook hanya menampilkan 23 Des; 24–25 Des perlu Christmas Season. Tunjukkan nama pemesan di pintu masuk — tanpa tukar tiket atau cek paspor. Anak di bawah 36 bulan gratis dengan bukti usia. Berlaku hanya pada tanggal yang dipilih; perubahan tanggal atau opsi mungkin tidak bisa."),
                      "cta": "Lihat tanggal & pesan"},
+            "lottebusan": {"name": "Tiket Busan Lotte World",
+                           "line": "Day pass US$25,35 (retail US$35,15) · hanya paspor asing · tanpa pembatalan atau refund · acara musim dingin CookieRun hingga 1 Mar 2027 · Stasiun Osiria, Gijang.",
+                           "priced": True, "on": "23",
+                           "warn": ("Hanya pemegang paspor asing; pemegang paspor Korea ditolak masuk tanpa refund. Berlaku hanya pada tanggal terpilih; "
+                                    "23–31 Des 2026 US$25,35 (Januari belum tersedia). Sen–Jum 10:00–19:00, Sab–Min 10:00–20:00; "
+                                    "wahana berhenti di bawah 5 °C, hujan di atas 5 mm/jam, atau angin di atas 15 m/s. Anak 0–2 tahun gratis dengan paspor, 3 tahun ke atas tarif dewasa."),
+                           "cta": "Lihat tanggal & pesan"},
+            "clubdoasis": {"name": "CLUBD OASIS Busan",
+                           "line": "Combo (spa + water park) US$24,60 · Spa 6 jam US$15,35 · Night Spa mulai 16:00 US$12,75 · gratis batal sebelum tanggal kunjungan · LCT Haeundae lantai 3–6.",
+                           "priced": True, "on": "23",
+                           "warn": ("Berlaku hanya pada tanggal yang dipilih; perubahan diizinkan sampai aktivitas mulai. Water park 10:00–18:00, infinity pool 12:00–17:00; "
+                                    "kolam Oasis luar dan aqua slide tutup di musim dingin. Wajib topi dan sepatu air (sewa atau beli); "
+                                    "sunbed dan makan dibayar terpisah; tiket All-Use harus ke 4F Rental Shop sebelum 12:00."),
+                           "cta": "Lihat tanggal & pesan"},
         },
     },
     "ja": {
@@ -374,6 +429,7 @@ AFF = {
         "checked21": ("価格は2026年12月21日に Klook で確認（USD・日付別税を除く表示価格）。"
                       "営業時間・キャンセル条件・対象施設は変わることがあります。"),
         "checked22": "価格は2026年12月22日に Klook で確認（USD・日付別税を除く表示価格）。営業時間、キャンセル条件、施設の空き状況は変わることがあります。",
+        "checked23": "価格は2026年12月23日に Klook で確認（USD・日付別税を除く表示価格）。営業時間、キャンセル条件、施設の空き状況は変わることがあります。",
         "items": {
             "esim": {"name": "韓国 eSIM", "line": "出発前に設定、到着した瞬間から通信できます。",
                      "cta": "eSIM プランを見る"},
@@ -442,6 +498,18 @@ AFF = {
                      "priced": True, "on": "22",
                      "warn": ("2026年12月25日終了。KlookのWeekdayは12月23日のみ表示、24〜25日はChristmas Season券が必要。入口で予約者名を提示（チケット交換・パスポート確認なし）。36か月未満は年齢証明で無料。選択した日付のみ有効で、日付・オプションの変更はできない場合あり。"),
                      "cta": "日付を見て予約"},
+            "lottebusan": {"name": "釜山ロッテワールド 1デイパス",
+                           "line": "1デイパス US$25.35（定価 US$35.15）・外国パスポートのみ・キャンセル不可・クッキーラン冬イベント2027年3月1日まで・東海線オシリア駅。",
+                           "priced": True, "on": "23",
+                           "warn": ("韓国パスポートでは入場不可（返金なし）。選択日のみ有効、12月23〜31日はすべてUS$25.35（1月は未表示）。月〜金10:00〜19:00、土日10:00〜20:00。"
+                                    "5℃未満・降雨5mm/h以上・風速15m/s超で乗り物停止。0〜2歳はパスポート提示で無料、3歳以上は大人料金。"),
+                           "cta": "日付を見て予約"},
+            "clubdoasis": {"name": "CLUBD OASIS（釜山）",
+                           "line": "統合券（スパ＋ウォーターパーク）US$24.60・スパ6時間 US$15.35・ナイトスパ（16:00〜）US$12.75・活動日の前まで無料キャンセル・海雲台LCT 3〜6階。",
+                           "priced": True, "on": "23",
+                           "warn": ("選択日のみ有効、変更は開始前まで。ウォーターパーク10:00〜18:00、インフィニティプール12:00〜17:00、屋外オアシスプールとウォータースライダーは冬季休業。"
+                                    "帽子・アクアシューズ必須（レンタルまたは購入）、サンベッド・食事は別料金。All-Use券は4階レンタルショップへ12:00前に。"),
+                           "cta": "日付を見て予約"},
         },
     },
     "zh-tw": {
@@ -456,6 +524,7 @@ AFF = {
         "checked21": ("價格於 2026 年 12 月 21 日在 Klook 確認（USD，未含依日期加收的稅費）。"
                       "營業時間、取消條件與可用設施可能變動。"),
         "checked22": "價格於 2026 年 12 月 22 日在 Klook 確認（USD，未含依日期加收的稅費）。營業時間、取消條件與景點供應可能變動。",
+        "checked23": "價格於 2026 年 12 月 23 日在 Klook 確認（USD，未含依日期加收的稅費）。營業時間、取消條件與景點供應可能變動。",
         "items": {
             "esim": {"name": "韓國 eSIM", "line": "出發前先安裝，落地即可上網。", "cta": "查看 eSIM 方案"},
             "arex": {"name": "AREX 機場快線", "line": "仁川機場到首爾站 43 分鐘，手機票券。", "cta": "預訂 AREX"},
@@ -522,6 +591,18 @@ AFF = {
                      "priced": True, "on": "22",
                      "warn": ("2026 年 12 月 25 日結束。Klook 的 Weekday 只顯示 12 月 23 日；12 月 24–25 日需買 Christmas Season 票。入場時出示預訂者姓名（不需換票、不查護照）。36 個月以下憑年齡證明免費。票券僅限所選日期，日期或選項可能無法更改。"),
                      "cta": "查看日期並預訂"},
+            "lottebusan": {"name": "釜山樂天世界一日票",
+                           "line": "一日票 US$25.35（原價 US$35.15）・僅限外國護照・不可取消退款・CookieRun 冬季活動至 2027 年 3 月 1 日・東海線奧西利亞站。",
+                           "priced": True, "on": "23",
+                           "warn": ("僅限外國護照，韓國護照不可入場且不退款。僅限所選日期，12 月 23–31 日皆為 US$25.35（1 月未開放）。週一至五 10:00–19:00、週六日 10:00–20:00。"
+                                    "低於 5°C、雨量 5mm/h 以上或風速 15m/s 以上時設施停運。0–2 歲憑護照免費，3 歲以上按成人價。"),
+                           "cta": "查看日期並預訂"},
+            "clubdoasis": {"name": "CLUBD OASIS 釜山",
+                           "line": "套票（汗蒸幕＋水上樂園）US$24.60・汗蒸幕 6 小時 US$15.35・夜間汗蒸幕（16:00 起）US$12.75・活動日前免費取消・海雲台 LCT 3–6 樓。",
+                           "priced": True, "on": "23",
+                           "warn": ("僅限所選日期，活動開始前可更改。水上樂園 10:00–18:00、無邊際泳池 12:00–17:00，戶外綠洲池與水滑梯冬季不開放。"
+                                    "須戴帽子與穿水鞋（租借或購買），躺椅與餐飲另計。All-Use 票須在 12:00 前到 4 樓租借處。"),
+                           "cta": "查看日期並預訂"},
         },
     },
     "zh-cn": {
@@ -536,6 +617,7 @@ AFF = {
         "checked21": ("价格于 2026 年 12 月 21 日在 Klook 确认（USD，未含按日期加收的税费）。"
                       "营业时间、取消条件与可用设施可能变动。"),
         "checked22": "价格于 2026 年 12 月 22 日在 Klook 确认（USD，未含按日期加收的税费）。营业时间、取消条件与景点供应可能变动。",
+        "checked23": "价格于 2026 年 12 月 23 日在 Klook 确认（USD，未含按日期加收的税费）。营业时间、取消条件与景点供应可能变动。",
         "items": {
             "esim": {"name": "韩国 eSIM", "line": "出发前安装，落地即可上网。", "cta": "查看 eSIM 套餐"},
             "arex": {"name": "AREX 机场快线", "line": "仁川机场到首尔站 43 分钟，手机票券。", "cta": "预订 AREX"},
@@ -602,6 +684,18 @@ AFF = {
                      "priced": True, "on": "22",
                      "warn": ("2026 年 12 月 25 日结束。Klook 的 Weekday 只显示 12 月 23 日；12 月 24–25 日需买 Christmas Season 票。入场时出示预订者姓名（无需换票、不查护照）。36 个月以下凭年龄证明免费。票券仅限所选日期，日期或选项可能无法更改。"),
                      "cta": "查看日期并预订"},
+            "lottebusan": {"name": "釜山乐天世界一日票",
+                           "line": "一日票 US$25.35（原价 US$35.15）·仅限外国护照·不可取消退款·CookieRun 冬季活动至 2027 年 3 月 1 日·东海线奥西利亚站。",
+                           "priced": True, "on": "23",
+                           "warn": ("仅限外国护照，韩国护照无法入场且不退款。仅限所选日期，12 月 23–31 日均为 US$25.35（1 月未开放）。周一至五 10:00–19:00、周六日 10:00–20:00。"
+                                    "低于 5°C、雨量 5mm/h 以上或风速 15m/s 以上时设施停运。0–2 岁凭护照免费，3 岁以上按成人价。"),
+                           "cta": "查看日期并预订"},
+            "clubdoasis": {"name": "CLUBD OASIS 釜山",
+                           "line": "套票（汗蒸幕＋水上乐园）US$24.60·汗蒸幕 6 小时 US$15.35·夜间汗蒸幕（16:00 起）US$12.75·活动日前免费取消·海云台 LCT 3–6 层。",
+                           "priced": True, "on": "23",
+                           "warn": ("仅限所选日期，活动开始前可更改。水上乐园 10:00–18:00、无边泳池 12:00–17:00，户外绿洲池与水滑梯冬季不开放。"
+                                    "须戴帽子和穿水鞋（租借或购买），躺椅与餐饮另计。All-Use 票须在 12:00 前到 4 楼租借处。"),
+                           "cta": "查看日期并预订"},
         },
     },
     "ko": {
@@ -617,6 +711,7 @@ AFF = {
         "checked21": ("가격은 2026년 12월 21일 Klook에서 확인한 USD 표시가(날짜별 세금 제외)입니다. "
                       "운영시간·취소 조건·운영 시설은 바뀔 수 있습니다."),
         "checked22": "가격은 2026년 12월 22일 Klook에서 확인한 USD 표시가(날짜별 세금 제외)입니다. 운영 시간, 취소 조건, 명소 운영 여부는 달라질 수 있습니다.",
+        "checked23": "가격은 2026년 12월 23일 Klook에서 확인한 USD 표시가(날짜별 세금 제외)입니다. 운영 시간, 취소 조건, 명소 운영 여부는 달라질 수 있습니다.",
         "items": {
             "esim": {"name": "한국 eSIM", "line": "출발 전에 설치하고 도착 즉시 데이터를 쓰세요.",
                      "cta": "eSIM 요금 보기"},
@@ -685,6 +780,18 @@ AFF = {
                      "priced": True, "on": "22",
                      "warn": ("2026-12-25 종료. Klook Weekday는 12월 23일만 표시, 24~25일은 Christmas Season권 필요. 입구에서 예약자 이름 제시(티켓 교환·여권 검사 없음). 36개월 미만은 나이 증빙 시 무료. 선택한 날짜에만 유효하며 날짜·옵션 변경은 안 될 수 있음."),
                      "cta": "날짜 보고 예약하기"},
+            "lottebusan": {"name": "부산 롯데월드 어드벤처 1일권",
+                           "line": "1일 패스 US$25.35(정가 US$35.15) · 외국 여권만 · 취소·환불 불가 · 쿠키런 겨울 이벤트 2027-03-01까지 · 기장 동해선 오시리아역.",
+                           "priced": True, "on": "23",
+                           "warn": ("외국 여권 소지자만 가능 — 한국 여권은 현장에서 입장 거부·환불 불가. 선택한 날짜에만 유효하며 12월 23~31일 모두 US$25.35(1월 달력 미노출). "
+                                    "월~금 10:00~19:00, 토~일 10:00~20:00. 5℃ 미만·강우 5mm/h 이상·풍속 15m/s 초과 시 기구 운휴. 0~2세는 여권 증빙 시 무료, 3세 이상 성인 요금."),
+                           "cta": "날짜 보고 예약하기"},
+            "clubdoasis": {"name": "클럽디 오아시스 부산",
+                           "line": "통합권(스파+워터파크) US$24.60 · 스파 6시간 US$15.35 · 나이트 스파(16:00~) US$12.75 · 활동일 전 무료 취소 · 해운대 LCT 3~6층.",
+                           "priced": True, "on": "23",
+                           "warn": ("선택한 날짜에만 유효, 변경은 활동 시작 전까지 가능. 워터파크 10:00~18:00, 인피니티풀 12:00~17:00, 야외 오아시스풀·아쿠아슬라이드는 겨울 미운영. "
+                                    "모자·아쿠아슈즈 필수(대여·구매), 썬베드·식음료 별도. All-Use 티켓은 4층 렌탈숍에 12:00 전 방문."),
+                           "cta": "날짜 보고 예약하기"},
         },
     },
 }

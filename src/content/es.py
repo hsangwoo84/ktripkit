@@ -1282,7 +1282,7 @@ T.update({
     "kpop.note.detail_tba": "Detalles de reserva sin publicar",
     "kpop.note.closed_dec18": "No abre el 18 dic",
     "kpop.note.dept": "Lun–jue 10:30–20:00, vie–dom 10:30–20:30",
-    "kpop.popup_note": "Las tiendas cambian cada semana. Las tres de arriba son las que pudimos verificar el 14 dic y siguen abiertas esta semana; los calendarios de abajo traen el resto.",
+    "kpop.popup_note": "Las tiendas cambian cada semana. Las tres de arriba son las que pudimos verificar el 23 dic y siguen abiertas esta semana; los calendarios de abajo traen el resto.",
     "kpop.calendars_h": "Mira la lista de hoy",
     "kpop.guides_h": "Herramientas que van con un concierto",
     "kpop.guides_sub": "El reloj, las salidas del recinto y la guía detrás de esta página.",

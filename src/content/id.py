@@ -1276,7 +1276,7 @@ T.update({
     "kpop.note.detail_tba": "Detail reservasi belum diumumkan",
     "kpop.note.closed_dec18": "Tidak buka 18 Des",
     "kpop.note.dept": "Sen–Kam 10:30–20:00, Jum–Min 10:30–20:30",
-    "kpop.popup_note": "Pop-up berganti tiap minggu. Tiga di atas adalah yang bisa kami pastikan pada 14 Des dan masih buka minggu ini; kalender di bawah memuat sisanya.",
+    "kpop.popup_note": "Pop-up berganti tiap minggu. Tiga di atas adalah yang bisa kami pastikan pada 23 Des dan masih buka minggu ini; kalender di bawah memuat sisanya.",
     "kpop.calendars_h": "Cek daftar hari ini",
     "kpop.guides_h": "Alat yang menemani konser",
     "kpop.guides_sub": "Jamnya, pintu keluar venue, dan panduan di balik halaman ini.",
