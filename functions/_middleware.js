@@ -7,29 +7,15 @@
  *    these bare paths are what shared links, truncated URLs and copied links
  *    land on; without this they answered 404. English is the canonical
  *    fallback (hreflang x-default), and the visitor can switch language there.
- * 3. "/" alone is language-picked (cookie → country → English) with a 302.
- *    Direct visits to /en/, /ja/, /ko/ ... are never redirected.
- *    A manual language choice is stored in the `ktk_lang` cookie by the switcher.
- *    Search and social crawlers always get the language chooser page.
+ * 3. "/" is never redirected. It is served as the static 200 language hub
+ *    (public/index.html: seven language cards, canonical https://ktripkit.com/,
+ *    hreflang en…ko + x-default). It is served with 200 OK, never redirected,
+ *    so crawlers and sitemap checks see the same page a visitor does.
+ *    Direct visits to /en/, /ja/, /ko/ ... are never redirected either.
  */
-const LANGS = new Set(['en', 'es', 'id', 'ja', 'zh-tw', 'zh-cn', 'ko']);
-const BY_COUNTRY = {
-  JP: 'ja',
-  TW: 'zh-tw',
-  HK: 'zh-tw',
-  MO: 'zh-tw',
-  CN: 'zh-cn',
-  KR: 'ko',
-  // Spanish-speaking markets, then Indonesia and the K-pop audience around it.
-  ES: 'es', MX: 'es', CO: 'es', AR: 'es', CL: 'es', PE: 'es', EC: 'es',
-  VE: 'es', UY: 'es', PY: 'es', BO: 'es', CR: 'es', GT: 'es', PA: 'es',
-  DO: 'es', PR: 'es', SV: 'es', HN: 'es', NI: 'es', CU: 'es',
-  ID: 'id',
-};
-const BOT = /bot|crawler|spider|crawling|bingpreview|google-inspectiontool|facebookexternalhit|slurp|yeti|daum|kakaotalk-scrap|twitterbot|linkedinbot|embedly|pinterest|applebot|petalbot|bytespider/i;
-
 // Sections that exist only as /{lang}/{section}/… — never at the site root.
-const SECTION = new Set(['blog', 'tools', 'courses', 'guides', 'about', 'privacy', 'feedback']);
+const SECTION = new Set(['blog', 'tools', 'courses', 'guides', 'about', 'privacy', 'feedback',
+                         'editorial', 'contact', 'terms']);
 
 export async function onRequest(context) {
   const { request, next } = context;
@@ -65,21 +51,7 @@ export async function onRequest(context) {
     }
   }
 
-  if (url.pathname !== '/' || !readable) return next();
-
-  const ua = request.headers.get('user-agent') || '';
-  if (BOT.test(ua)) return next();
-
-  let lang = '';
-  const cookie = (request.headers.get('cookie') || '').match(/(?:^|;\s*)ktk_lang=([^;]+)/);
-  if (cookie && LANGS.has(cookie[1])) lang = cookie[1];
-
-  if (!lang) {
-    const country = (request.cf && request.cf.country) || '';
-    lang = BY_COUNTRY[country] || 'en';
-  }
-
-  const dest = new URL(url.toString());
-  dest.pathname = `/${lang}/`;
-  return Response.redirect(dest.toString(), 302);
+  // Everything else — including "/" — is served as-is. "/" is the static
+  // language hub (200 OK), not a redirect.
+  return next();
 }

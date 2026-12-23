@@ -125,6 +125,9 @@ def expected_paths() -> set[str]:
         out.add(f"/{lang}/kpop/")
         out.add(f"/{lang}/feedback/")
         out.add(f"/{lang}/about/")
+        out.add(f"/{lang}/editorial/")
+        out.add(f"/{lang}/contact/")
+        out.add(f"/{lang}/terms/")
         out.add(f"/{lang}/privacy/")
         out.add(f"/{lang}/blog/")
         for slug in BLOG_POSTS:
@@ -524,15 +527,81 @@ def main() -> int:
             elif not active[0].endswith("/" + want_tab + "/"):
                 err(f"{lang}{suffix}: active tab {active[0]!r} (want /{lang}/{want_tab}/)")
 
-    # root language routing middleware
+    # root language routing middleware (no 302 on /: the static hub answers 200)
     mw = ROOT / "functions" / "_middleware.js"
     if not mw.exists():
         err("functions/_middleware.js missing")
     else:
         mjs = mw.read_text(encoding="utf-8")
-        for token in ("ktk_lang", "request.cf", "JP", "TW", "CN", "KR", "BOT", "next()"):
+        for token in ("SECTION", "Response.redirect", "301", "next()", "404", "www."):
             if token not in mjs:
                 err(f"_middleware.js: {token} missing")
+        if "302" in mjs:
+            err("_middleware.js: still redirects with 302 (root must answer 200)")
+
+    # footer: About · Contact · Privacy · Terms in all seven languages
+    for lang in LANGS:
+        html = (PUBLIC / lang / "about" / "index.html").read_text(encoding="utf-8")
+        foot = html[html.find('<footer class="site-foot">'):html.find("</footer>")]
+        for target in (f'href="/{lang}/about/"', f'href="/{lang}/contact/"',
+                       f'href="/{lang}/privacy/"', f'href="/{lang}/terms/"',
+                       f'href="/{lang}/editorial/"'):
+            if target not in foot:
+                err(f"{lang}: footer misses {target}")
+
+    # trust pages: not thin — About, Editorial, Contact, Terms, Privacy
+    for lang in LANGS:
+        for section, floor in (("about", 900 if lang == "en" else 450),
+                               ("editorial", 1500 if lang == "en" else 600),
+                               ("contact", 700 if lang == "en" else 350),
+                               ("terms", 1500 if lang == "en" else 600)):
+            html = (PUBLIC / lang / section / "index.html").read_text(encoding="utf-8")
+            body = re.sub(r"<script.*?</script>|<style.*?</style>", " ", html, flags=re.S)
+            text = re.sub(r"<[^>]+>", " ", body)
+            text = re.sub(r"\s+", " ", text).strip()
+            if len(text) < floor:
+                err(f"{lang}/{section}/: thin page ({len(text)} chars < {floor})")
+
+    # RSS feeds: RFC 822 KST pubDate, newest first, real descriptions, 7 languages + root
+    import xml.etree.ElementTree as ET
+    from datetime import datetime, timedelta, timezone
+    from email.utils import parsedate_to_datetime
+    feeds = [PUBLIC / lang / "rss.xml" for lang in LANGS] + [PUBLIC / "rss.xml"]
+    for fp in feeds:
+        if not fp.exists():
+            err(f"rss missing: {fp.relative_to(PUBLIC)}")
+            continue
+        try:
+            tree = ET.parse(fp)
+        except ET.ParseError as ex:
+            err(f"{fp.name}: not valid XML ({ex})")
+            continue
+        channel = tree.getroot().find("channel")
+        items = channel.findall("item")
+        if len(items) < 10:
+            err(f"{fp.parent.name}/{fp.name}: only {len(items)} items")
+        dates = []
+        for it in items:
+            title = (it.findtext("title") or "").strip()
+            link = (it.findtext("link") or "").strip()
+            desc = (it.findtext("description") or "").strip()
+            raw_pub = (it.findtext("pubDate") or "").strip()
+            if not title or not link or len(desc) < 40:
+                err(f"{fp.parent.name}/{fp.name}: item missing title/link/description ({title[:30]!r})")
+            try:
+                d = parsedate_to_datetime(raw_pub)
+            except (TypeError, ValueError):
+                err(f"{fp.parent.name}/{fp.name}: pubDate not RFC 822 ({raw_pub!r})")
+                continue
+            if d.tzinfo is None or d.utcoffset() != timedelta(hours=9):
+                err(f"{fp.parent.name}/{fp.name}: pubDate not KST +0900 ({raw_pub!r})")
+            dates.append(d)
+        if dates and any(dates[i] < dates[i + 1] for i in range(len(dates) - 1)):
+            err(f"{fp.parent.name}/{fp.name}: items not newest-first")
+    # feeds must not carry X-Robots-Tag: noindex
+    hdr = (PUBLIC / "_headers").read_text(encoding="utf-8")
+    if "X-Robots-Tag: noindex" in hdr:
+        err("_headers: X-Robots-Tag noindex still set (feed indexing blocked)")
 
     # feedback function exists and documents both bindings
     fn = ROOT / "functions" / "api" / "feedback.js"

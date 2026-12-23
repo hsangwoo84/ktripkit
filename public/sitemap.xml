@@ -337,6 +337,48 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/about/"/>
   </url>
   <url>
+    <loc>https://ktripkit.com/en/editorial/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ktripkit.com/en/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ktripkit.com/es/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ktripkit.com/id/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/editorial/"/>
+  </url>
+  <url>
+    <loc>https://ktripkit.com/en/contact/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ktripkit.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ktripkit.com/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ktripkit.com/id/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/contact/"/>
+  </url>
+  <url>
+    <loc>https://ktripkit.com/en/terms/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ktripkit.com/en/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ktripkit.com/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ktripkit.com/id/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/terms/"/>
+  </url>
+  <url>
     <loc>https://ktripkit.com/en/privacy/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
@@ -1455,6 +1497,48 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/about/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/about/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/about/"/>
+  </url>
+  <url>
+    <loc>https://ktripkit.com/es/editorial/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ktripkit.com/en/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ktripkit.com/es/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ktripkit.com/id/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/editorial/"/>
+  </url>
+  <url>
+    <loc>https://ktripkit.com/es/contact/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ktripkit.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ktripkit.com/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ktripkit.com/id/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/contact/"/>
+  </url>
+  <url>
+    <loc>https://ktripkit.com/es/terms/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ktripkit.com/en/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ktripkit.com/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ktripkit.com/id/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/terms/"/>
   </url>
   <url>
     <loc>https://ktripkit.com/es/privacy/</loc>
@@ -2577,6 +2661,48 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/about/"/>
   </url>
   <url>
+    <loc>https://ktripkit.com/id/editorial/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ktripkit.com/en/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ktripkit.com/es/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ktripkit.com/id/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/editorial/"/>
+  </url>
+  <url>
+    <loc>https://ktripkit.com/id/contact/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ktripkit.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ktripkit.com/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ktripkit.com/id/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/contact/"/>
+  </url>
+  <url>
+    <loc>https://ktripkit.com/id/terms/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ktripkit.com/en/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ktripkit.com/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ktripkit.com/id/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/terms/"/>
+  </url>
+  <url>
     <loc>https://ktripkit.com/id/privacy/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
@@ -3695,6 +3821,48 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/about/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/about/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/about/"/>
+  </url>
+  <url>
+    <loc>https://ktripkit.com/ja/editorial/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ktripkit.com/en/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ktripkit.com/es/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ktripkit.com/id/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/editorial/"/>
+  </url>
+  <url>
+    <loc>https://ktripkit.com/ja/contact/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ktripkit.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ktripkit.com/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ktripkit.com/id/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/contact/"/>
+  </url>
+  <url>
+    <loc>https://ktripkit.com/ja/terms/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ktripkit.com/en/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ktripkit.com/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ktripkit.com/id/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/terms/"/>
   </url>
   <url>
     <loc>https://ktripkit.com/ja/privacy/</loc>
@@ -4817,6 +4985,48 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/about/"/>
   </url>
   <url>
+    <loc>https://ktripkit.com/zh-tw/editorial/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ktripkit.com/en/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ktripkit.com/es/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ktripkit.com/id/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/editorial/"/>
+  </url>
+  <url>
+    <loc>https://ktripkit.com/zh-tw/contact/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ktripkit.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ktripkit.com/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ktripkit.com/id/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/contact/"/>
+  </url>
+  <url>
+    <loc>https://ktripkit.com/zh-tw/terms/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ktripkit.com/en/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ktripkit.com/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ktripkit.com/id/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/terms/"/>
+  </url>
+  <url>
     <loc>https://ktripkit.com/zh-tw/privacy/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
@@ -5937,6 +6147,48 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/about/"/>
   </url>
   <url>
+    <loc>https://ktripkit.com/zh-cn/editorial/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ktripkit.com/en/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ktripkit.com/es/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ktripkit.com/id/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/editorial/"/>
+  </url>
+  <url>
+    <loc>https://ktripkit.com/zh-cn/contact/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ktripkit.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ktripkit.com/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ktripkit.com/id/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/contact/"/>
+  </url>
+  <url>
+    <loc>https://ktripkit.com/zh-cn/terms/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ktripkit.com/en/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ktripkit.com/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ktripkit.com/id/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/terms/"/>
+  </url>
+  <url>
     <loc>https://ktripkit.com/zh-cn/privacy/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
@@ -7055,6 +7307,48 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/about/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/about/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/about/"/>
+  </url>
+  <url>
+    <loc>https://ktripkit.com/ko/editorial/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ktripkit.com/en/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ktripkit.com/es/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ktripkit.com/id/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/editorial/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/editorial/"/>
+  </url>
+  <url>
+    <loc>https://ktripkit.com/ko/contact/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ktripkit.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ktripkit.com/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ktripkit.com/id/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/contact/"/>
+  </url>
+  <url>
+    <loc>https://ktripkit.com/ko/terms/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ktripkit.com/en/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ktripkit.com/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ktripkit.com/id/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ktripkit.com/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ktripkit.com/zh-tw/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ktripkit.com/zh-cn/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ktripkit.com/ko/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ktripkit.com/en/terms/"/>
   </url>
   <url>
     <loc>https://ktripkit.com/ko/privacy/</loc>

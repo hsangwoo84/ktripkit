@@ -609,24 +609,51 @@ def sitemap_rows(lang: str, base: str) -> list[tuple[str, str, str, str]]:
     return rows
 
 
-def rss_xml(lang: str, base: str) -> str:
+def rss_xml(lang: str, base: str, self_path: str | None = None) -> str:
+    """RSS 2.0 feed for one language.
+
+    pubDate is RFC 822 with the KST offset (e.g. `Wed, 23 Dec 2026 09:00:00 +0900`),
+    items are newest-published first, and each description carries the article's
+    own summary (falling back to the 3-line answer if a description is ever empty
+    or a bare fragment). The English feed is also served at /rss.xml.
+    """
+    from datetime import datetime, timedelta, timezone
+    from email.utils import format_datetime
     from xml.sax.saxutils import escape as xe
+
+    kst = timezone(timedelta(hours=9))
     copy = BLOG[lang]
-    posts = [p for p in published() if lang in post_langs(p)]
+    posts = sorted((p for p in published() if lang in post_langs(p)),
+                   key=lambda p: (p["publish"], p.get("order", 0), p["slug"]), reverse=True)
+
+    def _when(day: str) -> datetime:
+        y, m, d = (int(x) for x in day.split("-"))
+        return datetime(y, m, d, 9, 0, tzinfo=kst)
+
     items = []
     for p in posts:
         t = p["langs"][lang]
         link = f"{base}{post_path(lang, p['slug'])}"
+        desc = (t.get("description") or "").strip()
+        if len(desc) < 60:
+            desc = " ".join(x.strip() for x in (t.get("summary") or []) if x.strip()) or t.get("lead", "")
         items.append(
-            f"<item><title>{xe(t['h1'])}</title><link>{link}</link><guid isPermaLink=\"true\">{link}</guid>"
-            f"<pubDate>{p['publish']}T09:00:00+09:00</pubDate>"
+            "<item>"
+            f"<title>{xe(t['h1'])}</title>"
+            f"<link>{link}</link>"
+            f'<guid isPermaLink="true">{link}</guid>'
+            f"<pubDate>{format_datetime(_when(p['publish']))}</pubDate>"
             f"<category>{xe(CATEGORIES[p['category']][lang])}</category>"
-            f"<description>{xe(t['description'])}</description></item>")
+            f"<description>{xe(desc)}</description>"
+            "</item>")
+    last_build = format_datetime(_when(posts[0]["publish"])) if posts else format_datetime(datetime.now(kst))
+    feed_url = f"{base}{self_path or f'/{lang}/rss.xml'}"
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
             f"<title>{xe(SITE)} — {xe(copy['nav'])}</title><link>{base}{path(lang, HUB_SUFFIX)}</link>"
             f"<description>{xe(copy['hub_desc'])}</description><language>{_html_lang(lang)}</language>"
-            f'<atom:link href="{base}/rss.xml" rel="self" type="application/rss+xml"/>'
+            f"<lastBuildDate>{last_build}</lastBuildDate>"
+            f'<atom:link href="{feed_url}" rel="self" type="application/rss+xml"/>'
             + "".join(items) + "</channel></rss>\n")
 
 

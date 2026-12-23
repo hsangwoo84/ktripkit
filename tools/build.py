@@ -42,6 +42,7 @@ from content.kpop_hub import HUB  # noqa: E402
 from content import affiliate  # noqa: E402
 from content import booking  # noqa: E402
 from content.r9 import R9  # noqa: E402
+from content.trust import TRUST  # noqa: E402
 import data_kpop  # noqa: E402
 import widgets  # noqa: E402
 import blog  # noqa: E402
@@ -66,6 +67,9 @@ for _code in RAW:
     _c = deep_merge(deep_merge(deep_merge(deep_merge(deep_merge(deep_merge(deep_merge(RAW[_code], ADD_ALL[_code]), NT[_code]), EMG[_code]), TRIM[_code]), NUM[_code]), R9.get(_code, {})), {"kpop": HUB[_code]})
     CONTENT[_code] = deep_merge(_c, {"slim": SLIM[_code]})
 LANGS = [l[0] for l in data.LANGS]
+# Terms / Contact / Editorial & Data Policy + expanded About (en/ja/zh-tw/zh-cn/ko).
+for _code in TRUST:
+    CONTENT[_code] = deep_merge(CONTENT[_code], TRUST[_code])
 
 
 def localize(base: dict, table: dict, meta: dict) -> dict:
@@ -334,7 +338,7 @@ def bottom_nav(C: dict, lang: str, suffix: str, page: str, langs=None) -> str:
     s = C["slim"]
     n = C["nav"]
     c = C["common"]
-    more_cur = page in ("about", "privacy", "feedback")
+    more_cur = page in ("about", "privacy", "feedback", "terms", "contact", "editorial")
 
     def tab(key: str, href: str, label: str, cur: bool) -> str:
         ac = ' aria-current="page"' if cur else ""
@@ -484,7 +488,7 @@ def layout(C: dict, lang: str, *, title: str, desc: str, body: str, suffix: str,
         cur["courses"] = ' class="is-cur" aria-current="page"'
     elif page.startswith("guide") or page == "guides":
         cur["guides"] = ' class="is-cur" aria-current="page"'
-    elif page in ("about", "privacy"):
+    elif page in ("about", "privacy", "terms", "contact", "editorial"):
         cur["about"] = ' class="is-cur" aria-current="page"'
     elif page == "blog":
         cur["blog"] = ' class="is-cur" aria-current="page"'
@@ -516,6 +520,7 @@ def layout(C: dict, lang: str, *, title: str, desc: str, body: str, suffix: str,
         pwa_json=json.dumps(pwa, ensure_ascii=False).replace("</", "<\\/"),
         footer_note=e(C["common"]["footer_note"]), updated=e(updated or C["common"]["updated"]),
         privacy=e(C["common"]["privacy"]), disclaimer=e(C["common"]["disclaimer"]),
+        terms=e(C["common"]["terms"]), contact=e(C["common"]["contact"]), editorial=e(C["common"]["editorial"]),
         foot_tools=foot_tools, foot_guides=foot_guides, body=body, scripts=script_tag,
         bottom_nav=bottom_nav(C, lang, suffix, page, langs),
     )
@@ -1001,11 +1006,12 @@ def feedback_page(C: dict, lang: str) -> str:
 
 def plain_page(C: dict, lang: str, key: str) -> str:
     p = C[key]
+    body_html = p["body"].replace("{{LANG}}", lang)
     body = f"""
 <div class="wrap page">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="{path(lang)}">{e(C['common']['home'])}</a><span aria-hidden="true">/</span><span aria-current="page">{e(p['h1'])}</span></nav>
   <header class="page-head"><h1>{e(p['h1'])}</h1></header>
-  <div class="prose article">{p['body']}</div>
+  <div class="prose article">{body_html}</div>
 </div>
 """
     ld = [breadcrumb_ld(C, lang, [(C["common"]["home"], url(lang, "/")), (p["h1"], url(lang, "/" + key + "/"))]),
@@ -1282,6 +1288,7 @@ def root_page() -> str:
         pwa_json=json.dumps(pwa, ensure_ascii=False).replace("</", "<\\/"),
         footer_note=e(C["common"]["footer_note"]), updated=e(C["common"]["updated"]),
         privacy=e(C["common"]["privacy"]), disclaimer=e(C["common"]["disclaimer"]),
+        terms=e(C["common"]["terms"]), contact=e(C["common"]["contact"]), editorial=e(C["common"]["editorial"]),
         foot_tools=foot_tools, foot_guides=foot_guides, body=body,
         scripts="", bottom_nav="",
     )
@@ -1312,6 +1319,9 @@ def page_list():
             out.append((lang, f"/guides/{s}/", "guide", CHECKED))
         out.append((lang, "/feedback/", "feedback", CHECKED))
         out.append((lang, "/about/", "about", CHECKED))
+        out.append((lang, "/editorial/", "editorial", CHECKED))
+        out.append((lang, "/contact/", "contact", CHECKED))
+        out.append((lang, "/terms/", "terms", CHECKED))
         out.append((lang, "/privacy/", "privacy", CHECKED))
         for p in blog.published():
             if lang in blog.post_langs(p):
@@ -1391,7 +1401,10 @@ def write_llms():
               "- Pharmacies: weekday hours about 09:00-19:00, most closed on Sunday; Seoul public late-night pharmacies stay open 22:00-01:00 (39 of them). Registered convenience stores sell 13 listed basics only.",
               "- Korean prices are read in Sino-Korean numerals and count in 만 (10,000): 25,000원 is 이만 오천 원, and 150,000원 is 십오만 원.",
               "- Live rates and weather: exchange rate from open.er-api.com (daily), weather and PM2.5 from Open-Meteo, cached 15 minutes at the edge.",
-              "", "## Contact", "Independent site. No accounts or newsletter."]
+              "", "## Contact", "Independent site. No accounts or newsletter.",
+              f"- Contact: {BASE}/en/contact/ · {BASE}/en/feedback/",
+              f"- Editorial & data policy: {BASE}/en/editorial/",
+              f"- Terms of use: {BASE}/en/terms/"]
     (PUBLIC / "llms.txt").write_text("\n".join(lines) + "\n")
 
     def strip(h):
@@ -1562,15 +1575,9 @@ def write_headers():
         "/sw.js\n"
         "  Cache-Control: no-cache\n"
         "\n"
-        # Feeds are for readers, not for search results. Google crawled every
-        # language feed and listed four of them as "crawled, not indexed"; a
-        # noindex ends that without touching the feed itself.
-        "/rss.xml\n"
-        "  X-Robots-Tag: noindex\n"
-        "\n"
-        "/*/rss.xml\n"
-        "  X-Robots-Tag: noindex\n"
-        "\n"
+        # RSS feeds are ordinary content feeds: no X-Robots-Tag noindex here.
+        # (The old noindex stopped search engines from listing the feeds, but it also
+        # read as an indexing block on a site whose recovery depends on crawlable pages.)
         "/*.xml\n"
         "  Cache-Control: public, max-age=3600\n"
         "\n"
@@ -1606,7 +1613,7 @@ def write_404():
         pwa_title=e(pwa["title"]), pwa_body=e(pwa["body"]), pwa_later=e(pwa["later"]),
         pwa_json=json.dumps(pwa, ensure_ascii=False).replace("</", "<\\/"),
         footer_note=e(C["common"]["footer_note"]), updated=e(C["common"]["updated"]),
-        privacy="Privacy", disclaimer=e(C["common"]["disclaimer"]),
+        privacy="Privacy", terms="Terms", contact="Contact", editorial="Editorial", disclaimer=e(C["common"]["disclaimer"]),
         foot_tools="", foot_guides="", body=body, scripts="", bottom_nav="")
     # A 404 is an error response, not a page to index: keep it out of the index
     # and drop the canonical (the template's default is a normal page's).
@@ -1627,7 +1634,7 @@ def write_blog_feeds():
     for lang in LANGS:
         (PUBLIC / lang).mkdir(parents=True, exist_ok=True)
         (PUBLIC / lang / "rss.xml").write_text(blog.rss_xml(lang, BASE), encoding="utf-8")
-    (PUBLIC / "rss.xml").write_text(blog.rss_xml("en", BASE), encoding="utf-8")
+    (PUBLIC / "rss.xml").write_text(blog.rss_xml("en", BASE, self_path="/rss.xml"), encoding="utf-8")
 
 
 def write_indexnow_key():
@@ -1659,7 +1666,9 @@ def main(check: bool = False) -> int:
         C = CONTENT[lang]
         for suffix, kind in (("/", "home"), ("/tools/", "tools"), ("/courses/", "courses"),
                              ("/guides/", "guides"), ("/kpop/", "kpop"), ("/feedback/", "feedback"),
-                             ("/about/", "about"), ("/privacy/", "privacy")):
+                             ("/about/", "about"), ("/editorial/", "editorial"),
+                             ("/contact/", "contact"), ("/terms/", "terms"),
+                             ("/privacy/", "privacy")):
             out = PUBLIC / lang / suffix.strip("/")
             out.mkdir(parents=True, exist_ok=True)
             if kind == "home":

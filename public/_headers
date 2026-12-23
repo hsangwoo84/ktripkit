@@ -10,12 +10,6 @@
 /sw.js
   Cache-Control: no-cache
 
-/rss.xml
-  X-Robots-Tag: noindex
-
-/*/rss.xml
-  X-Robots-Tag: noindex
-
 /*.xml
   Cache-Control: public, max-age=3600
 

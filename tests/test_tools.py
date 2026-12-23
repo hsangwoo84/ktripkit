@@ -22,6 +22,7 @@ from content.numbers_tool import NUM  # noqa: E402
 from content.slim import SLIM  # noqa: E402
 from content.trim import TRIM  # noqa: E402
 from content.kpop_hub import HUB  # noqa: E402
+from content.trust import TRUST  # noqa: E402
 
 fails: list[str] = []
 
@@ -146,6 +147,8 @@ MERGED = {
 for _code, _merged in MERGED.items():
     _merged["slim"] = SLIM[_code]
     _merged["kpop"] = HUB[_code]
+    if _code in TRUST:
+        _merged.update(deep_merge(_merged, TRUST[_code]))
 
 
 def localize(base, table):
