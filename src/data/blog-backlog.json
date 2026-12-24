@@ -6,7 +6,7 @@
   "Rotate categories: never three posts in the same category in a row.",
   "Every schema field below is required: slug, category, priority, intent, query, tool, angle."
  ],
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "queue": [
   {
    "slug": "gimpo-airport-to-seoul-arrival-guide-2026",
@@ -650,6 +650,17 @@
    "angle": "Seoul to Incheon Airport before the first train 05:20: N6002 from Cheongnyangni 22:20-03:20, N6000 from Gangnam Express Bus Terminal 23:20-03:30, N6701 from DDP 23:00-02:55, N6703 from Gwangnaru 22:20-03:15; 17,000/18,000 won; T1 and T2 arrival times; 70-90 min to T1; taxi fallback.",
    "published": "2026-12-22",
    "note": "written off-queue on 22 Dec 2026 (advance batch for 23 Dec) from Incheon Airport's Seoul night bus timetables (T1 page /ap_ko/979, T2 page /ap_ko/982, checked 22 Dec 2026); outbound twin of the 8 Dec late-night arrival post"
+  },
+  {
+   "slug": "seoul-meal-prices-8-dishes-2026",
+   "category": "food",
+   "priority": 63,
+   "intent": "Food prices, official averages",
+   "query": "seoul restaurant prices 2026 how much is a meal",
+   "tool": "live-korea",
+   "angle": "Official MOIS November 2026 Seoul averages for the eight dishes Chamgagyeok tracks (gimbap 3,923 / jajangmyeon 7,808 / kimchi-jjigae baekban 8,923 / kalguksu 10,115 / bibimbap 12,077 / naengmyeon 12,692 / samgyetang 18,192 / samgyeopsal 200 g 21,509), the October comparison and pre-conversion samgyeopsal 18,231, YoY +1.1 to +6.0%, three daily food budgets (20,654 / 31,115 / 38,124), dining-out CPI 3.0% vs overall 2.7%, and the 200 g weight trap.",
+   "published": "2026-12-24",
+   "note": "S10 draft received 24 Dec 2026 (downloads/s10-ktripkit-blog-2026-12-24.md); numbers re-checked against the MOIS Local Price Information November release (Maeil Business 2026-12-21), price.go.kr Oct 2026 table and the Ministry of Data and Statistics November CPI release; en agency name corrected to Ministry of Data and Statistics"
   }
  ]
 }
