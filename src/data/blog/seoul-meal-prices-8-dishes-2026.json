@@ -1,0 +1,860 @@
+{
+ "slug": "seoul-meal-prices-8-dishes-2026",
+ "category": "food",
+ "publish": "2026-12-24",
+ "updated": "2026-12-24",
+ "order": 111,
+ "cta": [
+  "live-korea",
+  "diet-card"
+ ],
+ "langs": {
+  "en": {
+   "short": "8 dishes from ₩3,923 to ₩21,509",
+   "kicker": "K-TripKit Blog · Food & daily life",
+   "h1": "What a meal costs in Seoul (November 2026): official averages for 8 staple dishes, from ₩3,923 gimbap to ₩21,509 pork belly",
+   "title": "Seoul restaurant prices, Nov 2026: 8 dishes from ₩3,923 to ₩21,509",
+   "headline": "Seoul restaurant prices in November 2026: ₩3,923 gimbap, ₩8,923 kimchi-jjigae, ₩21,509 samgyeopsal",
+   "lead": "Official November 2026 Seoul averages put one roll of gimbap at ₩3,923, jajangmyeon at ₩7,808, kimchi-jjigae baekban at ₩8,923 and kalguksu at ₩10,115 — and 200 g of samgyeopsal at ₩21,509. All eight dishes the government tracks rose year on year (+1.1% to +6.0%), and three restaurant meals a day come to ₩20,654–₩38,124 before drinks or cafés.",
+   "description": "Official November 2026 Seoul average restaurant prices for 8 Korean dishes, from ₩3,923 gimbap to ₩21,509 samgyeopsal, plus three daily food budgets.",
+   "summary": [
+    "Official November 2026 Seoul averages: gimbap ₩3,923 (1 roll), jajangmyeon ₩7,808, kimchi-jjigae baekban ₩8,923 and kalguksu ₩10,115 per serving.",
+    "Higher-priced staples: bibimbap ₩12,077, naengmyeon ₩12,692, samgyetang ₩18,192 and samgyeopsal ₩21,509 per 200 g.",
+    "All eight rose year on year (+1.1% to +6.0%, gimbap fastest); three meals a day come to ₩20,654–₩38,124 before drinks or cafés."
+   ],
+   "keywords": [
+    "seoul restaurant prices",
+    "seoul food budget 2026",
+    "korea meal prices",
+    "gimbap price korea",
+    "samgyeopsal price seoul",
+    "chamgagyeok"
+   ],
+   "cover_alt": "A warm winter watercolor of a snowy Seoul neighbourhood restaurant alley at dusk: a glowing gimbap and noodle shop with steam rising from bowls, a small grill table, red lanterns and pedestrians with umbrellas",
+   "figure_alt": "Bar chart of official November 2026 Seoul average restaurant prices: gimbap 3,923 won, jajangmyeon 7,808, kimchi-jjigae baekban 8,923, kalguksu 10,115, bibimbap 12,077, naengmyeon 12,692, samgyetang 18,192 and samgyeopsal 200 g 21,509 won",
+   "figure_caption": "Official Seoul average restaurant prices for eight staple dishes, November 2026 (won). Ministry of the Interior and Safety Local Price Information via the Korea Consumer Agency's Chamgagyeok portal (price.go.kr), released 21 Dec 2026. Samgyeopsal is the 200 g converted figure.",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "Gimbap",
+      "text": "3,923",
+      "value": 3923,
+      "note": "1 roll"
+     },
+     {
+      "label": "Jajangmyeon",
+      "text": "7,808",
+      "value": 7808,
+      "note": "1 serving"
+     },
+     {
+      "label": "Kimchi-jjigae baekban",
+      "text": "8,923",
+      "value": 8923,
+      "note": "1 serving"
+     },
+     {
+      "label": "Kalguksu",
+      "text": "10,115",
+      "value": 10115,
+      "note": "1 serving"
+     },
+     {
+      "label": "Bibimbap",
+      "text": "12,077",
+      "value": 12077,
+      "note": "1 serving"
+     },
+     {
+      "label": "Naengmyeon",
+      "text": "12,692",
+      "value": 12692,
+      "note": "1 serving"
+     },
+     {
+      "label": "Samgyetang",
+      "text": "18,192",
+      "value": 18192,
+      "note": "1 serving"
+     },
+     {
+      "label": "Samgyeopsal 200 g",
+      "text": "21,509",
+      "value": 21509,
+      "note": "200 g equivalent",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "How much is a typical lunch in Seoul in late 2026?",
+     "Based on November 2026 official Seoul averages, everyday single-dish lunches range from ₩7,808 (jajangmyeon) and ₩8,923 (kimchi-jjigae baekban) to ₩10,115 (kalguksu) and ₩12,077 (bibimbap)."
+    ],
+    [
+     "Why does samgyeopsal have two different prices on price.go.kr?",
+     "Korean BBQ restaurants serve anywhere from 100 g to 250 g per order. price.go.kr publishes both the as-served average (₩18,231 in Oct 2026) and a standardized 200 g equivalent (₩21,406 in Oct 2026; ₩21,509 in Nov 2026) for fair comparison."
+    ],
+    [
+     "Do these prices include tax?",
+     "Yes. Korean menu prices and the official survey averages reflect the final VAT-inclusive counter price, with no tip expected."
+    ],
+    [
+     "Which dish rose the fastest over the past year?",
+     "Gimbap jumped +6.0% year on year (from ₩3,700 in Nov 2025 to ₩3,923 in Nov 2026), followed by bibimbap (+4.3%) and kimchi-jjigae baekban (+4.0%)."
+    ]
+   ],
+   "sources": [
+    [
+     "Korea Consumer Agency Chamgagyeok — Dining-out prices",
+     "https://price.go.kr/tprice/portal/servicepriceinfo/dineoutprice/dineOutPriceList.do"
+    ],
+    [
+     "Chamgagyeok — Seoul dining-out prices, October 2026 table",
+     "https://www.price.go.kr/tprice/portal/servicepriceinfo/dineoutprice/dineOutPriceList.do?searchArea=020100000&searchMonth=10&searchYear=2026"
+    ],
+    [
+     "Maeil Business Newspaper — Seoul's 8 dishes all rose in November 2026 (21 Dec 2026)",
+     "https://www.mk.co.kr/news/business/12239441"
+    ],
+    [
+     "Ministry of Data and Statistics — Consumer Price Trends, November 2026 (2 Dec 2026)",
+     "https://www.mods.go.kr/board.es?act=view&bid=213&list_no=448189&mid=a10301040200"
+    ],
+    [
+     "Newsis — Seoul dining-out prices, October 2026 (19 Nov 2026)",
+     "https://www.newsis.com/view/NISX20261119_0003874770"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>What a meal costs in Seoul: the short answer</h2>\n<p>Official <strong>November 2026</strong> Seoul restaurant averages put one roll of <strong>gimbap at ₩3,923</strong>, <strong>jajangmyeon at ₩7,808</strong>, <strong>kimchi-jjigae baekban at ₩8,923</strong> and <strong>kalguksu at ₩10,115</strong>. The figures are published monthly by the Ministry of the Interior and Safety (MOIS) Local Price Information and mirrored on the Korea Consumer Agency's Chamgagyeok portal (<code>price.go.kr</code>).</p>\n<p>The higher-priced staples average <strong>₩12,077</strong> for bibimbap, <strong>₩12,692</strong> for naengmyeon, <strong>₩18,192</strong> for samgyetang and <strong>₩21,509</strong> for 200 g of grilled pork belly (samgyeopsal). All eight dishes rose year on year (<strong>+1.1% to +6.0%</strong>), led by gimbap at +6.0%.</p>\n<p>Three local restaurant meals a day work out to <strong>₩20,654–₩38,124</strong> before drinks or cafés — and only three of the eight still fit under ₩10,000: gimbap, jajangmyeon and kimchi-jjigae baekban.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>Official Seoul average prices: 8 staple dishes (November 2026)</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Seoul average restaurant prices for eight staple dishes, November 2026 (won), with the October 2026 comparison and change — MOIS Local Price Information via Chamgagyeok, released 21 Dec 2026</caption>\n<thead><tr><th scope='col'>Dish (serving unit)</th><th scope='col'>Nov 2026</th><th scope='col'>Oct 2026</th><th scope='col'>YoY vs Nov 2025</th><th scope='col'>YTD vs Jan 2026</th></tr></thead>\n<tbody>\n<tr><td>Gimbap (1 roll)</td><td>₩3,923</td><td>₩3,923</td><td>+6.0%</td><td>+3.2%</td></tr>\n<tr><td>Jajangmyeon (1 serving)</td><td>₩7,808</td><td>₩7,808</td><td>+2.0%</td><td>+2.0%</td></tr>\n<tr><td>Kimchi-jjigae baekban (1 serving)</td><td>₩8,923</td><td>₩8,846</td><td>+4.0%</td><td>+3.1%</td></tr>\n<tr><td>Kalguksu (1 serving)</td><td>₩10,115</td><td>₩10,038</td><td>+2.7%</td><td>+1.9%</td></tr>\n<tr><td>Bibimbap (1 serving)</td><td>₩12,077</td><td>₩12,077</td><td>+4.3%</td><td>+4.3%</td></tr>\n<tr><td>Naengmyeon (1 serving)</td><td>₩12,692</td><td>₩12,692</td><td>+2.2%</td><td>+1.2%</td></tr>\n<tr><td>Samgyetang (1 serving)</td><td>₩18,192</td><td>₩18,192</td><td>+1.1%</td><td>+0.2%</td></tr>\n<tr><td>Samgyeopsal (200 g equivalent)</td><td>₩21,509</td><td>₩21,406</td><td>+3.1%</td><td>+2.2%</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Provisional city-wide averages of everyday restaurants (one ordinary serving; kimbap one roll) published by the Ministry of the Interior and Safety Local Price Information and mirrored on Chamgagyeok, released 21 Dec 2026. In October 2026, samgyeopsal before conversion to 200 g (typically 100–250 g as served) averaged ₩18,231 in Seoul. The survey is provisional and the monthly move is small — read the year-on-year column as the trend.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='daily-budget'>Three realistic daily food budgets (3 meals, no cafés)</h2>\n<p>Using only the official November 2026 averages above:</p>\n<ul>\n<li><strong>Budget day — ₩20,654</strong>: gimbap (₩3,923) + jajangmyeon (₩7,808) + kimchi-jjigae baekban (₩8,923).</li>\n<li><strong>Mid-range day — ₩31,115</strong>: kimchi-jjigae baekban (₩8,923) + kalguksu (₩10,115) + bibimbap (₩12,077).</li>\n<li><strong>BBQ dinner day — ₩38,124</strong>: gimbap (₩3,923) + naengmyeon (₩12,692) + samgyeopsal 200 g (₩21,509).</li>\n</ul>\n<p>These are restaurant prices only. Korea has no tipping culture and posted menu prices already include 10% VAT, so the figure on the menu is what you pay at the counter — unless you add drinks, rice refills or extra side orders.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='inflation'>Why restaurant prices feel steeper than headline inflation</h2>\n<p>The Ministry of Data and Statistics' November 2026 consumer price report shows overall consumer inflation slowing from <strong>2.9%</strong> in September to <strong>2.8%</strong> in October and <strong>2.7%</strong> in November. Dining-out inflation moved the other way: <strong>2.5% → 2.9% → 3.0%</strong>, a 13-month high (highest since October 2025).</p>\n<p>Between October and November, three Seoul dishes rose again: kimchi-jjigae baekban +₩77 (+0.9%), samgyeopsal 200 g +₩103 (+0.5%) and kalguksu +₩77 (+0.8%). The other five held at their October prices.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='traveler-tips'>How to read these averages as a traveler</h2>\n<ol>\n<li><strong>Tourist districts run higher.</strong> Chamgagyeok surveys ordinary neighbourhood restaurants across Seoul, not flagship venues in Myeongdong, Gangnam or around the palaces.</li>\n<li><strong>Watch the pork belly weight.</strong> Samgyeopsal menus often list 150 g or 180 g per order. Compare against the 200 g equivalent (₩21,509) rather than assuming one order equals 200 g.</li>\n<li><strong>One-person dining.</strong> Gimbap, jajangmyeon, kimchi-jjigae baekban, kalguksu, bibimbap, naengmyeon and samgyetang are single-serving staples; grilled samgyeopsal shops frequently require a two-portion minimum.</li>\n</ol>\n<p>The eight dishes are the ones the government tracks monthly in every province, so this table is the closest thing to a public price list for ordinary Korean restaurants — use it as the baseline, then expect a little more in the busiest tourist streets.</p>\n{{CTA}}\n</section>"
+  },
+  "es": {
+   "short": "8 platos de ₩3.923 a ₩21.509",
+   "kicker": "Blog de K-TripKit · Comida y vida diaria",
+   "h1": "Cuánto cuesta comer en Seúl (noviembre 2026): promedios oficiales de 8 platos básicos, del gimbap de ₩3.923 al samgyeopsal de ₩21.509",
+   "title": "Cuánto cuesta comer en Seúl (nov 2026): medias oficiales de 8 platos",
+   "headline": "Precios de restaurantes en Seúl (nov 2026): gimbap ₩3.923, kimchi-jjigae ₩8.923, samgyeopsal ₩21.509",
+   "lead": "Los promedios oficiales de noviembre de 2026 en Seúl sitúan un rollo de gimbap en ₩3.923, el jajangmyeon en ₩7.808, el kimchi-jjigae baekban en ₩8.923 y el kalguksu en ₩10.115; 200 g de samgyeopsal promedian ₩21.509. Los 8 platos subieron interanualmente (+1,1% a +6,0%) y tres comidas diarias suman ₩20.654–₩38.124 sin bebidas ni cafeterías.",
+   "description": "Precios medios oficiales de Seúl (noviembre 2026) para 8 platos coreanos, del gimbap de ₩3.923 al samgyeopsal de ₩21.509, y tres presupuestos diarios.",
+   "summary": [
+    "Promedios oficiales de noviembre de 2026 en Seúl: gimbap ₩3.923 (1 rollo), jajangmyeon ₩7.808, kimchi-jjigae baekban ₩8.923 y kalguksu ₩10.115 por ración.",
+    "Platos de mayor precio: bibimbap ₩12.077, naengmyeon ₩12.692, samgyetang ₩18.192 y samgyeopsal ₩21.509 por 200 g.",
+    "Los 8 platos subieron interanualmente (+1,1% a +6,0%; el gimbap más); tres comidas diarias suman ₩20.654–₩38.124 sin bebidas ni cafés."
+   ],
+   "keywords": [
+    "precios restaurantes seúl",
+    "presupuesto comida corea",
+    "precio gimbap corea",
+    "precio samgyeopsal",
+    "comer en seúl precio",
+    "chamgagyeok"
+   ],
+   "cover_alt": "Acuarela invernal de un callejón de restaurantes de Seúl nevado al atardecer: una tienda de gimbap y fideos con vapor saliendo de los cuencos, una pequeña parrilla, farolillos rojos y peatones con paraguas",
+   "figure_alt": "Gráfico de barras de los precios medios oficiales de Seúl en noviembre de 2026: gimbap 3.923 wones, jajangmyeon 7.808, kimchi-jjigae baekban 8.923, kalguksu 10.115, bibimbap 12.077, naengmyeon 12.692, samgyetang 18.192 y samgyeopsal 200 g 21.509 wones",
+   "figure_caption": "Precios medios oficiales de restaurantes en Seúl para ocho platos básicos, noviembre de 2026 (wones). Ministerio del Interior y Seguridad, Información de Precios Locales vía el portal Chamgagyeok de la Agencia de Consumidores de Corea (price.go.kr), publicado el 21 de diciembre de 2026. El samgyeopsal es la cifra convertida a 200 g.",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "Gimbap",
+      "text": "3.923",
+      "value": 3923,
+      "note": "1 roll"
+     },
+     {
+      "label": "Jajangmyeon",
+      "text": "7.808",
+      "value": 7808,
+      "note": "1 serving"
+     },
+     {
+      "label": "Kimchi-jjigae baekban",
+      "text": "8.923",
+      "value": 8923,
+      "note": "1 serving"
+     },
+     {
+      "label": "Kalguksu",
+      "text": "10.115",
+      "value": 10115,
+      "note": "1 serving"
+     },
+     {
+      "label": "Bibimbap",
+      "text": "12.077",
+      "value": 12077,
+      "note": "1 serving"
+     },
+     {
+      "label": "Naengmyeon",
+      "text": "12.692",
+      "value": 12692,
+      "note": "1 serving"
+     },
+     {
+      "label": "Samgyetang",
+      "text": "18.192",
+      "value": 18192,
+      "note": "1 serving"
+     },
+     {
+      "label": "Samgyeopsal 200 g",
+      "text": "21.509",
+      "value": 21509,
+      "note": "200 g equivalent",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "¿Cuánto cuesta un almuerzo típico en Seúl a finales de 2026?",
+     "Con los promedios oficiales de noviembre de 2026, un plato individual de diario cuesta entre ₩7.808 (jajangmyeon) y ₩8.923 (kimchi-jjigae baekban), hasta ₩10.115 (kalguksu) y ₩12.077 (bibimbap)."
+    ],
+    [
+     "¿Por qué el samgyeopsal muestra dos precios distintos en price.go.kr?",
+     "Cada restaurante sirve entre 100 g y 250 g por ración. price.go.kr publica el promedio tal como se sirve (₩18.231 en octubre de 2026) y el equivalente estandarizado de 200 g (₩21.406 en octubre de 2026; ₩21.509 en noviembre de 2026)."
+    ],
+    [
+     "¿Los precios incluyen impuestos?",
+     "Sí. Los precios de menú en Corea y los promedios oficiales incluyen el IVA del 10%, y no se espera propina."
+    ],
+    [
+     "¿Qué plato subió más en el último año?",
+     "El gimbap subió +6,0% interanual (de ₩3.700 en noviembre de 2025 a ₩3.923 en noviembre de 2026), seguido del bibimbap (+4,3%) y el kimchi-jjigae baekban (+4,0%)."
+    ]
+   ],
+   "sources": [
+    [
+     "Korea Consumer Agency Chamgagyeok — Precios de restaurantes",
+     "https://price.go.kr/tprice/portal/servicepriceinfo/dineoutprice/dineOutPriceList.do"
+    ],
+    [
+     "Chamgagyeok — Precios de restaurantes de Seúl, tabla de octubre de 2026",
+     "https://www.price.go.kr/tprice/portal/servicepriceinfo/dineoutprice/dineOutPriceList.do?searchArea=020100000&searchMonth=10&searchYear=2026"
+    ],
+    [
+     "Maeil Business Newspaper — Los 8 platos de Seúl subieron en noviembre de 2026 (21 dic 2026)",
+     "https://www.mk.co.kr/news/business/12239441"
+    ],
+    [
+     "Ministry of Data and Statistics — Tendencia de precios al consumidor, noviembre de 2026 (2 dic 2026)",
+     "https://www.mods.go.kr/board.es?act=view&bid=213&list_no=448189&mid=a10301040200"
+    ],
+    [
+     "Newsis — Precios de restaurantes de Seúl, octubre de 2026 (19 nov 2026)",
+     "https://www.newsis.com/view/NISX20261119_0003874770"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>Cuánto cuesta comer en Seúl: respuesta breve</h2>\n<p>Los promedios oficiales de <strong>noviembre de 2026</strong> en Seúl sitúan un rollo de <strong>gimbap en ₩3.923</strong>, el <strong>jajangmyeon en ₩7.808</strong>, el <strong>kimchi-jjigae baekban en ₩8.923</strong> y el <strong>kalguksu en ₩10.115</strong>. Los datos los publica cada mes el Ministerio del Interior y Seguridad (MOIS) en su Información de Precios Locales y se reflejan en el portal Chamgagyeok de la Agencia de Consumidores de Corea (<code>price.go.kr</code>).</p>\n<p>Los platos de mayor precio promedian <strong>₩12.077</strong> (bibimbap), <strong>₩12.692</strong> (naengmyeon), <strong>₩18.192</strong> (samgyetang) y <strong>₩21.509</strong> por 200 g de samgyeopsal (panceta a la parrilla). Los ocho platos subieron interanualmente (<strong>+1,1% a +6,0%</strong>), encabezados por el gimbap (+6,0%).</p>\n<p>Tres comidas diarias en restaurantes de barrio suman <strong>₩20.654–₩38.124</strong> sin bebidas ni cafeterías, y solo tres de los ocho siguen por debajo de ₩10.000: gimbap, jajangmyeon y kimchi-jjigae baekban.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>Precios medios oficiales en Seúl: 8 platos básicos (noviembre 2026)</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Precios medios de restaurantes en Seúl para ocho platos básicos, noviembre de 2026 (wones), con la comparación de octubre de 2026 y la variación — MOIS, Información de Precios Locales vía Chamgagyeok, publicado el 21 dic 2026</caption>\n<thead><tr><th scope='col'>Plato (unidad)</th><th scope='col'>Nov 2026</th><th scope='col'>Oct 2026</th><th scope='col'>Interanual vs nov 2025</th><th scope='col'>Acumulado vs ene 2026</th></tr></thead>\n<tbody>\n<tr><td>Gimbap (1 rollo)</td><td>₩3.923</td><td>₩3.923</td><td>+6,0%</td><td>+3,2%</td></tr>\n<tr><td>Jajangmyeon (1 ración)</td><td>₩7.808</td><td>₩7.808</td><td>+2,0%</td><td>+2,0%</td></tr>\n<tr><td>Kimchi-jjigae baekban (1 ración)</td><td>₩8.923</td><td>₩8.846</td><td>+4,0%</td><td>+3,1%</td></tr>\n<tr><td>Kalguksu (1 ración)</td><td>₩10.115</td><td>₩10.038</td><td>+2,7%</td><td>+1,9%</td></tr>\n<tr><td>Bibimbap (1 ración)</td><td>₩12.077</td><td>₩12.077</td><td>+4,3%</td><td>+4,3%</td></tr>\n<tr><td>Naengmyeon (1 ración)</td><td>₩12.692</td><td>₩12.692</td><td>+2,2%</td><td>+1,2%</td></tr>\n<tr><td>Samgyetang (1 ración)</td><td>₩18.192</td><td>₩18.192</td><td>+1,1%</td><td>+0,2%</td></tr>\n<tr><td>Samgyeopsal (equivalente a 200 g)</td><td>₩21.509</td><td>₩21.406</td><td>+3,1%</td><td>+2,2%</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Promedios provisionales de restaurantes de barrio en toda la ciudad (una ración normal; el gimbap, un rollo) publicados por el Ministerio del Interior y Seguridad y reflejados en Chamgagyeok, 21 dic 2026. En octubre de 2026, el samgyeopsal antes de convertirlo a 200 g (normalmente 100–250 g servidos) promedió ₩18.231 en Seúl. La encuesta es provisional y el cambio mensual es pequeño: lee la columna interanual como tendencia.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='daily-budget'>Tres presupuestos diarios reales (3 comidas, sin cafeterías)</h2>\n<p>Usando solo los promedios oficiales de noviembre de 2026:</p>\n<ul>\n<li><strong>Día económico — ₩20.654</strong>: gimbap (₩3.923) + jajangmyeon (₩7.808) + kimchi-jjigae baekban (₩8.923).</li>\n<li><strong>Día medio — ₩31.115</strong>: kimchi-jjigae baekban (₩8.923) + kalguksu (₩10.115) + bibimbap (₩12.077).</li>\n<li><strong>Día con barbacoa — ₩38.124</strong>: gimbap (₩3.923) + naengmyeon (₩12.692) + samgyeopsal 200 g (₩21.509).</li>\n</ul>\n<p>Son solo precios de restaurante. En Corea no se deja propina y el menú ya incluye el 10% de IVA, así que la cifra de la carta es lo que se paga en caja, salvo bebidas, arroz extra o platos adicionales.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='inflation'>Por qué comer fuera se siente más caro que la inflación general</h2>\n<p>El informe de precios al consumidor de noviembre de 2026 del Ministerio de Datos y Estadísticas muestra la inflación general bajando de <strong>2,9%</strong> en septiembre a <strong>2,8%</strong> en octubre y <strong>2,7%</strong> en noviembre. La inflación de restaurantes fue al contrario: <strong>2,5% → 2,9% → 3,0%</strong>, su máximo en 13 meses (desde octubre de 2025).</p>\n<p>Entre octubre y noviembre volvieron a subir tres platos en Seúl: kimchi-jjigae baekban +₩77 (+0,9%), samgyeopsal 200 g +₩103 (+0,5%) y kalguksu +₩77 (+0,8%). Los otros cinco se mantuvieron en el precio de octubre.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='traveler-tips'>Cómo leer estas cifras si viajas a Seúl</h2>\n<ol>\n<li><strong>Las zonas turísticas cobran más.</strong> Chamgagyeok encuesta restaurantes de barrio de toda Seúl, no locales principales de Myeongdong, Gangnam o junto a los palacios.</li>\n<li><strong>Fíjate en el peso del samgyeopsal.</strong> Muchas cartas indican 150 g o 180 g por ración. Compara con la referencia de 200 g (₩21.509) en lugar de suponer que una ración son 200 g.</li>\n<li><strong>Comer solo.</strong> Gimbap, jajangmyeon, kimchi-jjigae baekban, kalguksu, bibimbap, naengmyeon y samgyetang se sirven para una persona; las parrillas de samgyeopsal suelen pedir mínimo dos raciones.</li>\n</ol>\n<p>Estos ocho platos son los que el gobierno sigue cada mes en todas las provincias, así que esta tabla es lo más cercano a una lista pública de precios de restaurantes coreanos corrientes: úsala como base y espera algo más en las calles turísticas más concurridas.</p>\n{{CTA}}\n</section>"
+  },
+  "id": {
+   "short": "8 menu dari ₩3.923 sampai ₩21.509",
+   "kicker": "Blog K-TripKit · Kuliner & kehidupan sehari-hari",
+   "h1": "Biaya makan di Seoul (November 2026): rata-rata resmi 8 menu pokok, dari gimbap ₩3.923 hingga samgyeopsal ₩21.509",
+   "title": "Harga makan di Seoul (Nov 2026): 8 menu dari ₩3.923 sampai ₩21.509",
+   "headline": "Harga restoran Seoul November 2026: gimbap ₩3.923, kimchi-jjigae ₩8.923, samgyeopsal ₩21.509",
+   "lead": "Rata-rata resmi November 2026 di Seoul mencatat 1 gulung gimbap ₩3.923, jajangmyeon ₩7.808, kimchi-jjigae baekban ₩8.923, dan kalguksu ₩10.115; samgyeopsal 200 g ₩21.509. Kedelapan menu naik dibanding tahun lalu (+1,1% sampai +6,0%), dan tiga kali makan sehari berkisar ₩20.654–₩38.124 di luar minuman dan kafe.",
+   "description": "Rata-rata harga resmi restoran Seoul November 2026 untuk 8 menu Korea, dari gimbap ₩3.923 hingga samgyeopsal ₩21.509, plus tiga anggaran makan harian.",
+   "summary": [
+    "Rata-rata resmi November 2026 di Seoul: gimbap ₩3.923 (1 gulung), jajangmyeon ₩7.808, kimchi-jjigae baekban ₩8.923, dan kalguksu ₩10.115 per porsi.",
+    "Menu lebih mahal: bibimbap ₩12.077, naengmyeon ₩12.692, samgyetang ₩18.192, dan samgyeopsal ₩21.509 untuk 200 g.",
+    "Kedelapan menu naik dibanding tahun lalu (+1,1% sampai +6,0%; gimbap tertinggi); tiga kali makan sehari ₩20.654–₩38.124 di luar minuman dan kafe."
+   ],
+   "keywords": [
+    "harga makan seoul",
+    "budget makan korea",
+    "harga gimbap korea",
+    "harga samgyeopsal seoul",
+    "biaya makan di korea",
+    "chamgagyeok"
+   ],
+   "cover_alt": "Lukisan cat air musim dingin suasana gang restoran lingkungan Seoul saat bersalju menjelang senja: kedai gimbap dan mi dengan uap dari mangkuk, meja panggangan kecil, lampion merah, dan pejalan kaki berpayung",
+   "figure_alt": "Diagram batang rata-rata harga resmi restoran Seoul November 2026: gimbap ₩3.923, jajangmyeon ₩7.808, kimchi-jjigae baekban ₩8.923, kalguksu ₩10.115, bibimbap ₩12.077, naengmyeon ₩12.692, samgyetang ₩18.192, dan samgyeopsal 200 g ₩21.509",
+   "figure_caption": "Rata-rata harga resmi restoran Seoul untuk delapan menu pokok, November 2026 (won). Kementerian Dalam Negeri dan Keselamatan (MOIS) melalui portal Chamgagyeok Badan Konsumen Korea (price.go.kr), dirilis 21 Desember 2026. Samgyeopsal memakai angka konversi 200 g.",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "Gimbap",
+      "text": "3.923",
+      "value": 3923,
+      "note": "1 roll"
+     },
+     {
+      "label": "Jajangmyeon",
+      "text": "7.808",
+      "value": 7808,
+      "note": "1 serving"
+     },
+     {
+      "label": "Kimchi-jjigae baekban",
+      "text": "8.923",
+      "value": 8923,
+      "note": "1 serving"
+     },
+     {
+      "label": "Kalguksu",
+      "text": "10.115",
+      "value": 10115,
+      "note": "1 serving"
+     },
+     {
+      "label": "Bibimbap",
+      "text": "12.077",
+      "value": 12077,
+      "note": "1 serving"
+     },
+     {
+      "label": "Naengmyeon",
+      "text": "12.692",
+      "value": 12692,
+      "note": "1 serving"
+     },
+     {
+      "label": "Samgyetang",
+      "text": "18.192",
+      "value": 18192,
+      "note": "1 serving"
+     },
+     {
+      "label": "Samgyeopsal 200 g",
+      "text": "21.509",
+      "value": 21509,
+      "note": "200 g equivalent",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "Berapa biaya makan siang biasa di Seoul akhir 2026?",
+     "Berdasarkan rata-rata resmi November 2026, makan siang satu porsi sehari-hari berkisar dari ₩7.808 (jajangmyeon) dan ₩8.923 (kimchi-jjigae baekban) sampai ₩10.115 (kalguksu) dan ₩12.077 (bibimbap)."
+    ],
+    [
+     "Mengapa samgyeopsal punya dua harga berbeda di price.go.kr?",
+     "Setiap restoran menyajikan 100 g sampai 250 g per porsi. price.go.kr menampilkan rata-rata sebelum konversi (₩18.231 pada Oktober 2026) dan nilai standar 200 g (₩21.406 Oktober 2026; ₩21.509 November 2026) untuk perbandingan yang adil."
+    ],
+    [
+     "Apakah harga sudah termasuk pajak?",
+     "Ya. Harga menu di Korea dan rata-rata survei resmi sudah termasuk PPN 10% dan tidak ada kewajiban tip."
+    ],
+    [
+     "Menu mana yang naiknya paling tinggi setahun terakhir?",
+     "Gimbap naik +6,0% dibanding tahun lalu (dari ₩3.700 November 2025 ke ₩3.923 November 2026), disusul bibimbap (+4,3%) dan kimchi-jjigae baekban (+4,0%)."
+    ]
+   ],
+   "sources": [
+    [
+     "Korea Consumer Agency Chamgagyeok — Harga makan di luar",
+     "https://price.go.kr/tprice/portal/servicepriceinfo/dineoutprice/dineOutPriceList.do"
+    ],
+    [
+     "Chamgagyeok — Harga makan di luar Seoul, tabel Oktober 2026",
+     "https://www.price.go.kr/tprice/portal/servicepriceinfo/dineoutprice/dineOutPriceList.do?searchArea=020100000&searchMonth=10&searchYear=2026"
+    ],
+    [
+     "Maeil Business Newspaper — 8 menu Seoul semua naik pada November 2026 (21 Des 2026)",
+     "https://www.mk.co.kr/news/business/12239441"
+    ],
+    [
+     "Ministry of Data and Statistics — Tren Harga Konsumen, November 2026 (2 Des 2026)",
+     "https://www.mods.go.kr/board.es?act=view&bid=213&list_no=448189&mid=a10301040200"
+    ],
+    [
+     "Newsis — Harga makan di luar Seoul, Oktober 2026 (19 Nov 2026)",
+     "https://www.newsis.com/view/NISX20261119_0003874770"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>Biaya makan di Seoul: jawaban singkat</h2>\n<p>Rata-rata resmi restoran Seoul <strong>November 2026</strong> mencatat satu gulung <strong>gimbap ₩3.923</strong>, <strong>jajangmyeon ₩7.808</strong>, <strong>kimchi-jjigae baekban ₩8.923</strong>, dan <strong>kalguksu ₩10.115</strong>. Angka ini diterbitkan setiap bulan oleh Kementerian Dalam Negeri dan Keselamatan (MOIS) melalui Informasi Harga Daerah dan ditampilkan di portal Chamgagyeok Badan Konsumen Korea (<code>price.go.kr</code>).</p>\n<p>Menu yang lebih mahal berada di rata-rata <strong>₩12.077</strong> (bibimbap), <strong>₩12.692</strong> (naengmyeon), <strong>₩18.192</strong> (samgyetang), dan <strong>₩21.509</strong> untuk 200 g samgyeopsal. Kedelapan menu naik dibanding tahun lalu (<strong>+1,1% sampai +6,0%</strong>), tertinggi gimbap (+6,0%).</p>\n<p>Tiga kali makan di restoran biasa sehari berkisar <strong>₩20.654–₩38.124</strong> di luar minuman dan kafe, dan hanya tiga dari delapan menu yang masih di bawah ₩10.000: gimbap, jajangmyeon, dan kimchi-jjigae baekban.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>Rata-rata harga resmi Seoul: 8 menu pokok (November 2026)</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Rata-rata harga restoran Seoul untuk delapan menu pokok, November 2026 (won), dengan perbandingan Oktober 2026 dan perubahan — MOIS melalui Chamgagyeok, dirilis 21 Des 2026</caption>\n<thead><tr><th scope='col'>Menu (satuan porsi)</th><th scope='col'>Nov 2026</th><th scope='col'>Okt 2026</th><th scope='col'>YoY vs Nov 2025</th><th scope='col'>YTD vs Jan 2026</th></tr></thead>\n<tbody>\n<tr><td>Gimbap (1 gulung)</td><td>₩3.923</td><td>₩3.923</td><td>+6,0%</td><td>+3,2%</td></tr>\n<tr><td>Jajangmyeon (1 porsi)</td><td>₩7.808</td><td>₩7.808</td><td>+2,0%</td><td>+2,0%</td></tr>\n<tr><td>Kimchi-jjigae baekban (1 porsi)</td><td>₩8.923</td><td>₩8.846</td><td>+4,0%</td><td>+3,1%</td></tr>\n<tr><td>Kalguksu (1 porsi)</td><td>₩10.115</td><td>₩10.038</td><td>+2,7%</td><td>+1,9%</td></tr>\n<tr><td>Bibimbap (1 porsi)</td><td>₩12.077</td><td>₩12.077</td><td>+4,3%</td><td>+4,3%</td></tr>\n<tr><td>Naengmyeon (1 porsi)</td><td>₩12.692</td><td>₩12.692</td><td>+2,2%</td><td>+1,2%</td></tr>\n<tr><td>Samgyetang (1 porsi)</td><td>₩18.192</td><td>₩18.192</td><td>+1,1%</td><td>+0,2%</td></tr>\n<tr><td>Samgyeopsal (setara 200 g)</td><td>₩21.509</td><td>₩21.406</td><td>+3,1%</td><td>+2,2%</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Rata-rata sementara restoran lingkungan di seluruh kota (satu porsi biasa; gimbap satu gulung) yang diterbitkan Kementerian Dalam Negeri dan Keselamatan dan ditampilkan di Chamgagyeok, 21 Des 2026. Pada Oktober 2026, samgyeopsal sebelum dikonversi ke 200 g (biasanya 100–250 g per saji) rata-rata ₩18.231 di Seoul. Survei bersifat sementara dan perubahan bulanan kecil — bacalah kolom tahunan sebagai tren.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='daily-budget'>Tiga anggaran makan harian (3 kali makan, tanpa kafe)</h2>\n<p>Memakai hanya angka resmi November 2026 di atas:</p>\n<ul>\n<li><strong>Hari hemat — ₩20.654</strong>: gimbap (₩3.923) + jajangmyeon (₩7.808) + kimchi-jjigae baekban (₩8.923).</li>\n<li><strong>Hari menengah — ₩31.115</strong>: kimchi-jjigae baekban (₩8.923) + kalguksu (₩10.115) + bibimbap (₩12.077).</li>\n<li><strong>Hari makan BBQ — ₩38.124</strong>: gimbap (₩3.923) + naengmyeon (₩12.692) + samgyeopsal 200 g (₩21.509).</li>\n</ul>\n<p>Ini hanya harga restoran. Di Korea tidak ada budaya tip dan harga menu sudah termasuk PPN 10%, sehingga angka di menu adalah yang dibayar di kasir, kecuali ada minuman, tambahan nasi, atau lauk ekstra.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='inflation'>Kenapa harga makan di luar terasa naik lebih cepat</h2>\n<p>Laporan harga konsumen November 2026 dari Ministry of Data and Statistics menunjukkan inflasi umum melambat dari <strong>2,9%</strong> pada September ke <strong>2,8%</strong> pada Oktober dan <strong>2,7%</strong> pada November. Inflasi makan di luar justru naik: <strong>2,5% → 2,9% → 3,0%</strong>, tertinggi dalam 13 bulan sejak Oktober 2025.</p>\n<p>Antara Oktober dan November, tiga menu di Seoul kembali naik: kimchi-jjigae baekban +₩77 (+0,9%), samgyeopsal 200 g +₩103 (+0,5%), dan kalguksu +₩77 (+0,8%). Lima menu lain tetap di harga Oktober.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='traveler-tips'>Cara membaca rata-rata ini untuk wisatawan</h2>\n<ol>\n<li><strong>Kawasan wisata lebih mahal.</strong> Survei Chamgagyeok mengambil restoran lingkungan sehari-hari di seluruh Seoul, bukan gerai utama di Myeongdong, Gangnam, atau sekitar istana.</li>\n<li><strong>Cek berat samgyeopsal.</strong> Banyak menu menulis 150 g atau 180 g per porsi. Bandingkan dengan patokan 200 g (₩21.509), jangan menganggap satu porsi sama dengan 200 g.</li>\n<li><strong>Makan sendiri.</strong> Gimbap, jajangmyeon, kimchi-jjigae baekban, kalguksu, bibimbap, naengmyeon, dan samgyetang cocok untuk satu orang; restoran samgyeopsal sering menetapkan minimum dua porsi.</li>\n</ol>\n<p>Delapan menu ini adalah yang dipantau pemerintah setiap bulan di setiap provinsi, jadi tabel ini adalah daftar harga publik terdekat untuk restoran Korea biasa — pakai sebagai acuan, lalu siapkan sedikit lebih di jalan wisata yang ramai.</p>\n{{CTA}}\n</section>"
+  },
+  "ja": {
+   "short": "8品、3,923〜21,509ウォン",
+   "kicker": "K-TripKit ブログ · グルメ・暮らし",
+   "h1": "ソウルの食費相場（2026年11月公式）：定番8品の平均価格、キンパ3,923ウォン〜サムギョプサル21,509ウォン",
+   "title": "ソウルの外食相場（2026年11月）：定番8品、キンパ3,923〜サムギョプサル21,509ウォン",
+   "headline": "2026年11月のソウル外食相場：キンパ3,923ウォン、キムチチゲ定食8,923ウォン、サムギョプサル21,509ウォン",
+   "lead": "2026年11月のソウル公式平均価格は、キンパ1本3,923ウォン、ジャージャー麺7,808ウォン、キムチチゲ定食8,923ウォン、カルグクス10,115ウォン。サムギョプサル200g換算は21,509ウォンです。8品すべてが前年同月比+1.1%〜+6.0%上昇し、飲み物・カフェを除く1日3食は20,654〜38,124ウォンです。",
+   "description": "2026年11月のソウル定番外食8品の公式平均価格（キンパ3,923ウォン〜サムギョプサル21,509ウォン）と、1日の食費モデル3例。",
+   "summary": [
+    "2026年11月のソウル公式平均価格：キンパ1本3,923ウォン、ジャージャー麺7,808ウォン、キムチチゲ定食8,923ウォン、カルグクス10,115ウォン（各1人前）。",
+    "高めの定番はビビンバ12,077ウォン、冷麺12,692ウォン、参鶏湯18,192ウォン、サムギョプサル200g換算21,509ウォン。",
+    "8品すべて前年同月比で上昇（+1.1%〜+6.0%、キンパが最大）。飲み物・カフェを除く1日3食は20,654〜38,124ウォン。"
+   ],
+   "keywords": [
+    "ソウル 外食 相場",
+    "韓国 食費 2026",
+    "キンパ 価格 ソウル",
+    "サムギョプサル 値段",
+    "韓国 物価 外食",
+    "チャムガギョク"
+   ],
+   "cover_alt": "雪の降るソウルの路地の夕暮れを描いた温かい水彩画：湯気の立つキンパと麺の店、小さな焼肉の台、赤い提灯、傘を差して歩く人々",
+   "figure_alt": "2026年11月のソウル外食8品の公式平均価格の棒グラフ：キンパ3,923ウォン、ジャージャー麺7,808ウォン、キムチチゲ定食8,923ウォン、カルグクス10,115ウォン、ビビンバ12,077ウォン、冷麺12,692ウォン、参鶏湯18,192ウォン、サムギョプサル200g 21,509ウォン",
+   "figure_caption": "2026年11月のソウル外食8品の公式平均価格（ウォン）。行政安全部の地方物価情報公開（韓国消費者院チャムガギョク price.go.kr 掲載）、2026年12月21日発表。サムギョプサルは200g換算値です。",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "キンパ",
+      "text": "3,923",
+      "value": 3923,
+      "note": "1本"
+     },
+     {
+      "label": "ジャージャー麺",
+      "text": "7,808",
+      "value": 7808,
+      "note": "1人前"
+     },
+     {
+      "label": "キムチチゲ定食",
+      "text": "8,923",
+      "value": 8923,
+      "note": "1人前"
+     },
+     {
+      "label": "カルグクス",
+      "text": "10,115",
+      "value": 10115,
+      "note": "1人前"
+     },
+     {
+      "label": "ビビンバ",
+      "text": "12,077",
+      "value": 12077,
+      "note": "1人前"
+     },
+     {
+      "label": "冷麺",
+      "text": "12,692",
+      "value": 12692,
+      "note": "1人前"
+     },
+     {
+      "label": "参鶏湯",
+      "text": "18,192",
+      "value": 18192,
+      "note": "1人前"
+     },
+     {
+      "label": "サムギョプサル200g",
+      "text": "21,509",
+      "value": 21509,
+      "note": "200g換算",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "2026年末のソウルでランチ1食はいくらですか？",
+     "2026年11月の公式平均では、日常的な1人前の昼食はジャージャー麺7,808ウォン、キムチチゲ定食8,923ウォンから、カルグクス10,115ウォン、ビビンバ12,077ウォンまでです。"
+    ],
+    [
+     "なぜ price.go.kr ではサムギョプサルに2種類の価格があるのですか？",
+     "店ごとの1人前の重さが100〜250gと異なるためです。price.go.kr は「換算前」（2026年10月平均18,231ウォン）と統一した200g換算値（2026年10月21,406ウォン・11月21,509ウォン）を併記しています。"
+    ],
+    [
+     "表示価格に税金は含まれていますか？",
+     "はい。韓国のメニュー価格と公式調査の平均値は10%の付加価値税（VAT）込みの店頭価格で、チップは不要です。"
+    ],
+    [
+     "過去1年で最も値上がりしたメニューは？",
+     "キンパが前年同月比+6.0%（2025年11月3,700ウォン→2026年11月3,923ウォン）で最大、次いでビビンバ（+4.3%）、キムチチゲ定食（+4.0%）です。"
+    ]
+   ],
+   "sources": [
+    [
+     "Korea Consumer Agency Chamgagyeok — 外食費",
+     "https://price.go.kr/tprice/portal/servicepriceinfo/dineoutprice/dineOutPriceList.do"
+    ],
+    [
+     "Chamgagyeok — ソウル外食費、2026年10月の表",
+     "https://www.price.go.kr/tprice/portal/servicepriceinfo/dineoutprice/dineOutPriceList.do?searchArea=020100000&searchMonth=10&searchYear=2026"
+    ],
+    [
+     "Maeil Business Newspaper — ソウル外食8品が11月もすべて上昇（2026年12月21日）",
+     "https://www.mk.co.kr/news/business/12239441"
+    ],
+    [
+     "Ministry of Data and Statistics — 2026年11月消費者物価動向（2026年12月2日）",
+     "https://www.mods.go.kr/board.es?act=view&bid=213&list_no=448189&mid=a10301040200"
+    ],
+    [
+     "Newsis — ソウル外食費、2026年10月（2026年11月19日）",
+     "https://www.newsis.com/view/NISX20261119_0003874770"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>ソウルの食費相場：まず3行で</h2>\n<p><strong>2026年11月</strong>のソウル公式平均価格は、<strong>キンパ1本3,923ウォン</strong>、<strong>ジャージャー麺7,808ウォン</strong>、<strong>キムチチゲ定食8,923ウォン</strong>、<strong>カルグクス10,115ウォン</strong>です。行政安全部（MOIS）の地方物価情報公開が毎月発表し、韓国消費者院のチャムガギョク（<code>price.go.kr</code>）に掲載されています。</p>\n<p>価格帯の高い定番は<strong>ビビンバ12,077ウォン</strong>、<strong>冷麺12,692ウォン</strong>、<strong>参鶏湯18,192ウォン</strong>、<strong>サムギョプサル（200g換算）21,509ウォン</strong>。8品すべてが前年同月比で上昇し（<strong>+1.1%〜+6.0%</strong>）、キンパ（+6.0%）が最も大きく値上がりしました。</p>\n<p>町食堂で1日3食食べると<strong>20,654〜38,124ウォン</strong>（飲み物・カフェ別）。8品のうち1万ウォン未満で収まるのは、キンパ・ジャージャー麺・キムチチゲ定食の3品だけです。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>ソウル定番外食8品目の公式平均価格（2026年11月）</h2>\n<div class='table-wrap'><table class='data'>\n<caption>ソウル外食8品の平均価格（2026年11月、ウォン）。2026年10月との比較と前年比・年初比 — 行政安全部 地方物価情報公開（チャムガギョク掲載）、2026年12月21日発表</caption>\n<thead><tr><th scope='col'>メニュー（基準単位）</th><th scope='col'>2026年11月</th><th scope='col'>2026年10月</th><th scope='col'>前年同月比（vs 2025年11月）</th><th scope='col'>年初比（vs 2026年1月）</th></tr></thead>\n<tbody>\n<tr><td>キンパ（1本）</td><td>₩3,923</td><td>₩3,923</td><td>+6.0%</td><td>+3.2%</td></tr>\n<tr><td>ジャージャー麺（1人前）</td><td>₩7,808</td><td>₩7,808</td><td>+2.0%</td><td>+2.0%</td></tr>\n<tr><td>キムチチゲ定食（1人前）</td><td>₩8,923</td><td>₩8,846</td><td>+4.0%</td><td>+3.1%</td></tr>\n<tr><td>カルグクス（1人前）</td><td>₩10,115</td><td>₩10,038</td><td>+2.7%</td><td>+1.9%</td></tr>\n<tr><td>ビビンバ（1人前）</td><td>₩12,077</td><td>₩12,077</td><td>+4.3%</td><td>+4.3%</td></tr>\n<tr><td>冷麺（1人前）</td><td>₩12,692</td><td>₩12,692</td><td>+2.2%</td><td>+1.2%</td></tr>\n<tr><td>参鶏湯（1人前）</td><td>₩18,192</td><td>₩18,192</td><td>+1.1%</td><td>+0.2%</td></tr>\n<tr><td>サムギョプサル（200g換算）</td><td>₩21,509</td><td>₩21,406</td><td>+3.1%</td><td>+2.2%</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>市内の一般的な飲食店の暫定平均値（1人前通常、キンパは1本）。行政安全部の地方物価情報公開にもとづきチャムガギョクに掲載、2026年12月21日発表。2026年10月のサムギョプサル「換算前（100〜250g程度）」のソウル平均は₩18,231でした。暫定値で月々の変動は小さいため、前年同月比の列を傾向として読んでください。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='daily-budget'>1日3食の食費モデル（カフェ・飲み物別）</h2>\n<p>2026年11月の公式平均のみで試算：</p>\n<ul>\n<li><strong>節約デー — ₩20,654</strong>：キンパ（₩3,923）＋ジャージャー麺（₩7,808）＋キムチチゲ定食（₩8,923）</li>\n<li><strong>標準デー — ₩31,115</strong>：キムチチゲ定食（₩8,923）＋カルグクス（₩10,115）＋ビビンバ（₩12,077）</li>\n<li><strong>焼肉デー — ₩38,124</strong>：キンパ（₩3,923）＋冷麺（₩12,692）＋サムギョプサル200g（₩21,509）</li>\n</ul>\n<p>いずれも飲食店の料理代のみです。韓国にチップ文化はなく、メニュー表示価格に10%の付加価値税（VAT）が含まれているので、表示価格がそのままレジで払う金額です（飲み物・ご飯のおかわり・追加注文は別）。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='inflation'>全体インフレより外食が高く感じる理由</h2>\n<p>国家データ処の2026年11月消費者物価動向によると、全体の物価上昇率は9月<strong>2.9%</strong>→10月<strong>2.8%</strong>→11月<strong>2.7%</strong>と鈍化しました。一方、<strong>外食物価は2.5%→2.9%→3.0%</strong>と上昇し、13か月ぶり（2025年10月以来）の高水準になりました。</p>\n<p>10月から11月にかけて、ソウルではキムチチゲ定食（+₩77、+0.9%）、サムギョプサル200g（+₩103、+0.5%）、カルグクス（+₩77、+0.8%）の3品が再び上がり、残り5品は10月の価格のままでした。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='traveler-tips'>旅行者が平均値を読むときのポイント</h2>\n<ol>\n<li><strong>観光地価格は高め。</strong>調査対象はソウル市内の一般の町食堂が中心で、明洞・江南・王宮周辺の観光店は平均より高いことがあります。</li>\n<li><strong>サムギョプサルのグラム数に注意。</strong>1人前が150gや180gの店も多いため、1人前＝200gと決めつけず<strong>200g換算（₩21,509）</strong>を基準に比べましょう。</li>\n<li><strong>ひとり飯ルール。</strong>キンパ・ジャージャー麺・キムチチゲ定食・カルグクス・ビビンバ・冷麺・参鶏湯は1人前の定番。サムギョプサル店は2人前からの注文が一般的です。</li>\n</ol>\n<p>この8品は政府が毎月すべての道・市で調べている品目なので、韓国の普通の飲食店の公開価格表として最も近い目安です。基準として使い、人の多い観光通りでは少し上乗せして考えてください。</p>\n{{CTA}}\n</section>"
+  },
+  "zh-tw": {
+   "short": "8道菜，₩3,923 到 ₩21,509",
+   "kicker": "K-TripKit 部落格 · 美食與生活",
+   "h1": "首爾餐費行情（2026年11月官方）：8大國民美食均價，紫菜包飯₩3,923到五花肉₩21,509",
+   "title": "首爾餐費行情（2026年11月）：8大美食均價，紫菜包飯₩3,923到五花肉₩21,509",
+   "headline": "2026年11月首爾外食均價：紫菜包飯₩3,923、泡菜鍋套餐₩8,923、五花肉₩21,509",
+   "lead": "2026年11月首爾官方平均價：紫菜包飯1條₩3,923、炸醬麵₩7,808、泡菜鍋套餐₩8,923、刀削麵₩10,115；五花肉200g換算₩21,509。8項全數年增（+1.1%～+6.0%），不含飲料與咖啡廳，一日三餐約₩20,654–₩38,124。",
+   "description": "依韓國行政安全部與 Chamgagyeok 官方數據，整理2026年11月首爾8大外食平均價格（₩3,923～₩21,509）與3種一日餐費預算。",
+   "summary": [
+    "2026年11月首爾官方平均價：紫菜包飯1條₩3,923、炸醬麵₩7,808、泡菜鍋套餐₩8,923、刀削麵₩10,115（各1人份）。",
+    "中高價位：拌飯₩12,077、冷麵₩12,692、蔘雞湯₩18,192、五花肉200g換算₩21,509。",
+    "8項全數年增（+1.1%～+6.0%，紫菜包飯漲最多）；不含飲料與咖啡廳，一日三餐₩20,654–₩38,124。"
+   ],
+   "keywords": [
+    "首爾餐費",
+    "韓國外食價格 2026",
+    "首爾紫菜包飯價格",
+    "五花肉價格 首爾",
+    "韓國旅遊預算",
+    "Chamgagyeok"
+   ],
+   "cover_alt": "雪夜首爾巷弄餐館的溫暖水彩畫：冒著熱氣的紫菜包飯與麵店、小小的烤肉桌、紅燈籠、撐傘的行人",
+   "figure_alt": "2026年11月首爾外食8大品項官方均價長條圖：紫菜包飯₩3,923、炸醬麵₩7,808、泡菜鍋套餐₩8,923、刀削麵₩10,115、拌飯₩12,077、冷麵₩12,692、蔘雞湯₩18,192、五花肉200g ₩21,509",
+   "figure_caption": "2026年11月首爾8大外食官方平均價格（韓元）。行政安全部地方物價資訊公開（韓國消費者院 Chamgagyeok price.go.kr 同步），2026年12月21日公布。五花肉為200g換算值。",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "紫菜包飯",
+      "text": "3,923",
+      "value": 3923,
+      "note": "1條"
+     },
+     {
+      "label": "炸醬麵",
+      "text": "7,808",
+      "value": 7808,
+      "note": "1人份"
+     },
+     {
+      "label": "泡菜鍋套餐",
+      "text": "8,923",
+      "value": 8923,
+      "note": "1人份"
+     },
+     {
+      "label": "刀削麵",
+      "text": "10,115",
+      "value": 10115,
+      "note": "1人份"
+     },
+     {
+      "label": "拌飯",
+      "text": "12,077",
+      "value": 12077,
+      "note": "1人份"
+     },
+     {
+      "label": "冷麵",
+      "text": "12,692",
+      "value": 12692,
+      "note": "1人份"
+     },
+     {
+      "label": "蔘雞湯",
+      "text": "18,192",
+      "value": 18192,
+      "note": "1人份"
+     },
+     {
+      "label": "五花肉 200g",
+      "text": "21,509",
+      "value": 21509,
+      "note": "200g 換算",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "2026年底在首爾吃一頓午餐大約多少錢？",
+     "依2026年11月官方均價，日常單人主餐約在₩7,808（炸醬麵）、₩8,923（泡菜鍋套餐）到₩10,115（刀削麵）、₩12,077（拌飯）之間。"
+    ],
+    [
+     "為什麼 price.go.kr 的五花肉有兩個價格？",
+     "各店1人份重量不同（100～250g），因此同時公布「換算前」（2026年10月平均₩18,231）與統一200g換算價（2026年10月₩21,406、11月₩21,509）。"
+    ],
+    [
+     "價格有含稅嗎？需要給小費嗎？",
+     "有。韓國菜單標價與官方調查均價皆已內含10% VAT，在韓國不需要給小費。"
+    ],
+    [
+     "過去一年哪一道漲最多？",
+     "紫菜包飯年增+6.0%（2025年11月₩3,700→2026年11月₩3,923）居首，其次為拌飯（+4.3%）與泡菜鍋套餐（+4.0%）。"
+    ]
+   ],
+   "sources": [
+    [
+     "Korea Consumer Agency Chamgagyeok — 外食價格",
+     "https://price.go.kr/tprice/portal/servicepriceinfo/dineoutprice/dineOutPriceList.do"
+    ],
+    [
+     "Chamgagyeok — 首爾外食價格，2026年10月表",
+     "https://www.price.go.kr/tprice/portal/servicepriceinfo/dineoutprice/dineOutPriceList.do?searchArea=020100000&searchMonth=10&searchYear=2026"
+    ],
+    [
+     "Maeil Business Newspaper — 首爾8大外食11月全部上漲（2026年12月21日）",
+     "https://www.mk.co.kr/news/business/12239441"
+    ],
+    [
+     "Ministry of Data and Statistics — 2026年11月消費者物價動向（2026年12月2日）",
+     "https://www.mods.go.kr/board.es?act=view&bid=213&list_no=448189&mid=a10301040200"
+    ],
+    [
+     "Newsis — 首爾外食價格，2026年10月（2026年11月19日）",
+     "https://www.newsis.com/view/NISX20261119_0003874770"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>首爾餐費行情：先看結論</h2>\n<p><strong>2026年11月</strong>首爾官方平均價：<strong>紫菜包飯1條₩3,923</strong>、<strong>炸醬麵₩7,808</strong>、<strong>泡菜鍋套餐₩8,923</strong>、<strong>刀削麵₩10,115</strong>。數據由行政安全部（MOIS）地方物價資訊公開每月發布，並同步於韓國消費者院 Chamgagyeok（<code>price.go.kr</code>）。</p>\n<p>中高價位的定番為<strong>拌飯₩12,077</strong>、<strong>冷麵₩12,692</strong>、<strong>蔘雞湯₩18,192</strong>、<strong>五花肉（200g換算）₩21,509</strong>。8項全數較去年同月上漲（<strong>+1.1%～+6.0%</strong>），以紫菜包飯（+6.0%）漲幅最大。</p>\n<p>在一般社區餐廳吃一日三餐約<strong>₩20,654–₩38,124</strong>（不含飲料與咖啡廳），8項中只有3項仍在₩10,000以下：紫菜包飯、炸醬麵、泡菜鍋套餐。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>首爾8大代表外食官方平均價格（2026年11月）</h2>\n<div class='table-wrap'><table class='data'>\n<caption>首爾外食8品項平均價格（2026年11月，韓元），含2026年10月比較與漲幅 — 行政安全部地方物價資訊公開（Chamgagyeok 同步），2026年12月21日公布</caption>\n<thead><tr><th scope='col'>餐點（單位）</th><th scope='col'>2026年11月</th><th scope='col'>2026年10月</th><th scope='col'>年增率（vs 2025年11月）</th><th scope='col'>年初比（vs 2026年1月）</th></tr></thead>\n<tbody>\n<tr><td>紫菜包飯（1條）</td><td>₩3,923</td><td>₩3,923</td><td>+6.0%</td><td>+3.2%</td></tr>\n<tr><td>炸醬麵（1人份）</td><td>₩7,808</td><td>₩7,808</td><td>+2.0%</td><td>+2.0%</td></tr>\n<tr><td>泡菜鍋套餐（1人份）</td><td>₩8,923</td><td>₩8,846</td><td>+4.0%</td><td>+3.1%</td></tr>\n<tr><td>刀削麵（1人份）</td><td>₩10,115</td><td>₩10,038</td><td>+2.7%</td><td>+1.9%</td></tr>\n<tr><td>拌飯（1人份）</td><td>₩12,077</td><td>₩12,077</td><td>+4.3%</td><td>+4.3%</td></tr>\n<tr><td>冷麵（1人份）</td><td>₩12,692</td><td>₩12,692</td><td>+2.2%</td><td>+1.2%</td></tr>\n<tr><td>蔘雞湯（1人份）</td><td>₩18,192</td><td>₩18,192</td><td>+1.1%</td><td>+0.2%</td></tr>\n<tr><td>五花肉（200g 換算）</td><td>₩21,509</td><td>₩21,406</td><td>+3.1%</td><td>+2.2%</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>首爾全市一般餐廳之暫定平均值（1人份普通；紫菜包飯1條），由行政安全部地方物價資訊公開發布、Chamgagyeok 同步，2026年12月21日公布。2026年10月五花肉「換算前（約100～250g）」首爾平均為₩18,231。調查為暫定值且月變動小，請以年增率一欄觀察趨勢。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='daily-budget'>三種一日三餐預算試算（不含咖啡與飲料）</h2>\n<p>僅使用2026年11月官方均價計算：</p>\n<ul>\n<li><strong>省錢日 — ₩20,654</strong>：紫菜包飯（₩3,923）＋炸醬麵（₩7,808）＋泡菜鍋套餐（₩8,923）。</li>\n<li><strong>日常日 — ₩31,115</strong>：泡菜鍋套餐（₩8,923）＋刀削麵（₩10,115）＋拌飯（₩12,077）。</li>\n<li><strong>烤肉日 — ₩38,124</strong>：紫菜包飯（₩3,923）＋冷麵（₩12,692）＋五花肉200g（₩21,509）。</li>\n</ul>\n<p>以上僅為餐廳餐點費用。韓國無小費文化，菜單標價已內含10%附加價值稅（VAT），標價即為櫃台實付金額（飲料、加飯或加點另計）。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='inflation'>為什麼外食比整體通膨更有感？</h2>\n<p>依據韓國國家數據處（Ministry of Data and Statistics）2026年11月消費者物價動向，整體物價年增率從9月<strong>2.9%</strong>降至10月<strong>2.8%</strong>、11月<strong>2.7%</strong>；但<strong>外食物價從2.5%升至2.9%、3.0%</strong>，創13個月來（2025年10月以來）新高。</p>\n<p>首爾10月到11月間有3項再次上漲：泡菜鍋套餐＋₩77（+0.9%）、五花肉200g＋₩103（+0.5%）、刀削麵＋₩77（+0.8%）。其餘5項維持10月價格。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='traveler-tips'>旅客參考均價的3個重點</h2>\n<ol>\n<li><strong>觀光區價格偏高。</strong>官方調查以首爾一般社區餐廳為主，明洞、江南或宮殿周邊的觀光店可能高於平均。</li>\n<li><strong>注意烤肉克數。</strong>菜單常以150g或180g計價，請以200g換算價（₩21,509）作為比較基準，不要以為一份就是200g。</li>\n<li><strong>獨旅點餐限制。</strong>紫菜包飯、炸醬麵、泡菜鍋套餐、刀削麵、拌飯、冷麵、蔘雞湯都是單人份；五花肉烤肉店常要求2人份起點。</li>\n</ol>\n<p>這8項是政府每月在全國各道市調查的品項，因此這張表是韓國一般餐廳最接近公開價目表的基準——先以它為底，在熱鬧的觀光街上再預留一點上浮空間。</p>\n{{CTA}}\n</section>"
+  },
+  "zh-cn": {
+   "short": "8道菜，₩3,923 到 ₩21,509",
+   "kicker": "K-TripKit 博客 · 美食与生活",
+   "h1": "首尔餐费行情（2026年11月官方）：8大国民美食均价，紫菜包饭₩3,923到五花肉₩21,509",
+   "title": "首尔餐费行情（2026年11月）：8大美食均价，紫菜包饭₩3,923到五花肉₩21,509",
+   "headline": "2026年11月首尔外食均价：紫菜包饭₩3,923、泡菜汤套餐₩8,923、五花肉₩21,509",
+   "lead": "2026年11月首尔官方平均价：紫菜包饭1条₩3,923、炸酱面₩7,808、泡菜汤套餐₩8,923、刀削面₩10,115；五花肉200g折算₩21,509。8项全部同比上涨（+1.1%～+6.0%），不含饮料与咖啡，一日三餐约₩20,654–₩38,124。",
+   "description": "依据韩国行政安全部与 Chamgagyeok 官方数据，整理2026年11月首尔8大外食平均价格（₩3,923～₩21,509）与3档一日餐费预算。",
+   "summary": [
+    "2026年11月首尔官方平均价：紫菜包饭1条₩3,923、炸酱面₩7,808、泡菜汤套餐₩8,923、刀削面₩10,115（各1人份）。",
+    "中高价位：拌饭₩12,077、冷面₩12,692、参鸡汤₩18,192、五花肉200g折算₩21,509。",
+    "8项全部同比上涨（+1.1%～+6.0%，紫菜包饭涨幅最高）；不含饮料与咖啡，一日三餐₩20,654–₩38,124。"
+   ],
+   "keywords": [
+    "首尔餐费",
+    "韩国外食价格 2026",
+    "首尔紫菜包饭价格",
+    "五花肉价格 首尔",
+    "韩国旅游预算",
+    "Chamgagyeok"
+   ],
+   "cover_alt": "雪夜首尔小巷餐馆的温暖水彩画：冒着热气的紫菜包饭与面馆、小小的烤肉桌、红灯笼、撑伞的行人",
+   "figure_alt": "2026年11月首尔外食8大品项官方均价柱状图：紫菜包饭₩3,923、炸酱面₩7,808、泡菜汤套餐₩8,923、刀削面₩10,115、拌饭₩12,077、冷面₩12,692、参鸡汤₩18,192、五花肉200g ₩21,509",
+   "figure_caption": "2026年11月首尔8大外食官方平均价格（韩元）。行政安全部地方物价信息公开（韩国消费者院 Chamgagyeok price.go.kr 同步），2026年12月21日公布。五花肉为200g折算值。",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "紫菜包饭",
+      "text": "3,923",
+      "value": 3923,
+      "note": "1条"
+     },
+     {
+      "label": "炸酱面",
+      "text": "7,808",
+      "value": 7808,
+      "note": "1人份"
+     },
+     {
+      "label": "泡菜汤套餐",
+      "text": "8,923",
+      "value": 8923,
+      "note": "1人份"
+     },
+     {
+      "label": "刀削面",
+      "text": "10,115",
+      "value": 10115,
+      "note": "1人份"
+     },
+     {
+      "label": "拌饭",
+      "text": "12,077",
+      "value": 12077,
+      "note": "1人份"
+     },
+     {
+      "label": "冷面",
+      "text": "12,692",
+      "value": 12692,
+      "note": "1人份"
+     },
+     {
+      "label": "参鸡汤",
+      "text": "18,192",
+      "value": 18192,
+      "note": "1人份"
+     },
+     {
+      "label": "五花肉 200g",
+      "text": "21,509",
+      "value": 21509,
+      "note": "200g 折算",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "2026年底在首尔吃一顿午饭大概多少钱？",
+     "按2026年11月官方均价，日常单人主餐约在₩7,808（炸酱面）、₩8,923（泡菜汤套餐）至₩10,115（刀削面）、₩12,077（拌饭）之间。"
+    ],
+    [
+     "为什么 price.go.kr 的五花肉有两个价格？",
+     "各店单份克重不同（100～250g），因此同时列出“折算前”（2026年10月均值₩18,231）与统一的200g折算价（2026年10月₩21,406、11月₩21,509）。"
+    ],
+    [
+     "价格是否含税？要给小费吗？",
+     "含税。韩国菜单标价与官方调查均价已包含10%增值税（VAT），韩国不需要支付小费。"
+    ],
+    [
+     "过去一年哪道菜涨得最快？",
+     "紫菜包饭同比上涨+6.0%（2025年11月₩3,700→2026年11月₩3,923）居首，其次是拌饭（+4.3%）和泡菜汤套餐（+4.0%）。"
+    ]
+   ],
+   "sources": [
+    [
+     "Korea Consumer Agency Chamgagyeok — 外食价格",
+     "https://price.go.kr/tprice/portal/servicepriceinfo/dineoutprice/dineOutPriceList.do"
+    ],
+    [
+     "Chamgagyeok — 首尔外食价格，2026年10月表",
+     "https://www.price.go.kr/tprice/portal/servicepriceinfo/dineoutprice/dineOutPriceList.do?searchArea=020100000&searchMonth=10&searchYear=2026"
+    ],
+    [
+     "Maeil Business Newspaper — 首尔8大外食11月全部上涨（2026年12月21日）",
+     "https://www.mk.co.kr/news/business/12239441"
+    ],
+    [
+     "Ministry of Data and Statistics — 2026年11月消费者物价动向（2026年12月2日）",
+     "https://www.mods.go.kr/board.es?act=view&bid=213&list_no=448189&mid=a10301040200"
+    ],
+    [
+     "Newsis — 首尔外食价格，2026年10月（2026年11月19日）",
+     "https://www.newsis.com/view/NISX20261119_0003874770"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>首尔餐费行情：先看结论</h2>\n<p><strong>2026年11月</strong>首尔官方平均价：<strong>紫菜包饭1条₩3,923</strong>、<strong>炸酱面₩7,808</strong>、<strong>泡菜汤套餐₩8,923</strong>、<strong>刀削面₩10,115</strong>。数据由行政安全部（MOIS）地方物价信息公开每月发布，并同步于韩国消费者院 Chamgagyeok（<code>price.go.kr</code>）。</p>\n<p>中高价位的常点为<strong>拌饭₩12,077</strong>、<strong>冷面₩12,692</strong>、<strong>参鸡汤₩18,192</strong>、<strong>五花肉（200g折算）₩21,509</strong>。8项全部较去年同月上涨（<strong>+1.1%～+6.0%</strong>），紫菜包饭（+6.0%）涨幅最高。</p>\n<p>在普通社区餐馆吃一日三餐约<strong>₩20,654–₩38,124</strong>（不含饮料与咖啡），8项中只有3项仍在₩10,000以下：紫菜包饭、炸酱面、泡菜汤套餐。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>首尔8大代表外食官方平均价格（2026年11月）</h2>\n<div class='table-wrap'><table class='data'>\n<caption>首尔外食8品项平均价格（2026年11月，韩元），含2026年10月比较与涨幅 — 行政安全部地方物价信息公开（Chamgagyeok 同步），2026年12月21日公布</caption>\n<thead><tr><th scope='col'>菜品（单位）</th><th scope='col'>2026年11月</th><th scope='col'>2026年10月</th><th scope='col'>同比（vs 2025年11月）</th><th scope='col'>年初比（vs 2026年1月）</th></tr></thead>\n<tbody>\n<tr><td>紫菜包饭（1条）</td><td>₩3,923</td><td>₩3,923</td><td>+6.0%</td><td>+3.2%</td></tr>\n<tr><td>炸酱面（1人份）</td><td>₩7,808</td><td>₩7,808</td><td>+2.0%</td><td>+2.0%</td></tr>\n<tr><td>泡菜汤套餐（1人份）</td><td>₩8,923</td><td>₩8,846</td><td>+4.0%</td><td>+3.1%</td></tr>\n<tr><td>刀削面（1人份）</td><td>₩10,115</td><td>₩10,038</td><td>+2.7%</td><td>+1.9%</td></tr>\n<tr><td>拌饭（1人份）</td><td>₩12,077</td><td>₩12,077</td><td>+4.3%</td><td>+4.3%</td></tr>\n<tr><td>冷面（1人份）</td><td>₩12,692</td><td>₩12,692</td><td>+2.2%</td><td>+1.2%</td></tr>\n<tr><td>参鸡汤（1人份）</td><td>₩18,192</td><td>₩18,192</td><td>+1.1%</td><td>+0.2%</td></tr>\n<tr><td>五花肉（200g 折算）</td><td>₩21,509</td><td>₩21,406</td><td>+3.1%</td><td>+2.2%</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>首尔全市普通餐厅的暂定平均值（1人份普通；紫菜包饭1条），由行政安全部地方物价信息公开发布、Chamgagyeok 同步，2026年12月21日公布。2026年10月五花肉“折算前（约100～250g）”首尔均值为₩18,231。调查为暂定值且月度变动小，请以同比一栏观察趋势。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='daily-budget'>三档一日三餐预算试算（不含咖啡与饮料）</h2>\n<p>仅使用2026年11月官方均价计算：</p>\n<ul>\n<li><strong>省钱日 — ₩20,654</strong>：紫菜包饭（₩3,923）＋炸酱面（₩7,808）＋泡菜汤套餐（₩8,923）。</li>\n<li><strong>日常日 — ₩31,115</strong>：泡菜汤套餐（₩8,923）＋刀削面（₩10,115）＋拌饭（₩12,077）。</li>\n<li><strong>烤肉日 — ₩38,124</strong>：紫菜包饭（₩3,923）＋冷面（₩12,692）＋五花肉200g（₩21,509）。</li>\n</ul>\n<p>以上仅为餐厅餐点费用。韩国无小费文化，菜单标价已包含10%增值税（VAT），标价即柜台实付金额（饮料、加饭或加点另计）。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='inflation'>为什么外食比整体通胀更有感？</h2>\n<p>根据韩国国家数据处（Ministry of Data and Statistics）2026年11月消费者物价动向，整体物价同比增速从9月<strong>2.9%</strong>回落至10月<strong>2.8%</strong>、11月<strong>2.7%</strong>；但<strong>外出就餐物价从2.5%升至2.9%、3.0%</strong>，创13个月（2025年10月以来）新高。</p>\n<p>首尔10月至11月间有3项再次上涨：泡菜汤套餐＋₩77（+0.9%）、五花肉200g＋₩103（+0.5%）、刀削面＋₩77（+0.8%）。其余5项维持10月价格。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='traveler-tips'>游客看均价的3个提示</h2>\n<ol>\n<li><strong>商圈差异。</strong>调查以首尔普通社区餐馆为主，明洞、江南及宫殿周边门店通常高于均值。</li>\n<li><strong>注意烤肉克重。</strong>菜单常按150g或180g计价，请对照200g折算价（₩21,509）比较，不要以为一份就是200g。</li>\n<li><strong>单人就餐。</strong>紫菜包饭、炸酱面、泡菜汤套餐、刀削面、拌饭、冷面、参鸡汤都是单人份；五花肉烤肉店常需2人份起订。</li>\n</ol>\n<p>这8项是政府每月在全国各道市调查的品项，因此这张表是韩国普通餐厅最接近公开价目表的基准——先以它打底，在热闹的观光街上再预留一点上浮空间。</p>\n{{CTA}}\n</section>"
+  },
+  "ko": {
+   "short": "서울 외식 8품목, 3,923~21,509원",
+   "kicker": "K-TripKit 블로그 · 맛집·생활",
+   "h1": "서울 외식비 8대 대표 메뉴 평균가(2026년 11월): 김밥 3,923원부터 삼겹살 21,509원까지",
+   "title": "서울 외식비 8대 메뉴 평균가(2026년 11월): 김밥 3,923원~삼겹살 21,509원",
+   "headline": "2026년 11월 서울 외식비: 김밥 3,923원, 김치찌개 백반 8,923원, 삼겹살 21,509원",
+   "lead": "2026년 11월 서울 평균 외식비는 김밥 1줄 3,923원, 자장면 7,808원, 김치찌개 백반 8,923원, 칼국수 10,115원입니다. 비빔밥 12,077원, 냉면 12,692원, 삼계탕 18,192원, 삼겹살 200g 환산 21,509원까지 8개 품목 모두 1년 전보다 올랐습니다(+1.1%~+6.0%). 음료·카페를 빼고 하루 세 끼는 20,654~38,124원입니다.",
+   "description": "행정안전부 지방물가정보공개와 한국소비자원 참가격 기준 2026년 11월 서울 외식 8품목 평균 가격, 10월 대비 변화, 하루 식비 3가지 시뮬레이션.",
+   "summary": [
+    "2026년 11월 서울 평균 외식비: 김밥 1줄 3,923원, 자장면 7,808원, 김치찌개 백반 8,923원, 칼국수 10,115원(각 1인분).",
+    "중·고가격대는 비빔밥 12,077원, 냉면 12,692원, 삼계탕 18,192원, 삼겹살(200g 환산) 21,509원.",
+    "8개 품목 모두 1년 전보다 올랐고(+1.1%~+6.0%, 김밥 최대) 음료·카페 제외 하루 3끼는 20,654~38,124원입니다."
+   ],
+   "keywords": [
+    "서울 외식비",
+    "2026년 11월 외식비",
+    "김밥 가격",
+    "삼겹살 가격",
+    "참가격",
+    "서울 식비"
+   ],
+   "cover_alt": "눈 내리는 서울 골목의 저녁 풍경을 그린 따뜻한 수채화: 김이 오르는 국물과 김밥이 놓인 식당, 작은 고기 굽는 상, 붉은 등불, 우산을 쓴 행인",
+   "figure_alt": "2026년 11월 서울 외식 8품목 평균가 막대 차트: 김밥 3,923원, 자장면 7,808원, 김치찌개 백반 8,923원, 칼국수 10,115원, 비빔밥 12,077원, 냉면 12,692원, 삼계탕 18,192원, 삼겹살 200g 21,509원",
+   "figure_caption": "2026년 11월 서울 외식 8품목 평균 가격(원). 행정안전부 지방물가정보공개(한국소비자원 참가격 price.go.kr 게재), 2026-12-21 발표. 삼겹살은 200g 환산 기준입니다.",
+   "figure": {
+    "unit": "₩",
+    "bars": [
+     {
+      "label": "김밥",
+      "text": "3,923",
+      "value": 3923,
+      "note": "1줄"
+     },
+     {
+      "label": "자장면",
+      "text": "7,808",
+      "value": 7808,
+      "note": "1인분"
+     },
+     {
+      "label": "김치찌개 백반",
+      "text": "8,923",
+      "value": 8923,
+      "note": "1인분"
+     },
+     {
+      "label": "칼국수",
+      "text": "10,115",
+      "value": 10115,
+      "note": "1인분"
+     },
+     {
+      "label": "비빔밥",
+      "text": "12,077",
+      "value": 12077,
+      "note": "1인분"
+     },
+     {
+      "label": "냉면",
+      "text": "12,692",
+      "value": 12692,
+      "note": "1인분"
+     },
+     {
+      "label": "삼계탕",
+      "text": "18,192",
+      "value": 18192,
+      "note": "1인분"
+     },
+     {
+      "label": "삼겹살 200g",
+      "text": "21,509",
+      "value": 21509,
+      "note": "200g 환산",
+      "tone": "accent"
+     }
+    ]
+   },
+   "read_minutes": 5,
+   "faq": [
+    [
+     "2026년 연말 서울 점심 한 끼 평균은 얼마인가요?",
+     "2026년 11월 공식 평균 기준 일상적인 1인분 점심은 자장면 7,808원, 김치찌개 백반 8,923원부터 칼국수 10,115원, 비빔밥 12,077원 선입니다."
+    ],
+    [
+     "참가격(price.go.kr)에서 삼겹살 가격이 두 개로 보이는 이유는 무엇인가요?",
+     "업소별 1인분 무게가 100~250g으로 다르기 때문입니다. ‘환산 전’(2026년 10월 평균 18,231원)과 비교용 200g 환산 후(2026년 10월 21,406원·11월 21,509원) 값을 함께 제공합니다."
+    ],
+    [
+     "표기 가격에 부가세와 서비스료가 포함되어 있나요?",
+     "네. 메뉴판 표기 가격과 공식 조사 평균에 10% 부가세가 포함되어 있으며 별도 팁은 없습니다."
+    ],
+    [
+     "지난 1년간 가장 많이 오른 메뉴는 무엇인가요?",
+     "김밥이 전년 동월 대비 +6.0%(2025년 11월 3,700원 → 2026년 11월 3,923원)로 가장 크게 올랐고, 비빔밥(+4.3%)과 김치찌개 백반(+4.0%)이 뒤를 이었습니다."
+    ]
+   ],
+   "sources": [
+    [
+     "Korea Consumer Agency Chamgagyeok — 외식비",
+     "https://price.go.kr/tprice/portal/servicepriceinfo/dineoutprice/dineOutPriceList.do"
+    ],
+    [
+     "참가격 — 서울 외식비 2026년 10월 표",
+     "https://www.price.go.kr/tprice/portal/servicepriceinfo/dineoutprice/dineOutPriceList.do?searchArea=020100000&searchMonth=10&searchYear=2026"
+    ],
+    [
+     "매일경제 — 서울 외식 8개 품목 11월 모두 상승(2026-12-21)",
+     "https://www.mk.co.kr/news/business/12239441"
+    ],
+    [
+     "국가데이터처 — 2026년 11월 소비자물가동향(2026-12-02)",
+     "https://www.mods.go.kr/board.es?act=view&bid=213&list_no=448189&mid=a10301040200"
+    ],
+    [
+     "뉴시스 — 2026년 10월 서울 외식비(2026-11-19)",
+     "https://www.newsis.com/view/NISX20261119_0003874770"
+    ]
+   ],
+   "body": "<section class='section prose'>\n<h2 id='short-answer'>서울 외식비: 먼저 결론</h2>\n<p><strong>2026년 11월</strong> 서울 평균 외식비는 <strong>김밥 1줄 3,923원</strong>, <strong>자장면 7,808원</strong>, <strong>김치찌개 백반 8,923원</strong>, <strong>칼국수 10,115원</strong>입니다. 행정안전부(MOIS) 지방물가정보공개가 매달 발표하고 한국소비자원 참가격(<code>price.go.kr</code>)에 함께 올라옵니다.</p>\n<p>중·고가격대 메뉴는 <strong>비빔밥 12,077원</strong>, <strong>냉면 12,692원</strong>, <strong>삼계탕 18,192원</strong>, <strong>삼겹살(200g 환산) 21,509원</strong>입니다. 8개 품목 모두 1년 전보다 올랐으며(<strong>+1.1%~+6.0%</strong>), 김밥(+6.0%) 상승폭이 가장 컸습니다.</p>\n<p>동네 음식점에서 하루 세 끼를 먹으면 <strong>20,654~38,124원</strong>(음료·카페 제외)이고, 1만 원 미만으로 남은 품목은 김밥·자장면·김치찌개 백반 세 가지뿐입니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='table'>2026년 11월 서울 외식비 8대 품목 평균 가격</h2>\n<div class='table-wrap'><table class='data'>\n<caption>서울 외식 8품목 평균 가격(2026년 11월, 원). 2026년 10월 비교와 증감 — 행정안전부 지방물가정보공개(참가격 게재), 2026-12-21 발표</caption>\n<thead><tr><th scope='col'>품목 (기준 단위)</th><th scope='col'>2026년 11월</th><th scope='col'>2026년 10월</th><th scope='col'>전년 동월 대비 (2025.11)</th><th scope='col'>올해 1월 대비 (2026.01)</th></tr></thead>\n<tbody>\n<tr><td>김밥 (1줄)</td><td>3,923원</td><td>3,923원</td><td>+6.0%</td><td>+3.2%</td></tr>\n<tr><td>자장면 (1인분)</td><td>7,808원</td><td>7,808원</td><td>+2.0%</td><td>+2.0%</td></tr>\n<tr><td>김치찌개 백반 (1인분)</td><td>8,923원</td><td>8,846원</td><td>+4.0%</td><td>+3.1%</td></tr>\n<tr><td>칼국수 (1인분)</td><td>10,115원</td><td>10,038원</td><td>+2.7%</td><td>+1.9%</td></tr>\n<tr><td>비빔밥 (1인분)</td><td>12,077원</td><td>12,077원</td><td>+4.3%</td><td>+4.3%</td></tr>\n<tr><td>냉면 (1인분)</td><td>12,692원</td><td>12,692원</td><td>+2.2%</td><td>+1.2%</td></tr>\n<tr><td>삼계탕 (1인분)</td><td>18,192원</td><td>18,192원</td><td>+1.1%</td><td>+0.2%</td></tr>\n<tr><td>삼겹살 (200g 환산)</td><td>21,509원</td><td>21,406원</td><td>+3.1%</td><td>+2.2%</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>서울 시내 일반 음식점의 잠정 평균(1인분 보통, 김밥 1줄). 행정안전부 지방물가정보공개를 한국소비자원 참가격에 게재, 2026-12-21 발표. 2026년 10월 삼겹살 ‘환산 전(업소별 100~250g)’ 서울 평균은 18,231원이었습니다. 잠정치라 월 변동이 작으므로 전년 동월 대비 열을 추세로 읽으세요.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='daily-budget'>하루 3끼 식비 시뮬레이션 (카페·음료 제외)</h2>\n<p>위 2026년 11월 서울 평균가 기준 단순 합산:</p>\n<ul>\n<li><strong>알뜰형 — 20,654원</strong>: 김밥(3,923원) + 자장면(7,808원) + 김치찌개 백반(8,923원)</li>\n<li><strong>보통형 — 31,115원</strong>: 김치찌개 백반(8,923원) + 칼국수(10,115원) + 비빔밥(12,077원)</li>\n<li><strong>고기 포함형 — 38,124원</strong>: 김밥(3,923원) + 냉면(12,692원) + 삼겹살 200g(21,509원)</li>\n</ul>\n<p>모두 음식점 식사 가격만 더한 값입니다. 한국은 팁 문화가 없고 메뉴판 표기 가격에 10% 부가가치세(VAT)가 이미 포함되어 있어, 표기 가격이 계산대에서 내는 금액입니다(음료·공기밥 추가·사리·추가 주문은 별도).</p>\n</section>\n\n<section class='section prose'>\n<h2 id='inflation'>전체 물가보다 외식비가 더 무겁게 느껴지는 이유</h2>\n<p>국가데이터처 ‘2026년 11월 소비자물가동향’에 따르면 전체 소비자물가 상승률은 9월 <strong>2.9%</strong> → 10월 <strong>2.8%</strong> → 11월 <strong>2.7%</strong>로 두 달 연속 낮아졌습니다. 반면 <strong>외식 물가는 2.5% → 2.9% → 3.0%</strong>로 높아져 1년 1개월(2025년 10월 이후) 만에 최고치를 기록했습니다.</p>\n<p>10월→11월 한 달 사이 서울에서는 김치찌개 백반(+77원, +0.9%), 삼겹살 200g(+103원, +0.5%), 칼국수(+77원, +0.8%) 세 품목이 다시 올랐고, 나머지 다섯 품목은 10월 가격을 유지했습니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='traveler-tips'>여행객이 이 표를 읽을 때 체크할 점</h2>\n<ol>\n<li><strong>관광 상권 차이.</strong> 일반 음식점 중심 평균이라 명동·강남·고궁 인근 상권 가격은 표보다 높을 수 있습니다.</li>\n<li><strong>삼겹살 중량 확인.</strong> 실제 메뉴는 150g·180g 단위 판매가 많으므로 1인분을 200g으로 가정하지 말고 <strong>200g 환산 기준(21,509원)</strong>과 비교하세요.</li>\n<li><strong>혼밥 가능 여부.</strong> 김밥·자장면·김치찌개 백반·칼국수·비빔밥·냉면·삼계탕은 1인분 메뉴이고, 삼겹살 고깃집은 2인분 이상 주문이 흔합니다.</li>\n</ol>\n<p>이 8개 품목은 정부가 매달 전국 시도에서 조사하는 대표 외식 메뉴라, 한국 일반 음식점의 공개 가격표에 가장 가까운 기준입니다. 표를 바닥으로 두고 사람 많은 관광 거리에서는 조금 더 잡으세요.</p>\n{{CTA}}\n</section>"
+  }
+ }
+}

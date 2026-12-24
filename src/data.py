@@ -258,6 +258,31 @@ NUMBER_COUNTING = [
     {"n": 20, "ko": "스무"},
 ]
 
+# ---------------------------------------------------------------- meal prices
+# Official Seoul restaurant averages for the eight dishes the Ministry of the
+# Interior and Safety publishes monthly (Local Price Information, mirrored on
+# the Korea Consumer Agency's Chamgagyeok portal price.go.kr).
+# nov = November 2026, released 21 Dec 2026 (MOIS 8-dish release;
+# Maeil Business Newspaper 2026-12-21). oct = October 2026, read from the
+# price.go.kr Seoul table on 23 Dec 2026. yoy / ytd are the published rates.
+# Samgyeopsal is listed as the 200 g converted figure; the as-served average
+# (100-250 g) for October 2026 was 18,231 won.
+MEAL_PRICES_NOV_2026 = {
+    "month": "2026-11",
+    "dishes": [
+        {"key": "gimbap", "nov": 3_923, "oct": 3_923, "yoy": "+6.0%", "ytd": "+3.2%"},
+        {"key": "jajangmyeon", "nov": 7_808, "oct": 7_808, "yoy": "+2.0%", "ytd": "+2.0%"},
+        {"key": "kimchi_jjigae", "nov": 8_923, "oct": 8_846, "yoy": "+4.0%", "ytd": "+3.1%"},
+        {"key": "kalguksu", "nov": 10_115, "oct": 10_038, "yoy": "+2.7%", "ytd": "+1.9%"},
+        {"key": "bibimbap", "nov": 12_077, "oct": 12_077, "yoy": "+4.3%", "ytd": "+4.3%"},
+        {"key": "naengmyeon", "nov": 12_692, "oct": 12_692, "yoy": "+2.2%", "ytd": "+1.2%"},
+        {"key": "samgyetang", "nov": 18_192, "oct": 18_192, "yoy": "+1.1%", "ytd": "+0.2%"},
+        {"key": "samgyeopsal_200g", "nov": 21_509, "oct": 21_406, "yoy": "+3.1%", "ytd": "+2.2%"},
+    ],
+    "samgyeopsal_as_served_oct": 18_231,
+    "budgets": {"budget": 20_654, "mid": 31_115, "bbq": 38_124},
+}
+
 # ---------------------------------------------------------------- categories
 # Top-level menu is Tools · Courses · Guides. Inside Tools the ten tools are
 # grouped into five plain categories, each with the guides that belong to it.

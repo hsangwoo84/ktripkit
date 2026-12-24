@@ -1297,6 +1297,56 @@ check(len({tuple(u for _, u in e["sources"]) for e in _VG.values()}) == 1,
 check(POSTS["korea-vegan-restaurant-card-phrases-2026"]["updated"] == "2026-12-22",
       "vegan post: updated date missing")
 
+# --- 2026-12-24 batch (S10 draft, Nov 2026 Seoul dining-out prices) ---------
+_MP = POSTS["seoul-meal-prices-8-dishes-2026"]
+check(_MP["category"] == "food" and _MP["publish"] == "2026-12-24",
+      "meal prices post: category or publish date drifted")
+_MPL = _MP["langs"]
+check(set(_MPL) == _SEVEN, "meal prices post: 7 languages missing")
+_MPD = {d["key"]: d for d in data.MEAL_PRICES_NOV_2026["dishes"]}
+_MPT = _MPL["en"]["body"]
+for _k, _d in _MPD.items():
+    check(f"₩{_d['nov']:,}" in _MPT, f"meal prices post: {_k} Nov 2026 price missing")
+    check(f"₩{_d['oct']:,}" in _MPT, f"meal prices post: {_k} Oct 2026 price missing")
+    check(_d["yoy"] in _MPT and _d["ytd"] in _MPT, f"meal prices post: {_k} rate missing")
+    check(f"{_d['nov']:,}" in _MPL["ko"]["body"] and f"{_d['nov']:,}" in _MPL["ja"]["body"],
+          f"meal prices post: {_k} number missing in ko/ja")
+# the October table read on price.go.kr and the converted/ as-served split
+check(str(data.MEAL_PRICES_NOV_2026["samgyeopsal_as_served_oct"]) == "18231"
+      and "18,231" in _MPT and "18.231" in _MPL["es"]["body"] and "18.231" in _MPL["id"]["body"],
+      "meal prices post: as-served samgyeopsal figure missing")
+# three daily budgets are the sum of the dish prices above
+_b = data.MEAL_PRICES_NOV_2026["budgets"]
+check(_MPD["gimbap"]["nov"] + _MPD["jajangmyeon"]["nov"] + _MPD["kimchi_jjigae"]["nov"] == _b["budget"],
+      "meal prices post: budget day arithmetic drifted")
+check(_MPD["kimchi_jjigae"]["nov"] + _MPD["kalguksu"]["nov"] + _MPD["bibimbap"]["nov"] == _b["mid"],
+      "meal prices post: mid-range day arithmetic drifted")
+check(_MPD["gimbap"]["nov"] + _MPD["naengmyeon"]["nov"] + _MPD["samgyeopsal_200g"]["nov"] == _b["bbq"],
+      "meal prices post: BBQ day arithmetic drifted")
+for _k, _v in (("budget", _b["budget"]), ("mid", _b["mid"]), ("bbq", _b["bbq"])):
+    check(f"{_v:,}" in _MPT and f"{_v:,}" in _MPL["ko"]["body"],
+          f"meal prices post: {_k} budget {_v} missing")
+# monthly moves and inflation figures
+for _v in ("+₩77", "+0.9%", "+₩103", "+0.5%", "+0.8%", "2.9%", "2.8%", "2.7%",
+           "2.5% → 2.9% → 3.0%", "13-month", "₩18,231", "₩21,406", "10% VAT"):
+    check(_v in _MPT, f"meal prices post: {_v} missing")
+check("₩3,700" in _MPL["en"]["faq"][3][1] and "3,700" in _MPL["ko"]["faq"][3][1],
+      "meal prices post: Nov 2025 gimbap comparison missing")
+check("Statistics Korea" not in _MPT, "meal prices post: old agency name (Statistics Korea) still present")
+check("Ministry of Data and Statistics" in _MPT,
+      "meal prices post: Ministry of Data and Statistics missing")
+# every language carries the same figure bars and tokens
+for _code, _e in _MPL.items():
+    check([x["value"] for x in _e["figure"]["bars"]] == [_d["nov"] for _d in data.MEAL_PRICES_NOV_2026["dishes"]],
+          f"meal prices post: {_code} figure bars drifted")
+    for _t in ("{{FIGURE}}", "{{CTA}}"):
+        check(_t in _e["body"], f"meal prices post: {_code} {_t} token missing")
+check(len({tuple(u for _, u in e["sources"]) for e in _MPL.values()}) == 1
+      and len(_MPL["en"]["sources"]) == 5, "meal prices post: source URLs differ or count drifted")
+check("price.go.kr" in _MPL["en"]["sources"][0][1] and "12239441" in _MPL["en"]["sources"][2][1],
+      "meal prices post: primary source links drifted")
+check(set(_MP["cta"]) == {"live-korea", "diet-card"}, "meal prices post: CTA drifted")
+
 # --- 2026-12-22 es/id backfill batch (6 posts) -------------------------------
 _BACKFILL = {
     "korea-t-money-card-where-to-buy-2026": ("3.000", "1.550", "500"),
@@ -1369,7 +1419,7 @@ check("tres meses" not in _PL3["es"]["faq"][4][1] and "tiga bulan" not in _PL3["
       "backfill3 palace: old 3-month ticket still present")
 check(all(set(p["langs"]) == _SEVEN for p in POSTS.values()),
       "blog: some post is still missing one of the seven languages")
-check(len(POSTS) == 55, "blog: post count drifted from 55")
+check(len(POSTS) == 56, "blog: post count drifted from 56")
 
 # the hub must feature exactly one post
 check(sum(1 for p in POSTS.values() if p.get("featured")) == 1,

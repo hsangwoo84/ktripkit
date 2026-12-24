@@ -93,7 +93,8 @@ BLOG_POSTS = ["incheon-airport-to-seoul-late-night-2026",
               "incheon-airport-taxi-to-seoul-by-area-2026",
               "seoul-palaces-winter-hours-fees-2026",
               "seoul-concert-venues-capacity-station-2026",
-              "seoul-to-incheon-airport-night-bus-2026"]
+              "seoul-to-incheon-airport-night-bus-2026",
+              "seoul-meal-prices-8-dishes-2026"]
 
 
 def post_langs() -> dict[str, list[str]]:
