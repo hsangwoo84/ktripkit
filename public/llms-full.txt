@@ -628,6 +628,26 @@ Stops: 불국사 (불국사, 100 min); 대릉원 (대릉원, 60 min); 첨성대 
 Palaces, K-pop, shopping and the river — one city, four days, no wasted transfers.
 Stops: 1일차 · 경복궁 · 북촌 (경복궁역, 240 min); 2일차 · 케이팝 코스 (삼성역, 300 min); 3일차 · 명동 · 성수 (명동역, 240 min); 4일차 · 한강 · 야시장 (여의나루역, 180 min)
 
+## Blog: KTX vs Suseo KTX (ex-SRT) & Korail Pass in 2026: new ₩54,400 fares and break-even math
+After SRT merged into KTX on 1 September 2026, Seoul–Busan fell to ₩54,400 (Suseo ₩52,900). Compare fares, travel times, and when the ₩131,000 2-day Korail Pass actually pays off.
+
+Answer:
+- On 1 September 2026 SRT merged into KTX: former SRT trains run as KTX-Sancheon, and all high-speed trains from Seoul, Yongsan and Suseo are booked in Korail+.
+- Seoul–Busan standard class fell from ₩59,800 to ₩54,400; Suseo–Busan is ₩52,900, ₩1,500 less than from Seoul Station.
+- A Seoul–Busan round trip is ₩108,800, beating the ₩131,000 2-day Korail Pass by ₩22,200. From 1 October tickets open two months ahead at 07:00 KST.
+
+FAQ:
+Q: Is SRT still a separate train?
+A: No. Since 1 September 2026 the former SRT services run as KTX and their trainsets are named KTX-Sancheon. All high-speed trains from Seoul, Yongsan and Suseo are booked in Korail+ or on korail.com.
+Q: Why is Suseo ₩1,500 cheaper than Seoul Station?
+A: On the 2026-09-01 fare table, the major Gyeongbu destinations — Cheonan-Asan, Daejeon, Dongdaegu and Busan — are priced exactly ₩1,500 less from Suseo than from Seoul Station.
+Q: Is the 2-day Korail Pass worth it for Seoul–Busan?
+A: Not for a single round trip. Singles cost ₩108,800 against ₩131,000 for the pass, so you save ₩22,200 by buying tickets separately. The pass pays off once you add another long-distance trip.
+Q: When do KTX tickets open?
+A: From 1 October 2026, tickets open two calendar months before departure at 07:00 KST — for example, 24 December trains went on sale on 24 October at 07:00.
+Q: Can I use the Korail Pass from Suseo?
+A: Korail's current pass notice no longer lists SRT as excluded, but it does not explicitly confirm Suseo departures either. Check with Korail (+82-1599-7777) or use Seoul or Yongsan Station if your plan relies on the pass.
+
 ## Blog: What a meal costs in Seoul (November 2026): official averages for 8 staple dishes, from ₩3,923 gimbap to ₩21,509 pork belly
 Official November 2026 Seoul average restaurant prices for 8 Korean dishes, from ₩3,923 gimbap to ₩21,509 samgyeopsal, plus three daily food budgets.
 

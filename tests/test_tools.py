@@ -1417,9 +1417,62 @@ check("Jardín Secreto" in _PL3["es"]["body"] and "Secret Garden" in _PL3["id"][
       "backfill3 palace: combination ticket correction (6,000 won, Secret Garden excluded) missing")
 check("tres meses" not in _PL3["es"]["faq"][4][1] and "tiga bulan" not in _PL3["id"]["faq"][4][1],
       "backfill3 palace: old 3-month ticket still present")
+
+# --- 2026-12-25 batch (S10 draft, SRT merger KTX fares + Korail Pass) --------
+_KX = POSTS["ktx-suseo-korail-pass-after-srt-merger-2026"]
+check(_KX["category"] == "transit" and _KX["publish"] == "2026-12-25",
+      "ktx post: category or publish date drifted")
+_KXL = _KX["langs"]
+check(set(_KXL) == _SEVEN, "ktx post: 7 languages missing")
+_KT = _KXL["en"]["body"]
+# official Korail fare table (2026-09-01) numbers
+for _v in ("₩54,400", "₩78,900", "₩52,900", "₩76,700", "₩39,000", "₩56,600",
+           "₩21,600", "₩31,300", "₩42,000", "₩60,900", "₩40,900", "₩27,600",
+           "₩33,100", "₩37,500", "₩20,100", "₩47,800", "₩42,600", "₩28,600"):
+    check(_v in _KT, f"ktx post: {_v} missing from en body")
+# Korail Pass official prices and the break-even arithmetic
+for _v in ("₩131,000", "₩66,000", "₩186,000", "₩93,000", "₩234,000", "₩117,000",
+           "₩275,000", "₩138,000"):
+    check(_v in _KT, f"ktx post: pass price {_v} missing")
+check(54_400 * 2 == 108_800 and 52_900 * 2 == 105_800, "ktx post: round-trip arithmetic drifted")
+check(131_000 - 108_800 == 22_200 and 131_000 - 105_800 == 25_200,
+      "ktx post: pass saving arithmetic drifted")
+check(108_800 + 78_000 == 186_800 and 186_800 - 186_000 == 800,
+      "ktx post: 3-day pass arithmetic drifted")
+for _v in ("₩108,800", "₩105,800", "₩22,200", "₩25,200", "₩186,800", "₩800"):
+    check(_v in _KT and _v.lstrip("₩") in _KXL["ko"]["body"], f"ktx post: {_v} missing")
+# 1 Sep 2026 merger facts, booking window and the 3-year condition
+for _v in ("1 September 2026", "KTX-Sancheon", "Korail+", "3 August 2026",
+           "1 October 2026", "07:00 KST", "10%", "three years", "+82-1599-7777",
+           "5 h 16 min", "6 h 16 min", "Fri–Sun"):
+    check(_v in _KT, f"ktx post: {_v} missing")
+check("4 h 40 min" not in _KT and "6 h 20 min" not in _KT,
+      "ktx post: old ITX/Mugunghwa duration range still present")
+# es/id number formatting carries the same fares
+for _code in ("es", "id"):
+    for _v in ("54.400", "52.900", "78.900", "76.700", "131.000", "108.800", "105.800", "22.200"):
+        check(_v in _KXL[_code]["body"], f"ktx post [{_code}]: {_v} missing")
+# every language carries the same figure bars and tokens
+for _code, _e in _KXL.items():
+    check([x["value"] for x in _e["figure"]["bars"]] == [108800, 105800, 131000],
+          f"ktx post: {_code} figure bars drifted")
+    for _t in ("{{FIGURE}}", "{{CTA}}"):
+        check(_t in _e["body"], f"ktx post: {_code} {_t} token missing")
+    check(len(_e["summary"]) == 3 and len(_e["faq"]) >= 3,
+          f"ktx post: {_code} summary/faq drift")
+# sources: five official first-party URLs only, identical across languages
+check(len({tuple(u for _, u in e["sources"]) for e in _KXL.values()}) == 1
+      and len(_KXL["en"]["sources"]) == 5, "ktx post: source URLs differ or count drifted")
+_KXURLS = " ".join(u for _, u in _KXL["en"]["sources"])
+check("rankthree" not in _KXURLS and "tistory" not in _KXURLS,
+      "ktx post: secondary blog source still listed")
+check("korail.com" in _KXURLS and "info.korail.com" in _KXURLS and "korea.kr" in _KXURLS,
+      "ktx post: official source links missing")
+check(set(_KX["cta"]) == {"transit-card", "airport-transfer"}, "ktx post: CTA drifted")
+
 check(all(set(p["langs"]) == _SEVEN for p in POSTS.values()),
       "blog: some post is still missing one of the seven languages")
-check(len(POSTS) == 56, "blog: post count drifted from 56")
+check(len(POSTS) == 57, "blog: post count drifted from 57")
 
 # the hub must feature exactly one post
 check(sum(1 for p in POSTS.values() if p.get("featured")) == 1,

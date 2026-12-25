@@ -1,0 +1,678 @@
+{
+  "slug": "ktx-suseo-korail-pass-after-srt-merger-2026",
+  "category": "transit",
+  "publish": "2026-12-25",
+  "updated": "2026-12-25",
+  "order": 112,
+  "cta": [
+    "transit-card",
+    "airport-transfer"
+  ],
+  "langs": {
+    "en": {
+      "short": "KTX fares ₩54,400 and Korail Pass break-even",
+      "kicker": "K-TripKit Blog · Airport & transit",
+      "h1": "KTX vs Suseo KTX (ex-SRT) & Korail Pass in 2026: new ₩54,400 fares and break-even math",
+      "title": "KTX vs Suseo KTX (ex-SRT) & Korail Pass 2026: ₩54,400 fares",
+      "headline": "After the SRT merger: Seoul–Busan ₩54,400, Suseo–Busan ₩52,900, Korail Pass 2 days ₩131,000",
+      "lead": "On 1 September 2026 SRT merged into KTX and Seoul–Busan fell from ₩59,800 to ₩54,400 (Suseo ₩52,900). A Seoul–Busan round trip is ₩108,800 — ₩22,200 less than the ₩131,000 2-day Korail Pass. Fares, travel times, pass rules and the new two-month booking window, from Korail's official tables.",
+      "description": "After SRT merged into KTX on 1 September 2026, Seoul–Busan fell to ₩54,400 (Suseo ₩52,900). Compare fares, travel times, and when the ₩131,000 2-day Korail Pass actually pays off.",
+      "summary": [
+        "On 1 September 2026 SRT merged into KTX: former SRT trains run as KTX-Sancheon, and all high-speed trains from Seoul, Yongsan and Suseo are booked in Korail+.",
+        "Seoul–Busan standard class fell from ₩59,800 to ₩54,400; Suseo–Busan is ₩52,900, ₩1,500 less than from Seoul Station.",
+        "A Seoul–Busan round trip is ₩108,800, beating the ₩131,000 2-day Korail Pass by ₩22,200. From 1 October tickets open two months ahead at 07:00 KST."
+      ],
+      "keywords": [
+        "KTX fares",
+        "suseo KTX",
+        "SRT merger",
+        "korail pass",
+        "KR pass 2026",
+        "seoul to busan train"
+      ],
+      "cover_alt": "A warm watercolor of a KTX high-speed train gliding into Seoul Station at winter dusk, the domed old Seoul Station building and Namsan Seoul Tower behind it, soft snow and travellers with luggage",
+      "figure_alt": "Bar chart of round-trip and pass costs: Seoul–Busan round trip 108,800 won, Suseo–Busan round trip 105,800 won, 2-day Korail Pass 131,000 won",
+      "figure_caption": "Round trips (two standard tickets) at the 1 Sep 2026 KTX fare table against the 2-day Korail Pass (won). Korail official KTX fare table and Korail Pass price list, checked 24 Dec 2026.",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "Seoul ↔ Busan round trip",
+            "text": "108,800",
+            "value": 108800,
+            "note": "2 × ₩54,400"
+          },
+          {
+            "label": "Suseo ↔ Busan round trip",
+            "text": "105,800",
+            "value": 105800,
+            "note": "2 × ₩52,900"
+          },
+          {
+            "label": "2-day Korail Pass",
+            "text": "131,000",
+            "value": 131000,
+            "note": "2 days within 10",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 5,
+      "faq": [
+        [
+          "Is SRT still a separate train?",
+          "No. Since 1 September 2026 the former SRT services run as KTX and their trainsets are named KTX-Sancheon. All high-speed trains from Seoul, Yongsan and Suseo are booked in Korail+ or on korail.com."
+        ],
+        [
+          "Why is Suseo ₩1,500 cheaper than Seoul Station?",
+          "On the 2026-09-01 fare table, the major Gyeongbu destinations — Cheonan-Asan, Daejeon, Dongdaegu and Busan — are priced exactly ₩1,500 less from Suseo than from Seoul Station."
+        ],
+        [
+          "Is the 2-day Korail Pass worth it for Seoul–Busan?",
+          "Not for a single round trip. Singles cost ₩108,800 against ₩131,000 for the pass, so you save ₩22,200 by buying tickets separately. The pass pays off once you add another long-distance trip."
+        ],
+        [
+          "When do KTX tickets open?",
+          "From 1 October 2026, tickets open two calendar months before departure at 07:00 KST — for example, 24 December trains went on sale on 24 October at 07:00."
+        ],
+        [
+          "Can I use the Korail Pass from Suseo?",
+          "Korail's current pass notice no longer lists SRT as excluded, but it does not explicitly confirm Suseo departures either. Check with Korail (+82-1599-7777) or use Seoul or Yongsan Station if your plan relies on the pass."
+        ]
+      ],
+      "sources": [
+        [
+          "Korail — KTX fare table (2026-09-01) and train timetable board",
+          "https://www.korail.com/com/userBoard.do?mode=list&schBcid=ticketTable"
+        ],
+        [
+          "Korail — Korail Pass (KR Pass) official prices",
+          "https://www.korail.com/com/userMakeContents.do?Device=BH&Version=999999999&menuCode=tw11300"
+        ],
+        [
+          "Korail — Press release: high-speed rail integration from September (5 Aug 2026)",
+          "https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=27135"
+        ],
+        [
+          "Ministry of Land, Infrastructure and Transport — KTX and SRT integrated service from 1 September (31 Aug 2026)",
+          "https://www.korea.kr/news/policyNewsView.do?newsId=148970889"
+        ],
+        [
+          "Ministry of Land, Infrastructure and Transport — Rail tickets open two months ahead from 1 October (1 Oct 2026)",
+          "https://www.korea.kr/multi/visualNewsView.do?newsId=148972799"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>The short answer: what changed on 1 September 2026</h2>\n<p>On <strong>1 September 2026</strong> Korail and SR completed their merger and <strong>SRT became KTX</strong>. Former SRT trainsets now run as <strong>KTX-Sancheon</strong>, and every high-speed train — from Seoul, Yongsan or Suseo — is searched and booked in the <strong>Korail+</strong> app (launched 3 August 2026) or on korail.com. Suseo and Seoul Station are still two different stations.</p>\n<p>KTX fares were lowered to SRT levels, an average of <strong>10%</strong>. <strong>Seoul–Busan fell from ₩59,800 to ₩54,400</strong> and Yongsan–Gwangju Songjeong from ₩46,800 to ₩42,000. From <strong>Suseo</strong>, Busan costs <strong>₩52,900</strong> — ₩1,500 less than from Seoul Station, as on the other major Gyeongbu stops.</p>\n<p>For a plain Seoul–Busan round trip, single tickets cost <strong>₩108,800</strong> (₩105,800 from Suseo), against <strong>₩131,000 for the 2-day Korail Pass</strong>. If that is your whole trip, the pass loses by ₩22,200.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>High-speed fares after the merger (adult one-way)</h2>\n<div class='table-wrap'><table class='data'>\n<caption>KTX adult one-way fares from the Korail fare table effective 1 Sep 2026 (standard class / first class)</caption>\n<thead><tr><th scope='col'>Route</th><th scope='col'>Standard</th><th scope='col'>First class</th><th scope='col'>Note</th></tr></thead>\n<tbody>\n<tr><td>Seoul → Busan</td><td class='num'>₩54,400</td><td class='num'>₩78,900</td><td>Fastest 2 h 18 min (KTX-Cheongryong); was ₩59,800</td></tr>\n<tr><td>Suseo → Busan</td><td class='num'>₩52,900</td><td class='num'>₩76,700</td><td>Fastest 2 h 11 min (Mon, Fri–Sun) · 2 h 19 min daily</td></tr>\n<tr><td>Seoul → Dongdaegu</td><td class='num'>₩39,000</td><td class='num'>₩56,600</td><td>Suseo → Dongdaegu: ₩37,500 (−₩1,500)</td></tr>\n<tr><td>Seoul → Daejeon</td><td class='num'>₩21,600</td><td class='num'>₩31,300</td><td>Suseo → Daejeon: ₩20,100 (−₩1,500)</td></tr>\n<tr><td>Yongsan → Gwangju Songjeong</td><td class='num'>₩42,000</td><td class='num'>₩60,900</td><td>Suseo → Gwangju Songjeong: ₩40,900</td></tr>\n<tr><td>Seoul → Gangneung (KTX-Eum)</td><td class='num'>₩27,600</td><td class='num'>₩33,100</td><td>No Suseo service; upper class is \"u-deung-sil\"</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Korail KTX fare table (2026-09-01) and KTX timetable, checked 24 Dec 2026. First class is the fare plus the first-class charge. The same station pair can cost less on another route — Suseo–Busan via Gupo is ₩47,800 — so the booking screen decides.</p>\n<p>If time matters less than money, the same day has <strong>ITX-Saemaeul / ITX-Maeum at ₩42,600</strong> (about 4 h 34 min–5 h 16 min) and <strong>Mugunghwa at ₩28,600</strong> (about 5 h 20 min–6 h 16 min).</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='korail-pass'>Korail Pass 2026: official prices and what it covers</h2>\n<p>The <strong>Korail Pass (KR Pass)</strong> is sold only to foreign passport holders, not to Korean nationals. You buy a fixed number of travel days — 2 to 5 — to use on any days within 10 days of the start date. Seat reservations are included: up to two seats per person per day, bookable from two months before departure. A first-class seat costs 50% of that route's first-class fare on top.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Korail Pass (Select Pass) official prices, adult 13+ / child 6–12, checked 24 Dec 2026</caption>\n<thead><tr><th scope='col'>Pass</th><th scope='col'>Adult (13+)</th><th scope='col'>Child (6–12)</th></tr></thead>\n<tbody>\n<tr><td>2-day Select Pass</td><td class='num'>₩131,000</td><td class='num'>₩66,000</td></tr>\n<tr><td>3-day Select Pass</td><td class='num'>₩186,000</td><td class='num'>₩93,000</td></tr>\n<tr><td>4-day Select Pass</td><td class='num'>₩234,000</td><td class='num'>₩117,000</td></tr>\n<tr><td>5-day Select Pass</td><td class='num'>₩275,000</td><td class='num'>₩138,000</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Korail official Korail Pass page. One child under 6 rides free with each adult 13+. Not covered: metropolitan railways and temporary tourist trains.</p>\n<p>The pass is for Korail trains, so it does not include Seoul's subway or the airport railway; those take a T-money card or a separate ticket.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='break-even'>Break-even: when single tickets win</h2>\n<ul>\n<li><strong>Seoul ↔ Busan round trip:</strong> ₩108,800 vs 2-day pass ₩131,000 → single tickets save <strong>₩22,200</strong>.</li>\n<li><strong>Suseo ↔ Busan round trip:</strong> ₩105,800 vs 2-day pass ₩131,000 → single tickets save <strong>₩25,200</strong>.</li>\n<li><strong>3-day pass:</strong> ₩186,000 vs a Seoul–Busan round trip plus a Seoul–Dongdaegu round trip (₩108,800 + ₩78,000 = ₩186,800) → the pass saves just <strong>₩800</strong>.</li>\n</ul>\n<p>Count in Seoul–Busan one-way equivalents: the 2-day pass is ₩131,000 ÷ ₩54,400 ≈ <strong>2.4 trips</strong>, and a round trip is only 2.0. The pass only turns profitable when a second long-distance trip is added.</p>\n<p><strong>Suseo caveat:</strong> Korail's current pass notice no longer names SRT among the exclusions, but it does not say outright that Suseo departures are covered. If your plan depends on boarding at Suseo with a pass, confirm with Korail (+82-1599-7777) or buy single tickets — or start from Seoul or Yongsan Station, which have always been covered.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='booking'>Booking: Korail+, two months ahead at 07:00 KST</h2>\n<p>Korail+ launched on <strong>3 August 2026</strong>, and all high-speed trains from Seoul, Yongsan and Suseo appear in one search. From <strong>1 October 2026</strong>, the booking window doubled from one month to <strong>two months</strong> before departure: tickets open at <strong>07:00 KST</strong> two calendar months before the travel date — a train on 24 December opens on 24 October at 07:00.</p>\n<p>Korail explained the change with foreign visitors in mind: air tickets are usually bought two months out, so the train can now be booked at the same time. The ministry also plans to widen the service from 7 to 10 languages by the end of the year and to add global simple payments such as WeChat Pay and Alipay.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='terms'>How long the lower fares last</h2>\n<p>The fare table carries the merger-review condition: KTX fares are set to average <strong>10% lower for three years</strong> from September 2026, with Korail noting they may be adjusted later depending on inflation and other transport modes.</p>\n<p>Other changes from the same day: Suseo-line passengers now earn <strong>5% mileage</strong> and get a <strong>30% discount</strong> on the connecting conventional-train leg; weekday KTX runs rise from 379 to 402 and weekend from 431 to 457, adding about 15,679 weekday seats and 17,655 weekend seats. The integration management division runs for up to three years.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>Three checks before you book</h2>\n<ol>\n<li><strong>Read the departure station, not the train name.</strong> Seoul, Yongsan and Suseo are three different stations, and a KTX-Sancheon can leave from any of them.</li>\n<li><strong>Compare the station pair.</strong> From Suseo, major Gyeongbu destinations are ₩1,500 cheaper than from Seoul Station, but a different route can be cheaper still — Suseo–Busan via Gupo is ₩47,800.</li>\n<li><strong>Do the pass arithmetic first.</strong> A Seoul–Busan round trip is ₩108,800; the 2-day Korail Pass is ₩131,000.</li>\n</ol>\n</section>"
+    },
+    "es": {
+      "short": "Tarifas KTX ₩54.400 y punto de equilibrio del Korail Pass",
+      "kicker": "Blog de K-TripKit · Aeropuerto y transporte",
+      "h1": "KTX vs Suseo KTX (ex SRT) y Korail Pass en 2026: nuevas tarifas de ₩54.400 y cuándo compensa",
+      "title": "KTX vs Suseo KTX y Korail Pass 2026: tarifas de ₩54.400",
+      "headline": "Tras la fusión de SRT: Seúl–Busan ₩54.400, Suseo–Busan ₩52.900, Korail Pass 2 días ₩131.000",
+      "lead": "El 1 de septiembre de 2026 SRT se fusionó con KTX y Seúl–Busan bajó de ₩59.800 a ₩54.400 (Suseo ₩52.900). Un ida y vuelta Seúl–Busan cuesta ₩108.800, ₩22.200 menos que el Korail Pass de 2 días (₩131.000). Tarifas, tiempos, reglas del pase y la nueva ventana de reserva de dos meses, según las tablas oficiales de Korail.",
+      "description": "Tras la fusión de SRT con KTX el 1 de septiembre de 2026, Seúl–Busan bajó a ₩54.400 (Suseo ₩52.900). Compara precios, tiempos y el Korail Pass de 2 días (₩131.000).",
+      "summary": [
+        "El 1 de septiembre de 2026 SRT se fusionó con KTX: los antiguos trenes SRT circulan como KTX-Sancheon y todo se reserva en Korail+.",
+        "Seúl–Busan en clase estándar bajó de ₩59.800 a ₩54.400; Suseo–Busan cuesta ₩52.900, ₩1.500 menos que desde la estación de Seúl.",
+        "Un ida y vuelta Seúl–Busan cuesta ₩108.800, ₩22.200 menos que el Korail Pass de 2 días (₩131.000). Desde el 1 de octubre se abre dos meses antes a las 07:00 KST."
+      ],
+      "keywords": [
+        "tarifas KTX",
+        "KTX desde Suseo",
+        "fusión SRT",
+        "Korail Pass",
+        "KR Pass 2026",
+        "tren Seúl Busan"
+      ],
+      "cover_alt": "Acuarela cálida de un tren de alta velocidad KTX llegando a la estación de Seúl al atardecer de invierno, con el antiguo edificio de la estación de Seúl y la Torre N Seoul al fondo, nieve suave y viajeros con equipaje",
+      "figure_alt": "Gráfico de barras de costes de ida y vuelta y pase: Seúl–Busan ida y vuelta 108.800 wones, Suseo–Busan ida y vuelta 105.800 wones, Korail Pass de 2 días 131.000 wones",
+      "figure_caption": "Idas y vueltas (dos billetes de clase estándar) según la tabla de tarifas KTX del 1 de septiembre de 2026 frente al Korail Pass de 2 días (wones). Tabla oficial de tarifas de Korail y lista de precios del Korail Pass, revisadas el 24 de diciembre de 2026.",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "Seúl ↔ Busan ida y vuelta",
+            "text": "108,800",
+            "value": 108800,
+            "note": "2 × ₩54.400"
+          },
+          {
+            "label": "Suseo ↔ Busan ida y vuelta",
+            "text": "105,800",
+            "value": 105800,
+            "note": "2 × ₩52.900"
+          },
+          {
+            "label": "Korail Pass 2 días",
+            "text": "131,000",
+            "value": 131000,
+            "note": "2 días en 10",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 5,
+      "faq": [
+        [
+          "¿SRT sigue siendo un tren aparte?",
+          "No. Desde el 1 de septiembre de 2026 los antiguos servicios SRT circulan como KTX y sus trenes se llaman KTX-Sancheon. Todos los trenes de alta velocidad de Seúl, Yongsan y Suseo se reservan en Korail+ o en korail.com."
+        ],
+        [
+          "¿Por qué Suseo es ₩1.500 más barato que la estación de Seúl?",
+          "En la tabla de tarifas del 2026-09-01, los destinos principales de Gyeongbu —Cheonan-Asan, Daejeon, Dongdaegu y Busan— cuestan exactamente ₩1.500 menos desde Suseo que desde la estación de Seúl."
+        ],
+        [
+          "¿Vale la pena el Korail Pass de 2 días para Seúl–Busan?",
+          "No para un solo ida y vuelta. Los billetes sueltos cuestan ₩108.800 frente a ₩131.000 del pase, así que ahorras ₩22.200 comprando por separado. El pase compensa cuando añades otro viaje largo."
+        ],
+        [
+          "¿Cuándo se abren los billetes de KTX?",
+          "Desde el 1 de octubre de 2026, los billetes se abren dos meses de calendario antes de la salida a las 07:00 KST; por ejemplo, los trenes del 24 de diciembre se abrieron el 24 de octubre a las 07:00."
+        ],
+        [
+          "¿Puedo usar el Korail Pass desde Suseo?",
+          "El aviso actual del pase de Korail ya no incluye SRT entre las exclusiones, pero tampoco confirma expresamente las salidas de Suseo. Confírmalo con Korail (+82-1599-7777) o usa la estación de Seúl o Yongsan si tu plan depende del pase."
+        ]
+      ],
+      "sources": [
+        [
+          "Korail — Tabla oficial de tarifas KTX (2026-09-01) y horarios",
+          "https://www.korail.com/com/userBoard.do?mode=list&schBcid=ticketTable"
+        ],
+        [
+          "Korail — Precios oficiales del Korail Pass (KR Pass)",
+          "https://www.korail.com/com/userMakeContents.do?Device=BH&Version=999999999&menuCode=tw11300"
+        ],
+        [
+          "Korail — Nota de prensa: operación integrada de alta velocidad desde septiembre (5 ago 2026)",
+          "https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=27135"
+        ],
+        [
+          "Ministerio de Tierra, Infraestructura y Transporte — KTX y SRT integrados desde el 1 de septiembre (31 ago 2026)",
+          "https://www.korea.kr/news/policyNewsView.do?newsId=148970889"
+        ],
+        [
+          "Ministerio de Tierra, Infraestructura y Transporte — Billetes de tren con 2 meses de antelación desde el 1 de octubre (1 oct 2026)",
+          "https://www.korea.kr/multi/visualNewsView.do?newsId=148972799"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>La respuesta corta: qué cambió el 1 de septiembre de 2026</h2>\n<p>El <strong>1 de septiembre de 2026</strong> Korail y SR completaron su fusión y <strong>SRT pasó a ser KTX</strong>. Los trenes que eran de SRT circulan ahora como <strong>KTX-Sancheon</strong>, y todos los trenes de alta velocidad —desde Seúl, Yongsan o Suseo— se buscan y reservan en la app <strong>Korail+</strong> (lanzada el 3 de agosto de 2026) o en korail.com. Suseo y la estación de Seúl siguen siendo dos estaciones distintas.</p>\n<p>Las tarifas KTX bajaron al nivel de SRT, una media del <strong>10%</strong>: <strong>Seúl–Busan pasó de ₩59.800 a ₩54.400</strong> y Yongsan–Gwangju Songjeong de ₩46.800 a ₩42.000. Desde <strong>Suseo</strong>, Busan cuesta <strong>₩52.900</strong>, ₩1.500 menos que desde la estación de Seúl, igual que en las otras paradas principales de la línea Gyeongbu.</p>\n<p>Para un ida y vuelta Seúl–Busan normal, los billetes sueltos cuestan <strong>₩108.800</strong> (₩105.800 desde Suseo), frente a <strong>₩131.000 del Korail Pass de 2 días</strong>. Si ese es todo el viaje, el pase pierde por ₩22.200.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>Tarifas de alta velocidad tras la fusión (adulto, solo ida)</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Tarifas KTX de adulto, solo ida, según la tabla oficial de Korail vigente desde el 1 de septiembre de 2026 (clase estándar / primera clase)</caption>\n<thead><tr><th scope='col'>Ruta</th><th scope='col'>Estándar</th><th scope='col'>Primera clase</th><th scope='col'>Nota</th></tr></thead>\n<tbody>\n<tr><td>Seúl → Busan</td><td class='num'>₩54.400</td><td class='num'>₩78.900</td><td>Mín. 2 h 18 min (KTX-Cheongryong); antes ₩59.800</td></tr>\n<tr><td>Suseo → Busan</td><td class='num'>₩52.900</td><td class='num'>₩76.700</td><td>Mín. 2 h 11 min (lun, vie–dom) · 2 h 19 min diario</td></tr>\n<tr><td>Seúl → Dongdaegu</td><td class='num'>₩39.000</td><td class='num'>₩56.600</td><td>Suseo → Dongdaegu: ₩37.500 (−₩1.500)</td></tr>\n<tr><td>Seúl → Daejeon</td><td class='num'>₩21.600</td><td class='num'>₩31.300</td><td>Suseo → Daejeon: ₩20.100 (−₩1.500)</td></tr>\n<tr><td>Yongsan → Gwangju Songjeong</td><td class='num'>₩42.000</td><td class='num'>₩60.900</td><td>Suseo → Gwangju Songjeong: ₩40.900</td></tr>\n<tr><td>Seúl → Gangneung (KTX-Eum)</td><td class='num'>₩27.600</td><td class='num'>₩33.100</td><td>Sin salida desde Suseo; la clase superior es «u-deung-sil»</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Tabla de tarifas KTX de Korail (2026-09-01) y horario KTX, revisados el 24 de diciembre de 2026. La primera clase es la tarifa más el suplemento de primera clase. Un mismo par de estaciones puede costar menos por otra ruta: Suseo–Busan vía Gupo, ₩47.800; manda la pantalla de reserva.</p>\n<p>Si el tiempo importa menos que el dinero, ese mismo día hay <strong>ITX-Saemaeul / ITX-Maeum por ₩42.600</strong> (unas 4 h 34 min–5 h 16 min) y <strong>Mugunghwa por ₩28.600</strong> (unas 5 h 20 min–6 h 16 min).</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='korail-pass'>Korail Pass 2026: precios oficiales y qué incluye</h2>\n<p>El <strong>Korail Pass (KR Pass)</strong> se vende solo a titulares de pasaporte extranjero, no a coreanos. Se compra un número fijo de días de viaje —de 2 a 5— para usar en cualquier fecha dentro de los 10 días posteriores a la fecha de inicio. Incluye reserva de asiento: hasta dos por persona y día, reservables desde dos meses antes de la salida. Un asiento de primera clase cuesta un 50% adicional de la tarifa de primera clase de esa ruta.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Precios oficiales del Korail Pass (pase selectivo), adulto 13+ / niño 6–12, revisados el 24 de diciembre de 2026</caption>\n<thead><tr><th scope='col'>Pase</th><th scope='col'>Adulto (13+)</th><th scope='col'>Niño (6–12)</th></tr></thead>\n<tbody>\n<tr><td>Pase de 2 días</td><td class='num'>₩131.000</td><td class='num'>₩66.000</td></tr>\n<tr><td>Pase de 3 días</td><td class='num'>₩186.000</td><td class='num'>₩93.000</td></tr>\n<tr><td>Pase de 4 días</td><td class='num'>₩234.000</td><td class='num'>₩117.000</td></tr>\n<tr><td>Pase de 5 días</td><td class='num'>₩275.000</td><td class='num'>₩138.000</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Página oficial de Korail Pass de Korail. Un niño menor de 6 años viaja gratis con cada adulto 13+. No incluye: ferrocarriles metropolitanos ni trenes turísticos temporales.</p>\n<p>El pase es para trenes de Korail, así que no incluye el metro de Seúl ni el tren del aeropuerto: para eso hace falta una tarjeta T-money o un billete aparte.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='break-even'>Punto de equilibrio: cuándo ganan los billetes sueltos</h2>\n<ul>\n<li><strong>Seúl ↔ Busan ida y vuelta:</strong> ₩108.800 frente a ₩131.000 del pase de 2 días → los billetes sueltos ahorran <strong>₩22.200</strong>.</li>\n<li><strong>Suseo ↔ Busan ida y vuelta:</strong> ₩105.800 frente a ₩131.000 → los billetes sueltos ahorran <strong>₩25.200</strong>.</li>\n<li><strong>Pase de 3 días:</strong> ₩186.000 frente a un ida y vuelta Seúl–Busan más un ida y vuelta Seúl–Dongdaegu (₩108.800 + ₩78.000 = ₩186.800) → el pase ahorra solo <strong>₩800</strong>.</li>\n</ul>\n<p>Cuenta en equivalentes de un Seúl–Busan de ida: el pase de 2 días es ₩131.000 ÷ ₩54.400 ≈ <strong>2,4 viajes</strong>, y un ida y vuelta es solo 2,0. El pase solo sale rentable si se añade un segundo viaje largo.</p>\n<p><strong>Aviso sobre Suseo:</strong> el aviso vigente del pase de Korail ya no menciona SRT entre las exclusiones, pero tampoco dice expresamente que las salidas de Suseo estén incluidas. Si tu plan depende de salir de Suseo con el pase, confirma con Korail (+82-1599-7777), compra billetes sueltos o sal desde Seúl o Yongsan, que siempre estuvieron incluidos.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='booking'>Reserva: Korail+, dos meses antes a las 07:00 KST</h2>\n<p>Korail+ se lanzó el <strong>3 de agosto de 2026</strong> y reúne en una búsqueda todos los trenes de Seúl, Yongsan y Suseo. Desde el <strong>1 de octubre de 2026</strong>, la ventana de reserva pasó de un mes a <strong>dos meses</strong> antes de la salida: los billetes se abren a las <strong>07:00 KST</strong> dos meses de calendario antes de la fecha de viaje; un tren del 24 de diciembre se abrió el 24 de octubre a las 07:00.</p>\n<p>Korail explicó el cambio pensando en los visitantes extranjeros: los billetes de avión suelen comprarse con dos meses de antelación, y ahora el tren se puede reservar al mismo tiempo. El ministerio también prevé ampliar el servicio de 7 a 10 idiomas a finales de año y añadir pagos sencillos globales como WeChat Pay y Alipay.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='terms'>Cuánto duran las tarifas rebajadas</h2>\n<p>La tabla de tarifas lleva la condición de la revisión de la fusión: las tarifas KTX se fijan un <strong>10% más bajas de media durante tres años</strong> desde septiembre de 2026, y Korail señala que podrán ajustarse más adelante según la inflación y otros modos de transporte.</p>\n<p>Otros cambios del mismo día: los pasajeros de la línea Suseo ahora acumulan <strong>5% de millaje</strong> y reciben un <strong>30% de descuento</strong> en el tramo de tren convencional que conecta; los KTX pasan de 379 a 402 servicios entre semana y de 431 a 457 en fin de semana, con unos 15.679 asientos más entre semana y 17.655 en fin de semana. La división de gestión de la integración funciona hasta tres años.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>Tres comprobaciones antes de reservar</h2>\n<ol>\n<li><strong>Lee la estación de salida, no el nombre del tren.</strong> Seúl, Yongsan y Suseo son tres estaciones distintas, y un KTX-Sancheon puede salir de cualquiera.</li>\n<li><strong>Compara el par de estaciones.</strong> Desde Suseo, los destinos principales de Gyeongbu son ₩1.500 más baratos que desde la estación de Seúl, pero otra ruta puede ser aún más barata: Suseo–Busan vía Gupo, ₩47.800.</li>\n<li><strong>Haz la cuenta del pase primero.</strong> Un ida y vuelta Seúl–Busan cuesta ₩108.800; el Korail Pass de 2 días, ₩131.000.</li>\n</ol>\n</section>"
+    },
+    "id": {
+      "short": "Tarif KTX ₩54.400 dan impas Korail Pass",
+      "kicker": "Blog K-TripKit · Bandara & transportasi",
+      "h1": "KTX vs Suseo KTX (ex-SRT) & Korail Pass 2026: tarif baru ₩54.400 dan hitungan untung-rugi",
+      "title": "KTX vs Suseo KTX & Korail Pass 2026: tarif ₩54.400",
+      "headline": "Setelah SRT bergabung: Seoul–Busan ₩54.400, Suseo–Busan ₩52.900, Korail Pass 2 hari ₩131.000",
+      "lead": "Sejak 1 September 2026 SRT digabung ke KTX dan Seoul–Busan turun dari ₩59.800 ke ₩54.400 (Suseo ₩52.900). Tiket PP Seoul–Busan ₩108.800, ₩22.200 lebih murah daripada Korail Pass 2 hari (₩131.000). Ini tarif, waktu tempuh, aturan pass, dan jendela pemesanan dua bulan yang baru, dari tabel resmi Korail.",
+      "description": "Setelah SRT digabung ke KTX pada 1 September 2026, rute Seoul–Busan turun jadi ₩54.400 (Suseo ₩52.900). Bandingkan harga, waktu tempuh, dan Korail Pass 2 hari (₩131.000).",
+      "summary": [
+        "Sejak 1 September 2026 SRT digabung ke KTX: kereta bekas SRT kini KTX-Sancheon, dan semua kereta cepat dari Seoul, Yongsan, Suseo dipesan di Korail+.",
+        "Seoul–Busan kelas standar turun dari ₩59.800 ke ₩54.400; Suseo–Busan ₩52.900, ₩1.500 lebih murah daripada Stasiun Seoul.",
+        "PP Seoul–Busan ₩108.800, hemat ₩22.200 dibanding Korail Pass 2 hari (₩131.000). Mulai 1 Oktober tiket dibuka dua bulan sebelumnya pukul 07:00 KST."
+      ],
+      "keywords": [
+        "tarif KTX",
+        "KTX Suseo",
+        "penggabungan SRT",
+        "Korail Pass",
+        "KR Pass 2026",
+        "kereta Seoul Busan"
+      ],
+      "cover_alt": "Lukisan cat air hangat kereta cepat KTX memasuki Stasiun Seoul saat senja musim dingin, gedung tua Stasiun Seoul berkubah dan Namsan Seoul Tower di belakang, salju lembut dan pelancong dengan koper",
+      "figure_alt": "Grafik batang biaya pulang-pergi dan pass: Seoul–Busan PP 108.800 won, Suseo–Busan PP 105.800 won, Korail Pass 2 hari 131.000 won",
+      "figure_caption": "Pulang-pergi (dua tiket kelas standar) menurut tabel tarif KTX 1 September 2026 dibanding Korail Pass 2 hari (won). Tabel tarif resmi Korail dan daftar harga Korail Pass, dicek 24 Des 2026.",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "Seoul ↔ Busan PP",
+            "text": "108,800",
+            "value": 108800,
+            "note": "2 × ₩54.400"
+          },
+          {
+            "label": "Suseo ↔ Busan PP",
+            "text": "105,800",
+            "value": 105800,
+            "note": "2 × ₩52.900"
+          },
+          {
+            "label": "Korail Pass 2 hari",
+            "text": "131,000",
+            "value": 131000,
+            "note": "2 hari dalam 10",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 5,
+      "faq": [
+        [
+          "Apakah SRT masih kereta terpisah?",
+          "Tidak. Sejak 1 September 2026 layanan bekas SRT beroperasi sebagai KTX dan rangkaiannya bernama KTX-Sancheon. Semua kereta cepat dari Seoul, Yongsan, dan Suseo dipesan di Korail+ atau korail.com."
+        ],
+        [
+          "Kenapa Suseo ₩1.500 lebih murah daripada Stasiun Seoul?",
+          "Pada tabel tarif 2026-09-01, tujuan utama Gyeongbu —Cheonan-Asan, Daejeon, Dongdaegu, dan Busan— berharga tepat ₩1.500 lebih murah dari Suseo daripada dari Stasiun Seoul."
+        ],
+        [
+          "Apakah Korail Pass 2 hari untung untuk Seoul–Busan?",
+          "Tidak untuk satu kali pulang-pergi. Tiket satuan ₩108.800 dibanding ₩131.000 untuk pass, jadi Anda hemat ₩22.200 dengan membeli terpisah. Pass baru untung setelah ditambah perjalanan jarak jauh lain."
+        ],
+        [
+          "Kapan tiket KTX dibuka?",
+          "Mulai 1 Oktober 2026, tiket dibuka dua bulan kalender sebelum keberangkatan pukul 07:00 KST — misalnya kereta 24 Desember dijual pada 24 Oktober pukul 07:00."
+        ],
+        [
+          "Bisakah saya memakai Korail Pass dari Suseo?",
+          "Pemberitahuan pass Korail saat ini tidak lagi mencantumkan SRT sebagai pengecualian, tetapi juga tidak menegaskan keberangkatan Suseo. Tanyakan ke Korail (+82-1599-7777) atau gunakan Stasiun Seoul atau Yongsan jika rencana Anda bergantung pada pass."
+        ]
+      ],
+      "sources": [
+        [
+          "Korail — Tabel tarif KTX (2026-09-01) dan jadwal kereta",
+          "https://www.korail.com/com/userBoard.do?mode=list&schBcid=ticketTable"
+        ],
+        [
+          "Korail — Harga resmi Korail Pass (KR Pass)",
+          "https://www.korail.com/com/userMakeContents.do?Device=BH&Version=999999999&menuCode=tw11300"
+        ],
+        [
+          "Korail — Siaran pers: operasi terpadu kereta cepat mulai September (5 Agu 2026)",
+          "https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=27135"
+        ],
+        [
+          "Kementerian Perhubungan (MOLIT) — KTX dan SRT terintegrasi mulai 1 September (31 Agu 2026)",
+          "https://www.korea.kr/news/policyNewsView.do?newsId=148970889"
+        ],
+        [
+          "Kementerian Perhubungan (MOLIT) — Tiket kereta dibuka 2 bulan sebelumnya mulai 1 Oktober (1 Okt 2026)",
+          "https://www.korea.kr/multi/visualNewsView.do?newsId=148972799"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>Jawaban singkat: apa yang berubah pada 1 September 2026</h2>\n<p>Pada <strong>1 September 2026</strong> Korail dan SR menuntaskan penggabungan, dan <strong>SRT menjadi KTX</strong>. Kereta bekas SRT kini beroperasi sebagai <strong>KTX-Sancheon</strong>, dan semua kereta cepat — dari Seoul, Yongsan, atau Suseo — dicari dan dipesan di aplikasi <strong>Korail+</strong> (diluncurkan 3 Agustus 2026) atau di korail.com. Suseo dan Stasiun Seoul tetap dua stasiun berbeda.</p>\n<p>Tarif KTX diturunkan ke level SRT, rata-rata <strong>10%</strong>: <strong>Seoul–Busan turun dari ₩59.800 ke ₩54.400</strong> dan Yongsan–Gwangju Songjeong dari ₩46.800 ke ₩42.000. Dari <strong>Suseo</strong>, Busan berbiaya <strong>₩52.900</strong> — ₩1.500 lebih murah daripada dari Stasiun Seoul, seperti di perhentian utama Jalur Gyeongbu lainnya.</p>\n<p>Untuk perjalanan pulang-pergi Seoul–Busan biasa, tiket satuan berjumlah <strong>₩108.800</strong> (₩105.800 dari Suseo), dibanding <strong>₩131.000 untuk Korail Pass 2 hari</strong>. Jika hanya itu seluruh perjalanan Anda, pass kalah ₩22.200.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>Tarif kereta cepat setelah penggabungan (dewasa sekali jalan)</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Tarif KTX dewasa sekali jalan dari tabel tarif resmi Korail yang berlaku 1 September 2026 (kelas standar / first class)</caption>\n<thead><tr><th scope='col'>Rute</th><th scope='col'>Standar</th><th scope='col'>First class</th><th scope='col'>Catatan</th></tr></thead>\n<tbody>\n<tr><td>Seoul → Busan</td><td class='num'>₩54.400</td><td class='num'>₩78.900</td><td>Tercepat 2 j 18 m (KTX-Cheongryong); dulu ₩59.800</td></tr>\n<tr><td>Suseo → Busan</td><td class='num'>₩52.900</td><td class='num'>₩76.700</td><td>Tercepat 2 j 11 m (Sen, Jum–Min) · 2 j 19 m harian</td></tr>\n<tr><td>Seoul → Dongdaegu</td><td class='num'>₩39.000</td><td class='num'>₩56.600</td><td>Suseo → Dongdaegu: ₩37.500 (−₩1.500)</td></tr>\n<tr><td>Seoul → Daejeon</td><td class='num'>₩21.600</td><td class='num'>₩31.300</td><td>Suseo → Daejeon: ₩20.100 (−₩1.500)</td></tr>\n<tr><td>Yongsan → Gwangju Songjeong</td><td class='num'>₩42.000</td><td class='num'>₩60.900</td><td>Suseo → Gwangju Songjeong: ₩40.900</td></tr>\n<tr><td>Seoul → Gangneung (KTX-Eum)</td><td class='num'>₩27.600</td><td class='num'>₩33.100</td><td>Tidak ada layanan dari Suseo; kelas atasnya «u-deung-sil»</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Tabel tarif KTX Korail (2026-09-01) dan jadwal KTX, dicek 24 Des 2026. First class adalah tarif ditambah biaya first class. Pasangan stasiun yang sama bisa lebih murah lewat rute lain — Suseo–Busan lewat Gupo ₩47.800 — jadi layar pemesanan yang menentukan.</p>\n<p>Jika waktu tidak lebih penting daripada uang, di hari yang sama ada <strong>ITX-Saemaeul / ITX-Maeum ₩42.600</strong> (sekitar 4 j 34 m–5 j 16 m) dan <strong>Mugunghwa ₩28.600</strong> (sekitar 5 j 20 m–6 j 16 m).</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='korail-pass'>Korail Pass 2026: harga resmi dan cakupannya</h2>\n<p><strong>Korail Pass (KR Pass)</strong> hanya dijual kepada pemegang paspor asing, bukan warga Korea. Anda membeli jumlah hari perjalanan tetap — 2 hingga 5 — untuk dipakai pada hari mana pun dalam 10 hari sejak tanggal mulai. Reservasi kursi sudah termasuk: hingga dua kursi per orang per hari, dapat dipesan mulai dua bulan sebelum keberangkatan. Kursi first class menambah 50% dari tarif first class rute itu.</p>\n<div class='table-wrap'><table class='data'>\n<caption>Harga resmi Korail Pass (Select Pass), dewasa 13+ / anak 6–12, dicek 24 Des 2026</caption>\n<thead><tr><th scope='col'>Pass</th><th scope='col'>Dewasa (13+)</th><th scope='col'>Anak (6–12)</th></tr></thead>\n<tbody>\n<tr><td>Pass 2 hari</td><td class='num'>₩131.000</td><td class='num'>₩66.000</td></tr>\n<tr><td>Pass 3 hari</td><td class='num'>₩186.000</td><td class='num'>₩93.000</td></tr>\n<tr><td>Pass 4 hari</td><td class='num'>₩234.000</td><td class='num'>₩117.000</td></tr>\n<tr><td>Pass 5 hari</td><td class='num'>₩275.000</td><td class='num'>₩138.000</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Halaman resmi Korail Pass milik Korail. Satu anak di bawah 6 tahun gratis per dewasa 13+. Tidak termasuk: kereta metropolitan dan kereta wisata sementara.</p>\n<p>Pass ini untuk kereta Korail, jadi tidak mencakup subway Seoul atau kereta bandara; untuk itu perlu kartu T-money atau tiket terpisah.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='break-even'>Titik impas: kapan tiket satuan menang</h2>\n<ul>\n<li><strong>Seoul ↔ Busan PP:</strong> ₩108.800 vs pass 2 hari ₩131.000 → tiket satuan hemat <strong>₩22.200</strong>.</li>\n<li><strong>Suseo ↔ Busan PP:</strong> ₩105.800 vs pass 2 hari ₩131.000 → tiket satuan hemat <strong>₩25.200</strong>.</li>\n<li><strong>Pass 3 hari:</strong> ₩186.000 vs Seoul–Busan PP plus Seoul–Dongdaegu PP (₩108.800 + ₩78.000 = ₩186.800) → pass hanya hemat <strong>₩800</strong>.</li>\n</ul>\n<p>Hitung dalam ekuivalen sekali jalan Seoul–Busan: pass 2 hari adalah ₩131.000 ÷ ₩54.400 ≈ <strong>2,4 perjalanan</strong>, sedangkan PP hanya 2,0. Pass baru menguntungkan bila ditambah perjalanan jarak jauh kedua.</p>\n<p><strong>Catatan Suseo:</strong> pemberitahuan pass Korail saat ini tidak lagi menyebut SRT sebagai pengecualian, tetapi juga tidak menyatakan terus terang bahwa keberangkatan Suseo tercakup. Jika rencana Anda bergantung pada naik dari Suseo dengan pass, konfirmasi ke Korail (+82-1599-7777), beli tiket satuan, atau berangkat dari Stasiun Seoul atau Yongsan yang memang selalu tercakup.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='booking'>Pemesanan: Korail+, dua bulan sebelumnya pukul 07:00 KST</h2>\n<p>Korail+ diluncurkan pada <strong>3 Agustus 2026</strong>, dan semua kereta cepat dari Seoul, Yongsan, dan Suseo muncul dalam satu pencarian. Mulai <strong>1 Oktober 2026</strong>, jendela pemesanan berlipat dari satu bulan menjadi <strong>dua bulan</strong> sebelum keberangkatan: tiket dibuka pukul <strong>07:00 KST</strong> dua bulan kalender sebelum tanggal perjalanan — kereta 24 Desember dibuka 24 Oktober pukul 07:00.</p>\n<p>Korail menjelaskan perubahan ini dengan mempertimbangkan wisatawan asing: tiket pesawat biasanya dibeli dua bulan sebelumnya, jadi tiket kereta kini bisa dipesan pada saat yang sama. Kementerian juga berencana memperluas layanan dari 7 menjadi 10 bahasa hingga akhir tahun dan menambah pembayaran global seperti WeChat Pay dan Alipay.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='terms'>Berapa lama tarif rendah berlaku</h2>\n<p>Tabel tarif mencantumkan syarat peninjauan penggabungan: tarif KTX ditetapkan rata-rata <strong>10% lebih rendah selama tiga tahun</strong> sejak September 2026, dengan catatan Korail bahwa tarif dapat disesuaikan kemudian tergantung inflasi dan moda transportasi lain.</p>\n<p>Perubahan lain di hari yang sama: penumpang jalur Suseo kini mendapat <strong>mil 5%</strong> dan <strong>diskon 30%</strong> pada segmen kereta biasa penyambung; layanan KTX naik dari 379 ke 402 perjalanan hari kerja dan 431 ke 457 akhir pekan, menambah sekitar 15.679 kursi hari kerja dan 17.655 kursi akhir pekan. Divisi manajemen integrasi berjalan hingga tiga tahun.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>Tiga pemeriksaan sebelum memesan</h2>\n<ol>\n<li><strong>Baca stasiun keberangkatan, bukan nama kereta.</strong> Seoul, Yongsan, dan Suseo adalah tiga stasiun berbeda, dan KTX-Sancheon bisa berangkat dari salah satunya.</li>\n<li><strong>Bandingkan pasangan stasiun.</strong> Dari Suseo, tujuan utama Gyeongbu ₩1.500 lebih murah daripada dari Stasiun Seoul, tetapi rute lain bisa lebih murah lagi — Suseo–Busan lewat Gupo ₩47.800.</li>\n<li><strong>Hitung pass dulu.</strong> PP Seoul–Busan ₩108.800; Korail Pass 2 hari ₩131.000.</li>\n</ol>\n</section>"
+    },
+    "ja": {
+      "short": "KTX統合運賃₩54,400とKRパスの損益分岐",
+      "kicker": "K-TripKit ブログ · 交通・空港",
+      "h1": "2026年KTXと水西発KTX（旧SRT）・コレールパス比較：新運賃₩54,400と損益分岐点",
+      "title": "2026 KTX・水西発KTX・コレールパス比較：新運賃₩54,400と損益分岐",
+      "headline": "KTX統合後の運賃：ソウル〜釜山₩54,400、水西〜釜山₩52,900 — KRパス2日券₩131,000",
+      "lead": "2026年9月1日のSRT統合でソウル〜釜山は₩59,800から₩54,400に下がり、水西発釜山は₩52,900です。ソウル〜釜山往復₩108,800はKRパス2日券（₩131,000）より₩22,200安く、公式運賃表・パス料金・予約ルールを整理しました。",
+      "description": "2026年9月1日のSRT統合後、ソウル〜釜山₩54,400、水西〜釜山₩52,900、KRパス2日券₩131,000。運賃・所要時間・損益分岐と2か月前発売のルールを比較します。",
+      "summary": [
+        "2026年9月1日にSRTがKTXへ統合され、旧SRTはKTX-山川に。ソウル・龍山・水西発の高速列車はすべて「Korail+」で検索・予約できます。",
+        "ソウル〜釜山の一般室は₩59,800から₩54,400に値下げ、水西〜釜山は₩52,900（ソウル駅より₩1,500安）。",
+        "ソウル〜釜山往復₩108,800はKRパス2日券（₩131,000）より₩22,200お得。10月1日からは出発2か月前の07:00 KSTに発売します。"
+      ],
+      "keywords": [
+        "KTX 運賃",
+        "水西 KTX",
+        "SRT 統合",
+        "コレールパス",
+        "KRパス 2026",
+        "ソウル 釜山 電車"
+      ],
+      "cover_alt": "冬の夕暮れ、ソウル駅へ入るKTX高速列車を描いた温かい水彩画：ドームのある旧ソウル駅舎と南山ソウルタワー、舞う雪、荷物を持った旅行者たち",
+      "figure_alt": "往復・パス料金の棒グラフ：ソウル↔釜山往復₩108,800、水西↔釜山往復₩105,800、KRパス2日券₩131,000",
+      "figure_caption": "2026年9月1日基準のKTX運賃表による往復（一般室2枚）とKRパス2日券の比較（ウォン）。コレール公式運賃表・コレールパス料金表、2026年12月24日確認。",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "ソウル↔釜山 往復",
+            "text": "108,800",
+            "value": 108800,
+            "note": "2 × ₩54,400"
+          },
+          {
+            "label": "水西↔釜山 往復",
+            "text": "105,800",
+            "value": 105800,
+            "note": "2 × ₩52,900"
+          },
+          {
+            "label": "KRパス2日券",
+            "text": "131,000",
+            "value": 131000,
+            "note": "10日以内2日",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 5,
+      "faq": [
+        [
+          "SRTは今も別の列車ですか？",
+          "いいえ。2026年9月1日から旧SRTの列車はKTXとして運転され、車両名はKTX-山川です。ソウル・龍山・水西発の高速列車はすべてKorail+かコレールのホームページで予約します。"
+        ],
+        [
+          "水西発がソウル駅より₩1,500安いのはなぜですか？",
+          "2026年9月1日運賃表では、京釜線の主要目的地（天安牙山・大田・東大邱・釜山）は水西発がソウル駅発より一律₩1,500安く設定されています。"
+        ],
+        [
+          "ソウル〜釜山の往復だけならKRパス2日券は得ですか？",
+          "いいえ。単品は₩108,800、2日券は₩131,000なので、単品の方が₩22,200安いです。パスが得になるのは長距離の移動がもう一つ加わったときです。"
+        ],
+        [
+          "KTXの切符はいつ発売されますか？",
+          "2026年10月1日から、乗車日の2か月前の同じ日付の07:00 KSTです。例えば12月24日の列車は10月24日07:00に発売されました。"
+        ],
+        [
+          "水西駅からコレールパスは使えますか？",
+          "現行のパス案内はSRTを除外対象に挙げなくなりましたが、水西発が対象だと明記もしていません。コレール（+82-1599-7777）に確認するか、パス前提ならソウル駅・龍山駅発を選んでください。"
+        ]
+      ],
+      "sources": [
+        [
+          "コレール（KORAIL）— KTX運賃表（2026-09-01基準）・列車時刻表",
+          "https://www.korail.com/com/userBoard.do?mode=list&schBcid=ticketTable"
+        ],
+        [
+          "コレール — コレールパス（KR PASS）公式料金",
+          "https://www.korail.com/com/userMakeContents.do?Device=BH&Version=999999999&menuCode=tw11300"
+        ],
+        [
+          "コレール — 報道資料：9月から高速鉄道を統合運営（2026-08-05）",
+          "https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=27135"
+        ],
+        [
+          "国土交通部 — 9月1日からKTX・SRTを統合運行（2026-08-31）",
+          "https://www.korea.kr/news/policyNewsView.do?newsId=148970889"
+        ],
+        [
+          "国土交通部 — 10月1日から鉄道乗車券の予約期間を2か月前に拡大（2026-10-01）",
+          "https://www.korea.kr/multi/visualNewsView.do?newsId=148972799"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>先に結論：2026年9月1日に何が変わったか</h2>\n<p><strong>2026年9月1日</strong>、コレールとSRの統合が完了し、<strong>SRTはKTXに統合</strong>されました。旧SRT車両は<strong>KTX-山川</strong>として走り、ソウル・龍山・水西発の高速列車はすべて統合アプリ<strong>Korail+</strong>（2026年8月3日開始）またはコレールのホームページで検索・予約します。水西駅とソウル駅は今も別の駅です。</p>\n<p>KTX運賃はSRT並みに平均<strong>10%</strong>下がりました。<strong>ソウル〜釜山は₩59,800から₩54,400</strong>、龍山〜光州松汀は₩46,800から₩42,000です。<strong>水西</strong>発釜山は<strong>₩52,900</strong>で、ソウル駅発より₩1,500安く、京釜線の主要停車駅でも同じです。</p>\n<p>ソウル〜釜山の単純往復なら、単品2枚が<strong>₩108,800</strong>（水西発₩105,800）、<strong>KRパス2日券は₩131,000</strong>です。それが旅のすべてなら、パスの方が₩22,200高くつきます。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>統合後の高速列車運賃（大人・片道）</h2>\n<div class='table-wrap'><table class='data'>\n<caption>コレールKTX運賃表（2026年9月1日基準）大人片道運賃 — 一般室／特室</caption>\n<thead><tr><th scope='col'>区間</th><th scope='col'>一般室</th><th scope='col'>特室</th><th scope='col'>備考</th></tr></thead>\n<tbody>\n<tr><td>ソウル → 釜山</td><td class='num'>₩54,400</td><td class='num'>₩78,900</td><td>最速2時間18分（KTX-青龍）・旧₩59,800</td></tr>\n<tr><td>水西 → 釜山</td><td class='num'>₩52,900</td><td class='num'>₩76,700</td><td>最速2時間11分（月・金〜日）・毎日は最速2時間19分</td></tr>\n<tr><td>ソウル → 東大邱</td><td class='num'>₩39,000</td><td class='num'>₩56,600</td><td>水西発：₩37,500（−₩1,500）</td></tr>\n<tr><td>ソウル → 大田</td><td class='num'>₩21,600</td><td class='num'>₩31,300</td><td>水西発：₩20,100（−₩1,500）</td></tr>\n<tr><td>龍山 → 光州松汀</td><td class='num'>₩42,000</td><td class='num'>₩60,900</td><td>水西発：₩40,900</td></tr>\n<tr><td>ソウル → 江陵（KTX-イウム）</td><td class='num'>₩27,600</td><td class='num'>₩33,100</td><td>水西発なし・上級席は「優等室」</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>コレールKTX運賃表（2026-09-01）とKTX時刻表（2026年11月基準）、2026年12月24日確認。特室は運賃に特室料金を加えた金額です。同じ駅の組み合わせでも経路により安くなります（水西〜釜山・亀浦経由 ₩47,800）。予約画面の金額が基準です。</p>\n<p>時間より料金を優先するなら、同じ日に<strong>ITX-セマウル・ITX-マウム ₩42,600</strong>（約4時間34分〜5時間16分）、<strong>ムグンファ号 ₩28,600</strong>（約5時間20分〜6時間16分）もあります。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='korail-pass'>2026年コレールパス（KR PASS）：公式料金と適用範囲</h2>\n<p><strong>コレールパス（KR PASS）</strong>は外国旅券所持者専用で、韓国国籍者は使えません。開始日から10日以内に使う2〜5日を選んで買う選択型で、座席予約付き（1人1日最大2席、出発2か月前から予約可能）。特室はその区間の特室料金の50%を追加します。</p>\n<div class='table-wrap'><table class='data'>\n<caption>コレールパス（選択パス）公式料金 — 大人（13歳以上）／子供（6〜12歳）、2026年12月24日確認</caption>\n<thead><tr><th scope='col'>パス</th><th scope='col'>大人（13歳以上）</th><th scope='col'>子供（6〜12歳）</th></tr></thead>\n<tbody>\n<tr><td>2日券</td><td class='num'>₩131,000</td><td class='num'>₩66,000</td></tr>\n<tr><td>3日券</td><td class='num'>₩186,000</td><td class='num'>₩93,000</td></tr>\n<tr><td>4日券</td><td class='num'>₩234,000</td><td class='num'>₩117,000</td></tr>\n<tr><td>5日券</td><td class='num'>₩275,000</td><td class='num'>₩138,000</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>コレール公式コレールパスページ。大人1名につき6歳未満1名無料。首都圏電鉄と臨時観光列車は対象外。</p>\n<p>パスはコレールの列車用なので、ソウルの地下鉄と空港鉄道は含みません。地下鉄はT-moneyカードか別の乗車券が必要です。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='break-even'>損益分岐：単品が勝つ場合</h2>\n<ul>\n<li><strong>ソウル↔釜山 往復：</strong>₩108,800 対 2日券₩131,000 → 単品が<strong>₩22,200</strong>お得。</li>\n<li><strong>水西↔釜山 往復：</strong>₩105,800 対 2日券₩131,000 → 単品が<strong>₩25,200</strong>お得。</li>\n<li><strong>3日券：</strong>₩186,000 対 ソウル〜釜山往復＋ソウル〜東大邱往復（₩108,800＋₩78,000＝₩186,800）→ パスが<strong>₩800</strong>お得。</li>\n</ul>\n<p>ソウル〜釜山の片道換算なら、2日券は₩131,000 ÷ ₩54,400 ≈ <strong>2.4回</strong>。往復は2.0回なので足りません。長距離の移動がもう一つ加わって初めてパスが得になります。</p>\n<p><strong>水西発とパスの注意：</strong>コレールの現行パス案内は除外対象からSRTを外し「KTXを含むコレールの列車」と書いていますが、水西発が対象だと明記はしていません。水西駅からパスで出発する予定なら、コレール窓口（+82-1599-7777）に確認するか、単品を買うか、以前から対象のソウル駅・龍山駅発を選びましょう。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='booking'>予約：Korail+、出発2か月前の07:00 KST</h2>\n<p>Korail+は<strong>2026年8月3日</strong>に開始され、ソウル・龍山・水西発の高速列車を一度に検索できます。<strong>2026年10月1日</strong>から乗車券の予約期間が1か月前から<strong>2か月前</strong>に延びました。発券は乗車日の2か月前の同じ日付の<strong>07:00 KST</strong>に始まります（12月24日の列車は10月24日07:00）。</p>\n<p>国土交通部は外国人旅行者の利便性を理由に挙げました。航空券はふつう2か月前に買うので、列車の切符も同じ時点で予約できるようになります。年末までに対応言語を7か国語から10か国語に増やし、WeChat PayやAlipayなどのグローバル決済の導入も進めます。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='terms'>値下げ運賃はいつまで</h2>\n<p>運賃表の冒頭には企業結合審査の条件が書かれています。高速鉄道統合の企業結合審査に伴い、KTX運賃は2026年9月から<strong>3年間平均10%値下げ</strong>が決まり、コレールはその後、物価上昇率や他の交通手段との共存などに応じて調整される可能性があるとしています。</p>\n<p>同じ日の他の変化：水西線の利用者も<strong>5%のマイル</strong>積算と、一般列車への乗り継ぎ時に一般列車運賃の<strong>30%割引</strong>を受けられます。KTXの運行は平日379回から402回、週末431回から457回に増え、平日15,679席、週末17,655席が追加されました。統合事業管理部門は最大3年間運営されます。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>予約前の確認3つ</h2>\n<ol>\n<li><strong>列車名ではなく出発駅を見る。</strong>ソウル駅・龍山駅・水西駅は別の駅で、KTX-山川はどの駅からも出ます。</li>\n<li><strong>駅の組み合わせを比べる。</strong>水西発は京釜線の主要目的地がソウル駅より₩1,500安いですが、経路次第でもっと安くなります（水西〜釜山・亀浦経由 ₩47,800）。</li>\n<li><strong>パスの計算を先にする。</strong>ソウル〜釜山往復₩108,800、KRパス2日券₩131,000です。</li>\n</ol>\n</section>"
+    },
+    "zh-tw": {
+      "short": "KTX 合併票價 ₩54,400 與 Korail Pass 回本",
+      "kicker": "K-TripKit 部落格 · 交通・機場",
+      "h1": "2026 KTX 與水西 KTX（原 SRT）、Korail Pass 比較：新票價 ₩54,400 與回本試算",
+      "title": "2026 KTX 與水西 KTX、Korail Pass 比較：新票價 ₩54,400",
+      "headline": "SRT 合併後票價：首爾—釜山 ₩54,400、水西—釜山 ₩52,900，2日 Korail Pass ₩131,000",
+      "lead": "2026年9月1日 SRT 併入 KTX，首爾—釜山從 ₩59,800 降到 ₩54,400（水西 ₩52,900）。首爾—釜山來回 ₩108,800，比 2日 Korail Pass（₩131,000）便宜 ₩22,200。整理官方票價表、車程、通票規則與 2 個月前開賣的新制。",
+      "description": "2026年9月1日 SRT 併入 KTX 後，首爾—釜山降至 ₩54,400（水西 ₩52,900）。比較車程票價與 2日 Korail Pass（₩131,000）哪個更划算。",
+      "summary": [
+        "2026年9月1日 SRT 併入 KTX，原 SRT 車輛改稱 KTX-山川，首爾、龍山、水西出發的高速列車都在 Korail+ 訂票。",
+        "首爾—釜山一般席從 ₩59,800 降至 ₩54,400，水西—釜山為 ₩52,900（比首爾站便宜 ₩1,500）。",
+        "首爾—釜山來回 ₩108,800，比 2日 Korail Pass（₩131,000）省 ₩22,200。10月1日起於出發 2 個月前 07:00 KST 開賣。"
+      ],
+      "keywords": [
+        "KTX 票價",
+        "水西 KTX",
+        "SRT 合併",
+        "Korail Pass",
+        "KR PASS 2026",
+        "首爾 釜山 火車"
+      ],
+      "cover_alt": "冬夜夕陽下駛入首爾站的 KTX 高速列車溫暖水彩畫：圓頂的舊首爾站建築與南山首爾塔、飄雪、提著行李的旅客",
+      "figure_alt": "來回與通票費用長條圖：首爾↔釜山來回 ₩108,800、水西↔釜山來回 ₩105,800、2日 Korail Pass ₩131,000",
+      "figure_caption": "依 2026年9月1日 KTX 票價表的來回（一般席兩張）與 2日 Korail Pass 價格比較（韓元）。Korail 官方票價表與 Korail Pass 價目表，2026年12月24日查核。",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "首爾↔釜山 來回",
+            "text": "108,800",
+            "value": 108800,
+            "note": "2 × ₩54,400"
+          },
+          {
+            "label": "水西↔釜山 來回",
+            "text": "105,800",
+            "value": 105800,
+            "note": "2 × ₩52,900"
+          },
+          {
+            "label": "Korail Pass 2日券",
+            "text": "131,000",
+            "value": 131000,
+            "note": "10天內任選2日",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 5,
+      "faq": [
+        [
+          "SRT 現在還是獨立的列車嗎？",
+          "不是。2026年9月1日起原 SRT 列車以 KTX 行駛，車輛名稱為 KTX-山川。首爾、龍山、水西出發的高速列車都在 Korail+ 或 Korail 官網訂票。"
+        ],
+        [
+          "為什麼水西比首爾站便宜 ₩1,500？",
+          "2026-09-01 票價表中，京釜線主要目的地（天安牙山、大田、東大邱、釜山）由水西出發一律比首爾站便宜 ₩1,500。"
+        ],
+        [
+          "單純首爾—釜山來回，2日 Korail Pass 划算嗎？",
+          "不划算。單程票兩張 ₩108,800，2日券 ₩131,000，單買省 ₩22,200。要再加一趟長途，通票才划算。"
+        ],
+        [
+          "KTX 車票什麼時候開賣？",
+          "2026年10月1日起，乘車日兩個月前的同一日期 07:00 KST 開賣。例如12月24日的班次在10月24日 07:00 開賣。"
+        ],
+        [
+          "可以從水西站使用 Korail Pass 嗎？",
+          "現行通票說明已不再把 SRT 列為排除，但也沒有明說水西出發包含在內。請向 Korail（+82-1599-7777）確認，或若行程要靠通票，改從首爾站、龍山站出發。"
+        ]
+      ],
+      "sources": [
+        [
+          "Korail — KTX 票價表（2026-09-01 基準）與列車時刻表",
+          "https://www.korail.com/com/userBoard.do?mode=list&schBcid=ticketTable"
+        ],
+        [
+          "Korail — Korail Pass（KR PASS）官方價格",
+          "https://www.korail.com/com/userMakeContents.do?Device=BH&Version=999999999&menuCode=tw11300"
+        ],
+        [
+          "Korail — 新聞稿：9 月起統合營運高速鐵路（2026-08-05）",
+          "https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=27135"
+        ],
+        [
+          "韓國國土交通部 — 9 月 1 日起 KTX、SRT 統合運行（2026-08-31）",
+          "https://www.korea.kr/news/policyNewsView.do?newsId=148970889"
+        ],
+        [
+          "韓國國土交通部 — 10 月 1 日起鐵道車票預售期擴大為 2 個月前（2026-10-01）",
+          "https://www.korea.kr/multi/visualNewsView.do?newsId=148972799"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>先說結論：2026年9月1日改了什麼</h2>\n<p><strong>2026年9月1日</strong>韓國鐵道公社（Korail）與 SR 完成機構合併，<strong>SRT 併入 KTX</strong>。原 SRT 車輛以<strong>KTX-山川</strong>名稱行駛，首爾、龍山、水西出發的高速列車，現在都在整合 App <strong>Korail+</strong>（2026年8月3日推出）或 Korail 官網查詢與訂票。水西站與首爾站仍是兩個不同的車站。</p>\n<p>KTX 票價降到 SRT 水準，平均調降 <strong>10%</strong>。<strong>首爾—釜山從 ₩59,800 降到 ₩54,400</strong>，龍山—光州松汀從 ₩46,800 降到 ₩42,000。<strong>水西</strong>出發到釜山為 <strong>₩52,900</strong>，比首爾站便宜 ₩1,500，京釜線主要站點皆同。</p>\n<p>單純首爾—釜山來回，單程票兩張為 <strong>₩108,800</strong>（水西出發 ₩105,800），<strong>2日 Korail Pass 為 ₩131,000</strong>。若行程只有這樣，通票反而貴 ₩22,200。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>合併後高速鐵路票價（成人單程）</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Korail KTX 票價表（2026年9月1日基準）成人單程票價 — 一般席／特等席</caption>\n<thead><tr><th scope='col'>路線</th><th scope='col'>一般席</th><th scope='col'>特等席</th><th scope='col'>備註</th></tr></thead>\n<tbody>\n<tr><td>首爾 → 釜山</td><td class='num'>₩54,400</td><td class='num'>₩78,900</td><td>最快 2小時18分（KTX-青龍）・原 ₩59,800</td></tr>\n<tr><td>水西 → 釜山</td><td class='num'>₩52,900</td><td class='num'>₩76,700</td><td>最快 2小時11分（週一、週五至日）・每日最快 2小時19分</td></tr>\n<tr><td>首爾 → 東大邱</td><td class='num'>₩39,000</td><td class='num'>₩56,600</td><td>水西出發：₩37,500（−₩1,500）</td></tr>\n<tr><td>首爾 → 大田</td><td class='num'>₩21,600</td><td class='num'>₩31,300</td><td>水西出發：₩20,100（−₩1,500）</td></tr>\n<tr><td>龍山 → 光州松汀</td><td class='num'>₩42,000</td><td class='num'>₩60,900</td><td>水西出發：₩40,900</td></tr>\n<tr><td>首爾 → 江陵（KTX-Eum）</td><td class='num'>₩27,600</td><td class='num'>₩33,100</td><td>無水西班次・上級席為「優等室」</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Korail KTX 票價表（2026-09-01）與 KTX 時刻表（2026年11月基準），2026年12月24日查核。特等席為票價加特等席費用。同一對車站走不同路線可能更便宜（水西—釜山經龜浦 ₩47,800），以訂票畫面金額為準。</p>\n<p>時間不重要、價錢先決的話，同一天還有 <strong>ITX-新村／ITX-心意 ₩42,600</strong>（約4小時34分–5小時16分）、<strong>無窮花號 ₩28,600</strong>（約5小時20分–6小時16分）。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='korail-pass'>2026 Korail Pass（KR PASS）：官方價格與適用範圍</h2>\n<p><strong>Korail Pass（KR PASS）</strong>僅限外國護照持有人購買，韓國籍不能使用。可選 2～5 天的使用日，在開始日起 10 天內任選使用；含座位預約（每人每日最多 2 席，出發 2 個月前可預約）。特等席另加該區間特等席費用的 50%。</p>\n<div class='table-wrap'><table class='data'>\n<caption>Korail Pass（自選通票）官方價格 — 成人（13歲以上）／兒童（6–12歲），2026年12月24日查核</caption>\n<thead><tr><th scope='col'>通票</th><th scope='col'>成人（13歲以上）</th><th scope='col'>兒童（6–12歲）</th></tr></thead>\n<tbody>\n<tr><td>2日券</td><td class='num'>₩131,000</td><td class='num'>₩66,000</td></tr>\n<tr><td>3日券</td><td class='num'>₩186,000</td><td class='num'>₩93,000</td></tr>\n<tr><td>4日券</td><td class='num'>₩234,000</td><td class='num'>₩117,000</td></tr>\n<tr><td>5日券</td><td class='num'>₩275,000</td><td class='num'>₩138,000</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Korail 官方 Korail Pass 頁面。每位成人（13歲以上）可免費攜帶一名未滿6歲兒童。不含首都圈電鐵與臨時觀光列車。</p>\n<p>通票用於 Korail 列車，不含首爾地鐵與機場鐵路；地鐵需 T-money 卡或另外購票。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='break-even'>回本試算：單程票勝出的情況</h2>\n<ul>\n<li><strong>首爾 ↔ 釜山來回：</strong>₩108,800 對 2日券 ₩131,000 → 單買省 <strong>₩22,200</strong>。</li>\n<li><strong>水西 ↔ 釜山來回：</strong>₩105,800 對 2日券 ₩131,000 → 單買省 <strong>₩25,200</strong>。</li>\n<li><strong>3日券：</strong>₩186,000 對 首爾—釜山來回＋首爾—東大邱來回（₩108,800＋₩78,000＝₩186,800）→ 通票只省 <strong>₩800</strong>。</li>\n</ul>\n<p>換算成首爾—釜山單程：2日券 ₩131,000 ÷ ₩54,400 ≈ <strong>2.4 趟</strong>，而來回只有 2.0 趟。要再加一趟長途，通票才划算。</p>\n<p><strong>水西站提醒：</strong>Korail 現行通票說明已把 SRT 從排除名單拿掉，寫成「含 KTX 在內的 Korail 列車」，但並未明說水西出發是否包含。若打算持通票從水西搭車，請先向 Korail（+82-1599-7777）確認、改買單程票，或選一直在範圍內的首爾／龍山站出發。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='booking'>訂票：Korail+，出發 2 個月前 07:00 KST 開賣</h2>\n<p>Korail+ 於 <strong>2026年8月3日</strong>推出，首爾、龍山、水西出發的高速列車可在一次搜尋中查完。<strong>2026年10月1日</strong>起，車票預售期從出發前 1 個月延長為<strong>2 個月</strong>：於乘車日兩個月前的同一日期 <strong>07:00 KST</strong> 開賣（12月24日班次為10月24日 07:00）。</p>\n<p>國土交通部說明這是為了方便外國旅客：機票通常提前 2 個月購買，現在火車票也能同時預訂。年底前也將把支援語言從 7 種擴大到 10 種，並推動 WeChat Pay、Alipay 等全球簡易支付。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='terms'>降價維持多久</h2>\n<p>票價表開頭註明企業合併審查條件：依高速鐵路合併的企業結合審查，KTX 票價自 2026 年 9 月起<strong>3 年間平均降價 10%</strong>，Korail 表示之後可能依物價上漲率與其他交通方式的共生等情況調整。</p>\n<p>同一天的其他變化：水西線旅客也可累積 <strong>5% 里程</strong>，轉乘一般列車時享一般列車票價 <strong>30% 折扣</strong>；KTX 班次平日從 379 班增至 402 班、週末 431 班增至 457 班，平日增 15,679 席、週末增 17,655 席。統合事業管理部門最長運作 3 年。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>訂票前確認三件事</h2>\n<ol>\n<li><strong>看出發站，不是列車名稱。</strong>首爾站、龍山站、水西站是三座不同的車站，KTX-山川哪一站都可能出發。</li>\n<li><strong>比較出發站組合。</strong>水西出發的京釜線主要目的地比首爾站便宜 ₩1,500，但不同路線可能更便宜（水西—釜山經龜浦 ₩47,800）。</li>\n<li><strong>先算通票。</strong>首爾—釜山來回 ₩108,800，2日 Korail Pass ₩131,000。</li>\n</ol>\n</section>"
+    },
+    "zh-cn": {
+      "short": "KTX 合并票价 ₩54,400 与 Korail Pass 回本",
+      "kicker": "K-TripKit 博客 · 交通・机场",
+      "h1": "2026 KTX 与水西 KTX（原 SRT）、Korail Pass 对比：新票价 ₩54,400 与回本测算",
+      "title": "2026 KTX 与水西 KTX、Korail Pass 对比：新票价 ₩54,400",
+      "headline": "SRT 合并后票价：首尔—釜山 ₩54,400、水西—釜山 ₩52,900，2日 Korail Pass ₩131,000",
+      "lead": "2026年9月1日 SRT 并入 KTX，首尔—釜山从 ₩59,800 降到 ₩54,400（水西 ₩52,900）。首尔—釜山往返 ₩108,800，比 2日 Korail Pass（₩131,000）便宜 ₩22,200。整理官方票价表、车程、通票规则与 2 个月前开售的新规。",
+      "description": "2026年9月1日 SRT 并入 KTX 后，首尔—釜山降至 ₩54,400（水西 ₩52,900）。对比车程票价与 2日 Korail Pass（₩131,000）怎么买最省。",
+      "summary": [
+        "2026年9月1日 SRT 并入 KTX，原 SRT 车辆改称 KTX-山川，首尔、龙山、水西出发的高速列车都在 Korail+ 订票。",
+        "首尔—釜山普通席从 ₩59,800 降至 ₩54,400，水西—釜山为 ₩52,900（比首尔站便宜 ₩1,500）。",
+        "首尔—釜山往返 ₩108,800，比 2日 Korail Pass（₩131,000）省 ₩22,200。10月1日起于出发 2 个月前 07:00 KST 开售。"
+      ],
+      "keywords": [
+        "KTX 票价",
+        "水西 KTX",
+        "SRT 合并",
+        "Korail Pass",
+        "KR PASS 2026",
+        "首尔 釜山 火车"
+      ],
+      "cover_alt": "冬夜夕阳下驶入首尔站的 KTX 高速列车温暖水彩画：圆顶的旧首尔站建筑与南山首尔塔、飘雪、提着行李的旅客",
+      "figure_alt": "往返与通票费用条形图：首尔↔釜山往返 ₩108,800、水西↔釜山往返 ₩105,800、2日 Korail Pass ₩131,000",
+      "figure_caption": "依 2026年9月1日 KTX 票价表的往返（普通席两张）与 2日 Korail Pass 价格对比（韩元）。Korail 官方票价表与 Korail Pass 价目表，2026年12月24日核对。",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "首尔↔釜山 往返",
+            "text": "108,800",
+            "value": 108800,
+            "note": "2 × ₩54,400"
+          },
+          {
+            "label": "水西↔釜山 往返",
+            "text": "105,800",
+            "value": 105800,
+            "note": "2 × ₩52,900"
+          },
+          {
+            "label": "Korail Pass 2日券",
+            "text": "131,000",
+            "value": 131000,
+            "note": "10天内任选2日",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 5,
+      "faq": [
+        [
+          "SRT 现在还是独立的列车吗？",
+          "不是。2026年9月1日起原 SRT 列车以 KTX 运行，车辆名称为 KTX-山川。首尔、龙山、水西出发的高速列车都在 Korail+ 或 Korail 官网订票。"
+        ],
+        [
+          "为什么水西比首尔站便宜 ₩1,500？",
+          "2026-09-01 票价表中，京釜线主要目的地（天安牙山、大田、东大邱、釜山）由水西出发一律比首尔站便宜 ₩1,500。"
+        ],
+        [
+          "单纯首尔—釜山往返，2日 Korail Pass 划算吗？",
+          "不划算。单程票两张 ₩108,800，2日券 ₩131,000，单买省 ₩22,200。要再加一趟长途，通票才划算。"
+        ],
+        [
+          "KTX 车票什么时候开售？",
+          "2026年10月1日起，乘车日两个月前的同一日期 07:00 KST 开售。例如12月24日的班次在10月24日 07:00 开售。"
+        ],
+        [
+          "可以从水西站使用 Korail Pass 吗？",
+          "现行通票说明已将 SRT 从排除名单移除，但也没有明说水西出发包含在内。请向 Korail（+82-1599-7777）确认，或若行程要靠通票，改从首尔站、龙山站出发。"
+        ]
+      ],
+      "sources": [
+        [
+          "Korail — KTX 票价表（2026-09-01 基准）与列车时刻表",
+          "https://www.korail.com/com/userBoard.do?mode=list&schBcid=ticketTable"
+        ],
+        [
+          "Korail — Korail Pass（KR PASS）官方价格",
+          "https://www.korail.com/com/userMakeContents.do?Device=BH&Version=999999999&menuCode=tw11300"
+        ],
+        [
+          "Korail — 新闻稿：9 月起整合运营高速铁路（2026-08-05）",
+          "https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=27135"
+        ],
+        [
+          "韩国国土交通部 — 9 月 1 日起 KTX、SRT 合并运行（2026-08-31）",
+          "https://www.korea.kr/news/policyNewsView.do?newsId=148970889"
+        ],
+        [
+          "韩国国土交通部 — 10 月 1 日起铁路车票预售期扩大为 2 个月前（2026-10-01）",
+          "https://www.korea.kr/multi/visualNewsView.do?newsId=148972799"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>先说结论：2026年9月1日改了什么</h2>\n<p><strong>2026年9月1日</strong>韩国铁道公社（Korail）与 SR 完成机构合并，<strong>SRT 并入 KTX</strong>。原 SRT 车辆以<strong>KTX-山川</strong>名称运行，首尔、龙山、水西出发的高速列车，现在都在整合 App <strong>Korail+</strong>（2026年8月3日推出）或 Korail 官网查询和订票。水西站与首尔站仍是两个不同的车站。</p>\n<p>KTX 票价降到 SRT 水平，平均下调 <strong>10%</strong>。<strong>首尔—釜山从 ₩59,800 降到 ₩54,400</strong>，龙山—光州松汀从 ₩46,800 降到 ₩42,000。<strong>水西</strong>出发到釜山为 <strong>₩52,900</strong>，比首尔站便宜 ₩1,500，京釜线主要站点相同。</p>\n<p>单纯首尔—釜山往返，单程票两张为 <strong>₩108,800</strong>（水西出发 ₩105,800），<strong>2日 Korail Pass 为 ₩131,000</strong>。若行程只有这些，通票反而贵 ₩22,200。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>合并后高速铁路票价（成人单程）</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Korail KTX 票价表（2026年9月1日基准）成人单程票价 — 普通席／特等席</caption>\n<thead><tr><th scope='col'>线路</th><th scope='col'>普通席</th><th scope='col'>特等席</th><th scope='col'>备注</th></tr></thead>\n<tbody>\n<tr><td>首尔 → 釜山</td><td class='num'>₩54,400</td><td class='num'>₩78,900</td><td>最快 2小时18分（KTX-青龙）・原 ₩59,800</td></tr>\n<tr><td>水西 → 釜山</td><td class='num'>₩52,900</td><td class='num'>₩76,700</td><td>最快 2小时11分（周一、周五至日）・每日最快 2小时19分</td></tr>\n<tr><td>首尔 → 东大邱</td><td class='num'>₩39,000</td><td class='num'>₩56,600</td><td>水西出发：₩37,500（−₩1,500）</td></tr>\n<tr><td>首尔 → 大田</td><td class='num'>₩21,600</td><td class='num'>₩31,300</td><td>水西出发：₩20,100（−₩1,500）</td></tr>\n<tr><td>龙山 → 光州松汀</td><td class='num'>₩42,000</td><td class='num'>₩60,900</td><td>水西出发：₩40,900</td></tr>\n<tr><td>首尔 → 江陵（KTX-Eum）</td><td class='num'>₩27,600</td><td class='num'>₩33,100</td><td>无水西班次・上级席为“优等室”</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Korail KTX 票价表（2026-09-01）与 KTX 时刻表（2026年11月基准），2026年12月24日核对。特等席为票价加特等席费用。同一对车站走不同线路可能更便宜（水西—釜山经龟浦 ₩47,800），以订票页面金额为准。</p>\n<p>时间不重要、价格优先的话，同一天还有 <strong>ITX-新村／ITX-心意 ₩42,600</strong>（约4小时34分–5小时16分）、<strong>无穷花号 ₩28,600</strong>（约5小时20分–6小时16分）。</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='korail-pass'>2026 Korail Pass（KR PASS）：官方价格与适用范围</h2>\n<p><strong>Korail Pass（KR PASS）</strong>仅限外国护照持有人购买，韩国籍不能使用。可选 2～5 天的使用日，在开始日起 10 天内任选使用；含座位预约（每人每日最多 2 席，出发 2 个月前可预约）。特等席另加该区间特等席费用的 50%。</p>\n<div class='table-wrap'><table class='data'>\n<caption>Korail Pass（自选通票）官方价格 — 成人（13岁以上）／儿童（6–12岁），2026年12月24日核对</caption>\n<thead><tr><th scope='col'>通票</th><th scope='col'>成人（13岁以上）</th><th scope='col'>儿童（6–12岁）</th></tr></thead>\n<tbody>\n<tr><td>2日券</td><td class='num'>₩131,000</td><td class='num'>₩66,000</td></tr>\n<tr><td>3日券</td><td class='num'>₩186,000</td><td class='num'>₩93,000</td></tr>\n<tr><td>4日券</td><td class='num'>₩234,000</td><td class='num'>₩117,000</td></tr>\n<tr><td>5日券</td><td class='num'>₩275,000</td><td class='num'>₩138,000</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Korail 官方 Korail Pass 页面。每位成人（13岁以上）可免费携带一名未满6岁儿童。不含首都圈电铁与临时观光列车。</p>\n<p>通票用于 Korail 列车，不含首尔地铁与机场铁路；地铁需 T-money 卡或另行购票。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='break-even'>回本测算：单程票胜出的情况</h2>\n<ul>\n<li><strong>首尔 ↔ 釜山往返：</strong>₩108,800 对 2日券 ₩131,000 → 单买省 <strong>₩22,200</strong>。</li>\n<li><strong>水西 ↔ 釜山往返：</strong>₩105,800 对 2日券 ₩131,000 → 单买省 <strong>₩25,200</strong>。</li>\n<li><strong>3日券：</strong>₩186,000 对 首尔—釜山往返＋首尔—东大邱往返（₩108,800＋₩78,000＝₩186,800）→ 通票只省 <strong>₩800</strong>。</li>\n</ul>\n<p>换算成首尔—釜山单程：2日券 ₩131,000 ÷ ₩54,400 ≈ <strong>2.4 趟</strong>，而往返只有 2.0 趟。再加上一趟长途，通票才划算。</p>\n<p><strong>水西站提示：</strong>Korail 现行通票说明已将 SRT 从排除名单移除，写成“含 KTX 在内的 Korail 列车”，但并未明确说明水西出发是否包含。若打算持通票从水西乘车，请先向 Korail（+82-1599-7777）确认、改买单程票，或选一直在范围内的首尔／龙山站出发。</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='booking'>订票：Korail+，出发 2 个月前 07:00 KST 开售</h2>\n<p>Korail+ 于 <strong>2026年8月3日</strong>推出，首尔、龙山、水西出发的高速列车可在一次搜索中查完。<strong>2026年10月1日</strong>起，车票预售期从出发前 1 个月延长为<strong>2 个月</strong>：于乘车日两个月前的同一日期 <strong>07:00 KST</strong> 开售（12月24日班次为10月24日 07:00）。</p>\n<p>国土交通部说明这是为了方便外国旅客：机票通常提前 2 个月购买，现在火车票也能同时预订。年底前也将把支持语言从 7 种扩大到 10 种，并推动 WeChat Pay、Alipay 等全球简易支付。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='terms'>降价维持多久</h2>\n<p>票价表开头注明企业合并审查条件：依高速铁路合并的经营者集中审查，KTX 票价自 2026 年 9 月起<strong>3 年间平均降价 10%</strong>，Korail 表示之后可能依物价上涨率与其他交通方式的共生等情况调整。</p>\n<p>同一天的其他变化：水西线旅客也可累积 <strong>5% 里程</strong>，换乘普通列车时享普通列车票价 <strong>30% 折扣</strong>；KTX 班次平日从 379 班增至 402 班、周末 431 班增至 457 班，平日增 15,679 席、周末增 17,655 席。整合事业管理部门最长运作 3 年。</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>订票前确认三件事</h2>\n<ol>\n<li><strong>看出发站，不是列车名称。</strong>首尔站、龙山站、水西站是三座不同的车站，KTX-山川哪一站都可能出发。</li>\n<li><strong>比较出发站组合。</strong>水西出发的京釜线主要目的地比首尔站便宜 ₩1,500，但不同线路可能更便宜（水西—釜山经龟浦 ₩47,800）。</li>\n<li><strong>先算通票。</strong>首尔—釜山往返 ₩108,800，2日 Korail Pass ₩131,000。</li>\n</ol>\n</section>"
+    },
+    "ko": {
+      "short": "KTX 통합 운임 54,400원, 코레일패스 손익분기",
+      "kicker": "K-TripKit 블로그 · 교통·공항",
+      "h1": "2026 KTX·수서발 KTX(옛 SRT)·코레일패스 비교: 인하 운임 54,400원과 손익분기 계산",
+      "title": "2026 KTX·수서발 KTX·코레일패스 비교: 인하 운임 54,400원과 손익분기",
+      "headline": "KTX 통합 뒤 운임: 서울~부산 54,400원, 수서~부산 52,900원 — 코레일패스 2일권 131,000원",
+      "lead": "2026년 9월 1일 SRT가 KTX로 통합되며 서울~부산 운임이 59,800원에서 54,400원으로 내렸고, 수서발 부산은 52,900원입니다. 서울~부산 왕복 108,800원은 코레일패스 2일권(131,000원)보다 22,200원 쌉니다. 운임표·패스 가격·예매 규칙을 공식 자료로 정리했습니다.",
+      "description": "2026년 9월 1일 SRT·KTX 통합 뒤 서울~부산 54,400원, 수서~부산 52,900원, 코레일패스 2일권 131,000원. 운임·소요시간·손익분기와 2개월 전 예매 규칙을 비교합니다.",
+      "summary": [
+        "2026년 9월 1일 SRT가 KTX로 통합돼 옛 SRT는 KTX-산천이 됐고, 서울·용산·수서발 고속열차는 모두 코레일+에서 조회·예매합니다.",
+        "서울~부산 일반실은 59,800원에서 54,400원으로 내렸고 수서~부산은 52,900원(서울역보다 1,500원 저렴)입니다.",
+        "서울~부산 왕복 108,800원은 코레일패스 2일권(131,000원)보다 22,200원 쌉니다. 10월 1일부터는 출발 2개월 전 07:00 KST에 표가 열립니다."
+      ],
+      "keywords": [
+        "KTX 운임",
+        "수서발 KTX",
+        "SRT 통합",
+        "코레일패스",
+        "KR PASS 2026",
+        "서울 부산 기차"
+      ],
+      "cover_alt": "겨울 저녁 노을 아래 서울역으로 들어오는 KTX 고속열차를 그린 따뜻한 수채화: 돔이 있는 옛 서울역 건물과 남산서울타워, 눈발, 짐을 든 여행자들",
+      "figure_alt": "왕복·패스 비용 막대 차트: 서울↔부산 왕복 108,800원, 수서↔부산 왕복 105,800원, 코레일패스 2일권 131,000원",
+      "figure_caption": "2026년 9월 1일 KTX 운임표 기준 왕복(일반실 2장)과 코레일패스 2일권 가격 비교(원). 코레일 공식 운임표·코레일패스 가격표, 2026-12-24 확인.",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "서울↔부산 왕복",
+            "text": "108,800",
+            "value": 108800,
+            "note": "2 × 54,400원"
+          },
+          {
+            "label": "수서↔부산 왕복",
+            "text": "105,800",
+            "value": 105800,
+            "note": "2 × 52,900원"
+          },
+          {
+            "label": "코레일패스 2일권",
+            "text": "131,000",
+            "value": 131000,
+            "note": "10일 내 2일",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 5,
+      "faq": [
+        [
+          "SRT는 아직 별도 열차인가요?",
+          "아니요. 2026년 9월 1일부터 옛 SRT 열차는 KTX로 운행되고 차량 이름은 KTX-산천입니다. 서울·용산·수서발 고속열차는 모두 코레일+나 코레일 누리집에서 예매합니다."
+        ],
+        [
+          "수서역이 서울역보다 1,500원 싼 이유는 무엇인가요?",
+          "2026년 9월 1일 운임표에서 천안아산·대전·동대구·부산 등 경부선 주요 목적지는 수서 출발이 서울역 출발보다 정확히 1,500원 저렴합니다."
+        ],
+        [
+          "서울~부산 왕복만 하면 코레일패스 2일권이 이득인가요?",
+          "아니요. 단품 두 장이 108,800원, 2일권이 131,000원이라 단품이 22,200원 저렴합니다. 장거리 이동이 하나 더 붙어야 패스가 이득입니다."
+        ],
+        [
+          "KTX 승차권은 언제 열리나요?",
+          "2026년 10월 1일부터 출발일 두 달 전 같은 날짜 07:00 KST에 열립니다. 예를 들어 12월 24일 열차는 10월 24일 07:00에 열렸습니다."
+        ],
+        [
+          "수서역에서 코레일패스를 쓸 수 있나요?",
+          "현행 패스 안내는 SRT를 제외 대상에서 뺐지만, 수서 출발이 포함된다고 명시하지는 않았습니다. 코레일(+82-1599-7777)에 확인하거나, 패스 일정이면 서울역·용산역 출발을 고르세요."
+        ]
+      ],
+      "sources": [
+        [
+          "코레일 — KTX 운임표(2026-09-01 기준)·열차 시간표 게시판",
+          "https://www.korail.com/com/userBoard.do?mode=list&schBcid=ticketTable"
+        ],
+        [
+          "코레일 — 코레일패스(KR PASS) 공식 가격",
+          "https://www.korail.com/com/userMakeContents.do?Device=BH&Version=999999999&menuCode=tw11300"
+        ],
+        [
+          "코레일 — 보도자료: 9월부터 고속철도 통합 운영(2026-08-05)",
+          "https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=27135"
+        ],
+        [
+          "국토교통부 — 9월 1일부터 KTX·SRT 통합 운행(2026-08-31)",
+          "https://www.korea.kr/news/policyNewsView.do?newsId=148970889"
+        ],
+        [
+          "국토교통부 — 10월 1일부터 철도 승차권 예매기간 2개월 전으로 확대(2026-10-01)",
+          "https://www.korea.kr/multi/visualNewsView.do?newsId=148972799"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='short-answer'>먼저 결론: 2026년 9월 1일 무엇이 바뀌었나</h2>\n<p><strong>2026년 9월 1일</strong> 한국철도공사(코레일)와 SR의 기관 통합이 완료되며 <strong>SRT가 KTX로 통합</strong>됐습니다. 옛 SRT 차량은 <strong>KTX-산천</strong>으로 운행되고, 서울·용산·수서발 고속열차는 모두 통합 앱 <strong>코레일+</strong>(2026년 8월 3일 출시)나 코레일 누리집에서 조회·예매합니다. 수서역과 서울역은 여전히 다른 역입니다.</p>\n<p>KTX 운임은 SRT 수준으로 평균 <strong>10%</strong> 내렸습니다. <strong>서울~부산은 59,800원에서 54,400원</strong>, 용산~광주송정은 46,800원에서 42,000원이 됐습니다. <strong>수서</strong>발 부산은 <strong>52,900원</strong>으로 서울역 출발보다 1,500원 저렴합니다(천안아산·대전·동대구 등 경부선 주요 구간도 같습니다).</p>\n<p>서울~부산을 단순 왕복하면 단품 두 장이 <strong>108,800원</strong>(수서발 105,800원)이고, <strong>코레일패스 2일권은 131,000원</strong>입니다. 이 여행이 전부라면 패스가 22,200원 더 비쌉니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='fares'>통합 후 고속열차 운임(성인 편도)</h2>\n<div class='table-wrap'><table class='data'>\n<caption>코레일 KTX 운임표(2026년 9월 1일 기준) 성인 편도 운임 — 일반실 / 특실</caption>\n<thead><tr><th scope='col'>구간</th><th scope='col'>일반실</th><th scope='col'>특실</th><th scope='col'>비고</th></tr></thead>\n<tbody>\n<tr><td>서울 → 부산</td><td class='num'>₩54,400</td><td class='num'>₩78,900</td><td>최단 2시간 18분(KTX-청룡) · 기존 59,800원</td></tr>\n<tr><td>수서 → 부산</td><td class='num'>₩52,900</td><td class='num'>₩76,700</td><td>최단 2시간 11분(월·금~일) · 매일 최단 2시간 19분</td></tr>\n<tr><td>서울 → 동대구</td><td class='num'>₩39,000</td><td class='num'>₩56,600</td><td>수서발 37,500원(−1,500원)</td></tr>\n<tr><td>서울 → 대전</td><td class='num'>₩21,600</td><td class='num'>₩31,300</td><td>수서발 20,100원(−1,500원)</td></tr>\n<tr><td>용산 → 광주송정</td><td class='num'>₩42,000</td><td class='num'>₩60,900</td><td>수서발 40,900원</td></tr>\n<tr><td>서울 → 강릉(KTX-이음)</td><td class='num'>₩27,600</td><td class='num'>₩33,100</td><td>수서발 없음 · 상위 등급은 우등실</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>코레일 KTX 운임표(2026-09-01)와 KTX 시간표(2026년 11월 기준), 2026-12-24 확인. 특실 금액은 운임에 특실요금을 더한 값입니다. 같은 두 역이라도 경로에 따라 더 쌀 수 있습니다(수서~부산 구포 경유 47,800원). 예매 화면 금액이 기준입니다.</p>\n<p>시간보다 돈이 중요하다면 같은 날 <strong>ITX-새마을·ITX-마음 42,600원</strong>(약 4시간 34분~5시간 16분), <strong>무궁화호 28,600원</strong>(약 5시간 20분~6시간 16분)도 있습니다.</p>\n{{FIGURE}}\n</section>\n\n<section class='section prose'>\n<h2 id='korail-pass'>2026 코레일패스(KR PASS): 공식 가격과 적용 범위</h2>\n<p><strong>코레일패스(KR PASS)</strong>는 외국인 여권 소지자 전용으로, 내국인은 쓸 수 없습니다. 시작일로부터 10일 안에 쓸 2~5일을 정해 사는 선택형 패스이며, 좌석 예약이 포함됩니다(1인 1일 최대 2석, 출발 2개월 전부터 예약 가능). 특실은 해당 구간 특실요금의 50%를 더합니다.</p>\n<div class='table-wrap'><table class='data'>\n<caption>코레일패스(선택형) 공식 가격 — 성인(13세+) / 어린이(6~12세), 2026-12-24 확인</caption>\n<thead><tr><th scope='col'>패스</th><th scope='col'>성인(13세+)</th><th scope='col'>어린이(6~12세)</th></tr></thead>\n<tbody>\n<tr><td>2일권</td><td class='num'>₩131,000</td><td class='num'>₩66,000</td></tr>\n<tr><td>3일권</td><td class='num'>₩186,000</td><td class='num'>₩93,000</td></tr>\n<tr><td>4일권</td><td class='num'>₩234,000</td><td class='num'>₩117,000</td></tr>\n<tr><td>5일권</td><td class='num'>₩275,000</td><td class='num'>₩138,000</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>코레일 공식 코레일패스 페이지. 성인 1명당 만 6세 미만 1명 무료. 수도권 전철과 임시 관광열차는 제외.</p>\n<p>패스는 코레일 열차용이라 서울 지하철과 공항철도는 포함되지 않습니다. 지하철은 T-money 카드나 별도 승차권이 필요합니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='break-even'>손익분기: 단품이 이기는 경우</h2>\n<ul>\n<li><strong>서울↔부산 왕복:</strong> 108,800원 대 2일권 131,000원 → 단품이 <strong>22,200원</strong> 절약.</li>\n<li><strong>수서↔부산 왕복:</strong> 105,800원 대 2일권 131,000원 → 단품이 <strong>25,200원</strong> 절약.</li>\n<li><strong>3일권:</strong> 186,000원 대 서울~부산 왕복 + 서울~동대구 왕복(108,800 + 78,000 = 186,800원) → 패스가 <strong>800원</strong> 저렴.</li>\n</ul>\n<p>서울~부산 편도 운임으로 환산하면 2일권 131,000원 ÷ 54,400원 ≈ <strong>2.4회</strong>입니다. 왕복은 2.0회라 모자랍니다. 장거리 일정이 하나 더 붙어야 패스가 이득입니다.</p>\n<p><strong>수서발 패스 주의:</strong> 코레일의 현행 패스 안내는 제외 대상에서 SRT를 빼고 “KTX를 포함한 코레일 열차”라고 적지만, 수서 출발이 포함된다고 명시하지는 않았습니다. 패스로 수서역에서 출발할 계획이라면 코레일 고객센터(+82-1599-7777)에 확인하거나 단품을 사거나, 예전부터 대상이던 서울역·용산역 출발을 고르세요.</p>\n{{CTA}}\n</section>\n\n<section class='section prose'>\n<h2 id='booking'>예매: 코레일+, 출발 2개월 전 07:00 KST</h2>\n<p>코레일+는 <strong>2026년 8월 3일</strong> 출시됐고, 서울·용산·수서발 고속열차를 한 번에 조회할 수 있습니다. <strong>2026년 10월 1일</strong>부터 승차권 예매 기간이 출발 1개월 전에서 <strong>2개월 전</strong>으로 늘었습니다. 표는 출발일과 같은 날짜의 두 달 전 <strong>07:00 KST</strong>에 열립니다(12월 24일 행은 10월 24일 07:00).</p>\n<p>국토교통부는 외국인 여행객을 고려한 변화라고 설명했습니다. 항공권을 보통 2개월 전에 사기 때문에 이제 기차표도 같은 시점에 예매할 수 있습니다. 연말까지 지원 언어를 7개에서 10개로 늘리고, 위챗페이·알리페이 등 글로벌 간편결제 도입도 추진합니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='terms'>인하 운임은 언제까지</h2>\n<p>운임표 머리말에는 기업결합 심사 조건이 적혀 있습니다. 고속철도 통합 기업결합 심사에 따라 KTX 운임은 2026년 9월부터 <strong>3년간 평균 10% 인하</strong>가 결정됐고, 코레일은 이후 물가상승률과 다른 교통수단과의 상생 등 상황에 따라 조정될 수 있다고 밝혔습니다.</p>\n<p>같은 날 달라진 점을 더 보면, 수서발 이용객도 <strong>5% 마일리지</strong> 적립과 일반열차 환승 시 일반열차 운임 <strong>30% 할인</strong>을 받습니다. KTX 운행은 주중 379회에서 402회, 주말 431회에서 457회로 늘어 주중 1만 5,679석, 주말 1만 7,655석이 추가됐고, 통합사업관리부문은 최대 3년간 운영됩니다.</p>\n</section>\n\n<section class='section prose'>\n<h2 id='checklist'>예매 전 확인 세 가지</h2>\n<ol>\n<li><strong>열차 이름이 아니라 출발역을 보세요.</strong> 서울역·용산역·수서역은 서로 다른 역이고, KTX-산천은 어느 역에서든 출발할 수 있습니다.</li>\n<li><strong>출발역 조합을 비교하세요.</strong> 수서발은 경부선 주요 목적지가 서울역보다 1,500원 싸지만, 경로에 따라 더 쌀 수 있습니다(수서~부산 구포 경유 47,800원).</li>\n<li><strong>패스 계산을 먼저 하세요.</strong> 서울~부산 왕복 108,800원, 코레일패스 2일권 131,000원입니다.</li>\n</ol>\n</section>"
+    }
+  }
+}
