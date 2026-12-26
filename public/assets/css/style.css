@@ -761,6 +761,8 @@ section[id] { scroll-margin-top: 72px; }
 .ameta { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; font-size: 12.5px; color: var(--muted); margin: 12px 0 12px; }
 .ameta b { color: var(--body); font-weight: 600; }
 .ameta .sep { color: var(--border-2); }
+.ameta-who a { color: inherit; text-decoration: underline; text-underline-offset: 2px; text-decoration-color: var(--border-2); }
+.ameta-who a:hover { color: var(--accent-ink); }
 .blog-hero { margin: 20px 0 4px; border-radius: 14px; overflow: hidden; border: 1px solid var(--border); background: var(--alt); aspect-ratio: 16 / 9; }
 .blog-hero img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .blog-post .tldr { margin-top: 22px; }

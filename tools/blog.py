@@ -497,7 +497,7 @@ def article_render(lang: str, post: dict, posts: list[dict]) -> dict:
       <a class="blog-badge blog-badge-link" href="{path(lang, HUB_SUFFIX)}?cat={post["category"]}#blogList">{e(cat)}</a>
       <h1>{e(t["h1"])}</h1>
       <p class="ameta">
-        <span class="ameta-who">{e(copy["author"])}</span>
+        <span class="ameta-who"><a href="{path(lang, '/about/')}">{e(copy["author"])}</a></span>
         <span class="sep" aria-hidden="true">·</span>
         <span>{e(copy["published"])} <b>{e(fmt_date(post["publish"], lang))}</b></span>
         <span class="sep" aria-hidden="true">·</span>
