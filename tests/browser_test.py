@@ -479,7 +479,9 @@ def main() -> int:
              "/zh-tw/blog/korea-k-eta-exemption-2027-e-arrival-card/",
              "/zh-cn/blog/korea-k-eta-exemption-2027-e-arrival-card/",
              "/es/blog/korea-k-eta-exemption-2027-e-arrival-card/",
-             "/id/blog/korea-k-eta-exemption-2027-e-arrival-card/"]
+             "/id/blog/korea-k-eta-exemption-2027-e-arrival-card/",
+             "/en/search/", "/es/search/", "/id/search/", "/ja/search/",
+             "/zh-tw/search/", "/zh-cn/search/", "/ko/search/"]
     with sync_playwright() as p:
         browser = p.chromium.launch(args=["--no-sandbox"])
         # A full 217-page pass twice over (1280 and 390) outlives one shell call,

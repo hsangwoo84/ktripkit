@@ -400,6 +400,22 @@
     if (ev.key === 'Escape' && sheet && !sheet.hidden) closeSheet();
   });
 
+  /* Search: Ctrl/Cmd+K (or "/" outside a field) opens this language's search
+     page. The search page itself handles "/" by focusing its input. */
+  if (body.getAttribute('data-page') !== 'search') {
+    document.addEventListener('keydown', function (ev) {
+      var el = document.activeElement;
+      var tag = el && el.tagName ? el.tagName : '';
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (el && el.isContentEditable)) return;
+      var cmdK = (ev.ctrlKey || ev.metaKey) && !ev.altKey && (ev.key === 'k' || ev.key === 'K');
+      var slash = ev.key === '/' && !ev.ctrlKey && !ev.metaKey && !ev.altKey;
+      if (cmdK || slash) {
+        ev.preventDefault();
+        location.href = '/' + lang + '/search/';
+      }
+    });
+  }
+
   /* expose helpers used by tool scripts */
   window.KTK.getI18N = function () { return I18N; };
 })();

@@ -43,6 +43,7 @@ from content import affiliate  # noqa: E402
 from content import booking  # noqa: E402
 from content.r9 import R9  # noqa: E402
 from content.trust import TRUST  # noqa: E402
+from content.search import SEARCH, SHORTCUTS as SEARCH_SHORTCUTS  # noqa: E402
 import data_kpop  # noqa: E402
 import widgets  # noqa: E402
 import blog  # noqa: E402
@@ -338,7 +339,7 @@ def bottom_nav(C: dict, lang: str, suffix: str, page: str, langs=None) -> str:
     s = C["slim"]
     n = C["nav"]
     c = C["common"]
-    more_cur = page in ("about", "privacy", "feedback", "terms", "contact", "editorial")
+    more_cur = page in ("about", "privacy", "feedback", "terms", "contact", "editorial", "search")
 
     def tab(key: str, href: str, label: str, cur: bool) -> str:
         ac = ' aria-current="page"' if cur else ""
@@ -474,7 +475,7 @@ HEAD_EXTRA = head_extra_html()
 def layout(C: dict, lang: str, *, title: str, desc: str, body: str, suffix: str,
            page: str, script: str | None = None, jsonld_objs=None, og_type: str = "website",
            og_image: str | None = None, body_attr: str = "", langs=None,
-           updated: str | None = None) -> str:
+           updated: str | None = None, indexable: bool = True, noindex: bool = False) -> str:
     m = LANG_META[lang]
     nav = C["nav"]
     foot_tools = "".join(f'<a href="{path(lang, "/tools/" + s + "/")}">{e(C["tools"][s]["name"])}</a>' for s in TOOLS)
@@ -501,6 +502,9 @@ def layout(C: dict, lang: str, *, title: str, desc: str, body: str, suffix: str,
     return BASE_T.substitute(
         html_lang=m["html"], lang=lang, lang_short=m["short"], og_locale=m["og"], page=page,
         title=e(title), desc=e(desc), canonical=url(lang, suffix),
+        robots="noindex,follow" if noindex else "index,follow,max-image-preview:large",
+        main_attr="" if not indexable else ' data-pagefind-body',
+        search_label=e(SEARCH[lang]["search_label"]),
         hreflang=hreflang_block(suffix, lang, langs),
         og_type=og_type, og_title=e(title), base=BASE, head_extra=HEAD_EXTRA,
         og_image=BASE + (og_image or "/assets/img/og.png"), body_attr=body_attr,
@@ -1001,7 +1005,59 @@ def feedback_page(C: dict, lang: str) -> str:
           {"@context": "https://schema.org", "@type": "ContactPage", "name": f["h1"], "url": url(lang, "/feedback/"),
            "inLanguage": LANG_META[lang]["html"], "description": f["desc"]}]
     return layout(C, lang, title=f["title"], desc=f["desc"], body=body, suffix="/feedback/", page="feedback",
-                  script="feedback.js", jsonld_objs=ld)
+                  script="feedback.js", jsonld_objs=ld, indexable=False)
+
+
+def search_page(C: dict, lang: str) -> str:
+    """Same-language search page (/{lang}/search/).
+
+    The page is a static shell with a noindex,follow meta: it stays out of the
+    sitemap and Pagefind's index (no data-pagefind-body), so it adds no thin
+    page to the site's search / AdSense footprint. The Pagefind JS and WASM
+    bundle is imported by assets/js/search.js only when the visitor focuses the
+    box or arrives with ?q=, so no other page loads it.
+    """
+    s = SEARCH[lang]
+    terms = "".join(f'<button class="chip" type="button" data-q="{e(t)}">{e(t)}</button>'
+                    for t in s["terms"])
+    shortcuts = "".join(
+        f'<a class="chip search-shortcut" href="{path(lang, "/tools/" + slug + "/")}">'
+        f'{e(C["tools"][slug]["name"])} <span aria-hidden="true">→</span></a>'
+        for slug in SEARCH_SHORTCUTS)
+    payload = {"lang": lang, "ui": {k: s[k] for k in (
+        "ph", "hint", "loading", "count", "top", "none", "error", "types", "results_label")}}
+    body = f"""
+<div class="wrap page page-search">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{path(lang)}">{e(C['common']['home'])}</a><span aria-hidden="true">/</span><span aria-current="page">{e(s['search_label'])}</span></nav>
+  <header class="page-head">
+    <p class="kicker">{e(s['kicker'])}</p>
+    <h1>{e(s['h1'])}</h1>
+    <p class="lede">{e(s['lede'])}</p>
+  </header>
+  <form class="search-form" id="search-form" role="search" method="get" action="{path(lang, '/search/')}">
+    <label class="sr-only" for="site-search">{e(s['label'])}</label>
+    <div class="search-box">
+      <svg class="search-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.6 4.6"/></svg>
+      <input id="site-search" name="q" type="search" placeholder="{e(s['ph'])}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-controls="search-results" aria-describedby="search-status">
+      <button class="btn btn-primary" type="submit" id="search-submit">{e(s['submit'])}</button>
+    </div>
+  </form>
+  <p class="search-status" id="search-status" role="status" aria-live="polite">{e(s['hint'])}</p>
+  <div class="search-results" id="search-results" aria-label="{e(s['results_label'])}"></div>
+  <noscript><p class="search-noscript">{e(s['noscript'])} <a href="{path(lang, '/tools/')}">{e(C['common']['all_tools'])} →</a></p></noscript>
+  <section class="search-block" aria-labelledby="search-try-h">
+    <h2 id="search-try-h">{e(s['try_h'])}</h2>
+    <div class="search-chips">{terms}</div>
+  </section>
+  <section class="search-block" aria-labelledby="search-quick-h">
+    <h2 id="search-quick-h">{e(s['quick_h'])}</h2>
+    <div class="search-chips">{shortcuts}</div>
+  </section>
+</div>
+<script type="application/json" id="search-i18n">{json.dumps(payload, ensure_ascii=False).replace('</', '<\\/')}</script>
+"""
+    return layout(C, lang, title=s["title"], desc=s["desc"], body=body, suffix="/search/",
+                  page="search", script="search.js", indexable=False, noindex=True)
 
 
 def plain_page(C: dict, lang: str, key: str) -> str:
@@ -1272,7 +1328,8 @@ def root_page() -> str:
         html_lang="en", lang="en", lang_short="EN", og_locale="en_US", page="root",
         title=e(C["root"]["title"]), desc=e(C["root"]["desc"]), canonical=BASE + "/",
         hreflang=alts, og_type="website", og_title=e(C["root"]["title"]), base=BASE,
-        og_image=BASE + "/assets/img/og.png", body_attr="",
+        og_image=BASE + "/assets/img/og.png", body_attr="", robots="index,follow,max-image-preview:large",
+        main_attr="", search_label="Search",
         nav_blog=e(BLOG_COPY["en"]["nav"]), blog_cur="", blog_more_note=e(BLOG_COPY["en"]["more_note"]),
         head_extra=HEAD_EXTRA, css_v=asset_v("css/style.css"), app_v=asset_v("js/app.js"), ga_v=asset_v("js/ga.js"),
         jsonld=jsonld([{"@context": "https://schema.org", "@type": "WebSite", "name": "K-TripKit",
@@ -1601,7 +1658,8 @@ def write_404():
         html_lang="en", lang="en", lang_short="EN", og_locale="en_US", page="404",
         title="404 — K-TripKit", desc="Page not found.", canonical=BASE + "/404.html",
         hreflang="", og_type="website", og_title="404 — K-TripKit", base=BASE,
-        og_image=BASE + "/assets/img/og.png", body_attr="",
+        og_image=BASE + "/assets/img/og.png", body_attr="", robots="noindex,follow", main_attr="",
+        search_label="Search",
         nav_blog="Blog", blog_cur="", blog_more_note="",
         head_extra=HEAD_EXTRA, css_v=asset_v("css/style.css"), app_v=asset_v("js/app.js"), ga_v=asset_v("js/ga.js"), jsonld="",
         skip=e(C["common"]["skip"]), tools_cur="", courses_cur="", guides_cur="", about_cur="",
@@ -1616,10 +1674,8 @@ def write_404():
         footer_note=e(C["common"]["footer_note"]), updated=e(C["common"]["updated"]),
         privacy="Privacy", terms="Terms", contact="Contact", editorial="Editorial", disclaimer=e(C["common"]["disclaimer"]),
         foot_tools="", foot_guides="", body=body, scripts="", bottom_nav="")
-    # A 404 is an error response, not a page to index: keep it out of the index
-    # and drop the canonical (the template's default is a normal page's).
-    page = page.replace('<meta name="robots" content="index,follow,max-image-preview:large">',
-                        '<meta name="robots" content="noindex,follow">', 1)
+    # A 404 is an error response, not a page to index: drop the canonical (the
+    # template's default is a normal page's).
     page = page.replace(f'<link rel="canonical" href="{BASE}/404.html">\n', "", 1)
     (PUBLIC / "404.html").write_text(page)
 
@@ -1695,6 +1751,10 @@ def main(check: bool = False) -> int:
             out = PUBLIC / lang / "guides" / s
             out.mkdir(parents=True, exist_ok=True)
             (out / "index.html").write_text(guide_page(C, lang, s), encoding="utf-8")
+        # Same-language search page (noindex, not in sitemap, not indexed by Pagefind)
+        out = PUBLIC / lang / "search"
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "index.html").write_text(search_page(C, lang), encoding="utf-8")
         for item in blog.render_all(lang):
             out = PUBLIC / lang / item["suffix"].strip("/")
             out.mkdir(parents=True, exist_ok=True)
@@ -1722,6 +1782,17 @@ def main(check: bool = False) -> int:
     write_sw()
     write_headers()
     write_404()
+    # Pagefind (MIT) index for the lazy search page. Rebuilt every time because
+    # public/ is wiped above; skipped with a warning when the binary is absent.
+    try:
+        import search_index
+        st = search_index.build_index(PUBLIC)
+        print(f"search index: pagefind {st['version']} · {st['pages']} pages · "
+              f"{st['files']} files · {st['bytes'] / 1048576:.1f} MB · "
+              f"{', '.join(f'{k} {v}' for k, v in st['languages'].items())}")
+    except Exception as ex:  # noqa: BLE001
+        print(f"WARNING: search index not built: {ex}")
+        print("         run tools/fetch_pagefind.sh (once), then tools/search_index.py")
     pages = len(list(PUBLIC.rglob("*.html")))
     print(f"built {pages} html pages, {len(list(PUBLIC.rglob('*')))} files")
     return 0

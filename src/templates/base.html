@@ -7,7 +7,7 @@
 <meta name="description" content="$desc">
 <link rel="canonical" href="$canonical">
 $hreflang
-<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="robots" content="$robots">
 <meta property="og:site_name" content="K-TripKit">
 <meta property="og:type" content="$og_type">
 <meta property="og:title" content="$og_title">
@@ -53,6 +53,9 @@ $jsonld
     </nav>
     <div class="head-act">
       <button class="btn btn-install" type="button" id="pwa-install-btn" hidden>$pwa_add</button>
+      <a class="head-search" href="/$lang/search/" aria-label="$search_label" title="$search_label">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.6 4.6"/></svg>
+      </a>
       <details class="lang" id="lang-menu">
         <summary aria-label="$lang_switch"><span class="lang-cur">$lang_short</span><span class="caret" aria-hidden="true">▾</span></summary>
         <ul class="lang-list">
@@ -75,7 +78,7 @@ $jsonld
     <button class="mnav-add" type="button" id="mnav-add">$pwa_add</button>
   </nav>
 </header>
-<main id="main">
+<main id="main"$main_attr>
 $body
 </main>
 <footer class="site-foot">

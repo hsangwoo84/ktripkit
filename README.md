@@ -16,6 +16,7 @@ Free, source-linked tools and guides for visitors to Korea, in seven languages
 | Blog | `/{lang}/blog/` | hub + articles: fares, timetables and refund tables, five core languages; es/id articles added one by one |
 | K-POP | `/{lang}/kpop/` | stages on sale, NOL World ticket steps, pop-ups, D-day card generator |
 | Feedback | `/{lang}/feedback/` | private 1:1 form (Pages Function) |
+| Search | `/{lang}/search/` | Pagefind 1.6.0 static index, lazy-loaded, `noindex,follow`, not in the sitemap |
 
 On phones (≤768 px) every language page carries a fixed bottom tab bar —
 Home · Tools · Courses · Guides · More — where More opens a sheet with the
@@ -48,11 +49,23 @@ fails if the table loses them.
 ```bash
 python3 tools/make_assets.py   # icons + og.png (only when changing artwork)
 python3 tools/make_blog_covers.py  # blog covers (only when adding a post)
-python3 tools/build.py         # writes public/
+KTRIPKIT_BUILD_DATE=2026-12-26 python3 tools/build.py  # writes public/ + public/pagefind/
 python3 tests/test_tools.py    # data + Python unit tests
-python3 tests/verify_site.py   # 267 pages: SEO, hreflang, links, JSON-LD
+python3 tests/verify_site.py   # 604 pages: SEO, hreflang, links, JSON-LD, search pages
+python3 tests/search_test.py   # Playwright: lazy load + real search in all 7 languages
 python3 tests/browser_test.py  # Playwright: 1280/390, console 0, CLS, tools
 ```
+
+Search: [Pagefind](https://pagefind.app/) (MIT) indexes the built site at
+build time into `public/pagefind/` (zero server cost). Only `<main
+data-pagefind-body>` is indexed, and Pagefind makes one index per `<html
+lang>` (`en`, `es`, `id`, `ja`, `zh-hant`, `zh-hans`, `ko`), so `/ko/search/`
+returns Korean pages only. The search page is `noindex,follow` and stays out of
+the sitemap and the index; Pagefind's JS/WASM is imported by
+`assets/js/search.js` only when the visitor focuses the box or opens `?q=…`.
+`tools/build.py` rebuilds the index after every build (`public/` is wiped),
+using the extended CLI that `bash tools/fetch_pagefind.sh` downloads once to
+`.tmp/pfbin/pagefind_extended` (override with `PAGEFIND_BIN`).
 
 `public/` is the deployable output. `functions/` holds Cloudflare Pages
 Functions (root language routing, www→apex redirect, feedback API, live data API).

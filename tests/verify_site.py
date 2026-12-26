@@ -347,6 +347,75 @@ def main() -> int:
             if not file_for(alt):
                 err(f"language parity: {alt} missing")
 
+    # --- site search (Pagefind): /{lang}/search/ is noindex,follow, absent from
+    # the sitemap and from the Pagefind index; every content page carries
+    # <main data-pagefind-body> so the index holds only same-language content.
+    sm_xml = (PUBLIC / "sitemap.xml").read_text(encoding="utf-8")
+    for lang in LANGS:
+        sp = PUBLIC / lang / "search" / "index.html"
+        if not sp.exists():
+            err(f"/{lang}/search/: search page missing")
+            continue
+        raw = sp.read_text(encoding="utf-8")
+        p = Page()
+        p.feed(raw)
+        sp_title = "".join(p.title).strip()
+        sp_desc = p.metas.get("description", "").strip()
+        if p.metas.get("robots") != "noindex,follow":
+            err(f"/{lang}/search/: robots {p.metas.get('robots')!r} (want noindex,follow)")
+        if "data-pagefind-body" in raw:
+            err(f"/{lang}/search/: must not carry data-pagefind-body")
+        if len(p.h1) != 1:
+            err(f"/{lang}/search/: {len(p.h1)} h1 tags")
+        if not (10 <= len(sp_title) <= 90):
+            err(f"/{lang}/search/: title length {len(sp_title)}")
+        if not ((50 if lang == "en" else 20) <= len(sp_desc) <= 230):
+            err(f"/{lang}/search/: description length {len(sp_desc)}")
+        if next((l.get("href") for l in p.links if l.get("rel") == "canonical"), "") != f"{BASE}/{lang}/search/":
+            err(f"/{lang}/search/: canonical mismatch")
+        if p.html_lang != HTML_LANG[lang]:
+            err(f"/{lang}/search/: html lang {p.html_lang!r} != {HTML_LANG[lang]!r}")
+        codes = {l["hreflang"] for l in p.links if l.get("rel") == "alternate" and l.get("hreflang")}
+        if codes != {HTML_LANG[c] for c in LANGS} | {"x-default"}:
+            err(f"/{lang}/search/: hreflang set {sorted(codes)}")
+        if f'href="/{lang}/search/"' not in raw or 'class="head-search"' not in raw:
+            err(f"/{lang}/search/: header search entry missing")
+        if '/assets/js/search.js?v=' not in raw:
+            err(f"/{lang}/search/: search.js not loaded with a cache-busting version")
+        if f"<loc>{BASE}/{lang}/search/</loc>" in sm_xml:
+            err(f"sitemap: /{lang}/search/ listed although it is noindex")
+        m = re.search(r'<script type="application/json" id="search-i18n">(.*?)</script>', raw, re.S)
+        if not m:
+            err(f"/{lang}/search/: search-i18n payload missing")
+        else:
+            try:
+                payload = json.loads(m.group(1))
+            except Exception as ex:  # noqa: BLE001
+                err(f"/{lang}/search/: search-i18n invalid ({ex})")
+                payload = {}
+            ui = payload.get("ui") or {}
+            for key in ("ph", "hint", "loading", "count", "top", "none", "error", "results_label"):
+                if not ui.get(key):
+                    err(f"/{lang}/search/: search ui.{key} missing")
+            for key in ("tool", "guide", "course", "kpop", "blog", "page"):
+                if not (ui.get("types") or {}).get(key):
+                    err(f"/{lang}/search/: search ui.types.{key} missing")
+            if payload.get("lang") != lang:
+                err(f"/{lang}/search/: search-i18n lang {payload.get('lang')!r}")
+
+    for path in sorted(pages):
+        if path.endswith("/feedback/"):
+            continue  # form page: index,follow for Google, but not in the Pagefind index
+        f = file_for(path)
+        if f and '<main id="main" data-pagefind-body>' not in f.read_text(encoding="utf-8"):
+            err(f"{path}: missing data-pagefind-body on <main>")
+    for lang in LANGS:
+        fb = (PUBLIC / lang / "feedback" / "index.html").read_text(encoding="utf-8")
+        if "data-pagefind-body" in fb:
+            err(f"/{lang}/feedback/: form page must not be indexed by Pagefind")
+        if '<meta name="robots" content="index,follow' not in (PUBLIC / lang / "index.html").read_text(encoding="utf-8"):
+            err(f"/{lang}/: content page lost its index,follow robots meta")
+
     # root + 404
     root = (PUBLIC / "index.html").read_text(encoding="utf-8")
     if "Korea, Unlocked." not in root:
@@ -803,7 +872,32 @@ def main() -> int:
             if "sponsor" in json.dumps(payload.get("common") or {}):
                 err(f"{lang}/kpop/: sponsor copy leaked into the payload")
 
+    # site search bundle: Pagefind index for the seven <html lang> values
+    pf_entry = PUBLIC / "pagefind" / "pagefind-entry.json"
+    if not pf_entry.exists():
+        err("pagefind bundle missing: public/pagefind/pagefind-entry.json (run tools/build.py)")
+    else:
+        pfe = json.loads(pf_entry.read_text(encoding="utf-8"))
+        got_langs = set((pfe.get("languages") or {}).keys())
+        want_langs = {"en", "es", "id", "ja", "ko", "zh-hans", "zh-hant"}
+        if got_langs != want_langs:
+            err(f"pagefind: languages {sorted(got_langs)} != {sorted(want_langs)}")
+        pf_total = sum(int(v.get("page_count", 0)) for v in (pfe.get("languages") or {}).values())
+        if pf_total < 500:
+            err(f"pagefind: only {pf_total} pages indexed")
+        for core in ("pagefind.js", "pagefind-worker.js"):
+            if not (PUBLIC / "pagefind" / core).exists():
+                err(f"pagefind bundle missing {core}")
+    srch_js = (PUBLIC / "assets" / "js" / "search.js").read_text(encoding="utf-8")
+    if "/pagefind/pagefind.js" not in srch_js or "import(" not in srch_js:
+        err("search.js: Pagefind is not lazily imported")
+    for f in PUBLIC.rglob("*.html"):
+        raw = f.read_text(encoding="utf-8")
+        if "/pagefind/" in raw:
+            err(f"{f.relative_to(PUBLIC)}: HTML must not reference /pagefind/ directly (search.js imports it lazily)")
+
     print(f"pages checked: {len(pages) + 2}")
+    print(f"search pages checked: {len(LANGS)}")
     print(f"errors: {len(errors)}")
     for x in errors:
         print("  ERR", x)

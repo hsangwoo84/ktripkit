@@ -1605,6 +1605,53 @@ check(all(urlparse(s["source"][1]).path not in ("", "/") for s in data_kpop.STAG
 check(not any("nuggets.kr" in s["source"][1] for s in data_kpop.STAGES),
       "kpop hub: stage source still points at nuggets.kr")
 
+# --- 2026-12-27 site search (Pagefind): copy in seven languages ---
+from content.search import SEARCH, SHORTCUTS as SEARCH_SHORTCUTS  # noqa: E402
+_SEVEN = ("en", "es", "id", "ja", "zh-tw", "zh-cn", "ko")
+_SKEYS = ("title", "desc", "kicker", "h1", "lede", "ph", "label", "submit", "hint",
+          "loading", "count", "top", "none", "error", "noscript", "try_h", "terms",
+          "quick_h", "types", "search_label", "results_label")
+check(set(SEARCH) == set(_SEVEN), f"search: languages {sorted(SEARCH)} (want 7)")
+for _code in _SEVEN:
+    _s = SEARCH.get(_code, {})
+    for _k in _SKEYS:
+        check(bool(_s.get(_k)), f"search/{_code}: {_k} missing")
+    check("{q}" in _s.get("count", "") and "{n}" in _s.get("count", ""),
+          f"search/{_code}: count placeholders ")
+    check("{shown}" in _s.get("top", "") and "{total}" in _s.get("top", ""),
+          f"search/{_code}: top placeholders ")
+    check("{q}" in _s.get("none", ""), f"search/{_code}: none lacks {{q}}")
+    check(isinstance(_s.get("terms"), list) and len(_s["terms"]) >= 4,
+          f"search/{_code}: fewer than 4 try terms")
+    for _t in _s.get("terms") or []:
+        check(isinstance(_t, str) and bool(_t.strip()), f"search/{_code}: empty try term")
+    check(set(_s.get("types") or {}) == {"tool", "guide", "course", "kpop", "blog", "page"},
+          f"search/{_code}: types keys drifted")
+    if _code != "en":
+        for _k in ("ph", "hint", "loading", "none", "error", "try_h", "quick_h", "submit"):
+            check(_s.get(_k) != SEARCH["en"].get(_k),
+                  f"search/{_code}: {_k} left in English")
+for _slug in SEARCH_SHORTCUTS:
+    check(_slug in data.ALL_TOOLS, f"search: shortcut tool {_slug} unknown")
+check(len(SEARCH_SHORTCUTS) >= 4, "search: too few shortcut tools")
+
+# built output: seven search pages, noindex,follow, no pagefind-body; bundle present
+_PUB = ROOT / "public"
+if (_PUB / "en" / "search" / "index.html").exists():
+    for _code in _SEVEN:
+        _sp = _PUB / _code / "search" / "index.html"
+        check(_sp.exists(), f"search page missing: {_code}/search/")
+        if _sp.exists():
+            _raw = _sp.read_text(encoding="utf-8")
+            check('content="noindex,follow"' in _raw, f"{_code}/search/: noindex,follow missing")
+            check("data-pagefind-body" not in _raw, f"{_code}/search/: must not be pagefind-indexed")
+            check(f'class="head-search" href="/{_code}/search/"' in _raw,
+                  f"{_code}/search/: header search link missing")
+    check((_PUB / "pagefind" / "pagefind-entry.json").exists(), "pagefind bundle missing in public/")
+    _sm = (_PUB / "sitemap.xml").read_text(encoding="utf-8")
+    for _code in _SEVEN:
+        check(f"/{_code}/search/</loc>" not in _sm, f"sitemap: {_code}/search/ listed")
+
 print(f"checks failed: {len(fails)}")
 for f in fails:
     print("  FAIL", f)
