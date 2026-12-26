@@ -802,6 +802,15 @@ check(23 * 60 + 40 - _INSPIRE_NEED == 22 * 60 and "22:00" in NIGHT_POST,
 check("05:20" in NIGHT_POST, "concert-night post: first train drifted")
 check(5 * 60 + 20 + _STN["arex_min"] == 6 * 60 + 19 and "06:20" in NIGHT_POST,
       "concert-night post: 05:20 plus 59 minutes is no longer 06:20")
+# 9023348 (2026-12-18) replaced the dead Seoul taxi source link in all 7
+# languages; the post's updated date follows that content fix.
+check(POSTS["seoul-concert-night-to-airport-2026"]["updated"] == "2026-12-18",
+      "concert-night post: updated date missing")
+_NIGHT_SRC = {tuple(u for _, u in e["sources"]) for e in POSTS["seoul-concert-night-to-airport-2026"]["langs"].values()}
+check(len(_NIGHT_SRC) == 1 and any(
+          "english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/" in u
+          for u in next(iter(_NIGHT_SRC))),
+      "concert-night post: live Seoul taxi source link missing")
 
 # Transfer rules: fares from data.py, the 30/60-minute windows and the 10 km band.
 TRANSFER = POSTS["seoul-subway-transfer-rules-2026"]["langs"]["en"]["body"]
