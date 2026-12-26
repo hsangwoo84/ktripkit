@@ -472,7 +472,14 @@ def main() -> int:
              "/zh-tw/blog/ktx-suseo-korail-pass-after-srt-merger-2026/",
              "/zh-cn/blog/ktx-suseo-korail-pass-after-srt-merger-2026/",
              "/es/blog/ktx-suseo-korail-pass-after-srt-merger-2026/",
-             "/id/blog/ktx-suseo-korail-pass-after-srt-merger-2026/"]
+             "/id/blog/ktx-suseo-korail-pass-after-srt-merger-2026/",
+             "/en/blog/korea-k-eta-exemption-2027-e-arrival-card/",
+             "/ko/blog/korea-k-eta-exemption-2027-e-arrival-card/",
+             "/ja/blog/korea-k-eta-exemption-2027-e-arrival-card/",
+             "/zh-tw/blog/korea-k-eta-exemption-2027-e-arrival-card/",
+             "/zh-cn/blog/korea-k-eta-exemption-2027-e-arrival-card/",
+             "/es/blog/korea-k-eta-exemption-2027-e-arrival-card/",
+             "/id/blog/korea-k-eta-exemption-2027-e-arrival-card/"]
     with sync_playwright() as p:
         browser = p.chromium.launch(args=["--no-sandbox"])
         # A full 217-page pass twice over (1280 and 390) outlives one shell call,

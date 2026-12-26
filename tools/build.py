@@ -1087,9 +1087,10 @@ def kpop_hub_page(C: dict, lang: str) -> str:
     # --- ticket steps
     steps = "".join(f'<li><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b in k["tickets"])
 
-    # --- pop-ups
+    # --- pop-ups (ended listings drop off at build time)
     pop_rows = ""
-    for p in kw.POPUPS:
+    live_popups = kw.active_popups(blog.today())
+    for p in live_popups:
         place = p["place_ko"] if lang == "ko" else p["place"]
         dates = _kpop_date_kp(p["dates"][0]) + " – " + _kpop_date_kp(p["dates"][1])
         entry = k["entry"].get(p["entry"], "")
@@ -1132,7 +1133,7 @@ def kpop_hub_page(C: dict, lang: str) -> str:
 
     # --- every source once, in the order a reader meets them
     seen, srcs = set(), []
-    for pair in ([s["source"] for s in kw.STAGES] + [p["source"] for p in kw.POPUPS] +
+    for pair in ([s["source"] for s in kw.STAGES] + [p["source"] for p in live_popups] +
                  list(kw.POPUP_CALENDARS) + list(kw.TICKET_SOURCES)):
         if pair[1] in seen:
             continue
@@ -1312,7 +1313,7 @@ def page_list():
         out.append((lang, "/tools/", "tools", CHECKED))
         out.append((lang, "/courses/", "courses", CHECKED))
         out.append((lang, "/guides/", "guides", CHECKED))
-        out.append((lang, "/kpop/", "kpop", data_kpop.CHECKED_KPOP))
+        out.append((lang, "/kpop/", "kpop", max(data_kpop.CHECKED_KPOP, data_kpop.POPUPS_VERIFIED)))
         for s in TOOLS:
             out.append((lang, f"/tools/{s}/", "tool", data.PAGE_UPDATED.get(s, CHECKED)))
         for s in GUIDES:
@@ -1371,7 +1372,7 @@ def write_llms():
              "> Korea, Unlocked. Free, source-linked tools and guides for visitors to Korea, in English,",
              "> Spanish, Indonesian, Japanese, Traditional Chinese, Simplified Chinese and Korean. No login;",
              "> calculations run in the browser.",
-             "", f"Site: {BASE}/", f"Checked: {CHECKED}", "", "## Languages"]
+             "", f"Site: {BASE}/", "Data checked: December 2026", "", "## Languages"]
     for code in LANGS:
         lines.append(f"- {LANG_META[code]['native']}: {BASE}/{code}/")
     lines += ["", "## Tools"]
@@ -1707,7 +1708,7 @@ def main(check: bool = False) -> int:
                 layout(C, lang, title=item["title"], desc=item["desc"], body=item["body"],
                        suffix=item["suffix"], page="blog", jsonld_objs=filled,
                        og_type=item["og_type"], og_image=item["og_image"], body_attr=attr,
-                       langs=item.get("langs")),
+                       langs=item.get("langs"), updated=item.get("updated_label")),
                 encoding="utf-8")
     (PUBLIC / "index.html").write_text(root_page(), encoding="utf-8")
     write_sitemap()

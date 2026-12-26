@@ -33,7 +33,7 @@ BLOG = {
         "toc": "Contents",
         "landing_kicker": "Do it with your own numbers",
         "landing_note": "Free · no sign-up · nothing you type leaves your browser",
-        "hub_note": ("Checked 2026-12-08. Fares, timetables and refund schedules change — each article names its source "
+        "hub_note": ("Data checked December 2026. Fares, timetables and refund schedules change — each article names its source "
                      "and the date it was checked. Not affiliated with any operator."),
         "empty": "No articles in this topic yet.",
         "count": "{n} articles",
@@ -76,7 +76,7 @@ BLOG = {
         "toc": "Contenido",
         "landing_kicker": "Hazlo con tus propios números",
         "landing_note": "Gratis · sin registro · lo que escribes no sale de tu navegador",
-        "hub_note": ("Revisado el 8 de diciembre de 2026. Las tarifas, los horarios y las tablas de devolución cambian: "
+        "hub_note": ("Datos revisados en diciembre de 2026. Las tarifas, los horarios y las tablas de devolución cambian: "
                      "cada artículo indica su fuente y el día en que se comprobó. Sin vínculo con ningún operador."),
         "empty": "Todavía no hay artículos en este tema.",
         "count": "{n} artículos",
@@ -119,7 +119,7 @@ BLOG = {
         "toc": "Isi",
         "landing_kicker": "Hitung dengan angka Anda sendiri",
         "landing_note": "Gratis · tanpa pendaftaran · yang Anda ketik tidak keluar dari peramban",
-        "hub_note": ("Dicek 8 Desember 2026. Tarif, jadwal, dan tabel pengembalian pajak berubah — setiap artikel "
+        "hub_note": ("Data dicek Desember 2026. Tarif, jadwal, dan tabel pengembalian pajak berubah — setiap artikel "
                      "menyebut sumbernya dan tanggal pengecekannya. Tidak berafiliasi dengan operator mana pun."),
         "empty": "Belum ada artikel di topik ini.",
         "count": "{n} artikel",
@@ -160,7 +160,7 @@ BLOG = {
         "toc": "目次",
         "landing_kicker": "自分の数字で確かめる",
         "landing_note": "無料・登録なし・入力した値はブラウザの外に出ません",
-        "hub_note": ("2026年12月8日確認。運賃・時刻表・還付表は変わります。各記事に出典と確認日を書いています。"
+        "hub_note": ("2026年12月にデータ確認。運賃・時刻表・還付表は変わります。各記事に出典と確認日を書いています。"
                      "いずれの事業者とも提携していません。"),
         "empty": "このテーマの記事はまだありません。",
         "count": "{n}件",
@@ -200,7 +200,7 @@ BLOG = {
         "toc": "目錄",
         "landing_kicker": "用自己的數字算一次",
         "landing_note": "免費・免註冊・輸入的內容不會離開瀏覽器",
-        "hub_note": ("2026 年 12 月 8 日確查。票價、時刻表與退稅級距會變動，每篇文章都標明出處與確查日期。"
+        "hub_note": ("資料核對：2026 年 12 月。票價、時刻表與退稅級距會變動，每篇文章都標明出處與確查日期。"
                      "與任何營運單位均無合作關係。"),
         "empty": "這個主題尚無文章。",
         "count": "{n} 篇",
@@ -240,7 +240,7 @@ BLOG = {
         "toc": "目录",
         "landing_kicker": "用自己的数字算一次",
         "landing_note": "免费・无需注册・输入的内容不会离开浏览器",
-        "hub_note": ("2026 年 12 月 8 日核查。票价、时刻表与退税级距会变动，每篇文章都标出出处与核查日期。"
+        "hub_note": ("数据核对：2026 年 12 月。票价、时刻表与退税级距会变动，每篇文章都标出出处与核查日期。"
                      "与任何运营单位均无合作关系。"),
         "empty": "这个主题暂无文章。",
         "count": "{n} 篇",
@@ -280,7 +280,7 @@ BLOG = {
         "toc": "목차",
         "landing_kicker": "내 숫자로 바로 계산",
         "landing_note": "무료 · 가입 없음 · 입력한 값은 브라우저 밖으로 나가지 않습니다",
-        "hub_note": ("2026년 12월 8일 확인. 요금·시간표·환급표는 바뀝니다. 글마다 출처와 확인 날짜를 적었습니다. "
+        "hub_note": ("2026년 12월 데이터 확인. 요금·시간표·환급표는 바뀝니다. 글마다 출처와 확인 날짜를 적었습니다. "
                      "어떤 운영기관과도 제휴 관계가 없습니다."),
         "empty": "이 주제의 글은 아직 없습니다.",
         "count": "{n}편",

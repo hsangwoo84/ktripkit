@@ -628,6 +628,22 @@ Stops: 불국사 (불국사, 100 min); 대릉원 (대릉원, 60 min); 첨성대 
 Palaces, K-pop, shopping and the river — one city, four days, no wasted transfers.
 Stops: 1일차 · 경복궁 · 북촌 (경복궁역, 240 min); 2일차 · 케이팝 코스 (삼성역, 300 min); 3일차 · 명동 · 성수 (명동역, 240 min); 4일차 · 한강 · 야시장 (여의나루역, 180 min)
 
+## Blog: Korea K-ETA Exemption Extended to Dec 31, 2027: Do You Need the Free e-Arrival Card Instead?
+South Korea extended its K-ETA temporary exemption through December 31, 2027 for 22 eligible countries/regions. Compare K-ETA (₩10,000) vs the free e-Arrival Card (within 72 hours) using official rules.
+
+Answer:
+- K-ETA exempt through Dec 31, 2027: Applies to the 22 eligible countries and regions (including the U.S., U.K., Japan, and Australia), with a pop-up notification when scanning your passport on the official K-ETA site.
+- e-Arrival Card is free (72-hour window): Most foreign nationals must submit it online at www.e-arrivalcard.go.kr up to 3 days before arrival (KST); if you do not enter within 72 hours, it expires and must be resubmitted.
+- Optional K-ETA costs ₩10,000 (+ ~3% card fee): Exempt travelers may still apply voluntarily for benefits such as skipping the arrival card, and fees are non-refundable. Avoid third-party sites charging up to US$99.
+
+FAQ:
+Q: Is the K-ETA temporary exemption still active in 2027?
+A: Yes. On November 23, 2026, Korea's Ministry of Justice extended the exemption from January 1, 2027 through December 31, 2027 (KST) for the 22 currently eligible countries and regions.
+Q: If I am exempt from K-ETA, do I still need the e-Arrival Card?
+A: Yes. Unless you hold a valid K-ETA approval, registered Korean residency, or airline crew status, foreign nationals entering Korea should submit the free e-Arrival Card within 72 hours before arrival.
+Q: Can I get a refund on a K-ETA I already paid for?
+A: No. Already issued K-ETA approvals remain usable until their expiration date, and K-ETA application fees are non-refundable.
+
 ## Blog: KTX vs Suseo KTX (ex-SRT) & Korail Pass in 2026: new ₩54,400 fares and break-even math
 After SRT merged into KTX on 1 September 2026, Seoul–Busan fell to ₩54,400 (Suseo ₩52,900). Compare fares, travel times, and when the ₩131,000 2-day Korail Pass actually pays off.
 

@@ -25,7 +25,7 @@ T.update({
     "nav.home": "Inicio",
     "nav.courses": "Rutas",
 
-    "common.updated": "Revisado el 8 dic 2026",
+    "common.updated": "Datos revisados en dic 2026",
     "common.sources": "Fuentes",
     "common.share": "Compartir",
     "common.copy": "Copiar",

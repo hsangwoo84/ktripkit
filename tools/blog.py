@@ -62,6 +62,15 @@ LABELS = {
              "ja": "ホーム", "zh-tw": "首頁", "zh-cn": "首页", "ko": "홈"},
     "sources": {"en": "Sources", "es": "Fuentes", "id": "Sumber",
                 "ja": "出典", "zh-tw": "資料來源", "zh-cn": "资料来源", "ko": "출처"},
+    "foot_updated": {
+        "en": "Last updated {date}",
+        "es": "Última actualización: {date}",
+        "id": "Terakhir diperbarui {date}",
+        "ja": "最終更新: {date}",
+        "zh-tw": "最後更新：{date}",
+        "zh-cn": "最后更新：{date}",
+        "ko": "최종 수정 {date}",
+    },
     "disclaimer": {
         "en": "Independent guide. Fares, timetables and refund schedules change — check the operator on the day.",
         "es": "Guía independiente. Las tarifas, los horarios y las tablas de devolución cambian: confirma con el operador el mismo día.",
@@ -550,6 +559,7 @@ def article_render(lang: str, post: dict, posts: list[dict]) -> dict:
             "body": body, "jsonld": jsonld, "og_type": "article", "og_image": cover_og(slug),
             "langs": post_langs(post),
             "breadcrumb": [("home", path(lang, "/")), ("blog", path(lang, HUB_SUFFIX))],
+            "updated_label": L("foot_updated", lang).format(date=fmt_date(post.get("updated") or post["publish"], lang)),
             "article": {"title": t["h1"], "category": cat, "slug": slug}}
 
 

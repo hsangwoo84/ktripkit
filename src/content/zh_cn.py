@@ -8,7 +8,7 @@ C = {
     "og_locale": "zh_CN",
     "nav": {"tools": "工具", "guides": "指南", "about": "关于", "home": "首页"},
     "common": {
-        "updated": "2026年12月8日 核查",
+        "updated": "数据核对：2026 年 12 月",
         "sources": "资料来源",
         "share": "分享",
         "copy": "复制",

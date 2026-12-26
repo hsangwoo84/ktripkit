@@ -1470,9 +1470,44 @@ check("korail.com" in _KXURLS and "info.korail.com" in _KXURLS and "korea.kr" in
       "ktx post: official source links missing")
 check(set(_KX["cta"]) == {"transit-card", "airport-transfer"}, "ktx post: CTA drifted")
 
+# --- 2026-12-26 batch (S10 draft, K-ETA exemption extended to 2027 vs e-Arrival Card) ---
+_KE = POSTS["korea-k-eta-exemption-2027-e-arrival-card"]
+check(_KE["category"] == "transit" and _KE["publish"] == "2026-12-26" and _KE["updated"] == "2026-12-26",
+      "keta post: category or publish date drifted")
+_KEL = _KE["langs"]
+check(set(_KEL) == _SEVEN, "keta post: 7 languages missing")
+_KET = _KEL["en"]["body"]
+# official source facts: 22 countries, 72 hours, 3% card fee, US$99 warning, 10,000 won
+for _v in ("22 countries", "72-hour window", "72 hours", "3% card processing fee", "US$99",
+           "₩10,000", "January 1, 2027", "December 31, 2027", "www.e-arrivalcard.go.kr",
+           "www.k-eta.go.kr", "Up to 9 people", "non-refundable"):
+    check(_v in _KET, f"keta post: {_v!r} missing from en body")
+check(10_000 * 1.03 == 10_300, "keta post: card fee arithmetic drifted")
+for _v in ("3%", "99", "72"):
+    check(_v in _KEL["es"]["body"] and _v in _KEL["id"]["body"], f"keta post: {_v} missing in es/id")
+check(("₩10,000" in _KEL["es"]["body"] or "₩10.000" in _KEL["es"]["body"])
+      and "₩10.000" in _KEL["id"]["body"], "keta post: 10,000 fee missing in es/id")
+for _code, _e in _KEL.items():
+    check([x["value"] for x in _e["figure"]["bars"]] == [0, 10000, 10300],
+          f"keta post: {_code} figure bars drifted")
+    for _t in ("{{FIGURE}}", "{{CTA}}"):
+        check(_t in _e["body"], f"keta post: {_code} {_t} token missing")
+    check(_e["body"].count("<table") == 1 and len(_e["summary"]) == 3 and len(_e["faq"]) == 3,
+          f"keta post: {_code} table/summary/faq drift")
+    check("klook" not in _e["body"].lower() and "tp.media" not in _e["body"],
+          f"keta post: {_code} affiliate link inside article body")
+_KEURLS = " ".join(u for _, u in _KEL["en"]["sources"])
+check(len({tuple(u for _, u in e["sources"]) for e in _KEL.values()}) == 1
+      and len(_KEL["en"]["sources"]) == 4, "keta post: source URLs differ or count drifted")
+check("k-eta.go.kr" in _KEURLS and "korea.net" in _KEURLS and "mofa.go.kr" in _KEURLS,
+      "keta post: official source links missing")
+check("tistory" not in _KEURLS and "blogspot" not in _KEURLS and "medium.com" not in _KEURLS,
+      "keta post: secondary blog source listed")
+check(set(_KE["cta"]) == {"airport-transfer", "transit-card"}, "keta post: CTA drifted")
+
 check(all(set(p["langs"]) == _SEVEN for p in POSTS.values()),
       "blog: some post is still missing one of the seven languages")
-check(len(POSTS) == 57, "blog: post count drifted from 57")
+check(len(POSTS) == 58, "blog: post count drifted from 58")
 
 # the hub must feature exactly one post
 check(sum(1 for p in POSTS.values() if p.get("featured")) == 1,

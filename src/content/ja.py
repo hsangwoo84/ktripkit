@@ -8,7 +8,7 @@ C = {
     "og_locale": "ja_JP",
     "nav": {"tools": "ツール", "guides": "ガイド", "about": "このサイト", "home": "ホーム"},
     "common": {
-        "updated": "2026年12月8日 確認",
+        "updated": "2026年12月 データ確認",
         "sources": "出典",
         "share": "共有",
         "copy": "コピー",

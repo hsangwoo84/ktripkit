@@ -8,7 +8,7 @@ C = {
     "og_locale": "en_US",
     "nav": {"tools": "Tools", "guides": "Guides", "about": "About", "home": "Home"},
     "common": {
-        "updated": "Checked 8 Dec 2026",
+        "updated": "Data checked Dec 2026",
         "sources": "Sources",
         "share": "Share",
         "copy": "Copy",

@@ -8,7 +8,7 @@ C = {
     "og_locale": "ko_KR",
     "nav": {"tools": "도구", "courses": "코스", "guides": "가이드", "about": "소개", "home": "홈"},
     "common": {
-        "updated": "2026년 12월 8일 확인",
+        "updated": "2026년 12월 데이터 확인",
         "sources": "출처",
         "share": "공유",
         "copy": "복사",

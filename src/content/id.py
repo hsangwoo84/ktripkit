@@ -26,7 +26,7 @@ T.update({
     "nav.home": "Beranda",
     "nav.courses": "Rute",
 
-    "common.updated": "Dicek 8 Des 2026",
+    "common.updated": "Data dicek Des 2026",
     "common.sources": "Sumber",
     "common.share": "Bagikan",
     "common.copy": "Salin",

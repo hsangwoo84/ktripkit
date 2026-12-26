@@ -10,7 +10,11 @@ from the operator notice named in `source`.
 """
 from __future__ import annotations
 
+# Stage calendar and last trains were read from the venues' own pages on 14 Dec 2026.
+# Pop-up rows were re-verified on 23 Dec 2026 (see POPUPS_VERIFIED); the page only
+# prints pop-ups whose end date is still ahead at build time.
 CHECKED_KPOP = "2026-12-14"
+POPUPS_VERIFIED = "2026-12-23"
 
 # ---------------------------------------------------------------- sources
 KSPO = ("KSPO DOME · Olympic Park calendar",
@@ -189,6 +193,11 @@ POPUPS = [
         "entry": "app", "note": "", "source": POPUP_SOURCES["hville"],
     },
 ]
+
+def active_popups(today_iso: str) -> list[dict]:
+    """Pop-ups whose end date has not passed as of the build date (ISO yyyy-mm-dd)."""
+    return [p for p in POPUPS if p["dates"][1] >= today_iso]
+
 
 # Where a fan can look for today's turnover (independent calendars).
 POPUP_CALENDARS = [

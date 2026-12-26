@@ -1,0 +1,594 @@
+{
+  "slug": "korea-k-eta-exemption-2027-e-arrival-card",
+  "category": "transit",
+  "publish": "2026-12-26",
+  "updated": "2026-12-26",
+  "order": 113,
+  "cta": [
+    "airport-transfer",
+    "transit-card"
+  ],
+  "langs": {
+    "en": {
+      "short": "K-ETA exemption to 2027 vs free e-Arrival Card",
+      "kicker": "K-TripKit Blog · Airport & transit",
+      "h1": "Korea K-ETA Exemption Extended to Dec 31, 2027: Do You Need the Free e-Arrival Card Instead?",
+      "title": "Korea K-ETA Exemption Extended to 2027 vs Free e-Arrival Card (72-Hour Rule)",
+      "headline": "K-ETA is exempt through 31 Dec 2027 for 22 countries; the free e-Arrival Card is still due within 72 hours",
+      "lead": "South Korea's Ministry of Justice officially extended the temporary K-ETA exemption for one more year, from January 1, 2027 through December 31, 2027 (KST). For most short-term visitors from 22 eligible countries and regions, the practical choice is simple: skip the ₩10,000 K-ETA fee and submit the free e-Arrival Card online within 72 hours before landing.",
+      "description": "South Korea extended its K-ETA temporary exemption through December 31, 2027 for 22 eligible countries/regions. Compare K-ETA (₩10,000) vs the free e-Arrival Card (within 72 hours) using official rules.",
+      "summary": [
+        "K-ETA exempt through Dec 31, 2027: Applies to the 22 eligible countries and regions (including the U.S., U.K., Japan, and Australia), with a pop-up notification when scanning your passport on the official K-ETA site.",
+        "e-Arrival Card is free (72-hour window): Most foreign nationals must submit it online at www.e-arrivalcard.go.kr up to 3 days before arrival (KST); if you do not enter within 72 hours, it expires and must be resubmitted.",
+        "Optional K-ETA costs ₩10,000 (+ ~3% card fee): Exempt travelers may still apply voluntarily for benefits such as skipping the arrival card, and fees are non-refundable. Avoid third-party sites charging up to US$99."
+      ],
+      "keywords": [
+        "K-ETA exemption 2027",
+        "K-ETA extension",
+        "e-Arrival Card",
+        "Korea arrival card",
+        "K-ETA fee",
+        "Korea entry requirements 2027"
+      ],
+      "cover_alt": "A warm watercolor of a winter Incheon Airport arrivals hall at sunset: a traveller with a suitcase and passport checking a phone, a plane outside the window and snow-dusted rooftops beyond, no text",
+      "figure_alt": "Bar chart of entry paperwork costs: e-Arrival Card 0 won, K-ETA official fee 10,000 won, K-ETA with 3% card fee about 10,300 won",
+      "figure_caption": "What the entry paperwork costs (won): the e-Arrival Card is free; the K-ETA fee is ₩10,000 plus a card processing fee of about 3% (about ₩10,300). K-ETA Center and MOFA notices, checked 26 Dec 2026.",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "e-Arrival Card",
+            "text": "Free",
+            "value": 0,
+            "note": "No fee"
+          },
+          {
+            "label": "K-ETA official fee",
+            "text": "₩10,000",
+            "value": 10000,
+            "note": "K-ETA Center / MOFA FAQ"
+          },
+          {
+            "label": "K-ETA + 3% card fee",
+            "text": "≈₩10,300",
+            "value": 10300,
+            "note": "about 3% card processing fee",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 4,
+      "faq": [
+        [
+          "Is the K-ETA temporary exemption still active in 2027?",
+          "Yes. On November 23, 2026, Korea's Ministry of Justice extended the exemption from January 1, 2027 through December 31, 2027 (KST) for the 22 currently eligible countries and regions."
+        ],
+        [
+          "If I am exempt from K-ETA, do I still need the e-Arrival Card?",
+          "Yes. Unless you hold a valid K-ETA approval, registered Korean residency, or airline crew status, foreign nationals entering Korea should submit the free e-Arrival Card within 72 hours before arrival."
+        ],
+        [
+          "Can I get a refund on a K-ETA I already paid for?",
+          "No. Already issued K-ETA approvals remain usable until their expiration date, and K-ETA application fees are non-refundable."
+        ]
+      ],
+      "sources": [
+        [
+          "Ministry of Justice — K-ETA Center: Notice on the extension of the temporary K-ETA exemption (23 Nov 2026)",
+          "https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=EN"
+        ],
+        [
+          "Korea.net — Temporary exemption from e-travel authorization extended to 2027 (25 Nov 2026)",
+          "https://www.korea.net/NewsFocus/policies/view?articleId=303446"
+        ],
+        [
+          "Embassy of the Republic of Korea in Singapore — Visa / entry FAQ: K-ETA fee and third-party sites (31 Aug 2026)",
+          "https://overseas.mofa.go.kr/sg-en/brd/m_2445/view.do?page=1&seq=738963"
+        ],
+        [
+          "Embassy of the Republic of Korea in Bangladesh — Korea Electronic Arrival Card notice (1 Jul 2025)",
+          "https://overseas.mofa.go.kr/bd-en/brd/m_2124/view.do?seq=760074"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='compare'>K-ETA vs e-Arrival Card at a Glance (2027)</h2>\n<div class='table-wrap'><table class='data'>\n<caption>K-ETA and the free e-Arrival Card compared, 2027 rules. Ministry of Justice K-ETA Center and MOFA official FAQ, checked 26 Dec 2026.</caption>\n<thead><tr><th scope='col'>Item</th><th scope='col'>Free e-Arrival Card</th><th scope='col'>Voluntary / Required K-ETA</th></tr></thead>\n<tbody>\n<tr><td>Official website</td><td><code>www.e-arrivalcard.go.kr</code></td><td><code>www.k-eta.go.kr</code></td></tr>\n<tr><td>Fee</td><td>Free (₩0)</td><td>₩10,000 (excl. 3% card processing fee, non-refundable)</td></tr>\n<tr><td>Timing / validity</td><td>Up to 3 days (72 hours) before arrival (KST)</td><td>Existing approvals remain valid until expiry date</td></tr>\n<tr><td>Who uses it</td><td>In principle all foreign nationals entering Korea</td><td>Optional for exempt countries; required for non-exempt visa-free visitors</td></tr>\n<tr><td>Group filing</td><td>Up to 9 people (individual) / 10+ (group PC)</td><td>Per-person application</td></tr>\n<tr><td>Arrival card waiver</td><td>Replaces the paper arrival card</td><td>Valid K-ETA holders are exempt from e-Arrival Card</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Source: Ministry of Justice K-ETA Center (2026-11-23), Korea.net (2026-11-25), and MOFA official notices. Checked 2026-12-26.</p>\n{{FIGURE}}\n</section>\n<section class='section prose'>\n<h2 id='exemption'>Who Gets the Temporary K-ETA Exemption?</h2>\n<p>According to the Ministry of Justice announcement on November 23, 2026, the temporary exemption covers the 22 countries and regions currently under the exemption — including the United States, United Kingdom, Japan, and Australia — from January 1, 2027 through December 31, 2027 (KST). When travelers from eligible countries scan their passport biographical page during the application process on the official website, a pop-up notification confirms exemption status.</p>\n</section>\n<section class='section prose'>\n<h2 id='e-arrival'>Free e-Arrival Card: Exact Timing and Exemptions</h2>\n<p>Korea's e-Arrival Card replaces the paper arrival card and is completely free. Keep these three rules in mind before flying:</p>\n<ul><li><strong>72-hour window:</strong> Submit up to 3 days before arrival (KST). If you do not arrive within 72 hours, the card becomes invalid and you must submit a new one.</li><li><strong>What you need:</strong> Valid email address, entry/departure dates, flight or vessel number, and your address and contact details in Korea.</li><li><strong>Who is exempt from e-Arrival Card:</strong> Registered residents in Korea (including Permanent Resident Card and Overseas Korean Resident Card holders), valid K-ETA approval holders, and airline crew members.</li></ul>\n</section>\n<section class='section prose'>\n<h2 id='agency'>Watch Out for Unauthorized Agency Sites</h2>\n<p>MOFA explicitly warns travelers about unofficial agency websites using similar names and charging inflated fees — including cases asking for US$99. The official government K-ETA fee is <strong>₩10,000</strong> (excluding the 3% card processing fee) and is non-refundable regardless of the result.</p>\n{{CTA}}\n</section>"
+    },
+    "es": {
+      "short": "Exención de K-ETA hasta 2027 vs e-Arrival Card gratis",
+      "kicker": "Blog de K-TripKit · Aeropuerto y transporte",
+      "h1": "Exención de K-ETA en Corea hasta el 31 de dic de 2027: ¿Conviene usar la e-Arrival Card gratis?",
+      "title": "Exención de K-ETA en Corea ampliada hasta 2027 vs e-Arrival Card gratis (72 horas)",
+      "headline": "K-ETA exenta hasta el 31 dic 2027 para 22 países; la e-Arrival Card gratuita sigue siendo obligatoria dentro de las 72 horas",
+      "lead": "El Ministerio de Justicia de Corea del Sur amplió oficialmente la exención temporal de K-ETA un año más, del 1 de enero al 31 de diciembre de 2027 (KST). Para la mayoría de los viajeros de los 22 países y regiones elegibles, la opción más práctica es omitir la tasa de ₩10,000 de K-ETA y enviar la e-Arrival Card gratuita en línea dentro de las 72 horas previas a la llegada.",
+      "description": "Corea del Sur amplió la exención temporal de K-ETA hasta el 31 de diciembre de 2027 para 22 países/regiones. Compara K-ETA (₩10,000) y la e-Arrival Card gratuita (72 horas) con reglas oficiales.",
+      "summary": [
+        "Exención de K-ETA hasta el 31 de dic de 2027: Aplica a los 22 países y regiones elegibles (como EE. UU., Reino Unido, Japón y Australia), con un aviso emergente al escanear el pasaporte en el sitio oficial.",
+        "e-Arrival Card gratuita (ventana de 72 horas): Debe enviarse en www.e-arrivalcard.go.kr desde 3 días antes de la llegada (KST); si no entras dentro de 72 horas, caduca y debes reenviarla.",
+        "K-ETA opcional cuesta ₩10,000 (+ ~3% por tarjeta): Quienes estén exentos pueden solicitarla voluntariamente para evitar la tarjeta de llegada, pero la tasa no es reembolsable. Evita sitios no oficiales que cobran hasta US$99."
+      ],
+      "keywords": [
+        "exención K-ETA 2027",
+        "ampliación K-ETA",
+        "e-Arrival Card",
+        "tarjeta de llegada Corea",
+        "tarifa K-ETA",
+        "requisitos de entrada Corea 2027"
+      ],
+      "cover_alt": "Acuarela cálida de una sala de llegadas del aeropuerto de Incheon en invierno al atardecer: un viajero con maleta y pasaporte mira el móvil, un avión tras la ventana",
+      "figure_alt": "Gráfico de barras del coste: e-Arrival Card 0 wones, K-ETA 10.000 wones, K-ETA con 3% de comisión unos 10.300 wones",
+      "figure_caption": "Coste del trámite de entrada (wones): la e-Arrival Card es gratis; la K-ETA cuesta ₩10.000 más una comisión de tarjeta del 3 % (unos ₩10.300). Avisos del Centro K-ETA y MOFA, revisados el 26 dic 2026.",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "e-Arrival Card",
+            "text": "Gratis",
+            "value": 0,
+            "note": "Sin coste"
+          },
+          {
+            "label": "Tarifa K-ETA",
+            "text": "₩10.000",
+            "value": 10000,
+            "note": "FAQ del Centro K-ETA / MOFA"
+          },
+          {
+            "label": "K-ETA + 3 % comisión",
+            "text": "≈₩10.300",
+            "value": 10300,
+            "note": "comisión de tarjeta del 3 %",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 4,
+      "faq": [
+        [
+          "¿Seguirá vigente la exención de K-ETA en 2027?",
+          "Sí. El Ministerio de Justicia la amplió del 1 de enero al 31 de diciembre de 2027 (KST) para los 22 países y regiones elegibles."
+        ],
+        [
+          "Si estoy exento de K-ETA, ¿tengo que enviar la e-Arrival Card?",
+          "Sí, salvo que tengas una K-ETA válida, residencia registrada en Corea o condición de tripulación aérea."
+        ],
+        [
+          "¿Puedo pedir reembolso de una K-ETA ya emitida?",
+          "No. Las K-ETA emitidas siguen válidas hasta su fecha de vencimiento y las tasas no son reembolsables."
+        ]
+      ],
+      "sources": [
+        [
+          "Ministerio de Justicia — Centro K-ETA: aviso de ampliación de la exención temporal (23 nov 2026)",
+          "https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=EN"
+        ],
+        [
+          "Korea.net — Exención temporal de la autorización electrónica de viaje ampliada hasta 2027 (25 nov 2026)",
+          "https://www.korea.net/NewsFocus/policies/view?articleId=303446"
+        ],
+        [
+          "Embajada de la República de Corea en Singapur — FAQ de visado y entrada: tarifa K-ETA y sitios de terceros (31 ago 2026)",
+          "https://overseas.mofa.go.kr/sg-en/brd/m_2445/view.do?page=1&seq=738963"
+        ],
+        [
+          "Embajada de la República de Corea en Bangladés — Aviso sobre la e-Arrival Card (1 jul 2025)",
+          "https://overseas.mofa.go.kr/bd-en/brd/m_2124/view.do?seq=760074"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='compare'>Comparativa: K-ETA vs e-Arrival Card (2027)</h2>\n<div class='table-wrap'><table class='data'>\n<caption>K-ETA y la e-Arrival Card gratuita comparadas, reglas de 2027. Centro K-ETA del Ministerio de Justicia y FAQ oficial de MOFA, 26 dic 2026.</caption>\n<thead><tr><th scope='col'>Concepto</th><th scope='col'>e-Arrival Card gratuita</th><th scope='col'>K-ETA voluntaria / obligatoria</th></tr></thead>\n<tbody>\n<tr><td>Sitio oficial</td><td><code>www.e-arrivalcard.go.kr</code></td><td><code>www.k-eta.go.kr</code></td></tr>\n<tr><td>Coste</td><td>Gratis (₩0)</td><td>₩10,000 (excl. 3% comisión tarjeta, no reembolsable)</td></tr>\n<tr><td>Plazo / validez</td><td>Hasta 3 días (72 h) antes de llegar (KST)</td><td>Las aprobaciones vigentes siguen válidas hasta su vencimiento</td></tr>\n<tr><td>Quién la usa</td><td>En principio, todos los extranjeros que ingresan a Corea</td><td>Opcional para exentos; obligatoria para no exentos sin visa</td></tr>\n<tr><td>Envío grupal</td><td>Hasta 9 personas (individual) / 10+ (grupo en PC)</td><td>Solicitud individual por persona</td></tr>\n<tr><td>Tarjeta de llegada</td><td>Sustituye la tarjeta de papel</td><td>Los titulares válidos de K-ETA quedan exentos</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Fuente: Centro Oficial K-ETA del Ministerio de Justicia (2026-11-23), Korea.net (2026-11-25) y avisos oficiales de MOFA. Verificado el 2026-12-26.</p>\n{{FIGURE}}\n</section>\n<section class='section prose'>\n<h2 id='exemption'>¿Quiénes mantienen la exención temporal de K-ETA?</h2>\n<p>Según el comunicado del Ministerio de Justicia del 23 de noviembre de 2026, la exención temporal continúa del 1 de enero al 31 de diciembre de 2027 (KST) para los 22 países y regiones actualmente cubiertos (incluyendo EE. UU., Reino Unido, Japón y Australia). Al escanear la página de datos del pasaporte en el portal oficial, aparece una ventana emergente confirmando si tu país está exento.</p>\n</section>\n<section class='section prose'>\n<h2 id='e-arrival'>e-Arrival Card gratuita: plazos y exenciones</h2>\n<p>La e-Arrival Card reemplaza la tarjeta en papel y no tiene coste:</p>\n<ul><li><strong>Ventana de 72 horas:</strong> Envía el formulario hasta 3 días antes de la llegada (KST). Pasadas 72 horas sin ingresar, deja de ser válida.</li><li><strong>Datos necesarios:</strong> Correo electrónico válido, fechas de entrada/salida, número de vuelo o barco, dirección y teléfono en Corea.</li><li><strong>Exentos de e-Arrival Card:</strong> Residentes registrados en Corea, titulares de K-ETA válida y tripulación aérea.</li></ul>\n</section>\n<section class='section prose'>\n<h2 id='agency'>Cuidado con sitios de agencias no oficiales</h2>\n<p>MOFA advierte sobre páginas privadas con nombres similares que cobran tarifas infladas (hasta US$99). La tarifa oficial es de <strong>₩10,000</strong> (sin incluir la comisión del 3% por tarjeta) y no es reembolsable.</p>\n{{CTA}}\n</section>"
+    },
+    "id": {
+      "short": "Bebas K-ETA 2027 vs e-Arrival Card gratis",
+      "kicker": "Blog K-TripKit · Bandara & transportasi",
+      "h1": "Bebas K-ETA Korea Diperpanjang hingga 31 Des 2027: Wajib Isi e-Arrival Card Gratis?",
+      "title": "Bebas K-ETA Korea Diperpanjang ke 2027 vs e-Arrival Card Gratis (Aturan 72 Jam)",
+      "headline": "Bebas K-ETA hingga 31 Des 2027 untuk 22 negara; e-Arrival Card gratis tetap wajib dalam 72 jam",
+      "lead": "Kementerian Kehakiman Korea Selatan resmi memperpanjang masa pembebasan sementara K-ETA selama satu tahun lagi, dari 1 Januari hingga 31 Desember 2027 (KST). Bagi wisatawan dari 22 negara dan wilayah yang memenuhi syarat, pilihannya sederhana: lewati biaya K-ETA ₩10.000 dan cukup kirim e-Arrival Card gratis secara daring maksimal 72 jam sebelum tiba.",
+      "description": "Korea Selatan memperpanjang pembebasan sementara K-ETA hingga 31 Desember 2027 untuk 22 negara/wilayah. Bandingkan K-ETA (₩10.000) dan e-Arrival Card gratis (72 jam) sesuai aturan resmi.",
+      "summary": [
+        "Bebas K-ETA hingga 31 Des 2027: Berlaku untuk 22 negara dan wilayah yang saat ini dibebaskan (termasuk AS, Inggris, Jepang, dan Australia), dengan notifikasi pop-up saat memindai paspor di situs resmi.",
+        "e-Arrival Card gratis (batas 72 jam): Diajukan di www.e-arrivalcard.go.kr hingga 3 hari sebelum kedatangan (KST); jika tidak masuk dalam 72 jam, formulir kedaluwarsa dan harus diajukan ulang.",
+        "K-ETA opsional berbiaya ₩10.000 (+ ~3% biaya kartu): Wisatawan bebas K-ETA tetap boleh mendaftar sukarela agar tidak perlu kartu kedatangan, namun biaya tidak dapat dikembalikan. Waspadai situs pihak ketiga yang menagih hingga US$99."
+      ],
+      "keywords": [
+        "bebas K-ETA 2027",
+        "perpanjangan K-ETA",
+        "e-Arrival Card",
+        "kartu kedatangan Korea",
+        "biaya K-ETA",
+        "syarat masuk Korea 2027"
+      ],
+      "cover_alt": "Lukisan cat air hangat ruang kedatangan Bandara Incheon saat matahari terbenam musim dingin: pelancong dengan koper dan paspor melihat ponsel, pesawat di luar jendela",
+      "figure_alt": "Grafik batang biaya urusan masuk: e-Arrival Card 0 won, K-ETA resmi 10.000 won, K-ETA plus biaya kartu 3% sekitar 10.300 won",
+      "figure_caption": "Biaya urusan masuk (won): e-Arrival Card gratis; biaya K-ETA ₩10.000 ditambah biaya kartu sekitar 3% (sekitar ₩10.300). Pengumuman Pusat K-ETA dan MOFA, dicek 26 Des 2026.",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "e-Arrival Card",
+            "text": "Gratis",
+            "value": 0,
+            "note": "Tanpa biaya"
+          },
+          {
+            "label": "Biaya resmi K-ETA",
+            "text": "₩10.000",
+            "value": 10000,
+            "note": "FAQ Pusat K-ETA / MOFA"
+          },
+          {
+            "label": "K-ETA + biaya kartu 3%",
+            "text": "≈₩10.300",
+            "value": 10300,
+            "note": "biaya kartu sekitar 3%",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 4,
+      "faq": [
+        [
+          "Apakah pembebasan sementara K-ETA masih berlaku pada 2027?",
+          "Ya. Kementerian Kehakiman memperpanjangnya dari 1 Januari hingga 31 Desember 2027 (KST) untuk 22 negara dan wilayah yang memenuhi syarat."
+        ],
+        [
+          "Jika bebas K-ETA, apakah tetap harus mengisi e-Arrival Card?",
+          "Ya, kecuali Anda memegang K-ETA valid, izin tinggal terdaftar di Korea, atau merupakan kru maskapai."
+        ],
+        [
+          "Apakah biaya K-ETA yang sudah dibayar bisa dikembalikan?",
+          "Tidak. K-ETA yang sudah terbit tetap dapat dipakai hingga masa berlaku berakhir dan biayanya tidak dapat dikembalikan."
+        ]
+      ],
+      "sources": [
+        [
+          "Kementerian Kehakiman — Pusat K-ETA: pemberitahuan perpanjangan pembebasan sementara (23 Nov 2026)",
+          "https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=EN"
+        ],
+        [
+          "Korea.net — Pembebasan sementara otorisasi perjalanan elektronik diperpanjang hingga 2027 (25 Nov 2026)",
+          "https://www.korea.net/NewsFocus/policies/view?articleId=303446"
+        ],
+        [
+          "Kedutaan Besar Korea di Singapura — FAQ visa/keimigrasian: biaya K-ETA dan situs pihak ketiga (31 Agu 2026)",
+          "https://overseas.mofa.go.kr/sg-en/brd/m_2445/view.do?page=1&seq=738963"
+        ],
+        [
+          "Kedutaan Besar Korea di Bangladesh — Pemberitahuan Korea Electronic Arrival Card (1 Jul 2025)",
+          "https://overseas.mofa.go.kr/bd-en/brd/m_2124/view.do?seq=760074"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='compare'>Perbandingan K-ETA vs e-Arrival Card (2027)</h2>\n<div class='table-wrap'><table class='data'>\n<caption>Perbandingan K-ETA dan e-Arrival Card gratis, aturan 2027. Pusat K-ETA Kementerian Kehakiman dan FAQ resmi MOFA, dicek 26 Des 2026.</caption>\n<thead><tr><th scope='col'>Item</th><th scope='col'>e-Arrival Card Gratis</th><th scope='col'>K-ETA Sukarela / Wajib</th></tr></thead>\n<tbody>\n<tr><td>Situs resmi</td><td><code>www.e-arrivalcard.go.kr</code></td><td><code>www.k-eta.go.kr</code></td></tr>\n<tr><td>Biaya</td><td>Gratis (₩0)</td><td>₩10.000 (belum termasuk biaya kartu 3%, non-refundable)</td></tr>\n<tr><td>Waktu / masa berlaku</td><td>Maks. 3 hari (72 jam) sebelum tiba (KST)</td><td>Persetujuan lama tetap berlaku hingga masa habis</td></tr>\n<tr><td>Pengguna</td><td>Pada prinsipnya semua WNA yang masuk Korea</td><td>Opsional bagi negara bebas; wajib bagi negara non-bebas</td></tr>\n<tr><td>Pengajuan grup</td><td>Maks. 9 orang (individu) / 10+ (grup PC)</td><td>Per orang</td></tr>\n<tr><td>Kartu kedatangan</td><td>Menggantikan kartu kertas</td><td>Pemegang K-ETA valid bebas e-Arrival Card</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>Sumber: Pusat K-ETA Kementerian Kehakiman (2026-11-23), Korea.net (2026-11-25), dan pengumuman resmi MOFA. Dicek 2026-12-26.</p>\n{{FIGURE}}\n</section>\n<section class='section prose'>\n<h2 id='exemption'>Siapa yang Mendapat Pembebasan Sementara K-ETA?</h2>\n<p>Berdasarkan pengumuman Kementerian Kehakiman pada 23 November 2026, pembebasan berlaku dari 1 Januari hingga 31 Desember 2027 (KST) bagi 22 negara dan wilayah yang saat ini tercakup (termasuk AS, Inggris, Jepang, dan Australia). Saat warga negara yang memenuhi syarat memindai halaman biodata paspor di situs resmi, notifikasi pop-up akan otomatis muncul menandakan status bebas K-ETA.</p>\n</section>\n<section class='section prose'>\n<h2 id='e-arrival'>e-Arrival Card Gratis: Waktu dan Pengecualian</h2>\n<ul><li><strong>Batas 72 jam:</strong> Ajukan maksimal 3 hari sebelum kedatangan (KST). Jika tidak tiba dalam 72 jam, e-Arrival Card hangus.</li><li><strong>Data yang disiapkan:</strong> Alamat email aktif, tanggal masuk/keluar, nomor penerbangan/kapal, serta alamat dan kontak di Korea.</li><li><strong>Pengecualian e-Arrival Card:</strong> Penduduk terdaftar di Korea, pemegang K-ETA valid, dan kru maskapai.</li></ul>\n</section>\n<section class='section prose'>\n<h2 id='agency'>Waspadai Situs Agen Tidak Resmi</h2>\n<p>MOFA memperingatkan wisatawan mengenai situs agen tidak resmi dengan nama mirip yang mengenakan biaya tinggi (hingga US$99). Biaya resmi pemerintah untuk K-ETA hanya <strong>₩10.000</strong> (di luar biaya kartu 3%) dan tidak dapat dikembalikan.</p>\n{{CTA}}\n</section>"
+    },
+    "ja": {
+      "short": "K-ETA免除2027年まで vs 無料e-Arrival Card",
+      "kicker": "K-TripKit ブログ · 交通・空港",
+      "h1": "韓国K-ETA一時免除が2027年12月31日まで延長：無料の電子入国申告書との使い分け",
+      "title": "韓国K-ETA一時免除2027年まで延長 vs 無料e-Arrival Card（72時間ルール）",
+      "headline": "K-ETA一時免除は2027年12月31日まで22か国・地域、無料e-Arrival Cardは72時間以内に提出",
+      "lead": "韓国法務部は、電子渡航認証制度（K-ETA）の一時免除措置をさらに1年間延長し、2027年1月1日から2027年12月31日（韓国標準時）まで継続すると公式発表しました。日本を含む対象22か国・地域の短期旅行者であれば、有料（10,000ウォン）のK-ETAを取得せず、到着前72時間以内に無料のe-Arrival Cardをオンライン提出するのが最も合理的です。",
+      "description": "韓国法務部がK-ETA一時免除を2027年12月31日まで1年延長。22か国・地域対象。K-ETA（10,000ウォン）と無料の電子入国申告書（到着前72時間以内）を公式情報で比較。",
+      "summary": [
+        "K-ETA一時免除は2027年末まで: 日本・米国・英国・豪州など対象22か国・地域が継続対象。公式サイトでパスポートを読み取ると免除対象の案内が表示されます。",
+        "e-Arrival Cardは無料（到着72時間以内）: www.e-arrivalcard.go.kr で到着3日前から提出可能。72時間以内に入国しない場合は無効となり再提出が必要です。",
+        "任意申請のK-ETAは10,000ウォン（＋カード決済手数料約3%）: 入国申告書の省略などの特典を希望する場合のみ任意で申請可能（返金不可）。99ドル等を請求する非公式サイトに注意してください。"
+      ],
+      "keywords": [
+        "K-ETA 免除 2027",
+        "K-ETA 延長",
+        "e-Arrival Card",
+        "韓国 入国申告書",
+        "K-ETA 手数料",
+        "韓国 入国 2027"
+      ],
+      "cover_alt": "冬の夕暮れの仁川空港到着ロビーを描いた温かい水彩画：スーツケースとパスポートを持ちスマホを見る旅行者、窓の外の飛行機",
+      "figure_alt": "入国手続きの費用棒グラフ：e-Arrival Card 0ウォン、K-ETA公式手数料 10,000ウォン、カード手数料3%込み 約10,300ウォン",
+      "figure_caption": "入国手続きの費用（ウォン）：e-Arrival Cardは無料、K-ETAは₩10,000にカード手数料約3%（約₩10,300）。K-ETAセンター・MOFA公式案内、2026年12月26日確認。",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "e-Arrival Card",
+            "text": "無料",
+            "value": 0,
+            "note": "手数料なし"
+          },
+          {
+            "label": "K-ETA公式手数料",
+            "text": "₩10,000",
+            "value": 10000,
+            "note": "K-ETAセンター / MOFA FAQ"
+          },
+          {
+            "label": "K-ETA + カード手数料3%",
+            "text": "約₩10,300",
+            "value": 10300,
+            "note": "カード決済手数料 約3%",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 5,
+      "faq": [
+        [
+          "2027年もK-ETA免除は続きますか？",
+          "はい。2027年1月1日から2027年12月31日（KST）まで1年間延長されています。"
+        ],
+        [
+          "K-ETA免除ならe-Arrival Cardも不要ですか？",
+          "いいえ。有効なK-ETAや韓国の外国人登録がない限り、到着前72時間以内に無料のe-Arrival Cardを提出してください。"
+        ],
+        [
+          "支払い済みのK-ETA手数料は返金されますか？",
+          "返金されません。発給済みのK-ETAは有効期限まで引き続き使用できます。"
+        ]
+      ],
+      "sources": [
+        [
+          "法務部 K-ETAセンター — K-ETA一時免除延長のお知らせ（2026-11-23）",
+          "https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=EN"
+        ],
+        [
+          "Korea.net — 電子渡航認証の一時免除を2027年まで延長（2026-11-25）",
+          "https://www.korea.net/NewsFocus/policies/view?articleId=303446"
+        ],
+        [
+          "在シンガポール韓国大使館 — ビザ・入国FAQ：K-ETA手数料と非公式サイト（2026-08-31）",
+          "https://overseas.mofa.go.kr/sg-en/brd/m_2445/view.do?page=1&seq=738963"
+        ],
+        [
+          "在バングラデシュ韓国大使館 — 電子入国申告書（e-Arrival Card）案内（2025-07-01）",
+          "https://overseas.mofa.go.kr/bd-en/brd/m_2124/view.do?seq=760074"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='compare'>K-ETAとe-Arrival Cardの比較（2027年）</h2>\n<div class='table-wrap'><table class='data'>\n<caption>K-ETAと無料e-Arrival Cardの比較（2027年ルール）。法務部K-ETAセンター・MOFA公式FAQ、2026年12月26日確認。</caption>\n<thead><tr><th scope='col'>項目</th><th scope='col'>無料 e-Arrival Card</th><th scope='col'>任意・必須 K-ETA</th></tr></thead>\n<tbody>\n<tr><td>公式サイト</td><td><code>www.e-arrivalcard.go.kr</code></td><td><code>www.k-eta.go.kr</code></td></tr>\n<tr><td>手数料</td><td>無料（0ウォン）</td><td>10,000ウォン（カード手数料約3%別・返金不可）</td></tr>\n<tr><td>申請期限・有効性</td><td>到着3日前（72時間以内・KST）</td><td>取得済みは有効期限まで利用可能</td></tr>\n<tr><td>対象</td><td>原則すべての韓国入国外国人</td><td>免除対象国は任意／非対象国は必須</td></tr>\n<tr><td>団体提出</td><td>個人9人まで／10人以上はPC団体機能</td><td>1人ずつ申請</td></tr>\n<tr><td>入国申告書免除</td><td>紙の入国申告書の代わり</td><td>有効なK-ETA保有者はe-Arrival Card免除</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>出典: 韓国法務部K-ETAセンター（2026-11-23）、Korea.net（2026-11-25）、外交部（MOFA）公式案内。2026-12-26確認。</p>\n{{FIGURE}}\n</section>\n<section class='section prose'>\n<h2 id='exemption'>K-ETA一時免除の対象と確認方法</h2>\n<p>2026年11月23日の法務部発表により、2027年1月1日〜12月31日（KST）の期間も現在免除対象の22か国・地域（日本・米国・英国・豪州など）に適用されます。公式サイトの申請画面でパスポートの顔写真ページをスキャンすると、免除対象であることがポップアップで通知されます。</p>\n</section>\n<section class='section prose'>\n<h2 id='e-arrival'>無料e-Arrival Cardの提出ルール</h2>\n<ul><li><strong>72時間ルール:</strong> 韓国到着の3日前から提出できます。72時間以内に入国しない場合は無効になります。</li><li><strong>準備するもの:</strong> 有効なメール、入出国日、便名・船名、韓国内の滞在先住所・連絡先。</li><li><strong>提出免除者:</strong> 韓国の外国人登録者、有効なK-ETA保有者、航空機乗務員など。</li></ul>\n</section>\n<section class='section prose'>\n<h2 id='agency'>高額な非公式代行サイトに注意</h2>\n<p>外交部（MOFA）は、公式サイトに似た名称で99米ドル等の高額手数料を請求する非公式サイトへの注意を呼びかけています。公式手数料は<strong>10,000ウォン</strong>（カード決済手数料約3%別）で、結果に関わらず返金されません。</p>\n{{CTA}}\n</section>"
+    },
+    "zh-tw": {
+      "short": "K-ETA 豁免延至 2027 vs 免費電子入境卡",
+      "kicker": "K-TripKit 部落格 · 交通・機場",
+      "h1": "韓國 K-ETA 暫時豁免延長至 2027 年底：免費電子入境卡怎麼填？",
+      "title": "韓國 K-ETA 暫時豁免延長至 2027 年 vs 免費電子入境卡 e-Arrival Card（72 小時規定）",
+      "headline": "K-ETA 暫時豁免延至 2027/12/31 共 22 國，免費 e-Arrival Card 仍須於 72 小時內提交",
+      "lead": "韓國法務部已正式宣布將電子旅行許可（K-ETA）暫時豁免措施再延長一年，自 2027 年 1 月 1 日起至 2027 年 12 月 31 日（韓國時間）。對於目前適用的 22 個國家／地區短期旅客來說，最省事的做法是不必花 10,000 韓元申請 K-ETA，改於抵達前 72 小時內線上提交免費的電子入境卡（e-Arrival Card）。",
+      "description": "韓國法務部宣布將 K-ETA 暫時豁免延長至 2027 年 12 月 31 日（共 22 國／地區）。以官方資料比較 K-ETA（10,000 韓元）與免費 e-Arrival Card（抵達前 72 小時內）。",
+      "summary": [
+        "K-ETA 豁免延至 2027/12/31： 涵蓋現行 22 個免除國家／地區（含美國、英國、日本、澳洲等），在官網掃描護照資料頁會跳出豁免提示。",
+        "e-Arrival Card 免費（72 小時內）： 於 www.e-arrivalcard.go.kr 在抵達前 3 天內提交；若未於 72 小時內入境即失效須重新填寫。",
+        "自願申請 K-ETA 需 10,000 韓元（另加約 3% 刷卡手續費）： 豁免國旅客仍可自費申請以享免填入境卡等便利，但費用恕不退還；請慎防收費高達 99 美元的非官方網站。"
+      ],
+      "keywords": [
+        "K-ETA 豁免 2027",
+        "K-ETA 延長",
+        "e-Arrival Card",
+        "韓國 入境卡",
+        "K-ETA 費用",
+        "韓國 入境 2027"
+      ],
+      "cover_alt": "冬日黃昏仁川機場入境大廳的溫暖水彩畫：拉著行李、拿著護照看手機的旅客，窗外是飛機",
+      "figure_alt": "入境手續費用長條圖：e-Arrival Card 0 韓元、K-ETA 官方費用 10,000 韓元、含 3% 刷卡費約 10,300 韓元",
+      "figure_caption": "入境手續費用（韓元）：e-Arrival Card 免費；K-ETA 為 ₩10,000 加約 3% 刷卡手續費（約 ₩10,300）。K-ETA 中心與 MOFA 公告，2026年12月26日查核。",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "e-Arrival Card",
+            "text": "免費",
+            "value": 0,
+            "note": "不收費"
+          },
+          {
+            "label": "K-ETA 官方費用",
+            "text": "₩10,000",
+            "value": 10000,
+            "note": "K-ETA 中心／MOFA FAQ"
+          },
+          {
+            "label": "K-ETA + 3% 刷卡費",
+            "text": "約₩10,300",
+            "value": 10300,
+            "note": "刷卡手續費約 3%",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 5,
+      "faq": [
+        [
+          "2027 年還享有 K-ETA 暫時豁免嗎？",
+          "是的。韓國法務部已正式延長至 2027 年 12 月 31 日（韓國時間）。"
+        ],
+        [
+          "豁免 K-ETA 還需要填 e-Arrival Card 嗎？",
+          "需要。除非持有有效 K-ETA、韓國外國人登錄證或為機組人員，否則請於抵達前 72 小時內提交免費電子入境卡。"
+        ],
+        [
+          "已繳交的 K-ETA 費用可以退嗎？",
+          "不行。已核發者可使用至到期日，申請費恕不退還。"
+        ]
+      ],
+      "sources": [
+        [
+          "韓國法務部 K-ETA 中心 — K-ETA 暫時豁免延長公告（2026-11-23）",
+          "https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=EN"
+        ],
+        [
+          "Korea.net — 電子旅行許可暫時豁免延長至 2027 年（2026-11-25）",
+          "https://www.korea.net/NewsFocus/policies/view?articleId=303446"
+        ],
+        [
+          "駐新加坡韓國大使館 — 簽證／入境 FAQ：K-ETA 費用與第三方網站（2026-08-31）",
+          "https://overseas.mofa.go.kr/sg-en/brd/m_2445/view.do?page=1&seq=738963"
+        ],
+        [
+          "駐孟加拉韓國大使館 — 電子入境卡（e-Arrival Card）公告（2025-07-01）",
+          "https://overseas.mofa.go.kr/bd-en/brd/m_2124/view.do?seq=760074"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='compare'>K-ETA 與 e-Arrival Card 比較（2027）</h2>\n<div class='table-wrap'><table class='data'>\n<caption>K-ETA 與免費 e-Arrival Card 比較（2027 年規定）。法務部 K-ETA 中心與 MOFA 官方 FAQ，2026年12月26日查核。</caption>\n<thead><tr><th scope='col'>項目</th><th scope='col'>免費 e-Arrival Card</th><th scope='col'>自願／強制 K-ETA</th></tr></thead>\n<tbody>\n<tr><td>官方網站</td><td><code>www.e-arrivalcard.go.kr</code></td><td><code>www.k-eta.go.kr</code></td></tr>\n<tr><td>費用</td><td>免費（₩0）</td><td>₩10,000（不含 3% 刷卡費，不退費）</td></tr>\n<tr><td>期限／效期</td><td>抵達前 3 天（72 小時）內（KST）</td><td>已核發者可續用至到期日</td></tr>\n<tr><td>適用對象</td><td>原則上所有入境韓國外籍人士</td><td>豁免國自願；非豁免免簽國必備</td></tr>\n<tr><td>團體申報</td><td>個人最多 9 人／10 人以上用電腦團體功能</td><td>逐人申請</td></tr>\n<tr><td>入境卡免填</td><td>取代紙本入境卡</td><td>有效 K-ETA 持有者免填 e-Arrival Card</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>資料來源：法務部 K-ETA 中心（2026-11-23）、Korea.net（2026-11-25）、外交部（MOFA）官方公告。2026-12-26 查核。</p>\n{{FIGURE}}\n</section>\n<section class='section prose'>\n<h2 id='exemption'>誰適用 K-ETA 暫時豁免？如何確認？</h2>\n<p>根據法務部 2026 年 11 月 23 日公告，暫時豁免期間為 2027 年 1 月 1 日至 12 月 31 日（韓國時間），適用現行 22 個豁免國家／地區（含美國、英國、日本、澳洲等）。在官網申請頁面掃描護照資料頁時，若屬於豁免對象，畫面會跳出通知確認豁免狀態。</p>\n</section>\n<section class='section prose'>\n<h2 id='e-arrival'>免費電子入境卡（e-Arrival Card）核心規定</h2>\n<ul><li><strong>72 小時規定：</strong> 可於抵達韓國前 3 天（KST）內提交；若未在 72 小時內入境則失效須重新填寫。</li><li><strong>準備資料：</strong> 有效電子郵件、入出境日期、航班或船班號碼、韓國境內住宿地址與聯絡方式。</li><li><strong>免填對象：</strong> 韓國登錄外國人（含永住證與外國國籍同胞居留證持有者）、有效 K-ETA 核准持有者及航空公司機組人員。</li></ul>\n</section>\n<section class='section prose'>\n<h2 id='agency'>注意非官方高價代辦網站</h2>\n<p>MOFA 特別提醒旅客，部分非官方網站以相似名稱收取高達 US$99 的費用。韓國政府官方 K-ETA 費用僅為 <strong>10,000 韓元</strong>（不含 3% 刷卡手續費），且無論審核結果均不退費。</p>\n{{CTA}}\n</section>"
+    },
+    "zh-cn": {
+      "short": "K-ETA 豁免延至 2027 vs 免费电子入境卡",
+      "kicker": "K-TripKit 博客 · 交通・机场",
+      "h1": "韩国 K-ETA 临时豁免延长至 2027 年底：免费电子入境卡怎么填？",
+      "title": "韩国 K-ETA 临时豁免延长至 2027 年 vs 免费电子入境卡 e-Arrival Card（72 小时规则）",
+      "headline": "K-ETA 临时豁免延至 2027/12/31 共 22 个国家，免费 e-Arrival Card 仍须在 72 小时内提交",
+      "lead": "韩国法务部正式宣布将电子旅行许可（K-ETA）临时豁免措施再延长一年，自 2027 年 1 月 1 日至 2027 年 12 月 31 日（韩国时间）。对目前适用的 22 个国家/地区短期旅客而言，最省心的方式是跳过 10,000 韩元的 K-ETA 申请，改为抵达前 72 小时内在线提交免费的电子入境卡（e-Arrival Card）。",
+      "description": "韩国法务部宣布将 K-ETA 临时豁免延长至 2027 年 12 月 31 日（共 22 个国家/地区）。以官方信息对比 K-ETA（10,000 韩元）与免费 e-Arrival Card（抵达前 72 小时内）。",
+      "summary": [
+        "K-ETA 豁免延至 2027/12/31： 覆盖现行 22 个免除国家/地区（含美国、英国、日本、澳大利亚等），官网扫描护照资料页会弹出豁免提示。",
+        "e-Arrival Card 免费（72 小时内）： 通过 www.e-arrivalcard.go.kr 在抵达前 3 天内提交；未在 72 小时内入境则失效需重新提交。",
+        "自愿申请 K-ETA 需 10,000 韩元（另加约 3% 银行卡手续费）： 豁免国旅客仍可自费申请以享免填入境卡等便利，但费用不予退还；请警惕收费高达 99 美元的非官方网站。"
+      ],
+      "keywords": [
+        "K-ETA 豁免 2027",
+        "K-ETA 延长",
+        "e-Arrival Card",
+        "韩国 入境卡",
+        "K-ETA 费用",
+        "韩国 入境 2027"
+      ],
+      "cover_alt": "冬日黄昏仁川机场入境大厅的温暖水彩画：拉着行李、拿着护照看手机的旅客，窗外是飞机",
+      "figure_alt": "入境手续费用条形图：e-Arrival Card 0 韩元、K-ETA 官方费用 10,000 韩元、含 3% 刷卡费约 10,300 韩元",
+      "figure_caption": "入境手续费用（韩元）：e-Arrival Card 免费；K-ETA 为 ₩10,000 加约 3% 刷卡手续费（约 ₩10,300）。K-ETA 中心与 MOFA 公告，2026年12月26日核对。",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "e-Arrival Card",
+            "text": "免费",
+            "value": 0,
+            "note": "不收费"
+          },
+          {
+            "label": "K-ETA 官方费用",
+            "text": "₩10,000",
+            "value": 10000,
+            "note": "K-ETA 中心／MOFA FAQ"
+          },
+          {
+            "label": "K-ETA + 3% 刷卡费",
+            "text": "约₩10,300",
+            "value": 10300,
+            "note": "刷卡手续费约 3%",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 5,
+      "faq": [
+        [
+          "2027 年还有 K-ETA 临时豁免吗？",
+          "有。韩国法务部已延长至 2027 年 12 月 31 日（韩国时间）。"
+        ],
+        [
+          "豁免 K-ETA 还需要填 e-Arrival Card 吗？",
+          "需要。除非持有有效 K-ETA、韩国外国人登录证或为机组人员，否则请在抵达前 72 小时内提交免费电子入境卡。"
+        ],
+        [
+          "已支付的 K-ETA 费用能退吗？",
+          "不能。已获批的 K-ETA 可用至到期日，申请费不予退还。"
+        ]
+      ],
+      "sources": [
+        [
+          "韩国法务部 K-ETA 中心 — K-ETA 临时豁免延长公告（2026-11-23）",
+          "https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=EN"
+        ],
+        [
+          "Korea.net — 电子旅行许可临时豁免延长至 2027 年（2026-11-25）",
+          "https://www.korea.net/NewsFocus/policies/view?articleId=303446"
+        ],
+        [
+          "驻新加坡韩国大使馆 — 签证／入境 FAQ：K-ETA 费用与第三方网站（2026-08-31）",
+          "https://overseas.mofa.go.kr/sg-en/brd/m_2445/view.do?page=1&seq=738963"
+        ],
+        [
+          "驻孟加拉韩国大使馆 — 电子入境卡（e-Arrival Card）公告（2025-07-01）",
+          "https://overseas.mofa.go.kr/bd-en/brd/m_2124/view.do?seq=760074"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='compare'>K-ETA 与 e-Arrival Card 对比（2027）</h2>\n<div class='table-wrap'><table class='data'>\n<caption>K-ETA 与免费 e-Arrival Card 对比（2027 年规定）。法务部 K-ETA 中心与 MOFA 官方 FAQ，2026年12月26日核对。</caption>\n<thead><tr><th scope='col'>项目</th><th scope='col'>免费 e-Arrival Card</th><th scope='col'>自愿 / 强制 K-ETA</th></tr></thead>\n<tbody>\n<tr><td>官方网站</td><td><code>www.e-arrivalcard.go.kr</code></td><td><code>www.k-eta.go.kr</code></td></tr>\n<tr><td>费用</td><td>免费（₩0）</td><td>₩10,000（不含 3% 刷卡费，不退费）</td></tr>\n<tr><td>时限 / 有效期</td><td>抵达前 3 天（72 小时）内（KST）</td><td>已获批者可继续使用至到期日</td></tr>\n<tr><td>适用对象</td><td>原则上所有入境韩国的外国人</td><td>豁免国自愿；非豁免免签国必办</td></tr>\n<tr><td>团体申报</td><td>个人最多 9 人 / 10 人以上用电脑团体功能</td><td>逐人申请</td></tr>\n<tr><td>入境卡豁免</td><td>替代纸质入境卡</td><td>有效 K-ETA 持有者免填 e-Arrival Card</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>来源：法务部 K-ETA 中心（2026-11-23）、Korea.net（2026-11-25）、外交部（MOFA）官方公告。2026-12-26 核实。</p>\n{{FIGURE}}\n</section>\n<section class='section prose'>\n<h2 id='exemption'>谁适用 K-ETA 临时豁免？如何确认？</h2>\n<p>根据法务部 2026 年 11 月 23 日公告，临时豁免期间为 2027 年 1 月 1 日至 12 月 31 日（韩国时间），适用于现行 22 个豁免国家/地区（含美国、英国、日本、澳大利亚等）。在官网申请页面扫描护照资料页时，若属于豁免对象，屏幕会弹出通知确认豁免状态。</p>\n</section>\n<section class='section prose'>\n<h2 id='e-arrival'>免费电子入境卡（e-Arrival Card）核心规则</h2>\n<ul><li><strong>72 小时规则：</strong> 可于抵达韩国前 3 天（KST）内提交；若未在 72 小时内入境则失效需重新填写。</li><li><strong>准备信息：</strong> 有效电子邮箱、入出境日期、航班或船班号、韩国境内住宿地址与联系方式。</li><li><strong>免填对象：</strong> 韩国登录外国人（含永住证与韩国籍外侨居住证持有者）、有效 K-ETA 获批持有者及航空公司机组人员。</li></ul>\n</section>\n<section class='section prose'>\n<h2 id='agency'>警惕非官方高价代办网站</h2>\n<p>MOFA 提醒旅客警惕使用相似名称、收取高额费用（如 US$99）的非官方网站。韩国官方 K-ETA 费用仅 <strong>10,000 韩元</strong>（不含 3% 刷卡手续费），无论结果如何均不退还。</p>\n{{CTA}}\n</section>"
+    },
+    "ko": {
+      "short": "K-ETA 면제 2027년 연장 vs 무료 전자입국신고서",
+      "kicker": "K-TripKit 블로그 · 교통·공항",
+      "h1": "한국 K-ETA 한시 면제 2027년 말까지 연장: 무료 전자입국신고서와 무엇이 다를까",
+      "title": "한국 K-ETA 한시 면제 2027년까지 연장 vs 무료 전자입국신고서 e-Arrival Card (72시간)",
+      "headline": "K-ETA 한시 면제 2027년 12월 31일까지 22개국, 무료 전자입국신고서는 72시간 이내 제출",
+      "lead": "법무부가 전자여행허가제(K-ETA) 한시 면제 조치를 2027년 1월 1일부터 2027년 12월 31일(KST)까지 1년 더 연장했습니다. 미국·영국·일본·호주 등 면제 대상 22개국·지역에서 오는 단기 여행자라면 10,000원짜리 K-ETA를 신청하는 대신, 도착 전 72시간 이내에 무료 전자입국신고서(e-Arrival Card)를 온라인으로 제출하는 것이 가장 간단합니다.",
+      "description": "법무부가 K-ETA 한시 면제 조치를 2027년 12월 31일까지 1년 연장(22개국·지역). 공식 기준으로 K-ETA(10,000원)와 무료 전자입국신고서(도착 72시간 이내)를 비교했습니다.",
+      "summary": [
+        "K-ETA 한시 면제 2027년 12월 31일까지: 기존 22개 면제 대상 국가·지역에 그대로 적용되며, 공식 사이트에서 여권을 스캔하면 면제 대상 안내창이 뜹니다.",
+        "전자입국신고서(e-Arrival Card) 무료(72시간 이내): www.e-arrivalcard.go.kr에서 도착 3일 전부터 제출 가능하며, 72시간 이내에 입국하지 않으면 무효가 됩니다.",
+        "자발적 K-ETA 신청은 10,000원(+카드 수수료 약 3%): 입국신고서 생략 등 혜택을 원하면 신청 가능하나 환불되지 않습니다. US$99 등을 요구하는 비공식 대행 사이트를 주의해야 합니다."
+      ],
+      "keywords": [
+        "K-ETA 면제 2027",
+        "K-ETA 연장",
+        "전자입국신고서",
+        "e-Arrival Card",
+        "K-ETA 수수료",
+        "한국 입국 2027"
+      ],
+      "cover_alt": "겨울 저녁 노을의 인천공항 입국장을 그린 따뜻한 수채화: 여권과 캐리어를 챙긴 여행자가 휴대폰을 보는 모습, 창밖의 비행기",
+      "figure_alt": "입국 수속 비용 막대 차트: 전자입국신고서 0원, K-ETA 공식 수수료 10,000원, 카드 수수료 3% 포함 약 10,300원",
+      "figure_caption": "입국 수속 비용(원): 전자입국신고서는 무료, K-ETA는 10,000원에 카드 수수료 약 3%(약 10,300원). K-ETA 센터·외교부 공식 안내, 2026-12-26 확인.",
+      "figure": {
+        "unit": "₩",
+        "bars": [
+          {
+            "label": "전자입국신고서",
+            "text": "무료",
+            "value": 0,
+            "note": "수수료 없음"
+          },
+          {
+            "label": "K-ETA 공식 수수료",
+            "text": "₩10,000",
+            "value": 10000,
+            "note": "K-ETA 센터 / 외교부 FAQ"
+          },
+          {
+            "label": "K-ETA + 카드 수수료 3%",
+            "text": "약 ₩10,300",
+            "value": 10300,
+            "note": "카드 결제 수수료 약 3%",
+            "tone": "accent"
+          }
+        ]
+      },
+      "read_minutes": 4,
+      "faq": [
+        [
+          "2027년에도 K-ETA 한시 면제가 계속되나요?",
+          "네. 2027년 1월 1일부터 2027년 12월 31일(KST)까지 1년 연장됐습니다."
+        ],
+        [
+          "K-ETA 면제 대상이면 전자입국신고서도 안 내도 되나요?",
+          "아닙니다. 유효한 K-ETA나 국내 외국인등록증, 승무원 자격이 없다면 도착 72시간 이내에 무료 전자입국신고서를 제출해야 합니다."
+        ],
+        [
+          "이미 결제한 K-ETA 수수료는 환불되나요?",
+          "아니요. 이미 발급된 K-ETA는 유효기간까지 사용할 수 있지만 수수료는 환불되지 않습니다."
+        ]
+      ],
+      "sources": [
+        [
+          "법무부 K-ETA 센터 — K-ETA 한시 면제 연장 공지(2026-11-23)",
+          "https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=EN"
+        ],
+        [
+          "Korea.net — 전자여행허가 면제 2027년까지 연장(2026-11-25)",
+          "https://www.korea.net/NewsFocus/policies/view?articleId=303446"
+        ],
+        [
+          "주싱가포르 한국대사관 — 비자·입국 FAQ: K-ETA 수수료와 제3자 사이트(2026-08-31)",
+          "https://overseas.mofa.go.kr/sg-en/brd/m_2445/view.do?page=1&seq=738963"
+        ],
+        [
+          "주방글라데시 한국대사관 — 전자입국신고서 안내(2025-07-01)",
+          "https://overseas.mofa.go.kr/bd-en/brd/m_2124/view.do?seq=760074"
+        ]
+      ],
+      "body": "<section class='section prose'>\n<h2 id='compare'>K-ETA vs 전자입국신고서(e-Arrival Card) 한눈에 비교 (2027)</h2>\n<div class='table-wrap'><table class='data'>\n<caption>K-ETA와 무료 전자입국신고서 비교(2027년 기준). 법무부 K-ETA 센터·외교부 공식 FAQ, 2026-12-26 확인.</caption>\n<thead><tr><th scope='col'>항목</th><th scope='col'>무료 e-Arrival Card</th><th scope='col'>자발적·필수 K-ETA</th></tr></thead>\n<tbody>\n<tr><td>공식 사이트</td><td><code>www.e-arrivalcard.go.kr</code></td><td><code>www.k-eta.go.kr</code></td></tr>\n<tr><td>수수료</td><td>무료 (0원)</td><td>10,000원 (카드 수수료 약 3% 별도·환불 불가)</td></tr>\n<tr><td>제출 시점·유효성</td><td>도착 3일 전(72시간 이내·KST)</td><td>이미 발급된 승인은 유효기간까지 사용 가능</td></tr>\n<tr><td>대상</td><td>원칙적으로 한국 입국 모든 외국인</td><td>면제 대상국은 선택 / 비대상 무비자국은 필수</td></tr>\n<tr><td>단체 제출</td><td>개인 9명까지 / 10명 이상 PC 단체 신고</td><td>1인당 개별 신청</td></tr>\n<tr><td>입국신고서 대체</td><td>종이 입국신고서 대체</td><td>유효 K-ETA 보유자는 e-Arrival Card 면제</td></tr>\n</tbody></table></div>\n<p class='tbl-note'>출처: 법무부 K-ETA 공식 공지(2026-11-23), Korea.net(2026-11-25), 외교부(MOFA) 공지. 2026-12-26 확인.</p>\n{{FIGURE}}\n</section>\n<section class='section prose'>\n<h2 id='exemption'>K-ETA 한시 면제 대상 및 확인 방법</h2>\n<p>2026년 11월 23일 법무부 발표에 따라 2027년 1월 1일~12월 31일(KST) 동안 미국·영국·일본·호주 등 기존 22개 면제 국가·지역에 면제 조치가 유지됩니다. 공식 누리집에서 여권 인적사항면을 스캔하면 면제 대상 안내 팝업이 자동으로 표시됩니다.</p>\n</section>\n<section class='section prose'>\n<h2 id='e-arrival'>무료 전자입국신고서(e-Arrival Card) 핵심 규칙</h2>\n<ul><li><strong>72시간 규칙:</strong> 한국 도착 3일 전(KST)부터 제출할 수 있으며, 72시간 이내에 입국하지 않으면 무효가 되어 다시 제출해야 합니다.</li><li><strong>준비 정보:</strong> 유효한 이메일, 입·출국일, 항공편·선박 번호, 국내 체류 주소와 연락처.</li><li><strong>제출 면제 대상:</strong> 국내 등록외국인(영주증·거소신고증 포함), 유효 K-ETA 승인 소지자, 항공사 승무원 등.</li></ul>\n</section>\n<section class='section prose'>\n<h2 id='agency'>비공식 고액 대행 사이트 주의</h2>\n<p>외교부(MOFA)는 공식 사이트와 유사한 이름으로 US$99 등 과도한 수수료를 청구하는 비공식 사이트에 대한 주의를 당부했습니다. 정부 공식 K-ETA 수수료는 <strong>10,000원</strong>(카드 결제 수수료 3% 별도)이며 심사 결과와 관계없이 환불되지 않습니다.</p>\n{{CTA}}\n</section>"
+    }
+  }
+}
