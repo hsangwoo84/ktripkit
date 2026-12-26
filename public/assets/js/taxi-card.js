@@ -48,16 +48,23 @@
     return 2 * R * Math.asin(Math.min(1, Math.sqrt(s)));
   }
 
-  /* surcharge in force at a given pick-up time; windows may cross midnight */
-  function nightRate(cityId, hhmm) {
+  /* night window in force at a given pick-up time; windows may cross midnight.
+     A 5-value window carries the city's own night meter (w[3] base, w[4] per
+     step) — Seoul switches rates instead of multiplying the day fare. */
+  function nightWindow(cityId, hhmm) {
     var c = D.cities[cityId] || D.cities.seoul;
-    var t = minutes(hhmm), rate = 0;
+    var t = minutes(hhmm), best = null;
     (c.night || []).forEach(function (w) {
       var s = minutes(w[0]), e = minutes(w[1]), pct = w[2];
       var inside = s < e ? (t >= s && t < e) : (t >= s || t < e);
-      if (inside) rate = Math.max(rate, pct);
+      if (inside && (!best || pct > best[2])) best = w;
     });
-    return rate;
+    return best;
+  }
+
+  function nightRate(cityId, hhmm) {
+    var w = nightWindow(cityId, hhmm);
+    return w ? w[2] : 0;
   }
 
   /* meter estimate for a city, road distance in km and a pick-up time */
@@ -65,11 +72,16 @@
     var c = D.cities[cityId] || D.cities.seoul;
     var extra = Math.max(0, km - c.base_km);
     var steps = Math.round(extra * 1000 / c.per_m);
-    var extraWon = steps * c.per_won;
-    var low = c.base + extraWon;
-    var high = c.base + Math.round(extraWon * 1.15);
-    var rate = nightRate(cityId, hhmm);
-    var round10 = function (v) { return Math.round(v * (1 + rate) / 10) * 10; };
+    var w = nightWindow(cityId, hhmm);
+    var rate = w ? w[2] : 0;
+    var own = !!(w && w.length >= 5);
+    var base = own ? w[3] : c.base;
+    var per = own ? w[4] : c.per_won;
+    var extraWon = steps * per;
+    var low = base + extraWon;
+    var high = base + Math.round(extraWon * 1.15);
+    var mult = own ? 1 : (1 + rate);
+    var round10 = function (v) { return Math.round(v * mult / 10) * 10; };
     return {
       low: round10(low), high: round10(high), rate: rate,
       km: Math.round(km * 10) / 10, steps: steps, city: cityId

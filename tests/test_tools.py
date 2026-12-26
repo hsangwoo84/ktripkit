@@ -241,30 +241,46 @@ for cid, t in data.TAXI_CITIES.items():
     check(120 <= t["per_m"] <= 140, f"{cid}: per-metre rate")
     check(t["night"], f"{cid}: no night window")
     for w in t["night"]:
-        check(len(w) == 3 and 0 < w[2] <= 0.5, f"{cid}: night window {w}")
+        check(len(w) in (3, 5) and 0 < w[2] <= 0.5, f"{cid}: night window {w}")
+        if len(w) == 5:
+            check(w[3] > t["base"] and w[4] > t["per_won"], f"{cid}: night meter {w}")
 check(data.TAXI_CITIES["seoul"]["night"][1][2] == 0.40, "Seoul 23-02 surcharge must be 40%")
+# Seoul publishes its own night meter (2023-02-01): base 5,800 / 6,700 won,
+# distance 120 / 140 won per 131 m — 5 km at 23:30 = 6,700 + 26 x 140 = 10,340.
+_s20 = data.TAXI_CITIES["seoul"]["night"][0]
+_s40 = data.TAXI_CITIES["seoul"]["night"][1]
+check(len(_s20) == 5 and _s20[3:] == (5_800, 120), f"Seoul 20% night meter {_s20}")
+check(len(_s40) == 5 and _s40[3:] == (6_700, 140), f"Seoul 40% night meter {_s40}")
 
 
 def taxi_fare(city, km, hhmm="12:00"):
     c = data.TAXI_CITIES[city]
     steps = round(max(0, km - c["base_km"]) * 1000 / c["per_m"])
-    base = c["base"] + steps * c["per_won"]
     h, m = map(int, hhmm.split(":"))
     now = h * 60 + m
-    rate = 0.0
-    for start, end, pct in c["night"]:
-        sh, sm = map(int, start.split(":"))
-        eh, em = map(int, end.split(":"))
+    win = None
+    for w in c["night"]:
+        sh, sm = map(int, w[0].split(":"))
+        eh, em = map(int, w[1].split(":"))
         s, e = sh * 60 + sm, eh * 60 + em
         inside = (s <= now < e) if s < e else (now >= s or now < e)
-        if inside:
-            rate = max(rate, pct)
-    return round(base * (1 + rate) / 10) * 10, rate
+        if inside and (win is None or w[2] > win[2]):
+            win = w
+    if win is None:
+        return round((c["base"] + steps * c["per_won"]) / 10) * 10, 0.0
+    if len(win) == 5:   # Seoul: the meter switches to its night rates
+        return round((win[3] + steps * win[4]) / 10) * 10, win[2]
+    return round((c["base"] + steps * c["per_won"]) * (1 + win[2]) / 10) * 10, win[2]
 
 
 check(taxi_fare("seoul", 4.2) == (6_800, 0.0), f"Seoul 4.2 km day {taxi_fare('seoul', 4.2)}")
 check(taxi_fare("seoul", 1.0) == (4_800, 0.0), "Seoul base fare under 1.6 km")
-check(taxi_fare("seoul", 4.2, "23:30")[0] == 9_520, f"Seoul 4.2 km late night {taxi_fare('seoul', 4.2, '23:30')}")
+check(taxi_fare("seoul", 5) == (7_400, 0.0), f"Seoul 5 km day {taxi_fare('seoul', 5)}")
+check(taxi_fare("seoul", 5, "22:30") == (8_920, 0.20), f"Seoul 5 km 22:30 {taxi_fare('seoul', 5, '22:30')}")
+check(taxi_fare("seoul", 5, "23:30") == (10_340, 0.40), f"Seoul 5 km 23:30 {taxi_fare('seoul', 5, '23:30')}")
+check(taxi_fare("seoul", 5, "02:30") == (8_920, 0.20), f"Seoul 5 km 02:30 {taxi_fare('seoul', 5, '02:30')}")
+check(taxi_fare("seoul", 10, "23:30") == (15_660, 0.40), f"Seoul 10 km 23:30 {taxi_fare('seoul', 10, '23:30')}")
+check(taxi_fare("seoul", 4.2, "23:30") == (9_500, 0.40), f"Seoul 4.2 km late night {taxi_fare('seoul', 4.2, '23:30')}")
 check(taxi_fare("seoul", 10, "02:30")[1] == 0.20, "Seoul 02:30 is a 20% window")
 check(taxi_fare("busan", 10, "00:30")[1] == 0.30, "Busan 00:30 is a 30% window")
 check(taxi_fare("jeju", 10, "22:00")[1] == 0.0, "Jeju has no surcharge at 22:00")
@@ -494,11 +510,13 @@ S = data.TAXI_CITIES["seoul"]
 check(f"{S['base']:,}" in TAXI, "taxi post: base fare drifted")
 check(f"{S['per_m']} m" in TAXI, "taxi post: per-metre step drifted")
 check(f"{data.SUBWAY_FARE:,}" in TAXI and f"{data.BUS_FARE:,}" in TAXI, "taxi post: transit fares drifted")
+_N20 = next(w for w in S["night"] if w[2] == 0.20)
+_N40 = next(w for w in S["night"] if w[2] == 0.40)
 for km in (3, 5, 8):
-    steps = -(-(km * 1000 - int(S["base_km"] * 1000)) // S["per_m"])
+    steps = round((km * 1000 - int(S["base_km"] * 1000)) / S["per_m"])
     check(f"{S['base'] + steps * S['per_won']:,}" in TAXI, f"taxi post: {km} km day fare drifted")
-    check(f"{5800 + steps * 120:,}" in TAXI, f"taxi post: {km} km 22:00 fare drifted")
-    check(f"{6700 + steps * 140:,}" in TAXI, f"taxi post: {km} km 23:00 fare drifted")
+    check(f"{_N20[3] + steps * _N20[4]:,}" in TAXI, f"taxi post: {km} km 22:00 fare drifted")
+    check(f"{_N40[3] + steps * _N40[4]:,}" in TAXI, f"taxi post: {km} km 23:00 fare drifted")
 
 # Allergy post: the card sentence count and the 19/11/8 split.
 ALLERGY = POSTS["korea-allergy-card-restaurant-2026"]["langs"]["en"]["body"]
@@ -567,8 +585,9 @@ except Exception as _e:  # tzdata absent in this environment
 # Cash post: the five cash items must add up to the total the article prints.
 CASH = POSTS["korea-cash-vs-card-2026"]["langs"]["en"]["body"]
 _S = data.TAXI_CITIES["seoul"]
-_cash_steps = -(-(5000 - int(_S["base_km"] * 1000)) // _S["per_m"])
-_night5 = 6700 + _cash_steps * 140
+_cash_steps = round((5000 - int(_S["base_km"] * 1000)) / _S["per_m"])
+_cash_n40 = next(w for w in _S["night"] if w[2] == 0.40)
+_night5 = _cash_n40[3] + _cash_steps * _cash_n40[4]
 DAY_CASH = (data.AREX_T1_SEOUL + data.TMONEY_CARD_PRICE + PRICES["convenience_lunch"]
             + PRICES["coffee"] + _night5)
 check(DAY_CASH == 29_590, f"cash post: five items add up to {DAY_CASH:,}, not 29,590")
@@ -601,9 +620,10 @@ for _num in data.EMERGENCY_NUMBERS:
 for _v in ("39", "28", "13", "22:00", "01:00", "09:00", "19:00", "08:00", "12"):
     check(_v in PHARM, f"pharmacy post: {_v} missing")
 _S = data.TAXI_CITIES["seoul"]
-_ph_steps = -(-(5000 - int(_S["base_km"] * 1000)) // _S["per_m"])
+_ph_steps = round((5000 - int(_S["base_km"] * 1000)) / _S["per_m"])
+_ph_n40 = next(w for w in _S["night"] if w[2] == 0.40)
 for _v in (f"{_S['base']:,}", f"{data.SUBWAY_FARE:,}", f"{data.BUS_FARE:,}",
-           f"{6700 + _ph_steps * 140:,}", f"{_S['base'] + _ph_steps * _S['per_won']:,}"):
+           f"{_ph_n40[3] + _ph_steps * _ph_n40[4]:,}", f"{_S['base'] + _ph_steps * _S['per_won']:,}"):
     check(_v in PHARM, f"pharmacy post: {_v} missing")
 
 # Taxi post: every distance fare must fall out of TAXI_CITIES, and the night
@@ -624,7 +644,14 @@ for _city in ("seoul", "incheon", "busan", "jeju"):
               f"taxi-cities post: {_city} {_km} km fare {_fare(_city, _km):,} missing")
 check(_fare("jeju", 10) < _fare("busan", 10) < _fare("incheon", 10) < _fare("seoul", 10) + 1,
       "taxi-cities post: the day order Seoul >= Incheon >= Busan >= Jeju no longer holds")
-for _city, _pct in (("seoul", 0.4), ("incheon", 0.4), ("busan", 0.2), ("busan", 0.3), ("jeju", 0.2)):
+# Seoul's 10 km night fare is its own night meter (6,700 + 64 x 140 = 15,660);
+# the other three apply their night percentage to the day fare.
+_sn40 = next(w for w in data.TAXI_CITIES["seoul"]["night"] if w[2] == 0.40)
+_ssteps = round((10000 - int(data.TAXI_CITIES["seoul"]["base_km"] * 1000)) / data.TAXI_CITIES["seoul"]["per_m"])
+_seoul10n = _sn40[3] + _ssteps * _sn40[4]
+check(_seoul10n == 15_660 and "15,660" in TAXICITY,
+      f"taxi-cities post: Seoul 10 km 23:30 night meter {_seoul10n:,} missing")
+for _city, _pct in (("incheon", 0.4), ("busan", 0.2), ("busan", 0.3), ("jeju", 0.2)):
     _est = round(_fare(_city, 10) * (1 + _pct) / 100) * 100
     check(f"{_est:,}" in TAXICITY, f"taxi-cities post: {_city} 10 km at +{int(_pct*100)}% ({_est:,}) missing")
 
@@ -1082,7 +1109,7 @@ _my = {a["id"]: a for a in data.AIRPORT_AREAS}["myeongdong"]["taxi"]
 check(_my == (65_000, 75_000) and "16,250" in TOICN and "18,750" in TOICN,
       "to-airport post: four-way taxi split drifted")
 _se = data.TAXI_CITIES["seoul"]
-check(_se["night"] == [("22:00", "23:00", 0.20), ("23:00", "02:00", 0.40), ("02:00", "04:00", 0.20)],
+check([w[:3] for w in _se["night"]] == [("22:00", "23:00", 0.20), ("23:00", "02:00", 0.40), ("02:00", "04:00", 0.20)],
       "to-airport post: Seoul night bands drifted")
 
 # Savings post: nine price rules, all from data.py values.
@@ -1380,7 +1407,7 @@ for _slug, _nums in _BACKFILL2.items():
     check("es" in _L and "id" in _L, f"backfill2 {_slug}: es/id missing")
     check(len({tuple(u for _, u in e["sources"]) for e in _L.values()}) == 1,
           f"backfill2 {_slug}: es/id sources differ")
-    check(POSTS[_slug]["updated"] == "2026-12-22", f"backfill2 {_slug}: updated date missing")
+    check(POSTS[_slug]["updated"] >= "2026-12-22", f"backfill2 {_slug}: updated date missing")
     for _code in ("es", "id"):
         for _n in _nums:
             check(_n in _L[_code]["body"], f"backfill2 {_slug} [{_code}]: {_n} missing")
@@ -1390,7 +1417,7 @@ check("/es/tools/diet-card/" in POSTS["korea-daily-budget-cafe-convenience-taxi-
 
 # --- 2026-12-22 es/id backfill batch 3 (final 6 posts → 55/55 × 7 languages) --
 _BACKFILL3 = {
-    "busan-jeju-incheon-taxi-fare-2026": ("11.200", "10.600", "15.700", "126 m"),
+    "busan-jeju-incheon-taxi-fare-2026": ("11.200", "10.600", "15.660", "126 m"),
     "incheon-airport-to-seoul-station-2026": ("4.750", "5.350", "13.000", "23:38"),
     "seoul-cafe-study-spots-seongsu-2026": ("14.600", "3.100", "132 m", "304 m"),
     "seoul-palace-village-walking-route-2026": ("3.000", "6.000", "16:00", "100.000"),
@@ -1402,7 +1429,7 @@ for _slug, _nums in _BACKFILL3.items():
     check(set(_L) == _SEVEN, f"backfill3 {_slug}: seven languages missing")
     check(len({tuple(u for _, u in e["sources"]) for e in _L.values()}) == 1,
           f"backfill3 {_slug}: es/id sources differ")
-    check(POSTS[_slug]["updated"] == "2026-12-22", f"backfill3 {_slug}: updated date missing")
+    check(POSTS[_slug]["updated"] >= "2026-12-22", f"backfill3 {_slug}: updated date missing")
     for _code in ("es", "id"):
         for _n in _nums:
             check(_n in _L[_code]["body"], f"backfill3 {_slug} [{_code}]: {_n} missing")
@@ -1508,6 +1535,10 @@ check(set(_KE["cta"]) == {"airport-transfer", "transit-card"}, "keta post: CTA d
 check(all(set(p["langs"]) == _SEVEN for p in POSTS.values()),
       "blog: some post is still missing one of the seven languages")
 check(len(POSTS) == 58, "blog: post count drifted from 58")
+for _slug, _p in POSTS.items():
+    if _p.get("updated"):
+        check(_p["updated"] >= _p["publish"],
+              f"blog: {_slug} updated {_p['updated']} is before publish {_p['publish']}")
 
 # the hub must feature exactly one post
 check(sum(1 for p in POSTS.values() if p.get("featured")) == 1,

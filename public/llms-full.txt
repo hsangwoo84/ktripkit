@@ -1760,7 +1760,7 @@ Subway ₩1,550, bus ₩1,500, coffee ₩5,000, convenience lunch ₩6,500, taxi
 Answer:
 - A day in Seoul on public transport, convenience food and one coffee lands around ₩18,000–₩26,000; the budget breakers are taxis and sit-down dinners, not tips.
 - There is no tipping in Korea and menu prices already include VAT — the extra 10% you may see is a service charge at some upscale restaurants and hotels, printed on the menu.
-- The taxi meter starts at ₩4,800 for 1.6 km and adds ₩100 every 131 m, with 40% more between 23:00 and 02:00 — which is why three people sharing a short ride is often cheaper than three subway fares.
+- The taxi meter starts at ₩4,800 for 1.6 km and adds ₩100 every 131 m, with 20% more from 22:00 to 23:00 and 02:00 to 04:00 and 40% between 23:00 and 02:00 — which is why three people sharing a short ride is often cheaper than three subway fares.
 
 FAQ:
 Q: Do I have to tip in Korea?

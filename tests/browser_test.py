@@ -965,8 +965,13 @@ def main() -> int:
         if "40%" not in page.inner_text("#tx-detail"):
             fail(f"taxi late-night surcharge not applied: {page.inner_text('#tx-detail')!r}")
         night = page.evaluate("window.KTK.taxi.fare('seoul', 4.2, '23:30')")
-        if night["rate"] != 0.4 or night["low"] != 9520:
+        if night["rate"] != 0.4 or night["low"] != 9500:
             fail(f"taxi night vector {night}")
+        # Seoul night meter: 5 km 23:30 = 6,700 + 26 x 140 = 10,340 (not 7,400 x 1.4)
+        n5 = page.evaluate("window.KTK.taxi.fare('seoul', 5, '23:30')")
+        n5e = page.evaluate("window.KTK.taxi.fare('seoul', 5, '22:30')")
+        if n5["low"] != 10340 or n5["rate"] != 0.4 or n5e["low"] != 8920 or n5e["rate"] != 0.2:
+            fail(f"taxi 5 km night vector {n5} / {n5e}")
         page.click("#tx-show-take")
         page.wait_for_timeout(250)
         if not page.is_visible("#tx-overlay"):

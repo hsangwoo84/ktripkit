@@ -12,6 +12,18 @@ checked on 2026-12-08:
 Night surcharge windows are half-open [start, end); end earlier than start
 means the window crosses midnight.
 
+Seoul publishes its night bands as their own meter rates, not as a percentage
+of the day fare: 22–23 and 02–04 = base 5,800 won / 120 won per 131 m (20%),
+23–02 = base 6,700 won / 140 won per 131 m (40%), rounded to the nearest 10
+won. So a 5 km ride at 23:30 is 6,700 + 26 x 140 = 10,340 won, where
+7,400 x 1.4 = 10,360 is the arithmetic of the percentage alone. Those windows
+carry the night base and night step as a fourth and fifth value:
+(start, end, surcharge, night_base, night_per_won). Incheon, Busan and Jeju
+add the night percentage to the meter fare, so their windows stay 3-tuples.
+(check: Seoul Metropolitan Government taxi fares, news.seoul.go.kr/traffic/archives/1659,
+updated 2026-10-14; Incheon incheon.go.kr/traffic/TR010201; Busan bstaxi.co.kr;
+Jeju jeju.go.kr/traffic/bus/taxifee.htm; checked 2026-12-26)
+
 Place coordinates come from OpenStreetMap (© OpenStreetMap contributors, ODbL);
 distances in the tool are straight-line × 1.3, so they are labelled estimates.
 """
@@ -22,7 +34,9 @@ TAXI_CITIES = {
     "seoul": {
         "base": 4_800, "base_km": 1.6, "per_m": 131, "per_won": 100,
         "time_sec": 30, "time_won": 100,
-        "night": [("22:00", "23:00", 0.20), ("23:00", "02:00", 0.40), ("02:00", "04:00", 0.20)],
+        "night": [("22:00", "23:00", 0.20, 5_800, 120),
+                  ("23:00", "02:00", 0.40, 6_700, 140),
+                  ("02:00", "04:00", 0.20, 5_800, 120)],
     },
     "incheon": {
         "base": 4_800, "base_km": 1.6, "per_m": 135, "per_won": 100,
