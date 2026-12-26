@@ -7,6 +7,7 @@ import json
 import math
 import sys
 from pathlib import Path
+from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
@@ -803,8 +804,9 @@ check("05:20" in NIGHT_POST, "concert-night post: first train drifted")
 check(5 * 60 + 20 + _STN["arex_min"] == 6 * 60 + 19 and "06:20" in NIGHT_POST,
       "concert-night post: 05:20 plus 59 minutes is no longer 06:20")
 # 9023348 (2026-12-18) replaced the dead Seoul taxi source link in all 7
-# languages; the post's updated date follows that content fix.
-check(POSTS["seoul-concert-night-to-airport-2026"]["updated"] == "2026-12-18",
+# languages; the post's updated date follows that content fix. The 26 Dec
+# deep source refresh replaced its Incheon Airport source link again.
+check(POSTS["seoul-concert-night-to-airport-2026"]["updated"] == "2026-12-26",
       "concert-night post: updated date missing")
 _NIGHT_SRC = {tuple(u for _, u in e["sources"]) for e in POSTS["seoul-concert-night-to-airport-2026"]["langs"].values()}
 check(len(_NIGHT_SRC) == 1 and any(
@@ -1330,7 +1332,7 @@ check("12" in _VG["es"]["body"] and "1330" in _VG["es"]["body"]
       "vegan post: es/id figures missing")
 check(len({tuple(u for _, u in e["sources"]) for e in _VG.values()}) == 1,
       "vegan post: es/id sources differ")
-check(POSTS["korea-vegan-restaurant-card-phrases-2026"]["updated"] == "2026-12-22",
+check(POSTS["korea-vegan-restaurant-card-phrases-2026"]["updated"] == "2026-12-26",
       "vegan post: updated date missing")
 
 # --- 2026-12-24 batch (S10 draft, Nov 2026 Seoul dining-out prices) ---------
@@ -1392,12 +1394,19 @@ _BACKFILL = {
     "kspo-dome-gocheok-last-train-after-concert-2026": ("00:38", "23:49", "23:07"),
     "inspire-arena-incheon-concert-transfer-2026": ("23:30", "23:32", "70.000"),
 }
+_BACKFILL_UPDATED = {
+    "olive-young-tax-refund-instant-vs-airport-2026",
+    "seoul-airport-bus-6015-vs-arex-2026",
+    "korea-allergy-card-restaurant-2026",
+    "kspo-dome-gocheok-last-train-after-concert-2026",
+}  # source links refreshed 26 Dec 2026 (deep-source pass)
 for _slug, _nums in _BACKFILL.items():
     _L = POSTS[_slug]["langs"]
     check("es" in _L and "id" in _L, f"backfill {_slug}: es/id missing")
     check(len({tuple(u for _, u in e["sources"]) for e in _L.values()}) == 1,
           f"backfill {_slug}: es/id sources differ")
-    check(POSTS[_slug]["updated"] == "2026-12-22", f"backfill {_slug}: updated date missing")
+    _want_upd = "2026-12-26" if _slug in _BACKFILL_UPDATED else "2026-12-22"
+    check(POSTS[_slug]["updated"] == _want_upd, f"backfill {_slug}: updated date missing")
     for _code in ("es", "id"):
         for _n in _nums:
             check(_n in _L[_code]["body"], f"backfill {_slug} [{_code}]: {_n} missing")
@@ -1575,6 +1584,26 @@ for lang in blog.BLOG:
             for slug in expected:
                 check(f'data-tool-post="{slug}"' in html_text,
                       f"{lang}/tools/{tool}/ has no link to blog post {slug}")
+
+# --- 2026-12-27 deep source pass: every source is a specific first-party page ---
+# All root-only URLs, the dead gocheokdom.com domain and the nuggets.kr KOPIS
+# mirror were replaced with official deep pages (26 Dec 2026 check date).
+# A new post must not bring a bare-domain or secondary source back in.
+_SECONDARY_HOSTS = ("nuggets.kr", "gocheokdom.com", "tistory", "blogspot", "medium.com")
+for _slug, _p in POSTS.items():
+    _urls = [u for _, u in _p["langs"]["en"]["sources"]]
+    check(len(set(_urls)) == len(_urls) or _slug == "",
+          f"blog {_slug}: duplicate source URL")
+    for _u in _urls:
+        _pp = urlparse(_u)
+        check(_pp.scheme in ("http", "https") and _pp.path not in ("", "/"),
+              f"blog {_slug}: source URL is a bare domain: {_u}")
+        check(not any(h in _pp.netloc for h in _SECONDARY_HOSTS),
+              f"blog {_slug}: secondary or dead source host: {_u}")
+check(all(urlparse(s["source"][1]).path not in ("", "/") for s in data_kpop.STAGES),
+      "kpop hub: a stage source is a bare domain")
+check(not any("nuggets.kr" in s["source"][1] for s in data_kpop.STAGES),
+      "kpop hub: stage source still points at nuggets.kr")
 
 print(f"checks failed: {len(fails)}")
 for f in fails:

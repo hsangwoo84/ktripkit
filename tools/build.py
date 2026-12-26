@@ -1049,7 +1049,7 @@ def _kpop_start_cell(C: dict, shows) -> str:
     return " · ".join(out)
 
 
-_KPOP_SRC = {"ksponco.or.kr": "KSPO", "nuggets.kr": "KOPIS", "inspireresorts.com": "Inspire"}
+_KPOP_SRC = {"ksponco.or.kr": "KSPO", "sisul.or.kr": "Gocheok", "ssg.sen.go.kr": "Jamsil Students", "inspireresorts.com": "Inspire"}
 
 
 def kpop_hub_page(C: dict, lang: str) -> str:

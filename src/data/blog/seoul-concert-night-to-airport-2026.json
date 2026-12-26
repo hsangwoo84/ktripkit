@@ -2,7 +2,7 @@
  "slug": "seoul-concert-night-to-airport-2026",
  "category": "kpop",
  "publish": "2026-12-15",
- "updated": "2026-12-18",
+ "updated": "2026-12-26",
  "order": 94,
  "cta": [
   "concert-venues",
@@ -16,7 +16,7 @@
    "lead": "Every Seoul venue's last train gets you into the city, not out of it. If the flight is the next morning, the arithmetic that matters is venue door to Seoul Station by 23:40 — and a show that ends on time leaves you 0 to 50 minutes of margin.",
    "title": "After the concert: the last train to Incheon Airport leaves Seoul Station at 23:40",
    "headline": "The show, the last train, and the airport version of midnight",
-   "description": "Venue last trains run 23:07 to 00:54 into Seoul, but the last airport-bound train leaves Seoul Station at 23:40. Margins per venue, taxi ranges and the 05:20 first train, checked 15 Dec 2026.",
+   "description": "Venue last trains run 23:07 to 00:54 into Seoul, but the last airport-bound train leaves Seoul Station at 23:40. Margins per venue, taxi ranges and the 05:20 first train, checked 26 Dec 2026.",
    "summary": [
     "The airport-bound trains from Seoul Station end at 23:40, and the 00:00 after it stops at Geomam, short of the airport; venue last trains only carry you into the city.",
     "With a 22:00 show end, the margin to catch 23:40 is 50 minutes at the World Cup Stadium, 42 at Gocheok, 30 at KSPO DOME and effectively none at Inspire Arena.",
@@ -31,7 +31,7 @@
    ],
    "cover_alt": "Night outside a domed arena: a crowd with light sticks spilling down the steps toward a taxi rank, warm street lights and an airport rail viaduct in the distance",
    "figure_alt": "Bar chart of the published taxi range to Incheon Airport by district: Hongdae 55,000, Myeongdong 65,000, Gangnam 75,000, Jamsil 80,000 won, against the 4,750-won airport train",
-   "figure_caption": "Published taxi estimates from each district to Incheon Airport, lower bound of the range, against the all-stop airport train fare. Between 23:00 and 02:00 the Seoul meter runs 40% higher, so a post-show ride lands at the top of these ranges. Checked 15 Dec 2026.",
+   "figure_caption": "Published taxi estimates from each district to Incheon Airport, lower bound of the range, against the all-stop airport train fare. Between 23:00 and 02:00 the Seoul meter runs 40% higher, so a post-show ride lands at the top of these ranges. Checked 26 Dec 2026.",
    "figure": {
     "unit": "won",
     "bars": [
@@ -95,7 +95,7 @@
     ],
     [
      "Incheon Airport — official site",
-     "https://www.airport.kr/ap/en/index.do"
+     "https://www.airport.kr/ap_en/index.do"
     ],
     [
      "Seoul Metro — fares and last trains",
@@ -114,7 +114,7 @@
    "lead": "ソウルの会場の最終電車は、街へは戻れても空港へは行きません。翌朝のフライトなら、会場を出て23:40のソウル駅に間に合うかがすべてです。22時終演なら残りは0〜50分です。",
    "title": "公演のあと：仁川空港行きの最終電車はソウル駅23:40発",
    "headline": "公演、最終電車、そして空港版の深夜",
-   "description": "会場の最終電車は23:07〜00:54でソウル市内へ。空港行きはソウル駅23:40が最終です。会場別の余裕、タクシー料金、05:20の始発を2026年12月15日時点で整理します。",
+   "description": "会場の最終電車は23:07〜00:54でソウル市内へ。空港行きはソウル駅23:40が最終です。会場別の余裕、タクシー料金、05:20の始発を2026年12月26日時点で整理します。",
    "summary": [
     "ソウル駅からの空港行きは23:40で終わり、その後の00:00は空港まで行かない検岩止まり。会場の最終電車は市内へ戻るだけです。",
     "22時終演なら23:40に間に合う余裕は、ワールドカップ競技場50分、高尺42分、KSPO DOME 30分、インスパイア・アリーナは実質0分です。",
@@ -129,7 +129,7 @@
    ],
    "cover_alt": "夜のドーム型アリーナの外、ペンライトを持った人の流れが階段を下りタクシー乗り場へ、暖色の街灯と遠くに空港鉄道の高架",
    "figure_alt": "地域別の仁川空港までのタクシー料金（公表値の下限）の棒グラフ：弘大55,000、明洞65,000、江南75,000、蚕室80,000ウォン、空港鉄道4,750ウォンと比較",
-   "figure_caption": "各地域から仁川空港までの公表タクシー推定値（レンジの下限）と空港鉄道の運賃。23:00〜02:00はソウルのメーターが40%増しなので、公演後の乗車はレンジの上限側になります。2026年12月15日確認。",
+   "figure_caption": "各地域から仁川空港までの公表タクシー推定値（レンジの下限）と空港鉄道の運賃。23:00〜02:00はソウルのメーターが40%増しなので、公演後の乗車はレンジの上限側になります。2026年12月26日確認。",
    "figure": {
     "unit": "ウォン",
     "bars": [
@@ -193,7 +193,7 @@
     ],
     [
      "仁川国際空港 公式サイト",
-     "https://www.airport.kr/ap/en/index.do"
+     "https://www.airport.kr/ap_en/index.do"
     ],
     [
      "ソウル交通公社 運賃・最終電車",
@@ -212,7 +212,7 @@
    "lead": "서울 공연장 막차는 도시로 돌아가는 차입니다. 다음 날 아침 비행기라면 '23:40까지 서울역에 닿을 수 있나'가 전부이고, 제시간에 끝난 공연이 남기는 여유는 0~50분입니다.",
    "title": "공연 끝난 밤: 인천공항행 막차는 서울역 23:40",
    "headline": "공연, 막차, 그리고 공항 기준의 자정",
-   "description": "공연장 막차는 23:07~00:54로 시내로 갑니다. 공항행은 서울역 23:40이 막차입니다. 공연장별 여유와 택시 요금, 05:20 첫차를 2026년 12월 15일 기준으로 정리했습니다.",
+   "description": "공연장 막차는 23:07~00:54로 시내로 갑니다. 공항행은 서울역 23:40이 막차입니다. 공연장별 여유와 택시 요금, 05:20 첫차를 2026년 12월 26일 기준으로 정리했습니다.",
    "summary": [
     "서울역에서 공항으로 가는 열차는 23:40에 끝나고 그 뒤 00:00은 공항까지 가지 않는 검암행입니다. 공연장 막차는 시내로만 돌아옵니다.",
     "22:00 종료 기준 23:40을 잡을 여유는 월드컵경기장 50분, 고척 42분, KSPO DOME 30분, 인스파이어 아레나는 사실상 0분입니다.",
@@ -227,7 +227,7 @@
    ],
    "cover_alt": "밤의 돔 경기장 밖, 응원봉을 든 인파가 계단을 내려 택시 승강장으로 향하고 따뜻한 가로등과 멀리 공항철도 고가교가 보인다",
    "figure_alt": "지역별 인천공항 택시 요금(공표 범위 하한) 막대 차트: 홍대 55,000, 명동 65,000, 강남 75,000, 잠실 80,000원과 공항철도 4,750원 비교",
-   "figure_caption": "지역별 인천공항행 공표 택시 추정액(범위 하한)과 공항철도 요금. 23:00~02:00에는 서울 미터기가 40% 할증되어 공연 직후 탑승은 범위 상한에 붙습니다. 2026년 12월 15일 확인.",
+   "figure_caption": "지역별 인천공항행 공표 택시 추정액(범위 하한)과 공항철도 요금. 23:00~02:00에는 서울 미터기가 40% 할증되어 공연 직후 탑승은 범위 상한에 붙습니다. 2026년 12월 26일 확인.",
    "figure": {
     "unit": "원",
     "bars": [
@@ -291,7 +291,7 @@
     ],
     [
      "인천국제공항 공식 사이트",
-     "https://www.airport.kr/ap/en/index.do"
+     "https://www.airport.kr/ap_en/index.do"
     ],
     [
      "서울교통공사 운임·막차",
@@ -389,7 +389,7 @@
     ],
     [
      "Incheon Airport — sitio oficial",
-     "https://www.airport.kr/ap/en/index.do"
+     "https://www.airport.kr/ap_en/index.do"
     ],
     [
      "Seoul Metro — tarifas y últimos trenes",
@@ -487,7 +487,7 @@
     ],
     [
      "Incheon Airport — situs resmi",
-     "https://www.airport.kr/ap/en/index.do"
+     "https://www.airport.kr/ap_en/index.do"
     ],
     [
      "Seoul Metro — tarif dan kereta terakhir",
@@ -506,7 +506,7 @@
    "lead": "首爾各場館的末班車是回市區的車。若隔天早上要搭機，關鍵只有一個：23:40 前能不能到首爾站。準時結束的演出，留給你 0 到 50 分鐘。",
    "title": "演出之後：往仁川機場的末班車是首爾站 23:40",
    "headline": "演出、末班車，以及機場版的午夜",
-   "description": "場館末班車 23:07～00:54 只回市區，往機場的末班車是首爾站 23:40。各場館的餘裕、計程車車資與 05:20 首班車，2026 年 12 月 15 日確認。",
+   "description": "場館末班車 23:07～00:54 只回市區，往機場的末班車是首爾站 23:40。各場館的餘裕、計程車車資與 05:20 首班車，2026 年 12 月 26 日確認。",
    "summary": [
     "首爾站往機場的列車到 23:40 為止，之後 00:00 那班只到黔岩、不到機場；場館末班車只送你回市區。",
     "以 22:00 結束計算，趕 23:40 的餘裕是：世界盃競技場 50 分鐘、高尺 42 分鐘、KSPO DOME 30 分鐘、Inspire Arena 等於 0。",
@@ -521,7 +521,7 @@
    ],
    "cover_alt": "夜晚的圓頂場館外，拿著手燈的人潮走下階梯前往計程車排班區，暖色路燈與遠方的機場鐵道高架橋",
    "figure_alt": "各地區到仁川機場的計程車公告車資（範圍下限）長條圖：弘大 55,000、明洞 65,000、江南 75,000、蠶室 80,000 韓元，對比機場鐵道 4,750 韓元",
-   "figure_caption": "各地區到仁川機場的公告計程車估算（範圍下限）與機場鐵道票價。23:00～02:00 首爾跳錶加 40%，所以演出後直接上車會落在範圍上限。2026 年 12 月 15 日確認。",
+   "figure_caption": "各地區到仁川機場的公告計程車估算（範圍下限）與機場鐵道票價。23:00～02:00 首爾跳錶加 40%，所以演出後直接上車會落在範圍上限。2026 年 12 月 26 日確認。",
    "figure": {
     "unit": "韓元",
     "bars": [
@@ -585,7 +585,7 @@
     ],
     [
      "仁川國際機場 官方網站",
-     "https://www.airport.kr/ap/en/index.do"
+     "https://www.airport.kr/ap_en/index.do"
     ],
     [
      "首爾交通公社 票價與末班車",
@@ -604,7 +604,7 @@
    "lead": "首尔各场馆的末班车是回市区的车。若第二天早上要搭机，关键只有一个：23:40 前能不能到首尔站。准时结束的演出，留给你 0 到 50 分钟。",
    "title": "演出之后：往仁川机场的末班车是首尔站 23:40",
    "headline": "演出、末班车，以及机场版的午夜",
-   "description": "场馆末班车 23:07～00:54 只回市区，往机场的末班车是首尔站 23:40。各场馆的余量、出租车车费与 05:20 首班车，2026 年 12 月 15 日确认。",
+   "description": "场馆末班车 23:07～00:54 只回市区，往机场的末班车是首尔站 23:40。各场馆的余量、出租车车费与 05:20 首班车，2026 年 12 月 26 日确认。",
    "summary": [
     "首尔站往机场的列车到 23:40 为止，之后 00:00 那班只到黔岩、不到机场；场馆末班车只送你回市区。",
     "以 22:00 结束计算，赶 23:40 的余量是：世界杯竞技场 50 分钟、高尺 42 分钟、KSPO DOME 30 分钟、Inspire Arena 等于 0。",
@@ -619,7 +619,7 @@
    ],
    "cover_alt": "夜晚的圆顶场馆外，拿着手灯的人潮走下台阶前往出租车候车区，暖色路灯与远处的机场铁道高架桥",
    "figure_alt": "各地区到仁川机场的出租车公布车费（范围下限）条形图：弘大 55,000、明洞 65,000、江南 75,000、蚕室 80,000 韩元，对比机场铁道 4,750 韩元",
-   "figure_caption": "各地区到仁川机场的公布出租车估算（范围下限）与机场铁道票价。23:00～02:00 首尔计价器加 40%，所以演出后直接上车会落在范围上限。2026 年 12 月 15 日确认。",
+   "figure_caption": "各地区到仁川机场的公布出租车估算（范围下限）与机场铁道票价。23:00～02:00 首尔计价器加 40%，所以演出后直接上车会落在范围上限。2026 年 12 月 26 日确认。",
    "figure": {
     "unit": "韩元",
     "bars": [
@@ -683,7 +683,7 @@
     ],
     [
      "仁川国际机场 官方网站",
-     "https://www.airport.kr/ap/en/index.do"
+     "https://www.airport.kr/ap_en/index.do"
     ],
     [
      "首尔交通公社 票价与末班车",

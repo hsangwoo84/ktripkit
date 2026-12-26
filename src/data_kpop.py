@@ -19,14 +19,16 @@ POPUPS_VERIFIED = "2026-12-23"
 # ---------------------------------------------------------------- sources
 KSPO = ("KSPO DOME · Olympic Park calendar",
         "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoList?mid=a20301010100")
-KOPIS = ("KOPIS concert listing",
-         "https://nuggets.kr/venues/%EA%B3%A0%EC%B2%99%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%8F%94")
+GOCHEOK_SCHEDULE = ("Gocheok Sky Dome · venue schedule",
+                    "https://www.sisul.or.kr/open_content/skydome/guidance/schedule.jsp")
 INSPIRE_HANRORO = ("Inspire Arena · HANRORO",
                    "https://www.inspireresorts.com/ko/entertainment/performance/hanroro-5th-solo-concert-questionmark")
 INSPIRE_YONEZU = ("Inspire Arena · Kenshi Yonezu",
                   "https://www.inspireresorts.com/ko/entertainment/performance/kenshi-yonezu-2026-2027-world-tour-ghost")
-JAMSIL_STUDENTS = ("KOPIS listing · Jamsil Students' Gymnasium",
-                   "https://nuggets.kr/venues/%EC%9E%A0%EC%8B%A4%ED%95%99%EC%83%9D%EC%B2%B4%EC%9C%A1%EA%B4%80%20(%EB%B3%B8%EA%B4%80)")
+JAMSIL_STUDENTS = ("Jamsil Students' Gymnasium · rental calendar",
+                   "https://ssg.sen.go.kr/fus/MI000000000000000355/rental/list0010v.do")
+INSPIRE_PERFORMANCES = ("Inspire Arena · performances",
+                        "https://www.inspireresorts.com/ko/entertainment/performance")
 
 # ---------------------------------------------------------------- stages
 # shows: list of (ISO date, "HH:MM" or "tba")
@@ -85,7 +87,7 @@ STAGES = [
         "venue": "gocheok", "venue_text": "Gocheok Sky Dome", "venue_ko": "고척스카이돔",
         "hall": "Gocheok Sky Dome",
         "shows": [("2027-01-01", "18:00"), ("2027-01-02", "17:00")],
-        "source": KOPIS,
+        "source": GOCHEOK_SCHEDULE,
     },
     {
         "id": "fujii",
@@ -94,7 +96,7 @@ STAGES = [
         "venue": "gocheok", "venue_text": "Gocheok Sky Dome", "venue_ko": "고척스카이돔",
         "hall": "Gocheok Sky Dome",
         "shows": [("2027-01-09", "tba")],
-        "source": KOPIS,
+        "source": GOCHEOK_SCHEDULE,
     },
     {
         "id": "nctwish",
@@ -103,7 +105,7 @@ STAGES = [
         "venue": "gocheok", "venue_text": "Gocheok Sky Dome", "venue_ko": "고척스카이돔",
         "hall": "Gocheok Sky Dome",
         "shows": [("2027-01-15", "18:00"), ("2027-01-16", "17:00")],
-        "source": KOPIS,
+        "source": GOCHEOK_SCHEDULE,
     },
     {
         "id": "plave",
@@ -112,7 +114,7 @@ STAGES = [
         "venue": "gocheok", "venue_text": "Gocheok Sky Dome", "venue_ko": "고척스카이돔",
         "hall": "Gocheok Sky Dome",
         "shows": [("2027-01-22", "tba"), ("2027-01-23", "tba"), ("2027-01-24", "tba")],
-        "source": KOPIS,
+        "source": GOCHEOK_SCHEDULE,
     },
     {
         "id": "hanroro",
@@ -143,7 +145,7 @@ STAGES = [
         "venue": "inspire", "venue_text": "Inspire Arena, Incheon", "venue_ko": "인스파이어 아레나",
         "hall": "Inspire Arena",
         "shows": [("2027-01-09", "tba"), ("2027-01-10", "tba")],
-        "source": KOPIS,
+        "source": INSPIRE_PERFORMANCES,
     },
 ]
 
@@ -210,7 +212,7 @@ POPUP_CALENDARS = [
 # Facts below come from NOL World's own FAQ/Use Policy, read 2026-12-14 via
 # the operator page and a site that quotes it line by line.
 NOL_WORLD = "https://world.nol.com/"
-NOL_WORLD_FAQ = "https://world.nol.com/en/my-info/faqs"
+NOL_WORLD_FAQ = "https://world.nol.com/en/faqs"
 TICKET_SOURCES = [
     ("NOL World · FAQ", NOL_WORLD_FAQ),
     ("NOL World", NOL_WORLD),
