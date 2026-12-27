@@ -897,6 +897,36 @@ def main() -> int:
         if "/pagefind/" in raw:
             err(f"{f.relative_to(PUBLIC)}: HTML must not reference /pagefind/ directly (search.js imports it lazily)")
 
+    # 2026-12-27 A-005 — GSC 노출 상위 EN 글 3개에 자사 디지털 상품 K12(Gumroad) 링크 1개씩만
+    _K12_BASE = ("https://moneycodilab.gumroad.com/l/korea-pocket-card-pack-2026"
+                 "?utm_source=ktripkit&amp;utm_medium=blog&amp;utm_campaign=k12_top3&amp;utm_content=")
+    for slug, slot in (
+        ("gimpo-airport-to-seoul-arrival-guide-2026", "gimpo-arrival"),
+        ("korea-tax-refund-gimpo-vs-incheon-2026", "tax-refund-gimpo"),
+        ("korea-t-money-card-where-to-buy-2026", "tmoney-buy"),
+    ):
+        en = PUBLIC / "en" / "blog" / slug / "index.html"
+        if not en.exists():
+            err(f"k12: en/blog/{slug}/ missing")
+            continue
+        h = en.read_text(encoding="utf-8")
+        kb = h.count("class='keybox'")
+        if kb != 1:
+            err(f"k12: en/blog/{slug}/ keybox count {kb} (want 1)")
+        if h.count("moneycodilab.gumroad.com") != 1:
+            err(f"k12: en/blog/{slug}/ gumroad links {h.count('moneycodilab.gumroad.com')} (want 1)")
+        link = f"<a href='{_K12_BASE}{slot}' target='_blank' rel='noopener'>Korea Pocket Card Pack 2026</a>"
+        if link not in h:
+            err(f"k12: en/blog/{slug}/ link·utm_content={slot} mismatch")
+        if "K-TripKit's own" not in h:
+            err(f"k12: en/blog/{slug}/ 'K-TripKit's own' disclosure missing")
+        for other in LANGS:
+            if other == "en":
+                continue
+            op = PUBLIC / other / "blog" / slug / "index.html"
+            if op.exists() and "moneycodilab.gumroad" in op.read_text(encoding="utf-8"):
+                err(f"k12: {other}/blog/{slug}/ should not carry the EN-only link")
+
     print(f"pages checked: {len(pages) + 2}")
     print(f"search pages checked: {len(LANGS)}")
     print(f"errors: {len(errors)}")

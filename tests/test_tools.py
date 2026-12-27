@@ -1406,8 +1406,10 @@ for _slug, _nums in _BACKFILL.items():
     check("es" in _L and "id" in _L, f"backfill {_slug}: es/id missing")
     check(len({tuple(u for _, u in e["sources"]) for e in _L.values()}) == 1,
           f"backfill {_slug}: es/id sources differ")
+    # korea-t-money-card: 2026-12-27 EN 글에 자사 디지털 상품(K12) keybox 링크 1개 추가
     _LINKED_1227 = {"olive-young-tax-refund-instant-vs-airport-2026", "seoul-airport-bus-6015-vs-arex-2026",
-                    "kspo-dome-gocheok-last-train-after-concert-2026", "inspire-arena-incheon-concert-transfer-2026"}
+                    "kspo-dome-gocheok-last-train-after-concert-2026", "inspire-arena-incheon-concert-transfer-2026",
+                    "korea-t-money-card-where-to-buy-2026"}
     _want_upd = ("2026-12-27" if _slug in _LINKED_1227 else
                  ("2026-12-26" if _slug in _BACKFILL_UPDATED else "2026-12-22"))
     check(POSTS[_slug]["updated"] == _want_upd, f"backfill {_slug}: updated date missing")
