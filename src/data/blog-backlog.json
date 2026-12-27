@@ -6,7 +6,7 @@
     "Rotate categories: never three posts in the same category in a row.",
     "Every schema field below is required: slug, category, priority, intent, query, tool, angle."
   ],
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "queue": [
     {
       "slug": "gimpo-airport-to-seoul-arrival-guide-2026",
@@ -683,6 +683,17 @@
       "angle": "Ministry of Justice notice of 23 Nov 2026: temporary K-ETA exemption extended from 1 Jan 2027 to 31 Dec 2027 (KST) for the 22 currently exempt countries and regions (US, UK, Japan, Australia among them); passport scan on the official site shows a pop-up; optional K-ETA ₩10,000 plus ~3% card fee, non-refundable, grants arrival-card waiver; free e-Arrival Card at e-arrivalcard.go.kr up to 3 days (72 hours) before arrival, 9 people per individual filing / 10+ group PC, exemptions (registered residents incl. PR and overseas Korean resident cards, valid K-ETA holders, airline crew); MOFA warning about unofficial agency sites asking up to US$99.",
       "published": "2026-12-26",
       "note": "S10 draft received 25 Dec 2026 (downloads/s10-ktripkit-blog-2026-12-26.md); four official sources re-checked 26 Dec 2026 (K-ETA Center notice, Korea.net 25 Nov, MOFA Singapore FAQ, MOFA Bangladesh e-Arrival notice); body checked-date updated to 26 Dec 2026; article body has no affiliate links"
+    },
+    {
+      "slug": "korea-medical-cosmetic-vat-refund-ended-2026",
+      "category": "money",
+      "priority": 66,
+      "intent": "Cosmetic medical VAT refund sunset (Act 107-3) and what tourists pay in 2026",
+      "query": "korea cosmetic surgery vat refund ended 2026 2027",
+      "tool": "tax-refund",
+      "angle": "Article 107-3 of the Restriction of Special Taxation Act (Act No. 21467, in force 18 Sep 2026) refunds VAT only on cosmetic medical services supplied through 31 Dec 2025 (Enforcement Decree Art. 109-3; confirmation form within 3 months). Retail refunds still work: ₩15,000 minimum (Enforcement Rule Art. 2(1)), immediate refund under ₩1,000,000 per receipt and ₩5,000,000 per entry (Decree Art. 6(2)), downtown up to ₩6,000,000 (Art. 10-4), export unopened within 3 months. Bills 2218234 (to 2027) and 2220579 (to 2029) not enacted; Act No. 22152 (promulgated 22 Dec 2026, in force 1 Jan 2027) keeps the 31 Dec 2025 cutoff, so no revival in 2027.",
+      "published": "2026-12-27",
+      "note": "S10 draft received 26 Dec 2026 (downloads/s10-ktripkit-blog-2026-12-27.md); pre-validated 26 Dec (6b7d6f0) and staged in downloads/ktripkit-staging-2026-12-27/: Act No. 22152 paragraph at the end of section 3 + 7th source URL, titles state the 31 Dec 2025 cutoff, ₩15,000 basis (Enforcement Rule Art. 2(1) & KTO Guide) in the table, KTO guide stale medical section noted."
     }
   ]
 }

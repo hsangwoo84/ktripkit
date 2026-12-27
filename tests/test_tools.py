@@ -1552,7 +1552,41 @@ check(set(_KE["cta"]) == {"airport-transfer", "transit-card"}, "keta post: CTA d
 
 check(all(set(p["langs"]) == _SEVEN for p in POSTS.values()),
       "blog: some post is still missing one of the seven languages")
-check(len(POSTS) == 58, "blog: post count drifted from 58")
+# --- 2026-12-27 batch (S10 draft, cosmetic medical VAT refund ended 31 Dec 2025) ---
+_MC = POSTS["korea-medical-cosmetic-vat-refund-ended-2026"]
+check(_MC["category"] == "money" and _MC["publish"] == "2026-12-27" and _MC["updated"] == "2026-12-27",
+      "cosmetic-vat post: category or publish date drifted")
+_MCL = _MC["langs"]
+check(set(_MCL) == _SEVEN, "cosmetic-vat post: 7 languages missing")
+_MCT = _MCL["en"]["body"]
+for _v in ("December 31, 2025", "Act No. 22152", "January 1, 2027", "December 22, 2026",
+           "Enforcement Rule Art. 2(1)", "KTO Guide", "₩15,000", "₩1,000,000", "₩5,000,000",
+           "₩6,000,000", "3 months", "double eyelid surgery"):
+    check(_v in _MCT, f"cosmetic-vat post: {_v!r} missing from en body")
+check("Act No. 21467" in _MCL["en"]["lead"], "cosmetic-vat post: current Act No. 21467 missing from en lead")
+for _code, _e in _MCL.items():
+    check([x["value"] for x in _e["figure"]["bars"]] == [1000000, 1100000, 15000],
+          f"cosmetic-vat post: {_code} figure bars drifted")
+    for _t in ("{{FIGURE}}", "{{CTA}}"):
+        check(_t in _e["body"], f"cosmetic-vat post: {_code} {_t} token missing")
+    check(_e["body"].count("<table") == 1 and len(_e["summary"]) == 3 and len(_e["faq"]) == 4,
+          f"cosmetic-vat post: {_code} table/summary/faq drift")
+    check("2025" in _e["title"] and ("31" in _e["title"] or "31日" in _e["title"] or "31號" in _e["title"] or "31日" in _e["title"]),
+          f"cosmetic-vat post: {_code} title does not state the 2025-12-31 cutoff")
+    check("ended in 2026" not in _e["title"].lower() and "2026年に終了" not in _e["title"]
+          and "於2026年終止" not in _e["title"] and "于2026年终止" not in _e["title"],
+          f"cosmetic-vat post: {_code} title still says the refund ended in 2026")
+    check("2025" in _e["body"], f"cosmetic-vat post: {_code} body lacks the 2025 cutoff")
+    for _bad in ("klook", "tp.media", "travelpayouts", "tistory", "blogspot"):
+        check(_bad not in (_e["body"] + " ".join(u for _, u in _e["sources"])).lower(),
+              f"cosmetic-vat post: {_code} contains {_bad}")
+_MCURLS = " ".join(u for _, u in _MCL["en"]["sources"])
+check(len({tuple(u for _, u in e["sources"]) for e in _MCL.values()}) == 1
+      and len(_MCL["en"]["sources"]) == 7, "cosmetic-vat post: source URLs differ or count drifted")
+check("292831" in _MCURLS and "law.go.kr" in _MCURLS and "english.visitkorea.or.kr" in _MCURLS
+      and "pal.assembly.go.kr" in _MCURLS, "cosmetic-vat post: official source links missing")
+check(set(_MC["cta"]) == {"tax-refund", "live-korea"}, "cosmetic-vat post: CTA drifted")
+check(len(POSTS) == 59, "blog: post count drifted from 59")
 for _slug, _p in POSTS.items():
     if _p.get("updated"):
         check(_p["updated"] >= _p["publish"],
