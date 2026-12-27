@@ -493,6 +493,8 @@ C = {
 <p>Not every branch offers the service. On the store page in the Olive Young app, look for <strong>택스리펀드 (즉시환급)</strong> — instant refund — as opposed to plain 택스리펀드. Tourist branches in Myeongdong, Gangnam, Hongdae and Incheon Airport T1 almost always have it; neighbourhood branches may only issue the airport voucher.</p>
 <p>Sanitary goods, shopping bags and dried fruit are excluded at some branches, so the refundable total can be lower than your basket. Olive Young's own global coupons and the tax refund can usually be combined, but the coupon is applied first and the refund is calculated on what you actually pay.</p>
 
+<p>The full bracket table and the 1-won cliffs are in <a href='/en/blog/korea-tax-refund-brackets-thresholds-2026/'>Korea's refund table with cliffs</a>. To price a single receipt, use the <a href='/en/tools/tax-refund/'>Korea tax refund calculator</a>. Counter hours and limits at both airports are in the <a href='/en/blog/korea-tax-refund-gimpo-vs-incheon-2026/'>Gimpo airport tax refund counter</a> guide.</p>
+
 <p class="note">Rules checked 8 December 2026 against VisitKorea and Korea Customs Service guidance. Refund operators publish their own tables; your slip is the final word.</p>
 """,
             "sources": [
@@ -707,6 +709,8 @@ C = {
 
 <h2>Inside the venue</h2>
 <p>Filming rules are set per show and are enforced. Standing zones are genuinely standing — wear shoes you can stand in for three hours. Fan chants are usually led from the floor; you do not need to know them, but the chorus is more fun if you do. Water is sold inside; queues are shortest before the show starts.</p>
+
+<p>Concert dates on sale, the NOL World ticket queue and pop-ups open now are on the <a href='/en/kpop/'>K-pop in Seoul</a> hub.</p>
 
 <p class="note">Venue and last-train details checked 8 December 2026 against public timetable data and venue notices. Shows can run late and timetables change — check the station board on the night.</p>
 """,

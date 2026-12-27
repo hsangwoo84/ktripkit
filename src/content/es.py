@@ -749,6 +749,8 @@ T.update({
 <p>No todas las sucursales ofrecen el servicio. En la ficha de la tienda en la app de Olive Young busca <strong>택스리펀드 (즉시환급)</strong> —devolución instantánea— frente al simple 택스리펀드. Las sucursales turísticas de Myeongdong, Gangnam, Hongdae y la T1 del aeropuerto de Incheon casi siempre lo tienen; las de barrio a veces solo emiten el bono para el aeropuerto.</p>
 <p>Algunos productos de higiene, las bolsas y la fruta seca quedan fuera en ciertas sucursales, así que el total con derecho a devolución puede ser menor que tu compra. Los cupones globales de Olive Young y la devolución de IVA suelen combinarse, pero el cupón se aplica primero y la devolución se calcula sobre lo que pagas de verdad.</p>
 
+<p>La tabla completa y sus acantilados de 1 won están en <a href='/es/blog/korea-tax-refund-brackets-thresholds-2026/'>la tabla de devolución con acantilados</a>. Para calcular un solo recibo, usa la <a href='/es/tools/tax-refund/'>calculadora de devolución de IVA en Corea</a>. Los horarios y límites en ambos aeropuertos están en la guía de la <a href='/es/blog/korea-tax-refund-gimpo-vs-incheon-2026/'>ventanilla de devolución de impuestos en Gimpo</a>.</p>
+
 <p class="note">Reglas revisadas el 8 de diciembre de 2026 con la guía de VisitKorea y del Servicio de Aduanas de Corea. Cada operador publica su tabla; tu resguardo manda.</p>
 """,
     "guides.olive-young-tax-refund.sources": [["VisitKorea — guía completa de la devolución de IVA", "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248765"], ["Servicio de Aduanas de Corea — devolución para turistas", "https://www.customs.go.kr/"], ["Olive Young Global", "https://global.oliveyoung.com/"]],
@@ -941,6 +943,8 @@ T.update({
 
 <h2>Dentro del recinto</h2>
 <p>Las normas de grabación se fijan por concierto y se aplican. Las zonas de pie son de pie de verdad: lleva zapatos para tres horas. Los cánticos suelen salir de la pista; no hace falta saberlos, pero el estribillo se disfruta más si los sabes. Dentro se vende agua; las colas son más cortas antes de que empiece.</p>
+
+<p>Las fechas de conciertos a la venta, la cola de NOL World y las tiendas efímeras abiertas están en el hub <a href='/es/kpop/'>K-pop en Seúl</a>.</p>
 
 <p class="note">Recintos y últimos trenes revisados el 8 de diciembre de 2026 con datos de horarios públicos y avisos de los recintos. Los conciertos se retrasan y los horarios cambian: mira el panel de la estación esa noche.</p>
 """,

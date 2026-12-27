@@ -281,6 +281,9 @@ GUIDE_ICON = {"olive-young-tax-refund": "receipt", "money-payments-korea": "card
 GUIDE_TINT = {"olive-young-tax-refund": "blue", "money-payments-korea": "blue",
               "climate-card-vs-tmoney": "green", "google-maps-korea": "teal",
               "seoul-kpop-concert-survival": "purple", "korea-essentials-1330": "rose"}
+# Guides that gained contextual cluster links on 2026-12-27 (dateModified).
+GUIDE_UPDATED = {"olive-young-tax-refund": "2026-12-27",
+                 "seoul-kpop-concert-survival": "2026-12-27"}
 # 3D clay object images (generated, 160 px WebP) used on tiles and tool cards
 TOOL_IMAGE = {
     "tax-refund": "tool-tax-refund", "transit-card": "tool-transit", "airport-transfer": "tool-airport",
@@ -937,7 +940,8 @@ def guide_page(C: dict, lang: str, slug: str) -> str:
           {"@context": "https://schema.org", "@type": "Article",
            "headline": g["h1"], "description": g["desc"],
            "inLanguage": LANG_META[lang]["html"],
-           "datePublished": "2026-12-08", "dateModified": "2026-12-08",
+           "datePublished": "2026-12-08",
+           "dateModified": GUIDE_UPDATED.get(slug, "2026-12-08"),
            "mainEntityOfPage": {"@type": "WebPage", "@id": url(lang, "/guides/" + slug + "/")},
            "author": {"@type": "Organization", "name": "K-TripKit", "url": BASE + "/"},
            "publisher": {"@type": "Organization", "name": "K-TripKit", "logo": {"@type": "ImageObject", "url": BASE + "/assets/img/icon-512.png"}}}]
@@ -1169,8 +1173,21 @@ def kpop_hub_page(C: dict, lang: str) -> str:
     course = next(c for c in data.COURSES if c["id"] == "seoul-kpop-day")
     course_item = C["courses"]["items"]["seoul-kpop-day"]
     # The two K-POP tools share posts, so build one list: newest first, no
-    # repeats, four at most.
+    # repeats, four at most, plus the pinned Inspire Arena transfer explainer
+    # (2026-12-27 internal-link pass; same anchor as the ja K-POP cluster).
     kp_seen, kp_rows = set(), []
+    _pin_slug = "inspire-arena-incheon-concert-transfer-2026"
+    _pin_names = blog.KEY_POST_LINKS.get("concert-venues", {}).get(_pin_slug, {})
+    if lang in _pin_names:
+        for p in blog.published():
+            if p["slug"] == _pin_slug and lang in p["langs"]:
+                kp_seen.add(p["slug"])
+                kp_rows.append(
+                    f'<li><a href="{blog.post_path(lang, p["slug"])}" data-tool-post="{p["slug"]}">'
+                    f'<b>{e(_pin_names[lang])}</b>'
+                    f'<span class="tool-blog-meta">{e(blog.CATEGORIES[p["category"]][lang])}'
+                    f' · {blog.read_minutes(p["langs"][lang])} {e(BLOG_COPY[lang]["read"])}</span></a></li>')
+                break
     for p in blog.published():
         if (not (set(p.get("cta") or []) & {"ticketing-clock", "concert-venues"})
                 or p["slug"] in kp_seen or lang not in p["langs"]):
@@ -1181,7 +1198,7 @@ def kpop_hub_page(C: dict, lang: str) -> str:
             f'<b>{e(p["langs"][lang]["short"])}</b>'
             f'<span class="tool-blog-meta">{e(blog.CATEGORIES[p["category"]][lang])}'
             f' · {blog.read_minutes(p["langs"][lang])} {e(BLOG_COPY[lang]["read"])}</span></a></li>')
-        if len(kp_rows) == 4:
+        if len(kp_rows) == 5:
             break
     kpop_posts = "".join(kp_rows)
 

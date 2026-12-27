@@ -744,6 +744,8 @@ T.update({
 <p>Tidak semua cabang menyediakan layanan ini. Di halaman toko dalam aplikasi Olive Young, cari <strong>택스리펀드 (즉시환급)</strong> — pengembalian langsung — beda dengan 택스리펀드 biasa. Cabang wisata di Myeongdong, Gangnam, Hongdae, dan Incheon T1 hampir selalu punya; cabang di permukiman kadang hanya menerbitkan bono bandara.</p>
 <p>Barang higienis, kantong belanja, dan buah kering dikecualikan di sebagian cabang, jadi total yang bisa dikembalikan bisa lebih kecil dari belanja Anda. Kupon global Olive Young dan pengembalian pajak biasanya bisa digabung, tetapi kupon dipakai dulu dan pengembalian dihitung dari yang benar-benar Anda bayar.</p>
 
+<p>Tabel lengkap dan tebing 1 won-nya ada di <a href='/id/blog/korea-tax-refund-brackets-thresholds-2026/'>tabel pengembalian dengan tebing</a>. Untuk menghitung satu struk, pakai <a href='/id/tools/tax-refund/'>kalkulator pengembalian pajak Korea</a>. Jam dan batas di kedua bandara ada di panduan <a href='/id/blog/korea-tax-refund-gimpo-vs-incheon-2026/'>loket pengembalian pajak bandara Gimpo</a>.</p>
+
 <p class="note">Aturan dicek 8 Desember 2026 dari panduan VisitKorea dan Bea Cukai Korea. Tiap operator menerbitkan tabelnya sendiri; slip Anda yang menentukan.</p>
 """,
     "guides.olive-young-tax-refund.sources": [["VisitKorea — panduan lengkap pengembalian pajak", "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248765"], ["Bea Cukai Korea — pengembalian pajak wisatawan", "https://www.customs.go.kr/"], ["Olive Young Global", "https://global.oliveyoung.com/"]],
@@ -935,6 +937,8 @@ T.update({
 
 <h2>Di dalam venue</h2>
 <p>Aturan merekam ditetapkan per konser dan ditegakkan. Zona berdiri benar-benar berdiri — pakai sepatu yang nyaman untuk tiga jam. Chant penggemar biasanya dipandu dari lantai; tidak wajib tahu, tapi reffnya lebih seru kalau tahu. Air dijual di dalam; antreannya paling pendek sebelum konser mulai.</p>
+
+<p>Jadwal konser yang dijual, antrean tiket NOL World, dan pop-up yang buka sekarang ada di hub <a href='/id/kpop/'>K-pop di Seoul</a>.</p>
 
 <p class="note">Detail venue dan kereta terakhir dicek 8 Desember 2026 dari data jadwal resmi dan pengumuman venue. Konser bisa molor dan jadwal berubah — cek papan stasiun malam itu.</p>
 """,

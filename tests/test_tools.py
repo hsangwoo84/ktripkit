@@ -805,8 +805,9 @@ check(5 * 60 + 20 + _STN["arex_min"] == 6 * 60 + 19 and "06:20" in NIGHT_POST,
       "concert-night post: 05:20 plus 59 minutes is no longer 06:20")
 # 9023348 (2026-12-18) replaced the dead Seoul taxi source link in all 7
 # languages; the post's updated date follows that content fix. The 26 Dec
-# deep source refresh replaced its Incheon Airport source link again.
-check(POSTS["seoul-concert-night-to-airport-2026"]["updated"] == "2026-12-26",
+# deep source refresh replaced its Incheon Airport source link again; the
+# 2026-12-27 internal-link pass added the K-pop hub link.
+check(POSTS["seoul-concert-night-to-airport-2026"]["updated"] in ("2026-12-26", "2026-12-27"),
       "concert-night post: updated date missing")
 _NIGHT_SRC = {tuple(u for _, u in e["sources"]) for e in POSTS["seoul-concert-night-to-airport-2026"]["langs"].values()}
 check(len(_NIGHT_SRC) == 1 and any(
@@ -1405,7 +1406,10 @@ for _slug, _nums in _BACKFILL.items():
     check("es" in _L and "id" in _L, f"backfill {_slug}: es/id missing")
     check(len({tuple(u for _, u in e["sources"]) for e in _L.values()}) == 1,
           f"backfill {_slug}: es/id sources differ")
-    _want_upd = "2026-12-26" if _slug in _BACKFILL_UPDATED else "2026-12-22"
+    _LINKED_1227 = {"olive-young-tax-refund-instant-vs-airport-2026", "seoul-airport-bus-6015-vs-arex-2026",
+                    "kspo-dome-gocheok-last-train-after-concert-2026", "inspire-arena-incheon-concert-transfer-2026"}
+    _want_upd = ("2026-12-27" if _slug in _LINKED_1227 else
+                 ("2026-12-26" if _slug in _BACKFILL_UPDATED else "2026-12-22"))
     check(POSTS[_slug]["updated"] == _want_upd, f"backfill {_slug}: updated date missing")
     for _code in ("es", "id"):
         for _n in _nums:
@@ -1517,7 +1521,7 @@ check(set(_KX["cta"]) == {"transit-card", "airport-transfer"}, "ktx post: CTA dr
 
 # --- 2026-12-26 batch (S10 draft, K-ETA exemption extended to 2027 vs e-Arrival Card) ---
 _KE = POSTS["korea-k-eta-exemption-2027-e-arrival-card"]
-check(_KE["category"] == "transit" and _KE["publish"] == "2026-12-26" and _KE["updated"] == "2026-12-26",
+check(_KE["category"] == "transit" and _KE["publish"] == "2026-12-26" and _KE["updated"] in ("2026-12-26", "2026-12-27"),
       "keta post: category or publish date drifted")
 _KEL = _KE["langs"]
 check(set(_KEL) == _SEVEN, "keta post: 7 languages missing")
@@ -1618,6 +1622,68 @@ for lang in blog.BLOG:
             for slug in expected:
                 check(f'data-tool-post="{slug}"' in html_text,
                       f"{lang}/tools/{tool}/ has no link to blog post {slug}")
+
+# --- 2026-12-27 internal-link pass on the refund / airport / K-pop clusters ---
+# Contextual in-body links before {{CTA}} with one unified anchor per target.
+_ZH_REFUND = ["korea-tax-refund-brackets-thresholds-2026", "korea-tax-refund-gimpo-vs-incheon-2026",
+              "korea-tax-refund-deadline-airport-order-2026", "korea-instant-refund-store-list-2026",
+              "korea-tax-refund-excluded-items-2026", "olive-young-tax-refund-instant-vs-airport-2026",
+              "korea-medical-cosmetic-vat-refund-ended-2026", "korea-duty-free-customs-allowance-2026",
+              "korea-trip-savings-price-rules-2026", "korea-tipping-service-charge-vat-2026",
+              "seoul-shopping-day-myeongdong-dongdaemun-2026"]
+for _s in _ZH_REFUND:
+    _zb = POSTS[_s]["langs"]["zh-tw"]["body"]
+    check("<a href='/zh-tw/tools/tax-refund/'>韓國退稅級距表</a>" in _zb,
+          f"links 1227: {_s} lacks the zh-tw refund tool anchor")
+    if _s != "korea-tax-refund-brackets-thresholds-2026":
+        check("<a href='/zh-tw/blog/korea-tax-refund-brackets-thresholds-2026/'>韓國退稅表</a>" in _zb,
+              f"links 1227: {_s} lacks the zh-tw refund table anchor")
+    if _s != "korea-tax-refund-gimpo-vs-incheon-2026":
+        check("<a href='/zh-tw/blog/korea-tax-refund-gimpo-vs-incheon-2026/'>金浦與仁川退稅</a>" in _zb,
+              f"links 1227: {_s} lacks the zh-tw Gimpo/Incheon anchor")
+    _eb = POSTS[_s]["langs"]["en"]["body"]
+    check("<a href='/en/tools/tax-refund/'>Korea tax refund calculator</a>" in _eb,
+          f"links 1227: {_s} lacks the en refund calculator anchor")
+    if _s != "korea-tax-refund-gimpo-vs-incheon-2026":
+        check("<a href='/en/blog/korea-tax-refund-gimpo-vs-incheon-2026/'>Gimpo airport tax refund counter</a>" in _eb,
+              f"links 1227: {_s} lacks the en Gimpo counter anchor")
+_AIRPORT_1227 = ["incheon-airport-to-seoul-station-2026", "incheon-airport-t1-vs-t2-2026",
+                 "seoul-to-incheon-airport-departure-2026", "seoul-airport-arrival-first-hour-2026",
+                 "gimpo-airport-to-seoul-arrival-guide-2026", "seoul-airport-bus-6015-vs-arex-2026",
+                 "seoul-to-incheon-airport-night-bus-2026", "seoul-station-city-airport-terminal-2026",
+                 "korea-k-eta-exemption-2027-e-arrival-card"]
+for _s in _AIRPORT_1227:
+    check("<a href='/en/blog/incheon-airport-to-seoul-late-night-2026/'>Incheon Airport to Seoul after midnight</a>"
+          in POSTS[_s]["langs"]["en"]["body"],
+          f"links 1227: {_s} lacks the en late-night anchor")
+_KP_HUB = {"en": ("/en/kpop/", "K-pop in Seoul"), "es": ("/es/kpop/", "K-pop en Seúl"),
+           "id": ("/id/kpop/", "K-pop di Seoul"), "ja": ("/ja/kpop/", "ソウルのK-POP"),
+           "zh-tw": ("/zh-tw/kpop/", "首爾 K-POP"), "zh-cn": ("/zh-cn/kpop/", "首尔 K-POP"),
+           "ko": ("/ko/kpop/", "서울 K-POP")}
+for _s, _p in POSTS.items():
+    if _p["category"] != "kpop":
+        continue
+    for _code, (_href, _anchor) in _KP_HUB.items():
+        check(f"<a href='{_href}'>{_anchor}</a>" in _p["langs"][_code]["body"],
+              f"links 1227: {_s} [{_code}] lacks the K-pop hub anchor")
+for _s in ("seoul-concert-venues-capacity-station-2026", "seoul-kpop-year-end-calendar-2026-2027",
+           "korea-kpop-ticket-booking-nol-world-2026", "seoul-concert-night-to-airport-2026",
+           "seoul-world-cup-stadium-concert-2026"):
+    check("<a href='/ja/blog/inspire-arena-incheon-concert-transfer-2026/'>インスパイア・アリーナのシャトルと最終バス</a>"
+          in POSTS[_s]["langs"]["ja"]["body"],
+          f"links 1227: {_s} lacks the ja Inspire anchor")
+for _rel, _want in (("en/tools/tax-refund/index.html", "Gimpo airport tax refund counter"),
+                    ("en/tools/tax-refund/index.html", "refund table with cliffs"),
+                    ("en/tools/airport-transfer/index.html", "Incheon Airport to Seoul after midnight"),
+                    ("ja/tools/concert-venues/index.html", "インスパイア・アリーナのシャトルと最終バス"),
+                    ("ja/kpop/index.html", "インスパイア・アリーナのシャトルと最終バス"),
+                    ("en/guides/olive-young-tax-refund/index.html", "Korea tax refund calculator"),
+                    ("zh-tw/guides/olive-young-tax-refund/index.html", "韓國退稅級距表"),
+                    ("en/guides/seoul-kpop-concert-survival/index.html", "K-pop in Seoul"),
+                    ("ja/guides/seoul-kpop-concert-survival/index.html", "インスパイア・アリーナのシャトルと最終バス")):
+    _pg = PUBLIC / _rel
+    check(_pg.exists() and _want in _pg.read_text(encoding="utf-8"),
+          f"links 1227: {_rel} lacks {_want!r}")
 
 # --- 2026-12-27 deep source pass: every source is a specific first-party page ---
 # All root-only URLs, the dead gocheokdom.com domain and the nuggets.kr KOPIS

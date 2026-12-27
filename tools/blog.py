@@ -325,6 +325,56 @@ def sources_html(lang: str, entry: dict) -> str:
     return (f'<section class="sources-block"><h2>{e(L("sources", lang))}</h2><ul>{items}</ul></section>')
 
 
+# Cluster explainers pinned to the top of a tool page's reverse list with one
+# unified anchor per language (2026-12-27 internal-link pass; Search Console
+# had them at 11–20 or unlinked: Gimpo/Incheon refund counter, refund table,
+# late-night airport transfer, Inspire Arena transfer).
+KEY_POST_LINKS = {
+    "tax-refund": {
+        "korea-tax-refund-gimpo-vs-incheon-2026": {
+            "en": "Gimpo airport tax refund counter",
+            "es": "ventanilla de devolución de impuestos en Gimpo",
+            "id": "loket pengembalian pajak bandara Gimpo",
+            "ja": "金浦と仁川の税金還付",
+            "zh-tw": "金浦與仁川退稅",
+            "zh-cn": "金浦与仁川退税",
+            "ko": "김포·인천 세금환급",
+        },
+        "korea-tax-refund-brackets-thresholds-2026": {
+            "en": "Korea's refund table with cliffs",
+            "es": "la tabla de devolución con acantilados",
+            "id": "tabel pengembalian dengan tebing",
+            "ja": "還付表の崖",
+            "zh-tw": "韓國退稅表",
+            "zh-cn": "退税表断崖",
+            "ko": "환급표의 절벽",
+        },
+    },
+    "airport-transfer": {
+        "incheon-airport-to-seoul-late-night-2026": {
+            "en": "Incheon Airport to Seoul after midnight",
+            "es": "Aeropuerto de Incheon a Seúl de noche",
+            "id": "Bandara Incheon ke Seoul lewat tengah malam",
+            "ja": "仁川空港から深夜にソウルへ",
+            "zh-tw": "仁川機場深夜進首爾",
+            "zh-cn": "仁川机场深夜进首尔",
+            "ko": "인천공항에서 심야에 서울로",
+        },
+    },
+    "concert-venues": {
+        "inspire-arena-incheon-concert-transfer-2026": {
+            "en": "Inspire Arena shuttle and last bus",
+            "es": "shuttle y último autobús de Inspire Arena",
+            "id": "shuttle dan bus terakhir Inspire Arena",
+            "ja": "インスパイア・アリーナのシャトルと最終バス",
+            "zh-tw": "INSPIRE 體育館接駁與末班車",
+            "zh-cn": "INSPIRE 体育馆接驳与末班车",
+            "ko": "인스파이어 아레나 셔틀·막차",
+        },
+    },
+}
+
+
 def tool_posts_html(lang: str, tool_slug: str, posts: list[dict] | None = None, limit: int = 5,
                     wrapper: bool = True) -> str:
     """Reverse of the article CTA: the posts that send readers to this tool.
@@ -341,18 +391,31 @@ def tool_posts_html(lang: str, tool_slug: str, posts: list[dict] | None = None, 
     it again (Search Console 2026-12-11: korea-cash-vs-card-2026,
     seoul-rainy-day-indoor-route-2026, seoul-airport-bus-6015-vs-arex-2026 sat
     at rank 5-6 and had no inbound link except the blog hub).
+
+    KEY_POST_LINKS adds one or two pinned explainers ahead of the newest five,
+    with the same anchor text the blog cluster uses.
     """
     copy = BLOG[lang]
     rows = [p for p in (posts if posts is not None else published())
             if tool_slug in (p.get("cta") or []) and lang in p["langs"]]
     if not rows:
         return ""
-    items = "".join(
-        f'<li><a href="{post_path(lang, p["slug"])}" data-tool-post="{p["slug"]}">'
-        f'<b>{e(p["langs"][lang]["short"])}</b>'
-        f'<span class="tool-blog-meta">{e(CATEGORIES[p["category"]][lang])}'
-        f' · {read_minutes(p["langs"][lang])} {e(copy["read"])}</span></a></li>'
-        for p in rows[:limit])
+
+    def _li(p: dict, title: str) -> str:
+        return (f'<li><a href="{post_path(lang, p["slug"])}" data-tool-post="{p["slug"]}">'
+                f'<b>{e(title)}</b>'
+                f'<span class="tool-blog-meta">{e(CATEGORIES[p["category"]][lang])}'
+                f' · {read_minutes(p["langs"][lang])} {e(copy["read"])}</span></a></li>')
+
+    pinned, seen = [], set()
+    for slug, names in KEY_POST_LINKS.get(tool_slug, {}).items():
+        for p in rows:
+            if p["slug"] == slug and lang in names:
+                pinned.append(_li(p, names[lang]))
+                seen.add(slug)
+                break
+    rest = [_li(p, p["langs"][lang]["short"]) for p in rows if p["slug"] not in seen][:limit]
+    items = "".join(pinned) + "".join(rest)
     ul = f'<ul class="tool-blog-list">{items}</ul>'
     if not wrapper:
         return ul
