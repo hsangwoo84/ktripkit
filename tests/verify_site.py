@@ -17,6 +17,7 @@ from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 PUBLIC = ROOT / "public"
+sys.path.insert(0, str(ROOT / "src"))
 BASE = "https://ktripkit.com"
 LANGS = ["en", "es", "id", "ja", "zh-tw", "zh-cn", "ko"]
 HTML_LANG = {"en": "en", "es": "es", "id": "id", "ja": "ja", "zh-tw": "zh-Hant",
@@ -913,8 +914,11 @@ def main() -> int:
         kb = h.count("class='keybox'")
         if kb != 1:
             err(f"k12: en/blog/{slug}/ keybox count {kb} (want 1)")
-        if h.count("moneycodilab.gumroad.com") != 1:
-            err(f"k12: en/blog/{slug}/ gumroad links {h.count('moneycodilab.gumroad.com')} (want 1)")
+        if h.count("utm_campaign=k12_top3") != 1:
+            err(f"k12: en/blog/{slug}/ k12_top3 links {h.count('utm_campaign=k12_top3')} (want 1)")
+        if h.count("moneycodilab.gumroad.com") != 3:
+            # 1 k12_top3 keybox + 2 links of the D-021 A-017 box (free sheet + K12)
+            err(f"k12: en/blog/{slug}/ gumroad links {h.count('moneycodilab.gumroad.com')} (want 3)")
         link = f"<a href='{_K12_BASE}{slot}' target='_blank' rel='noopener'>Korea Pocket Card Pack 2026</a>"
         if link not in h:
             err(f"k12: en/blog/{slug}/ link·utm_content={slot} mismatch")
@@ -924,8 +928,86 @@ def main() -> int:
             if other == "en":
                 continue
             op = PUBLIC / other / "blog" / slug / "index.html"
-            if op.exists() and "moneycodilab.gumroad" in op.read_text(encoding="utf-8"):
-                err(f"k12: {other}/blog/{slug}/ should not carry the EN-only link")
+            if op.exists() and "utm_campaign=k12_top3" in op.read_text(encoding="utf-8"):
+                err(f"k12: {other}/blog/{slug}/ should not carry the EN-only k12_top3 link")
+
+    # 2026-12-28 D-021 A-017 — free cheat sheet ($0) + K12 ($9) box on the pages
+    # with the most views / impressions (7 languages). One box = 2 links, each
+    # with utm_source=ktripkit&utm_medium=banner&utm_campaign=d021_a017 and
+    # utm_content={lang}_{page}; the page's own language must name the PDFs English.
+    try:
+        from content import d021 as _d021
+    except Exception as ex:  # noqa: BLE001
+        err(f"d021: cannot import src/content/d021.py ({ex})")
+        _d021 = None
+    if _d021 is not None:
+        _en_label = {"en": "English PDF", "es": "PDF en inglés", "id": "PDF bahasa Inggris",
+                     "ja": "英語PDF", "zh-tw": "英文 PDF", "zh-cn": "英文 PDF", "ko": "영어 PDF"}
+        _targets = []
+        for _lang in LANGS:
+            if _d021.has_home(_lang):
+                _targets.append((_lang, "/" + _lang + "/", _d021.token(_lang, "home")))
+            for _slug in _d021.TOOL_LANGS:
+                if _d021.has_tool(_lang, _slug):
+                    _targets.append((_lang, f"/{_lang}/tools/{_slug}/", _d021.token(_lang, "tool", _slug)))
+            for _slug in _d021.GUIDE_LANGS:
+                if _d021.has_guide(_lang, _slug):
+                    _targets.append((_lang, f"/{_lang}/guides/{_slug}/", _d021.token(_lang, "guide", _slug)))
+            for _slug in _d021.BLOG_LANGS:
+                if _d021.has_blog(_lang, _slug):
+                    _targets.append((_lang, f"/{_lang}/blog/{_slug}/", _d021.token(_lang, "blog", _slug)))
+            for _kind in _d021.INDEX_LANGS:
+                if _d021.has_index(_lang, _kind):
+                    _targets.append((_lang, f"/{_lang}/{_kind}/", _d021.token(_lang, "index", _kind)))
+        for _lang, _path, _tok in _targets:
+            _f = PUBLIC / _path.strip("/") / "index.html"
+            if not _f.exists():
+                err(f"d021: {_path} missing")
+                continue
+            _h = _f.read_text(encoding="utf-8")
+            if _h.count("utm_campaign=d021_a017") != 2:
+                err(f"d021: {_path} d021_a017 links {_h.count('utm_campaign=d021_a017')} (want 2)")
+            for _base, _name in (("https://moneycodilab.gumroad.com/l/korea-travel-cheat-sheet-2026",
+                                  "free-cheat-sheet"),
+                                 ("https://moneycodilab.gumroad.com/l/korea-pocket-card-pack-2026",
+                                  "k12")):
+                _href = (f"{_base}?utm_source=ktripkit&amp;utm_medium=banner&amp;utm_campaign=d021_a017"
+                         f"&amp;utm_content={_tok}")
+                if _href not in _h:
+                    err(f"d021: {_path} missing {_name} link with utm_content={_tok}")
+            if _en_label[_lang] not in _h:
+                err(f"d021: {_path} missing the '{_en_label[_lang]}' label")
+            if 'class="own-kit"' not in _h:
+                err(f"d021: {_path} own-kit box missing")
+        # pages outside the target list must not carry the box
+        for _path in ("/en/tools/transit-card/", "/es/tools/taxi-card/", "/ko/blog/korea-pharmacy-open-late-night-2026/",
+                      "/en/blog/myeongdong-vs-hongdae-where-to-stay-2026/", "/ja/tools/taxi-card/"):
+            _f = PUBLIC / _path.strip("/") / "index.html"
+            if _f.exists() and "d021_a017" in _f.read_text(encoding="utf-8"):
+                err(f"d021: {_path} should not carry the d021_a017 box")
+        # 4 — title / meta description of the three pages with impressions and 0 clicks
+        _retitle = [
+            ("/zh-tw/tools/tax-refund/",
+             "韓國退稅幾%？2026 退稅表級距＋退稅計算機（實際退多少）| K-TripKit",
+             "韓國退稅幾%？2026 退稅表依金額級距約 3–8%（29,999₩ 只退 1,000₩），每張收據滿 15,000₩ 才退。輸入金額，用退稅計算機算出實際退多少。"),
+            ("/en/guides/google-maps-korea/",
+             "Google Maps Korea 2026: Why It Fails & What to Use Instead",
+             "Google Maps can't give walking or driving directions in Korea — here's why, and how to use Naver Map and Kakao T instead: English settings, taxi payment, exit numbers."),
+            ("/en/blog/korea-tax-refund-gimpo-vs-incheon-2026/",
+             "Gimpo Airport tax refund 2026: counter hours, 3F & limits",
+             "Gimpo Airport's staffed tax refund counter is on 3F by gates 36–37, open 06:30–20:00; kiosks run 24h. Incheon T1 07:00–22:00, T2 07:00–21:30. Minimum ₩15,000. Checked 26 Dec 2026."),
+        ]
+        for _path, _t, _d in _retitle:
+            _f = PUBLIC / _path.strip("/") / "index.html"
+            if not _f.exists():
+                err(f"d021 retitle: {_path} missing")
+                continue
+            _h = _f.read_text(encoding="utf-8")
+            from html import escape as _esc
+            if f"<title>{_esc(_t, quote=False)}</title>" not in _h and f"<title>{_t}</title>" not in _h:
+                err(f"d021 retitle: {_path} <title> not updated")
+            if f'content="{_esc(_d)}"' not in _h and f'content="{_d}"' not in _h:
+                err(f"d021 retitle: {_path} meta description not updated")
 
     print(f"pages checked: {len(pages) + 2}")
     print(f"search pages checked: {len(LANGS)}")

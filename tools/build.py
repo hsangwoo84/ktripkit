@@ -44,6 +44,7 @@ from content import booking  # noqa: E402
 from content.r9 import R9  # noqa: E402
 from content.trust import TRUST  # noqa: E402
 from content.search import SEARCH, SHORTCUTS as SEARCH_SHORTCUTS  # noqa: E402
+from content import d021  # noqa: E402  (D-021 A-017 box)
 import data_kpop  # noqa: E402
 import widgets  # noqa: E402
 import blog  # noqa: E402
@@ -283,7 +284,8 @@ GUIDE_TINT = {"olive-young-tax-refund": "blue", "money-payments-korea": "blue",
               "seoul-kpop-concert-survival": "purple", "korea-essentials-1330": "rose"}
 # Guides that gained contextual cluster links on 2026-12-27 (dateModified).
 GUIDE_UPDATED = {"olive-young-tax-refund": "2026-12-27",
-                 "seoul-kpop-concert-survival": "2026-12-27"}
+                 "seoul-kpop-concert-survival": "2026-12-27",
+                 "google-maps-korea": "2026-12-28"}
 # 3D clay object images (generated, 160 px WebP) used on tiles and tool cards
 TOOL_IMAGE = {
     "tax-refund": "tool-tax-refund", "transit-card": "tool-transit", "airport-transfer": "tool-airport",
@@ -624,6 +626,7 @@ def course_mini_card(C: dict, lang: str, cid: str) -> str:
 def home_page(C: dict, lang: str) -> str:
     h = C["home"]
     s = C["slim"]
+    kit = d021.box(lang, d021.token(lang, "home")) if d021.has_home(lang) else ""
     tiles = "".join(quick_tile(C, lang, slug) for slug in HOME_TILES)
     minis = "".join(course_mini_card(C, lang, cid)
                     for cid in ("seoul-kpop-day", "seoul-palace-half", "busan-food-2d"))
@@ -650,6 +653,7 @@ def home_page(C: dict, lang: str) -> str:
     <header class="sec-head sec-head-sm"><h2>{e(h['quick_title'])}</h2><p>{e(h['quick_sub'])}</p></header>
     <div class="quick-grid">{tiles}</div>
     <p class="home-more-row"><a class="btn btn-link" href="{path(lang, "/tools/")}">{e(C['common']['all_tools'])} <span aria-hidden="true">→</span></a></p>
+    {kit}
   </div>
 </section>
 
@@ -688,6 +692,7 @@ def home_page(C: dict, lang: str) -> str:
 
 def tools_index(C: dict, lang: str) -> str:
     t = C["tools_index"]
+    kit = d021.box(lang, d021.token(lang, "index", "tools")) if d021.has_index(lang, "tools") else ""
     blocks = ""
     for cat in CATEGORIES:
         info = C["categories"][cat["id"]]
@@ -712,6 +717,7 @@ def tools_index(C: dict, lang: str) -> str:
     {tldr(C, C['home']['categories_summary'])}
   </header>
   <div class="cat-list">{blocks}</div>
+  {kit}
 </div>
 """
     ld = [breadcrumb_ld(C, lang, [(C["common"]["home"], url(lang, "/")),
@@ -759,6 +765,7 @@ def _insert_before_h2(body: str, index: int, block: str) -> str:
 
 def courses_page(C: dict, lang: str) -> str:
     co = C["courses"]
+    kit = d021.box(lang, d021.token(lang, "index", "courses")) if d021.has_index(lang, "courses") else ""
     cards = "".join(course_card(C, lang, c) for c in data.COURSES)
     def chips(group, options):
         out = [f'<button class="chip" type="button" data-filter="{group}" data-value="">{e(co["filters"]["all"])}</button>']
@@ -795,6 +802,7 @@ def courses_page(C: dict, lang: str) -> str:
   </div>
   <div class="course-list" id="course-list">{cards}</div>
   <p class="empty-note" id="course-empty" hidden>{e(co['no_results'])}</p>
+  {kit}
   {affiliate.render(lang, ("kps", "lotte", "sky"))}
   {booking.stay_line(lang)}
   <p class="tiny muted course-url-note">{e(co['saved'])}</p>
@@ -816,6 +824,7 @@ def courses_page(C: dict, lang: str) -> str:
 def tool_page(C: dict, lang: str, slug: str) -> str:
     t = C["tools"][slug]
     ui = t["ui"]
+    kit = d021.box(lang, d021.token(lang, "tool", slug)) if d021.has_tool(lang, slug) else ""
     how = "".join(f'<li><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b in t["how"])
     faq = "".join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in t["faq"])
     widget = widgets.build_widget(slug, C, lang)
@@ -847,6 +856,7 @@ def tool_page(C: dict, lang: str, slug: str) -> str:
   <div class="tool-slot">{widget}</div>
   {extra}
   {book_top}
+  {kit}
   <section class="prose">
     <h2>{e(C['common']['how_to'])}</h2>
     <ol class="steps">{how}</ol>
@@ -881,6 +891,7 @@ def tool_page(C: dict, lang: str, slug: str) -> str:
 
 def guide_page(C: dict, lang: str, slug: str) -> str:
     g = C["guides"][slug]
+    kit = d021.box(lang, d021.token(lang, "guide", slug)) if d021.has_guide(lang, slug) else ""
     # each guide links back to the tool that does the work
     GUIDE_TOOLS = {
         "olive-young-tax-refund": ["tax-refund"],
@@ -925,6 +936,7 @@ def guide_page(C: dict, lang: str, slug: str) -> str:
       <button class="btn btn-ghost btn-sm" type="button" data-copy-url>{e(C['common']['share'])}</button>
       <span class="tiny muted" id="copy-note" role="status"></span>
     </div>
+    {kit}
     <section class="tool-cta">
       <h2>{e(C['common']['tool_cta'])}</h2>
       <div class="grid grid-2">{cta}</div>

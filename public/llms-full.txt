@@ -384,7 +384,7 @@ The short answer
  Seoul fare and Climate Card details checked 8 December 2026. A bus and subway fare increase is being discussed for summer 2027; nothing is confirmed.
 
 ## Guide: Why Google Maps fails in Korea
-Google Maps still cannot give walking or driving directions in Korea in 2026. Set up Naver Map and Kakao T instead: language settings, taxi payment and the exit-number habit.
+Google Maps can't give walking or driving directions in Korea — here's why, and how to use Naver Map and Kakao T instead: English settings, taxi payment, exit numbers.
 
 The short answer
 
@@ -1557,7 +1557,7 @@ Q: Is there a number that can help?
 A: 1330, the Korea Travel Hotline, answers 24 hours a day and interprets free in English, Japanese, Chinese, Russian, Vietnamese and Thai. Hand the phone to the server and the interpreter asks what you cannot.
 
 ## Blog: Tax refund at Gimpo or Incheon: the hours, floors and limits that decide your airport
-Gimpo's staffed refund counter runs 06:30–20:00 on 3F; Incheon T1 07:00–22:00, T2 07:00–21:30. Kiosks are 24 hours. The ₩15,000 minimum, ₩6,000,000 downtown cap and the ₩75,000 customs line. Checked 26 Dec 2026.
+Gimpo Airport's staffed tax refund counter is on 3F by gates 36–37, open 06:30–20:00; kiosks run 24h. Incheon T1 07:00–22:00, T2 07:00–21:30. Minimum ₩15,000. Checked 26 Dec 2026.
 
 Answer:
 - Gimpo's staffed refund counter closes at 20:00 (3F, near gate 36–37); Incheon T1 runs to 22:00 and T2 to 21:30, and the kiosks at all three stay open 24 hours.

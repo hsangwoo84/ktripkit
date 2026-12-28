@@ -973,6 +973,21 @@ table.data tbody tr:hover { background: #fcfcfd; }
 .aff-top { margin: 14px 0 0; font-size: 13px; color: #374151; }
 @media (max-width: 480px) { .aff { padding: 14px; } .aff-go { font-size: 12px; } }
 
+/* D-021 A-017: free cheat sheet ($0) + K12 ($9) box — our own English PDFs.
+   Sits a step quieter than the tools: two cards, a label, one note line. */
+.own-kit { margin: 28px 0 0; padding: 18px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--alt); }
+.own-kit-h { margin: 0 0 12px; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+.own-kit-grid { display: grid; gap: 8px; }
+@media (min-width: 720px) { .own-kit-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.own-kit-card { display: flex; flex-direction: column; gap: 4px; padding: 13px 15px; background: #fff; border: 1px solid var(--border); border-radius: 10px; text-decoration: none; color: var(--ink); transition: border-color .14s ease; }
+.own-kit-card:hover { border-color: var(--ink); color: var(--ink); }
+.own-kit-tag { align-self: flex-start; font-size: 10.5px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--accent); background: var(--alt); border: 1px solid var(--border); border-radius: 999px; padding: 2px 8px; }
+.own-kit-card b { font-size: 15px; font-weight: 650; letter-spacing: -.01em; line-height: 1.3; }
+.own-kit-line { font-size: 12.5px; color: var(--muted); line-height: 1.45; }
+.own-kit-go { margin-top: 4px; font-style: normal; font-size: 12.5px; font-weight: 600; color: var(--ink); }
+.own-kit-note { margin: 12px 0 0; font-size: 13px; line-height: 1.55; color: #374151; padding-left: 9px; border-left: 2px solid var(--border-2); }
+@media (max-width: 480px) { .own-kit { padding: 14px; } }
+
 /* Booking blocks (content/booking.py): table + bookable link + disclosure. */
 .book { margin: 30px 0 0; padding: 18px; border: 1px solid var(--border); border-radius: var(--radius); background: #fff; }
 .book-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }

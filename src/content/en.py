@@ -506,8 +506,8 @@ C = {
         "google-maps-korea": {
             "name": "Google Maps in Korea",
             "oneline": "Why walking directions don't work, and the two apps that do.",
-            "title": "Why Google Maps Fails in Korea — Naver Map & Kakao T Setup (2026) | K-TripKit",
-            "desc": "Google Maps still cannot give walking or driving directions in Korea in 2026. Set up Naver Map and Kakao T instead: language settings, taxi payment and the exit-number habit.",
+            "title": "Google Maps Korea 2026: Why It Fails & What to Use Instead",
+            "desc": "Google Maps can't give walking or driving directions in Korea — here's why, and how to use Naver Map and Kakao T instead: English settings, taxi payment, exit numbers.",
             "summary": [
                 "Google Maps has no walking or driving directions in Korea as of December 2026.",
                 "Use Naver Map for walking, transit and exit numbers; KakaoMap as backup.",

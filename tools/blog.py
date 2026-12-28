@@ -26,6 +26,7 @@ from pathlib import Path
 from content.blogcopy import BLOG, CATEGORIES, CATEGORY_ORDER
 from content import affiliate
 from content import booking
+from content import d021
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src"
@@ -537,6 +538,7 @@ def article_render(lang: str, post: dict, posts: list[dict]) -> dict:
     t = post["langs"][lang]
     slug = post["slug"]
     cta = post.get("cta") or ["airport-transfer"]
+    kit = d021.box(lang, d021.token(lang, "blog", slug)) if d021.has_blog(lang, slug) else ""
     body_html = t["body"].replace("{{FIGURE}}", figure_block(t, lang)).replace(
         "{{CTA}}", inline_cta(lang, slug, cta))
     # Where-to-stay posts close with the live-rate table: the decision is made in
@@ -587,6 +589,7 @@ def article_render(lang: str, post: dict, posts: list[dict]) -> dict:
     </div>
     {landing_card(lang, slug, cta)}
     {affiliate_cta(lang, post["category"], post.get("aff"))}
+    {kit}
     {related_html(lang, slug, post["category"], posts)}
     {sources_html(lang, t)}
     <p class="disclaimer">{e(L("disclaimer", lang))}</p>
